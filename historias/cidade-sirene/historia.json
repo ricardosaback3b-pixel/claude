@@ -1244,11 +1244,9 @@
       ]
      },
      {
-      "bg": "praca",
+      "bg": "torre_dentro",
       "bg_params": {
        "hora": "tarde",
-       "seed": 7,
-       "relogio": true,
        "relogio_hora": "17:59"
       },
       "cam": "zoom_forte",
@@ -1256,18 +1254,16 @@
       "etiquetas": [
        {
         "texto": "17:59:50 · FALTAM 10 SEG",
-        "x": 560,
-        "y": 1010
+        "x": 540,
+        "y": 1330
        }
       ],
       "text": "Dez segundos. Agarrei o ponteiro *vermelho*."
      },
      {
-      "bg": "praca",
+      "bg": "torre_dentro",
       "bg_params": {
        "hora": "tarde",
-       "seed": 7,
-       "relogio": true,
        "relogio_hora": "18:00",
        "alerta": true
       },
@@ -1474,13 +1470,27 @@
       ]
      },
      {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "prop": {
-       "type": "placa",
-       "title": "18:03",
-       "y": 700
+      "bg": "torre_dentro",
+      "bg_params": {
+       "hora": "noite",
+       "relogio_hora": "18:03"
       },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "POLICIAL",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "18:03 · O MEU NOME",
+        "x": 540,
+        "y": 760
+       }
+      ],
       "text": "Seis e três. Letra por letra, ele escreveu *o meu nome*."
      },
      {
@@ -1595,21 +1605,21 @@
       "text": "Atrás de mim, a torre fez: *tic*."
      },
      {
-      "bg": "praca",
+      "bg": "torre_dentro",
       "bg_params": {
        "hora": "noite",
-       "seed": 7,
-       "relogio": true,
        "relogio_hora": "17:59",
        "alerta": true
       },
       "cam": "zoom_forte",
       "hook": true,
-      "prop": {
-       "type": "placa",
-       "title": "17:59",
-       "y": 700
-      },
+      "etiquetas": [
+       {
+        "texto": "17:59 · DE NOVO",
+        "x": 540,
+        "y": 1330
+       }
+      ],
       "text": "O ponteiro voltou. *Cinco e cinquenta e nove*."
      }
     ],

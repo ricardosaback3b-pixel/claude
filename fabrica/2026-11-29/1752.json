@@ -1,0 +1,1080 @@
+{
+ "data": "2026-11-29",
+ "horario": "1752",
+ "fuso": "America/Campo_Grande",
+ "historia": "cidade-sirene",
+ "titulo": "Nessa Cidade, a Sirene Toca às 18h",
+ "parte": 6,
+ "status": "produzido",
+ "votacao": true,
+ "final": true,
+ "versao_padrao": "B",
+ "estilo": "cartela",
+ "observacao": "Ficha CRIADA PELA PRODUÇÃO de 29/11 14:53 (não havia ficha nem PLANO para 29/11; a fábrica parou depois de 25/11). Pela Semana Econômica do PLANO de 25/11 o 17:52 é da Sirene, e a Parte 6 FINAL (produzida em 25/11, ficha fabrica/2026-11-25/1752.json) NUNCA foi publicada: o histórico termina na P5 (24/11 21:55 UTC). Então esta é a P6 FINAL, mesma história, parte, personagens e vozes do cartaz EM BREVE de 25/11. Trava de 20 h ok (P5 há ~5 dias). PARTE 6 = FINAL (capa 'PARTE 6 · FINAL'). A versão depende dos votos da Parte 5 (media 18038856656667788): a Produção e a Publicação recontam. Padrão B (parar o relógio): é a mais dramática e a série vem de B. Sem tela de votos no fim (não há Parte 7): o vídeo termina na virada. Legenda: linha 1 = gancho; {RESULTADO_SE_HOUVER_VOTOS} na linha 2 vira 'Vocês escolheram X (a a b)!' ou some. Fecha o mistério (céu-espelho = sumidos; Prefeito escrevia nomes pra esconder o Policial, que olhou pra cima com ele aos 8 anos). B termina em LOOP (ponteiro volta pra 17:59 = 1ª frase), teste de reassistida do APRENDIZADOS; A termina com o outro eu (quem sabe mais) achando outro caderno. ATENÇÃO: depois desta parte a Sirene acaba e, na Semana Econômica, não pode entrar história nova; o horário 17:52 de 26/11 fica vago até o dono decidir.",
+ "versoes": {
+  "B": {
+   "resumo": "Escolheram parar o relógio: às 18h o ponteiro trava, os sumidos descem (o Prefeito primeiro), o narrador esquece o próprio nome; o Policial escreve o nome dele pela última vez e ele lembra; o Prefeito avisa que basta alguém dar corda e o ponteiro volta pra 17:59.",
+   "retomada_gancho": "Cena 1: 'Cinco e cinquenta e nove. Eu subi a torre do relógio correndo.' (~3 s, fato novo: ele está na torre)",
+   "cenas": "19",
+   "palavras": 132,
+   "duracao_alvo_s": "45-60",
+   "momento_zoom_tensao": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    17,
+    18,
+    19
+   ],
+   "cenas_relogio": [
+    "cena 1 banner 'SIRENE DA CIDADE · 17:59 / FALTAM 60 SEGUNDOS' + relógio da torre 17:59",
+    "cena 2 relógio 17:59",
+    "cena 3 etiqueta '17:59:50 · FALTAM 10 SEG' + relógio",
+    "cenas 4-6 relógio 18:00",
+    "cena 7 relógio 18:01",
+    "cenas 10-11 relógio 18:02",
+    "cena 12 relógio 18:03",
+    "cena 13 placa '18:03'",
+    "cena 15 relógio 18:03",
+    "cenas 16-18 relógio 18:04",
+    "cena 19 placa '17:59' + relógio 17:59 (loop)"
+   ],
+   "cena_celular_papel": [
+    "cena 9 carta 'O CADERNO': Nome não se apaga. / Só se troca. /  / !SEU NOME: ________"
+   ],
+   "final": "Virada + loop: o Prefeito (quem sabe mais) avisa que o relógio parado só segura até alguém dar corda; 'Tic' e o ponteiro volta pra 17:59, ecoando a 1ª frase. Sem resumo.",
+   "gatilho_compartilhar": "Manda pra quem esquece o próprio nome quando tá nervoso",
+   "legenda": "Eu parei o relógio da sirene... e esqueci o meu próprio nome. 🚨\n{RESULTADO_SE_HOUVER_VOTOS}\nNessa Cidade, a Sirene Toca às 18h · Parte 6 — FINAL: O relógio parado\n\nVocê pararia o relógio sabendo o preço? 👇\n\nManda pra quem esquece o próprio nome quando tá nervoso 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#distopia #sirene #historiasempartes #final #misterio",
+   "capa": {
+    "titulo": "Nessa Cidade, a Sirene Toca às 18h",
+    "parte": "Parte 6 · FINAL",
+    "cover_text": "O relógio parado"
+   },
+   "cenarios": [
+    "praca",
+    "torre_dentro",
+    "rua_noite",
+    "escuro",
+    "casa"
+   ],
+   "script": {
+    "cover_text": "O relógio parado",
+    "faixa": "PARTE 6 · FINAL",
+    "caption": "Eu parei o relógio da sirene... e esqueci o meu próprio nome. 🚨\n{RESULTADO_SE_HOUVER_VOTOS}\nNessa Cidade, a Sirene Toca às 18h · Parte 6 — FINAL: O relógio parado\n\nVocê pararia o relógio sabendo o preço? 👇\n\nManda pra quem esquece o próprio nome quando tá nervoso 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#distopia #sirene #historiasempartes #final #misterio",
+    "scenes": [
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "17:59",
+       "alerta": true
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "text": "Cinco e cinquenta e nove. Subi a torre *correndo*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "17:59"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "POLICIAL",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "POLICIAL",
+        "texto": "Para e você *se esquece*!"
+       }
+      ]
+     },
+     {
+      "bg": "torre_dentro",
+      "bg_params": {
+       "hora": "tarde",
+       "relogio_hora": "17:59"
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "17:59:50 · FALTAM 10 SEG",
+        "x": 540,
+        "y": 1330
+       }
+      ],
+      "text": "Dez segundos. Agarrei o ponteiro *vermelho*."
+     },
+     {
+      "bg": "torre_dentro",
+      "bg_params": {
+       "hora": "tarde",
+       "relogio_hora": "18:00",
+       "alerta": true
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "text": "Seis em ponto. A sirene tocou. O ponteiro *travou*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:00",
+       "neblina": true,
+       "ceu_espelho": true
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "SUMIDOS · 30 ANOS",
+        "x": 640,
+        "y": 930,
+        "cor": [
+         120,
+         30,
+         160
+        ]
+       }
+      ],
+      "text": "Lá em cima, a cidade invertida começou a *descer*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:00",
+       "ceu_espelho": true
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "PREFEITO",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "surpreso"
+       }
+      ],
+      "text": "O primeiro a pisar na praça: o *Prefeito*. Inteiro."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:01",
+       "ceu_espelho": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PREFEITO",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PREFEITO",
+        "texto": "Isso vai *te custar caro*."
+       }
+      ]
+     },
+     {
+      "bg": "rua_noite",
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PROTAGONISTA",
+        "texto": "Quem... quem sou *eu*?"
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "hook": true,
+      "prop": {
+       "type": "carta",
+       "title": "O CADERNO",
+       "lines": [
+        "Nome não se apaga.",
+        "Só se troca.",
+        "",
+        "!SEU NOME: ________"
+       ]
+      },
+      "text": "Na linha do meu nome, no caderno: *um borrão*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:02",
+       "ceu_espelho": true
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "POLICIAL",
+        "x": 0.3,
+        "scale": 0.95,
+        "brows": "preocupado"
+       },
+       {
+        "ref": "PREFEITO",
+        "x": 0.72,
+        "scale": 0.95,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PREFEITO",
+        "texto": "Ele olhou comigo. *Aos oito anos*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:02"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PREFEITO",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PREFEITO",
+        "texto": "Trinta anos escondendo *ele*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:03"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "POLICIAL",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "neutro"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "POLICIAL",
+        "texto": "Me dá a caneta. *Última vez*."
+       }
+      ]
+     },
+     {
+      "bg": "torre_dentro",
+      "bg_params": {
+       "hora": "noite",
+       "relogio_hora": "18:03"
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "POLICIAL",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "18:03 · O MEU NOME",
+        "x": 540,
+        "y": 760
+       }
+      ],
+      "text": "Seis e três. Letra por letra, ele escreveu *o meu nome*."
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "acesa",
+       "texto": "9",
+       "porta": [
+        40,
+        110,
+        210
+       ]
+      },
+      "cam": "in",
+      "text": "A porta azul. A rua nove. Eu *lembrei*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:03"
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.3,
+        "scale": 0.95,
+        "brows": "surpreso",
+        "mouth": "o"
+       },
+       {
+        "ref": "POLICIAL",
+        "x": 0.72,
+        "scale": 0.95,
+        "brows": "neutro"
+       }
+      ],
+      "text": "Na praça, centenas de sumidos *voltando pra casa*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:04"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "POLICIAL",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "neutro"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "POLICIAL",
+        "texto": "Ninguém mais some *aqui*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:04"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PREFEITO",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PREFEITO",
+        "texto": "Só até alguém *dar corda*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:04"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "text": "Atrás de mim, a torre fez: *tic*."
+     },
+     {
+      "bg": "torre_dentro",
+      "bg_params": {
+       "hora": "noite",
+       "relogio_hora": "17:59",
+       "alerta": true
+      },
+      "cam": "zoom_forte",
+      "hook": true,
+      "etiquetas": [
+       {
+        "texto": "17:59 · DE NOVO",
+        "x": 540,
+        "y": 1330
+       }
+      ],
+      "text": "O ponteiro voltou. *Cinco e cinquenta e nove*."
+     }
+    ],
+    "banner": {
+     "remetente": "Sirene da cidade · 17:59",
+     "titulo": "FALTAM 60 SEGUNDOS",
+     "instrucao": "Entre em casa. Não olhe pra cima.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    }
+   },
+   "roteiro": [
+    "1. NARRADOR: Cinco e cinquenta e nove. Subi a torre correndo.",
+    "2. POLICIAL: Para e você se esquece!",
+    "3. NARRADOR: Dez segundos. Agarrei o ponteiro vermelho.",
+    "4. NARRADOR: Seis em ponto. A sirene tocou. O ponteiro travou.",
+    "5. NARRADOR: Lá em cima, a cidade invertida começou a descer.",
+    "6. NARRADOR: O primeiro a pisar na praça: o Prefeito. Inteiro.",
+    "7. PREFEITO: Isso vai te custar caro.",
+    "8. PROTAGONISTA: Quem... quem sou eu?",
+    "9. NARRADOR: Na linha do meu nome, no caderno: um borrão.",
+    "10. PREFEITO: Ele olhou comigo. Aos oito anos.",
+    "11. PREFEITO: Trinta anos escondendo ele.",
+    "12. POLICIAL: Me dá a caneta. Última vez.",
+    "13. NARRADOR: Seis e três. Letra por letra, ele escreveu o meu nome.",
+    "14. NARRADOR: A porta azul. A rua nove. Eu lembrei.",
+    "15. NARRADOR: Na praça, centenas de sumidos voltando pra casa.",
+    "16. POLICIAL: Ninguém mais some aqui.",
+    "17. PREFEITO: Só até alguém dar corda.",
+    "18. NARRADOR: Atrás de mim, a torre fez: tic.",
+    "19. NARRADOR: O ponteiro voltou. Cinco e cinquenta e nove."
+   ],
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/cidade-sirene/parte6B.mp4",
+   "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/cidade-sirene/capa6B.jpg",
+   "duracao": "52.8"
+  },
+  "A": {
+   "resumo": "Escolheram escrever o nome do Policial: ele olha pra cima de propósito e sobe por vontade própria; os sumidos descem (o Prefeito primeiro), o narrador rasga o caderno e a sirene nunca mais toca; mas o outro eu manda mensagem: achou outro caderno na cidade vizinha.",
+   "retomada_gancho": "Cena 1: 'Cinco e cinquenta e nove. Eu escrevi o nome do Policial.' (~3 s, fato novo: o nome escrito)",
+   "cenas": "20",
+   "palavras": 139,
+   "duracao_alvo_s": "45-60",
+   "momento_zoom_tensao": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    18,
+    19,
+    20
+   ],
+   "cenas_relogio": [
+    "cena 1 banner 'SIRENE DA CIDADE · 17:59 / FALTAM 60 SEGUNDOS' + relógio 17:59",
+    "cena 3 relógio 17:59",
+    "cenas 4-7 relógio 18:00",
+    "cenas 8-9 relógio 18:01",
+    "cenas 10-11 relógio 18:02",
+    "cena 13 placa '18:03'",
+    "cena 14 relógio 18:03",
+    "cena 16 relógio 18:05",
+    "cena 19 celular '18:00 · DESCONHECIDO'"
+   ],
+   "cena_celular_papel": [
+    "cena 2 carta 'O CADERNO': Nome não se apaga. / Só se troca. /  / !O POLICIAL",
+    "cena 15 carta 'O CADERNO': !RASGADO / página por página",
+    "cena 19 celular '18:00 · DESCONHECIDO': Achei outro caderno. / !Na cidade vizinha. / — O OUTRO EU"
+   ],
+   "final": "Virada: mensagem do outro eu (quem sabe mais) 'Achei outro caderno. Na cidade vizinha.' + 'Eu ainda não terminei você.' (eco da Parte 5). Sem resumo.",
+   "gatilho_compartilhar": "Manda pra quem guardaria um segredo por trinta anos",
+   "legenda": "Eu escrevi o nome do Policial... e ele olhou pra cima de propósito. 🚨\n{RESULTADO_SE_HOUVER_VOTOS}\nNessa Cidade, a Sirene Toca às 18h · Parte 6 — FINAL: O último nome\n\nQuem você escreveria no caderno? 👇\n\nManda pra quem guardaria um segredo por trinta anos 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#distopia #sirene #historiasempartes #final #suspense",
+   "capa": {
+    "titulo": "Nessa Cidade, a Sirene Toca às 18h",
+    "parte": "Parte 6 · FINAL",
+    "cover_text": "O último nome"
+   },
+   "cenarios": [
+    "praca",
+    "torre_dentro",
+    "rua_noite",
+    "escuro",
+    "casa"
+   ],
+   "script": {
+    "cover_text": "O último nome",
+    "faixa": "PARTE 6 · FINAL",
+    "caption": "Eu escrevi o nome do Policial... e ele olhou pra cima de propósito. 🚨\n{RESULTADO_SE_HOUVER_VOTOS}\nNessa Cidade, a Sirene Toca às 18h · Parte 6 — FINAL: O último nome\n\nQuem você escreveria no caderno? 👇\n\nManda pra quem guardaria um segredo por trinta anos 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#distopia #sirene #historiasempartes #final #suspense",
+    "scenes": [
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "17:59",
+       "alerta": true
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "text": "Cinco e cinquenta e nove. Escrevi o nome *do Policial*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "carta",
+       "title": "O CADERNO",
+       "lines": [
+        "Nome não se apaga.",
+        "Só se troca.",
+        "",
+        "!O POLICIAL"
+       ]
+      },
+      "text": "A tinta ficou vermelha. E ele *sorriu*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "17:59"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "POLICIAL",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "neutro"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "POLICIAL",
+        "texto": "Esperei trinta anos *por isso*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:00",
+       "alerta": true
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "POLICIAL",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "neutro"
+       }
+      ],
+      "text": "Seis em ponto. A sirene tocou. Ele *não correu*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:00",
+       "neblina": true,
+       "ceu_espelho": true
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "POLICIAL",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "surpreso"
+       }
+      ],
+      "text": "Ele olhou pra cima. *De propósito*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:00",
+       "ceu_espelho": true
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PROTAGONISTA",
+        "texto": "Não! Fecha os *olhos*!"
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:00",
+       "ceu_espelho": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "POLICIAL",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "POLICIAL",
+        "texto": "Eu olhei aos *oito anos*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:01",
+       "neblina": true,
+       "ceu_espelho": true
+      },
+      "cam": "out",
+      "etiquetas": [
+       {
+        "texto": "SUMIDOS · 30 ANOS",
+        "x": 640,
+        "y": 930,
+        "cor": [
+         120,
+         30,
+         160
+        ]
+       }
+      ],
+      "text": "Ele começou a subir. E os sumidos, a *descer*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:01",
+       "ceu_espelho": true
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "PREFEITO",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "surpreso"
+       }
+      ],
+      "text": "O primeiro a pisar na praça: o *Prefeito*. Inteiro."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:02",
+       "ceu_espelho": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PREFEITO",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PREFEITO",
+        "texto": "Trinta anos escondendo *ele*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:02",
+       "ceu_espelho": true
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.3,
+        "scale": 0.95,
+        "brows": "preocupado"
+       },
+       {
+        "ref": "PREFEITO",
+        "x": 0.72,
+        "scale": 0.95,
+        "brows": "neutro"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PROTAGONISTA",
+        "texto": "E o meu *nome*?"
+       },
+       {
+        "voz": "PREFEITO",
+        "texto": "Olha sua *porta*."
+       }
+      ]
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "acesa",
+       "texto": "9",
+       "porta": [
+        40,
+        110,
+        210
+       ]
+      },
+      "cam": "in",
+      "text": "A porta azul. A rua nove. Meu nome *voltou inteiro*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:03",
+       "ceu_espelho": true
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "placa",
+       "title": "18:03",
+       "y": 700
+      },
+      "text": "Seis e três. Centenas de pessoas *voltando pra casa*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:03",
+       "ceu_espelho": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "POLICIAL",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "neutro"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "POLICIAL",
+        "texto": "Rasga o caderno, *menino*."
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "carta",
+       "title": "O CADERNO",
+       "lines": [
+        "!RASGADO",
+        "página por página"
+       ]
+      },
+      "text": "Rasguei. Página por página. *Nome por nome*."
+     },
+     {
+      "bg": "torre_dentro",
+      "bg_params": {
+       "hora": "noite",
+       "relogio_hora": "18:05"
+      },
+      "cam": "zoom_forte",
+      "etiquetas": [
+       {
+        "texto": "18:05 · PAROU PRA SEMPRE",
+        "x": 540,
+        "y": 1330
+       }
+      ],
+      "text": "O ponteiro parou. A sirene *nunca mais tocou*."
+     },
+     {
+      "bg": "rua_noite",
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "neutro"
+       }
+      ],
+      "text": "No dia seguinte, às seis, olhei pra cima. *Sem medo*."
+     },
+     {
+      "bg": "rua_noite",
+      "cam": "zoom_rosto",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "text": "Até o celular vibrar. *Número desconhecido*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "hook": true,
+      "prop": {
+       "type": "celular",
+       "title": "18:00 · DESCONHECIDO",
+       "lines": [
+        "Achei outro caderno.",
+        "!Na cidade vizinha.",
+        "— O OUTRO EU"
+       ]
+      },
+      "text": "Achei outro caderno. Na cidade *vizinha*."
+     },
+     {
+      "bg": "rua_noite",
+      "bg_params": {
+       "alerta": true
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "OUTRO_EU",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "bravo"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "OUTRO_EU",
+        "texto": "Ainda não terminei *você*."
+       }
+      ]
+     }
+    ],
+    "banner": {
+     "remetente": "Sirene da cidade · 17:59",
+     "titulo": "FALTAM 60 SEGUNDOS",
+     "instrucao": "Entre em casa. Não olhe pra cima.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    }
+   },
+   "roteiro": [
+    "1. NARRADOR: Cinco e cinquenta e nove. Escrevi o nome do Policial.",
+    "2. NARRADOR: A tinta ficou vermelha. E ele sorriu.",
+    "3. POLICIAL: Esperei trinta anos por isso.",
+    "4. NARRADOR: Seis em ponto. A sirene tocou. Ele não correu.",
+    "5. NARRADOR: Ele olhou pra cima. De propósito.",
+    "6. PROTAGONISTA: Não! Fecha os olhos!",
+    "7. POLICIAL: Eu olhei aos oito anos.",
+    "8. NARRADOR: Ele começou a subir. E os sumidos, a descer.",
+    "9. NARRADOR: O primeiro a pisar na praça: o Prefeito. Inteiro.",
+    "10. PREFEITO: Trinta anos escondendo ele.",
+    "11. PROTAGONISTA: E o meu nome?",
+    "11. PREFEITO: Olha sua porta.",
+    "12. NARRADOR: A porta azul. A rua nove. Meu nome voltou inteiro.",
+    "13. NARRADOR: Seis e três. Centenas de pessoas voltando pra casa.",
+    "14. POLICIAL: Rasga o caderno, menino.",
+    "15. NARRADOR: Rasguei. Página por página. Nome por nome.",
+    "16. NARRADOR: O ponteiro parou. A sirene nunca mais tocou.",
+    "17. NARRADOR: No dia seguinte, às seis, olhei pra cima. Sem medo.",
+    "18. NARRADOR: Até o celular vibrar. Número desconhecido.",
+    "19. NARRADOR: Achei outro caderno. Na cidade vizinha.",
+    "20. OUTRO_EU: Ainda não terminei você."
+   ],
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/cidade-sirene/parte6A.mp4",
+   "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/cidade-sirene/capa6A.jpg",
+   "duracao": "57.1"
+  }
+ },
+ "problemas": [
+  "⚠ DONO DECIDIR: a fábrica não rodou de 26 a 28/11 e a Sirene P6 FINAL ficou parada 4 dias; quem viu o EM BREVE de 25/11 não viu o vídeo. Hoje só existiam fichas 11:52 (Elevador P6, publicado) e esta 17:52; o 20:52 (O Sombra da Sala 12 P4) não tem ficha/plano para hoje.",
+  "⚠ Depois desta parte a Sirene acaba: pela Semana Econômica não entra história nova e Ponte/Ônibus estão pausadas, então a partir de amanhã só o 20:52 (Sombra) segue. Precisa de decisão do dono (liberar pausadas, criar novas ou voltar ao normal).",
+  "Palavras abaixo de 190 (B 132, A 139) por causa de R2/R6; duração 52,8 s / 57,1 s (dentro de 45-60 s). Preparação só avisa.",
+  "Conferência visual: 1 boca e 2 olhos em todos os personagens, legendas inteiras, etiquetas sem bater no faixa do topo (a da cena 13 da B foi baixada e a câmera trocada de zoom_rosto para out)."
+ ],
+ "criado_em": "2026-11-29T19:04Z",
+ "produzido_em": "2026-11-29T15:04-04:00",
+ "teste": "alerta+POV 25/11",
+ "arquivos": {
+  "padrao": "videos/cidade-sirene/parte6.mp4 = parte6B.mp4 (historia.json com a versão B)",
+  "A": "videos/cidade-sirene/parte6A.mp4",
+  "B": "videos/cidade-sirene/parte6B.mp4",
+  "renderizar_de_novo": "Use python3 tools/sobreposicoes.py cidade-sirene 6 (NÃO o render_part.py direto, senão some o banner de alerta e as etiquetas). Para a A: troque a parte 6 de historia.json pelo script de versoes.A (e escolha da parte 5 = A). O script da A (com a cena 16 na torre) está em versoes.A.script desta ficha."
+ },
+ "placar_parcial": {
+  "A": 0,
+  "B": 0,
+  "fonte": "Produção 29/11 ~14:55 Campo Grande: Windsor (media 18038856656667788, last_7dT) só mostra o comentário-pergunta da própria @mundoemhistorias (18092578730701329). Zero votos, nenhum comentário para responder. Sem votos vale o padrão B (série sempre B)."
+ },
+ "regras_virais": [
+  "Regras 1-8 (23/11): já cumpridas no pré-roteiro; mantidos fatos, personagens, vozes, final de cada versão (B loop 17:59; A mensagem do outro eu).",
+  "R1: banner de alerta ficcional em 0,0 s na cena 1 (faixa vermelha, remetente \"SIRENE DA CIDADE · 17:59\", título \"FALTAM 60 SEGUNDOS\", instrução \"Entre em casa. Não olhe pra cima.\"), no lugar do gancho_tela; rosto do Eu visível desde o 1º quadro. Sem marca/órgão real.",
+  "R2: todas as falas reescritas para 2-6 palavras (ex.: \"Se parar o relógio, você esquece o próprio nome!\" -> \"Para e você se esquece!\"; \"Escrevi trinta anos de nomes pra ninguém levar ele\" -> \"Trinta anos escondendo ele.\"); narração máx. 12 palavras por cena (era até 13).",
+  "R3: toda cena com câmera em movimento (in/out/pan/zoom); shake/zoom_tremido nas de perigo.",
+  "R4: o perigo atinge alguém com nome na cena (B: o Eu esquecendo o nome / o Prefeito; A: o Policial subindo).",
+  "R5: série SEM próxima votação (Parte 6 = FINAL): sem cartão \"O QUE VOCÊ FARIA?\" (não há Parte 7); vale a tela FIM do motor. Prazo como etiqueta com número: B cena 3 \"17:59:50 · FALTAM 10 SEG\" e cena 5 \"SUMIDOS · 30 ANOS\"; A cena 8 \"SUMIDOS · 30 ANOS\".",
+  "R6: B 19 cenas / 52,8 s / 132 palavras; A 20 cenas / 57,1 s / 139 palavras (antes 194/191 palavras, alvo 60-80 s).",
+  "R7: série em andamento -> não mudou para POV (continua 1ª pessoa).",
+  "R8: \"Manda pra quem...\" mantido nas duas legendas.",
+  "Motor sem banner/etiqueta/cartão: criado tools/sobreposicoes.py (PIL, reutilizável, liga só nesta renderização; engine.py e render_part.py intactos).",
+  "29/11 (Produção): R1-R8 conferidas de novo; mantido o roteiro de 25/11 (já com alerta+POV). Excelência de cenário: novo cenário torre_dentro em cenarios.py (mostrador gigante por dentro, engrenagens, vigas; ponteiro vermelho com a hora). B: cenas 3 (agarrei o ponteiro, etiqueta 17:59:50 · FALTAM 10 SEG), 4 (seis em ponto, alerta), 13 (Policial escrevendo, etiqueta 18:03 · O MEU NOME; antes placa no fundo escuro) e 19 (loop final, etiqueta 17:59 · DE NOVO; antes placa sobre a praça) agora DENTRO da torre. A: cena 16 (o ponteiro parou) na torre com etiqueta 18:05 · PAROU PRA SEMPRE. B ficou com 1 cena escuro (antes 2). Cena de capa (1) intacta."
+ ],
+ "em_breve_anterior": {
+  "postado_em": "2026-11-25T06:19-0400",
+  "imagem": "videos/cidade-sirene/embreve6.jpg",
+  "media_id": "18149344954587255"
+ }
+}

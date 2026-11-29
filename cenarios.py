@@ -940,6 +940,71 @@ def casa(p):
 GIZ = "/usr/share/fonts/truetype/google-fonts/ofl/comicrelief/ComicRelief-Bold.ttf"
 
 
+def torre_dentro(p):
+    """Dentro da torre do relógio: o mostrador gigante por dentro (luz atravessando), engrenagens, vigas e escada."""
+    W_, H_ = E.BW, E.BH
+    n = noite(p)
+    img = E.vgrad(W_, H_, (70, 46, 34) if not n else (20, 16, 26), (36, 24, 20) if not n else (10, 8, 14)).convert("RGBA")
+    d = ImageDraw.Draw(img)
+    rng = random.Random(p.get("seed", 3))
+    for x in range(0, W_, 150):  # paredes de tijolo
+        for y in range(0, H_, 60):
+            off = 75 if (y // 60) % 2 else 0
+            d.rectangle([x + off, y, x + off + 146, y + 56], outline=(0, 0, 0, 40), width=3)
+    cx, cy, r = W_ // 2, int(H_ * 0.40), int(W_ * 0.29)
+    luz = (255, 196, 120) if not n else (180, 200, 255)
+    E.glow(img, (cx, cy), int(r * 1.5), luz, 120)
+    d = ImageDraw.Draw(img)
+    vidro = mix(luz, (255, 255, 255), 0.35)
+    d.ellipse([cx - r - 34, cy - r - 34, cx + r + 34, cy + r + 34], fill=(40, 28, 22))
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=vidro)
+    for k in range(1, 4):  # caixilhos do vidro
+        rr = int(r * k / 4)
+        d.ellipse([cx - rr, cy - rr, cx + rr, cy + rr], outline=sh(vidro, 0.8), width=4)
+    for k in range(12):  # marcas
+        a = math.radians(k * 30)
+        d.line([cx + math.sin(a) * r * 0.78, cy - math.cos(a) * r * 0.78, cx + math.sin(a) * r * 0.95, cy - math.cos(a) * r * 0.95],
+               fill=(50, 36, 30), width=18 if k % 3 == 0 else 9)
+    hh, mm = (str(p.get("relogio_hora", "17:59")) + ":0").split(":")[:2]
+    hh, mm = int(hh) % 12, int(mm)
+    ah = math.radians((hh + mm / 60) * 30)  # sem espelhar: lido em 1 s
+    am = math.radians(mm * 6)
+    d.line([cx, cy, cx + math.sin(ah) * r * 0.5, cy - math.cos(ah) * r * 0.5], fill=(30, 22, 18), width=30)
+    d.line([cx, cy, cx + math.sin(am) * r * 0.86, cy - math.cos(am) * r * 0.86], fill=(220, 20, 30), width=22)
+    d.ellipse([cx - 34, cy - 34, cx + 34, cy + 34], fill=(220, 20, 30), outline=(30, 22, 18), width=8)
+    # eixo que vai do relógio pro mecanismo
+    d.rectangle([cx - 14, cy, cx + 14, int(H_ * 0.62)], fill=(70, 60, 50))
+    # engrenagens
+    def eng(x, y, rr, dentes, cor):
+        pts = []
+        for i in range(dentes * 2):
+            a = math.pi * i / dentes + rng.random() * 0.02
+            q = rr if i % 2 == 0 else rr * 0.84
+            pts.append((x + math.cos(a) * q, y + math.sin(a) * q))
+        d.polygon(pts, fill=cor, outline=sh(cor, 0.5))
+        d.ellipse([x - rr * 0.55, y - rr * 0.55, x + rr * 0.55, y + rr * 0.55], fill=sh(cor, 0.75))
+        d.ellipse([x - rr * 0.14, y - rr * 0.14, x + rr * 0.14, y + rr * 0.14], fill=sh(cor, 0.4))
+    latao = (176, 136, 60) if not n else (110, 88, 50)
+    eng(int(W_ * 0.14), int(H_ * 0.62), 170, 14, latao)
+    eng(int(W_ * 0.86), int(H_ * 0.58), 210, 16, sh(latao, 0.9))
+    eng(int(W_ * 0.30), int(H_ * 0.71), 110, 10, sh(latao, 1.1))
+    eng(int(W_ * 0.74), int(H_ * 0.73), 90, 9, latao)
+    # vigas de madeira
+    mad = (96, 62, 38) if not n else (48, 32, 24)
+    d.rectangle([0, int(H_ * 0.66), W_, int(H_ * 0.66) + 46], fill=mad, outline=sh(mad, 0.6), width=4)
+    d.rectangle([20, 0, 90, int(H_ * 0.66)], fill=sh(mad, 0.85), outline=sh(mad, 0.6), width=4)
+    # piso de tábuas
+    d.rectangle([0, int(H_ * 0.76), W_, H_], fill=sh(mad, 1.15))
+    for y in range(int(H_ * 0.76), H_, 70):
+        d.line([0, y, W_, y], fill=sh(mad, 0.7), width=4)
+    # corda do sino
+    d.line([int(W_ * 0.93), 0, int(W_ * 0.93), int(H_ * 0.8)], fill=(200, 170, 120), width=10)
+    for k in range(18):  # poeira na luz
+        x, y = rng.randint(cx - r, cx + r), rng.randint(cy - r, int(H_ * 0.7))
+        d.ellipse([x, y, x + 6, y + 6], fill=(255, 240, 210, 150))
+    return img
+
+
 def relogio_parede(img, cx, cy, r, hora):
     d = ImageDraw.Draw(img)
     d.ellipse([cx - r - 10, cy - r - 10, cx + r + 10, cy + r + 10], fill=(40, 40, 46))
@@ -1227,6 +1292,7 @@ FUNCOES = {
     "beco": beco, "telhado": telhado, "fazenda": fazenda, "casa": casa,
     "corredor_escola": corredor_escola, "sala_escola": sala_escola,
     "elevador_dentro": elevador_dentro, "painel_elevador": painel_elevador,
+    "torre_dentro": torre_dentro,
 }
 
 CENARIOS = {
@@ -1264,6 +1330,7 @@ CENARIOS = {
     "sala_escola": {"o_que": "sala de aula vista da frente: lousa verde com texto em giz, relógio de ponteiro, janela, armário do fundo e carteiras", "extras": "texto = escrito na lousa (use \\n para quebrar linha); relogio_hora \"19:22\" (ponteiros); placa (padrão SALA 12); giz = cor do giz"},
     "elevador_dentro": {"o_que": "dentro do elevador: paredes de aço, espelho grande no fundo, corrimão, visor do andar e painel", "extras": "floor = andar no visor (padrão T); espelho = normal | embacado | brilho | rachado; texto = escrito no espelho (vermelho); botao = botão novo aceso no painel"},
     "painel_elevador": {"o_que": "close no painel de botões do elevador (20 a -1) com visor", "extras": "floor = andar no visor; botao = botão novo aceso em vermelho (ex.: \"-2\")"},
+    "torre_dentro": {"o_que": "dentro da torre do relógio: mostrador gigante por dentro com luz atravessando, engrenagens, vigas e escada", "extras": "relogio_hora \"17:59\" (ponteiro vermelho); hora noite = luz fria"},
     "casa": {"o_que": "casa de rua com telhado, varanda, janelas com cortina, cerca, árvore e poste", "extras": "texto = número da casa; cor = parede; porta = cor da porta; luz apagada = janela da direita apagada"},
 }
 

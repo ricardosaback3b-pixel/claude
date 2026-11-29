@@ -14,7 +14,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Prefeito** (PREFEITO): desenho `prefeito`, voz `kokoro:pm_santa` pitch 0.92 speed 0.9
 - **Policial** (POLICIAL): desenho `policial`, voz `piper:jeff` pitch 0.97 speed 1.0
 
-## O Andar que Não Existe (`elevador`) — estilo `andar`, ativa
+## O Andar que Não Existe (`elevador`) — estilo `andar`, concluída (Parte 6 FINAL publicada 29/11)
 - **Você** (PROTAGONISTA): desenho `andar_voce`, voz `kokoro:pm_alex` pitch 1.04 speed 1.0
 - **Médico** (MEDICO): desenho `andar_medico`, voz `piper:faber` pitch 0.95 speed 0.95
 - **Porteiro** (PORTEIRO): desenho `andar_porteiro`, voz `kokoro:pm_santa` pitch 0.9 speed 0.92

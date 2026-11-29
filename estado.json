@@ -1,6 +1,6 @@
 {
  "horarios": "9h, 12h, 15h, 18h, 21h (America/Campo_Grande)",
- "vez": 2,
+ "vez": 3,
  "ativas": [
   {
    "slug": "ultimo-onibus",
@@ -125,6 +125,12 @@
    "slug": "elevador",
    "parte": 6,
    "media_id": "17960350320273540"
+  },
+  {
+   "quando": "2026-11-29T21:56:00Z",
+   "slug": "cidade-sirene",
+   "parte": 6,
+   "media_id": "18112814675191229"
   }
  ],
  "ultimo_estilo": "cartela"

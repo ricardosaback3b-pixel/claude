@@ -8,13 +8,13 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Júnior** (JUNIOR): desenho `garoto_gorro_preto`, voz `kokoro:pm_alex` pitch 1.12 speed 1.06
 - **Marina** (MARINA): desenho `moca_loira`, voz `kokoro:pf_dora` pitch 1.02 speed 1.0
 
-## Nessa Cidade, a Sirene Toca às 18h (`cidade-sirene`) — estilo `cartela`, ativa
+## Nessa Cidade, a Sirene Toca às 18h (`cidade-sirene`) — estilo `cartela`, concluida
 - **Eu** (PROTAGONISTA): desenho `protagonista`, voz `piper:cadu` pitch 1.0 speed 1.0
 - **O outro eu** (OUTRO_EU): desenho `protagonista` (escurecido), voz `piper:cadu` pitch 0.88 speed 0.92
 - **Prefeito** (PREFEITO): desenho `prefeito`, voz `kokoro:pm_santa` pitch 0.92 speed 0.9
 - **Policial** (POLICIAL): desenho `policial`, voz `piper:jeff` pitch 0.97 speed 1.0
 
-## O Andar que Não Existe (`elevador`) — estilo `andar`, concluída (Parte 6 FINAL publicada 29/11)
+## O Andar que Não Existe (`elevador`) — estilo `andar`, concluida
 - **Você** (PROTAGONISTA): desenho `andar_voce`, voz `kokoro:pm_alex` pitch 1.04 speed 1.0
 - **Médico** (MEDICO): desenho `andar_medico`, voz `piper:faber` pitch 0.95 speed 0.95
 - **Porteiro** (PORTEIRO): desenho `andar_porteiro`, voz `kokoro:pm_santa` pitch 0.9 speed 0.92

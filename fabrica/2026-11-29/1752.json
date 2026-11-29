@@ -5,7 +5,7 @@
  "historia": "cidade-sirene",
  "titulo": "Nessa Cidade, a Sirene Toca às 18h",
  "parte": 6,
- "status": "aprovado",
+ "status": "publicado",
  "votacao": true,
  "final": true,
  "versao_padrao": "B",
@@ -1148,5 +1148,14 @@
    "A cena 13 e B cena 15 falam de centenas de pessoas, mas a praça não mostra multidão (o motor não tem figurantes)",
    "Palavras abaixo de 190 (B 133, A 141) por causa de R2/R6"
   ]
- }
+ },
+ "versao_escolhida": "B",
+ "placar": {
+  "A": 0,
+  "B": 0
+ },
+ "media_id": "18112814675191229",
+ "publicado_em": "2026-11-29T21:56:00Z",
+ "story_id": "18149486350512303",
+ "comentario_id": "17997851781079090"
 }

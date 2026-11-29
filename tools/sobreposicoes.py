@@ -38,8 +38,8 @@ def banner_img(remetente, titulo, instrucao="", cor=(200, 20, 40)):
     if key in _cache:
         return _cache[key]
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    x0, x1, y0 = 50, W - 50, 250
-    ft = _f(engine.ANTON, 118)
+    x0, x1, y0 = 50, W - 50, 306  # abaixo da faixa "PARTE N" (antes 250 tapava a faixa)
+    ft = _f(engine.ANTON, 108)
     linhas = engine.wrap(titulo.upper(), ft, x1 - x0 - 90)
     while len(linhas) > 2 and ft.size > 80:
         ft = _f(engine.ANTON, ft.size - 8)

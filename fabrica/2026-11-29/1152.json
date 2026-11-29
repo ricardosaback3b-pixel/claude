@@ -5,7 +5,7 @@
  "historia": "elevador",
  "titulo": "O Andar que Não Existe",
  "parte": 6,
- "status": "aprovado",
+ "status": "publicado",
  "votacao": true,
  "final": true,
  "versao_padrao": "B",
@@ -1011,5 +1011,14 @@
    },
    "motivo": "Antes 7 (b=1, c=1 portas fechadas quando a narração fala do espelho). Corrigido: frase 1 com a mãe, espelho brilhando/rachado/sem reflexo. b=1 (gancho pede contexto), e=1 (virada boa, envio genérico)."
   }
- }
+ },
+ "versao_escolhida": "B",
+ "placar": {
+  "A": 0,
+  "B": 0
+ },
+ "media_id": "17960350320273540",
+ "publicada_em": "2026-11-29T15:57:00Z",
+ "story_media_id": "18156932428545190",
+ "primeiro_comentario_id": "18139171210659238"
 }

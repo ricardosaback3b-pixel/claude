@@ -5,7 +5,7 @@
  "historia": "cidade-sirene",
  "titulo": "Nessa Cidade, a Sirene Toca às 18h",
  "parte": 6,
- "status": "produzido",
+ "status": "aprovado",
  "votacao": true,
  "final": true,
  "versao_padrao": "B",
@@ -47,8 +47,8 @@
     "cena 9 carta 'O CADERNO': Nome não se apaga. / Só se troca. /  / !SEU NOME: ________"
    ],
    "final": "Virada + loop: o Prefeito (quem sabe mais) avisa que o relógio parado só segura até alguém dar corda; 'Tic' e o ponteiro volta pra 17:59, ecoando a 1ª frase. Sem resumo.",
-   "gatilho_compartilhar": "Manda pra quem esquece o próprio nome quando tá nervoso",
-   "legenda": "Eu parei o relógio da sirene... e esqueci o meu próprio nome. 🚨\n{RESULTADO_SE_HOUVER_VOTOS}\nNessa Cidade, a Sirene Toca às 18h · Parte 6 — FINAL: O relógio parado\n\nVocê pararia o relógio sabendo o preço? 👇\n\nManda pra quem esquece o próprio nome quando tá nervoso 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#distopia #sirene #historiasempartes #final #misterio",
+   "gatilho_compartilhar": "Manda pra quem daria corda nesse relógio só pra ver o que acontece",
+   "legenda": "Eu parei o relógio da sirene... e esqueci o meu próprio nome. 🚨\n{RESULTADO_SE_HOUVER_VOTOS}\nNessa Cidade, a Sirene Toca às 18h · Parte 6 — FINAL: O relógio parado\n\nVocê pararia o relógio sabendo o preço? 👇\n\nManda pra quem daria corda nesse relógio só pra ver o que acontece 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#distopia #sirene #historiasempartes #final #misterio",
    "capa": {
     "titulo": "Nessa Cidade, a Sirene Toca às 18h",
     "parte": "Parte 6 · FINAL",
@@ -64,7 +64,7 @@
    "script": {
     "cover_text": "O relógio parado",
     "faixa": "PARTE 6 · FINAL",
-    "caption": "Eu parei o relógio da sirene... e esqueci o meu próprio nome. 🚨\n{RESULTADO_SE_HOUVER_VOTOS}\nNessa Cidade, a Sirene Toca às 18h · Parte 6 — FINAL: O relógio parado\n\nVocê pararia o relógio sabendo o preço? 👇\n\nManda pra quem esquece o próprio nome quando tá nervoso 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#distopia #sirene #historiasempartes #final #misterio",
+    "caption": "Eu parei o relógio da sirene... e esqueci o meu próprio nome. 🚨\n{RESULTADO_SE_HOUVER_VOTOS}\nNessa Cidade, a Sirene Toca às 18h · Parte 6 — FINAL: O relógio parado\n\nVocê pararia o relógio sabendo o preço? 👇\n\nManda pra quem daria corda nesse relógio só pra ver o que acontece 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#distopia #sirene #historiasempartes #final #misterio",
     "scenes": [
      {
       "bg": "praca",
@@ -87,7 +87,7 @@
         "mouth": "o"
        }
       ],
-      "text": "Cinco e cinquenta e nove. Subi a torre *correndo*."
+      "text": "Um minuto pras seis. Vou parar o relógio. E esquecer *meu nome*."
      },
      {
       "bg": "praca",
@@ -111,7 +111,7 @@
       "linhas": [
        {
         "voz": "POLICIAL",
-        "texto": "Para e você *se esquece*!"
+        "texto": "Desce daí, *menino*!"
        }
       ]
      },
@@ -225,7 +225,7 @@
       ]
      },
      {
-      "bg": "rua_noite",
+      "bg": "praca",
       "cam": "zoom_tremido",
       "tensao": true,
       "chars": [
@@ -242,7 +242,15 @@
         "voz": "PROTAGONISTA",
         "texto": "Quem... quem sou *eu*?"
        }
-      ]
+      ],
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:01",
+       "ceu_espelho": true,
+       "neblina": true
+      }
      },
      {
       "bg": "escuro",
@@ -604,7 +612,7 @@
         "mouth": "triste"
        }
       ],
-      "text": "Cinco e cinquenta e nove. Escrevi o nome *do Policial*."
+      "text": "Um minuto pras seis. Escrevi o nome do Policial. *No meu lugar*."
      },
      {
       "bg": "escuro",
@@ -870,15 +878,17 @@
        "seed": 7,
        "relogio": true,
        "relogio_hora": "18:03",
-       "ceu_espelho": true
+       "neblina": true
       },
       "cam": "zoom_forte",
-      "prop": {
-       "type": "placa",
-       "title": "18:03",
-       "y": 700
-      },
-      "text": "Seis e três. Centenas de pessoas *voltando pra casa*."
+      "text": "Seis e três. Centenas de pessoas *voltando pra casa*.",
+      "etiquetas": [
+       {
+        "texto": "18:03 · VOLTANDO PRA CASA",
+        "x": 540,
+        "y": 930
+       }
+      ]
      },
      {
       "bg": "praca",
@@ -1076,5 +1086,67 @@
   "postado_em": "2026-11-25T06:19-0400",
   "imagem": "videos/cidade-sirene/embreve6.jpg",
   "media_id": "18149344954587255"
+ },
+ "aprovado_em": "2026-11-29T16:05-04:00",
+ "regras_virais_ok": {
+  "1_frase1_conflito": "corrigido (B: 'Um minuto pras seis. Vou parar o relógio. E esquecer meu nome.'; A: 'Um minuto pras seis. Escrevi o nome do Policial. No meu lugar.')",
+  "2_sem_curriculo": "ok",
+  "3_primeiros_15s": "ok (B: Policial 'Desce daí, menino!' no lugar da fala repetida)",
+  "4_relogio_na_tela": "ok (17:59→18:04→17:59 na torre/etiquetas)",
+  "5_celular_papel": "ok (caderno; A também celular)",
+  "6_final_virada": "ok (B: Prefeito sabe mais + tic, loop 17:59; A: mensagem do outro eu)",
+  "7_chamada_final": "não se aplica (Parte 6 FINAL, sem Parte 7; tela FIM)",
+  "8_legenda": "corrigido (B: 'Manda pra quem daria corda nesse relógio só pra ver o que acontece')",
+  "9_primeiro_quadro": "ok (banner grande + rosto + fala em 0,0 s; sem faixas de votação)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok",
+  "R5": "não se aplica (final, sem votação seguinte; etiquetas com número 17:59:50 · FALTAM 10 SEG / SUMIDOS · 30 ANOS)",
+  "R6": "ok (B 53,3 s; A 57,5 s)",
+  "R7": "não se aplica (série em andamento, 1ª pessoa)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "antes": 8,
+  "itens": {
+   "a_parada_do_dedo": 2,
+   "b_gancho": 2,
+   "c_ritmo": 2,
+   "d_curiosidade": 2,
+   "e_final_envio": 1
+  },
+  "motivo": "Antes: gancho sem algo pessoal em jogo ('Subi a torre correndo', b=1) e 'Manda pra quem' desligado do final (e=1). Corrigido a frase 1 e a linha de envio. e segue 1: final forte (loop com o Prefeito sabendo mais), mas sem momento claro de 'manda pra alguém'."
+ },
+ "controle_qualidade": {
+  "quando": "2026-11-29 15:23-16:05 Campo Grande",
+  "checado": [
+   "ficha x cartaz embreve6.jpg (nome, Parte 6 · FINAL, 'O relógio parado', Eu na praça) ok",
+   "cena de capa intacta (cenário e personagem)",
+   "quadro de cada cena A e B olhado",
+   "personagens só do catálogo, físico igual, 1 boca/2 olhos",
+   "áudio: B 53,3 s / A 57,5 s, fala desde 0,0 s, sem silêncio >1,2 s",
+   "vozes travadas (render_part checou)",
+   "coerência: P5 B (parar o relógio), votos 0x0 → padrão B",
+   "preparar.py e checar_catalogos ok",
+   "links raw do vídeo e capa 200"
+  ],
+  "corrigido": [
+   "B cena 1: frase 1 com o preço pessoal (esquecer o nome)",
+   "B cena 2: fala do Policial 'Desce daí, menino!' (antes repetia o preço)",
+   "B cena 8: rua_noite no meio da tarde (contradizia 18:01 na praça) → praça tarde com céu-espelho e neblina",
+   "B legenda: 'Manda pra quem daria corda nesse relógio só pra ver o que acontece'",
+   "A cena 1: 'Um minuto pras seis. Escrevi o nome do Policial. No meu lugar.'",
+   "A cena 13: tarja preta '18:03' cortando a praça → praça com neblina e etiqueta '18:03 · VOLTANDO PRA CASA'",
+   "A e B re-renderizados com tools/sobreposicoes.py; parte6.mp4/capa6.jpg = B"
+  ],
+  "avisos": [
+   "A: no celular da cena 19 a marca @mundoemhistorias passa por cima de 'DESCONHECIDO' (ainda legível)",
+   "A cena 13 e B cena 15 falam de centenas de pessoas, mas a praça não mostra multidão (o motor não tem figurantes)",
+   "Palavras abaixo de 190 (B 133, A 141) por causa de R2/R6"
+  ]
  }
 }

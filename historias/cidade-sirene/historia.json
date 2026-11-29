@@ -1192,7 +1192,7 @@
    "script": {
     "cover_text": "O relógio parado",
     "faixa": "PARTE 6 · FINAL",
-    "caption": "Eu parei o relógio da sirene... e esqueci o meu próprio nome. 🚨\n{RESULTADO_SE_HOUVER_VOTOS}\nNessa Cidade, a Sirene Toca às 18h · Parte 6 — FINAL: O relógio parado\n\nVocê pararia o relógio sabendo o preço? 👇\n\nManda pra quem esquece o próprio nome quando tá nervoso 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#distopia #sirene #historiasempartes #final #misterio",
+    "caption": "Eu parei o relógio da sirene... e esqueci o meu próprio nome. 🚨\n{RESULTADO_SE_HOUVER_VOTOS}\nNessa Cidade, a Sirene Toca às 18h · Parte 6 — FINAL: O relógio parado\n\nVocê pararia o relógio sabendo o preço? 👇\n\nManda pra quem daria corda nesse relógio só pra ver o que acontece 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#distopia #sirene #historiasempartes #final #misterio",
     "scenes": [
      {
       "bg": "praca",
@@ -1215,7 +1215,7 @@
         "mouth": "o"
        }
       ],
-      "text": "Cinco e cinquenta e nove. Subi a torre *correndo*."
+      "text": "Um minuto pras seis. Vou parar o relógio. E esquecer *meu nome*."
      },
      {
       "bg": "praca",
@@ -1239,7 +1239,7 @@
       "linhas": [
        {
         "voz": "POLICIAL",
-        "texto": "Para e você *se esquece*!"
+        "texto": "Desce daí, *menino*!"
        }
       ]
      },
@@ -1353,7 +1353,7 @@
       ]
      },
      {
-      "bg": "rua_noite",
+      "bg": "praca",
       "cam": "zoom_tremido",
       "tensao": true,
       "chars": [
@@ -1370,7 +1370,15 @@
         "voz": "PROTAGONISTA",
         "texto": "Quem... quem sou *eu*?"
        }
-      ]
+      ],
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "18:01",
+       "ceu_espelho": true,
+       "neblina": true
+      }
      },
      {
       "bg": "escuro",

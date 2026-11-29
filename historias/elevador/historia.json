@@ -1352,7 +1352,7 @@
         "mouth": "o"
        }
       ],
-      "text": "Meia-noite e cinco. Desci pro menos um pra *soltar o porteiro*."
+      "text": "Meia-noite e cinco. Vou soltar o porteiro. *Pela minha mãe*."
      },
      {
       "bg": "porao",
@@ -1381,8 +1381,7 @@
      {
       "bg": "porao",
       "bg_params": {
-       "texto": "SUBSOLO",
-       "luz": "apagada"
+       "texto": "SUBSOLO"
       },
       "cam": "zoom_forte",
       "tensao": true,
@@ -1390,7 +1389,7 @@
        {
         "texto": "ESPELHO FECHA · 60 SEG",
         "x": 600,
-        "y": 1000,
+        "y": 520,
         "cor": [
          200,
          20,
@@ -1398,10 +1397,18 @@
         ]
        }
       ],
-      "text": "Abri a grade. Ele saiu *sorrindo*."
+      "text": "Abri a grade. Ele saiu *sorrindo*.",
+      "chars": [
+       {
+        "ref": "PORTEIRO",
+        "x": 0.5,
+        "brows": "neutro",
+        "mouth": "sorriso"
+       }
+      ]
      },
      {
-      "bg": "elevador",
+      "bg": "elevador_dentro",
       "bg_params": {
        "floor": "T"
       },
@@ -1493,9 +1500,10 @@
       ]
      },
      {
-      "bg": "elevador",
+      "bg": "elevador_dentro",
       "bg_params": {
        "floor": "T",
+       "espelho": "embacado",
        "alerta": true
       },
       "cam": "zoom_forte",
@@ -1515,7 +1523,7 @@
       "text": "O espelho embaçava. Faltavam *vinte segundos*."
      },
      {
-      "bg": "elevador",
+      "bg": "elevador_dentro",
       "bg_params": {
        "floor": "T"
       },
@@ -1537,17 +1545,16 @@
       ]
      },
      {
-      "bg": "elevador",
+      "bg": "elevador_dentro",
       "bg_params": {
-       "floor": "T"
+       "floor": "T",
+       "espelho": "embacado"
       },
       "cam": "in",
       "chars": [
        {
         "ref": "MEDICO",
         "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
         "brows": "preocupado",
         "mouth": "triste"
        }
@@ -1560,9 +1567,10 @@
       ]
      },
      {
-      "bg": "elevador",
+      "bg": "elevador_dentro",
       "bg_params": {
-       "floor": "T"
+       "floor": "T",
+       "espelho": "embacado"
       },
       "cam": "out",
       "chars": [
@@ -1586,9 +1594,10 @@
       ]
      },
      {
-      "bg": "elevador",
+      "bg": "elevador_dentro",
       "bg_params": {
        "floor": "T",
+       "espelho": "brilho",
        "alerta": true
       },
       "cam": "shake",
@@ -1666,10 +1675,9 @@
       "text": "Quem saiu no lugar dela, voltou. A porta fechou *nele*."
      },
      {
-      "bg": "recepcao_hotel",
+      "bg": "elevador_dentro",
       "bg_params": {
-       "texto": "PORTARIA",
-       "hora": "noite"
+       "floor": "-1"
       },
       "cam": "in",
       "chars": [
@@ -1715,18 +1723,13 @@
       ]
      },
      {
-      "bg": "elevador",
+      "bg": "painel_elevador",
       "bg_params": {
-       "floor": "T",
-       "luz": "apagada"
+       "floor": "-1",
+       "botao": "-2"
       },
       "cam": "zoom_forte",
       "hook": true,
-      "prop": {
-       "type": "placa",
-       "title": "-2",
-       "y": 700
-      },
       "text": "No painel, acendeu um botão que nunca existiu: *menos dois*."
      }
     ]

@@ -1097,6 +1097,126 @@ def sala_escola(p):
     return img
 
 
+def elevador_dentro(p):
+    """Dentro do elevador: paredes de aço, espelho grande no fundo, corrimão, visor do andar e painel."""
+    W_, H_ = E.BW, E.BH
+    img = E.vgrad(W_, H_, (96, 100, 106), (58, 60, 66)).convert("RGBA")
+    d = ImageDraw.Draw(img)
+    L, R, T, B = int(W_ * 0.17), int(W_ * 0.83), int(H_ * 0.12), int(H_ * 0.76)
+    d.polygon([(0, 0), (W_, 0), (R, T), (L, T)], fill=(44, 46, 52))  # teto
+    d.rounded_rectangle([L + 60, T // 2 - 18, R - 60, T // 2 + 18], 14, fill=(250, 248, 230))  # luz do teto
+    d.polygon([(0, 0), (L, T), (L, B), (0, H_)], fill=(122, 126, 132))  # parede esquerda
+    d.polygon([(W_, 0), (R, T), (R, B), (W_, H_)], fill=(112, 116, 122))  # parede direita
+    for k in range(1, 4):  # aço escovado (linhas em perspectiva)
+        x = int(L * k / 4)
+        d.line([x, int(T * k / 4), x, H_ - int((H_ - B) * k / 4)], fill=(100, 104, 110), width=4)
+        x = W_ - x
+        d.line([x, int(T * k / 4), x, H_ - int((H_ - B) * k / 4)], fill=(94, 98, 104), width=4)
+    d.polygon([(0, H_), (L, B), (R, B), (W_, H_)], fill=(48, 44, 42))  # piso
+    for k in range(1, 6):
+        t = (k / 6) ** 1.6
+        y = B + int((H_ - B) * t)
+        d.line([int(L * (1 - t)), y, W_ - int((W_ - R) * (1 - t)), y], fill=(40, 36, 34), width=3)
+    d.rectangle([L, T, R, B], fill=(132, 136, 142))  # parede do fundo
+    # espelho
+    mx0, my0, mx1, my1 = L + 50, T + 70, R - 50, B - 120
+    est = p.get("espelho", "normal")
+    vid = E.vgrad(mx1 - mx0, my1 - my0, (176, 196, 210), (120, 140, 156)).convert("RGBA")
+    img.alpha_composite(vid, (mx0, my0))
+    d = ImageDraw.Draw(img)
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    dl = ImageDraw.Draw(lay)
+    dl.polygon([(mx0 + 40, my0), (mx0 + 230, my0), (mx0 + 80, my1), (mx0 + 40, my1)], fill=(255, 255, 255, 60))
+    dl.polygon([(mx0 + 280, my0), (mx0 + 340, my0), (mx0 + 190, my1), (mx0 + 130, my1)], fill=(255, 255, 255, 40))
+    img.alpha_composite(lay)
+    if est == "embacado":
+        neb = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        dn = ImageDraw.Draw(neb)
+        rng = random.Random(p.get("seed", 4))
+        for _ in range(14):
+            x, y = rng.randint(mx0, mx1), rng.randint(my0, my1)
+            dn.ellipse([x - 160, y - 110, x + 160, y + 110], fill=(235, 240, 245, 120))
+        neb = neb.filter(ImageFilter.GaussianBlur(40))
+        mask = Image.new("L", img.size, 0)
+        ImageDraw.Draw(mask).rectangle([mx0, my0, mx1, my1], fill=255)
+        img.paste(Image.alpha_composite(img, neb), (0, 0), mask)
+    if est == "brilho":
+        E.glow(img, ((mx0 + mx1) // 2, (my0 + my1) // 2), 520, (230, 245, 255), 230)
+        lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        dl = ImageDraw.Draw(lay)
+        cx, cy = (mx0 + mx1) // 2, (my0 + my1) // 2
+        for a in range(0, 360, 20):
+            r = math.radians(a)
+            dl.line([cx, cy, cx + math.cos(r) * 900, cy + math.sin(r) * 900], fill=(255, 255, 255, 70), width=18)
+        img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(6)))
+    d = ImageDraw.Draw(img)
+    if est == "rachado":
+        rng = random.Random(p.get("seed", 7))
+        cx, cy = (mx0 + mx1) // 2 + 40, (my0 + my1) // 2 - 60
+        for a in range(0, 360, 36):
+            x, y = cx, cy
+            r = math.radians(a + rng.randint(-12, 12))
+            for _ in range(5):
+                nx = x + math.cos(r) * rng.randint(60, 130)
+                ny = y + math.sin(r) * rng.randint(60, 130)
+                nx, ny = min(max(nx, mx0), mx1), min(max(ny, my0), my1)
+                d.line([x, y, nx, ny], fill=(250, 252, 255), width=5)
+                x, y = nx, ny
+                r += math.radians(rng.randint(-25, 25))
+    if p.get("texto"):
+        txt(d, ((mx0 + mx1) // 2, my0 + 160), p["texto"], mx1 - mx0 - 80, 110, (170, 20, 30))
+    d.rectangle([mx0, my0, mx1, my1], outline=(70, 72, 78), width=18)  # moldura
+    d.rounded_rectangle([L - 10, B - 170, R + 10, B - 140], 14, fill=(190, 192, 196), outline=(90, 92, 98), width=4)  # corrimão
+    # visor do andar
+    d.rounded_rectangle([W_ // 2 - 150, T - 105, W_ // 2 + 150, T - 15], 16, fill=(10, 10, 10), outline=(80, 80, 84), width=4)
+    d.text((W_ // 2, T - 60), str(p.get("floor", "T")), font=E.font(E.ANTON, 70), fill=(255, 60, 40), anchor="mm")
+    # painel de botões na parede direita
+    px0, px1 = R + 30, R + 120
+    d.polygon([(px0, int(H_ * 0.36)), (px1, int(H_ * 0.35)), (px1, int(H_ * 0.56)), (px0, int(H_ * 0.55))], fill=(60, 62, 68))
+    for i in range(6):
+        y = int(H_ * 0.375) + i * 55
+        d.ellipse([px0 + 25, y, px0 + 65, y + 40], fill=(200, 160, 60) if i == 4 else (150, 150, 156))
+    if p.get("botao"):
+        y = int(H_ * 0.375) + 6 * 55 + 10
+        E.glow(img, (px0 + 45, y + 20), 140, (255, 40, 30), 200)
+        d = ImageDraw.Draw(img)
+        d.ellipse([px0 + 18, y - 6, px0 + 72, y + 48], fill=(255, 50, 40), outline=(255, 220, 200), width=4)
+    E.glow(img, (W_ // 2, T // 2), 420, (255, 252, 235), 90)
+    return img
+
+
+def painel_elevador(p):
+    """Close no painel de botões do elevador. botao = botão novo aceso em vermelho (ex.: "-2")."""
+    W_, H_ = E.BW, E.BH
+    img = E.vgrad(W_, H_, (70, 72, 78), (36, 38, 42)).convert("RGBA")
+    d = ImageDraw.Draw(img)
+    x0, x1, y0, y1 = int(W_ * 0.2), int(W_ * 0.8), int(H_ * 0.2), int(H_ * 0.86)
+    d.rounded_rectangle([x0, y0, x1, y1], 30, fill=(150, 154, 160), outline=(70, 72, 78), width=12)
+    for k in range(x0 + 20, x1 - 20, 14):
+        d.line([k, y0 + 20, k, y1 - 20], fill=(140, 144, 150), width=3)
+    d.rounded_rectangle([x0 + 60, y0 + 50, x1 - 60, y0 + 190], 18, fill=(10, 10, 10))
+    d.text(((x0 + x1) // 2, y0 + 120), str(p.get("floor", "-1")), font=E.font(E.ANTON, 100), fill=(255, 60, 40), anchor="mm")
+    nomes = ["20", "19", "18", "17", "3", "2", "1", "T", "-1"]
+    f = E.font(E.ANTON, 64)
+    cols = [x0 + int((x1 - x0) * 0.3), x0 + int((x1 - x0) * 0.7)]
+    r = 62
+    pos = []
+    for i, nm in enumerate(nomes[:-1]):
+        cx, cy = cols[i % 2], y0 + 300 + (i // 2) * 170
+        pos.append((nm, cx, cy))
+    pos.append(("-1", cols[0], y0 + 300 + 4 * 170))
+    for nm, cx, cy in pos:
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(200, 202, 206), outline=(90, 92, 98), width=8)
+        d.text((cx, cy), nm, font=f, fill=(60, 60, 66), anchor="mm")
+    if p.get("botao"):
+        cx, cy = cols[1], y0 + 300 + 4 * 170
+        E.glow(img, (cx, cy), 330, (255, 40, 30), 230)
+        d = ImageDraw.Draw(img)
+        d.ellipse([cx - r - 6, cy - r - 6, cx + r + 6, cy + r + 6], fill=(255, 50, 40), outline=(255, 230, 210), width=10)
+        d.text((cx, cy), str(p["botao"]), font=f, fill=(255, 255, 255), anchor="mm")
+    return img
+
+
 FUNCOES = {
     "cozinha": cozinha, "sala_estar": sala_estar, "banheiro": banheiro, "porao": porao, "sotao": sotao,
     "hospital_quarto": hospital, "delegacia": delegacia, "escritorio": escritorio, "biblioteca": biblioteca,
@@ -1106,6 +1226,7 @@ FUNCOES = {
     "parque_diversoes": parque_diversoes, "estrada": estrada, "posto_gasolina": posto, "cemiterio": cemiterio,
     "beco": beco, "telhado": telhado, "fazenda": fazenda, "casa": casa,
     "corredor_escola": corredor_escola, "sala_escola": sala_escola,
+    "elevador_dentro": elevador_dentro, "painel_elevador": painel_elevador,
 }
 
 CENARIOS = {
@@ -1141,6 +1262,8 @@ CENARIOS = {
     "fazenda": {"o_que": "fazenda com celeiro, cerca e campo", "extras": "texto = nome no celeiro; cor = celeiro"},
     "corredor_escola": {"o_que": "corredor de escola com armários coloridos, mural de avisos, portas numeradas, luzes no teto e placa SAÍDA", "extras": "texto = placa da porta em destaque (padrão SALA 12); porta_longe = placa da porta do fundo (padrão SALA 13); desvio = desloca o ponto de fuga em px"},
     "sala_escola": {"o_que": "sala de aula vista da frente: lousa verde com texto em giz, relógio de ponteiro, janela, armário do fundo e carteiras", "extras": "texto = escrito na lousa (use \\n para quebrar linha); relogio_hora \"19:22\" (ponteiros); placa (padrão SALA 12); giz = cor do giz"},
+    "elevador_dentro": {"o_que": "dentro do elevador: paredes de aço, espelho grande no fundo, corrimão, visor do andar e painel", "extras": "floor = andar no visor (padrão T); espelho = normal | embacado | brilho | rachado; texto = escrito no espelho (vermelho); botao = botão novo aceso no painel"},
+    "painel_elevador": {"o_que": "close no painel de botões do elevador (20 a -1) com visor", "extras": "floor = andar no visor; botao = botão novo aceso em vermelho (ex.: \"-2\")"},
     "casa": {"o_que": "casa de rua com telhado, varanda, janelas com cortina, cerca, árvore e poste", "extras": "texto = número da casa; cor = parede; porta = cor da porta; luz apagada = janela da direita apagada"},
 }
 

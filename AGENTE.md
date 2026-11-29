@@ -251,3 +251,14 @@ Vale para a ÚLTIMA parte de toda história (Parte 6, ou a parte marcada `final`
 2. "Nesta cidade, quem faz 16 anos tem que engolir uma pílula, dourada ou preta" (148 s): regra do mundo + escolha com custo na 1ª frase; exemplos de quem escolheu; motivo pessoal (mãe, irmã sumida); amigo que escolhe o contrário; bilhete de quem sabe mais ("Confia em mim, Lu. Bia"); contagem "dez, nove"; votação "a mais votada eu engulo na parte dois".
 3. Enchente "A barragem rompeu" (47 s): alerta oficial na tela no 1º quadro; só diálogo curto e ação o tempo todo; distâncias na tela ("BARCO 30 m / LAJE 3 m"); fim com "O que você faria?" e duas opções com risco.
 Padrões para copiar: abrir com a REGRA DO MUNDO ("Nesse mundo...", "Nesta cidade..."); exemplos rápidos de outras pessoas antes do protagonista; números e contadores na tela; legenda palavra por palavra com destaque amarelo; personagem que sabe mais.
+
+## Histórias de META (formato do dono, 29/11)
+Tipo novo de história (`"tipo": "meta"` em estado.json > ativas): o protagonista está sem dinheiro e tem uma meta concreta que dá pra bater (ex.: R$ 2.000 para a cirurgia da avó). O PÚBLICO faz o saldo crescer com as interações reais nos vídeos da história:
+**curtida = R$ 1 · comentário = R$ 5 · compartilhamento = R$ 20** (dinheiro DA HISTÓRIA, fictício).
+- Configure em historia.json `"meta": {"valor": 2000, "objetivo": "...", "valores": {"curtida": 1, "comentario": 5, "compartilhamento": 20}}`. Antes de cada parte, calcule o saldo com `python3 tools/meta.py <slug> calcular /tmp/insights.json` (dados reais do Windsor). **Nunca invente número de saldo.**
+- Parte 1: a regra explicada em 1 frase logo no começo + etiqueta na tela com os valores; o protagonista em R$ 0 e o motivo pessoal da meta.
+- Partes 2+: abre com o resultado real ("Vocês me deram R$ 87 ontem. Agora eu tenho R$ 312.") e o banner verde com o saldo; o saldo aparece na tela em pelo menos 3 cenas. A história mostra o que o dinheiro já conseguiu e o que ainda falta, com um problema novo em cada parte.
+- Cada vídeo termina pedindo comentário com algo concreto (ex.: "Comenta o nome do cachorro que ele vai adotar", "Comenta SIM se ele deve gastar com isso") e lembrando que compartilhar vale R$ 20.
+- A história continua até o saldo bater a meta (pode passar da Parte 6). A parte em que a meta é batida é a FINAL e segue a regra do final feliz.
+- Legenda: linha 1 = saldo e o que falta; linha com os valores; "Manda pra quem..." (compartilhar vale mais).
+- Proibido pedir dinheiro de verdade, Pix, doação ou link: é um jogo dentro da história. Se alguém perguntar, a resposta diz que o dinheiro é da história e que o que ajuda de verdade é comentar e compartilhar.

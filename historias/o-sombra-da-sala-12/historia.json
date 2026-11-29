@@ -1088,7 +1088,7 @@
   },
   {
    "n": 4,
-   "status": "pronta",
+   "status": "publicada",
    "script": {
     "cover_text": "Debaixo do número 12",
     "faixa": "PARTE 4 · Debaixo do número 12",
@@ -1616,7 +1616,9 @@
       "text": "Comenta PARTE CINCO pra saber se o Caio é *o Sombra*."
      }
     ]
-   }
+   },
+   "media_id": "17962813467014894",
+   "publicada_em": "2026-11-29T23:54:51Z"
   },
   {
    "n": 5,

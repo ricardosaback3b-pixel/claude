@@ -5,7 +5,7 @@
  "historia": "o-sombra-da-sala-12",
  "titulo": "O Sombra da Sala 12",
  "parte": 4,
- "status": "aprovado",
+ "status": "publicado",
  "votacao": false,
  "versao_padrao": "unica",
  "estilo": "andar",
@@ -699,5 +699,11 @@
    "e_final_envio": 1
   },
   "motivo": "Antes 7 (b=1: frase 1 dependia das partes anteriores; c=1: cena 4 incoerente; e=1: 'Manda pra' solto). Depois de corrigir: banner + rosto em 0,0 s, gancho com acusação e suspensão, fato novo a cada corte, prazos na tela, virada do SMS do Sombra. e segue 1: o envio depende da cena das salas separadas, ainda fraco."
- }
+ },
+ "versao_escolhida": "unica",
+ "placar": null,
+ "media_id": "17962813467014894",
+ "publicada_em": "2026-11-29T23:54:51Z",
+ "primeiro_comentario_id": "17956224957342169",
+ "story": "videos/o-sombra-da-sala-12/story4.jpg"
 }

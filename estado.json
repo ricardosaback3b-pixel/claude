@@ -1,6 +1,6 @@
 {
  "horarios": "9h, 12h, 15h, 18h, 21h (America/Campo_Grande)",
- "vez": 3,
+ "vez": 4,
  "ativas": [
   {
    "slug": "ultimo-onibus",
@@ -131,6 +131,12 @@
    "slug": "cidade-sirene",
    "parte": 6,
    "media_id": "18112814675191229"
+  },
+  {
+   "quando": "2026-11-29T23:54:51Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 4,
+   "media_id": "17962813467014894"
   }
  ],
  "ultimo_estilo": "cartela"

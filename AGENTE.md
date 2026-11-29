@@ -237,3 +237,17 @@ Tiradas dos 3 vídeos virais de referência e dos insights ruins da A Ponte Caí
 7. Chamada final: em história SEM votação, a última frase é "Comenta PARTE N+1 pra saber [o mistério, em até 6 palavras]". Em história COM votação, cada opção A/B tem um custo claro ("ficar com o poder, sem saber o preço") e a chamada continua "Comenta A ou B".
 8. Legenda: linha 1 = o gancho da parte; inclua uma linha "Manda pra quem..." ligada ao tema.
 9. Histórias novas: prefira premissas em segunda pessoa ("você") ou com regras de sobrevivência ("Regra nº 1: ..."), que dão vontade de mandar pra um amigo.
+
+## Final feliz nas partes finais (regra do dono, 29/11)
+Vale para a ÚLTIMA parte de toda história (Parte 6, ou a parte marcada `final`), e está ACIMA das regras 6 e 7 dos virais nessa parte:
+- A história **termina bem e fecha**: o mistério é respondido, o protagonista vence ou resolve o problema, quem estava em perigo fica bem, e o público sente alívio e alegria. Nada de gancho de "começou tudo de novo" (ex.: "tic, o ponteiro voltou", "acendeu o botão menos dois"), nada de final amargo, morte ou ameaça nova na última cena.
+- Pode ter virada e emoção (alguém que sabe mais, reencontro, sacrifício que dá certo), mas a virada leva ao final feliz. A última cena é uma imagem de alegria ou paz (abraço, reencontro, festa, amanhecer, o protagonista sorrindo) com uma frase final calorosa ou engraçada, como no vídeo de referência da avó que "também tem 12" e "cola de mim na prova".
+- Chamada final da última parte: sem "Comenta PARTE 7". Use algo como "Comenta qual parte foi a sua favorita" ou "Manda pra quem precisa de um final feliz hoje", e "Nova história em breve".
+- Em história com votação, as duas versões da última parte terminam felizes; a escolha só muda COMO chega lá e o que custou.
+- O Planejamento já escreve a bíblia e o arco com esse final feliz; a Produção e a Revisão conferem a última parte contra esta regra e corrigem antes de postar.
+
+## Referências virais novas (enviadas pelo dono em 29/11)
+1. "Nesse mundo, se você mente a sua idade, você fica com ela" (comédia, 70 s, história fechada): regra do mundo na 1ª frase; 3 exemplos rápidos e engraçados de outras pessoas; "Eu sou o Lipe, tenho 12 anos e um sonho"; 3 tentativas que escalam; contador na tela ("12 → 14", "12 → 80"); virada carinhosa com a avó; final feliz e engraçado.
+2. "Nesta cidade, quem faz 16 anos tem que engolir uma pílula, dourada ou preta" (148 s): regra do mundo + escolha com custo na 1ª frase; exemplos de quem escolheu; motivo pessoal (mãe, irmã sumida); amigo que escolhe o contrário; bilhete de quem sabe mais ("Confia em mim, Lu. Bia"); contagem "dez, nove"; votação "a mais votada eu engulo na parte dois".
+3. Enchente "A barragem rompeu" (47 s): alerta oficial na tela no 1º quadro; só diálogo curto e ação o tempo todo; distâncias na tela ("BARCO 30 m / LAJE 3 m"); fim com "O que você faria?" e duas opções com risco.
+Padrões para copiar: abrir com a REGRA DO MUNDO ("Nesse mundo...", "Nesta cidade..."); exemplos rápidos de outras pessoas antes do protagonista; números e contadores na tela; legenda palavra por palavra com destaque amarelo; personagem que sabe mais.

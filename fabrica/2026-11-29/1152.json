@@ -1,0 +1,937 @@
+{
+ "data": "2026-11-29",
+ "horario": "1152",
+ "fuso": "America/Campo_Grande",
+ "historia": "elevador",
+ "titulo": "O Andar que Não Existe",
+ "parte": 6,
+ "status": "produzido",
+ "votacao": true,
+ "final": true,
+ "versao_padrao": "B",
+ "estilo": "andar",
+ "teste": "alerta+POV 25/11",
+ "personagens": [
+  "PROTAGONISTA",
+  "MEDICO",
+  "PORTEIRO"
+ ],
+ "observacao": "Ficha CRIADA PELA PRODUÇÃO (não havia ficha nem PLANO para 29/11: a fábrica está parada desde 25/11). Escolha pela Semana Econômica do PLANO de 25/11 (11:52 = O Andar que Não Existe) e pela fila: elevador P5 publicada 25/11 15:56 UTC, então esta é a P6 (FINAL). Personagens e vozes = personagens_travados (sem mudança). Segue o final planejado na bíblia (a regra do -1, o médico fica por vontade própria = redenção, a mãe só por mensagem/câmera, porteiro volta pro -1 na B). Sem tela de votos (não há Parte 7): termina na virada + FIM. Legenda: {RESULTADO_SE_HOUVER_VOTOS} na linha 2 vira 'Vocês escolheram X (a a b)!' ou some.",
+ "arquivos": {
+  "padrao": "videos/elevador/parte6.mp4 = parte6B.mp4 (historia.json com a versão B)",
+  "A": "videos/elevador/parte6A.mp4",
+  "B": "videos/elevador/parte6B.mp4",
+  "renderizar_de_novo": "Use python3 tools/sobreposicoes.py elevador 6 (não o render_part.py direto, senão some o banner e as etiquetas). Para a A: troque a parte 6 do historia.json por versoes.A.script e ponha escolha da parte 5 = A."
+ },
+ "placar_parcial": {
+  "A": 0,
+  "B": 0,
+  "fonte": "Produção 29/11 ~09:00 Campo Grande: Windsor (media 18114810845142582, last_7dT) só mostra o comentário-pergunta da própria @mundoemhistorias. Zero votos, nenhum comentário para responder. Sem votos vale o padrão B (série sempre B; a mais dramática)."
+ },
+ "regras_virais": [
+  "Regras 1-8: frase 1 com hora e algo pessoal em jogo (a mãe); sem currículo; frases curtas; relógio na imagem (banner 00:05, etiquetas 60 SEG e 00:05:40, celular 00:05/00:06, câmera 00:06/00:07, placa -1·00:07 / -1·00:06); celular da MÃE e carta 'NO ESPELHO' com a regra; final = virada de quem sabe mais (porteiro); Parte 6 sem chamada de próxima parte; legenda com gancho na linha 1 e 'Manda pra quem...'.",
+  "R1: banner de alerta ficcional em 0,0 s na cena 1 ('Elevador · Bloco A · 00:05' / 'ESPELHO FECHA ÀS 00:06' / 'Não saia no andar -1.'), rosto do Você desde o 1º quadro.",
+  "R2: falas de 2 a 6 palavras ('Seu reflexo. Agora!', 'Então fica você. Por vontade.'); narração máx. 12 palavras.",
+  "R3: toda cena com câmera em movimento; shake/zoom_tremido nas de perigo.",
+  "R4: o perigo atinge Médico e Porteiro com nome na tela.",
+  "R5: FINAL sem votação seguinte: sem cartão 'O QUE VOCÊ FARIA?'; prazo como etiqueta com número (ESPELHO FECHA · 60 SEG, 00:05:40 · FALTAM 20 SEG, -1 · 00:06).",
+  "R6: B 19 cenas/52,3 s/126 palavras; A 19 cenas/55,1 s/140 palavras.",
+  "R7: série em andamento: continua em 1ª pessoa (sem POV).",
+  "R8: 'Manda pra quem...' nas duas legendas."
+ ],
+ "problemas": [
+  "⚠ FÁBRICA PARADA DESDE 25/11: nenhum commit/post depois de 25/11 19:08 UTC. A Sirene P6 (produzida p/ 25/11 17:52) e o Sombra P4 (planejado p/ 25/11 20:52) NUNCA foram publicados; não houve Planejamento nem fichas de 26 a 29/11. Esta ficha foi criada pela Produção; não há cartaz EM BREVE desta parte. Dono decide se retoma as outras séries.",
+  "Semana Econômica: depois desta parte o Elevador também acaba; só sobra o Sombra da Sala 12 ativo nas regras do PLANO de 25/11. Precisa de decisão do dono.",
+  "Palavras abaixo de 190 por causa da R2/R6 (preparação só avisa). Cenas de elevador sem personagem usam o fundo de portas fechadas (cenário simples do motor, igual à P5); nas cenas com 2 personagens o Você fica um pouco perto da borda esquerda (rosto inteiro).",
+  "Banner da cena 1 cobre metade da faixa 'PARTE 6 · FINAL' no 1º segundo (mesmo comportamento da Sirene P6)."
+ ],
+ "criado_em": "2026-11-29T12:55:00Z",
+ "produzido_em": "2026-11-29T09:10-04:00",
+ "versoes": {
+  "B": {
+   "resumo": "Escolheram soltar o porteiro: a mãe revela a regra (o -1 só solta alguém se outro fica por vontade); o médico confessa e fica no espelho; a mãe sai; o porteiro volta pro -1; acende o botão -2.",
+   "retomada_gancho": "Cena 1 (com banner de alerta em 0,0 s): 'Meia-noite e cinco. Desci pro menos um pra soltar o porteiro.'",
+   "cenas": 19,
+   "palavras": 126,
+   "duracao": 52.3,
+   "final": "Virada: o porteiro (quem sabe mais) avisa 'Tem andar embaixo do meu' e acende no painel um botão que nunca existiu: -2. Sem resumo; tela FIM.",
+   "gatilho_compartilhar": "Manda pra quem nunca pega elevador sozinho",
+   "legenda": "Eu soltei o porteiro... e a minha mãe finalmente saiu do -1. 🛗\n{RESULTADO_SE_HOUVER_VOTOS}\nO Andar que Não Existe · Parte 6 — FINAL: O botão menos dois\n\nO médico mereceu ficar no espelho? 👇\n\nManda pra quem nunca pega elevador sozinho 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#terror #elevador #historiasempartes #final #suspense",
+   "capa": {
+    "titulo": "O Andar que Não Existe",
+    "parte": "Parte 6 · FINAL",
+    "cover_text": "O botão menos dois"
+   },
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/elevador/parte6B.mp4",
+   "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/elevador/capa6B.jpg",
+   "roteiro": [
+    "1. porao · zoom_tremido — Meia-noite e cinco. Desci pro menos um pra *soltar o porteiro*.",
+    "2. porao · shake — [PORTEIRO] Abre logo, *garoto*!",
+    "3. porao · zoom_forte — Abri a grade. Ele saiu *sorrindo*.",
+    "4. elevador · shake — [MEDICO] Você soltou *ele*?!",
+    "5. escuro · zoom_forte — Outra mensagem dela. A regra que *ninguém* me contou.",
+    "6. porao · zoom_rosto — [PORTEIRO] Então fica você. *Por vontade*.",
+    "7. porao · out — [PROTAGONISTA] Nunca! [PORTEIRO] Então ela *nunca sai*.",
+    "8. elevador · zoom_forte — O espelho embaçava. Faltavam *vinte segundos*.",
+    "9. elevador · zoom_rosto — [MEDICO] Sua mãe tinha *razão*.",
+    "10. elevador · in — [MEDICO] Eu queria o seu *lugar*.",
+    "11. elevador · out — [MEDICO] Agora eu fico. *Por vontade*.",
+    "12. elevador · shake — O espelho brilhou. E o médico sumiu *lá pra dentro*.",
+    "13. recepcao_hotel · in — Na câmera da portaria, a porta da rua *abriu sozinha*.",
+    "14. escuro · zoom_forte — Dez anos. E ela estava *do lado de fora*.",
+    "15. porao · zoom_tremido — [PORTEIRO] Não! Eu saí *no lugar dela*!",
+    "16. elevador · zoom_forte — Quem saiu no lugar dela, voltou. A porta fechou *nele*.",
+    "17. recepcao_hotel · in — [PROTAGONISTA] Mãe! Tô *subindo*!",
+    "18. elevador · zoom_rosto — [PORTEIRO] Tem andar *embaixo do meu*.",
+    "19. elevador · zoom_forte — No painel, acendeu um botão que nunca existiu: *menos dois*."
+   ],
+   "script": {
+    "cover_text": "O botão menos dois",
+    "faixa": "PARTE 6 · FINAL",
+    "final": true,
+    "caption": "Eu soltei o porteiro... e a minha mãe finalmente saiu do -1. 🛗\n{RESULTADO_SE_HOUVER_VOTOS}\nO Andar que Não Existe · Parte 6 — FINAL: O botão menos dois\n\nO médico mereceu ficar no espelho? 👇\n\nManda pra quem nunca pega elevador sozinho 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#terror #elevador #historiasempartes #final #suspense",
+    "banner": {
+     "remetente": "Elevador · Bloco A · 00:05",
+     "titulo": "ESPELHO FECHA ÀS 00:06",
+     "instrucao": "Não saia no andar -1.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "scenes": [
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "SUBSOLO"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "text": "Meia-noite e cinco. Desci pro menos um pra *soltar o porteiro*."
+     },
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "SUBSOLO"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PORTEIRO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PORTEIRO",
+        "texto": "Abre logo, *garoto*!"
+       }
+      ]
+     },
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "SUBSOLO",
+       "luz": "apagada"
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "ESPELHO FECHA · 60 SEG",
+        "x": 600,
+        "y": 1000,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Abri a grade. Ele saiu *sorrindo*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "MEDICO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MEDICO",
+        "texto": "Você soltou *ele*?!"
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "hook": true,
+      "prop": {
+       "type": "celular",
+       "title": "00:05 · MÃE",
+       "lines": [
+        "O -1 só solta alguém",
+        "!se outro fica",
+        "!por vontade própria."
+       ]
+      },
+      "text": "Outra mensagem dela. A regra que *ninguém* me contou."
+     },
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "SUBSOLO"
+      },
+      "cam": "zoom_rosto",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PORTEIRO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PORTEIRO",
+        "texto": "Então fica você. *Por vontade*."
+       }
+      ]
+     },
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "SUBSOLO"
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.21,
+        "brows": "bravo",
+        "mouth": "o"
+       },
+       {
+        "ref": "PORTEIRO",
+        "x": 0.67,
+        "brows": "neutro"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PROTAGONISTA",
+        "texto": "Nunca!"
+       },
+       {
+        "voz": "PORTEIRO",
+        "texto": "Então ela *nunca sai*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T",
+       "alerta": true
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "00:05:40 · FALTAM 20 SEG",
+        "x": 600,
+        "y": 1000,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "O espelho embaçava. Faltavam *vinte segundos*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MEDICO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MEDICO",
+        "texto": "Sua mãe tinha *razão*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "MEDICO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MEDICO",
+        "texto": "Eu queria o seu *lugar*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T"
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.21,
+        "brows": "surpreso",
+        "mouth": "o"
+       },
+       {
+        "ref": "MEDICO",
+        "x": 0.67,
+        "brows": "neutro"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MEDICO",
+        "texto": "Agora eu fico. *Por vontade*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T",
+       "alerta": true
+      },
+      "cam": "shake",
+      "tensao": true,
+      "text": "O espelho brilhou. E o médico sumiu *lá pra dentro*."
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "PORTARIA",
+       "hora": "noite"
+      },
+      "cam": "in",
+      "filtro": "tv",
+      "tv_hora": "00:06",
+      "text": "Na câmera da portaria, a porta da rua *abriu sozinha*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "00:06 · MÃE",
+       "lines": [
+        "Tô aqui fora, filho.",
+        "!Sobe."
+       ]
+      },
+      "text": "Dez anos. E ela estava *do lado de fora*."
+     },
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "SUBSOLO"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PORTEIRO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PORTEIRO",
+        "texto": "Não! Eu saí *no lugar dela*!"
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "-1"
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "-1 · 00:06",
+        "x": 600,
+        "y": 1000,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Quem saiu no lugar dela, voltou. A porta fechou *nele*."
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "PORTARIA",
+       "hora": "noite"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PROTAGONISTA",
+        "texto": "Mãe! Tô *subindo*!"
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "-1"
+      },
+      "cam": "zoom_rosto",
+      "filtro": "tv",
+      "tv_hora": "00:07",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PORTEIRO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PORTEIRO",
+        "texto": "Tem andar *embaixo do meu*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T",
+       "luz": "apagada"
+      },
+      "cam": "zoom_forte",
+      "hook": true,
+      "prop": {
+       "type": "placa",
+       "title": "-2",
+       "y": 700
+      },
+      "text": "No painel, acendeu um botão que nunca existiu: *menos dois*."
+     }
+    ]
+   }
+  },
+  "A": {
+   "resumo": "Escolheram dar o reflexo: o médico confessa que ia sair com o rosto do Você, mas fica por vontade e empurra a mãe pra fora; o Você fica sem reflexo, alguém com a cara dele acena do espelho e o elevador desce sozinho pro -1.",
+   "retomada_gancho": "Cena 1 (com banner de alerta em 0,0 s): 'Meia-noite e cinco. Encostei a mão no espelho.'",
+   "cenas": 19,
+   "palavras": 140,
+   "duracao": 55.1,
+   "final": "Virada: o porteiro (quem sabe mais) diz 'Seu reflexo agora mora aqui' e o elevador desce sozinho pro -1 às 00:07. Tela FIM.",
+   "gatilho_compartilhar": "Manda pra quem não passa por um espelho sem se olhar",
+   "legenda": "Eu dei o meu reflexo pro espelho... e agora alguém com a minha cara mora lá. 🪞\n{RESULTADO_SE_HOUVER_VOTOS}\nO Andar que Não Existe · Parte 6 — FINAL: Sem reflexo\n\nVocê daria o seu reflexo pela sua mãe? 👇\n\nManda pra quem não passa por um espelho sem se olhar 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#terror #espelho #historiasempartes #final #misterio",
+   "capa": {
+    "titulo": "O Andar que Não Existe",
+    "parte": "Parte 6 · FINAL",
+    "cover_text": "Sem reflexo"
+   },
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/elevador/parte6A.mp4",
+   "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/elevador/capa6A.jpg",
+   "roteiro": [
+    "1. elevador · zoom_tremido — Meia-noite e cinco. Encostei a mão *no espelho*.",
+    "2. elevador · shake — [MEDICO] Seu reflexo. *Agora*!",
+    "3. elevador · zoom_forte — Meu reflexo descolou da minha mão e *entrou no vidro*.",
+    "4. elevador · shake — [PROTAGONISTA] Cadê ela?!",
+    "5. escuro · zoom_forte — O celular vibrou. *Era ela de novo*.",
+    "6. elevador · zoom_rosto — [MEDICO] Ela tem *razão*.",
+    "7. elevador · in — [MEDICO] Eu ia sair *com o seu rosto*.",
+    "8. elevador · zoom_forte — O vidro rachou de ponta a ponta. Faltavam *vinte segundos*.",
+    "9. elevador · out — [PROTAGONISTA] Você prometeu! [MEDICO] Então eu fico. *Por vontade*.",
+    "10. escuro · in — No vapor, a regra que *ninguém* tinha me contado.",
+    "11. elevador · shake — Ele empurrou alguém pra fora do vidro. E ficou *lá dentro*.",
+    "12. recepcao_hotel · in — Na câmera da portaria, a porta da rua *abriu sozinha*.",
+    "13. recepcao_hotel · zoom_forte — Dez anos. E ela estava *do lado de fora*.",
+    "14. porao · zoom_rosto — [PORTEIRO] Nada sai *de graça*, garoto.",
+    "15. recepcao_hotel · in — [PROTAGONISTA] Mãe! Tô *descendo*!",
+    "16. elevador · pan_r — No espelho do elevador, eu não tinha *reflexo nenhum*.",
+    "17. elevador · zoom_tremido — Até que alguém com a minha cara *acenou* lá de dentro.",
+    "18. porao · zoom_tremido — [PORTEIRO] Seu reflexo agora *mora aqui*.",
+    "19. elevador · zoom_forte — Atrás de mim, o elevador desceu sozinho. Pro *menos um*."
+   ],
+   "script": {
+    "cover_text": "Sem reflexo",
+    "faixa": "PARTE 6 · FINAL",
+    "final": true,
+    "caption": "Eu dei o meu reflexo pro espelho... e agora alguém com a minha cara mora lá. 🪞\n{RESULTADO_SE_HOUVER_VOTOS}\nO Andar que Não Existe · Parte 6 — FINAL: Sem reflexo\n\nVocê daria o seu reflexo pela sua mãe? 👇\n\nManda pra quem não passa por um espelho sem se olhar 👀\n\nFIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔\n\n#terror #espelho #historiasempartes #final #misterio",
+    "banner": {
+     "remetente": "Elevador · Bloco A · 00:05",
+     "titulo": "ESPELHO FECHA ÀS 00:06",
+     "instrucao": "Não saia no andar -1.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "scenes": [
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "text": "Meia-noite e cinco. Encostei a mão *no espelho*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "MEDICO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MEDICO",
+        "texto": "Seu reflexo. *Agora*!"
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T",
+       "luz": "apagada"
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "ESPELHO FECHA · 60 SEG",
+        "x": 600,
+        "y": 1000,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Meu reflexo descolou da minha mão e *entrou no vidro*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PROTAGONISTA",
+        "texto": "Cadê ela?!"
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "hook": true,
+      "prop": {
+       "type": "celular",
+       "title": "00:05 · MÃE",
+       "lines": [
+        "Filho, o que você fez?",
+        "!Ele vai sair",
+        "!com a sua cara."
+       ]
+      },
+      "text": "O celular vibrou. *Era ela de novo*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MEDICO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MEDICO",
+        "texto": "Ela tem *razão*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "MEDICO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MEDICO",
+        "texto": "Eu ia sair *com o seu rosto*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T",
+       "alerta": true
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "00:05:40 · FALTAM 20 SEG",
+        "x": 600,
+        "y": 1000,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "O vidro rachou de ponta a ponta. Faltavam *vinte segundos*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T"
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.21,
+        "brows": "bravo",
+        "mouth": "o"
+       },
+       {
+        "ref": "MEDICO",
+        "x": 0.67,
+        "brows": "neutro"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PROTAGONISTA",
+        "texto": "Você prometeu!"
+       },
+       {
+        "voz": "MEDICO",
+        "texto": "Então eu fico. *Por vontade*."
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "in",
+      "prop": {
+       "type": "carta",
+       "title": "NO ESPELHO:",
+       "lines": [
+        "O -1 SÓ SOLTA ALGUÉM",
+        "!SE OUTRO FICA",
+        "!POR VONTADE."
+       ],
+       "y": 900
+      },
+      "text": "No vapor, a regra que *ninguém* tinha me contado."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T",
+       "alerta": true
+      },
+      "cam": "shake",
+      "tensao": true,
+      "text": "Ele empurrou alguém pra fora do vidro. E ficou *lá dentro*."
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "PORTARIA",
+       "hora": "noite"
+      },
+      "cam": "in",
+      "filtro": "tv",
+      "tv_hora": "00:06",
+      "text": "Na câmera da portaria, a porta da rua *abriu sozinha*."
+     },
+     {
+      "bg": "recepcao_hotel",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "00:06 · MÃE",
+       "lines": [
+        "Tô aqui fora, filho.",
+        "!Sobe."
+       ]
+      },
+      "text": "Dez anos. E ela estava *do lado de fora*.",
+      "bg_params": {
+       "texto": "PORTARIA",
+       "hora": "noite",
+       "luz": "apagada"
+      }
+     },
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "SUBSOLO"
+      },
+      "cam": "zoom_rosto",
+      "filtro": "tv",
+      "tv_hora": "00:06",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PORTEIRO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PORTEIRO",
+        "texto": "Nada sai *de graça*, garoto."
+       }
+      ]
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "PORTARIA",
+       "hora": "noite"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PROTAGONISTA",
+        "texto": "Mãe! Tô *descendo*!"
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T"
+      },
+      "cam": "pan_r",
+      "text": "No espelho do elevador, eu não tinha *reflexo nenhum*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "T",
+       "luz": "apagada"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "tint": [
+       120,
+       140,
+       200
+      ],
+      "chars": [
+       {
+        "ref": "PROTAGONISTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "neutro"
+       }
+      ],
+      "text": "Até que alguém com a minha cara *acenou* lá de dentro."
+     },
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "SUBSOLO"
+      },
+      "cam": "zoom_tremido",
+      "filtro": "tv",
+      "tv_hora": "00:07",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PORTEIRO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "neutro"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PORTEIRO",
+        "texto": "Seu reflexo agora *mora aqui*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "-1"
+      },
+      "cam": "zoom_forte",
+      "hook": true,
+      "prop": {
+       "type": "placa",
+       "title": "-1 · 00:07",
+       "y": 700
+      },
+      "text": "Atrás de mim, o elevador desceu sozinho. Pro *menos um*."
+     }
+    ]
+   }
+  }
+ }
+}

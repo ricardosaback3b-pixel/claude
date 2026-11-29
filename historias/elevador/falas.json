@@ -351,6 +351,108 @@
     "personagem": "PROTAGONISTA",
     "texto": "E você, em quem confiaria? Comenta *A ou B*."
    }
+  ],
+  "6": [
+   {
+    "cena": 1,
+    "personagem": "PROTAGONISTA",
+    "texto": "Meia-noite e cinco. Desci pro menos um pra *soltar o porteiro*."
+   },
+   {
+    "cena": 2,
+    "personagem": "PORTEIRO",
+    "texto": "Abre logo, *garoto*!"
+   },
+   {
+    "cena": 3,
+    "personagem": "PROTAGONISTA",
+    "texto": "Abri a grade. Ele saiu *sorrindo*."
+   },
+   {
+    "cena": 4,
+    "personagem": "MEDICO",
+    "texto": "Você soltou *ele*?!"
+   },
+   {
+    "cena": 5,
+    "personagem": "PROTAGONISTA",
+    "texto": "Outra mensagem dela. A regra que *ninguém* me contou."
+   },
+   {
+    "cena": 6,
+    "personagem": "PORTEIRO",
+    "texto": "Então fica você. *Por vontade*."
+   },
+   {
+    "cena": 7,
+    "personagem": "PROTAGONISTA",
+    "texto": "Nunca!"
+   },
+   {
+    "cena": 7,
+    "personagem": "PORTEIRO",
+    "texto": "Então ela *nunca sai*."
+   },
+   {
+    "cena": 8,
+    "personagem": "PROTAGONISTA",
+    "texto": "O espelho embaçava. Faltavam *vinte segundos*."
+   },
+   {
+    "cena": 9,
+    "personagem": "MEDICO",
+    "texto": "Sua mãe tinha *razão*."
+   },
+   {
+    "cena": 10,
+    "personagem": "MEDICO",
+    "texto": "Eu queria o seu *lugar*."
+   },
+   {
+    "cena": 11,
+    "personagem": "MEDICO",
+    "texto": "Agora eu fico. *Por vontade*."
+   },
+   {
+    "cena": 12,
+    "personagem": "PROTAGONISTA",
+    "texto": "O espelho brilhou. E o médico sumiu *lá pra dentro*."
+   },
+   {
+    "cena": 13,
+    "personagem": "PROTAGONISTA",
+    "texto": "Na câmera da portaria, a porta da rua *abriu sozinha*."
+   },
+   {
+    "cena": 14,
+    "personagem": "PROTAGONISTA",
+    "texto": "Dez anos. E ela estava *do lado de fora*."
+   },
+   {
+    "cena": 15,
+    "personagem": "PORTEIRO",
+    "texto": "Não! Eu saí *no lugar dela*!"
+   },
+   {
+    "cena": 16,
+    "personagem": "PROTAGONISTA",
+    "texto": "Quem saiu no lugar dela, voltou. A porta fechou *nele*."
+   },
+   {
+    "cena": 17,
+    "personagem": "PROTAGONISTA",
+    "texto": "Mãe! Tô *subindo*!"
+   },
+   {
+    "cena": 18,
+    "personagem": "PORTEIRO",
+    "texto": "Tem andar *embaixo do meu*."
+   },
+   {
+    "cena": 19,
+    "personagem": "PROTAGONISTA",
+    "texto": "No painel, acendeu um botão que nunca existiu: *menos dois*."
+   }
   ]
  }
 }

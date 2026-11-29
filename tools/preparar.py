@@ -151,6 +151,18 @@ def preparar(slug, n, salvar=True):
                    for sc in scenes[1:]):
             avisos.append("nenhum zoom depois do gancho: se houver um momento de tensão, marque-o")
     palavras = sum(len(f["texto"].split()) for f in falas)
+    # final feliz na última parte (regra do dono, 29/11) — ver "Final feliz nas partes finais" no AGENTE.md
+    ultima = max((pp["n"] for pp in story.get("partes", [])), default=6)
+    if scenes and (n >= 6 or n == ultima or script.get("final") or part.get("final")):
+        fim = " ".join([sc.get("text") or ""] + [l.get("texto", "") for sc in scenes[-3:] for l in sc.get("linhas", [])]
+                       + [sc.get("text") or "" for sc in scenes[-3:]]).lower()
+        if "comenta parte" in fim or "parte 7" in fim:
+            erros.append("parte FINAL não pode chamar para uma próxima parte (regra do dono: final feliz e fechado)")
+        if not scenes[-1].get("final_feliz"):
+            erros.append("parte FINAL: a história tem que terminar bem e com final feliz (mistério resolvido, protagonista vence, "
+                         "quem estava em perigo fica bem, última cena de alegria ou paz, sem nova ameaça nem 'começou de novo'). "
+                         "Confira o roteiro contra a seção 'Final feliz nas partes finais' do AGENTE.md e, se estiver certo, "
+                         "marque \"final_feliz\": true na última cena")
     # cortes rápidos (regra do dono, como nos vídeos virais): cenas curtas de 1 frase
     if len(scenes) < 12:
         erros.append(f"só {len(scenes)} cenas: o dono quer cortes rápidos (14 a 22 cenas de 2–4 s). Rode python3 tools/cortes.py {slug} {n} e revise")

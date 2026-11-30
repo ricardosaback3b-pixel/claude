@@ -5,7 +5,7 @@
  "historia": "linda-ate-sabado",
  "titulo": "Linda Até Sábado",
  "parte": 1,
- "status": "planejado",
+ "status": "produzido",
  "votacao": true,
  "tipo": "meta",
  "final": false,
@@ -17,8 +17,8 @@
   "unica": {
    "resumo": "Tati, R$ 0, recebe o convite do casamento da ex-melhor amiga (sábado 16h, 5 dias); Dona Rose a empurra a ir e mostra o verso do convite: 'Me perdoa? — V.'; votação de como gastar o 1º dinheiro: cabelo (R$ 80) ou vestido (R$ 150).",
    "retomada_gancho": "— (Parte 1: regra do jogo em 1 frase + etiqueta com os valores; saldo R$ 0)",
-   "cenas": 16,
-   "palavras": 122,
+   "cenas": 18,
+   "palavras": 145,
    "duracao_alvo_s": "45-60",
    "momento_zoom_tensao": "cenas 1, 2, 3, 5, 7, 8, 10, 11, 12, 14, 15, 16",
    "cenas_relogio": "cena 2 placa 'SALDO · R$ 0'; cena 3 celular 'SEG · 07:10'; cena 5 espelho '5 DIAS'; cena 6 placa 'FALTAM 5 DIAS' + etiqueta 'SÁBADO · 16H'; cena 10 lista com preços",
@@ -26,7 +26,7 @@
    "final": "Virada: Dona Rose (quem sabe mais) manda ler o verso do convite: 'Tati, você é a única que eu quero lá. Me perdoa? — V.' Votação de como GASTAR + 'compartilhar vale vinte' + cartão 'O QUE VOCÊ FARIA?'.",
    "gatilho_compartilhar": "Manda pra amiga que nunca te deixou ir mal arrumada",
    "legenda": "Saldo: R$ 0. Faltam R$ 400 e 5 dias pro casamento da minha ex-melhor amiga. 💍\nLinda Até Sábado · Parte 1 · história em partes onde VOCÊ junta o dinheiro\n\nCurtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\n\nO que a Tati faz primeiro?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o vestido fica pra depois\n🅱️ Guardar pro vestido (R$ 150): demora mais, e o cabelo pode ficar pra última hora\nComenta A ou B 👇\n\nManda pra amiga que nunca te deixou ir mal arrumada 💜\n\nA Parte 2 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historiaempartes #casamento #vocedecide",
-   "capa": "Linda Até Sábado · Parte 1 — R$ 0 e um convite",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/capa1.jpg",
    "cenarios": [
     "banheiro",
     "cozinha",
@@ -108,7 +108,7 @@
         "mouth": "o"
        }
       ],
-      "text": "Nessa história, cada curtida sua vale *um real* pra mim."
+      "text": "Sábado, quatro da tarde, minha ex-melhor amiga casa. Eu tenho *zero reais*."
      },
      {
       "bg": "lanchonete",
@@ -128,9 +128,29 @@
       },
       "etiquetas": [
        {
-        "texto": "CURTIU R$ 1 · COMENTOU R$ 5 · COMPARTILHOU R$ 20",
+        "texto": "CURTIU · R$ 1",
         "x": 615,
-        "y": 1500,
+        "y": 1000,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       },
+       {
+        "texto": "COMENTOU · R$ 5",
+        "x": 615,
+        "y": 1140,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       },
+       {
+        "texto": "COMPARTILHOU · R$ 20",
+        "x": 615,
+        "y": 1280,
         "cor": [
          20,
          140,
@@ -138,7 +158,7 @@
         ]
        }
       ],
-      "text": "Comentou, cinco. Compartilhou, *vinte*. E eu tenho zero."
+      "text": "Cada curtida sua me dá *um real*. Comentário, cinco. Compartilhar, *vinte*."
      },
      {
       "bg": "escuro",
@@ -152,7 +172,7 @@
         "Traje: esporte fino"
        ]
       },
-      "text": "Hoje cedo chegou isso. Da minha *ex-melhor amiga*."
+      "text": "Chegou hoje, sete e dez. Da minha *ex-melhor amiga*."
      },
      {
       "bg": "cozinha",
@@ -168,7 +188,7 @@
         "scale": 0.95
        }
       ],
-      "text": "A Vanessa vendeu a *minha receita* de bolo. E abriu a confeitaria sozinha."
+      "text": "A Vanessa vendeu a *minha receita*. Abriu a confeitaria sem mim."
      },
      {
       "bg": "banheiro",
@@ -215,7 +235,7 @@
         ]
        }
       ],
-      "text": "Saldo zero. Casamento no sábado. *Cinco dias*."
+      "text": "Faltam *cinco dias*. E eu nem tenho sapato."
      },
      {
       "bg": "lanchonete",
@@ -325,6 +345,18 @@
         "voz": "TATI",
         "texto": "Quem vai me dar *quatrocentos*?"
        }
+      ],
+      "etiquetas": [
+       {
+        "texto": "FALTAM R$ 400",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
       ]
      },
      {
@@ -423,13 +455,70 @@
        ],
        "seed": 8
       },
+      "cam": "pan_l",
+      "hook": false,
+      "etiquetas": [
+       {
+        "texto": "A · CABELO · R$ 80",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A: cabelo com a Rose agora. Mas o vestido *fica pra depois*.",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ]
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia"
+      },
+      "cam": "pan_r",
+      "hook": false,
+      "etiquetas": [
+       {
+        "texto": "B · VESTIDO · R$ 150",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "B: guarda pro vestido. E o cabelo fica pra *última hora*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 8
+      },
       "cam": "in",
       "hook": true,
       "etiquetas": [
        {
         "texto": "A · CABELO · R$ 80",
-        "x": 330,
-        "y": 800,
+        "x": 615,
+        "y": 640,
         "cor": [
          200,
          20,
@@ -438,8 +527,8 @@
        },
        {
         "texto": "B · VESTIDO · R$ 150",
-        "x": 880,
-        "y": 1200,
+        "x": 615,
+        "y": 800,
         "cor": [
          30,
          90,
@@ -447,18 +536,55 @@
         ]
        }
       ],
-      "text": "A: cabelo primeiro. B: guardar pro vestido. Comenta *A ou B*. Compartilhar vale *vinte*!"
+      "text": "Comenta *A ou B*. Compartilhar vale *vinte* pra mim.",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ]
      }
     ],
     "caption": "Saldo: R$ 0. Faltam R$ 400 e 5 dias pro casamento da minha ex-melhor amiga. 💍\nLinda Até Sábado · Parte 1 · história em partes onde VOCÊ junta o dinheiro\n\nCurtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\n\nO que a Tati faz primeiro?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o vestido fica pra depois\n🅱️ Guardar pro vestido (R$ 150): demora mais, e o cabelo pode ficar pra última hora\nComenta A ou B 👇\n\nManda pra amiga que nunca te deixou ir mal arrumada 💜\n\nA Parte 2 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historiaempartes #casamento #vocedecide"
-   }
+   },
+   "roteiro": [
+    "Sábado, quatro da tarde, minha ex-melhor amiga casa. Eu tenho zero reais.",
+    "Cada curtida sua me dá um real. Comentário, cinco. Compartilhar, vinte.",
+    "Chegou hoje, sete e dez. Da minha ex-melhor amiga.",
+    "A Vanessa vendeu a minha receita. Abriu a confeitaria sem mim.",
+    "Olha eu. Cabelo de três meses. Uniforme manchado.",
+    "Faltam cinco dias. E eu nem tenho sapato.",
+    "TATI: Eu não vou. Não vou.",
+    "ROSE: Vai sim. E vai de cabeça erguida.",
+    "Dona Rose tem uma tesoura. E zero paciência pra desculpa.",
+    "Tudo que falta: quatrocentos reais.",
+    "TATI: Quem vai me dar quatrocentos?",
+    "ROSE: Eles, ó. Quem tá vendo agora.",
+    "ROSE: E lê o verso desse convite.",
+    "Atrás do convite, a letra dela.",
+    "TATI: Ela quer me ver?",
+    "A: cabelo com a Rose agora. Mas o vestido fica pra depois.",
+    "B: guarda pro vestido. E o cabelo fica pra última hora.",
+    "Comenta A ou B. Compartilhar vale vinte pra mim."
+   ],
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/parte1.mp4",
+   "duracao": 57.5
   }
  },
- "problemas": [],
+ "problemas": [
+  "Leve: Dona Rose tem pitch 0.92 (manual pede 0.93–1.08). Voz travada no plano; não alterei. Dono decide se ajusta nas próximas partes (a trava só permite antes da P1 sair).",
+  "Leve: o 'brechó da Kel' usa o cenário mercadinho (prateleiras com produtos), pois não há cenário de brechó/loja de roupas; aparece só na cena da opção B."
+ ],
  "criado_em": "2026-11-30T00:50:00Z",
  "em_breve": {
   "postado_em": "2026-11-30T07:19-0300",
   "imagem": "videos/linda-ate-sabado/embreve1.jpg",
   "media_id": "17929088664205246"
- }
+ },
+ "produzido_em": "2026-11-30T18:03:00Z",
+ "anteriormente": false,
+ "placar_parcial": "Parte 1: sem votação anterior (versão única). Votos A/B (cabelo x vestido) começam nos comentários deste post. Saldo R$ 0.",
+ "regras_virais": "Produção 30/11: cena 1 reescrita p/ conflito + detalhe concreto ('Sábado, quatro da tarde, minha ex-melhor amiga casa. Eu tenho zero reais.'), combinando com o banner do convite; regra do jogo passou para a cena 2 ('Cada curtida sua me dá um real. Comentário, cinco. Compartilhar, vinte.') com 3 etiquetas verdes de valor; cena 3 'Chegou hoje, sete e dez…'; cena 4 ≤12 palavras; cena 6 com fato novo ('Faltam cinco dias. E eu nem tenho sapato.'); cena 11 ganhou etiqueta 'FALTAM R$ 400'; a cena final (15 palavras) virou 3 cenas: A com custo (cabelo agora, vestido fica pra depois), B com custo no brechó da Kel (cabelo fica pra última hora), chamada 'Comenta A ou B. Compartilhar vale vinte pra mim.' + cartão 'O QUE VOCÊ FARIA?'. R1 banner CONVITE · VANESSA & RUAN / CASAMENTO · SÁBADO 16H em 0,0 s com rosto da Tati; R2 falas de 3–6 palavras; R3 câmera em movimento em todas; R4 Tati em jogo na cena; R5 etiquetas A · CABELO · R$ 80 / B · VESTIDO · R$ 150 + cartão final; R6 57,5 s, 18 cenas, 145 palavras; R7 história nova em 1ª pessoa falando com o público (formato META, mantido do plano); R8 'Manda pra amiga que nunca te deixou ir mal arrumada'. Relógio/contador: SALDO R$ 0, SEG 07:10, 5 DIAS, FALTAM 5 DIAS + SÁBADO 16H, FALTAM R$ 400."
 }

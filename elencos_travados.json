@@ -222,6 +222,46 @@
      "speed": 0.9
     }
    }
+  },
+  "linda-ate-sabado": {
+   "titulo": "Linda Até Sábado",
+   "personagens": {
+    "TATI": {
+     "nome": "Tati",
+     "sprite": "mulher_lenco_avental",
+     "voz": "kokoro:pf_dora",
+     "pitch": 1.0,
+     "speed": 1.0
+    },
+    "VANESSA": {
+     "nome": "Vanessa",
+     "sprite": "mulher_vestido_roxo",
+     "voz": "kokoro:mix:pf_dora*0.85+pm_alex*0.15",
+     "pitch": 1.06,
+     "speed": 1.0
+    },
+    "ROSE": {
+     "nome": "Dona Rose",
+     "sprite": "cabeleireira",
+     "voz": "kokoro:pf_dora",
+     "pitch": 0.92,
+     "speed": 0.94
+    },
+    "KEL": {
+     "nome": "Kel",
+     "sprite": "vendedora",
+     "voz": "kokoro:pf_dora",
+     "pitch": 1.08,
+     "speed": 1.06
+    },
+    "DAVI": {
+     "nome": "Davi",
+     "sprite": "garcom",
+     "voz": "piper:faber",
+     "pitch": 1.0,
+     "speed": 1.0
+    }
+   }
   }
  }
 }

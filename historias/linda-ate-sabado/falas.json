@@ -46,22 +46,22 @@
    {
     "cena": 1,
     "personagem": "TATI",
-    "texto": "Nessa história, cada curtida sua vale *um real* pra mim."
+    "texto": "Sábado, quatro da tarde, minha ex-melhor amiga casa. Eu tenho *zero reais*."
    },
    {
     "cena": 2,
     "personagem": "TATI",
-    "texto": "Comentou, cinco. Compartilhou, *vinte*. E eu tenho zero."
+    "texto": "Cada curtida sua me dá *um real*. Comentário, cinco. Compartilhar, *vinte*."
    },
    {
     "cena": 3,
     "personagem": "TATI",
-    "texto": "Hoje cedo chegou isso. Da minha *ex-melhor amiga*."
+    "texto": "Chegou hoje, sete e dez. Da minha *ex-melhor amiga*."
    },
    {
     "cena": 4,
     "personagem": "TATI",
-    "texto": "A Vanessa vendeu a *minha receita* de bolo. E abriu a confeitaria sozinha."
+    "texto": "A Vanessa vendeu a *minha receita*. Abriu a confeitaria sem mim."
    },
    {
     "cena": 5,
@@ -71,7 +71,7 @@
    {
     "cena": 6,
     "personagem": "TATI",
-    "texto": "Saldo zero. Casamento no sábado. *Cinco dias*."
+    "texto": "Faltam *cinco dias*. E eu nem tenho sapato."
    },
    {
     "cena": 7,
@@ -121,7 +121,17 @@
    {
     "cena": 16,
     "personagem": "TATI",
-    "texto": "A: cabelo primeiro. B: guardar pro vestido. Comenta *A ou B*. Compartilhar vale *vinte*!"
+    "texto": "A: cabelo com a Rose agora. Mas o vestido *fica pra depois*."
+   },
+   {
+    "cena": 17,
+    "personagem": "TATI",
+    "texto": "B: guarda pro vestido. E o cabelo fica pra *última hora*."
+   },
+   {
+    "cena": 18,
+    "personagem": "TATI",
+    "texto": "Comenta *A ou B*. Compartilhar vale *vinte* pra mim."
    }
   ]
  }

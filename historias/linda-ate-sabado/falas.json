@@ -51,85 +51,90 @@
    {
     "cena": 2,
     "personagem": "TATI",
-    "texto": "Cada curtida sua me dá *um real*. Comentário, cinco. Compartilhar, *vinte*."
+    "texto": "Cada curtida sua me dá *um real*."
    },
    {
     "cena": 3,
     "personagem": "TATI",
-    "texto": "Chegou hoje, sete e dez. Da minha *ex-melhor amiga*."
+    "texto": "Comentário, *cinco*. Compartilhar, *vinte*."
    },
    {
     "cena": 4,
     "personagem": "TATI",
-    "texto": "A Vanessa vendeu a *minha receita*. Abriu a confeitaria sem mim."
+    "texto": "Chegou hoje, sete e dez. Da minha *ex-melhor amiga*."
    },
    {
     "cena": 5,
     "personagem": "TATI",
-    "texto": "Olha eu. Cabelo de três meses. Uniforme *manchado*."
+    "texto": "A Vanessa vendeu a *minha receita*. Abriu a confeitaria sem mim."
    },
    {
     "cena": 6,
     "personagem": "TATI",
-    "texto": "Faltam *cinco dias*. E eu nem tenho sapato."
+    "texto": "Olha eu. Cabelo de três meses. Uniforme *manchado*."
    },
    {
     "cena": 7,
     "personagem": "TATI",
-    "texto": "Eu não vou. *Não vou*."
+    "texto": "Faltam *cinco dias*. E eu nem tenho sapato."
    },
    {
     "cena": 8,
-    "personagem": "ROSE",
-    "texto": "Vai sim. E vai *de cabeça erguida*."
+    "personagem": "TATI",
+    "texto": "Eu não vou. *Não vou*."
    },
    {
     "cena": 9,
-    "personagem": "TATI",
-    "texto": "Dona Rose tem uma tesoura. E *zero paciência* pra desculpa."
+    "personagem": "ROSE",
+    "texto": "Vai sim. De *cabeça erguida*."
    },
    {
     "cena": 10,
     "personagem": "TATI",
-    "texto": "Tudo que falta: *quatrocentos reais*."
+    "texto": "Dona Rose tem uma tesoura. E *zero paciência* pra desculpa."
    },
    {
     "cena": 11,
     "personagem": "TATI",
-    "texto": "Quem vai me dar *quatrocentos*?"
+    "texto": "Tudo que falta: *quatrocentos reais*."
    },
    {
     "cena": 12,
-    "personagem": "ROSE",
-    "texto": "*Eles*, ó. Quem tá vendo agora."
+    "personagem": "TATI",
+    "texto": "Quem vai me dar *quatrocentos*?"
    },
    {
     "cena": 13,
     "personagem": "ROSE",
-    "texto": "E lê o *verso* desse convite."
+    "texto": "*Eles*, ó. Quem tá vendo agora."
    },
    {
     "cena": 14,
-    "personagem": "TATI",
-    "texto": "Atrás do convite, a letra *dela*."
+    "personagem": "ROSE",
+    "texto": "E lê o *verso* desse convite."
    },
    {
     "cena": 15,
     "personagem": "TATI",
-    "texto": "Ela quer *me ver*?"
+    "texto": "Atrás do convite, a letra *dela*."
    },
    {
     "cena": 16,
     "personagem": "TATI",
-    "texto": "A: cabelo com a Rose agora. Mas o vestido *fica pra depois*."
+    "texto": "Ela quer *me ver*?"
    },
    {
     "cena": 17,
     "personagem": "TATI",
-    "texto": "B: guarda pro vestido. E o cabelo fica pra *última hora*."
+    "texto": "A: cabelo com a Rose agora. Mas o vestido *fica pra depois*."
    },
    {
     "cena": 18,
+    "personagem": "TATI",
+    "texto": "B: guarda pro vestido. E o cabelo fica pra *última hora*."
+   },
+   {
+    "cena": 19,
     "personagem": "TATI",
     "texto": "Comenta *A ou B*. Compartilhar vale *vinte* pra mim."
    }

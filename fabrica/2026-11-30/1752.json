@@ -5,7 +5,7 @@
  "historia": "linda-ate-sabado",
  "titulo": "Linda Até Sábado",
  "parte": 1,
- "status": "produzido",
+ "status": "aprovado",
  "votacao": true,
  "tipo": "meta",
  "final": false,
@@ -17,8 +17,8 @@
   "unica": {
    "resumo": "Tati, R$ 0, recebe o convite do casamento da ex-melhor amiga (sábado 16h, 5 dias); Dona Rose a empurra a ir e mostra o verso do convite: 'Me perdoa? — V.'; votação de como gastar o 1º dinheiro: cabelo (R$ 80) ou vestido (R$ 150).",
    "retomada_gancho": "— (Parte 1: regra do jogo em 1 frase + etiqueta com os valores; saldo R$ 0)",
-   "cenas": 18,
-   "palavras": 145,
+   "cenas": 19,
+   "palavras": 143,
    "duracao_alvo_s": "45-60",
    "momento_zoom_tensao": "cenas 1, 2, 3, 5, 7, 8, 10, 11, 12, 14, 15, 16",
    "cenas_relogio": "cena 2 placa 'SALDO · R$ 0'; cena 3 celular 'SEG · 07:10'; cena 5 espelho '5 DIAS'; cena 6 placa 'FALTAM 5 DIAS' + etiqueta 'SÁBADO · 16H'; cena 10 lista com preços",
@@ -29,6 +29,7 @@
    "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/capa1.jpg",
    "cenarios": [
     "banheiro",
+    "brecho",
     "cozinha",
     "escuro",
     "lanchonete",
@@ -130,17 +131,41 @@
        {
         "texto": "CURTIU · R$ 1",
         "x": 615,
-        "y": 1000,
+        "y": 1080,
         "cor": [
          20,
          140,
          60
         ]
-       },
+       }
+      ],
+      "text": "Cada curtida sua me dá *um real*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 4
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
        {
         "texto": "COMENTOU · R$ 5",
-        "x": 615,
-        "y": 1140,
+        "x": 500,
+        "y": 710,
         "cor": [
          20,
          140,
@@ -149,8 +174,8 @@
        },
        {
         "texto": "COMPARTILHOU · R$ 20",
-        "x": 615,
-        "y": 1280,
+        "x": 500,
+        "y": 850,
         "cor": [
          20,
          140,
@@ -158,7 +183,7 @@
         ]
        }
       ],
-      "text": "Cada curtida sua me dá *um real*. Comentário, cinco. Compartilhar, *vinte*."
+      "text": "Comentário, *cinco*. Compartilhar, *vinte*."
      },
      {
       "bg": "escuro",
@@ -170,7 +195,8 @@
         "Vanessa & Ruan",
         "!SÁBADO · 16H",
         "Traje: esporte fino"
-       ]
+       ],
+       "y": 640
       },
       "text": "Chegou hoje, sete e dez. Da minha *ex-melhor amiga*."
      },
@@ -281,7 +307,7 @@
       "linhas": [
        {
         "voz": "ROSE",
-        "texto": "Vai sim. E vai *de cabeça erguida*."
+        "texto": "Vai sim. De *cabeça erguida*."
        }
       ]
      },
@@ -418,7 +444,9 @@
         "Tati, você é a única",
         "que eu quero lá.",
         "!Me perdoa? — V."
-       ]
+       ],
+       "y": 820,
+       "grande": true
       },
       "text": "Atrás do convite, a letra *dela*."
      },
@@ -480,7 +508,7 @@
       ]
      },
      {
-      "bg": "mercadinho",
+      "bg": "brecho",
       "bg_params": {
        "texto": "BRECHÓ DA KEL",
        "hora": "dia"
@@ -499,7 +527,15 @@
         ]
        }
       ],
-      "text": "B: guarda pro vestido. E o cabelo fica pra *última hora*."
+      "text": "B: guarda pro vestido. E o cabelo fica pra *última hora*.",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ]
      },
      {
       "bg": "lanchonete",
@@ -518,7 +554,7 @@
        {
         "texto": "A · CABELO · R$ 80",
         "x": 615,
-        "y": 640,
+        "y": 740,
         "cor": [
          200,
          20,
@@ -528,7 +564,7 @@
        {
         "texto": "B · VESTIDO · R$ 150",
         "x": 615,
-        "y": 800,
+        "y": 890,
         "cor": [
          30,
          90,
@@ -551,13 +587,14 @@
    },
    "roteiro": [
     "Sábado, quatro da tarde, minha ex-melhor amiga casa. Eu tenho zero reais.",
-    "Cada curtida sua me dá um real. Comentário, cinco. Compartilhar, vinte.",
+    "Cada curtida sua me dá um real.",
+    "Comentário, cinco. Compartilhar, vinte.",
     "Chegou hoje, sete e dez. Da minha ex-melhor amiga.",
     "A Vanessa vendeu a minha receita. Abriu a confeitaria sem mim.",
     "Olha eu. Cabelo de três meses. Uniforme manchado.",
     "Faltam cinco dias. E eu nem tenho sapato.",
     "TATI: Eu não vou. Não vou.",
-    "ROSE: Vai sim. E vai de cabeça erguida.",
+    "ROSE: Vai sim. De cabeça erguida.",
     "Dona Rose tem uma tesoura. E zero paciência pra desculpa.",
     "Tudo que falta: quatrocentos reais.",
     "TATI: Quem vai me dar quatrocentos?",
@@ -570,7 +607,7 @@
     "Comenta A ou B. Compartilhar vale vinte pra mim."
    ],
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/parte1.mp4",
-   "duracao": 57.5
+   "duracao": 57.6
   }
  },
  "problemas": [
@@ -586,5 +623,61 @@
  "produzido_em": "2026-11-30T18:03:00Z",
  "anteriormente": false,
  "placar_parcial": "Parte 1: sem votação anterior (versão única). Votos A/B (cabelo x vestido) começam nos comentários deste post. Saldo R$ 0.",
- "regras_virais": "Produção 30/11: cena 1 reescrita p/ conflito + detalhe concreto ('Sábado, quatro da tarde, minha ex-melhor amiga casa. Eu tenho zero reais.'), combinando com o banner do convite; regra do jogo passou para a cena 2 ('Cada curtida sua me dá um real. Comentário, cinco. Compartilhar, vinte.') com 3 etiquetas verdes de valor; cena 3 'Chegou hoje, sete e dez…'; cena 4 ≤12 palavras; cena 6 com fato novo ('Faltam cinco dias. E eu nem tenho sapato.'); cena 11 ganhou etiqueta 'FALTAM R$ 400'; a cena final (15 palavras) virou 3 cenas: A com custo (cabelo agora, vestido fica pra depois), B com custo no brechó da Kel (cabelo fica pra última hora), chamada 'Comenta A ou B. Compartilhar vale vinte pra mim.' + cartão 'O QUE VOCÊ FARIA?'. R1 banner CONVITE · VANESSA & RUAN / CASAMENTO · SÁBADO 16H em 0,0 s com rosto da Tati; R2 falas de 3–6 palavras; R3 câmera em movimento em todas; R4 Tati em jogo na cena; R5 etiquetas A · CABELO · R$ 80 / B · VESTIDO · R$ 150 + cartão final; R6 57,5 s, 18 cenas, 145 palavras; R7 história nova em 1ª pessoa falando com o público (formato META, mantido do plano); R8 'Manda pra amiga que nunca te deixou ir mal arrumada'. Relógio/contador: SALDO R$ 0, SEG 07:10, 5 DIAS, FALTAM 5 DIAS + SÁBADO 16H, FALTAM R$ 400."
+ "regras_virais": "Produção 30/11: cena 1 reescrita p/ conflito + detalhe concreto ('Sábado, quatro da tarde, minha ex-melhor amiga casa. Eu tenho zero reais.'), combinando com o banner do convite; regra do jogo passou para a cena 2 ('Cada curtida sua me dá um real. Comentário, cinco. Compartilhar, vinte.') com 3 etiquetas verdes de valor; cena 3 'Chegou hoje, sete e dez…'; cena 4 ≤12 palavras; cena 6 com fato novo ('Faltam cinco dias. E eu nem tenho sapato.'); cena 11 ganhou etiqueta 'FALTAM R$ 400'; a cena final (15 palavras) virou 3 cenas: A com custo (cabelo agora, vestido fica pra depois), B com custo no brechó da Kel (cabelo fica pra última hora), chamada 'Comenta A ou B. Compartilhar vale vinte pra mim.' + cartão 'O QUE VOCÊ FARIA?'. R1 banner CONVITE · VANESSA & RUAN / CASAMENTO · SÁBADO 16H em 0,0 s com rosto da Tati; R2 falas de 3–6 palavras; R3 câmera em movimento em todas; R4 Tati em jogo na cena; R5 etiquetas A · CABELO · R$ 80 / B · VESTIDO · R$ 150 + cartão final; R6 57,5 s, 18 cenas, 145 palavras; R7 história nova em 1ª pessoa falando com o público (formato META, mantido do plano); R8 'Manda pra amiga que nunca te deixou ir mal arrumada'. Relógio/contador: SALDO R$ 0, SEG 07:10, 5 DIAS, FALTAM 5 DIAS + SÁBADO 16H, FALTAM R$ 400.",
+ "anteriormente_ok": "não se aplica (Parte 1)",
+ "regras_virais_ok": {
+  "1_frase1_conflito": "ok",
+  "2_sem_curriculo": "ok",
+  "3_fato_novo_15s": "ok",
+  "4_relogio_na_tela": "ok (SALDO R$ 0, SEG 07:10, 5 DIAS, FALTAM 5 DIAS + SÁBADO 16H, FALTAM R$ 400)",
+  "5_celular_papel": "corrigido (celular e bilhete movidos para baixo da marca @: '07:10' e '— V.' estavam cobertos; bilhete com letra grande)",
+  "6_virada": "ok (Dona Rose manda ler o verso: 'Me perdoa? — V.')",
+  "7_chamada_A_ou_B": "ok",
+  "8_legenda": "ok",
+  "9_primeiro_quadro": "ok (rosto da Tati + banner do convite em 0,0 s, fala em 0,0 s; sem faixas de votação)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "corrigido (fala da Rose 7→5 palavras: 'Vai sim. De cabeça erguida.')",
+  "R3": "ok",
+  "R4": "ok",
+  "R5": "ok (etiquetas A·CABELO·R$ 80 / B·VESTIDO·R$ 150 + cartão final O QUE VOCÊ FARIA?)",
+  "R6": "ok (57,6 s)",
+  "R7": "não se aplica (formato META do dono: Tati fala em 1ª pessoa direto com o público, 'cada curtida sua')",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "antes": 8,
+  "itens": {
+   "a_parada_do_dedo": 2,
+   "b_gancho": 2,
+   "c_ritmo_3_15s": 2,
+   "d_curiosidade": 2,
+   "e_final_envio": 1
+  },
+  "motivo": "Banner do convite + rosto + fala em 0,0 s; frase 1 com prazo e R$ 0; depois do corte a cena 2 (4,7 s, regra do jogo) virou 2 planos (placa SALDO + close com etiquetas), cortes de 1,5–4 s. Final: virada forte (bilhete da Vanessa), mas 3 cenas de opções depois dela diluem o impacto e o 'Manda pra...' só está na legenda (e=1). Antes da correção: c=1 (2 cenas de 4,7 s seguidas) → 8."
+ },
+ "controle_qualidade": {
+  "feito_em": "2026-11-30T19:45:00Z",
+  "resultado": "aprovado com correções",
+  "checado": [
+   "ficha x cartaz embreve1.jpg: Linda Até Sábado, Parte 1, Tati (mesmo físico e cenário lanchonete) — ok",
+   "quadro de cada cena (19 cenas + cartão final) olhado: rostos com 1 boca e 2 olhos, legendas e etiquetas no lugar",
+   "cenários: cena 17 (opção B) era 'mercadinho' com prateleiras de mercado e sem personagem → criado cenário 'brecho' em cenarios.py (araras de vestidos, espelho, bandeirolas, letreiro BRECHÓ DA KEL) com a Tati",
+   "legibilidade: marca @mundoemhistorias cobria '07:10' no celular e '— V.' no bilhete → celular ganhou parâmetro y no engine (padrão inalterado) e props movidos",
+   "ritmo: cena 2 (4,7 s) dividida em 2 planos; 19 cenas de 1,5–4,7 s; nenhuma cena seguida igual",
+   "cena final (chamada) com etiquetas A/B sem encostar no título; cartão O QUE VOCÊ FARIA? no fim",
+   "render com tools/sobreposicoes.py (banner, etiquetas e cartão final); render_part.py sozinho perde as sobreposições",
+   "áudio: 57,6 s, com áudio, fala em 0,0 s, nenhum silêncio > 0,8 s; vozes Tati/Rose iguais às travadas",
+   "preparar.py sem erro (aviso: 143 palavras, abaixo de 190 — vale o alvo 45–60 s da referência 25/11); checar_catalogos ok",
+   "coerência: Parte 1 de história nova, saldo R$ 0 (sem número inventado), legenda sem 'ninguém votou', sem pedido de dinheiro real",
+   "links raw do vídeo e da capa: 200 (conferido depois do push)"
+  ],
+  "avisos": [
+   "'PARTE 1/6' na faixa do topo: história de META pode passar da Parte 6 (motor usa total 6) — sugestão para o Planejamento",
+   "o selo 'PARTE 1/6 · LINDA ATÉ SÁBADO' encosta no neon LANCHES 24H e no texto do espelho; legível, não mexido (cenário da capa travado pelo cartaz)",
+   "Dona Rose com pitch 0.92 (manual pede ≥0.93): voz travada, não alterada"
+  ]
+ }
 }

@@ -1391,6 +1391,50 @@ def teleferico(p):
     return img
 
 
+def brecho(p):
+    """Brechó / loja de roupas: araras com vestidos, manequim, espelho de corpo e letreiro."""
+    img = sala(_sem_cor(p), (236, 206, 214), (150, 104, 84))
+    d = ImageDraw.Draw(img)
+    cor = _p(p, "cor", (190, 60, 120))
+    for x in range(0, E.BW, 90):  # papel de parede listrado
+        d.rectangle([x, 300, x + 40, 1470], fill=(228, 194, 204))
+    d.rectangle([0, 110, E.BW, 300], fill=cor)
+    txt(d, (E.BW // 2, 205), p.get("texto", "BRECHÓ"), E.BW - 160, 110, (255, 255, 255), 6)
+    for x in range(40, E.BW, 120):  # bandeirolas
+        d.polygon([(x, 300), (x + 90, 300), (x + 45, 370)], fill=[(250, 210, 60), (255, 255, 255), (60, 170, 200)][(x // 120) % 3])
+    rng = random.Random(p.get("seed", 5))
+    pal = [(170, 40, 120), (40, 110, 200), (230, 180, 40), (40, 150, 110), (220, 80, 70), (120, 70, 170), (250, 250, 250), (30, 30, 40)]
+
+    def arara(x0, x1, y):
+        d.rectangle([x0, y - 8, x1, y + 8], fill=(150, 150, 160))
+        d.rectangle([x0 - 6, y, x0 + 10, 1470], fill=(130, 130, 140))
+        d.rectangle([x1 - 10, y, x1 + 6, 1470], fill=(130, 130, 140))
+        x = x0 + 30
+        while x < x1 - 50:
+            w = rng.randint(70, 100)
+            c = rng.choice(pal)
+            d.arc([x + w // 2 - 18, y - 30, x + w // 2 + 18, y + 6], 180, 360, fill=(90, 90, 100), width=5)
+            if rng.random() < 0.6:  # vestido
+                h = rng.randint(380, 520)
+                d.polygon([(x + 18, y + 20), (x + w - 18, y + 20), (x + w + 14, y + h), (x - 14, y + h)], fill=c, outline=sh(c, 0.7))
+                d.rectangle([x + 10, y + h * 0.32, x + w - 10, y + h * 0.32 + 14], fill=sh(c, 0.75))
+            else:  # camisa
+                h = rng.randint(240, 320)
+                d.rounded_rectangle([x, y + 20, x + w, y + h], 14, fill=c, outline=sh(c, 0.7), width=3)
+            d.rectangle([x + w - 30, y + 60, x + w - 6, y + 96], fill=(255, 250, 230))  # etiqueta de preço
+            x += w - 22
+
+    arara(30, 470, 640)
+    arara(E.BW - 470, E.BW - 30, 640)
+    # espelho de corpo inteiro ao fundo, no centro (atrás da personagem)
+    d.rounded_rectangle([E.BW // 2 - 150, 520, E.BW // 2 + 150, 1440], 150, fill=(205, 222, 232), outline=(200, 160, 70), width=16)
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(lay).polygon([(E.BW // 2 - 110, 620), (E.BW // 2 - 30, 620), (E.BW // 2 - 110, 1100)], fill=(255, 255, 255, 90))
+    img.alpha_composite(lay)
+    E.glow(img, (E.BW // 2, 420), 420, (255, 230, 200), 80)
+    return img
+
+
 FUNCOES = {
     "cozinha": cozinha, "sala_estar": sala_estar, "banheiro": banheiro, "porao": porao, "sotao": sotao,
     "hospital_quarto": hospital, "delegacia": delegacia, "escritorio": escritorio, "biblioteca": biblioteca,
@@ -1401,7 +1445,7 @@ FUNCOES = {
     "beco": beco, "telhado": telhado, "fazenda": fazenda, "casa": casa,
     "corredor_escola": corredor_escola, "sala_escola": sala_escola,
     "elevador_dentro": elevador_dentro, "painel_elevador": painel_elevador,
-    "torre_dentro": torre_dentro, "teleferico": teleferico,
+    "torre_dentro": torre_dentro, "teleferico": teleferico, "brecho": brecho,
 }
 
 CENARIOS = {
@@ -1441,6 +1485,7 @@ CENARIOS = {
     "painel_elevador": {"o_que": "close no painel de botões do elevador (20 a -1) com visor", "extras": "floor = andar no visor; botao = botão novo aceso em vermelho (ex.: \"-2\")"},
     "torre_dentro": {"o_que": "dentro da torre do relógio: mostrador gigante por dentro com luz atravessando, engrenagens, vigas e escada", "extras": "relogio_hora \"17:59\" (ponteiro vermelho); hora noite = luz fria"},
     "teleferico": {"o_que": "teleférico sobre o vale, visto pela janela da cabine 8: torre de treliça com escada amarela, cabos, cabines numeradas (6 azul, 7 vermelha), rio e árvores lá embaixo", "extras": "texto = placa da torre (ex.: TORRE 3); cabine7 = normal | caindo | sem; y_queda = altura da cabine caindo; x7/x6/torre_x = posições; moldura = false tira a janela da cabine (POV); hora padrão tarde"},
+    "brecho": {"o_que": "brechó / loja de roupas: araras com vestidos e camisas com etiqueta de preço, espelho de corpo inteiro, bandeirolas e letreiro", "extras": "texto = letreiro (padrão BRECHÓ); cor = cor do letreiro"},
     "casa": {"o_que": "casa de rua com telhado, varanda, janelas com cortina, cerca, árvore e poste", "extras": "texto = número da casa; cor = parede; porta = cor da porta; luz apagada = janela da direita apagada"},
 }
 

@@ -479,7 +479,7 @@ def prop_layer(prop):
                 d.line([x0 + 50, y + 30, x0 + pw - 60, y + 30], fill=(40, 30, 30), width=6)
             y += 100 if prop.get("grande") else 78
     elif kind == "celular":
-        x0, y0, pw, ph = BW // 2 - 280, 460, 560, 1040
+        x0, y0, pw, ph = BW // 2 - 280, int(prop.get("y", 460)), 560, 1040
         d.rounded_rectangle([x0, y0, x0 + pw, y0 + ph], 60, fill=(14, 14, 18), outline=(80, 80, 90), width=10)
         d.rounded_rectangle([x0 + 26, y0 + 70, x0 + pw - 26, y0 + ph - 60], 30, fill=(30, 36, 50))
         f = font(MONT, 52, True)

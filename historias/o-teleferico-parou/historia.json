@@ -95,7 +95,7 @@
         "mouth": "o"
        }
       ],
-      "text": "Cinco e vinte. O teleférico parou a *oitenta metros* do chão."
+      "text": "Cinco e vinte. Sua cabine parou a *oitenta metros* do chão."
      },
      {
       "bg": "elevador",
@@ -141,7 +141,7 @@
         ]
        }
       ],
-      "text": "Na frente, a cabine sete rangeu. E o cabo *estalou*."
+      "text": "Na sua frente, a cabine sete rangeu. E o cabo *estalou*."
      },
      {
       "bg": "teleferico",
@@ -234,7 +234,16 @@
        "type": "placa",
        "title": "RÁDIO · CANAL 3"
       },
-      "text": "Aí o rádio da cabine *chiou*."
+      "text": "Aí o rádio da cabine *chiou*.",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 1.0,
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ]
      },
      {
       "bg": "parque_diversoes",
@@ -254,7 +263,8 @@
         "voz": "TONICO",
         "texto": "Cabine oito, *esperem*. Quarenta minutos."
        }
-      ]
+      ],
+      "tv_hora": "17:22"
      },
      {
       "bg": "elevador",
@@ -266,7 +276,16 @@
        "type": "placa",
        "title": "ESPERA · 40:00"
       },
-      "text": "Quarenta minutos. Com o cabo *rangendo* em cima."
+      "text": "Quarenta minutos. Com o cabo *rangendo* em cima.",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 1.0,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ]
      },
      {
       "bg": "teleferico",
@@ -287,7 +306,7 @@
         ]
        }
       ],
-      "text": "Do lado, a torre três. Uma escada. *Quinze metros* pelo cabo."
+      "text": "Do seu lado, a torre três. Uma escada. *Quinze metros* pelo cabo."
      },
      {
       "bg": "elevador",
@@ -348,7 +367,23 @@
        "type": "placa",
        "title": "17:24 · ESPERA 36:00"
       },
-      "text": "A cabine desceu *um palmo*. Sozinha."
+      "text": "A cabine desceu *um palmo*. Sozinha.",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.25,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       },
+       {
+        "ref": "BIA",
+        "x": 0.7,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ]
      },
      {
       "bg": "parque_diversoes",
@@ -368,7 +403,8 @@
         "voz": "TONICO",
         "texto": "Bia, segura firme. *Já tô indo*."
        }
-      ]
+      ],
+      "tv_hora": "17:24"
      },
      {
       "bg": "elevador",
@@ -382,14 +418,14 @@
       "chars": [
        {
         "ref": "PAULO",
-        "x": 0.21,
+        "x": 0.3,
         "eyes": "arregalado",
         "brows": "surpreso",
         "mouth": "o"
        },
        {
         "ref": "BIA",
-        "x": 0.67,
+        "x": 0.7,
         "brows": "surpreso",
         "mouth": "o"
        }
@@ -427,7 +463,7 @@
         ]
        }
       ],
-      "text": "Escada pelo cabo, ou esperar o cabo ceder? Comenta *A ou B*."
+      "text": "Você desce pela escada, ou espera o cabo ceder? Comenta *A ou B*."
      }
     ],
     "caption": "O teleférico parou a 80 metros… e a cabine da frente acabou de cair. 🚡\nO Teleférico Parou · Parte 1 · história de suspense em partes onde VOCÊ decide\n\nComo o operador sabia o nome da Bia? Teoria aqui 👇\n\n🅰️ Descer a escada da torre: 15 m pendurado no cabo, com uma criança chorando\n🅱️ Esperar 36 minutos: confiar numa voz que ninguém conhece, com o cabo cedendo\nA mais votada decide a Parte 2.\n\nManda pra quem tem medo de altura 😬\n\nA Parte 2 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#suspense #teleferico #vocedecide"

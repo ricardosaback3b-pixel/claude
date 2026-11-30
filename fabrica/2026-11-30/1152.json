@@ -5,7 +5,7 @@
  "historia": "o-teleferico-parou",
  "titulo": "O Teleférico Parou",
  "parte": 1,
- "status": "produzido",
+ "status": "aprovado",
  "votacao": true,
  "tipo": "votacao",
  "final": false,
@@ -108,7 +108,7 @@
         "mouth": "o"
        }
       ],
-      "text": "Cinco e vinte. O teleférico parou a *oitenta metros* do chão."
+      "text": "Cinco e vinte. Sua cabine parou a *oitenta metros* do chão."
      },
      {
       "bg": "elevador",
@@ -154,7 +154,7 @@
         ]
        }
       ],
-      "text": "Na frente, a cabine sete rangeu. E o cabo *estalou*."
+      "text": "Na sua frente, a cabine sete rangeu. E o cabo *estalou*."
      },
      {
       "bg": "teleferico",
@@ -247,7 +247,16 @@
        "type": "placa",
        "title": "RÁDIO · CANAL 3"
       },
-      "text": "Aí o rádio da cabine *chiou*."
+      "text": "Aí o rádio da cabine *chiou*.",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 1.0,
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ]
      },
      {
       "bg": "parque_diversoes",
@@ -267,7 +276,8 @@
         "voz": "TONICO",
         "texto": "Cabine oito, *esperem*. Quarenta minutos."
        }
-      ]
+      ],
+      "tv_hora": "17:22"
      },
      {
       "bg": "elevador",
@@ -279,7 +289,16 @@
        "type": "placa",
        "title": "ESPERA · 40:00"
       },
-      "text": "Quarenta minutos. Com o cabo *rangendo* em cima."
+      "text": "Quarenta minutos. Com o cabo *rangendo* em cima.",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 1.0,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ]
      },
      {
       "bg": "teleferico",
@@ -300,7 +319,7 @@
         ]
        }
       ],
-      "text": "Do lado, a torre três. Uma escada. *Quinze metros* pelo cabo."
+      "text": "Do seu lado, a torre três. Uma escada. *Quinze metros* pelo cabo."
      },
      {
       "bg": "elevador",
@@ -361,7 +380,23 @@
        "type": "placa",
        "title": "17:24 · ESPERA 36:00"
       },
-      "text": "A cabine desceu *um palmo*. Sozinha."
+      "text": "A cabine desceu *um palmo*. Sozinha.",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.25,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       },
+       {
+        "ref": "BIA",
+        "x": 0.7,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ]
      },
      {
       "bg": "parque_diversoes",
@@ -381,7 +416,8 @@
         "voz": "TONICO",
         "texto": "Bia, segura firme. *Já tô indo*."
        }
-      ]
+      ],
+      "tv_hora": "17:24"
      },
      {
       "bg": "elevador",
@@ -395,14 +431,14 @@
       "chars": [
        {
         "ref": "PAULO",
-        "x": 0.21,
+        "x": 0.3,
         "eyes": "arregalado",
         "brows": "surpreso",
         "mouth": "o"
        },
        {
         "ref": "BIA",
-        "x": 0.67,
+        "x": 0.7,
         "brows": "surpreso",
         "mouth": "o"
        }
@@ -440,7 +476,7 @@
         ]
        }
       ],
-      "text": "Escada pelo cabo, ou esperar o cabo ceder? Comenta *A ou B*."
+      "text": "Você desce pela escada, ou espera o cabo ceder? Comenta *A ou B*."
      }
     ],
     "caption": "O teleférico parou a 80 metros… e a cabine da frente acabou de cair. 🚡\nO Teleférico Parou · Parte 1 · história de suspense em partes onde VOCÊ decide\n\nComo o operador sabia o nome da Bia? Teoria aqui 👇\n\n🅰️ Descer a escada da torre: 15 m pendurado no cabo, com uma criança chorando\n🅱️ Esperar 36 minutos: confiar numa voz que ninguém conhece, com o cabo cedendo\nA mais votada decide a Parte 2.\n\nManda pra quem tem medo de altura 😬\n\nA Parte 2 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#suspense #teleferico #vocedecide"
@@ -499,7 +535,7 @@
         "mouth": "o"
        }
       ],
-      "text": "Cinco e vinte. O teleférico parou a *oitenta metros* do chão."
+      "text": "Cinco e vinte. Sua cabine parou a *oitenta metros* do chão."
      },
      {
       "bg": "elevador",
@@ -545,7 +581,7 @@
         ]
        }
       ],
-      "text": "Na frente, a cabine sete rangeu. E o cabo *estalou*."
+      "text": "Na sua frente, a cabine sete rangeu. E o cabo *estalou*."
      },
      {
       "bg": "teleferico",
@@ -638,7 +674,16 @@
        "type": "placa",
        "title": "RÁDIO · CANAL 3"
       },
-      "text": "Aí o rádio da cabine *chiou*."
+      "text": "Aí o rádio da cabine *chiou*.",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 1.0,
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ]
      },
      {
       "bg": "parque_diversoes",
@@ -658,7 +703,8 @@
         "voz": "TONICO",
         "texto": "Cabine oito, *esperem*. Quarenta minutos."
        }
-      ]
+      ],
+      "tv_hora": "17:22"
      },
      {
       "bg": "elevador",
@@ -670,7 +716,16 @@
        "type": "placa",
        "title": "ESPERA · 40:00"
       },
-      "text": "Quarenta minutos. Com o cabo *rangendo* em cima."
+      "text": "Quarenta minutos. Com o cabo *rangendo* em cima.",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 1.0,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ]
      },
      {
       "bg": "teleferico",
@@ -691,7 +746,7 @@
         ]
        }
       ],
-      "text": "Do lado, a torre três. Uma escada. *Quinze metros* pelo cabo."
+      "text": "Do seu lado, a torre três. Uma escada. *Quinze metros* pelo cabo."
      },
      {
       "bg": "elevador",
@@ -752,7 +807,23 @@
        "type": "placa",
        "title": "17:24 · ESPERA 36:00"
       },
-      "text": "A cabine desceu *um palmo*. Sozinha."
+      "text": "A cabine desceu *um palmo*. Sozinha.",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.25,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       },
+       {
+        "ref": "BIA",
+        "x": 0.7,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ]
      },
      {
       "bg": "parque_diversoes",
@@ -772,7 +843,8 @@
         "voz": "TONICO",
         "texto": "Bia, segura firme. *Já tô indo*."
        }
-      ]
+      ],
+      "tv_hora": "17:24"
      },
      {
       "bg": "elevador",
@@ -786,14 +858,14 @@
       "chars": [
        {
         "ref": "PAULO",
-        "x": 0.21,
+        "x": 0.3,
         "eyes": "arregalado",
         "brows": "surpreso",
         "mouth": "o"
        },
        {
         "ref": "BIA",
-        "x": 0.67,
+        "x": 0.7,
         "brows": "surpreso",
         "mouth": "o"
        }
@@ -831,7 +903,7 @@
         ]
        }
       ],
-      "text": "Escada pelo cabo, ou esperar o cabo ceder? Comenta *A ou B*."
+      "text": "Você desce pela escada, ou espera o cabo ceder? Comenta *A ou B*."
      }
     ],
     "caption": "O teleférico parou a 80 metros… e a cabine da frente acabou de cair. 🚡\nO Teleférico Parou · Parte 1 · história de suspense em partes onde VOCÊ decide\n\nComo o operador sabia o nome da Bia? Teoria aqui 👇\n\n🅰️ Descer a escada da torre: 15 m pendurado no cabo, com uma criança chorando\n🅱️ Esperar 36 minutos: confiar numa voz que ninguém conhece, com o cabo cedendo\nA mais votada decide a Parte 2.\n\nManda pra quem tem medo de altura 😬\n\nA Parte 2 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#suspense #teleferico #vocedecide"
@@ -839,7 +911,7 @@
    "video": "videos/o-teleferico-parou/parte1.mp4",
    "video_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/parte1.mp4",
    "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/capa1.jpg",
-   "duracao": 51.8
+   "duracao": 52.0
   }
  },
  "problemas": [
@@ -855,5 +927,57 @@
  "produzido_em": "2026-11-30T12:20:00Z",
  "placar_parcial": "Parte 1: sem votação anterior (versão única). Votos de A/B começam nos comentários deste post.",
  "regras_virais": "Produção 30/11: roteiro do Planejamento já cumpria 1–8; ajustes: cena 1 encurtada p/ 10 palavras ('Cinco e vinte. O teleférico parou a oitenta metros do chão.'); cena 6 sem 'Dr.' (TTS) e ≤12 palavras ('Doutor Paulo opera às sete. A Bia tem a mãe lá embaixo.'); cena 17 ≤12 palavras com chamada 'Comenta A ou B'. R1 banner PARQUE SERRA ALTA · 17:20 / TELEFÉRICO · PANE em 0,0 s com rosto da Bia; R2 falas de 3–6 palavras; R3 todas as cenas com zoom/pan/tremor; R4 Bia em perigo na cena; R5 etiquetas CABINE 7, CABINE 7 · CAIU, ESCADA DA TORRE · 15 m, A · ESCADA · 15 m / B · ESPERAR · 36 min + cartão 'O QUE VOCÊ FARIA?'; R6 51,8 s, 17 cenas, 128 palavras; R7 POV 2ª pessoa (exteriores vistos pela janela da cabine 8); R8 'Manda pra quem tem medo de altura'. Relógio: 17:20, 17:21, 40:00, 17:24 · 36:00, 36 min.",
- "cenario_novo": "Criado bg 'teleferico' em cenarios.py (torre de treliça com escada, cabos, cabines 6 e 7, vale com rio, moldura da janela da cabine 8; cabine7 normal/caindo/sem). Usado nas cenas 3, 4, 11 e 17 no lugar de ponte de madeira/rio, que contradiziam a narração. Cena 8 passou para dentro da cabine (o rádio chia na cabine)."
+ "cenario_novo": "Criado bg 'teleferico' em cenarios.py (torre de treliça com escada, cabos, cabines 6 e 7, vale com rio, moldura da janela da cabine 8; cabine7 normal/caindo/sem). Usado nas cenas 3, 4, 11 e 17 no lugar de ponte de madeira/rio, que contradiziam a narração. Cena 8 passou para dentro da cabine (o rádio chia na cabine).",
+ "revisado_em": "2026-11-30T13:50:00Z",
+ "correcoes_revisao": [
+  "R7 (POV 2ª pessoa): a narração não tinha nenhum 'você'. Cenas 1, 3, 11 e 17 reescritas sem mudar fatos: 'Cinco e vinte. Sua cabine parou a oitenta metros do chão.' / 'Na sua frente, a cabine sete rangeu…' / 'Do seu lado, a torre três…' / 'Você desce pela escada, ou espera o cabo ceder? Comenta A ou B.'",
+  "Cenas 8, 10 e 14 eram só a placa sobre as portas vazias da cabine: agora mostram reação (Paulo; Bia; Paulo e Bia) com a placa em cima.",
+  "Cenas 9 e 15 (câmera do operador) mostravam 'CAM 03 23:59', contradizendo 17:2x: tv_hora 17:22 e 17:24.",
+  "Cena 16: personagens reposicionados (x 0,3/0,7).",
+  "Re-renderizado com tools/sobreposicoes.py (banner, etiquetas e cartão 'O QUE VOCÊ FARIA?'); 52,0 s; capa e cena de capa sem mudança."
+ ],
+ "regras_virais_ok": {
+  "1": "corrigido (frase 1 em 2ª pessoa: 'Sua cabine parou a oitenta metros', 17:20)",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (17:20, 17:21, 40:00, 17:24·36:00, 36 min; CAM corrigida p/ 17:22/17:24)",
+  "5": "ok (celular 17:21 · MÃE)",
+  "6": "ok (operador diz o nome da Bia)",
+  "7": "ok (Comenta A ou B, custos claros)",
+  "8": "ok",
+  "9": "ok (rosto da Bia + banner em 0,0 s, fala em 0,0 s, sem faixas de votação)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok (Bia, Paulo)",
+  "R5": "ok (etiquetas com números + cartão A vermelho/B azul)",
+  "R6": "ok (52,0 s)",
+  "R7": "corrigido (narração em 2ª pessoa)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "antes": 8,
+  "itens": {
+   "a_parada_do_dedo": 2,
+   "b_gancho": 2,
+   "c_ritmo": 2,
+   "d_curiosidade": 1,
+   "e_final_envio": 2
+  },
+  "motivo": "Banner TELEFÉRICO · PANE + rosto da Bia + fala em 0,0 s; gancho pessoal com hora e altura; cortes de 1–4 s com câmera sempre em movimento; final com quem sabe mais e A/B com números. d=1: a pergunta 'como ele sabe o nome?' só nasce aos 40 s (antes era b=1 por falta de 'você')."
+ },
+ "checado": [
+  "ficha x cartaz EM BREVE (nome, Parte 1, Bia com o mesmo físico)",
+  "quadro de cada cena + 0/1,5/3/6/10/15 s",
+  "cenários (cabine = 'elevador' mantido por causa da capa já publicada)",
+  "ritmo: 17 cenas + cartão, 1–4 s",
+  "áudio: 52,0 s, sem silêncios >0,6 s, fala em 0,0 s, vozes do elenco travado",
+  "coerência com a bíblia (Parte 1, operador sabe o nome)",
+  "preparar.py ok (aviso: 131 palavras)",
+  "checar_catalogos ok",
+  "links raw 200 (após push)"
+ ]
 }

@@ -38,7 +38,7 @@
    {
     "cena": 1,
     "personagem": "VOCE",
-    "texto": "Cinco e vinte. O teleférico parou a *oitenta metros* do chão."
+    "texto": "Cinco e vinte. Sua cabine parou a *oitenta metros* do chão."
    },
    {
     "cena": 2,
@@ -48,7 +48,7 @@
    {
     "cena": 3,
     "personagem": "VOCE",
-    "texto": "Na frente, a cabine sete rangeu. E o cabo *estalou*."
+    "texto": "Na sua frente, a cabine sete rangeu. E o cabo *estalou*."
    },
    {
     "cena": 4,
@@ -88,7 +88,7 @@
    {
     "cena": 11,
     "personagem": "VOCE",
-    "texto": "Do lado, a torre três. Uma escada. *Quinze metros* pelo cabo."
+    "texto": "Do seu lado, a torre três. Uma escada. *Quinze metros* pelo cabo."
    },
    {
     "cena": 12,
@@ -118,7 +118,7 @@
    {
     "cena": 17,
     "personagem": "VOCE",
-    "texto": "Escada pelo cabo, ou esperar o cabo ceder? Comenta *A ou B*."
+    "texto": "Você desce pela escada, ou espera o cabo ceder? Comenta *A ou B*."
    }
   ]
  }

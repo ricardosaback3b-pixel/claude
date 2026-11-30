@@ -5,7 +5,7 @@
  "historia": "o-sombra-da-sala-12",
  "titulo": "O Sombra da Sala 12",
  "parte": 5,
- "status": "aprovado",
+ "status": "publicado",
  "votacao": false,
  "tipo": "continua",
  "final": false,
@@ -666,5 +666,11 @@
    "cena 9: Caio acrescentado correndo no fundo do corredor sob a etiqueta; re-render com tools/sobreposicoes.py"
   ],
   "observacao": "Janela do corredor mostra céu noturno também nas cenas de manhã (padrão do cenário corredor_escola em todas as partes); deixado assim por coerência."
- }
+ },
+ "versao_escolhida": "unica",
+ "placar": "não se aplica (sem votação)",
+ "media_id": "17932645605180210",
+ "publicado_em": "2026-11-30T23:55:06Z",
+ "story_media_id": "17883909813548389",
+ "primeiro_comentario_id": "18114710297340036"
 }

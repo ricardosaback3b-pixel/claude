@@ -10,6 +10,12 @@ Ficha: teo_mascote.png. Nunca muda de físico nem de voz.
 - Outros personagens 3D já desenhados em src/Scene.tsx: Seu Bento (relojoeiro), Guarda, robô Tico (voz = mesma voz com efeito robótico, ver mkvoice/ffmpeg em ROTEIRO), pombos.
 - Variações de voz para outros personagens: mesma voz com tom mais agudo (Bia) ou mais grave (Bento, prefeito) via ffmpeg asetrate.
 
+## Tom das séries (regra do dono, 30/11)
+Cada série é marcada como LEVE ou SÉRIA na bíblia.
+- LEVE: usa gírias e memes virais do momento, no máximo 1 ou 2 por episódio, sempre na fala de um personagem (ex.: "xilindró", "blz tung tung"), nunca como o tema.
+- SÉRIA: sem gírias virais nem memes nas falas, legendas e telas; humor só em reações leves.
+- "Voltar no tempo apaga um rosto" = SÉRIA. "Cada mentira apaga uma luz" = LEVE. Teste do relógio = LEVE.
+
 ## Séries escritas para o 3D (docs do dono)
 - "Nessa cidade, voltar no tempo apaga um rosto" (6 partes, escolhida pelo dono): https://claude.ai/artifact/Bq9cHGmn3BMfisbCGoKaC2
 - "Nessa cidade, cada mentira apaga uma luz" (alternativa): https://claude.ai/artifact/S1od9b1PLnBXbob4yMoR5f

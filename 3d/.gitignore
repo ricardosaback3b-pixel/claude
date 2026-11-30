@@ -1,0 +1,4 @@
+node_modules/
+out/
+voz/*.onnx
+voz/l*.wav

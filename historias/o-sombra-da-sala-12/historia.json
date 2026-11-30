@@ -1659,7 +1659,86 @@
         "mouth": "o"
        }
       ],
-      "text": "Quinta, sete da manhã. Um dia pra suspensão. Eu fui *direto no Caio*."
+      "text": "Um dia pra *suspensão*."
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "texto": "O SOMBRA",
+       "relogio_hora": "07:00"
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "MARTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "neutra"
+       }
+      ],
+      "text": "Acham que sou *o Sombra*."
+     },
+     {
+      "bg": "corredor_escola",
+      "bg_params": {
+       "luz": "acesa",
+       "texto": "SALA 12",
+       "desvio": 0,
+       "seed": 7
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "prop": {
+       "type": "placa",
+       "title": "DEMOLIÇÃO: DEZ",
+       "y": 820
+      },
+      "text": "E a sala vai *cair*."
+     },
+     {
+      "bg": "corredor_escola",
+      "bg_params": {
+       "luz": "acesa",
+       "texto": "SAÍDA",
+       "seed": 9,
+       "desvio": -60
+      },
+      "cam": "pan_l",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "CAIO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "neutra"
+       }
+      ],
+      "text": "E o Caio tem *a estrela*."
+     },
+     {
+      "bg": "corredor_escola",
+      "bg_params": {
+       "luz": "acesa",
+       "texto": "SALA 12",
+       "desvio": 60,
+       "seed": 5
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "TEO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "neutra"
+       }
+      ],
+      "text": "Quinta, sete da manhã. Fui *direto no Caio*."
      },
      {
       "bg": "corredor_escola",
@@ -2050,7 +2129,8 @@
       "text": "Comenta PARTE SEIS pra saber *o que a chave abre*."
      }
     ],
-    "caption": "Falta 1 dia. O Caio fugiu da pergunta… e o Sombra deixou um convite na lousa. ⭐\nO Sombra da Sala 12 · Parte 5 · história de mistério na escola em partes\n\nO que você acha que a chave abre? Teoria aqui 👇\n\nManda pro amigo que copia sua lição até hoje 📓\n\nA Parte 6, a FINAL, fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#misterio #historiasempartes #escola"
+    "caption": "Falta 1 dia. O Caio fugiu da pergunta… e o Sombra deixou um convite na lousa. ⭐\nO Sombra da Sala 12 · Parte 5 · história de mistério na escola em partes\n\nO que você acha que a chave abre? Teoria aqui 👇\n\nManda pro amigo que copia sua lição até hoje 📓\n\nA Parte 6, a FINAL, fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#misterio #historiasempartes #escola",
+    "anteriormente": true
    },
    "script_antigo": {
     "cover_text": "O tênis de estrela",

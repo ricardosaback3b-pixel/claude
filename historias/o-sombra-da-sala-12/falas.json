@@ -427,90 +427,110 @@
    {
     "cena": 1,
     "personagem": "TEO",
-    "texto": "Quinta, sete da manhã. Um dia pra suspensão. Eu fui *direto no Caio*."
+    "texto": "Um dia pra *suspensão*."
    },
    {
     "cena": 2,
-    "personagem": "CAIO",
-    "texto": "Que foi, Teo? *Tá olhando* o quê?"
+    "personagem": "TEO",
+    "texto": "Acham que sou *o Sombra*."
    },
    {
     "cena": 3,
     "personagem": "TEO",
-    "texto": "A estrela no seu tênis. *É você*?"
+    "texto": "E a sala vai *cair*."
    },
    {
     "cena": 4,
-    "personagem": "CAIO",
-    "texto": "Muita gente tem estrela. *Sai fora*."
+    "personagem": "TEO",
+    "texto": "E o Caio tem *a estrela*."
    },
    {
     "cena": 5,
     "personagem": "TEO",
-    "texto": "Ele riu. Mas não me olhou *no olho*. E saiu correndo."
+    "texto": "Quinta, sete da manhã. Fui *direto no Caio*."
    },
    {
     "cena": 6,
-    "personagem": "NINA",
-    "texto": "Teo, *o caderno dele*!"
+    "personagem": "CAIO",
+    "texto": "Que foi, Teo? *Tá olhando* o quê?"
    },
    {
     "cena": 7,
     "personagem": "TEO",
-    "texto": "Ele copia o meu caderno o ano inteiro. *Aprendeu minha letra*."
+    "texto": "A estrela no seu tênis. *É você*?"
    },
    {
     "cena": 8,
-    "personagem": "TEO",
-    "texto": "E eu emprestava achando que *era favor*."
+    "personagem": "CAIO",
+    "texto": "Muita gente tem estrela. *Sai fora*."
    },
    {
     "cena": 9,
-    "personagem": "NINA",
-    "texto": "Mas ninguém se machucou. E todo mundo olhou *pra sala doze*."
+    "personagem": "TEO",
+    "texto": "Ele riu. Mas não me olhou *no olho*. E saiu correndo."
    },
    {
     "cena": 10,
-    "personagem": "TEO",
-    "texto": "Ele não quer me ferrar. Quer *salvar a sala*!"
+    "personagem": "NINA",
+    "texto": "Teo, *o caderno dele*!"
    },
    {
     "cena": 11,
-    "personagem": "MARTA",
-    "texto": "Amanhã, sete da noite. *Prova ou suspensão*."
+    "personagem": "TEO",
+    "texto": "Ele copia o meu caderno o ano inteiro. *Aprendeu minha letra*."
    },
    {
     "cena": 12,
     "personagem": "TEO",
-    "texto": "Fim da tarde. Corredor vazio. A sala doze, *destrancada*."
+    "texto": "E eu emprestava achando que *era favor*."
    },
    {
     "cena": 13,
-    "personagem": "TEO",
-    "texto": "Na lousa, o último recado do Sombra. *Um convite*."
+    "personagem": "NINA",
+    "texto": "Mas ninguém se machucou. E todo mundo olhou *pra sala doze*."
    },
    {
     "cena": 14,
     "personagem": "TEO",
-    "texto": "E embaixo, uma linha *nova*."
+    "texto": "Ele não quer me ferrar. Quer *salvar a sala*!"
    },
    {
     "cena": 15,
-    "personagem": "TEO",
-    "texto": "A chave *do ladrilho*!"
+    "personagem": "MARTA",
+    "texto": "Amanhã, sete da noite. *Prova ou suspensão*."
    },
    {
     "cena": 16,
-    "personagem": "BENTO",
-    "texto": "A diretora guarda essa chave *desde menina*."
+    "personagem": "TEO",
+    "texto": "Fim da tarde. Corredor vazio. A sala doze, *destrancada*."
    },
    {
     "cena": 17,
     "personagem": "TEO",
-    "texto": "Meu celular vibrou. Ele estava *me vendo*."
+    "texto": "Na lousa, o último recado do Sombra. *Um convite*."
    },
    {
     "cena": 18,
+    "personagem": "TEO",
+    "texto": "E embaixo, uma linha *nova*."
+   },
+   {
+    "cena": 19,
+    "personagem": "TEO",
+    "texto": "A chave *do ladrilho*!"
+   },
+   {
+    "cena": 20,
+    "personagem": "BENTO",
+    "texto": "A diretora guarda essa chave *desde menina*."
+   },
+   {
+    "cena": 21,
+    "personagem": "TEO",
+    "texto": "Meu celular vibrou. Ele estava *me vendo*."
+   },
+   {
+    "cena": 22,
     "personagem": "TEO",
     "texto": "Comenta PARTE SEIS pra saber *o que a chave abre*."
    }

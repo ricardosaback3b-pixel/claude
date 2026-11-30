@@ -13,6 +13,9 @@ O que dá para pôr no roteiro (tudo opcional; sem esses campos o vídeo sai igu
   script.cartao_escolha = {"a": "ESCADA · 40 degraus", "b": "JANELA · 3 m"}
       -> R5: cartão final "O QUE VOCÊ FARIA?" com botão A vermelho, B azul e "Comenta aqui embaixo ↓"
          no lugar da tela final (o vídeo termina ali).
+  cena.anteriormente = true
+      -> bloco "ANTERIORMENTE..." (pedido do dono 30/11, partes 2+): filtro sépia leve + faixa
+         "ANTERIORMENTE" no topo. Use em 3–4 cenas curtas logo depois da cena 1 (gancho), máx. 5 s no total.
   cena.cam = "shake" / "zoom_tremido" já fazem o tremor (R3) no motor.
 Funções soltas (banner_img, etiqueta_img, cartao_escolha_img) também servem para cartazes.
 """
@@ -119,6 +122,35 @@ def cartao_escolha_img(a, b, pergunta="O QUE VOCÊ FARIA?"):
     return im
 
 
+def faixa_anteriormente_img():
+    """Faixa "ANTERIORMENTE..." logo abaixo da faixa branca da parte."""
+    if "anteriormente" in _cache:
+        return _cache["anteriormente"]
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    f = _f(engine.ANTON, 92)
+    t = "ANTERIORMENTE..."
+    tw = f.getlength(t)
+    y = 400
+    d.rounded_rectangle([W / 2 - tw / 2 - 40, y - 64, W / 2 + tw / 2 + 40, y + 64], 26, fill=(20, 16, 12, 225),
+                        outline=(235, 205, 150, 255), width=5)
+    d.text((W / 2, y), t, font=f, fill=(245, 222, 170), anchor="mm")
+    _cache["anteriormente"] = lay
+    return lay
+
+
+def filtro_anteriormente(frame):
+    """Sépia/desaturado leve para separar a recapitulação do presente."""
+    import numpy as np
+    a = np.asarray(frame.convert("RGB")).astype(np.float32)
+    g = a @ np.array([0.299, 0.587, 0.114], dtype=np.float32)
+    sep = np.stack([g * 1.07 + 18, g * 0.95 + 8, g * 0.78], -1)
+    out = np.clip(a * 0.35 + sep * 0.65, 0, 255).astype(np.uint8)
+    im = Image.fromarray(out).convert("RGBA")
+    im.alpha_composite(faixa_anteriormente_img())
+    return im
+
+
 def instalar():
     """Liga as sobreposições no motor (só nesta execução; os arquivos do motor não mudam)."""
     import render_part
@@ -134,6 +166,10 @@ def instalar():
         for k in ("banner", "cartao_escolha"):
             if sc.get(k):
                 data["meta"][k] = sc[k]
+        for c in data["scenes"]:
+            if c.get("anteriormente"):
+                c["filtro"] = "tv"
+                c["tv_hora"] = "__ANTERIORMENTE__"  # o filtro_tv abaixo troca pela sépia + faixa
         if sc.get("banner") and not data["meta"].get("gancho_tela"):
             data["meta"]["gancho_tela"] = sc["banner"].get("titulo", " ")  # liga o desenho na cena 1
         return data
@@ -169,6 +205,14 @@ def instalar():
         _meta_atual.update(script["meta"])
         return _render(script, out_dir)
 
+    _tv = engine.filtro_tv
+
+    def filtro_tv(frame, ft, *a, **k):
+        if k.get("hora") == "__ANTERIORMENTE__":
+            return filtro_anteriormente(frame)
+        return _tv(frame, ft, *a, **k)
+
+    engine.filtro_tv = filtro_tv
     render_part.resolve = resolve
     engine.build_scene = build_scene
     engine.gancho_img = gancho_img

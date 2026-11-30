@@ -1,0 +1,125 @@
+{
+ "vozes": {
+  "VOCE": {
+   "nome": "Você",
+   "sprite": "andar_esportista",
+   "escuro": null,
+   "voz": "piper:cadu",
+   "pitch": 1.02,
+   "speed": 1.02
+  },
+  "PAULO": {
+   "nome": "Dr. Paulo",
+   "sprite": "andar_cientista",
+   "escuro": null,
+   "voz": "kokoro:pm_alex",
+   "pitch": 0.98,
+   "speed": 1.0
+  },
+  "BIA": {
+   "nome": "Bia",
+   "sprite": "andar_garota_loira",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.06
+  },
+  "TONICO": {
+   "nome": "Operador",
+   "sprite": "andar_idoso",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.94,
+   "speed": 0.9
+  }
+ },
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "VOCE",
+    "texto": "Cinco e vinte. O teleférico parou. Você está a *oitenta metros* do chão."
+   },
+   {
+    "cena": 2,
+    "personagem": "BIA",
+    "texto": "Tá balançando! *Faz parar*!"
+   },
+   {
+    "cena": 3,
+    "personagem": "VOCE",
+    "texto": "Na frente, a cabine sete rangeu. E o cabo *estalou*."
+   },
+   {
+    "cena": 4,
+    "personagem": "VOCE",
+    "texto": "A cabine sete *despencou*. Graças a Deus, vazia."
+   },
+   {
+    "cena": 5,
+    "personagem": "PAULO",
+    "texto": "Ninguém se mexe. *Ninguém*."
+   },
+   {
+    "cena": 6,
+    "personagem": "VOCE",
+    "texto": "Dr. Paulo tem uma cirurgia às sete. A Bia, uma mãe *lá embaixo*."
+   },
+   {
+    "cena": 7,
+    "personagem": "VOCE",
+    "texto": "O celular da Bia vibrou. *Era a mãe*."
+   },
+   {
+    "cena": 8,
+    "personagem": "VOCE",
+    "texto": "Aí o rádio da cabine *chiou*."
+   },
+   {
+    "cena": 9,
+    "personagem": "TONICO",
+    "texto": "Cabine oito, *esperem*. Quarenta minutos."
+   },
+   {
+    "cena": 10,
+    "personagem": "VOCE",
+    "texto": "Quarenta minutos. Com o cabo *rangendo* em cima."
+   },
+   {
+    "cena": 11,
+    "personagem": "VOCE",
+    "texto": "Do lado, a torre três. Uma escada. *Quinze metros* pelo cabo."
+   },
+   {
+    "cena": 12,
+    "personagem": "PAULO",
+    "texto": "Eu levo a menina. *Vamos agora*."
+   },
+   {
+    "cena": 13,
+    "personagem": "BIA",
+    "texto": "Eu não *consigo*!"
+   },
+   {
+    "cena": 14,
+    "personagem": "VOCE",
+    "texto": "A cabine desceu *um palmo*. Sozinha."
+   },
+   {
+    "cena": 15,
+    "personagem": "TONICO",
+    "texto": "Bia, segura firme. *Já tô indo*."
+   },
+   {
+    "cena": 16,
+    "personagem": "VOCE",
+    "texto": "Ninguém tinha falado *o nome dela* no rádio."
+   },
+   {
+    "cena": 17,
+    "personagem": "VOCE",
+    "texto": "A: a escada, pelo cabo. B: esperar, com o cabo cedendo. Comenta *A ou B*."
+   }
+  ]
+ }
+}

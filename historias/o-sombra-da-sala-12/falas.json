@@ -422,6 +422,98 @@
     "personagem": "TEO",
     "texto": "Comenta PARTE CINCO pra saber se o Caio é *o Sombra*."
    }
+  ],
+  "5": [
+   {
+    "cena": 1,
+    "personagem": "TEO",
+    "texto": "Quinta, sete da manhã. Um dia pra suspensão. Eu fui *direto no Caio*."
+   },
+   {
+    "cena": 2,
+    "personagem": "CAIO",
+    "texto": "Que foi, Teo? *Tá olhando* o quê?"
+   },
+   {
+    "cena": 3,
+    "personagem": "TEO",
+    "texto": "A estrela no seu tênis. *É você*?"
+   },
+   {
+    "cena": 4,
+    "personagem": "CAIO",
+    "texto": "Muita gente tem estrela. *Sai fora*."
+   },
+   {
+    "cena": 5,
+    "personagem": "TEO",
+    "texto": "Ele riu. Mas não me olhou *no olho*. E saiu correndo."
+   },
+   {
+    "cena": 6,
+    "personagem": "NINA",
+    "texto": "Teo, *o caderno dele*!"
+   },
+   {
+    "cena": 7,
+    "personagem": "TEO",
+    "texto": "Ele copia o meu caderno o ano inteiro. *Aprendeu minha letra*."
+   },
+   {
+    "cena": 8,
+    "personagem": "TEO",
+    "texto": "E eu emprestava achando que *era favor*."
+   },
+   {
+    "cena": 9,
+    "personagem": "NINA",
+    "texto": "Mas ninguém se machucou. E todo mundo olhou *pra sala doze*."
+   },
+   {
+    "cena": 10,
+    "personagem": "TEO",
+    "texto": "Ele não quer me ferrar. Quer *salvar a sala*!"
+   },
+   {
+    "cena": 11,
+    "personagem": "MARTA",
+    "texto": "Amanhã, sete da noite. *Prova ou suspensão*."
+   },
+   {
+    "cena": 12,
+    "personagem": "TEO",
+    "texto": "Fim da tarde. Corredor vazio. A sala doze, *destrancada*."
+   },
+   {
+    "cena": 13,
+    "personagem": "TEO",
+    "texto": "Na lousa, o último recado do Sombra. *Um convite*."
+   },
+   {
+    "cena": 14,
+    "personagem": "TEO",
+    "texto": "E embaixo, uma linha *nova*."
+   },
+   {
+    "cena": 15,
+    "personagem": "TEO",
+    "texto": "A chave *do ladrilho*!"
+   },
+   {
+    "cena": 16,
+    "personagem": "BENTO",
+    "texto": "A diretora guarda essa chave *desde menina*."
+   },
+   {
+    "cena": 17,
+    "personagem": "TEO",
+    "texto": "Meu celular vibrou. Ele estava *me vendo*."
+   },
+   {
+    "cena": 18,
+    "personagem": "TEO",
+    "texto": "Comenta PARTE SEIS pra saber *o que a chave abre*."
+   }
   ]
  }
 }

@@ -1,0 +1,128 @@
+{
+ "vozes": {
+  "TATI": {
+   "nome": "Tati",
+   "sprite": "mulher_lenco_avental",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "VANESSA": {
+   "nome": "Vanessa",
+   "sprite": "mulher_vestido_roxo",
+   "escuro": null,
+   "voz": "kokoro:mix:pf_dora*0.85+pm_alex*0.15",
+   "pitch": 1.06,
+   "speed": 1.0
+  },
+  "ROSE": {
+   "nome": "Dona Rose",
+   "sprite": "cabeleireira",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.92,
+   "speed": 0.94
+  },
+  "KEL": {
+   "nome": "Kel",
+   "sprite": "vendedora",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.06
+  },
+  "DAVI": {
+   "nome": "Davi",
+   "sprite": "garcom",
+   "escuro": null,
+   "voz": "piper:faber",
+   "pitch": 1.0,
+   "speed": 1.0
+  }
+ },
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "TATI",
+    "texto": "Nessa história, cada curtida sua vale *um real* pra mim."
+   },
+   {
+    "cena": 2,
+    "personagem": "TATI",
+    "texto": "Comentou, cinco. Compartilhou, *vinte*. E eu tenho zero."
+   },
+   {
+    "cena": 3,
+    "personagem": "TATI",
+    "texto": "Hoje cedo chegou isso. Da minha *ex-melhor amiga*."
+   },
+   {
+    "cena": 4,
+    "personagem": "TATI",
+    "texto": "A Vanessa vendeu a *minha receita* de bolo. E abriu a confeitaria sozinha."
+   },
+   {
+    "cena": 5,
+    "personagem": "TATI",
+    "texto": "Olha eu. Cabelo de três meses. Uniforme *manchado*."
+   },
+   {
+    "cena": 6,
+    "personagem": "TATI",
+    "texto": "Saldo zero. Casamento no sábado. *Cinco dias*."
+   },
+   {
+    "cena": 7,
+    "personagem": "TATI",
+    "texto": "Eu não vou. *Não vou*."
+   },
+   {
+    "cena": 8,
+    "personagem": "ROSE",
+    "texto": "Vai sim. E vai *de cabeça erguida*."
+   },
+   {
+    "cena": 9,
+    "personagem": "TATI",
+    "texto": "Dona Rose tem uma tesoura. E *zero paciência* pra desculpa."
+   },
+   {
+    "cena": 10,
+    "personagem": "TATI",
+    "texto": "Tudo que falta: *quatrocentos reais*."
+   },
+   {
+    "cena": 11,
+    "personagem": "TATI",
+    "texto": "Quem vai me dar *quatrocentos*?"
+   },
+   {
+    "cena": 12,
+    "personagem": "ROSE",
+    "texto": "*Eles*, ó. Quem tá vendo agora."
+   },
+   {
+    "cena": 13,
+    "personagem": "ROSE",
+    "texto": "E lê o *verso* desse convite."
+   },
+   {
+    "cena": 14,
+    "personagem": "TATI",
+    "texto": "Atrás do convite, a letra *dela*."
+   },
+   {
+    "cena": 15,
+    "personagem": "TATI",
+    "texto": "Ela quer *me ver*?"
+   },
+   {
+    "cena": 16,
+    "personagem": "TATI",
+    "texto": "A: cabelo primeiro. B: guardar pro vestido. Comenta *A ou B*. Compartilhar vale *vinte*!"
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "slug": "o-teleferico-parou",
+ "titulo": "O Teleférico Parou",
+ "estilo": "andar",
+ "narrador": "VOCE",
+ "status": "ativa",
+ "personagens": {
+  "VOCE": {
+   "nome": "Você",
+   "sprite": "andar_esportista",
+   "escuro": null,
+   "voz": "piper:cadu",
+   "pitch": 1.02,
+   "speed": 1.02
+  },
+  "PAULO": {
+   "nome": "Dr. Paulo",
+   "sprite": "andar_cientista",
+   "escuro": null,
+   "voz": "kokoro:pm_alex",
+   "pitch": 0.98,
+   "speed": 1.0
+  },
+  "BIA": {
+   "nome": "Bia",
+   "sprite": "andar_garota_loira",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.06
+  },
+  "TONICO": {
+   "nome": "Operador",
+   "sprite": "andar_idoso",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.94,
+   "speed": 0.9
+  }
+ }
+}

@@ -1,0 +1,494 @@
+{
+ "slug": "o-teleferico-parou",
+ "titulo": "O Teleférico Parou",
+ "tipo": "votacao",
+ "genero": "suspense de sobrevivência em altura (POV 2ª pessoa)",
+ "status": "ativa",
+ "estilo": "andar",
+ "narrador": "VOCE",
+ "biblia": "Gênero: suspense de sobrevivência em altura, sem sobrenatural, POV em 2ª pessoa (o 'você' quase não aparece; a câmera é o olhar dele). Mundo: Parque Serra Alta, teleférico sobre um vale com rio, fim de tarde de domingo. PRAZO NO CENTRO: o rádio manda esperar 40 minutos (contagem regressiva na tela, avançando a cada parte; a história toda dura esses 40 min + a descida). Personagens: VOCÊ (narrador, sem nome); Dr. Paulo (médico, tem uma cirurgia às 19h e quer agir logo); Bia (menina, chora, a mãe espera lá embaixo); o Operador do rádio (voz calma; ninguém vê o rosto até a P5). Mistério: como o operador sabe o nome da Bia e por que manda esperar enquanto as cabines caem? Quem sabe mais: o operador. FINAL PLANEJADO (não mudar): o operador que mandou esperar NÃO é funcionário do parque. FINAL FELIZ (regra do dono 29/11): ele é Seu Tonico, o engenheiro aposentado que construiu o teleférico há 30 anos e avô da Bia; ouviu a pane no rádio velho de casa, sabia que a ordem dos funcionários (evacuar pela torre) era perigosa com o cabo naquele estado e subiu sozinho até a casa de máquinas para descer as cabines na manivela: os 40 minutos eram o tempo de chegar lá. Arco: P1 pane, cabine 7 cai vazia, rádio manda esperar 40 min e chama a Bia pelo nome; votação ESCADA 15 m x ESPERAR. P2 consequência da escolha (A: Paulo e você no cabo com a Bia, param no meio quando o vento bate; B: a cabine desce outro palmo e o rádio pede pra soltar o freio de emergência); um funcionário do parque fala em OUTRO canal: 'Cabine oito, sigam pra torre agora'. Votação: ouvir o rádio 3 ou o rádio 1. P3 os dois canais se contradizem; Paulo desconfia do operador; a Bia reconhece um assobio no rádio. P4 a torre treme; a equipe do parque diz que 'ninguém da operação falou no canal 3' (o operador não é do parque). P5 câmera da casa de máquinas mostra um idoso na manivela; a Bia grita 'é o vô!'; última escolha de como descer. P6 FINAL FELIZ: Seu Tonico desce as cabines uma a uma na manivela; todos chegam ao chão; Paulo chega à cirurgia a tempo; a Bia abraça o avô e a mãe; o vô conta que ninguém conhece aquele cabo como ele. Última cena: pôr do sol, todos rindo no chão; 'Comenta qual parte foi a sua favorita' + 'Nova história em breve'. As duas versões da P6 terminam felizes. Lugares: cabine (bg elevador, visor '80 m'), torre 3 e vão (bg ponte com placa), rio lá embaixo (bg rio), base do parque (bg parque_diversoes 'TELEFÉRICO'), casa de máquinas (filtro tv). Estilo andar (alternância: último era cartela). Parte 1 (plano 30/11): 17 cenas; banner PARQUE SERRA ALTA · 17:20 / TELEFÉRICO · PANE / Permaneça na cabine.",
+ "personagens": {
+  "VOCE": {
+   "nome": "Você",
+   "sprite": "andar_esportista",
+   "voz": "piper:cadu",
+   "pitch": 1.02,
+   "speed": 1.02
+  },
+  "PAULO": {
+   "nome": "Dr. Paulo",
+   "sprite": "andar_cientista",
+   "voz": "kokoro:pm_alex",
+   "pitch": 0.98,
+   "speed": 1.0
+  },
+  "BIA": {
+   "nome": "Bia",
+   "sprite": "andar_garota_loira",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.06
+  },
+  "TONICO": {
+   "nome": "Operador",
+   "sprite": "andar_idoso",
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.94,
+   "speed": 0.9
+  }
+ },
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "script": {
+    "cover_text": "A cabine da frente caiu",
+    "faixa": "PARTE 1 · A cabine da frente caiu",
+    "banner": {
+     "remetente": "PARQUE SERRA ALTA · 17:20",
+     "titulo": "TELEFÉRICO · PANE",
+     "instrucao": "Permaneça na cabine.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "opcoes": [
+     "Descer pela escada da torre (15 m pelo cabo)",
+     "Esperar 36 minutos na cabine"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "PAULO",
+      "brows": "bravo",
+      "mouth": "o"
+     },
+     {
+      "ref": "BIA",
+      "eyes": "arregalado",
+      "mouth": "triste"
+     }
+    ],
+    "chamada": "Marca quem ia travar nessa cabine",
+    "cartao_escolha": {
+     "a": "ESCADA · 15 m pelo cabo",
+     "b": "ESPERAR · 36 min"
+    },
+    "scenes": [
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "text": "Cinco e vinte. O teleférico parou. Você está a *oitenta metros* do chão."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Tá balançando! *Faz parar*!"
+       }
+      ]
+     },
+     {
+      "bg": "ponte",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "hora": "tarde",
+       "neblina": true
+      },
+      "cam": "pan_r",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "CABINE 7",
+        "x": 615,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Na frente, a cabine sete rangeu. E o cabo *estalou*."
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "texto": "80 m",
+       "hora": "tarde"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "tint": [
+       255,
+       120,
+       120
+      ],
+      "etiquetas": [
+       {
+        "texto": "CABINE 7 · CAIU",
+        "x": 615,
+        "y": 1300,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A cabine sete *despencou*. Graças a Deus, vazia."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_rosto",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Ninguém se mexe. *Ninguém*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.21,
+        "brows": "preocupado"
+       },
+       {
+        "ref": "BIA",
+        "x": 0.67,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "text": "Dr. Paulo tem uma cirurgia às sete. A Bia, uma mãe *lá embaixo*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "17:21 · MÃE",
+       "lines": [
+        "Filha, tô aqui embaixo.",
+        "!Cadê você?"
+       ]
+      },
+      "text": "O celular da Bia vibrou. *Era a mãe*."
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde"
+      },
+      "cam": "pan_l",
+      "prop": {
+       "type": "placa",
+       "title": "RÁDIO · CANAL 3"
+      },
+      "text": "Aí o rádio da cabine *chiou*."
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 4
+      },
+      "cam": "zoom_forte",
+      "filtro": "tv",
+      "prop": {
+       "type": "placa",
+       "title": "OPERADOR"
+      },
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Cabine oito, *esperem*. Quarenta minutos."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "in",
+      "prop": {
+       "type": "placa",
+       "title": "ESPERA · 40:00"
+      },
+      "text": "Quarenta minutos. Com o cabo *rangendo* em cima."
+     },
+     {
+      "bg": "ponte",
+      "bg_params": {
+       "texto": "TORRE 3 · 15 m",
+       "hora": "tarde"
+      },
+      "cam": "pan_l",
+      "etiquetas": [
+       {
+        "texto": "ESCADA DA TORRE · 15 m",
+        "x": 300,
+        "y": 800,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Do lado, a torre três. Uma escada. *Quinze metros* pelo cabo."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_rosto",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Eu levo a menina. *Vamos agora*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "fechado",
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Eu não *consigo*!"
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "prop": {
+       "type": "placa",
+       "title": "17:24 · ESPERA 36:00"
+      },
+      "text": "A cabine desceu *um palmo*. Sozinha."
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 7
+      },
+      "cam": "zoom_forte",
+      "filtro": "tv",
+      "prop": {
+       "type": "placa",
+       "title": "OPERADOR"
+      },
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Bia, segura firme. *Já tô indo*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "hook": true,
+      "foco_em": "PAULO",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.21,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       },
+       {
+        "ref": "BIA",
+        "x": 0.67,
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "text": "Ninguém tinha falado *o nome dela* no rádio."
+     },
+     {
+      "bg": "ponte",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "hora": "tarde",
+       "seed": 2
+      },
+      "cam": "in",
+      "hook": true,
+      "etiquetas": [
+       {
+        "texto": "A · ESCADA · 15 m",
+        "x": 330,
+        "y": 760,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · ESPERAR · 36 min",
+        "x": 880,
+        "y": 1180,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "A: a escada, pelo cabo. B: esperar, com o cabo cedendo. Comenta *A ou B*."
+     }
+    ],
+    "caption": "O teleférico parou a 80 metros… e a cabine da frente acabou de cair. 🚡\nO Teleférico Parou · Parte 1 · história de suspense em partes onde VOCÊ decide\n\nComo o operador sabia o nome da Bia? Teoria aqui 👇\n\n🅰️ Descer a escada da torre: 15 m pendurado no cabo, com uma criança chorando\n🅱️ Esperar 36 minutos: confiar numa voz que ninguém conhece, com o cabo cedendo\nA mais votada decide a Parte 2.\n\nManda pra quem tem medo de altura 😬\n\nA Parte 2 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#suspense #teleferico #vocedecide"
+   }
+  },
+  {
+   "n": 2,
+   "status": "a_escrever"
+  },
+  {
+   "n": 3,
+   "status": "a_escrever"
+  },
+  {
+   "n": 4,
+   "status": "a_escrever"
+  },
+  {
+   "n": 5,
+   "status": "a_escrever"
+  },
+  {
+   "n": 6,
+   "status": "a_escrever"
+  }
+ ],
+ "pov": true,
+ "personagens_travados": {
+  "VOCE": {
+   "nome": "Você",
+   "sprite": "andar_esportista",
+   "voz": "piper:cadu",
+   "pitch": 1.02,
+   "speed": 1.02
+  },
+  "PAULO": {
+   "nome": "Dr. Paulo",
+   "sprite": "andar_cientista",
+   "voz": "kokoro:pm_alex",
+   "pitch": 0.98,
+   "speed": 1.0
+  },
+  "BIA": {
+   "nome": "Bia",
+   "sprite": "andar_garota_loira",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.06
+  },
+  "TONICO": {
+   "nome": "Operador",
+   "sprite": "andar_idoso",
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.94,
+   "speed": 0.9
+  }
+ }
+}

@@ -1,318 +1,216 @@
-# PLANO — 25/11/2026 (quarta) · SEMANA ECONÔMICA
+# PLANO — 30/11/2026 (segunda) · SEMANA ECONÔMICA
 
-Estação 1 (Planejamento). Horários de **Brasília** (America/Sao_Paulo). **Semana Econômica** (pedido do dono em 23/11, vale até ele mandar voltar ao normal): só 3 posts, só as 3 histórias abaixo. **A Ponte Caída** (parou na Parte 1) e **O Último Ônibus** (parou na Parte 2) seguem PAUSADAS. Nenhuma história nova. Fichas só `1152.json`, `1752.json`, `2052.json`.
+Estação 1 (Planejamento), feito em 29/11 21:47. Horários de **Brasília**. 3 posts (Semana Econômica). Pedidos do dono de 29/11 aplicados: **Elevador** e **Sirene** terminaram (P6 em 29/11); a vaga da Sirene vira a **1ª HISTÓRIA DE META** e a do Elevador vai para a **1ª da FILA** (O Teleférico Parou). **A Ponte Caída** e **O Último Ônibus** seguem PAUSADAS. Fichas: `fabrica/2026-11-30/1152.json`, `1752.json`, `2052.json`.
 
 ## Cronograma do dia
 
-| Horário (Brasília) | História | Parte | Tipo | Estilo | Versão padrão | Capa | 1ª frase (padrão) |
+| Horário | História | Parte | Tipo | Estilo | Versão | Capa | 1ª frase |
 |---|---|---|---|---|---|---|---|
-| 11:52 | O Andar que Não Existe (`elevador`) | 5 | votação A/B | andar | B | O Andar que Não Existe · Parte 5 — O espelho cobra | Onze e cinquenta e nove. Eu empurrei o porteiro pro elevador. |
-| 17:52 | Nessa Cidade, a Sirene Toca às 18h (`cidade-sirene`) | 6 · FINAL | votação A/B | cartela | B | Nessa Cidade, a Sirene Toca às 18h · Parte 6 · FINAL — O relógio parado | Cinco e cinquenta e nove. Eu subi a torre do relógio correndo. |
-| 20:52 | O Sombra da Sala 12 (`o-sombra-da-sala-12`) | 4 | contínua | andar | unica | O Sombra da Sala 12 · Parte 4 — Debaixo do número 12 | Sete e vinte e quatro. Debaixo da placa da sala doze, o chão fez oco. |
+| 11:52 | O Teleférico Parou (`o-teleferico-parou`) — ESTREIA | 1 | votação A/B · POV 2ª pessoa | andar | única | O Teleférico Parou · Parte 1 — A cabine da frente caiu | Cinco e vinte. O teleférico parou. Você está a oitenta metros do chão. |
+| 17:52 | Linda Até Sábado (`linda-ate-sabado`) — ESTREIA | 1 | META (R$ 400) + votação de gasto | cartela | única | Linda Até Sábado · Parte 1 — R$ 0 e um convite | Nessa história, cada curtida sua vale um real pra mim. |
+| 20:52 | O Sombra da Sala 12 (`o-sombra-da-sala-12`) | 5 | contínua | andar | única | O Sombra da Sala 12 · Parte 5 — O convite do Sombra | Quinta, sete da manhã. Um dia pra suspensão. Eu fui direto no Caio. |
 
-**Por que esta ordem (desempenho):** mantém o horário fixo de cada série (regra de 1 parte por dia no mesmo horário) e a mais forte às 20:52: **O Sombra da Sala 12** tem a melhor retenção da conta (P1 1.451 views, pulo 28,5%, 26,4 s). A **Sirene** (melhor série no total) fecha com o FINAL às 17:52; o **Elevador** (P3/P4 com o pior tempo médio) fica às 11:52.
-**Trava de 20 h:** Elevador P4 saiu 24/11 15:55 UTC → 11:52 (14:52 UTC) = 22h57 ✔; Sirene P5 24/11 21:55 UTC → 17:52 (20:52 UTC) = 22h57 ✔; Sombra P3 25/11 00:55 UTC → 20:52 (23:52 UTC) = 22h57 ✔.
-**⚠ Decisão do dono:** a Sirene termina amanhã (Parte 6). Pela regra da Semana Econômica não entra história nova e Ponte/Ônibus estão pausadas, então **a partir de 26/11 o horário 17:52 fica vago** (só 2 posts/dia) até o dono decidir (liberar uma pausada, criar nova ou ficar com 2).
+**Por que esta ordem:** o Sombra (melhor retenção da conta) segue no seu horário fixo e é o mais forte → 20:52. As estreias ocupam os horários das séries que acabaram: Teleférico no 11:52 (Elevador) e a META no 17:52 (Sirene). **Trava de 20 h:** Sombra P4 29/11 23:54 UTC → 30/11 23:52 UTC ≈ 24 h ✔; estreias sem trava.
 
-## Regras aplicadas (REGRAS DOS VIRAIS + APRENDIZADOS)
+## Regras aplicadas
 
-- Frase 1 = conflito + algo pessoal + hora concreta (23:59, 17:59, 19:24); retomada ≤3 s com fato novo; sem "Nas partes anteriores"; `gancho_tela` (até 5 palavras) no 1º quadro.
-- Sem currículo; 17–20 cenas curtas (≤15 palavras nas primeiras 6 cenas), 191–203 palavras.
-- Relógio na tela em ≥3 cenas avançando; ≥1 celular/papel legível; final com virada de quem sabe mais (mensagem da mãe / porteiro no interfone / Prefeito / outro eu / SMS do Sombra).
-- Votação: A/B com custo claro + "Comenta A ou B"; contínua: "Comenta PARTE CINCO pra saber se o Caio é o Sombra"; final da Sirene sem tela de votos; Sirene B testa o FINAL EM LOOP (ponteiro volta pra 17:59 = 1ª frase).
-- Legenda: linha 1 = gancho; `{RESULTADO_SE_HOUVER_VOTOS}` só na linha 2 (vira "Vocês escolheram X (a a b)!" ou some; nunca dizer que ninguém votou); linha "Manda pra quem...".
-- Conferido com `tools/preparar.py` numa cópia (cada versão inserida no historia.json): todas "Tudo certo: pode gerar o vídeo" (aviso proposital na Sirene A cena 16: "a sirene nunca mais tocou", sem alerta). `checar_catalogos` ok.
+- Regras dos virais (23/11) + Referência 25/11 (banner de alerta em 0,0 s, falas de 2–6 palavras, câmera sempre em movimento, etiquetas com número, cartão 'O QUE VOCÊ FARIA?' nas votações) + Referências 29/11 (regra do mundo na 1ª frase na META; contadores na tela) + Final feliz (bíblias novas já com final feliz).
+- 16–18 cenas, 122–144 palavras (permitido abaixo de 190 pela ref. 25/11; alvo 45–60 s). `tools/preparar.py` rodado nas 3: 'Tudo certo: pode gerar o vídeo' (só aviso de palavras). `checar_catalogos` ok.
+- Legenda: linha 1 = gancho; tema em palavras de busca na linha 2; 'Manda pra quem...'; 3 hashtags (teste da legenda com palavras-chave). META: valores R$ 1/5/20 com aviso 'dinheiro da história, é só um jogo'.
 
+## Histórias novas
 
----
+### O Teleférico Parou (`o-teleferico-parou`) · votação · estilo andar
 
-## 11h52 — O Andar que Não Existe · Parte 5
+Gênero: suspense de sobrevivência em altura, sem sobrenatural, POV em 2ª pessoa (o 'você' quase não aparece; a câmera é o olhar dele). Mundo: Parque Serra Alta, teleférico sobre um vale com rio, fim de tarde de domingo. PRAZO NO CENTRO: o rádio manda esperar 40 minutos (contagem regressiva na tela, avançando a cada parte; a história toda dura esses 40 min + a descida). Personagens: VOCÊ (narrador, sem nome); Dr. Paulo (médico, tem uma cirurgia às 19h e quer agir logo); Bia (menina, chora, a mãe espera lá embaixo); o Operador do rádio (voz calma; ninguém vê o rosto até a P5). Mistério: como o operador sabe o nome da Bia e por que manda esperar enquanto as cabines caem? Quem sabe mais: o operador. FINAL PLANEJADO (não mudar): o operador que mandou esperar NÃO é funcionário do parque. FINAL FELIZ (regra do dono 29/11): ele é Seu Tonico, o engenheiro aposentado que construiu o teleférico há 30 anos e avô da Bia; ouviu a pane no rádio velho de casa, sabia que a ordem dos funcionários (evacuar pela torre) era perigosa com o cabo naquele estado e subiu sozinho até a casa de máquinas para descer as cabines na manivela: os 40 minutos eram o tempo de chegar lá. Arco: P1 pane, cabine 7 cai vazia, rádio manda esperar 40 min e chama a Bia pelo nome; votação ESCADA 15 m x ESPERAR. P2 consequência da escolha (A: Paulo e você no cabo com a Bia, param no meio quando o vento bate; B: a cabine desce outro palmo e o rádio pede pra soltar o freio de emergência); um funcionário do parque fala em OUTRO canal: 'Cabine oito, sigam pra torre agora'. Votação: ouvir o rádio 3 ou o rádio 1. P3 os dois canais se contradizem; Paulo desconfia do operador; a Bia reconhece um assobio no rádio. P4 a torre treme; a equipe do parque diz que 'ninguém da operação falou no canal 3' (o operador não é do parque). P5 câmera da casa de máquinas mostra um idoso na manivela; a Bia grita 'é o vô!'; última escolha de como descer. P6 FINAL FELIZ: Seu Tonico desce as cabines uma a uma na manivela; todos chegam ao chão; Paulo chega à cirurgia a tempo; a Bia abraça o avô e a mãe; o vô conta que ninguém conhece aquele cabo como ele. Última cena: pôr do sol, todos rindo no chão; 'Comenta qual parte foi a sua favorita' + 'Nova história em breve'. As duas versões da P6 terminam felizes. Lugares: cabine (bg elevador, visor '80 m'), torre 3 e vão (bg ponte com placa), rio lá embaixo (bg rio), base do parque (bg parque_diversoes 'TELEFÉRICO'), casa de máquinas (filtro tv). Estilo andar (alternância: último era cartela). Parte 1 (plano 30/11): 17 cenas; banner PARQUE SERRA ALTA · 17:20 / TELEFÉRICO · PANE / Permaneça na cabine.
 
-_Votos da Parte 4 (media 18077993924592764) ainda chegando: a Produção e a Publicação recontam. Padrão B (prender o porteiro no -1): a série teve B em todas as votações e B lidera (kevin_12_zn). SEM recapitulação. Faixa do topo = 'PARTE 5 · <título>'. Legenda: linha 1 = gancho; {RESULTADO_SE_HOUVER_VOTOS} na linha 2 vira 'Vocês escolheram X (a a b)!' ou some (nunca dizer que ninguém votou). Quem sabe mais: na B, a mensagem da mãe ('não confia no médico') contra o médico; na A, o porteiro que já saiu do -1. A mãe NÃO tem personagem nem voz (só aparece em mensagem/câmera), porque andar_mae já é da Lia mais velha no Último Ônibus. Cena de capa: Você em close (B na portaria, A no elevador -1)._
+### Linda Até Sábado (`linda-ate-sabado`) · META · estilo cartela
 
-### Versão B — se ganhar B (PADRÃO)
+Gênero: drama-comédia de superação, sem sobrenatural. Formato HISTÓRIA DE META (regra do dono 29/11, jeito 2: meta + votação de como GASTAR). Regra do jogo (dinheiro DA HISTÓRIA, fictício; nunca pedir dinheiro de verdade): curtida R$ 1, comentário R$ 5, compartilhamento R$ 20, somados com python3 tools/meta.py linda-ate-sabado calcular <insights>. META: R$ 400 = CABELO R$ 80 + SAPATO R$ 60 + VESTIDO R$ 150 + MAQUIAGEM R$ 50 + TÁXI R$ 60. PRAZO NO CENTRO: o casamento é no sábado 05/12 às 16h (P1 = segunda 30/11: 'FALTAM 5 DIAS'); cada parte avança um dia. Se a meta não bater até a P6 (sábado), o tempo da história desacelera (sábado 10h, 12h, 14h, 15h30...) e segue até bater; a parte em que bate é a FINAL. Personagens: Tati (narradora, 1ª pessoa, falando com o público; garçonete de lanchonete, sem dinheiro, autoestima no chão, sonhava abrir uma confeitaria com a Vanessa); Vanessa (ex-melhor amiga, a noiva; vendeu a receita de bolo da Tati e abriu a confeitaria sozinha); Dona Rose (cabeleireira do bairro, durona e carinhosa, quem sabe mais: viu o bilhete no convite); Kel (vendedora do brechó, entra na P2/P3 com o vestido); Davi (garçom do buffet do casamento, entra na P4 ou P5: conhece a Tati da lanchonete, pede todo dia o bolo dela). Mistério: por que a Vanessa a convidou e o que diz o verso do convite ('Me perdoa? — V.'). Cada parte: retomada com o saldo real ('Vocês me deram R$ X ontem. Agora eu tenho R$ Y.'), banner verde com o saldo, saldo na tela em ≥3 cenas, o que o dinheiro já comprou, um problema novo, votação A/B de como GASTAR (cada opção com preço e consequência) ou pedido de comentário concreto, e lembrete 'compartilhar vale R$ 20'. Arco: P1 convite + R$ 0 + bilhete 'Me perdoa?' + votação CABELO x VESTIDO. P2 (ter) primeira compra (cabelo com a Rose ou separa o vestido no brechó da Kel); a Vanessa manda mensagem pedindo pra Tati confirmar presença. P3 (qua) problema: o sapato rasga / o salão fecha; votação SAPATO x MAQUIAGEM. P4 (qui) descobre que o bolo do casamento é a receita DELA; votação: ir e enfrentar x ir e só aproveitar. P5 (sex) Davi aparece (garçom do buffet); última compra; votação de como chegar. FINAL FELIZ (quando a meta bater; regra do dono): Tati chega linda e confiante; a Vanessa, chorando, pede desculpas na frente de todos, conta que o bolo do casamento é a receita da Tati e convida ela para ser SÓCIA da confeitaria; o Davi tira a Tati pra dançar. Última cena: Tati sorrindo, dançando, com o saldo na tela 'META BATIDA'. Chamada: 'Comenta qual parte foi a sua favorita' + 'Manda pra quem precisa de um final feliz hoje' + 'Nova história em breve'. As duas versões da final terminam felizes. Lugares: lanchonete (trabalho), banheiro (espelho), sala_estar 'SALÃO DA ROSE', mercadinho (brechó da Kel), cozinha (lembrança, filtro tv), praça/teatro para a festa. Estilo cartela (alternância). Parte 1 (plano 30/11): 16 cenas; banner CONVITE · VANESSA & RUAN / CASAMENTO · SÁBADO 16H / Traje: esporte fino.
 
-- **Resumo:** Escolheram prender o porteiro: à meia-noite a mãe não sai; o médico diz que o espelho solta ela em troca do reflexo do Você (fecha às 00:06), mas chega mensagem da mãe: 'não confia no médico'.
-- **Retomada:** Cena 1: 'Onze e cinquenta e nove. Eu empurrei o porteiro pro elevador.' (~3 s, fato novo: o empurrão)
-- **Tamanho:** 20 cenas, 198 palavras · **zoom/tensão:** cenas 1, 2, 3, 6, 8, 10, 12, 13, 14, 15, 16, 17, 18, 20
-- **Relógio na tela:** cena 3 placa '-1 · 00:00'; cena 5 placa '00:02'; cena 12 carta 'NO ESPELHO:'; cena 15 celular '00:04 · DESCONHECIDO'; cena 17 placa '00:05'
-- **Celular/papel:** cena 12 carta 'NO ESPELHO:': !O ESPELHO FECHA / !ÀS 00:06; cena 15 celular '00:04 · DESCONHECIDO': Filho, não confia / !no médico. / Ele quer o seu lugar. / — MÃE
-- **Final:** Virada: mensagem de número desconhecido assinada MÃE ('Filho, não confia no médico. Ele quer o seu lugar.') contra o médico, que diz que é o porteiro escrevendo. 00:05, espelho embaçando. A/B com custo + 'Comenta A ou B'.
-- **Compartilhar:** Manda pra quem nunca confia em ninguém
-- **Opções:** A) Dar meu reflexo pra mãe sair · B) Soltar o porteiro e confiar nela
-- **Capa:** O Andar que Não Existe · Parte 5 — O espelho cobra · **gancho na tela:** PRENDI O PORTEIRO
-- **Cenários:** elevador, escuro, porao, recepcao_hotel
+`historia.json > meta`: valor 400, objetivo 'ir linda ao casamento da Vanessa', valores curtida 1 / comentário 5 / compartilhamento 20, etapas com preços. Registrada em `estado.json > ativas` com `"tipo": "meta"`.
 
-**Cenas:**
+## Elenco e vozes novas (travadas na 1ª renderização)
 
-1. `recepcao_hotel` {"texto": "PORTARIA", "hora": "noite"} · cam zoom_tremido hook cover · PROTAGONISTA(busto) — Onze e cinquenta e nove. Eu empurrei o porteiro *pro elevador*.
-2. `elevador` {"floor": "T"} · cam shake tensao · PORTEIRO(busto) — [PORTEIRO] Garoto, não! Sem mim, *ninguém sai* de lá!
-3. `escuro`  · cam zoom_forte tensao · sem personagem · prop placa '-1 · 00:00' — A porta fechou. O visor caiu direto no *menos um*. Meia-noite.
-4. `recepcao_hotel` {"texto": "PORTARIA", "hora": "noite"} · cam in  · PROTAGONISTA(busto) — Eu fiquei olhando a porta da rua. Esperando a minha mãe *entrar*.
-5. `recepcao_hotel` {"texto": "PORTARIA", "hora": "noite"} · cam out  · sem personagem · prop placa '00:02' — Meia-noite e dois. *Ninguém* entrou.
-6. `elevador` {"floor": "-1"} · cam zoom_rosto filtro tv tensao · PORTEIRO(busto) — [PORTEIRO] Eu avisei. Quem prende o porteiro, *prende ela também*.
-7. `recepcao_hotel` {"texto": "PORTARIA", "hora": "noite"} · cam in  · PROTAGONISTA(busto) — [PROTAGONISTA] Então me fala como *tirar ela*!
-8. `recepcao_hotel` {"texto": "PORTARIA", "hora": "noite", "luz": "apagada"} · cam shake tensao · sem personagem — O interfone chiou e morreu. E a luz da portaria *apagou*.
-9. `elevador` {"floor": "T"} · cam pan_l  · sem personagem — Aí o elevador voltou. Vazio. E o espelho *batendo de dentro*.
-10. `elevador` {"floor": "T"} · cam zoom_rosto  · MEDICO(busto) — [MEDICO] Ela tá aqui comigo. Do lado de cá do *espelho*.
-11. `elevador` {"floor": "T"} · cam in  · PROTAGONISTA, MEDICO — [PROTAGONISTA] Então puxa ela! [MEDICO] O espelho só solta alguém se você der o seu *reflexo*.
-12. `escuro`  · cam zoom_forte  · sem personagem · prop carta 'NO ESPELHO:' !O ESPELHO FECHA / !ÀS 00:06 — No vapor, mais um recado. Com hora *marcada*.
-13. `elevador` {"floor": "T"} · cam zoom_rosto  · PROTAGONISTA(busto) — Meu reflexo. Eu nunca mais ia me ver em espelho *nenhum*.
-14. `recepcao_hotel` {"texto": "PORTARIA", "hora": "noite", "luz": "apagada"} · cam zoom_rosto tensao · PROTAGONISTA(busto) — Meia-noite e quatro. Meu celular vibrou. *Número desconhecido*.
-15. `escuro`  · cam zoom_forte hook · sem personagem · prop celular '00:04 · DESCONHECIDO' Filho, não confia / !no médico. / Ele quer o seu lugar. / — MÃE — Dez anos sem notícia. E agora, *uma mensagem dela*.
-16. `elevador` {"floor": "T"} · cam shake tensao · MEDICO(busto) — [MEDICO] É mentira! É o porteiro *escrevendo por ela*!
-17. `elevador` {"floor": "T"} · cam zoom_forte  · sem personagem · prop placa '00:05' — Meia-noite e cinco. O espelho começou a *embaçar de vez*.
-18. `elevador` {"floor": "T"} · cam zoom_rosto hook · MEDICO(busto) — A: confio no médico e dou o meu reflexo pra minha mãe *sair*.
-19. `porao` {"texto": "SUBSOLO"} · cam pan_r  · sem personagem — B: confio na mensagem e solto o porteiro. Mas ele pode *me prender lá*.
-20. `recepcao_hotel` {"texto": "PORTARIA", "hora": "noite", "luz": "apagada"} · cam zoom_rosto hook · PROTAGONISTA(busto) — E você, em quem confiaria? Comenta *A ou B*.
+| História | Ref | Nome | Desenho | Voz | pitch | speed |
+|---|---|---|---|---|---|---|
+| o-teleferico-parou | VOCE | Você | `andar_esportista` | `piper:cadu` | 1.02 | 1.02 |
+| o-teleferico-parou | PAULO | Dr. Paulo | `andar_cientista` | `kokoro:pm_alex` | 0.98 | 1.0 |
+| o-teleferico-parou | BIA | Bia | `andar_garota_loira` | `kokoro:pf_dora` | 1.08 | 1.06 |
+| o-teleferico-parou | TONICO | Operador | `andar_idoso` | `kokoro:pm_santa` | 0.94 | 0.9 |
+| linda-ate-sabado | TATI | Tati | `mulher_lenco_avental` | `kokoro:pf_dora` | 1.0 | 1.0 |
+| linda-ate-sabado | VANESSA | Vanessa | `mulher_vestido_roxo` | `kokoro:mix:pf_dora*0.85+pm_alex*0.15` | 1.06 | 1.0 |
+| linda-ate-sabado | ROSE | Dona Rose | `cabeleireira` | `kokoro:pf_dora` | 0.92 | 0.94 |
+| linda-ate-sabado | KEL | Kel | `vendedora` | `kokoro:pf_dora` | 1.08 | 1.06 |
+| linda-ate-sabado | DAVI | Davi | `garcom` | `piper:faber` | 1.0 | 1.0 |
 
-**Legenda:**
-```
-Meia-noite. Eu prendi o porteiro no -1... e a minha mãe não saiu. 🛗
-{RESULTADO_SE_HOUVER_VOTOS}
-O Andar que Não Existe · Parte 5 — O espelho cobra
+Operador (TONICO) aparece só como voz no rádio (cenas com filtro tv e placa 'OPERADOR'); o rosto só na P5. Davi e Kel entram nas próximas partes. Andar_cientista faz o Dr. Paulo (jaleco + óculos) para não repetir o andar_medico do Elevador.
 
-O médico ou a mensagem: quem tá mentindo? Teoria aqui 👇
+## Fila de histórias novas
 
-🅰️ Confiar no médico e dar meu reflexo (nunca mais me ver)
-🅱️ Confiar na mensagem e soltar o porteiro (ele pode me prender)
-A mais votada decide a Parte 6, o FINAL.
-
-Manda pra quem nunca confia em ninguém 👀
-
-A Parte 6 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔
-
-#terror #espelho #historiasempartes #misterio #suspense #vocedecide
-```
-
-### Versão A — se ganhar A
-
-- **Resumo:** Escolheram ficar no -1: a mãe sai pela portaria, mas o porteiro (que saiu do -1 dez anos atrás) abre a porta pra ela sorrindo; o médico avisa que às 00:10 o Você esquece a mãe para sempre.
-- **Retomada:** Cena 1: 'Onze e cinquenta e nove. Eu entrei no elevador. E apertei o menos um.' (~3 s, fato novo: ele entrou)
-- **Tamanho:** 19 cenas, 203 palavras · **zoom/tensão:** cenas 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 15, 16, 17, 19
-- **Relógio na tela:** cena 2 placa '-1 · 00:00'; cena 8 placa '00:03'; cena 10 carta 'QUEM ENTROU NO -1'; cena 14 celular '00:06 · INTERFONE -1'; cena 16 placa '00:08'
-- **Celular/papel:** cena 10 carta 'QUEM ENTROU NO -1': PORTEIRO · 1974 / !SAIU HÁ 10 ANOS /  / !VOCÊ · HOJE 00:00; cena 14 celular '00:06 · INTERFONE -1': Obrigado, garoto. / !Agora ela é minha / !lá em cima.
-- **Final:** Virada: mensagem no interfone do -1, do porteiro (quem sabe mais): 'Obrigado, garoto. Agora ela é minha lá em cima.' 00:08. A/B com custo + 'Comenta A ou B'.
-- **Compartilhar:** Manda pra quem faria tudo pela mãe
-- **Opções:** A) Ficar e esquecer minha mãe · B) Subir pelo espelho com o médico
-- **Capa:** O Andar que Não Existe · Parte 5 — Quem entrou no -1 · **gancho na tela:** EU ENTREI NO -1
-- **Cenários:** corredor_predio, elevador, escuro, porao, recepcao_hotel
-
-**Cenas:**
-
-1. `elevador` {"floor": "-1"} · cam zoom_tremido hook cover · PROTAGONISTA(busto) — Onze e cinquenta e nove. Eu entrei no elevador. E apertei o *menos um*.
-2. `elevador` {"floor": "-1"} · cam shake tensao · sem personagem · prop placa '-1 · 00:00' — Meia-noite. A porta abriu no andar que *não existe*.
-3. `corredor_predio` {"luz": "apagada"} · cam pan_l  · PROTAGONISTA, MEDICO — Era o corredor do meu prédio. E o médico, *me esperando*.
-4. `recepcao_hotel` {"texto": "PORTARIA", "hora": "noite"} · cam zoom_forte filtro tv tensao · sem personagem — Na telinha do interfone, câmera três: minha mãe saindo na *portaria*.
-5. `corredor_predio` {"luz": "apagada"} · cam zoom_rosto  · PROTAGONISTA(busto) — [PROTAGONISTA] Ela saiu. Dez anos depois, ela *saiu*.
-6. `recepcao_hotel` {"texto": "PORTARIA", "hora": "noite"} · cam in filtro tv  · PORTEIRO(busto) — Mas quem abriu a porta da rua pra ela foi o porteiro. *Sorrindo*.
-7. `corredor_predio` {"luz": "apagada"} · cam zoom_rosto tensao · MEDICO(busto) — [MEDICO] A troca tem preço. À meia-noite e dez, você *esquece ela*.
-8. `escuro`  · cam zoom_forte tensao · sem personagem · prop placa '00:03' — Meia-noite e três. Eu já não lembrava a *voz dela*.
-9. `porao` {"texto": "SUBSOLO"} · cam in  · MEDICO, PROTAGONISTA — O médico me levou até o subsolo. Lá tinha um livro *aberto*.
-10. `escuro`  · cam zoom_forte  · sem personagem · prop carta 'QUEM ENTROU NO -1' PORTEIRO · 1974 / !SAIU HÁ 10 ANOS /  / !VOCÊ · HOJE 00:00 — O porteiro entrou aqui em setenta e quatro. E saiu *no lugar dela*.
-11. `porao` {"texto": "SUBSOLO"} · cam zoom_rosto  · PROTAGONISTA(busto) — [PROTAGONISTA] Tem que ter um jeito de sair *sem trocar*!
-12. `porao` {"texto": "SUBSOLO"} · cam in  · MEDICO(busto) — [MEDICO] Tem. Pelo espelho do elevador. Mas aí ela volta pro *seu lugar*.
-13. `porao` {"texto": "SUBSOLO", "luz": "apagada"} · cam shake tensao · sem personagem — Aí o interfone do subsolo acendeu. *Sozinho*.
-14. `escuro`  · cam zoom_forte hook · sem personagem · prop celular '00:06 · INTERFONE -1' Obrigado, garoto. / !Agora ela é minha / !lá em cima. — Uma mensagem na telinha. Do único que *saiu* daqui.
-15. `recepcao_hotel` {"texto": "PORTARIA", "hora": "noite"} · cam zoom_tremido filtro tv tensao · PORTEIRO(busto) — [PORTEIRO] Pode esquecer em paz. Eu cuido da sua mãe *aqui em cima*.
-16. `elevador` {"floor": "-1"} · cam zoom_forte  · sem personagem · prop placa '00:08' — Meia-noite e oito. Dois minutos pra eu *esquecer ela* pra sempre.
-17. `porao` {"texto": "SUBSOLO"} · cam zoom_rosto hook · PROTAGONISTA(busto) — A: fico aqui e esqueço tudo. Ela fica livre... *com ele*.
-18. `elevador` {"floor": "-1"} · cam in  · MEDICO(busto) — B: subo pelo espelho com o médico. E ela *volta pra cá*.
-19. `corredor_predio` {"luz": "apagada"} · cam zoom_rosto hook · PROTAGONISTA(busto) — E você, o que faria? Comenta *A ou B*.
-
-**Legenda:**
-```
-Meia-noite. Eu entrei no -1 pra minha mãe sair... e o porteiro abriu a porta pra ela. 🛗
-{RESULTADO_SE_HOUVER_VOTOS}
-O Andar que Não Existe · Parte 5 — Quem entrou no -1
-
-O que o porteiro quer com ela lá em cima? Teoria aqui 👇
-
-🅰️ Ficar e esquecer minha mãe (ela fica livre, com ele)
-🅱️ Subir pelo espelho com o médico (ela volta pro -1)
-A mais votada decide a Parte 6, o FINAL.
-
-Manda pra quem faria tudo pela mãe 👀
-
-A Parte 6 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔
-
-#terror #elevador #historiasempartes #misterio #suspense #vocedecide
-```
-
+1. O Teleférico Parou — estreia 30/11 (11:52). 2. Apagão às 21h07 — entra na próxima vaga (o Sombra termina na P6 em 01/12 → Apagão estreia 02/12 às 20:52). 3. Trancado no Shopping — depois.
 
 ---
 
-## 17h52 — Nessa Cidade, a Sirene Toca às 18h · Parte 6 (FINAL)
+## 11h52 — O Teleférico Parou · Parte 1
 
-_PARTE 6 = FINAL (capa 'PARTE 6 · FINAL'). A versão depende dos votos da Parte 5 (media da ficha 24/11 1752): a Produção e a Publicação recontam. Padrão B (parar o relógio): é a mais dramática e a série vem de B. Sem tela de votos no fim (não há Parte 7): o vídeo termina na virada. Legenda: linha 1 = gancho; {RESULTADO_SE_HOUVER_VOTOS} na linha 2 vira 'Vocês escolheram X (a a b)!' ou some. Fecha o mistério (céu-espelho = sumidos; Prefeito escrevia nomes pra esconder o Policial, que olhou pra cima com ele aos 8 anos). B termina em LOOP (ponteiro volta pra 17:59 = 1ª frase), teste de reassistida do APRENDIZADOS; A termina com o outro eu (quem sabe mais) achando outro caderno. ATENÇÃO: depois desta parte a Sirene acaba e, na Semana Econômica, não pode entrar história nova; o horário 17:52 de 26/11 fica vago até o dono decidir._
+- **Resumo:** A cabine para a 80 m; a cabine 7 da frente cai vazia; o rádio manda esperar 40 min e chama a Bia pelo nome sem ninguém ter dito; escolha: escada da torre (15 m pelo cabo) ou esperar 36 min.
+- **Retomada:** — (Parte 1)
+- **Tamanho:** 17 cenas, 134 palavras · **zoom/tensão:** cenas 1, 2, 3, 4, 5, 7, 9, 12, 13, 14, 15, 16, 17
+- **Banner (R1):** remetente 'PARQUE SERRA ALTA · 17:20' · título 'TELEFÉRICO · PANE' · instrução 'Permaneça na cabine.'
+- **Etiquetas com número:** CABINE 7 · CABINE 7 · CAIU · ESCADA DA TORRE · 15 m · A · ESCADA · 15 m · B · ESPERAR · 36 min
+- **Cartão final:** O QUE VOCÊ FARIA? A=ESCADA · 15 m pelo cabo / B=ESPERAR · 36 min + Comenta aqui embaixo ↓
+- **Relógio na tela:** banner 17:20; cena 7 celular '17:21 · MÃE'; cena 10 placa 'ESPERA · 40:00'; cena 14 placa '17:24 · ESPERA 36:00'; cena 17 etiqueta 'ESPERAR · 36 min'
+- **Celular/papel:** cena 7 celular da mãe da Bia ('Filha, tô aqui embaixo. Cadê você?')
+- **Final:** Virada: o operador do rádio (quem sabe mais) diz 'Bia, segura firme. Já tô indo' e ninguém tinha falado o nome dela. Etiquetas A/B com números + cartão 'O QUE VOCÊ FARIA?'.
+- **Compartilhar:** Manda pra quem tem medo de altura
+- **Opções:** A) Descer pela escada da torre (15 m pelo cabo) · B) Esperar 36 minutos na cabine
+- **Capa:** O Teleférico Parou · Parte 1 — A cabine da frente caiu · **Cenários:** elevador, escuro, parque_diversoes, ponte, rio
 
-### Versão B — se ganhar B (PADRÃO)
+**Legenda:**
 
-- **Resumo:** Escolheram parar o relógio: às 18h o ponteiro trava, os sumidos descem (o Prefeito primeiro), o narrador esquece o próprio nome; o Policial escreve o nome dele pela última vez e ele lembra; o Prefeito avisa que basta alguém dar corda e o ponteiro volta pra 17:59.
-- **Retomada:** Cena 1: 'Cinco e cinquenta e nove. Eu subi a torre do relógio correndo.' (~3 s, fato novo: ele está na torre)
-- **Tamanho:** 19 cenas, 194 palavras · **zoom/tensão:** cenas 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 13, 16, 17, 18, 19
-- **Relógio na tela:** cena 1 relógio do cenário 17:59; cena 2 relógio do cenário 17:59; cena 3 placa '17:59:50'; cena 4 relógio do cenário 18:00; cena 5 relógio do cenário 18:00; cena 6 relógio do cenário 18:00; cena 7 relógio do cenário 18:01; cena 10 relógio do cenário 18:02; cena 11 relógio do cenário 18:02; cena 12 relógio do cenário 18:03; cena 13 placa '18:03'; cena 15 relógio do cenário 18:03; cena 16 relógio do cenário 18:04; cena 17 relógio do cenário 18:04; cena 18 relógio do cenário 18:04; cena 19 placa '17:59'
-- **Celular/papel:** cena 9 carta 'O CADERNO': Nome não se apaga. / Só se troca. /  / !SEU NOME: ________
-- **Final:** Virada + loop: o Prefeito (quem sabe mais) avisa que o relógio parado só segura até alguém dar corda; 'Tic' e o ponteiro volta pra 17:59, ecoando a 1ª frase. Sem resumo.
-- **Compartilhar:** Manda pra quem esquece o próprio nome quando tá nervoso
-- **Capa:** Nessa Cidade, a Sirene Toca às 18h · Parte 6 · FINAL — O relógio parado · **gancho na tela:** PAREI O RELÓGIO
-- **Cenários:** casa, escuro, praca, rua_noite
+```
+O teleférico parou a 80 metros… e a cabine da frente acabou de cair. 🚡
+O Teleférico Parou · Parte 1 · história de suspense em partes onde VOCÊ decide
+
+Como o operador sabia o nome da Bia? Teoria aqui 👇
+
+🅰️ Descer a escada da torre: 15 m pendurado no cabo, com uma criança chorando
+🅱️ Esperar 36 minutos: confiar numa voz que ninguém conhece, com o cabo cedendo
+A mais votada decide a Parte 2.
+
+Manda pra quem tem medo de altura 😬
+
+A Parte 2 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔
+
+#suspense #teleferico #vocedecide
+```
 
 **Cenas:**
 
-1. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "17:59", "alerta": true} · cam zoom_tremido hook cover · PROTAGONISTA — Cinco e cinquenta e nove. Eu subi a torre do relógio *correndo*.
-2. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "17:59"} · cam shake tensao · POLICIAL — [POLICIAL] Se parar o relógio, você esquece o *próprio nome*!
-3. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "17:59"} · cam zoom_forte tensao · sem personagem · prop placa '17:59:50' — Dez segundos. Eu agarrei o ponteiro *vermelho* com as duas mãos.
-4. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:00", "alerta": true} · cam shake tensao · PROTAGONISTA — Seis em ponto. A sirene tocou. E o ponteiro *travou*.
-5. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:00", "neblina": true, "ceu_espelho": true} · cam zoom_forte tensao · sem personagem — Lá em cima, a cidade de cabeça pra baixo começou a *descer*. Devagar.
-6. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:00", "ceu_espelho": true} · cam in  · PREFEITO — O primeiro a pisar na praça foi o *Prefeito*. Inteiro.
-7. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:01", "ceu_espelho": true} · cam zoom_rosto  · PREFEITO — [PREFEITO] Você parou o relógio? Sabe o que isso *te custa*?
-8. `rua_noite`  · cam zoom_tremido tensao · PROTAGONISTA — [PROTAGONISTA] Quem é você? E... quem sou *eu*?
-9. `escuro`  · cam zoom_forte hook · sem personagem · prop carta 'O CADERNO' Nome não se apaga. / Só se troca. /  / !SEU NOME: ________ — Abri o caderno. Na linha do meu nome, *só um borrão*.
-10. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:02", "ceu_espelho": true} · cam in  · POLICIAL, PREFEITO — [PREFEITO] Ele olhou pra cima comigo. A gente tinha *oito anos*.
-11. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:02"} · cam zoom_rosto  · PREFEITO — [PREFEITO] Escrevi trinta anos de nomes pra ninguém *levar ele*.
-12. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:03"} · cam zoom_rosto  · POLICIAL — [POLICIAL] Me dá a caneta, menino. É a *última vez*.
-13. `escuro`  · cam zoom_forte  · sem personagem · prop placa '18:03' — Seis e três. Ele escreveu um nome, letra por letra. *O meu*.
-14. `casa` {"hora": "noite", "luz": "acesa", "texto": "9", "porta": [40, 110, 210]} · cam in  · sem personagem — A porta azul. A rua nove. Eu *lembrei de tudo*.
-15. `praca` {"hora": "noite", "seed": 7, "relogio": true, "relogio_hora": "18:03"} · cam out  · PROTAGONISTA, POLICIAL — Na praça, os sumidos se abraçavam. Centenas de famílias, *voltando pra casa*.
-16. `praca` {"hora": "noite", "seed": 7, "relogio": true, "relogio_hora": "18:04"} · cam zoom_rosto  · POLICIAL — [POLICIAL] Agora sim. Ninguém mais some *nessa cidade*.
-17. `praca` {"hora": "noite", "seed": 7, "relogio": true, "relogio_hora": "18:04"} · cam zoom_rosto tensao · PREFEITO — [PREFEITO] Relógio parado segura eles. Até alguém *dar corda* de novo.
-18. `praca` {"hora": "noite", "seed": 7, "relogio": true, "relogio_hora": "18:04"} · cam zoom_tremido tensao · PROTAGONISTA — Aí, atrás de mim, a torre fez um barulho. *Tic*.
-19. `praca` {"hora": "noite", "seed": 7, "relogio": true, "relogio_hora": "17:59", "alerta": true} · cam zoom_forte hook · sem personagem · prop placa '17:59' — O ponteiro andou pra trás. E marcou *cinco e cinquenta e nove*.
+1. `elevador` {"floor": "80 m"} · cam zoom_tremido hook cover · BIA(busto) — Cinco e vinte. O teleférico parou. Você está a *oitenta metros* do chão.
+2. `elevador` {"floor": "80 m"} · cam shake tensao · BIA(busto) — [BIA] Tá balançando! *Faz parar*!
+3. `ponte` {"texto": "TORRE 3", "hora": "tarde", "neblina": true} · cam pan_r tensao · sem personagem · etiquetas CABINE 7 — Na frente, a cabine sete rangeu. E o cabo *estalou*.
+4. `rio` {"texto": "80 m", "hora": "tarde"} · cam shake tensao · sem personagem · etiquetas CABINE 7 · CAIU — A cabine sete *despencou*. Graças a Deus, vazia.
+5. `elevador` {"floor": "80 m"} · cam zoom_rosto tensao · PAULO(busto) — [PAULO] Ninguém se mexe. *Ninguém*.
+6. `elevador` {"floor": "80 m"} · cam in  · PAULO, BIA — Dr. Paulo tem uma cirurgia às sete. A Bia, uma mãe *lá embaixo*.
+7. `escuro` {} · cam zoom_forte  · sem personagem · prop celular '17:21 · MÃE' Filha, tô aqui embaixo. / !Cadê você? — O celular da Bia vibrou. *Era a mãe*.
+8. `parque_diversoes` {"texto": "TELEFÉRICO", "hora": "tarde"} · cam pan_l  · sem personagem · prop placa 'RÁDIO · CANAL 3' — Aí o rádio da cabine *chiou*.
+9. `parque_diversoes` {"texto": "TELEFÉRICO", "hora": "tarde", "seed": 4} · cam zoom_forte  filtro tv · sem personagem · prop placa 'OPERADOR' — [TONICO] Cabine oito, *esperem*. Quarenta minutos.
+10. `elevador` {"floor": "80 m"} · cam in  · sem personagem · prop placa 'ESPERA · 40:00' — Quarenta minutos. Com o cabo *rangendo* em cima.
+11. `ponte` {"texto": "TORRE 3 · 15 m", "hora": "tarde"} · cam pan_l  · sem personagem · etiquetas ESCADA DA TORRE · 15 m — Do lado, a torre três. Uma escada. *Quinze metros* pelo cabo.
+12. `elevador` {"floor": "80 m"} · cam zoom_rosto tensao · PAULO(busto) — [PAULO] Eu levo a menina. *Vamos agora*.
+13. `elevador` {"floor": "80 m"} · cam zoom_tremido tensao · BIA(busto) — [BIA] Eu não *consigo*!
+14. `elevador` {"floor": "80 m"} · cam shake tensao · sem personagem · prop placa '17:24 · ESPERA 36:00' — A cabine desceu *um palmo*. Sozinha.
+15. `parque_diversoes` {"texto": "TELEFÉRICO", "hora": "tarde", "seed": 7} · cam zoom_forte  filtro tv · sem personagem · prop placa 'OPERADOR' — [TONICO] Bia, segura firme. *Já tô indo*.
+16. `elevador` {"floor": "80 m"} · cam zoom_tremido hook tensao · PAULO, BIA — Ninguém tinha falado *o nome dela* no rádio.
+17. `ponte` {"texto": "TORRE 3", "hora": "tarde", "seed": 2} · cam in hook · sem personagem · etiquetas A · ESCADA · 15 m | B · ESPERAR · 36 min — A: a escada, pelo cabo. B: esperar, com o cabo cedendo. Comenta *A ou B*.
+
+## 17h52 — Linda Até Sábado · Parte 1
+
+- **Resumo:** Tati, R$ 0, recebe o convite do casamento da ex-melhor amiga (sábado 16h, 5 dias); Dona Rose a empurra a ir e mostra o verso do convite: 'Me perdoa? — V.'; votação de como gastar o 1º dinheiro: cabelo (R$ 80) ou vestido (R$ 150).
+- **Retomada:** — (Parte 1: regra do jogo em 1 frase + etiqueta com os valores; saldo R$ 0)
+- **Tamanho:** 16 cenas, 122 palavras · **zoom/tensão:** cenas 1, 2, 3, 5, 7, 8, 10, 11, 12, 14, 15, 16
+- **Banner (R1):** remetente 'CONVITE · VANESSA & RUAN' · título 'CASAMENTO · SÁBADO 16H' · instrução 'Traje: esporte fino.'
+- **Etiquetas com número:** CURTIU R$ 1 · COMENTOU R$ 5 · COMPARTILHOU R$ 20 · SÁBADO · 16H · A · CABELO · R$ 80 · B · VESTIDO · R$ 150
+- **Cartão final:** O QUE VOCÊ FARIA? A=CABELO · R$ 80 / B=VESTIDO · R$ 150 + Comenta aqui embaixo ↓
+- **Relógio na tela:** cena 2 placa 'SALDO · R$ 0'; cena 3 celular 'SEG · 07:10'; cena 5 espelho '5 DIAS'; cena 6 placa 'FALTAM 5 DIAS' + etiqueta 'SÁBADO · 16H'; cena 10 lista com preços
+- **Celular/papel:** cena 3 convite no celular; cena 10 lista 'ATÉ SÁBADO'; cena 14 bilhete 'Me perdoa? — V.'
+- **Final:** Virada: Dona Rose (quem sabe mais) manda ler o verso do convite: 'Tati, você é a única que eu quero lá. Me perdoa? — V.' Votação de como GASTAR + 'compartilhar vale vinte' + cartão 'O QUE VOCÊ FARIA?'.
+- **Compartilhar:** Manda pra amiga que nunca te deixou ir mal arrumada
+- **Opções:** A) Cabelo primeiro (R$ 80) · B) Guardar pro vestido (R$ 150)
+- **Capa:** Linda Até Sábado · Parte 1 — R$ 0 e um convite · **Cenários:** banheiro, cozinha, escuro, lanchonete, sala_estar
 
 **Legenda:**
+
 ```
-Eu parei o relógio da sirene... e esqueci o meu próprio nome. 🚨
-{RESULTADO_SE_HOUVER_VOTOS}
-Nessa Cidade, a Sirene Toca às 18h · Parte 6 — FINAL: O relógio parado
+Saldo: R$ 0. Faltam R$ 400 e 5 dias pro casamento da minha ex-melhor amiga. 💍
+Linda Até Sábado · Parte 1 · história em partes onde VOCÊ junta o dinheiro
 
-Você pararia o relógio sabendo o preço? 👇
+Curtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)
 
-Manda pra quem esquece o próprio nome quando tá nervoso 👀
+O que a Tati faz primeiro?
+🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o vestido fica pra depois
+🅱️ Guardar pro vestido (R$ 150): demora mais, e o cabelo pode ficar pra última hora
+Comenta A ou B 👇
 
-FIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔
+Manda pra amiga que nunca te deixou ir mal arrumada 💜
 
-#distopia #sirene #historiasempartes #final #misterio
+A Parte 2 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔
+
+#historiaempartes #casamento #vocedecide
 ```
-
-### Versão A — se ganhar A
-
-- **Resumo:** Escolheram escrever o nome do Policial: ele olha pra cima de propósito e sobe por vontade própria; os sumidos descem (o Prefeito primeiro), o narrador rasga o caderno e a sirene nunca mais toca; mas o outro eu manda mensagem: achou outro caderno na cidade vizinha.
-- **Retomada:** Cena 1: 'Cinco e cinquenta e nove. Eu escrevi o nome do Policial.' (~3 s, fato novo: o nome escrito)
-- **Tamanho:** 20 cenas, 191 palavras · **zoom/tensão:** cenas 1, 2, 3, 4, 5, 6, 7, 10, 13, 14, 15, 18, 19, 20
-- **Relógio na tela:** cena 1 relógio do cenário 17:59; cena 3 relógio do cenário 17:59; cena 4 relógio do cenário 18:00; cena 5 relógio do cenário 18:00; cena 6 relógio do cenário 18:00; cena 7 relógio do cenário 18:00; cena 8 relógio do cenário 18:01; cena 9 relógio do cenário 18:01; cena 10 relógio do cenário 18:02; cena 11 relógio do cenário 18:02; cena 13 placa '18:03'; cena 14 relógio do cenário 18:03; cena 16 relógio do cenário 18:05; cena 19 celular '18:00 · DESCONHECIDO'
-- **Celular/papel:** cena 2 carta 'O CADERNO': Nome não se apaga. / Só se troca. /  / !O POLICIAL; cena 15 carta 'O CADERNO': !RASGADO / página por página; cena 19 celular '18:00 · DESCONHECIDO': Achei outro caderno. / !Na cidade vizinha. / — O OUTRO EU
-- **Final:** Virada: mensagem do outro eu (quem sabe mais) 'Achei outro caderno. Na cidade vizinha.' + 'Eu ainda não terminei você.' (eco da Parte 5). Sem resumo.
-- **Compartilhar:** Manda pra quem guardaria um segredo por trinta anos
-- **Capa:** Nessa Cidade, a Sirene Toca às 18h · Parte 6 · FINAL — O último nome · **gancho na tela:** ESCREVI O NOME DELE
-- **Cenários:** casa, escuro, praca, rua_noite
 
 **Cenas:**
 
-1. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "17:59", "alerta": true} · cam zoom_tremido hook cover · PROTAGONISTA — Cinco e cinquenta e nove. Eu escrevi o nome *do Policial*.
-2. `escuro`  · cam zoom_forte tensao · sem personagem · prop carta 'O CADERNO' Nome não se apaga. / Só se troca. /  / !O POLICIAL — A tinta ficou vermelha na hora. E o Policial *sorriu*.
-3. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "17:59"} · cam zoom_rosto  · POLICIAL — [POLICIAL] Tudo bem, menino. Eu esperei trinta anos por *esse nome*.
-4. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:00", "alerta": true} · cam shake tensao · POLICIAL — Seis em ponto. A sirene tocou. E ele *não correu*.
-5. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:00", "neblina": true, "ceu_espelho": true} · cam zoom_forte tensao · POLICIAL — Ele olhou pra cima. *De propósito*.
-6. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:00", "ceu_espelho": true} · cam zoom_tremido tensao · PROTAGONISTA — [PROTAGONISTA] Não! Fecha os olhos! Foi você que me *ensinou isso*!
-7. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:00", "ceu_espelho": true} · cam zoom_rosto  · POLICIAL — [POLICIAL] Eu olhei com oito anos. O Prefeito escreveu nomes pra *me esconder*.
-8. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:01", "neblina": true, "ceu_espelho": true} · cam out  · sem personagem — Ele começou a subir. E os sumidos começaram a *descer*.
-9. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:01", "ceu_espelho": true} · cam in  · PREFEITO — O primeiro a pisar na praça foi o *Prefeito*. Inteiro.
-10. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:02", "ceu_espelho": true} · cam zoom_rosto  · PREFEITO — [PREFEITO] Trinta anos de nomes. Pra ele subir *por vontade própria*.
-11. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:02", "ceu_espelho": true} · cam in  · PROTAGONISTA, PREFEITO — [PROTAGONISTA] E o meu nome? Ficou *pela metade*. [PREFEITO] Olha pra sua *porta*, menino.
-12. `casa` {"hora": "noite", "luz": "acesa", "texto": "9", "porta": [40, 110, 210]} · cam in  · sem personagem — A porta azul. A rua nove. O meu nome inteiro *voltou*.
-13. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:03", "ceu_espelho": true} · cam zoom_forte  · sem personagem · prop placa '18:03' — Seis e três. Centenas de pessoas na praça. *Voltando pra casa*.
-14. `praca` {"hora": "tarde", "seed": 7, "relogio": true, "relogio_hora": "18:03", "ceu_espelho": true} · cam zoom_rosto  · POLICIAL — [POLICIAL] Rasga o caderno, menino. Ninguém mais *escreve nome*.
-15. `escuro`  · cam zoom_forte  · sem personagem · prop carta 'O CADERNO' !RASGADO / página por página — Eu rasguei. Página por página. *Nome por nome*.
-16. `praca` {"hora": "noite", "seed": 7, "relogio": true, "relogio_hora": "18:05"} · cam in  · PROTAGONISTA, PREFEITO — O ponteiro vermelho parou. E a sirene *nunca mais tocou*.
-17. `rua_noite`  · cam in  · PROTAGONISTA — No dia seguinte, às seis, eu fiquei na rua. Olhando pra cima. *Sem medo*.
-18. `rua_noite`  · cam zoom_rosto tensao · PROTAGONISTA — Até o meu celular vibrar. *Número desconhecido*.
-19. `escuro`  · cam zoom_forte hook · sem personagem · prop celular '18:00 · DESCONHECIDO' Achei outro caderno. / !Na cidade vizinha. / — O OUTRO EU — Achei outro caderno. Na cidade *vizinha*.
-20. `rua_noite` {"alerta": true} · cam zoom_tremido hook · OUTRO_EU — [OUTRO_EU] Eu ainda não terminei *você*.
+1. `lanchonete` {"texto": "LANCHES 24H", "cor": [255, 80, 160]} · cam zoom_tremido hook cover · TATI — Nessa história, cada curtida sua vale *um real* pra mim.
+2. `lanchonete` {"texto": "LANCHES 24H", "cor": [255, 80, 160], "seed": 3} · cam zoom_forte  · sem personagem · prop placa 'SALDO · R$ 0' · etiquetas CURTIU R$ 1 · COMENTOU R$ 5 · COMPARTILHOU R$ 20 — Comentou, cinco. Compartilhou, *vinte*. E eu tenho zero.
+3. `escuro` {} · cam zoom_forte  · sem personagem · prop celular 'SEG · 07:10' Vanessa & Ruan / !SÁBADO · 16H / Traje: esporte fino — Hoje cedo chegou isso. Da minha *ex-melhor amiga*.
+4. `cozinha` {"hora": "dia"} · cam pan_r  filtro tv · VANESSA — A Vanessa vendeu a *minha receita* de bolo. E abriu a confeitaria sozinha.
+5. `banheiro` {"texto": "5 DIAS"} · cam zoom_rosto tensao · TATI — Olha eu. Cabelo de três meses. Uniforme *manchado*.
+6. `lanchonete` {"texto": "LANCHES 24H", "cor": [255, 80, 160], "seed": 5} · cam in  · sem personagem · prop placa 'FALTAM 5 DIAS' · etiquetas SÁBADO · 16H — Saldo zero. Casamento no sábado. *Cinco dias*.
+7. `lanchonete` {"texto": "LANCHES 24H", "cor": [255, 80, 160]} · cam zoom_rosto  · TATI — [TATI] Eu não vou. *Não vou*.
+8. `sala_estar` {"texto": "SALÃO DA ROSE", "hora": "dia"} · cam zoom_rosto  · ROSE — [ROSE] Vai sim. E vai *de cabeça erguida*.
+9. `sala_estar` {"texto": "SALÃO DA ROSE", "hora": "dia", "seed": 4} · cam pan_l  · ROSE, TATI — Dona Rose tem uma tesoura. E *zero paciência* pra desculpa.
+10. `escuro` {} · cam zoom_forte  · sem personagem · prop lista 'ATÉ SÁBADO' CABELO · R$ 80 / SAPATO · R$ 60 / !VESTIDO · R$ 150 / MAQUIAGEM · R$ 50 / TÁXI · R$ 60 — Tudo que falta: *quatrocentos reais*.
+11. `sala_estar` {"texto": "SALÃO DA ROSE", "hora": "dia"} · cam zoom_tremido tensao · TATI — [TATI] Quem vai me dar *quatrocentos*?
+12. `sala_estar` {"texto": "SALÃO DA ROSE", "hora": "dia", "seed": 6} · cam zoom_rosto  · ROSE — [ROSE] *Eles*, ó. Quem tá vendo agora.
+13. `sala_estar` {"texto": "SALÃO DA ROSE", "hora": "dia"} · cam pan_r  · ROSE, TATI — [ROSE] E lê o *verso* desse convite.
+14. `escuro` {} · cam zoom_forte tensao · sem personagem · prop bilhete '' Tati, você é a única / que eu quero lá. / !Me perdoa? — V. — Atrás do convite, a letra *dela*.
+15. `banheiro` {"texto": "ME PERDOA?"} · cam zoom_tremido hook · TATI — [TATI] Ela quer *me ver*?
+16. `lanchonete` {"texto": "LANCHES 24H", "cor": [255, 80, 160], "seed": 8} · cam in hook · sem personagem · etiquetas A · CABELO · R$ 80 | B · VESTIDO · R$ 150 — A: cabelo primeiro. B: guardar pro vestido. Comenta *A ou B*. Compartilhar vale *vinte*!
+
+## 20h52 — O Sombra da Sala 12 · Parte 5
+
+- **Resumo:** Quinta, falta 1 dia: Teo confronta o Caio, que foge; Nina liga o caderno copiado à letra do Teo e percebe que o Sombra quer salvar a sala; na lousa, o convite 'SEXTA, 19H. TRAGA A TURMA. TRAGA A DIRETORA.' com a linha nova 'ELA SABE O QUE A CHAVE ABRE.'; SMS do Sombra: 'Eu te devo uma, Teo.'
+- **Retomada:** Cena 1: 'Quinta, sete da manhã. Um dia pra suspensão. Eu fui direto no Caio.' (~3 s, fato novo: o confronto)
+- **Tamanho:** 18 cenas, 144 palavras · **zoom/tensão:** cenas 1, 2, 3, 4, 6, 7, 10, 11, 12, 13, 14, 15, 17, 18
+- **Banner (R1):** remetente 'DIRETORIA · QUINTA 07:00' · título 'FALTA 1 DIA' · instrução 'Teo: prova até sexta ou suspensão.'
+- **Etiquetas com número:** CAIO · CORRENDO · SEXTA · 19H
+- **Cartão final:** sem (contínua: regra 7)
+- **Relógio na tela:** banner QUINTA 07:00 / FALTA 1 DIA; cena 6 relógio 07:15; cena 9 relógio 12:10; cena 11 etiqueta 'SEXTA · 19H'; cena 12 placa 'QUINTA · 18:40'; cena 13 relógio 18:41; cena 17 celular 18:42
+- **Celular/papel:** cena 7 carta 'CADERNO DO CAIO'; cena 14 bilhete do convite; cena 17 SMS do Sombra
+- **Final:** Virada: a linha nova do convite ('ELA SABE O QUE A CHAVE ABRE') + Seu Bento (quem sabe mais) diz que a diretora guarda essa chave desde menina + SMS 'Eu te devo uma, Teo.' Última frase: 'Comenta PARTE SEIS pra saber o que a chave abre.'
+- **Compartilhar:** Manda pro amigo que copia sua lição até hoje
+- **Capa:** O Sombra da Sala 12 · Parte 5 — O convite do Sombra · **Cenários:** corredor_escola, escuro, gabinete, sala_escola
 
 **Legenda:**
+
 ```
-Eu escrevi o nome do Policial... e ele olhou pra cima de propósito. 🚨
-{RESULTADO_SE_HOUVER_VOTOS}
-Nessa Cidade, a Sirene Toca às 18h · Parte 6 — FINAL: O último nome
+Falta 1 dia. O Caio fugiu da pergunta… e o Sombra deixou um convite na lousa. ⭐
+O Sombra da Sala 12 · Parte 5 · história de mistério na escola em partes
 
-Quem você escreveria no caderno? 👇
+O que você acha que a chave abre? Teoria aqui 👇
 
-Manda pra quem guardaria um segredo por trinta anos 👀
+Manda pro amigo que copia sua lição até hoje 📓
 
-FIM. Começa da Parte 1 no perfil @mundoemhistorias. Nova história em breve 🔔
+A Parte 6, a FINAL, fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔
 
-#distopia #sirene #historiasempartes #final #suspense
+#misterio #historiasempartes #escola
 ```
-
-
----
-
-## 20h52 — O Sombra da Sala 12 · Parte 4
-
-_O script 'pronta' da Parte 4 no historia.json tinha 9 cenas longas, cenários antigos (corredor_predio/sala_aula) e terminava com 'A Parte Cinco fica no perfil' (proibido). Este pré-roteiro reescreve em 20 cenas com as regras dos virais, mantendo os fatos da bíblia (ladrilho solto sob a placa SALA 12, chave pequena, foto TURMA 12 · 1996 com a Marta criança, demolição no mês que vem, turma dividida em 3, tênis de estrela do Caio). Continua direto da P3 (19:22 na porta da sala 12). Fato novo pequeno: SMS do Sombra 12:21 'Viu a estrela, né? Não conta pra ninguém. Ainda.' (coerente com Caio querendo salvar a sala). Relógio: 19:24 → QUARTA 07:30 FALTAM 2 DIAS → 12:20 → 12:21. A Produção deve substituir o script da parte 4 no historia.json por este. Caio só aparece no fim (não confessa antes da P6)._
-
-### Versão única
-
-- **Resumo:** Debaixo da placa da sala 12: chave e foto de 1996 com a Marta criança; ela revela a demolição e a turma dividida; na saída, Teo vê a estrela no tênis do Caio e o Sombra manda: 'Não conta pra ninguém. Ainda.'
-- **Retomada:** Cena 1: 'Sete e vinte e quatro. Debaixo da placa da sala doze, o chão fez oco.' (~3 s, fato novo: o ladrilho oco)
-- **Tamanho:** 20 cenas, 193 palavras · **zoom/tensão:** cenas 1, 2, 3, 5, 7, 8, 10, 11, 13, 14, 17, 18, 19, 20
-- **Relógio na tela:** cena 4 relógio do cenário 19:26; cena 7 placa 'QUARTA · 07:30 · FALTAM 2 DIAS'; cena 15 placa '12:20'; cena 19 celular '12:21 · DESCONHECIDO'
-- **Celular/papel:** cena 3 lista 'DEBAIXO DO 12': 1 chave pequena / !1 foto: TURMA 12 · 1996; cena 11 carta 'OFÍCIO DA ESCOLA': SALA 12: DEMOLIÇÃO / !DEZEMBRO / TURMA 12: DIVIDIDA EM 3; cena 19 celular '12:21 · DESCONHECIDO': Viu a estrela, né? / !Não conta pra ninguém. / Ainda. / — O SOMBRA
-- **Final:** Virada: no segundo em que Teo vê a estrela no tênis do Caio, o Sombra (quem sabe mais, estava olhando) manda SMS 'Viu a estrela, né? Não conta pra ninguém. Ainda.' Chamada 'Comenta PARTE CINCO pra saber se o Caio é o Sombra'.
-- **Compartilhar:** Manda pra quem ia ficar arrasado se a turma fosse dividida
-- **Capa:** O Sombra da Sala 12 · Parte 4 — Debaixo do número 12 · **gancho na tela:** O CHÃO FEZ OCO
-- **Cenários:** corredor_escola, escuro, gabinete, sala_escola
 
 **Cenas:**
 
-1. `corredor_escola` {"luz": "acesa", "texto": "SALA 12", "desvio": 120} · cam zoom_tremido hook cover · TEO(busto) — Sete e vinte e quatro. Debaixo da placa da sala doze, o chão fez *oco*.
-2. `corredor_escola` {"luz": "acesa", "texto": "SALA 12", "desvio": -120} · cam zoom_rosto  · NINA(busto) — [NINA] O rejunte tá raspado. Alguém já *abriu isso*.
-3. `escuro`  · cam zoom_forte tensao · sem personagem · prop lista 'DEBAIXO DO 12' 1 chave pequena / !1 foto: TURMA 12 · 1996 — Lá embaixo, uma chave enferrujada. E uma foto de *noventa e seis*.
-4. `sala_escola` {"luz": "acesa", "texto": "TURMA 12\n1996", "relogio_hora": "19:26"} · cam pan_r  · sem personagem — Uma turma inteira na frente da sala doze. Os nomes, *riscados*.
-5. `corredor_escola` {"luz": "acesa", "texto": "SALA 12", "desvio": 60} · cam zoom_rosto tensao · TEO(busto) — [TEO] Essa menina de trança... é a *Diretora Marta*!
-6. `corredor_escola` {"luz": "acesa", "texto": "SALA 12", "desvio": -60} · cam in  · BENTO(busto) — [BENTO] Guarda isso. Amanhã cedo ela decide a sua *suspensão*.
-7. `corredor_escola` {"luz": "acesa", "texto": "SALA 12", "seed": 4} · cam zoom_forte  · sem personagem · prop placa 'QUARTA · 07:30 · FALTAM 2 DIAS' — Quarta, sete e meia. Faltavam *dois dias* pra eu provar tudo.
-8. `gabinete` {"texto": "DIRETORIA", "hora": "dia", "cor": [40, 90, 170]} · cam zoom_rosto tensao · MARTA(busto) — [MARTA] Onde vocês acharam *essa foto*?
-9. `gabinete` {"texto": "DIRETORIA", "hora": "dia", "cor": [40, 90, 170]} · cam in  · TEO(busto) — [TEO] Debaixo da sala doze. A senhora estudou *lá*?
-10. `gabinete` {"texto": "DIRETORIA", "hora": "dia", "cor": [40, 90, 170]} · cam zoom_rosto tensao · MARTA(busto) — [MARTA] Estudei. E no mês que vem, ela vai ser *demolida*.
-11. `escuro`  · cam zoom_forte  · sem personagem · prop carta 'OFÍCIO DA ESCOLA' SALA 12: DEMOLIÇÃO / !DEZEMBRO / TURMA 12: DIVIDIDA EM 3 — Vai virar estacionamento. E a nossa turma, *dividida em três*.
-12. `gabinete` {"texto": "DIRETORIA", "hora": "dia", "cor": [40, 90, 170]} · cam in  · NINA, TEO — Eu e a Nina, em salas diferentes. *Ninguém* tinha contado.
-13. `gabinete` {"texto": "DIRETORIA", "hora": "dia", "cor": [40, 90, 170]} · cam zoom_rosto  · MARTA(busto) — [MARTA] Eu tentei impedir e perdi. E isso não te livra da *suspensão*, Teo.
-14. `corredor_escola` {"luz": "acesa", "desvio": 140} · cam zoom_rosto tensao · NINA(busto) — [NINA] Teo... o Sombra sabia da demolição *antes da gente*.
-15. `corredor_escola` {"luz": "acesa", "texto": "SAÍDA", "seed": 9} · cam out  · sem personagem · prop placa '12:20' — Meio-dia e vinte. Sinal da saída. E alguém veio *correndo*.
-16. `corredor_escola` {"luz": "acesa", "desvio": -140} · cam pan_l  · CAIO, TEO — [CAIO] Sai da frente, Teo! *Tô com pressa*!
-17. `corredor_escola` {"luz": "acesa", "seed": 11} · cam zoom_forte tensao · sem personagem · prop placa '★' — Eu olhei pro chão. Na sola do tênis dele: *uma estrela*.
-18. `corredor_escola` {"luz": "acesa", "desvio": 100} · cam zoom_tremido tensao · TEO(busto) — [TEO] A mesma estrela. Da pegada *no escuro*.
-19. `escuro`  · cam zoom_forte hook · sem personagem · prop celular '12:21 · DESCONHECIDO' Viu a estrela, né? / !Não conta pra ninguém. / Ainda. / — O SOMBRA — No mesmo segundo, meu celular vibrou. *Número desconhecido*.
-20. `corredor_escola` {"luz": "acesa", "texto": "SALA 12", "desvio": -100} · cam zoom_rosto hook · TEO(busto) — Comenta PARTE CINCO pra saber se o Caio é *o Sombra*.
+1. `corredor_escola` {"luz": "acesa", "texto": "SALA 12", "desvio": 120} · cam zoom_tremido hook cover · TEO(busto) — Quinta, sete da manhã. Um dia pra suspensão. Eu fui *direto no Caio*.
+2. `corredor_escola` {"luz": "acesa", "texto": "SALA 12", "desvio": -120} · cam zoom_rosto  · CAIO(busto) — [CAIO] Que foi, Teo? *Tá olhando* o quê?
+3. `corredor_escola` {"luz": "acesa", "texto": "SALA 12", "desvio": 30, "seed": 3} · cam zoom_rosto tensao · CAIO, TEO — [TEO] A estrela no seu tênis. *É você*?
+4. `corredor_escola` {"luz": "acesa", "texto": "SALA 12", "desvio": -40} · cam shake tensao · CAIO(busto) — [CAIO] Muita gente tem estrela. *Sai fora*.
+5. `corredor_escola` {"luz": "acesa", "texto": "SAÍDA", "seed": 9} · cam out  · sem personagem · etiquetas CAIO · CORRENDO — Ele riu. Mas não me olhou *no olho*. E saiu correndo.
+6. `sala_escola` {"texto": "PROVA SEXTA", "relogio_hora": "07:15"} · cam zoom_rosto  · NINA(busto) — [NINA] Teo, *o caderno dele*!
+7. `escuro` {} · cam zoom_forte tensao · sem personagem · prop carta 'CADERNO DO CAIO' Lição de casa / na letra do Teo / !página por página — Ele copia o meu caderno o ano inteiro. *Aprendeu minha letra*.
+8. `sala_escola` {"texto": "PROVA SEXTA", "relogio_hora": "07:16"} · cam in  · TEO(busto) — [TEO] E eu emprestava achando que *era favor*.
+9. `sala_escola` {"texto": "POR QUÊ?", "relogio_hora": "12:10"} · cam pan_l  · NINA, TEO — [NINA] Mas ninguém se machucou. E todo mundo olhou *pra sala doze*.
+10. `sala_escola` {"texto": "POR QUÊ?", "relogio_hora": "12:11"} · cam zoom_tremido tensao · TEO(busto) — [TEO] Ele não quer me ferrar. Quer *salvar a sala*!
+11. `gabinete` {"texto": "DIRETORIA", "hora": "dia", "cor": [40, 90, 170]} · cam zoom_rosto tensao · MARTA(busto) · etiquetas SEXTA · 19H — [MARTA] Amanhã, sete da noite. *Prova ou suspensão*.
+12. `corredor_escola` {"luz": "apagada", "texto": "SALA 12", "desvio": 80} · cam pan_r tensao · sem personagem · prop placa 'QUINTA · 18:40' — Fim da tarde. Corredor vazio. A sala doze, *destrancada*.
+13. `sala_escola` {"texto": "SEXTA, 19H.\nTRAGA A TURMA.\nTRAGA A DIRETORA.", "relogio_hora": "18:41", "luz": "apagada"} · cam zoom_forte tensao · sem personagem — Na lousa, o último recado do Sombra. *Um convite*.
+14. `escuro` {} · cam zoom_forte tensao · sem personagem · prop bilhete '' SEXTA, 19H. / TRAGA A TURMA. / TRAGA A DIRETORA. / !ELA SABE O QUE A CHAVE ABRE. — E embaixo, uma linha *nova*.
+15. `sala_escola` {"texto": "TRAGA A DIRETORA.", "relogio_hora": "18:41", "luz": "apagada"} · cam zoom_tremido tensao · TEO(busto) — [TEO] A chave *do ladrilho*!
+16. `corredor_escola` {"luz": "apagada", "texto": "SALA 12", "desvio": -100} · cam in  · BENTO(busto) — [BENTO] A diretora guarda essa chave *desde menina*.
+17. `escuro` {} · cam zoom_forte hook · sem personagem · prop celular '18:42 · DESCONHECIDO' Amanhã não corre do escuro. / !Eu te devo uma, Teo. / — O SOMBRA — Meu celular vibrou. Ele estava *me vendo*.
+18. `corredor_escola` {"luz": "apagada", "texto": "SALA 12", "desvio": 100} · cam zoom_rosto hook · TEO(busto) — Comenta PARTE SEIS pra saber *o que a chave abre*.
 
-**Legenda:**
-```
-Debaixo da placa da sala 12 tinha uma foto... e a menina de trança era a diretora. 🔦
+## Problemas / avisos
 
-O Sombra da Sala 12 · Parte 4 — Debaixo do número 12
-
-O Caio é o Sombra ou tá sendo usado? Teoria aqui 👇
-
-Manda pra quem ia ficar arrasado se a turma fosse dividida 👀
-
-A Parte 5 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔
-
-#misterio #escola #historiasempartes #detetive #amizade
-```
-
-
----
-
-## Elenco e vozes (travados, sem personagem novo)
-
-- **O Andar que Não Existe** (andar): Você `andar_voce` kokoro:pm_alex 1.04/1.0 · Médico `andar_medico` piper:faber 0.95/0.95 · Porteiro `andar_porteiro` kokoro:pm_santa 0.9/0.92. A mãe só por mensagem/câmera (sem personagem).
-- **Nessa Cidade, a Sirene Toca às 18h** (cartela): Eu `protagonista` piper:cadu 1.0/1.0 · O outro eu `protagonista` escurecido piper:cadu 0.88/0.92 · Prefeito `prefeito` kokoro:pm_santa 0.92/0.9 · Policial `policial` piper:jeff 0.97/1.0.
-- **O Sombra da Sala 12** (andar): Teo `andar_menino` kokoro:pm_alex 1.12/1.04 · Nina `andar_leitora` kokoro:pf_dora 1.14/1.05 · Caio `andar_rival` piper:faber 1.1/1.04 · Seu Bento `andar_zelador` kokoro:pm_santa 0.9/0.92 · Diretora Marta `andar_jornalista` kokoro:pf_dora 0.92/0.95 (Prof. Rui não aparece nesta parte).
-
-## Cenários
-
-- Elevador: `recepcao_hotel` (PORTARIA, noite, luz apagada depois do interfone), `elevador` (T e -1), `porao` (SUBSOLO), `corredor_predio` (luz apagada), filtro tv nas cenas da câmera/interfone.
-- Sirene: `praca` (seed 7, torre com `relogio_hora` 17:59 → 18:05, `alerta` na sirene, `ceu_espelho` + neblina quando os sumidos descem), `rua_noite`, `casa` (porta azul nº 9), placas/carta do caderno.
-- Sombra: `corredor_escola` (SALA 12 / SAÍDA, `desvio` variando o plano), `sala_escola` (lousa "TURMA 12 / 1996", relógio 19:26), `gabinete` (DIRETORIA, dia, bandeira azul), lista/ofício/celular.
+- Windsor devolve `media_total_like_count` e `media_total_comments_count` = 0 em todos os 19 reels (só 1 compartilhamento na Sirene P3). O saldo da META (tools/meta.py) vai dar R$ 0 se nada mudar: antes da P2 (01/12), a Produção precisa achar curtidas/comentários reais por outro campo. Nunca inventar saldo.
+- Não existe cenário de teleférico: a cabine usa `elevador` (visor '80 m'), a torre usa `ponte` e o vão usa `rio`.

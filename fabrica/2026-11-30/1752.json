@@ -1,0 +1,459 @@
+{
+ "data": "2026-11-30",
+ "horario": "1752",
+ "fuso": "America/Sao_Paulo",
+ "historia": "linda-ate-sabado",
+ "titulo": "Linda Até Sábado",
+ "parte": 1,
+ "status": "planejado",
+ "votacao": true,
+ "tipo": "meta",
+ "final": false,
+ "versao_padrao": "unica",
+ "estilo": "cartela",
+ "teste": "alerta+POV 25/11 · regra do mundo 29/11",
+ "observacao": "ESTREIA da 1ª HISTÓRIA DE META (pedido do dono 29/11), no horário da Sirene (terminou P6 em 29/11). Saldo R$ 0 na P1 (nada a calcular). A votação é de como GASTAR (cabelo x vestido). Dinheiro DA HISTÓRIA, fictício: nunca pedir dinheiro de verdade. ATENÇÃO P2+: no Windsor, media_total_like_count e media_total_comments_count vêm 0 em TODOS os reels (conferido 29/11 21:50); calcular o saldo antes da P2 com tools/meta.py e, se continuar 0, buscar curtidas/comentários por outro campo (ex.: lista de comentários) — nunca inventar número.",
+ "versoes": {
+  "unica": {
+   "resumo": "Tati, R$ 0, recebe o convite do casamento da ex-melhor amiga (sábado 16h, 5 dias); Dona Rose a empurra a ir e mostra o verso do convite: 'Me perdoa? — V.'; votação de como gastar o 1º dinheiro: cabelo (R$ 80) ou vestido (R$ 150).",
+   "retomada_gancho": "— (Parte 1: regra do jogo em 1 frase + etiqueta com os valores; saldo R$ 0)",
+   "cenas": 16,
+   "palavras": 122,
+   "duracao_alvo_s": "45-60",
+   "momento_zoom_tensao": "cenas 1, 2, 3, 5, 7, 8, 10, 11, 12, 14, 15, 16",
+   "cenas_relogio": "cena 2 placa 'SALDO · R$ 0'; cena 3 celular 'SEG · 07:10'; cena 5 espelho '5 DIAS'; cena 6 placa 'FALTAM 5 DIAS' + etiqueta 'SÁBADO · 16H'; cena 10 lista com preços",
+   "cena_celular_papel": "cena 3 convite no celular; cena 10 lista 'ATÉ SÁBADO'; cena 14 bilhete 'Me perdoa? — V.'",
+   "final": "Virada: Dona Rose (quem sabe mais) manda ler o verso do convite: 'Tati, você é a única que eu quero lá. Me perdoa? — V.' Votação de como GASTAR + 'compartilhar vale vinte' + cartão 'O QUE VOCÊ FARIA?'.",
+   "gatilho_compartilhar": "Manda pra amiga que nunca te deixou ir mal arrumada",
+   "legenda": "Saldo: R$ 0. Faltam R$ 400 e 5 dias pro casamento da minha ex-melhor amiga. 💍\nLinda Até Sábado · Parte 1 · história em partes onde VOCÊ junta o dinheiro\n\nCurtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\n\nO que a Tati faz primeiro?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o vestido fica pra depois\n🅱️ Guardar pro vestido (R$ 150): demora mais, e o cabelo pode ficar pra última hora\nComenta A ou B 👇\n\nManda pra amiga que nunca te deixou ir mal arrumada 💜\n\nA Parte 2 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historiaempartes #casamento #vocedecide",
+   "capa": "Linda Até Sábado · Parte 1 — R$ 0 e um convite",
+   "cenarios": [
+    "banheiro",
+    "cozinha",
+    "escuro",
+    "lanchonete",
+    "sala_estar"
+   ],
+   "banner": {
+    "remetente": "CONVITE · VANESSA & RUAN",
+    "titulo": "CASAMENTO · SÁBADO 16H",
+    "instrucao": "Traje: esporte fino.",
+    "cor": [
+     170,
+     40,
+     120
+    ]
+   },
+   "etiquetas": [
+    "CURTIU R$ 1 · COMENTOU R$ 5 · COMPARTILHOU R$ 20",
+    "SÁBADO · 16H",
+    "A · CABELO · R$ 80",
+    "B · VESTIDO · R$ 150"
+   ],
+   "cartao_final": {
+    "a": "CABELO · R$ 80",
+    "b": "VESTIDO · R$ 150"
+   },
+   "script": {
+    "cover_text": "R$ 0 e um convite",
+    "faixa": "PARTE 1 · R$ 0 e um convite",
+    "banner": {
+     "remetente": "CONVITE · VANESSA & RUAN",
+     "titulo": "CASAMENTO · SÁBADO 16H",
+     "instrucao": "Traje: esporte fino.",
+     "cor": [
+      170,
+      40,
+      120
+     ]
+    },
+    "opcoes": [
+     "Cabelo primeiro (R$ 80)",
+     "Guardar pro vestido (R$ 150)"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "ROSE",
+      "mouth": "o"
+     },
+     {
+      "ref": "TATI",
+      "mouth": "o"
+     }
+    ],
+    "chamada": "Compartilhar vale R$ 20 pra Tati",
+    "cartao_escolha": {
+     "a": "CABELO · R$ 80",
+     "b": "VESTIDO · R$ 150"
+    },
+    "scenes": [
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ]
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "text": "Nessa história, cada curtida sua vale *um real* pra mim."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 3
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "placa",
+       "title": "SALDO · R$ 0"
+      },
+      "etiquetas": [
+       {
+        "texto": "CURTIU R$ 1 · COMENTOU R$ 5 · COMPARTILHOU R$ 20",
+        "x": 615,
+        "y": 1500,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       }
+      ],
+      "text": "Comentou, cinco. Compartilhou, *vinte*. E eu tenho zero."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "SEG · 07:10",
+       "lines": [
+        "Vanessa & Ruan",
+        "!SÁBADO · 16H",
+        "Traje: esporte fino"
+       ]
+      },
+      "text": "Hoje cedo chegou isso. Da minha *ex-melhor amiga*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia"
+      },
+      "cam": "pan_r",
+      "filtro": "tv",
+      "chars": [
+       {
+        "ref": "VANESSA",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "text": "A Vanessa vendeu a *minha receita* de bolo. E abriu a confeitaria sozinha."
+     },
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "5 DIAS"
+      },
+      "cam": "zoom_rosto",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "text": "Olha eu. Cabelo de três meses. Uniforme *manchado*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 5
+      },
+      "cam": "in",
+      "prop": {
+       "type": "placa",
+       "title": "FALTAM 5 DIAS"
+      },
+      "etiquetas": [
+       {
+        "texto": "SÁBADO · 16H",
+        "x": 615,
+        "y": 1450,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "Saldo zero. Casamento no sábado. *Cinco dias*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ]
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Eu não vou. *Não vou*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "ROSE",
+        "texto": "Vai sim. E vai *de cabeça erguida*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 4
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "TATI",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "text": "Dona Rose tem uma tesoura. E *zero paciência* pra desculpa."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "lista",
+       "title": "ATÉ SÁBADO",
+       "lines": [
+        "CABELO · R$ 80",
+        "SAPATO · R$ 60",
+        "!VESTIDO · R$ 150",
+        "MAQUIAGEM · R$ 50",
+        "TÁXI · R$ 60"
+       ]
+      },
+      "text": "Tudo que falta: *quatrocentos reais*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Quem vai me dar *quatrocentos*?"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 6
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "ROSE",
+        "texto": "*Eles*, ó. Quem tá vendo agora."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia"
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "TATI",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "ROSE",
+        "texto": "E lê o *verso* desse convite."
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "bilhete",
+       "lines": [
+        "Tati, você é a única",
+        "que eu quero lá.",
+        "!Me perdoa? — V."
+       ]
+      },
+      "text": "Atrás do convite, a letra *dela*."
+     },
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "ME PERDOA?"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Ela quer *me ver*?"
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 8
+      },
+      "cam": "in",
+      "hook": true,
+      "etiquetas": [
+       {
+        "texto": "A · CABELO · R$ 80",
+        "x": 330,
+        "y": 800,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · VESTIDO · R$ 150",
+        "x": 880,
+        "y": 1200,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "A: cabelo primeiro. B: guardar pro vestido. Comenta *A ou B*. Compartilhar vale *vinte*!"
+     }
+    ],
+    "caption": "Saldo: R$ 0. Faltam R$ 400 e 5 dias pro casamento da minha ex-melhor amiga. 💍\nLinda Até Sábado · Parte 1 · história em partes onde VOCÊ junta o dinheiro\n\nCurtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\n\nO que a Tati faz primeiro?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o vestido fica pra depois\n🅱️ Guardar pro vestido (R$ 150): demora mais, e o cabelo pode ficar pra última hora\nComenta A ou B 👇\n\nManda pra amiga que nunca te deixou ir mal arrumada 💜\n\nA Parte 2 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historiaempartes #casamento #vocedecide"
+   }
+  }
+ },
+ "problemas": [],
+ "criado_em": "2026-11-30T00:50:00Z"
+}

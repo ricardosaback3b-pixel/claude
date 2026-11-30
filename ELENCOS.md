@@ -19,6 +19,13 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Médico** (MEDICO): desenho `andar_medico`, voz `piper:faber` pitch 0.95 speed 0.95
 - **Porteiro** (PORTEIRO): desenho `andar_porteiro`, voz `kokoro:pm_santa` pitch 0.9 speed 0.92
 
+## Linda Até Sábado (`linda-ate-sabado`) — estilo `cartela`, ativa
+- **Tati** (TATI): desenho `mulher_lenco_avental`, voz `kokoro:pf_dora` pitch 1.0 speed 1.0
+- **Vanessa** (VANESSA): desenho `mulher_vestido_roxo`, voz `kokoro:mix:pf_dora*0.85+pm_alex*0.15` pitch 1.06 speed 1.0
+- **Dona Rose** (ROSE): desenho `cabeleireira`, voz `kokoro:pf_dora` pitch 0.92 speed 0.94
+- **Kel** (KEL): desenho `vendedora`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
+- **Davi** (DAVI): desenho `garcom`, voz `piper:faber` pitch 1.0 speed 1.0
+
 ## O Sombra da Sala 12 (`o-sombra-da-sala-12`) — estilo `andar`, ativa
 - **Teo** (TEO): desenho `andar_menino`, voz `kokoro:pm_alex` pitch 1.12 speed 1.04
 - **Nina** (NINA): desenho `andar_leitora`, voz `kokoro:pf_dora` pitch 1.14 speed 1.05
@@ -26,6 +33,12 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Seu Bento** (BENTO): desenho `andar_zelador`, voz `kokoro:pm_santa` pitch 0.9 speed 0.92
 - **Prof. Rui** (RUI): desenho `andar_professor`, voz `piper:jeff` pitch 0.98 speed 1.0
 - **Diretora Marta** (MARTA): desenho `andar_jornalista`, voz `kokoro:pf_dora` pitch 0.92 speed 0.95
+
+## O Teleférico Parou (`o-teleferico-parou`) — estilo `andar`, ativa
+- **Você** (VOCE): desenho `andar_esportista`, voz `piper:cadu` pitch 1.02 speed 1.02
+- **Dr. Paulo** (PAULO): desenho `andar_cientista`, voz `kokoro:pm_alex` pitch 0.98 speed 1.0
+- **Bia** (BIA): desenho `andar_garota_loira`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
+- **Operador** (TONICO): desenho `andar_idoso`, voz `kokoro:pm_santa` pitch 0.94 speed 0.9
 
 ## O Último Ônibus (`ultimo-onibus`) — estilo `andar`, ativa
 - **Lia** (LIA): desenho `andar_adolescente_menina`, voz `kokoro:pf_dora` pitch 1.0 speed 1.0

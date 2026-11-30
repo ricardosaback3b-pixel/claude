@@ -5,7 +5,7 @@
  "historia": "o-sombra-da-sala-12",
  "titulo": "O Sombra da Sala 12",
  "parte": 5,
- "status": "produzido",
+ "status": "aprovado",
  "votacao": false,
  "tipo": "continua",
  "final": false,
@@ -259,7 +259,7 @@
        {
         "texto": "CAIO · CORRENDO",
         "x": 615,
-        "y": 1100,
+        "y": 980,
         "cor": [
          200,
          20,
@@ -267,7 +267,19 @@
         ]
        }
       ],
-      "text": "Ele riu. Mas não me olhou *no olho*. E saiu correndo."
+      "text": "Ele riu. Mas não me olhou *no olho*. E saiu correndo.",
+      "chars": [
+       {
+        "ref": "CAIO",
+        "x": 0.5,
+        "y": 0.8,
+        "scale": 0.6,
+        "enquadramento": "corpo",
+        "flip": true,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ]
      },
      {
       "bg": "sala_escola",
@@ -602,5 +614,57 @@
   "E o Caio tem a estrela. (corredor, Caio)"
  ],
  "placar_parcial": "não se aplica (história sem votação)",
- "regras_virais": "Produção 30/11 17:52: roteiro do Planejamento mantido (fatos, personagens, vozes); abertura refeita para o pedido ANTERIORMENTE: cena 1 = rosto do Teo + banner DIRETORIA · QUINTA 07:00 / FALTA 1 DIA em 0,0 s com 'Um dia pra suspensão.'; bloco ANTERIORMENTE de 3 cenas em sépia com faixa no topo (~5,0 s; fatos: Teo acusado, sala vai ser demolida, Caio tem a estrela); cena 5 traz o fato novo (confronto às 7h). R1 ok; R2 falas 3–8 palavras; R3 câmera em movimento em todas; R4 Teo/Caio em jogo na cena; R5 sem votação: etiquetas CAIO · CORRENDO e SEXTA · 19H + regra 7 'Comenta PARTE SEIS pra saber o que a chave abre.'; R6 58,5 s, 22 cenas; R7 série em andamento, sem POV; R8 'Manda pro amigo que copia sua lição até hoje'. Relógio na tela: banner 07:00, relógios 07:15/12:10/18:41, placa QUINTA · 18:40, celular 18:42. Celular/papel: caderno, bilhete do convite, SMS do Sombra. Motor: bloco ANTERIORMENTE adicionado em tools/sobreposicoes.py (cena.anteriormente = true), reutilizável."
+ "regras_virais": "Produção 30/11 17:52: roteiro do Planejamento mantido (fatos, personagens, vozes); abertura refeita para o pedido ANTERIORMENTE: cena 1 = rosto do Teo + banner DIRETORIA · QUINTA 07:00 / FALTA 1 DIA em 0,0 s com 'Um dia pra suspensão.'; bloco ANTERIORMENTE de 3 cenas em sépia com faixa no topo (~5,0 s; fatos: Teo acusado, sala vai ser demolida, Caio tem a estrela); cena 5 traz o fato novo (confronto às 7h). R1 ok; R2 falas 3–8 palavras; R3 câmera em movimento em todas; R4 Teo/Caio em jogo na cena; R5 sem votação: etiquetas CAIO · CORRENDO e SEXTA · 19H + regra 7 'Comenta PARTE SEIS pra saber o que a chave abre.'; R6 58,5 s, 22 cenas; R7 série em andamento, sem POV; R8 'Manda pro amigo que copia sua lição até hoje'. Relógio na tela: banner 07:00, relógios 07:15/12:10/18:41, placa QUINTA · 18:40, celular 18:42. Celular/papel: caderno, bilhete do convite, SMS do Sombra. Motor: bloco ANTERIORMENTE adicionado em tools/sobreposicoes.py (cena.anteriormente = true), reutilizável.",
+ "aprovado_em": "2026-11-30T22:45:00Z",
+ "anteriormente_ok": "ok: depois do gancho (cena 1, ~1,7 s), 3 cenas em sépia com faixa ANTERIORMENTE (~5,0 s): Teo acusado de ser o Sombra (P1), sala será demolida (P4), Caio tem a estrela (P4) — fatos certos; cena 5 traz fato novo.",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (banner 07:00, relógios 07:15/12:10/18:41, placa 18:40, celular 18:42)",
+  "5": "ok (caderno, bilhete, SMS)",
+  "6": "ok (linha nova + Seu Bento sabe mais + SMS)",
+  "7": "ok ('Comenta PARTE SEIS pra saber o que a chave abre.')",
+  "8": "ok",
+  "9": "ok (rosto do Teo + banner FALTA 1 DIA, fala em ~0,04 s; sem faixas proibidas)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "corrigido (cena 9: etiqueta CAIO · CORRENDO apontava para corredor vazio; Caio agora aparece correndo sob a etiqueta)",
+  "R5": "ok (sem votação: etiquetas + regra 7)",
+  "R6": "ok (58,5 s com bloco)",
+  "R7": "não se aplica (série em andamento)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a": 2,
+   "b": 2,
+   "c": 2,
+   "d": 2,
+   "e": 1
+  },
+  "motivo": "Abertura forte (banner + rosto + fala em 0 s), confronto direto até 15 s, relógio visível. Item e com 1: virada boa, mas o vídeo termina numa tela 'A Parte 6 fica no perfil' do motor, depois da chamada."
+ },
+ "controle_qualidade": {
+  "checado": [
+   "ficha x cartaz embreve5 (nome, parte, Teo)",
+   "personagens == personagens_travados, mesmas vozes",
+   "bloco ANTERIORMENTE",
+   "regras virais 1–9, R1–R8, nota viral",
+   "folha de quadros: cenários, legendas, banner, etiquetas",
+   "ffprobe 58,5 s com áudio; silencedetect sem silêncios",
+   "coerência com P1–P4 e bíblia",
+   "links raw 200",
+   "preparar.py ok (aviso 159 palavras)",
+   "checar_catalogos ok"
+  ],
+  "correcoes": [
+   "cena 9: Caio acrescentado correndo no fundo do corredor sob a etiqueta; re-render com tools/sobreposicoes.py"
+  ],
+  "observacao": "Janela do corredor mostra céu noturno também nas cenas de manhã (padrão do cenário corredor_escola em todas as partes); deixado assim por coerência."
+ }
 }

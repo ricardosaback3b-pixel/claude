@@ -1834,7 +1834,7 @@
        {
         "texto": "CAIO · CORRENDO",
         "x": 615,
-        "y": 1100,
+        "y": 980,
         "cor": [
          200,
          20,
@@ -1842,7 +1842,19 @@
         ]
        }
       ],
-      "text": "Ele riu. Mas não me olhou *no olho*. E saiu correndo."
+      "text": "Ele riu. Mas não me olhou *no olho*. E saiu correndo.",
+      "chars": [
+       {
+        "ref": "CAIO",
+        "x": 0.5,
+        "y": 0.8,
+        "scale": 0.6,
+        "enquadramento": "corpo",
+        "flip": true,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ]
      },
      {
       "bg": "sala_escola",

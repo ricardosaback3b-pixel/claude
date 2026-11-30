@@ -5,7 +5,7 @@
  "historia": "o-teleferico-parou",
  "titulo": "O Teleférico Parou",
  "parte": 1,
- "status": "aprovado",
+ "status": "publicado",
  "votacao": true,
  "tipo": "votacao",
  "final": false,
@@ -979,5 +979,12 @@
   "preparar.py ok (aviso: 131 palavras)",
   "checar_catalogos ok",
   "links raw 200 (após push)"
- ]
+ ],
+ "publicado": {
+  "versao": "unica",
+  "placar": "Parte 1: sem votação anterior",
+  "media_id": "17881107978650741",
+  "primeiro_comentario_id": "18123793882956440",
+  "publicado_em": "2026-11-30T14:55:56Z"
+ }
 }

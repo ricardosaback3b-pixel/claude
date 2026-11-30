@@ -146,6 +146,12 @@
    "slug": "o-sombra-da-sala-12",
    "parte": 4,
    "media_id": "17962813467014894"
+  },
+  {
+   "quando": "2026-11-30T14:55:56Z",
+   "slug": "o-teleferico-parou",
+   "parte": 1,
+   "media_id": "17881107978650741"
   }
  ],
  "ultimo_estilo": "cartela",
@@ -157,7 +163,7 @@
   {
    "slug": "o-teleferico-parou",
    "titulo": "O Teleférico Parou",
-   "estreou": "2026-11-30 (planejado)"
+   "estreou": "2026-11-30"
   },
   {
    "slug": "apagao-as-21h07",

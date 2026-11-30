@@ -1282,6 +1282,115 @@ def painel_elevador(p):
     return img
 
 
+def _cabine_tel(num, cor=(200, 40, 40), w=230, h=210):
+    """Cabine de teleférico solta (RGBA), com haste até o ponto 0,0 do topo; devolve (img, ax, ay) do gancho."""
+    lay = Image.new("RGBA", (w + 40, h + 230), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    cx = lay.width // 2
+    d.line([cx, 10, cx, 150], fill=(40, 40, 46), width=12)  # haste
+    d.rounded_rectangle([cx - 46, 0, cx + 46, 28], 10, fill=(60, 60, 66))  # garra no cabo
+    d.rounded_rectangle([cx - 60, 140, cx + 60, 170], 8, fill=(50, 50, 56))
+    y0 = 165
+    d.rounded_rectangle([20, y0, 20 + w, y0 + h], 46, fill=cor, outline=(30, 20, 20), width=6)
+    d.rounded_rectangle([42, y0 + 30, 20 + w - 22, y0 + 120], 20, fill=(170, 210, 235), outline=(30, 20, 20), width=5)
+    d.line([cx, y0 + 30, cx, y0 + 120], fill=(30, 20, 20), width=5)
+    d.polygon([(52, y0 + 40), (92, y0 + 40), (66, y0 + 110), (52, y0 + 110)], fill=(235, 245, 255))
+    d.text((cx, y0 + 165), str(num), font=E.font(E.ANTON, 62), fill=(255, 255, 255), anchor="mm",
+           stroke_width=4, stroke_fill=(30, 20, 20))
+    return lay, cx, 14
+
+
+def teleferico(p):
+    """Teleférico sobre o vale visto da cabine 8: torre de treliça com escada, cabo, cabines numeradas, rio lá embaixo."""
+    p = dict(p)
+    p.setdefault("hora", "tarde")
+    img = ceu(p)
+    d = ImageDraw.Draw(img)
+    rng = random.Random(p.get("seed", 5))
+    n = noite(p)
+    # serras ao fundo (duas camadas) e o vale fundo com o rio pequeno lá embaixo
+    for k, (base, amp, cor) in enumerate(((1080, 260, (150, 110, 120)), (1260, 300, (96, 80, 92)))):
+        pts = [(0, E.BH)]
+        for x in range(0, E.BW + 81, 80):
+            pts.append((x, base - amp * (0.5 + 0.5 * math.sin(x / (210 + 90 * k) + k * 2 + p.get("seed", 5)))))
+        pts.append((E.BW, E.BH))
+        d.polygon(pts, fill=sh(cor, 0.5) if n else cor)
+    d.rectangle([0, 1500, E.BW, E.BH], fill=(46, 84, 52) if not n else (12, 26, 18))
+    rio_pts = [(x, 1760 + 120 * math.sin(x / 260)) for x in range(-40, E.BW + 60, 40)]
+    d.line(rio_pts, fill=(110, 170, 200) if not n else (30, 50, 70), width=56, joint="curve")
+    for _ in range(140):  # copas de árvore minúsculas = altura de verdade
+        x, y = rng.randint(0, E.BW), rng.randint(1480, E.BH)
+        r = rng.randint(10, 20)
+        d.ellipse([x - r, y - r, x + r, y + r], fill=sh((40, 90, 50), rng.uniform(0.7, 1.2)) if not n else (10, 22, 16))
+    img.alpha_composite(Image.new("RGBA", img.size, (255, 200, 170, 40) if not n else (0, 0, 0, 0)))  # névoa do vale
+    d = ImageDraw.Draw(img)
+    # torre 3 (treliça) com escada
+    tx, ttop = int(p.get("torre_x", 250)), 520
+    aco = (70, 74, 82)
+    for lado in (-1, 1):
+        d.line([tx + lado * 60, ttop, tx + lado * 150, E.BH], fill=aco, width=22)
+    y = ttop + 60
+    k = 0
+    while y < E.BH:
+        w0 = 60 + 90 * (y - ttop) / (E.BH - ttop)
+        y2 = y + 150
+        w1 = 60 + 90 * (y2 - ttop) / (E.BH - ttop)
+        d.line([tx - w0, y, tx + w1, y2], fill=sh(aco, 0.9), width=9)
+        d.line([tx + w0, y, tx - w1, y2], fill=sh(aco, 0.9), width=9)
+        d.line([tx - w0, y, tx + w0, y], fill=aco, width=12)
+        y = y2
+    # escada (faixa amarela/preta, degraus)
+    d.rectangle([tx - 34, ttop + 40, tx - 26, E.BH], fill=(230, 190, 40))
+    d.rectangle([tx + 26, ttop + 40, tx + 34, E.BH], fill=(230, 190, 40))
+    for yy in range(ttop + 70, E.BH, 46):
+        d.line([tx - 30, yy, tx + 30, yy], fill=(40, 40, 40), width=7)
+    # cabeça da torre com roldanas
+    d.rectangle([tx - 190, ttop - 40, tx + 190, ttop + 30], fill=sh(aco, 0.8), outline=(30, 30, 34), width=5)
+    for xr in (tx - 140, tx + 140):
+        d.ellipse([xr - 44, ttop - 90, xr + 44, ttop - 2], fill=(50, 50, 56), outline=(200, 200, 205), width=6)
+    if p.get("texto"):
+        d.rectangle([tx - 120, ttop + 90, tx + 120, ttop + 170], fill=(250, 250, 245), outline=(200, 20, 40), width=8)
+        txt(d, (tx, ttop + 130), p["texto"], 220, 52, (30, 30, 30))
+    # cabos (dois) saindo da torre para a direita e descendo de leve
+    def cabo_y(x, base):
+        return base + 0.16 * (x - tx) + 0.00012 * (x - tx) ** 2
+    for base in (ttop - 46, ttop - 20):
+        d.line([(x, cabo_y(x, base)) for x in range(tx + 140, E.BW + 41, 20)], fill=(30, 30, 34), width=7)
+    # cabines numeradas penduradas no cabo
+    estado7 = p.get("cabine7", "normal")
+    for num, x in ((6, int(p.get("x6", 1100))), (7, int(p.get("x7", 640)))):
+        if num == 7 and estado7 != "normal":
+            ay = cabo_y(x, ttop - 46)
+            # garra solta balançando onde estava a cabine 7
+            d.line([(x, ay), (x + 20, ay + 70), (x + 6, ay + 120)], fill=(40, 40, 46), width=10)
+            if estado7 == "caindo":
+                cab, cxh, cyh = _cabine_tel(7, (200, 40, 40))
+                cab = cab.rotate(28, expand=True, resample=Image.BICUBIC)
+                fx, fy = x + 40, int(p.get("y_queda", 1250))
+                lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+                dl = ImageDraw.Draw(lay)
+                for i in range(7):  # riscos de velocidade
+                    xx = fx - 90 + i * 40
+                    dl.line([xx, fy - 420, xx, fy - 60], fill=(255, 255, 255, 120), width=6)
+                img.alpha_composite(lay)
+                img.alpha_composite(cab, (fx - cab.width // 2, fy - cab.height // 2))
+                d = ImageDraw.Draw(img)
+            continue
+        cab, cxh, cyh = _cabine_tel(num, (200, 40, 40) if num == 7 else (40, 110, 190))
+        ay = int(cabo_y(x, ttop - 46))
+        img.alpha_composite(cab, (x - cxh, ay - cyh))
+        d = ImageDraw.Draw(img)
+    if p.get("moldura", True):  # POV: a janela da SUA cabine (8) emoldura tudo
+        lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        dl = ImageDraw.Draw(lay)
+        dl.rounded_rectangle([-60, -60, E.BW + 60, E.BH + 60], 140, outline=(34, 30, 30, 255), width=120)
+        dl.polygon([(E.BW - 360, 70), (E.BW - 250, 70), (E.BW - 520, 900), (E.BW - 630, 900)], fill=(255, 255, 255, 34))
+        dl.rectangle([0, E.BH - 150, E.BW, E.BH], fill=(150, 30, 34, 255))  # borda vermelha da cabine 8
+        dl.rectangle([0, E.BH - 150, E.BW, E.BH - 136], fill=(30, 20, 20, 255))
+        img.alpha_composite(lay)
+    return img
+
+
 FUNCOES = {
     "cozinha": cozinha, "sala_estar": sala_estar, "banheiro": banheiro, "porao": porao, "sotao": sotao,
     "hospital_quarto": hospital, "delegacia": delegacia, "escritorio": escritorio, "biblioteca": biblioteca,
@@ -1292,7 +1401,7 @@ FUNCOES = {
     "beco": beco, "telhado": telhado, "fazenda": fazenda, "casa": casa,
     "corredor_escola": corredor_escola, "sala_escola": sala_escola,
     "elevador_dentro": elevador_dentro, "painel_elevador": painel_elevador,
-    "torre_dentro": torre_dentro,
+    "torre_dentro": torre_dentro, "teleferico": teleferico,
 }
 
 CENARIOS = {
@@ -1331,6 +1440,7 @@ CENARIOS = {
     "elevador_dentro": {"o_que": "dentro do elevador: paredes de aço, espelho grande no fundo, corrimão, visor do andar e painel", "extras": "floor = andar no visor (padrão T); espelho = normal | embacado | brilho | rachado; texto = escrito no espelho (vermelho); botao = botão novo aceso no painel"},
     "painel_elevador": {"o_que": "close no painel de botões do elevador (20 a -1) com visor", "extras": "floor = andar no visor; botao = botão novo aceso em vermelho (ex.: \"-2\")"},
     "torre_dentro": {"o_que": "dentro da torre do relógio: mostrador gigante por dentro com luz atravessando, engrenagens, vigas e escada", "extras": "relogio_hora \"17:59\" (ponteiro vermelho); hora noite = luz fria"},
+    "teleferico": {"o_que": "teleférico sobre o vale, visto pela janela da cabine 8: torre de treliça com escada amarela, cabos, cabines numeradas (6 azul, 7 vermelha), rio e árvores lá embaixo", "extras": "texto = placa da torre (ex.: TORRE 3); cabine7 = normal | caindo | sem; y_queda = altura da cabine caindo; x7/x6/torre_x = posições; moldura = false tira a janela da cabine (POV); hora padrão tarde"},
     "casa": {"o_que": "casa de rua com telhado, varanda, janelas com cortina, cerca, árvore e poste", "extras": "texto = número da casa; cor = parede; porta = cor da porta; luz apagada = janela da direita apagada"},
 }
 

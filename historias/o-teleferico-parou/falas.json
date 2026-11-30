@@ -38,7 +38,7 @@
    {
     "cena": 1,
     "personagem": "VOCE",
-    "texto": "Cinco e vinte. O teleférico parou. Você está a *oitenta metros* do chão."
+    "texto": "Cinco e vinte. O teleférico parou a *oitenta metros* do chão."
    },
    {
     "cena": 2,
@@ -63,7 +63,7 @@
    {
     "cena": 6,
     "personagem": "VOCE",
-    "texto": "Dr. Paulo tem uma cirurgia às sete. A Bia, uma mãe *lá embaixo*."
+    "texto": "Doutor Paulo opera às sete. A Bia tem a mãe *lá embaixo*."
    },
    {
     "cena": 7,
@@ -118,7 +118,7 @@
    {
     "cena": 17,
     "personagem": "VOCE",
-    "texto": "A: a escada, pelo cabo. B: esperar, com o cabo cedendo. Comenta *A ou B*."
+    "texto": "Escada pelo cabo, ou esperar o cabo ceder? Comenta *A ou B*."
    }
   ]
  }

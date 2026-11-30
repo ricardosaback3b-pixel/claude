@@ -1,484 +1,489 @@
 {
- "data": "2026-11-30",
- "horario": "2052",
- "fuso": "America/Sao_Paulo",
- "historia": "o-sombra-da-sala-12",
- "titulo": "O Sombra da Sala 12",
- "parte": 5,
- "status": "planejado",
- "votacao": false,
- "tipo": "continua",
- "final": false,
- "versao_padrao": "unica",
- "estilo": "andar",
- "teste": "alerta+POV 25/11",
- "observacao": "Contínua; P4 publicada 29/11 23:54 UTC (trava 20 h ok: ~24 h). Mais forte da conta (P1 1.452 views, melhor retenção) às 20:52. Roteiro antigo da P5 tinha 9 cenas longas e terminava com 'fica no perfil': reescrito com os mesmos fatos (Caio nega, caderno, convite de sexta 19h) + linha nova do convite e SMS do Sombra. A P6 é a FINAL e tem que seguir 'Final feliz' (já é feliz na bíblia).",
- "versoes": {
-  "unica": {
-   "resumo": "Quinta, falta 1 dia: Teo confronta o Caio, que foge; Nina liga o caderno copiado à letra do Teo e percebe que o Sombra quer salvar a sala; na lousa, o convite 'SEXTA, 19H. TRAGA A TURMA. TRAGA A DIRETORA.' com a linha nova 'ELA SABE O QUE A CHAVE ABRE.'; SMS do Sombra: 'Eu te devo uma, Teo.'",
-   "retomada_gancho": "Cena 1: 'Quinta, sete da manhã. Um dia pra suspensão. Eu fui direto no Caio.' (~3 s, fato novo: o confronto)",
-   "cenas": 18,
-   "palavras": 144,
-   "duracao_alvo_s": "45-60",
-   "momento_zoom_tensao": "cenas 1, 2, 3, 4, 6, 7, 10, 11, 12, 13, 14, 15, 17, 18",
-   "cenas_relogio": "banner QUINTA 07:00 / FALTA 1 DIA; cena 6 relógio 07:15; cena 9 relógio 12:10; cena 11 etiqueta 'SEXTA · 19H'; cena 12 placa 'QUINTA · 18:40'; cena 13 relógio 18:41; cena 17 celular 18:42",
-   "cena_celular_papel": "cena 7 carta 'CADERNO DO CAIO'; cena 14 bilhete do convite; cena 17 SMS do Sombra",
-   "final": "Virada: a linha nova do convite ('ELA SABE O QUE A CHAVE ABRE') + Seu Bento (quem sabe mais) diz que a diretora guarda essa chave desde menina + SMS 'Eu te devo uma, Teo.' Última frase: 'Comenta PARTE SEIS pra saber o que a chave abre.'",
-   "gatilho_compartilhar": "Manda pro amigo que copia sua lição até hoje",
-   "legenda": "Falta 1 dia. O Caio fugiu da pergunta… e o Sombra deixou um convite na lousa. ⭐\nO Sombra da Sala 12 · Parte 5 · história de mistério na escola em partes\n\nO que você acha que a chave abre? Teoria aqui 👇\n\nManda pro amigo que copia sua lição até hoje 📓\n\nA Parte 6, a FINAL, fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#misterio #historiasempartes #escola",
-   "capa": "O Sombra da Sala 12 · Parte 5 — O convite do Sombra",
-   "cenarios": [
-    "corredor_escola",
-    "escuro",
-    "gabinete",
-    "sala_escola"
-   ],
-   "banner": {
-    "remetente": "DIRETORIA · QUINTA 07:00",
-    "titulo": "FALTA 1 DIA",
-    "instrucao": "Teo: prova até sexta ou suspensão.",
-    "cor": [
-     200,
-     20,
-     40
-    ]
-   },
-   "etiquetas": [
-    "CAIO · CORRENDO",
-    "SEXTA · 19H"
-   ],
-   "cartao_final": null,
-   "script": {
-    "cover_text": "O convite do Sombra",
-    "faixa": "PARTE 5 · O convite do Sombra",
-    "gancho_tela": "FALTA 1 DIA",
-    "banner": {
-     "remetente": "DIRETORIA · QUINTA 07:00",
-     "titulo": "FALTA 1 DIA",
-     "instrucao": "Teo: prova até sexta ou suspensão.",
-     "cor": [
-      200,
-      20,
-      40
-     ]
-    },
-    "scenes": [
-     {
-      "bg": "corredor_escola",
-      "bg_params": {
-       "luz": "acesa",
-       "texto": "SALA 12",
-       "desvio": 120
-      },
-      "cam": "zoom_tremido",
-      "hook": true,
-      "cover": true,
-      "chars": [
-       {
-        "ref": "TEO",
-        "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
-        "eyes": "arregalado",
-        "brows": "bravo",
-        "mouth": "o"
-       }
+  "data": "2026-11-30",
+  "horario": "2052",
+  "fuso": "America/Sao_Paulo",
+  "historia": "o-sombra-da-sala-12",
+  "titulo": "O Sombra da Sala 12",
+  "parte": 5,
+  "status": "planejado",
+  "votacao": false,
+  "tipo": "continua",
+  "final": false,
+  "versao_padrao": "unica",
+  "estilo": "andar",
+  "teste": "alerta+POV 25/11",
+  "observacao": "Contínua; P4 publicada 29/11 23:54 UTC (trava 20 h ok: ~24 h). Mais forte da conta (P1 1.452 views, melhor retenção) às 20:52. Roteiro antigo da P5 tinha 9 cenas longas e terminava com 'fica no perfil': reescrito com os mesmos fatos (Caio nega, caderno, convite de sexta 19h) + linha nova do convite e SMS do Sombra. A P6 é a FINAL e tem que seguir 'Final feliz' (já é feliz na bíblia).",
+  "versoes": {
+    "unica": {
+      "resumo": "Quinta, falta 1 dia: Teo confronta o Caio, que foge; Nina liga o caderno copiado à letra do Teo e percebe que o Sombra quer salvar a sala; na lousa, o convite 'SEXTA, 19H. TRAGA A TURMA. TRAGA A DIRETORA.' com a linha nova 'ELA SABE O QUE A CHAVE ABRE.'; SMS do Sombra: 'Eu te devo uma, Teo.'",
+      "retomada_gancho": "Cena 1: 'Quinta, sete da manhã. Um dia pra suspensão. Eu fui direto no Caio.' (~3 s, fato novo: o confronto)",
+      "cenas": 18,
+      "palavras": 144,
+      "duracao_alvo_s": "45-60",
+      "momento_zoom_tensao": "cenas 1, 2, 3, 4, 6, 7, 10, 11, 12, 13, 14, 15, 17, 18",
+      "cenas_relogio": "banner QUINTA 07:00 / FALTA 1 DIA; cena 6 relógio 07:15; cena 9 relógio 12:10; cena 11 etiqueta 'SEXTA · 19H'; cena 12 placa 'QUINTA · 18:40'; cena 13 relógio 18:41; cena 17 celular 18:42",
+      "cena_celular_papel": "cena 7 carta 'CADERNO DO CAIO'; cena 14 bilhete do convite; cena 17 SMS do Sombra",
+      "final": "Virada: a linha nova do convite ('ELA SABE O QUE A CHAVE ABRE') + Seu Bento (quem sabe mais) diz que a diretora guarda essa chave desde menina + SMS 'Eu te devo uma, Teo.' Última frase: 'Comenta PARTE SEIS pra saber o que a chave abre.'",
+      "gatilho_compartilhar": "Manda pro amigo que copia sua lição até hoje",
+      "legenda": "Falta 1 dia. O Caio fugiu da pergunta… e o Sombra deixou um convite na lousa. ⭐\nO Sombra da Sala 12 · Parte 5 · história de mistério na escola em partes\n\nO que você acha que a chave abre? Teoria aqui 👇\n\nManda pro amigo que copia sua lição até hoje 📓\n\nA Parte 6, a FINAL, fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#misterio #historiasempartes #escola",
+      "capa": "O Sombra da Sala 12 · Parte 5 — O convite do Sombra",
+      "cenarios": [
+        "corredor_escola",
+        "escuro",
+        "gabinete",
+        "sala_escola"
       ],
-      "text": "Quinta, sete da manhã. Um dia pra suspensão. Eu fui *direto no Caio*."
-     },
-     {
-      "bg": "corredor_escola",
-      "bg_params": {
-       "luz": "acesa",
-       "texto": "SALA 12",
-       "desvio": -120
-      },
-      "cam": "zoom_rosto",
-      "chars": [
-       {
-        "ref": "CAIO",
-        "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
-        "brows": "bravo"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "CAIO",
-        "texto": "Que foi, Teo? *Tá olhando* o quê?"
-       }
-      ]
-     },
-     {
-      "bg": "corredor_escola",
-      "bg_params": {
-       "luz": "acesa",
-       "texto": "SALA 12",
-       "desvio": 30,
-       "seed": 3
-      },
-      "cam": "zoom_rosto",
-      "foco_em": "TEO",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "CAIO",
-        "x": 0.21,
-        "brows": "neutro"
-       },
-       {
-        "ref": "TEO",
-        "x": 0.67,
-        "brows": "bravo",
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "TEO",
-        "texto": "A estrela no seu tênis. *É você*?"
-       }
-      ]
-     },
-     {
-      "bg": "corredor_escola",
-      "bg_params": {
-       "luz": "acesa",
-       "texto": "SALA 12",
-       "desvio": -40
-      },
-      "cam": "shake",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "CAIO",
-        "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
-        "eyes": "arregalado",
-        "brows": "surpreso",
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "CAIO",
-        "texto": "Muita gente tem estrela. *Sai fora*."
-       }
-      ]
-     },
-     {
-      "bg": "corredor_escola",
-      "bg_params": {
-       "luz": "acesa",
-       "texto": "SAÍDA",
-       "seed": 9
-      },
-      "cam": "out",
-      "etiquetas": [
-       {
-        "texto": "CAIO · CORRENDO",
-        "x": 615,
-        "y": 1100,
+      "banner": {
+        "remetente": "DIRETORIA · QUINTA 07:00",
+        "titulo": "FALTA 1 DIA",
+        "instrucao": "Teo: prova até sexta ou suspensão.",
         "cor": [
-         200,
-         20,
-         40
+          200,
+          20,
+          40
         ]
-       }
-      ],
-      "text": "Ele riu. Mas não me olhou *no olho*. E saiu correndo."
-     },
-     {
-      "bg": "sala_escola",
-      "bg_params": {
-       "texto": "PROVA SEXTA",
-       "relogio_hora": "07:15"
       },
-      "cam": "zoom_rosto",
-      "chars": [
-       {
-        "ref": "NINA",
-        "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
-        "brows": "surpreso",
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "NINA",
-        "texto": "Teo, *o caderno dele*!"
-       }
-      ]
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "tensao": true,
-      "prop": {
-       "type": "carta",
-       "title": "CADERNO DO CAIO",
-       "lines": [
-        "Lição de casa",
-        "na letra do Teo",
-        "!página por página"
-       ]
-      },
-      "text": "Ele copia o meu caderno o ano inteiro. *Aprendeu minha letra*."
-     },
-     {
-      "bg": "sala_escola",
-      "bg_params": {
-       "texto": "PROVA SEXTA",
-       "relogio_hora": "07:16"
-      },
-      "cam": "in",
-      "chars": [
-       {
-        "ref": "TEO",
-        "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
-        "brows": "preocupado",
-        "mouth": "triste"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "TEO",
-        "texto": "E eu emprestava achando que *era favor*."
-       }
-      ]
-     },
-     {
-      "bg": "sala_escola",
-      "bg_params": {
-       "texto": "POR QUÊ?",
-       "relogio_hora": "12:10"
-      },
-      "cam": "pan_l",
-      "chars": [
-       {
-        "ref": "NINA",
-        "x": 0.21,
-        "brows": "preocupado"
-       },
-       {
-        "ref": "TEO",
-        "x": 0.67,
-        "brows": "surpreso"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "NINA",
-        "texto": "Mas ninguém se machucou. E todo mundo olhou *pra sala doze*."
-       }
-      ]
-     },
-     {
-      "bg": "sala_escola",
-      "bg_params": {
-       "texto": "POR QUÊ?",
-       "relogio_hora": "12:11"
-      },
-      "cam": "zoom_tremido",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "TEO",
-        "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
-        "eyes": "arregalado",
-        "brows": "surpreso",
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "TEO",
-        "texto": "Ele não quer me ferrar. Quer *salvar a sala*!"
-       }
-      ]
-     },
-     {
-      "bg": "gabinete",
-      "bg_params": {
-       "texto": "DIRETORIA",
-       "hora": "dia",
-       "cor": [
-        40,
-        90,
-        170
-       ]
-      },
-      "cam": "zoom_rosto",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "MARTA",
-        "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
-        "brows": "bravo"
-       }
-      ],
       "etiquetas": [
-       {
-        "texto": "SEXTA · 19H",
-        "x": 615,
-        "y": 1550,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
+        "CAIO · CORRENDO",
+        "SEXTA · 19H"
       ],
-      "linhas": [
-       {
-        "voz": "MARTA",
-        "texto": "Amanhã, sete da noite. *Prova ou suspensão*."
-       }
-      ]
-     },
-     {
-      "bg": "corredor_escola",
-      "bg_params": {
-       "luz": "apagada",
-       "texto": "SALA 12",
-       "desvio": 80
-      },
-      "cam": "pan_r",
-      "tensao": true,
-      "prop": {
-       "type": "placa",
-       "title": "QUINTA · 18:40"
-      },
-      "text": "Fim da tarde. Corredor vazio. A sala doze, *destrancada*."
-     },
-     {
-      "bg": "sala_escola",
-      "bg_params": {
-       "texto": "SEXTA, 19H.\nTRAGA A TURMA.\nTRAGA A DIRETORA.",
-       "relogio_hora": "18:41",
-       "luz": "apagada"
-      },
-      "cam": "zoom_forte",
-      "tensao": true,
-      "text": "Na lousa, o último recado do Sombra. *Um convite*."
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "tensao": true,
-      "prop": {
-       "type": "bilhete",
-       "lines": [
-        "SEXTA, 19H.",
-        "TRAGA A TURMA.",
-        "TRAGA A DIRETORA.",
-        "!ELA SABE O QUE A CHAVE ABRE."
-       ]
-      },
-      "text": "E embaixo, uma linha *nova*."
-     },
-     {
-      "bg": "sala_escola",
-      "bg_params": {
-       "texto": "TRAGA A DIRETORA.",
-       "relogio_hora": "18:41",
-       "luz": "apagada"
-      },
-      "cam": "zoom_tremido",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "TEO",
-        "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
-        "eyes": "arregalado",
-        "brows": "surpreso",
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "TEO",
-        "texto": "A chave *do ladrilho*!"
-       }
-      ]
-     },
-     {
-      "bg": "corredor_escola",
-      "bg_params": {
-       "luz": "apagada",
-       "texto": "SALA 12",
-       "desvio": -100
-      },
-      "cam": "in",
-      "chars": [
-       {
-        "ref": "BENTO",
-        "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
-        "brows": "preocupado"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "BENTO",
-        "texto": "A diretora guarda essa chave *desde menina*."
-       }
-      ]
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "hook": true,
-      "prop": {
-       "type": "celular",
-       "title": "18:42 · DESCONHECIDO",
-       "lines": [
-        "Amanhã não corre do escuro.",
-        "!Eu te devo uma, Teo.",
-        "— O SOMBRA"
-       ]
-      },
-      "text": "Meu celular vibrou. Ele estava *me vendo*."
-     },
-     {
-      "bg": "corredor_escola",
-      "bg_params": {
-       "luz": "apagada",
-       "texto": "SALA 12",
-       "desvio": 100
-      },
-      "cam": "zoom_rosto",
-      "hook": true,
-      "chars": [
-       {
-        "ref": "TEO",
-        "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
-        "brows": "preocupado",
-        "mouth": "o"
-       }
-      ],
-      "text": "Comenta PARTE SEIS pra saber *o que a chave abre*."
-     }
-    ],
-    "caption": "Falta 1 dia. O Caio fugiu da pergunta… e o Sombra deixou um convite na lousa. ⭐\nO Sombra da Sala 12 · Parte 5 · história de mistério na escola em partes\n\nO que você acha que a chave abre? Teoria aqui 👇\n\nManda pro amigo que copia sua lição até hoje 📓\n\nA Parte 6, a FINAL, fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#misterio #historiasempartes #escola"
-   }
+      "cartao_final": null,
+      "script": {
+        "cover_text": "O convite do Sombra",
+        "faixa": "PARTE 5 · O convite do Sombra",
+        "gancho_tela": "FALTA 1 DIA",
+        "banner": {
+          "remetente": "DIRETORIA · QUINTA 07:00",
+          "titulo": "FALTA 1 DIA",
+          "instrucao": "Teo: prova até sexta ou suspensão.",
+          "cor": [
+            200,
+            20,
+            40
+          ]
+        },
+        "scenes": [
+          {
+            "bg": "corredor_escola",
+            "bg_params": {
+              "luz": "acesa",
+              "texto": "SALA 12",
+              "desvio": 120
+            },
+            "cam": "zoom_tremido",
+            "hook": true,
+            "cover": true,
+            "chars": [
+              {
+                "ref": "TEO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "eyes": "arregalado",
+                "brows": "bravo",
+                "mouth": "o"
+              }
+            ],
+            "text": "Quinta, sete da manhã. Um dia pra suspensão. Eu fui *direto no Caio*."
+          },
+          {
+            "bg": "corredor_escola",
+            "bg_params": {
+              "luz": "acesa",
+              "texto": "SALA 12",
+              "desvio": -120
+            },
+            "cam": "zoom_rosto",
+            "chars": [
+              {
+                "ref": "CAIO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "brows": "bravo"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CAIO",
+                "texto": "Que foi, Teo? *Tá olhando* o quê?"
+              }
+            ]
+          },
+          {
+            "bg": "corredor_escola",
+            "bg_params": {
+              "luz": "acesa",
+              "texto": "SALA 12",
+              "desvio": 30,
+              "seed": 3
+            },
+            "cam": "zoom_rosto",
+            "foco_em": "TEO",
+            "tensao": true,
+            "chars": [
+              {
+                "ref": "CAIO",
+                "x": 0.21,
+                "brows": "neutro"
+              },
+              {
+                "ref": "TEO",
+                "x": 0.67,
+                "brows": "bravo",
+                "mouth": "o"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "TEO",
+                "texto": "A estrela no seu tênis. *É você*?"
+              }
+            ]
+          },
+          {
+            "bg": "corredor_escola",
+            "bg_params": {
+              "luz": "acesa",
+              "texto": "SALA 12",
+              "desvio": -40
+            },
+            "cam": "shake",
+            "tensao": true,
+            "chars": [
+              {
+                "ref": "CAIO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "eyes": "arregalado",
+                "brows": "surpreso",
+                "mouth": "o"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CAIO",
+                "texto": "Muita gente tem estrela. *Sai fora*."
+              }
+            ]
+          },
+          {
+            "bg": "corredor_escola",
+            "bg_params": {
+              "luz": "acesa",
+              "texto": "SAÍDA",
+              "seed": 9
+            },
+            "cam": "out",
+            "etiquetas": [
+              {
+                "texto": "CAIO · CORRENDO",
+                "x": 615,
+                "y": 1100,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "Ele riu. Mas não me olhou *no olho*. E saiu correndo."
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "PROVA SEXTA",
+              "relogio_hora": "07:15"
+            },
+            "cam": "zoom_rosto",
+            "chars": [
+              {
+                "ref": "NINA",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "brows": "surpreso",
+                "mouth": "o"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "NINA",
+                "texto": "Teo, *o caderno dele*!"
+              }
+            ]
+          },
+          {
+            "bg": "escuro",
+            "cam": "zoom_forte",
+            "tensao": true,
+            "prop": {
+              "type": "carta",
+              "title": "CADERNO DO CAIO",
+              "lines": [
+                "Lição de casa",
+                "na letra do Teo",
+                "!página por página"
+              ]
+            },
+            "text": "Ele copia o meu caderno o ano inteiro. *Aprendeu minha letra*."
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "PROVA SEXTA",
+              "relogio_hora": "07:16"
+            },
+            "cam": "in",
+            "chars": [
+              {
+                "ref": "TEO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "brows": "preocupado",
+                "mouth": "triste"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "TEO",
+                "texto": "E eu emprestava achando que *era favor*."
+              }
+            ]
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "POR QUÊ?",
+              "relogio_hora": "12:10"
+            },
+            "cam": "pan_l",
+            "chars": [
+              {
+                "ref": "NINA",
+                "x": 0.21,
+                "brows": "preocupado"
+              },
+              {
+                "ref": "TEO",
+                "x": 0.67,
+                "brows": "surpreso"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "NINA",
+                "texto": "Mas ninguém se machucou. E todo mundo olhou *pra sala doze*."
+              }
+            ]
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "POR QUÊ?",
+              "relogio_hora": "12:11"
+            },
+            "cam": "zoom_tremido",
+            "tensao": true,
+            "chars": [
+              {
+                "ref": "TEO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "eyes": "arregalado",
+                "brows": "surpreso",
+                "mouth": "o"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "TEO",
+                "texto": "Ele não quer me ferrar. Quer *salvar a sala*!"
+              }
+            ]
+          },
+          {
+            "bg": "gabinete",
+            "bg_params": {
+              "texto": "DIRETORIA",
+              "hora": "dia",
+              "cor": [
+                40,
+                90,
+                170
+              ]
+            },
+            "cam": "zoom_rosto",
+            "tensao": true,
+            "chars": [
+              {
+                "ref": "MARTA",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "brows": "bravo"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "SEXTA · 19H",
+                "x": 615,
+                "y": 1550,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "MARTA",
+                "texto": "Amanhã, sete da noite. *Prova ou suspensão*."
+              }
+            ]
+          },
+          {
+            "bg": "corredor_escola",
+            "bg_params": {
+              "luz": "apagada",
+              "texto": "SALA 12",
+              "desvio": 80
+            },
+            "cam": "pan_r",
+            "tensao": true,
+            "prop": {
+              "type": "placa",
+              "title": "QUINTA · 18:40"
+            },
+            "text": "Fim da tarde. Corredor vazio. A sala doze, *destrancada*."
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "SEXTA, 19H.\nTRAGA A TURMA.\nTRAGA A DIRETORA.",
+              "relogio_hora": "18:41",
+              "luz": "apagada"
+            },
+            "cam": "zoom_forte",
+            "tensao": true,
+            "text": "Na lousa, o último recado do Sombra. *Um convite*."
+          },
+          {
+            "bg": "escuro",
+            "cam": "zoom_forte",
+            "tensao": true,
+            "prop": {
+              "type": "bilhete",
+              "lines": [
+                "SEXTA, 19H.",
+                "TRAGA A TURMA.",
+                "TRAGA A DIRETORA.",
+                "!ELA SABE O QUE A CHAVE ABRE."
+              ]
+            },
+            "text": "E embaixo, uma linha *nova*."
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "TRAGA A DIRETORA.",
+              "relogio_hora": "18:41",
+              "luz": "apagada"
+            },
+            "cam": "zoom_tremido",
+            "tensao": true,
+            "chars": [
+              {
+                "ref": "TEO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "eyes": "arregalado",
+                "brows": "surpreso",
+                "mouth": "o"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "TEO",
+                "texto": "A chave *do ladrilho*!"
+              }
+            ]
+          },
+          {
+            "bg": "corredor_escola",
+            "bg_params": {
+              "luz": "apagada",
+              "texto": "SALA 12",
+              "desvio": -100
+            },
+            "cam": "in",
+            "chars": [
+              {
+                "ref": "BENTO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "brows": "preocupado"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "BENTO",
+                "texto": "A diretora guarda essa chave *desde menina*."
+              }
+            ]
+          },
+          {
+            "bg": "escuro",
+            "cam": "zoom_forte",
+            "hook": true,
+            "prop": {
+              "type": "celular",
+              "title": "18:42 · DESCONHECIDO",
+              "lines": [
+                "Amanhã não corre do escuro.",
+                "!Eu te devo uma, Teo.",
+                "— O SOMBRA"
+              ]
+            },
+            "text": "Meu celular vibrou. Ele estava *me vendo*."
+          },
+          {
+            "bg": "corredor_escola",
+            "bg_params": {
+              "luz": "apagada",
+              "texto": "SALA 12",
+              "desvio": 100
+            },
+            "cam": "zoom_rosto",
+            "hook": true,
+            "chars": [
+              {
+                "ref": "TEO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "brows": "preocupado",
+                "mouth": "o"
+              }
+            ],
+            "text": "Comenta PARTE SEIS pra saber *o que a chave abre*."
+          }
+        ],
+        "caption": "Falta 1 dia. O Caio fugiu da pergunta… e o Sombra deixou um convite na lousa. ⭐\nO Sombra da Sala 12 · Parte 5 · história de mistério na escola em partes\n\nO que você acha que a chave abre? Teoria aqui 👇\n\nManda pro amigo que copia sua lição até hoje 📓\n\nA Parte 6, a FINAL, fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#misterio #historiasempartes #escola"
+      }
+    }
+  },
+  "problemas": [],
+  "criado_em": "2026-11-30T00:50:00Z",
+  "em_breve": {
+    "postado_em": "2026-11-30T08:19-03:00",
+    "imagem": "videos/o-sombra-da-sala-12/embreve5.jpg",
+    "media_id": "18174023590478461"
   }
- },
- "problemas": [],
- "criado_em": "2026-11-30T00:50:00Z"
 }

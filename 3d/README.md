@@ -32,7 +32,7 @@ curl -sSL -o voz/pt_BR-faber-medium.onnx https://huggingface.co/rhasspy/piper-vo
 python3 mkvoice.py            # junta as falas, gera voz/voice.wav e voz/lines.json
 cp voz/voice.wav public/      # e gere src/timing.json + src/amp.json (ver Histórico abaixo)
 npx remotion still src/index.ts Relogio out/s.png --frame=30 --browser-executable=/usr/bin/google-chrome --gl=swangle --scale=0.5
-npx remotion render src/index.ts Relogio out/video.mp4 --codec h264 --crf 18 --concurrency=2 --browser-executable=/usr/bin/google-chrome --gl=swangle
+npx remotion render src/index.ts Relogio out/video.mp4 --codec h264 --crf 18 --concurrency=1 --browser-executable=/usr/bin/google-chrome --gl=swangle
 python3 som.py                # trilha + efeitos + voz -> out/mix.wav
 ffmpeg -i out/video.mp4 -i out/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -af loudnorm=I=-14:TP=-1.5 -shortest out/final.mp4
 ```
@@ -51,6 +51,10 @@ Render: ~11 min para 54 s em 2 núcleos (swangle). Revisar por folha de quadros:
 - ep_rosto/som.py: trilha ORIGINAL de caixinha de música + pad (menor → maior no final) e efeitos. Mix: voz -16 LUFS, música -26 dB (~-42 LUFS), efeitos +4 dB; loudnorm -14 no mux.
 - Conferir planos rápido: node stills.mjs <Composição> out/x_ <frames separados por vírgula> 0.25 (um bundle só) e montar folha com ffmpeg tile.
 - Cuidados do Piper: "Robô" no começo de frase sai "ou bom" → use "Um robô...". Não deixe a câmera dentro das casas (fileira de casas da frente em z=21, de trás em z=-9).
+
+## Render 3D sem quadros piscando (testado em 1/12/2026)
+Renderize SEMPRE com --concurrency=1 (nunca 2): com 2 o Chrome capturou ~8% dos quadros "em faixas" (13 em 240); com 1 foram 0 em 240 e ainda ficou mais rápido (~0,3 s por quadro, ~16 min para 100 s).
+  npx remotion render src/index.ts <Comp> out/<x>.mp4 --codec h264 --crf 18 --concurrency=1 --browser-executable=/usr/bin/google-chrome --gl=swangle
 
 ## OBRIGATÓRIO depois de todo render 3D: limpar quadros que piscam (1/12/2026)
 O render em CPU (swangle) às vezes captura quadros "em faixas" (o topo da imagem repetido 5 vezes, sem legenda) — na tela parece que algo pisca com as cores. Depois do render e do mux, rode SEMPRE:

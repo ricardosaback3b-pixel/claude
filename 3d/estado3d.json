@@ -11,7 +11,26 @@
     }
   ],
   "historias_publicadas": [],
-  "episodios": [],
+  "episodios": [
+    {
+      "historia": "voltar-no-tempo",
+      "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
+      "data": "2026-12-01",
+      "status": "aprovado",
+      "aprovado_pelo_dono": true,
+      "video": "videos/teo3d/voltar-no-tempo.mp4",
+      "capa": "videos/teo3d/voltar-no-tempo-capa.jpg",
+      "legenda": "Nessa cidade, voltar 10 segundos no tempo apaga o rosto de quem você ama. ⏪\nEu voltei uma vez. Pra salvar a minha melhor amiga.\n\nManda pra quem guarda as suas fotos mais bonitas 📸\n\n#historiacurta #animacao3d #nessacidade",
+      "duracao": 102.6,
+      "qc": {
+        "vozes": "ok (transcrição conferida; 'robô' corrigido)",
+        "imagem": "ok",
+        "quadros_piscando_consertados": 270,
+        "musica": "baixinha (-42 LUFS antes do mix)",
+        "volume": "-14.7 LUFS"
+      }
+    }
+  ],
   "vozes": {
     "teo": "Piper pt_BR-faber-medium --length-scale 0.88 (sem efeito)",
     "narrador_canal": "ElevenLabs voice_id bpHcUMPGcBDm8xy573Qb (João Paulistano), eleven_multilingual_v2, generations_count 1 — só a 1ª frase",

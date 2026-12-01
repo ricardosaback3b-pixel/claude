@@ -27,7 +27,9 @@
    "slug": "o-sombra-da-sala-12",
    "tipo": "continua",
    "horario": "17:52",
-   "obs": "P6 final em 1/12"
+   "obs": "P6 final publicada 1/12 (media_id 18119561831019659)",
+   "pausada": true,
+   "concluida": true
   },
   {
    "slug": "a-ponte-caida",
@@ -169,6 +171,12 @@
    "slug": "o-sombra-da-sala-12",
    "parte": 5,
    "media_id": "17932645605180210"
+  },
+  {
+   "quando": "2026-12-01T20:54:53Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 6,
+   "media_id": "18119561831019659"
   }
  ],
  "ultimo_estilo": "cartela",

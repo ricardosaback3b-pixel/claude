@@ -1,7 +1,7 @@
 {
   "data": "2026-12-01",
   "fuso": "America/Sao_Paulo",
-  "status": "aprovado",
+  "status": "publicado",
   "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11",
   "criado_em": "2026-12-01T00:50:00Z",
   "horario": "17:52",
@@ -637,5 +637,9 @@
       "links raw do vídeo e capa: 200"
     ],
     "correcoes": "nenhuma"
-  }
+  },
+  "versao_escolhida": "unica",
+  "placar": null,
+  "media_id": "18119561831019659",
+  "publicado_em": "2026-12-01T20:54:53Z"
 }

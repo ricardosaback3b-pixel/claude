@@ -1,7 +1,7 @@
 # Estilo dos vídeos 3D do Téo (regra do dono, 30/11/2026)
 
 O dono mandou 3 vídeos de referência (histórias "Nesta cidade..." em 3D de blocos) e pediu: "quero nesse estilo, com a musiquinha de fundo do primeiro, mas histórias que terminam felizes".
-Usar SÓ a técnica. Nunca copiar premissa, falas, nomes, personagens ou cenas das referências. Tudo é original e quem conta é sempre o Téo.
+Copiar TUDO o que faz as referências viralizarem (formato, estrutura, ritmo, cortes, closes, legenda, câmera, números na tela, final emocionante, música baixinha). Nunca copiar premissa, falas, nomes, personagens, cenas ou a música delas: isso é do outro criador e o Instagram pode derrubar o vídeo por conteúdo repetido. Tudo é original e quem conta é sempre o Téo.
 
 ## Formato
 - Cada vídeo 3D é uma HISTÓRIA COMPLETA num vídeo só: 90 a 150 s (alvo 110–130 s, 280–360 palavras faladas). Não existe "Parte N", votação, "anteriormente" nem "continua".
@@ -24,12 +24,14 @@ Usar SÓ a técnica. Nunca copiar premissa, falas, nomes, personagens ou cenas d
 - Legenda grande no centro-baixo, 1 a 3 palavras por vez, branca com contorno preto, a palavra-chave em AMARELO.
 - Sem faixa "PARTE N". Capa com o título da história e o Téo em close.
 
-## Música (a "musiquinha de fundo do primeiro" vídeo de referência)
-- Trilha ORIGINAL feita no som.py (nunca usar a música das referências): suave e constante do começo ao fim, bem baixa debaixo da voz (cerca de -24 dB em relação à fala; a voz é sempre o principal).
-- Timbre de caixinha de música / sininho (pluck curto com cauda) + um pad macio de fundo; melodia simples de 4 compassos que se repete, ~95–105 BPM, notas espaçadas.
-- Clima de mistério gostoso no começo (menor/modal), e nos últimos 15–20 s a harmonia abre para maior e ganha um pouco mais de brilho, acompanhando o final feliz.
-- Efeitos sonoros curtos só nos momentos marcantes (estalo, buzina, porta, sino), mais baixos que a voz.
+## Música (pedido do dono, 30/11: "uma música suave de fundo, bem baixinha")
+- Trilha ORIGINAL feita no som.py (nunca usar a música das referências).
+- SUAVE: caixinha de música / sininho com notas espaçadas + pad macio. Sem bateria, sem batida marcada, sem grave forte, sem nada que chame atenção.
+- BEM BAIXINHA: a música fica cerca de 26 dB abaixo da voz (voz em ~-14 LUFS no final, música sozinha em ~-40 LUFS). Debaixo da fala ela quase some; aparece um pouco só nos respiros entre as frases. Nunca usar "ducking" que suba a música nas pausas mais que 3 dB.
+- Constante do primeiro ao último segundo, ~95–105 BPM, melodia simples de 4 compassos que se repete. Nos últimos 15–20 s a harmonia abre para maior, com o mesmo volume baixinho.
+- Efeitos sonoros curtos só nos momentos marcantes (estalo, buzina, porta, sino), também abaixo da voz.
 - Guarde a trilha base em 3d/public/trilha_base.wav na 1ª vez e reuse em todos os vídeos (identidade do canal), mudando só a duração e o final em maior.
+- QC: meça a música sozinha (antes do mix) com ebur128; se passar de -36 LUFS, abaixe e refaça o mix.
 
 ## Medidas tiradas dos 3 vídeos de referência (30/11) — o QC compara com isto
 | | Ref. 1 (números na cabeça) | Ref. 2 (botão de apagar) | Ref. 3 (cidade que flutua) |

@@ -51,3 +51,8 @@ Render: ~11 min para 54 s em 2 núcleos (swangle). Revisar por folha de quadros:
 - ep_rosto/som.py: trilha ORIGINAL de caixinha de música + pad (menor → maior no final) e efeitos. Mix: voz -16 LUFS, música -26 dB (~-42 LUFS), efeitos +4 dB; loudnorm -14 no mux.
 - Conferir planos rápido: node stills.mjs <Composição> out/x_ <frames separados por vírgula> 0.25 (um bundle só) e montar folha com ffmpeg tile.
 - Cuidados do Piper: "Robô" no começo de frase sai "ou bom" → use "Um robô...". Não deixe a câmera dentro das casas (fileira de casas da frente em z=21, de trás em z=-9).
+
+## OBRIGATÓRIO depois de todo render 3D: limpar quadros que piscam (1/12/2026)
+O render em CPU (swangle) às vezes captura quadros "em faixas" (o topo da imagem repetido 5 vezes, sem legenda) — na tela parece que algo pisca com as cores. Depois do render e do mux, rode SEMPRE:
+  python3 3d/limpar_quadros.py <video_com_audio>.mp4 <video_final>.mp4
+Ele detecta esses quadros e troca cada um pelo quadro bom vizinho (invisível a 30 fps), mantendo o áudio. O QC confere de novo (nenhum quadro em faixas, nenhuma piscada de 1 quadro) antes de aprovar.

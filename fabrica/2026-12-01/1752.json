@@ -1,1040 +1,596 @@
 {
- "data": "2026-12-01",
- "fuso": "America/Sao_Paulo",
- "status": "planejado",
- "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11",
- "criado_em": "2026-12-01T00:50:00Z",
- "horario": "17:52",
- "historia": "linda-ate-sabado",
- "titulo": "Linda Até Sábado",
- "parte": 2,
- "votacao": true,
- "tipo": "meta",
- "final": false,
- "estilo": "cartela",
- "versao_padrao": "A",
- "observacao": "História de META (2D-A do cronograma novo: todo dia 17:52). SALDO: NUNCA inventar. Antes de produzir, puxe no Windsor (media_total_like_count, media_total_comments_count, media_shares) e rode python3 tools/meta.py linda-ate-sabado calcular /tmp/insights.json; troque {GANHO} (ganho da P1), {SALDO}, {FALTA} (= 400 − saldo) e {SOBRA} em banner, placas, etiquetas, falas e legenda. Às 21:50 de 30/11: curtidas/comentários vêm null no Windsor, 0 compartilhamentos e só o comentário da própria conta → provavelmente R$ 0. Se o comentário de outras pessoas existir na lista de comentários mas o total vier null, conte pela lista (comentários de terceiros × R$ 5) e anote o critério. Cenas com 'variante_saldo': se o saldo < 'minimo', use as falas de 'se_nao_tem' (cabelo fiado / vestido seguro até sábado) e apague o campo; se GANHO = 0 use 'se_ganho_zero' na cena 1. Votos da P1 às 21:50: 0 x 0 → padrão A (cabelo, a mais dramática: transformação no espelho), sem dizer que ninguém votou. Faixa do topo sem '/6' (META pode passar da Parte 6).",
- "versoes": {
-  "A": {
-   "resumo": "Escolha A (cabelo): Dona Rose corta o cabelo da Tati (pago ou fiado, conforme o saldo real); Tati se reconhece no espelho; mensagem da Vanessa: 'confirma até amanhã? guardei um lugar do meu lado'; Rose (quem sabe mais): 'ela veio aqui ontem, perguntou de você'. Votação: sapato R$ 60 x guardar pro vestido R$ 150.",
-   "anteriormente": "cenas 2–4 (sépia, ~1,2 s cada): Vanessa vendeu a receita · casa sábado 16h · verso 'me perdoa?'",
-   "momento_zoom_tensao": "cenas 1, 10, 11, 12, 13",
-   "cenas_relogio": "banner com saldo; cena 5 placa 'SALDO · {SALDO}'; celular 'TER · 18:40'; placa 'FALTAM 4 DIAS' + etiqueta 'FALTAM {FALTA}'; etiquetas A/B com preço",
-   "cena_celular_papel": "mensagem da Vanessa no celular ('Tati, confirma até amanhã? Guardei um lugar do meu lado.')",
-   "final": "Virada: quem sabe mais (Rose na A / Kel na B) conta que a Vanessa esteve lá ontem e perguntou da Tati. Votação de gasto + 'compartilhar vale vinte' + cartão 'O QUE VOCÊ FARIA?'.",
-   "gatilho_compartilhar": "Manda pra amiga que vai sentar do seu lado no casamento",
-   "banner": {
-    "remetente": "META · IR LINDA AO CASAMENTO",
-    "titulo": "{SALDO} DE R$ 400",
-    "instrucao": "Faltam {FALTA}. Comenta e compartilha!",
-    "cor": [
-     20,
-     140,
-     60
-    ]
-   },
-   "cartao_final": {
-    "a": "SAPATO · R$ 60",
-    "b": "VESTIDO · R$ 150"
-   },
-   "legenda": "Cabelo feito ✂️ Saldo: {SALDO}. Faltam {FALTA} e 4 dias… e a Vanessa guardou um lugar do lado dela.\nLinda Até Sábado · Parte 2 · história em partes onde VOCÊ junta o dinheiro\n\nCurtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\n\nO que a Tati compra agora?\n🅰️ Sapato agora (R$ 60): ela já anda bonita, mas o vestido pode não dar\n🅱️ Guardar pro vestido (R$ 150): o vestido vem, mas o pé fica no tênis velho\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nA Parte 3 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historiaempartes #casamento #vocedecide",
-   "cenarios": [
-    "banheiro",
-    "brecho",
-    "cozinha",
-    "escuro",
-    "lanchonete",
-    "sala_estar"
-   ],
-   "script": {
-    "cover_text": "Um lugar do lado dela",
-    "faixa": "PARTE 2 · Um lugar do lado dela",
-    "banner": {
-     "remetente": "META · IR LINDA AO CASAMENTO",
-     "titulo": "{SALDO} DE R$ 400",
-     "instrucao": "Faltam {FALTA}. Comenta e compartilha!",
-     "cor": [
-      20,
-      140,
-      60
-     ]
-    },
-    "opcoes": [
-     "Sapato agora (R$ 60)",
-     "Guardar pro vestido (R$ 150)"
-    ],
-    "opcoes_rostos": [
-     {
-      "ref": "TATI",
-      "mouth": "o"
-     },
-     {
-      "ref": "ROSE",
-      "mouth": "o"
-     }
-    ],
-    "chamada": "Compartilhar vale R$ 20 pra Tati",
-    "cartao_escolha": {
-     "a": "SAPATO · R$ 60",
-     "b": "VESTIDO · R$ 150"
-    },
-    "caption": "Cabelo feito ✂️ Saldo: {SALDO}. Faltam {FALTA} e 4 dias… e a Vanessa guardou um lugar do lado dela.\nLinda Até Sábado · Parte 2 · história em partes onde VOCÊ junta o dinheiro\n\nCurtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\n\nO que a Tati compra agora?\n🅰️ Sapato agora (R$ 60): ela já anda bonita, mas o vestido pode não dar\n🅱️ Guardar pro vestido (R$ 150): o vestido vem, mas o pé fica no tênis velho\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nA Parte 3 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historiaempartes #casamento #vocedecide",
-    "scenes": [
-     {
-      "bg": "banheiro",
-      "bg_params": {
-       "texto": "4 DIAS"
-      },
-      "cam": "zoom_tremido",
-      "hook": true,
-      "cover": true,
-      "variante_saldo": {
-       "se_ganho_zero": "Terça. Faltam *quatro dias*. E eu ainda tô no *zero*."
-      },
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "text": "Terça. Faltam *quatro dias*. Vocês me deram *{GANHO}*."
-     },
-     {
-      "bg": "cozinha",
-      "bg_params": {
-       "hora": "dia"
-      },
-      "cam": "pan_r",
-      "anteriormente": true,
-      "chars": [
-       {
-        "ref": "VANESSA",
-        "x": 0.5,
-        "scale": 0.95
-       }
-      ],
-      "text": "A Vanessa vendeu a *minha receita*."
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "anteriormente": true,
-      "prop": {
-       "type": "celular",
-       "title": "CONVITE",
-       "lines": [
-        "Vanessa & Ruan",
-        "!SÁBADO · 16H"
-       ],
-       "y": 640
-      },
-      "text": "Agora ela casa. *Sábado*, quatro da tarde."
-     },
-     {
-      "bg": "escuro",
-      "cam": "in",
-      "anteriormente": true,
-      "prop": {
-       "type": "bilhete",
-       "lines": [
-        "!Me perdoa? — V."
-       ],
-       "y": 820,
-       "grande": true
-      },
-      "text": "E no verso: *me perdoa*?"
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "texto": "SALÃO DA ROSE",
-       "hora": "dia"
-      },
-      "cam": "pan_l",
-      "prop": {
-       "type": "placa",
-       "title": "SALDO · {SALDO}"
-      },
-      "text": "Fui direto na Dona Rose. *Cabelo primeiro*."
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "texto": "SALÃO DA ROSE",
-       "hora": "dia",
-       "seed": 6
-      },
-      "cam": "zoom_rosto",
-      "chars": [
-       {
-        "ref": "ROSE",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "ROSE",
-        "texto": "Senta aí. *Hoje eu te salvo*."
-       }
-      ]
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "texto": "SALÃO DA ROSE",
-       "hora": "dia"
-      },
-      "cam": "zoom_rosto",
-      "variante_saldo": {
-       "minimo": 80,
-       "se_nao_tem": [
-        [
-         "TATI",
-         "Só tenho *{SALDO}*, Rose."
-        ]
-       ]
-      },
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "TATI",
-        "texto": "Oitenta. *Tá aqui*."
-       }
-      ]
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "texto": "SALÃO DA ROSE",
-       "hora": "dia",
-       "seed": 4
-      },
-      "cam": "pan_r",
-      "variante_saldo": {
-       "minimo": 80,
-       "se_nao_tem": [
-        [
-         "ROSE",
-         "Corto fiado. Paga quando *bater a meta*."
-        ]
-       ]
-      },
-      "chars": [
-       {
-        "ref": "ROSE",
-        "x": 0.3,
-        "scale": 0.95,
-        "mouth": "o"
-       },
-       {
-        "ref": "TATI",
-        "x": 0.72,
-        "scale": 0.95
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "ROSE",
-        "texto": "Guarda o troco pro *sapato*."
-       }
-      ]
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "texto": "SALÃO DA ROSE",
-       "hora": "dia",
-       "seed": 8
-      },
-      "cam": "in",
-      "chars": [
-       {
-        "ref": "ROSE",
-        "x": 0.3,
-        "scale": 0.95
-       },
-       {
-        "ref": "TATI",
-        "x": 0.72,
-        "scale": 0.95
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "CABELO · R$ 80",
-        "x": 615,
-        "y": 700,
+  "data": "2026-12-01",
+  "fuso": "America/Sao_Paulo",
+  "status": "planejado",
+  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11",
+  "criado_em": "2026-12-01T00:50:00Z",
+  "horario": "17:52",
+  "historia": "o-sombra-da-sala-12",
+  "titulo": "O Sombra da Sala 12",
+  "parte": 6,
+  "votacao": false,
+  "tipo": "continua",
+  "final": true,
+  "estilo": "andar",
+  "versao_padrao": "unica",
+  "observacao": "PARTE 6 · FINAL FELIZ (regra 29/11). O roteiro antigo 'pronta' em historia.json (9 cenas longas) foi reescrito aqui com os mesmos fatos da bíblia: luz apaga às 19h, Teo não corre, Caio confessa (alçapão no armário do fundo), devolve chaves e giz, motivo = salvar a sala; a chave abre a cápsula do tempo atrás da lousa com a carta da Marta aos 12 anos; sala vira patrimônio, turma junta, suspensão suspensa, Caio ajuda o Seu Bento um mês, lousa 'O Sombra, aposentado', Teo dorme de luz apagada. Substitua o script da P6 em historia.json por este (guarde o antigo em script_antigo). Trava 20 h: P5 30/11 23:55 UTC → 01/12 23:52 UTC ≈ 24 h ✔. ATENÇÃO nome: o protagonista se chama 'Teo' (elenco travado desde a P1). O dono pediu para não usar o nome 'Téo' nas histórias 2D por causa da série 3D; como esta é a última parte de uma série já no ar e o elenco é travado, o nome foi mantido (só nesta parte final). Depois desta parte, o horário 20:52 fica LIVRE (cronograma novo 30/11). | Cronograma novo (dono, 30/11 22h): final do Sombra sai terça 1/12 às 17:52 (único post do dia).",
+  "versoes": {
+    "unica": {
+      "resumo": "Sexta 19h, luz apaga; Teo não foge do escuro e chama o Caio no armário do fundo; Caio confessa e explica o motivo; a chave abre a cápsula do tempo da Marta; a sala vira patrimônio, a turma fica junta, a suspensão é suspensa; 'O Sombra, aposentado'; Teo dorme de luz apagada.",
+      "anteriormente": "cenas 2–5 (sépia, ~1,2 s cada, máx. 5 s): acham que sou o Sombra · sala vai cair · Caio tem a estrela · o Sombra chamou a diretora",
+      "momento_zoom_tensao": "cenas 1, 7, 8, 9, 15, 16",
+      "cenas_relogio": "banner SEXTA 19:00; relógio da sala 19:01, 19:02, 19:03, 19:04, 19:05, 19:10; etiqueta SEGUNDA · 07:00",
+      "cena_celular_papel": "carta 'O ALÇAPÃO'; carta 'CÁPSULA 1996 — Marta, 12 anos'",
+      "final": "FINAL FELIZ: a cápsula da Marta (quem sabe mais) salva a sala; última imagem Nina e Teo na sala acesa; 'Comenta qual parte foi a sua favorita. Nova história em breve!' (sem 'PARTE 7').",
+      "gatilho_compartilhar": "Manda pra quem precisa de um final feliz hoje",
+      "banner": {
+        "remetente": "DIRETORIA · SEXTA 19:00",
+        "titulo": "DIA DA PROVA",
+        "instrucao": "Teo: prova ou suspensão.",
         "cor": [
-         170,
-         40,
-         120
+          200,
+          20,
+          40
         ]
-       }
-      ],
-      "text": "Quarenta minutos de tesoura. *Sem espelho*."
-     },
-     {
-      "bg": "banheiro",
-      "bg_params": {
-       "texto": "UAU"
       },
-      "cam": "zoom_rosto",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
+      "cartao_final": null,
+      "legenda": "A luz apagou às 19h… e o Sombra finalmente saiu do armário. 🖤✏️\nO Sombra da Sala 12 · Parte 6 (FINAL) · história de mistério na escola com final feliz\n\nVocê perdoaria o Caio? Conta aqui 👇\n\nManda pra quem precisa de um final feliz hoje 💛\n\nFIM. Começa da Parte 1 no perfil. Nova história em breve.\n\n#misterio #finalfeliz #escola",
+      "cenarios": [
+        "corredor_escola",
+        "escuro",
+        "gabinete",
+        "quarto_noite",
+        "sala_escola"
       ],
-      "linhas": [
-       {
-        "voz": "TATI",
-        "texto": "Essa sou *eu*?"
-       }
+      "script": {
+        "cover_text": "Quem é o Sombra",
+        "faixa": "PARTE 6 · FINAL",
+        "final": true,
+        "mood": "suspense",
+        "banner": {
+          "remetente": "DIRETORIA · SEXTA 19:00",
+          "titulo": "DIA DA PROVA",
+          "instrucao": "Teo: prova ou suspensão.",
+          "cor": [
+            200,
+            20,
+            40
+          ]
+        },
+        "caption": "A luz apagou às 19h… e o Sombra finalmente saiu do armário. 🖤✏️\nO Sombra da Sala 12 · Parte 6 (FINAL) · história de mistério na escola com final feliz\n\nVocê perdoaria o Caio? Conta aqui 👇\n\nManda pra quem precisa de um final feliz hoje 💛\n\nFIM. Começa da Parte 1 no perfil. Nova história em breve.\n\n#misterio #finalfeliz #escola",
+        "scenes": [
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "luz": "apagada",
+              "texto": "SEXTA 19H",
+              "relogio_hora": "19:00"
+            },
+            "cam": "zoom_tremido",
+            "hook": true,
+            "cover": true,
+            "chars": [
+              {
+                "ref": "TEO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "eyes": "arregalado",
+                "brows": "surpreso",
+                "mouth": "o"
+              }
+            ],
+            "text": "Sexta, sete da noite. A luz *apagou*."
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "O SOMBRA",
+              "relogio_hora": "07:00"
+            },
+            "cam": "in",
+            "anteriormente": true,
+            "chars": [
+              {
+                "ref": "MARTA",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "brows": "bravo",
+                "mouth": "neutra"
+              }
+            ],
+            "text": "Acham que eu sou *o Sombra*."
+          },
+          {
+            "bg": "corredor_escola",
+            "bg_params": {
+              "luz": "acesa",
+              "texto": "SALA 12",
+              "seed": 7
+            },
+            "cam": "zoom_forte",
+            "anteriormente": true,
+            "prop": {
+              "type": "placa",
+              "title": "DEMOLIÇÃO: DEZ",
+              "y": 820
+            },
+            "text": "A sala doze vai *cair*."
+          },
+          {
+            "bg": "corredor_escola",
+            "bg_params": {
+              "luz": "acesa",
+              "texto": "SAÍDA",
+              "seed": 9,
+              "desvio": -60
+            },
+            "cam": "pan_l",
+            "anteriormente": true,
+            "chars": [
+              {
+                "ref": "CAIO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "mouth": "neutra"
+              }
+            ],
+            "text": "O Caio tem *a estrela*."
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "TRAGA A DIRETORA.\nELA SABE O QUE\nA CHAVE ABRE.",
+              "relogio_hora": "18:41",
+              "luz": "apagada"
+            },
+            "cam": "zoom_forte",
+            "anteriormente": true,
+            "text": "E o Sombra chamou *a diretora*."
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "luz": "apagada",
+              "texto": "SEXTA 19H",
+              "relogio_hora": "19:01",
+              "seed": 3
+            },
+            "cam": "pan_r",
+            "chars": [
+              {
+                "ref": "NINA",
+                "x": 0.21,
+                "brows": "preocupado",
+                "mouth": "o"
+              },
+              {
+                "ref": "TEO",
+                "x": 0.67,
+                "brows": "bravo"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "NINA",
+                "texto": "Teo... *você não correu*."
+              }
+            ]
+          },
+          {
+            "bg": "escuro",
+            "cam": "shake",
+            "tensao": true,
+            "prop": {
+              "type": "placa",
+              "title": "CLIC · LANTERNA"
+            },
+            "text": "Liguei a lanterna. O armário do fundo *rangeu*."
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "luz": "apagada",
+              "texto": "SEXTA 19H",
+              "relogio_hora": "19:02",
+              "seed": 5
+            },
+            "cam": "zoom_rosto",
+            "tensao": true,
+            "chars": [
+              {
+                "ref": "TEO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "brows": "bravo",
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "ARMÁRIO DO FUNDO",
+                "x": 615,
+                "y": 1300,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "TEO",
+                "texto": "Pode sair, *Caio*."
+              }
+            ]
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "luz": "apagada",
+              "texto": "SEXTA 19H",
+              "relogio_hora": "19:02",
+              "seed": 6
+            },
+            "cam": "shake",
+            "tensao": true,
+            "chars": [
+              {
+                "ref": "CAIO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "eyes": "arregalado",
+                "brows": "surpreso",
+                "mouth": "o"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CAIO",
+                "texto": "Tá bom. *Fui eu*."
+              }
+            ]
+          },
+          {
+            "bg": "escuro",
+            "cam": "zoom_forte",
+            "prop": {
+              "type": "carta",
+              "title": "O ALÇAPÃO",
+              "lines": [
+                "armário do fundo",
+                "!porta pro porão",
+                "entrada da sala trancada"
+              ]
+            },
+            "text": "O armário tinha um *alçapão* pro porão."
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "O SOMBRA",
+              "relogio_hora": "19:03",
+              "luz": "acesa"
+            },
+            "cam": "pan_l",
+            "chars": [
+              {
+                "ref": "CAIO",
+                "x": 0.21,
+                "brows": "preocupado",
+                "mouth": "triste"
+              },
+              {
+                "ref": "BENTO",
+                "x": 0.67,
+                "brows": "bravo"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CAIO",
+                "texto": "Suas chaves, Seu Bento. *E o giz*."
+              }
+            ]
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "O SOMBRA",
+              "relogio_hora": "19:03",
+              "luz": "acesa",
+              "seed": 4
+            },
+            "cam": "zoom_rosto",
+            "chars": [
+              {
+                "ref": "BENTO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "brows": "bravo",
+                "mouth": "o"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "BENTO",
+                "texto": "Com juros, menino. *Com juros*."
+              }
+            ]
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "POR QUÊ?",
+              "relogio_hora": "19:04",
+              "luz": "acesa"
+            },
+            "cam": "zoom_rosto",
+            "chars": [
+              {
+                "ref": "CAIO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "brows": "preocupado",
+                "mouth": "triste"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CAIO",
+                "texto": "Iam derrubar a sala. *Ninguém ligava*."
+              }
+            ]
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "POR QUÊ?",
+              "relogio_hora": "19:04",
+              "luz": "acesa",
+              "seed": 6
+            },
+            "cam": "pan_r",
+            "chars": [
+              {
+                "ref": "TEO",
+                "x": 0.21,
+                "brows": "surpreso",
+                "mouth": "o"
+              },
+              {
+                "ref": "CAIO",
+                "x": 0.67,
+                "brows": "preocupado"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CAIO",
+                "texto": "Todo mundo escuta *você*, Teo."
+              }
+            ]
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "A CHAVE",
+              "relogio_hora": "19:05",
+              "luz": "acesa"
+            },
+            "cam": "zoom_rosto",
+            "tensao": true,
+            "chars": [
+              {
+                "ref": "MARTA",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "eyes": "arregalado",
+                "brows": "surpreso",
+                "mouth": "o"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "MARTA",
+                "texto": "A chave. *Atrás da lousa*."
+              }
+            ]
+          },
+          {
+            "bg": "escuro",
+            "cam": "zoom_forte",
+            "tensao": true,
+            "prop": {
+              "type": "carta",
+              "title": "CÁPSULA 1996",
+              "lines": [
+                "Para quem abrir:",
+                "a sala 12 é nossa.",
+                "Cuidem dela.",
+                "!— Marta, 12 anos"
+              ]
+            },
+            "text": "Uma *cápsula do tempo*. A letra dela, aos doze anos."
+          },
+          {
+            "bg": "gabinete",
+            "bg_params": {
+              "texto": "DIRETORIA",
+              "hora": "noite",
+              "cor": [
+                40,
+                90,
+                170
+              ]
+            },
+            "cam": "in",
+            "chars": [
+              {
+                "ref": "MARTA",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "brows": "neutro"
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "MARTA",
+                "texto": "Com essa carta, *ninguém derruba*."
+              }
+            ]
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "PATRIMÔNIO",
+              "relogio_hora": "19:10",
+              "luz": "acesa"
+            },
+            "cam": "pan_l",
+            "chars": [
+              {
+                "ref": "TEO",
+                "x": 0.21,
+                "brows": "preocupado",
+                "mouth": "o"
+              },
+              {
+                "ref": "MARTA",
+                "x": 0.67
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "TEO",
+                "texto": "E a minha suspensão?"
+              },
+              {
+                "voz": "MARTA",
+                "texto": "*Suspensa*. A suspensão."
+              }
+            ]
+          },
+          {
+            "bg": "corredor_escola",
+            "bg_params": {
+              "luz": "acesa",
+              "texto": "SALA 12",
+              "desvio": 40
+            },
+            "cam": "pan_r",
+            "chars": [
+              {
+                "ref": "NINA",
+                "x": 0.21
+              },
+              {
+                "ref": "CAIO",
+                "x": 0.67
+              }
+            ],
+            "text": "A turma ficou junta. O Caio varre o pátio *um mês*."
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "OBRIGADO, TURMA.\nO SOMBRA,\nAPOSENTADO.",
+              "relogio_hora": "07:00",
+              "luz": "acesa"
+            },
+            "cam": "zoom_forte",
+            "etiquetas": [
+              {
+                "texto": "SEGUNDA · 07:00",
+                "x": 615,
+                "y": 1550,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "Segunda, na lousa: *O Sombra, aposentado*."
+          },
+          {
+            "bg": "quarto_noite",
+            "cam": "in",
+            "chars": [
+              {
+                "ref": "TEO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "eyes": "fechado",
+                "brows": "neutro"
+              }
+            ],
+            "text": "E eu dormi de luz *apagada*. Sem medo."
+          },
+          {
+            "bg": "sala_escola",
+            "bg_params": {
+              "texto": "FIM",
+              "relogio_hora": "07:01",
+              "luz": "acesa",
+              "seed": 8
+            },
+            "cam": "out",
+            "final_feliz": true,
+            "chars": [
+              {
+                "ref": "NINA",
+                "x": 0.21
+              },
+              {
+                "ref": "TEO",
+                "x": 0.67
+              }
+            ],
+            "text": "Comenta qual parte foi a *sua favorita*. Nova história em breve!"
+          }
+        ]
+      },
+      "cenas": 22,
+      "palavras": 141,
+      "roteiro": [
+        "Sexta, sete da noite. A luz *apagou*.",
+        "Acham que eu sou *o Sombra*.",
+        "A sala doze vai *cair*.",
+        "O Caio tem *a estrela*.",
+        "E o Sombra chamou *a diretora*.",
+        "NINA: Teo... *você não correu*.",
+        "Liguei a lanterna. O armário do fundo *rangeu*.",
+        "TEO: Pode sair, *Caio*.",
+        "CAIO: Tá bom. *Fui eu*.",
+        "O armário tinha um *alçapão* pro porão.",
+        "CAIO: Suas chaves, Seu Bento. *E o giz*.",
+        "BENTO: Com juros, menino. *Com juros*.",
+        "CAIO: Iam derrubar a sala. *Ninguém ligava*.",
+        "CAIO: Todo mundo escuta *você*, Teo.",
+        "MARTA: A chave. *Atrás da lousa*.",
+        "Uma *cápsula do tempo*. A letra dela, aos doze anos.",
+        "MARTA: Com essa carta, *ninguém derruba*.",
+        "TEO: E a minha suspensão?",
+        "MARTA: *Suspensa*. A suspensão.",
+        "A turma ficou junta. O Caio varre o pátio *um mês*.",
+        "Segunda, na lousa: *O Sombra, aposentado*.",
+        "E eu dormi de luz *apagada*. Sem medo.",
+        "Comenta qual parte foi a *sua favorita*. Nova história em breve!"
       ]
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "tensao": true,
-      "prop": {
-       "type": "celular",
-       "title": "TER · 18:40 · VANESSA",
-       "lines": [
-        "Tati, confirma até amanhã?",
-        "!Guardei um lugar do meu lado."
-       ],
-       "y": 640
-      },
-      "text": "Aí o celular vibrou. *Era ela*."
-     },
-     {
-      "bg": "banheiro",
-      "bg_params": {
-       "texto": "DO LADO DELA?"
-      },
-      "cam": "zoom_rosto",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "TATI",
-        "texto": "Do lado *dela*?"
-       }
-      ]
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "texto": "SALÃO DA ROSE",
-       "hora": "dia",
-       "seed": 3
-      },
-      "cam": "zoom_tremido",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "ROSE",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "ROSE",
-        "texto": "Ela veio aqui ontem. *Perguntou de você*."
-       }
-      ]
-     },
-     {
-      "bg": "lanchonete",
-      "bg_params": {
-       "texto": "LANCHES 24H",
-       "cor": [
-        255,
-        80,
-        160
-       ],
-       "seed": 5
-      },
-      "cam": "in",
-      "prop": {
-       "type": "placa",
-       "title": "FALTAM 4 DIAS"
-      },
-      "etiquetas": [
-       {
-        "texto": "FALTAM {FALTA}",
-        "x": 615,
-        "y": 1450,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "Faltam quatro dias. E ainda falta *{FALTA}*."
-     },
-     {
-      "bg": "brecho",
-      "bg_params": {
-       "texto": "BRECHÓ DA KEL",
-       "hora": "dia"
-      },
-      "cam": "pan_l",
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "A · SAPATO · R$ 60",
-        "x": 615,
-        "y": 700,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "A: sapato agora. Mas o vestido *pode não dar*."
-     },
-     {
-      "bg": "brecho",
-      "bg_params": {
-       "texto": "BRECHÓ DA KEL",
-       "hora": "dia",
-       "seed": 4
-      },
-      "cam": "pan_r",
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "B · VESTIDO · R$ 150",
-        "x": 615,
-        "y": 700,
-        "cor": [
-         30,
-         90,
-         200
-        ]
-       }
-      ],
-      "text": "B: guarda pro vestido. E vai de *tênis velho*?"
-     },
-     {
-      "bg": "lanchonete",
-      "bg_params": {
-       "texto": "LANCHES 24H",
-       "cor": [
-        255,
-        80,
-        160
-       ],
-       "seed": 8
-      },
-      "cam": "zoom_rosto",
-      "hook": true,
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "A · SAPATO · R$ 60",
-        "x": 615,
-        "y": 700,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       },
-       {
-        "texto": "B · VESTIDO · R$ 150",
-        "x": 615,
-        "y": 860,
-        "cor": [
-         30,
-         90,
-         200
-        ]
-       }
-      ],
-      "text": "Comenta *A ou B*. Compartilhar vale *vinte* pra mim."
-     }
-    ]
-   },
-   "cenas": 17,
-   "palavras": 104,
-   "roteiro": [
-    "Terça. Faltam *quatro dias*. Vocês me deram *{GANHO}*.",
-    "A Vanessa vendeu a *minha receita*.",
-    "Agora ela casa. *Sábado*, quatro da tarde.",
-    "E no verso: *me perdoa*?",
-    "Fui direto na Dona Rose. *Cabelo primeiro*.",
-    "ROSE: Senta aí. *Hoje eu te salvo*.",
-    "TATI: Oitenta. *Tá aqui*.",
-    "ROSE: Guarda o troco pro *sapato*.",
-    "Quarenta minutos de tesoura. *Sem espelho*.",
-    "TATI: Essa sou *eu*?",
-    "Aí o celular vibrou. *Era ela*.",
-    "TATI: Do lado *dela*?",
-    "ROSE: Ela veio aqui ontem. *Perguntou de você*.",
-    "Faltam quatro dias. E ainda falta *{FALTA}*.",
-    "A: sapato agora. Mas o vestido *pode não dar*.",
-    "B: guarda pro vestido. E vai de *tênis velho*?",
-    "Comenta *A ou B*. Compartilhar vale *vinte* pra mim."
-   ]
+    }
   },
-  "B": {
-   "resumo": "Escolha B (vestido): Kel separa/vende o vestido azul (pago ou seguro até sábado, conforme o saldo real); o cabelo ainda é um socorro; mensagem da Vanessa 'guardei um lugar do meu lado'; Kel (quem sabe mais): 'ela comprou aqui ontem, perguntou de você'. Votação: cabelo R$ 80 x sapato R$ 60.",
-   "anteriormente": "cenas 2–4 (sépia, ~1,2 s cada): Vanessa vendeu a receita · casa sábado 16h · verso 'me perdoa?'",
-   "momento_zoom_tensao": "cenas 1, 10, 11, 12, 13",
-   "cenas_relogio": "banner com saldo; cena 5 placa 'SALDO · {SALDO}'; celular 'TER · 18:40'; placa 'FALTAM 4 DIAS' + etiqueta 'FALTAM {FALTA}'; etiquetas A/B com preço",
-   "cena_celular_papel": "mensagem da Vanessa no celular ('Tati, confirma até amanhã? Guardei um lugar do meu lado.')",
-   "final": "Virada: quem sabe mais (Rose na A / Kel na B) conta que a Vanessa esteve lá ontem e perguntou da Tati. Votação de gasto + 'compartilhar vale vinte' + cartão 'O QUE VOCÊ FARIA?'.",
-   "gatilho_compartilhar": "Manda pra amiga que vai sentar do seu lado no casamento",
-   "banner": {
-    "remetente": "META · IR LINDA AO CASAMENTO",
-    "titulo": "{SALDO} DE R$ 400",
-    "instrucao": "Faltam {FALTA}. Comenta e compartilha!",
-    "cor": [
-     20,
-     140,
-     60
-    ]
-   },
-   "cartao_final": {
-    "a": "CABELO · R$ 80",
-    "b": "SAPATO · R$ 60"
-   },
-   "legenda": "Vestido separado 👗 Saldo: {SALDO}. Faltam {FALTA} e 4 dias… e a Vanessa guardou um lugar do lado dela.\nLinda Até Sábado · Parte 2 · história em partes onde VOCÊ junta o dinheiro\n\nCurtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\n\nO que a Tati compra agora?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o sapato fica pra depois\n🅱️ Sapato agora (R$ 60): resolve o pé, e o cabelo fica pra última hora\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nA Parte 3 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historiaempartes #casamento #vocedecide",
-   "cenarios": [
-    "banheiro",
-    "brecho",
-    "cozinha",
-    "escuro",
-    "lanchonete",
-    "sala_estar"
-   ],
-   "script": {
-    "cover_text": "Um lugar do lado dela",
-    "faixa": "PARTE 2 · Um lugar do lado dela",
-    "banner": {
-     "remetente": "META · IR LINDA AO CASAMENTO",
-     "titulo": "{SALDO} DE R$ 400",
-     "instrucao": "Faltam {FALTA}. Comenta e compartilha!",
-     "cor": [
-      20,
-      140,
-      60
-     ]
-    },
-    "opcoes": [
-     "Cabelo com a Rose (R$ 80)",
-     "Sapato agora (R$ 60)"
-    ],
-    "opcoes_rostos": [
-     {
-      "ref": "TATI",
-      "mouth": "o"
-     },
-     {
-      "ref": "KEL",
-      "mouth": "o"
-     }
-    ],
-    "chamada": "Compartilhar vale R$ 20 pra Tati",
-    "cartao_escolha": {
-     "a": "CABELO · R$ 80",
-     "b": "SAPATO · R$ 60"
-    },
-    "caption": "Vestido separado 👗 Saldo: {SALDO}. Faltam {FALTA} e 4 dias… e a Vanessa guardou um lugar do lado dela.\nLinda Até Sábado · Parte 2 · história em partes onde VOCÊ junta o dinheiro\n\nCurtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\n\nO que a Tati compra agora?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o sapato fica pra depois\n🅱️ Sapato agora (R$ 60): resolve o pé, e o cabelo fica pra última hora\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nA Parte 3 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historiaempartes #casamento #vocedecide",
-    "scenes": [
-     {
-      "bg": "banheiro",
-      "bg_params": {
-       "texto": "4 DIAS"
-      },
-      "cam": "zoom_tremido",
-      "hook": true,
-      "cover": true,
-      "variante_saldo": {
-       "se_ganho_zero": "Terça. Faltam *quatro dias*. E eu ainda tô no *zero*."
-      },
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "text": "Terça. Faltam *quatro dias*. Vocês me deram *{GANHO}*."
-     },
-     {
-      "bg": "cozinha",
-      "bg_params": {
-       "hora": "dia"
-      },
-      "cam": "pan_r",
-      "anteriormente": true,
-      "chars": [
-       {
-        "ref": "VANESSA",
-        "x": 0.5,
-        "scale": 0.95
-       }
-      ],
-      "text": "A Vanessa vendeu a *minha receita*."
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "anteriormente": true,
-      "prop": {
-       "type": "celular",
-       "title": "CONVITE",
-       "lines": [
-        "Vanessa & Ruan",
-        "!SÁBADO · 16H"
-       ],
-       "y": 640
-      },
-      "text": "Agora ela casa. *Sábado*, quatro da tarde."
-     },
-     {
-      "bg": "escuro",
-      "cam": "in",
-      "anteriormente": true,
-      "prop": {
-       "type": "bilhete",
-       "lines": [
-        "!Me perdoa? — V."
-       ],
-       "y": 820,
-       "grande": true
-      },
-      "text": "E no verso: *me perdoa*?"
-     },
-     {
-      "bg": "brecho",
-      "bg_params": {
-       "texto": "BRECHÓ DA KEL",
-       "hora": "dia"
-      },
-      "cam": "pan_l",
-      "prop": {
-       "type": "placa",
-       "title": "SALDO · {SALDO}"
-      },
-      "text": "Fui direto no brechó da Kel. *Vestido primeiro*."
-     },
-     {
-      "bg": "brecho",
-      "bg_params": {
-       "texto": "BRECHÓ DA KEL",
-       "hora": "dia",
-       "seed": 6
-      },
-      "cam": "zoom_rosto",
-      "chars": [
-       {
-        "ref": "KEL",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "KEL",
-        "texto": "Esse aqui. *Cento e cinquenta*."
-       }
-      ]
-     },
-     {
-      "bg": "brecho",
-      "bg_params": {
-       "texto": "BRECHÓ DA KEL",
-       "hora": "dia"
-      },
-      "cam": "zoom_rosto",
-      "variante_saldo": {
-       "minimo": 150,
-       "se_nao_tem": [
-        [
-         "TATI",
-         "Só tenho *{SALDO}*, Kel."
-        ]
-       ]
-      },
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "TATI",
-        "texto": "Cento e cinquenta. *Tá aqui*."
-       }
-      ]
-     },
-     {
-      "bg": "brecho",
-      "bg_params": {
-       "texto": "BRECHÓ DA KEL",
-       "hora": "dia",
-       "seed": 4
-      },
-      "cam": "pan_r",
-      "variante_saldo": {
-       "minimo": 150,
-       "se_nao_tem": [
-        [
-         "KEL",
-         "Seguro até sábado. *Nem um dia a mais*."
-        ]
-       ]
-      },
-      "chars": [
-       {
-        "ref": "KEL",
-        "x": 0.3,
-        "scale": 0.95,
-        "mouth": "o"
-       },
-       {
-        "ref": "TATI",
-        "x": 0.72,
-        "scale": 0.95
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "KEL",
-        "texto": "Leva. *Foi feito pra você*."
-       }
-      ]
-     },
-     {
-      "bg": "brecho",
-      "bg_params": {
-       "texto": "BRECHÓ DA KEL",
-       "hora": "dia",
-       "seed": 8
-      },
-      "cam": "in",
-      "chars": [
-       {
-        "ref": "KEL",
-        "x": 0.3,
-        "scale": 0.95
-       },
-       {
-        "ref": "TATI",
-        "x": 0.72,
-        "scale": 0.95
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "VESTIDO · R$ 150",
-        "x": 615,
-        "y": 700,
-        "cor": [
-         170,
-         40,
-         120
-        ]
-       }
-      ],
-      "text": "Vestido azul. Do meu *tamanho*."
-     },
-     {
-      "bg": "banheiro",
-      "bg_params": {
-       "texto": "SOCORRO"
-      },
-      "cam": "zoom_rosto",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "triste"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "TATI",
-        "texto": "Mas esse cabelo... *socorro*."
-       }
-      ]
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "tensao": true,
-      "prop": {
-       "type": "celular",
-       "title": "TER · 18:40 · VANESSA",
-       "lines": [
-        "Tati, confirma até amanhã?",
-        "!Guardei um lugar do meu lado."
-       ],
-       "y": 640
-      },
-      "text": "Aí o celular vibrou. *Era ela*."
-     },
-     {
-      "bg": "banheiro",
-      "bg_params": {
-       "texto": "DO LADO DELA?"
-      },
-      "cam": "zoom_rosto",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "TATI",
-        "texto": "Do lado *dela*?"
-       }
-      ]
-     },
-     {
-      "bg": "brecho",
-      "bg_params": {
-       "texto": "BRECHÓ DA KEL",
-       "hora": "dia",
-       "seed": 3
-      },
-      "cam": "zoom_tremido",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "KEL",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "KEL",
-        "texto": "Ela comprou aqui ontem. *Perguntou de você*."
-       }
-      ]
-     },
-     {
-      "bg": "lanchonete",
-      "bg_params": {
-       "texto": "LANCHES 24H",
-       "cor": [
-        255,
-        80,
-        160
-       ],
-       "seed": 5
-      },
-      "cam": "in",
-      "prop": {
-       "type": "placa",
-       "title": "FALTAM 4 DIAS"
-      },
-      "etiquetas": [
-       {
-        "texto": "FALTAM {FALTA}",
-        "x": 615,
-        "y": 1450,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "Faltam quatro dias. E ainda falta *{FALTA}*."
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "texto": "SALÃO DA ROSE",
-       "hora": "dia"
-      },
-      "cam": "pan_l",
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "A · CABELO · R$ 80",
-        "x": 615,
-        "y": 700,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "A: cabelo com a Rose. Mas o sapato *fica pra depois*."
-     },
-     {
-      "bg": "brecho",
-      "bg_params": {
-       "texto": "BRECHÓ DA KEL",
-       "hora": "dia",
-       "seed": 5
-      },
-      "cam": "pan_r",
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "B · SAPATO · R$ 60",
-        "x": 615,
-        "y": 700,
-        "cor": [
-         30,
-         90,
-         200
-        ]
-       }
-      ],
-      "text": "B: sapato agora. E o cabelo *na última hora*."
-     },
-     {
-      "bg": "lanchonete",
-      "bg_params": {
-       "texto": "LANCHES 24H",
-       "cor": [
-        255,
-        80,
-        160
-       ],
-       "seed": 8
-      },
-      "cam": "zoom_rosto",
-      "hook": true,
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "A · CABELO · R$ 80",
-        "x": 615,
-        "y": 700,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       },
-       {
-        "texto": "B · SAPATO · R$ 60",
-        "x": 615,
-        "y": 860,
-        "cor": [
-         30,
-         90,
-         200
-        ]
-       }
-      ],
-      "text": "Comenta *A ou B*. Compartilhar vale *vinte* pra mim."
-     }
-    ]
-   },
-   "cenas": 17,
-   "palavras": 108,
-   "roteiro": [
-    "Terça. Faltam *quatro dias*. Vocês me deram *{GANHO}*.",
-    "A Vanessa vendeu a *minha receita*.",
-    "Agora ela casa. *Sábado*, quatro da tarde.",
-    "E no verso: *me perdoa*?",
-    "Fui direto no brechó da Kel. *Vestido primeiro*.",
-    "KEL: Esse aqui. *Cento e cinquenta*.",
-    "TATI: Cento e cinquenta. *Tá aqui*.",
-    "KEL: Leva. *Foi feito pra você*.",
-    "Vestido azul. Do meu *tamanho*.",
-    "TATI: Mas esse cabelo... *socorro*.",
-    "Aí o celular vibrou. *Era ela*.",
-    "TATI: Do lado *dela*?",
-    "KEL: Ela comprou aqui ontem. *Perguntou de você*.",
-    "Faltam quatro dias. E ainda falta *{FALTA}*.",
-    "A: cabelo com a Rose. Mas o sapato *fica pra depois*.",
-    "B: sapato agora. E o cabelo *na última hora*.",
-    "Comenta *A ou B*. Compartilhar vale *vinte* pra mim."
-   ]
-  }
- },
- "problemas": [
-  "Leve: Windsor devolve curtidas/comentários null; o saldo pode ficar em R$ 0 de novo. A história funciona assim (fiado/seguro), mas a meta não avança sem dado real."
- ]
+  "problemas": [
+    "Nome 'Teo' mantido na parte final (elenco travado); ver observação."
+  ]
 }

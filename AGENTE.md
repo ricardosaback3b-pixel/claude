@@ -283,3 +283,14 @@ Quando AMANHÃ for QUARTA-FEIRA ou SÁBADO (Brasília), o Planejamento cria, al�
 - Crie `historias/<slug>/historia.json` com `"tipo": "unica"` e uma só parte (n = 1), `elenco.json` e o registro em ELENCOS.md. NÃO coloque o conto em `estado.json > ativas` nem na fila; registre em `estado.json > contos` (slug, título, data, resumo de 1 linha).
 - Ficha 1452.json: status "planejado", historia, parte 1, horario "14:52", tipo "unica", votacao false, `"em_breve": {"pulado": "conto: sem cartaz EM BREVE; a tarefa Conto 2 posta o story NOVA HISTÓRIA ao publicar"}`, e o pré-roteiro completo (cenas, falas, cenários, personagens, legenda, texto da capa).
 - No resumo do Planejamento, inclua a linha do conto (14:52 → título, 1ª frase do gancho).
+
+## Cronograma semanal (regra do dono, 30/11 22h; vale por cima de horários antigos deste manual)
+Horários de Brasília. Só existem posts 2D (e fichas) nestes horários:
+- Segunda e terça: 17:52 (2D-A).
+- Quarta: 14:52 (conto) + 17:52 (2D-A).
+- Quinta: 17:52 (2D-A). O Téo 3D das 21:52 é feito fora da fábrica.
+- Sexta: 11:52 (2D-B) + 17:52 (2D-A).
+- Sábado: 11:52 (2D-B) + 14:52 (conto) + 17:52 (2D-A).
+- Domingo: 11:52 (2D-B) + 17:52 (2D-A). Téo 3D às 21:52 (fora da fábrica).
+Nunca há post às 8:52 nem às 20:52. Se uma tarefa rodar num dia/horário sem post previsto e sem ficha, ela para na hora, sem criar nada.
+Nenhuma série é abandonada: cada uma termina com final feliz. Quando o slot 2D-A ou 2D-B fica livre, entra a próxima de estado.json > cronograma_semanal > fila_series, retomando da parte onde parou (A Ponte Caída, O Último Ônibus, depois as histórias novas da fila). Com "ANTERIORMENTE" sempre nas partes 2+.

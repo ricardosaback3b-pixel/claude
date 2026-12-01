@@ -1,1 +1,6 @@
+3d/ep_*/*.wav
+3d/ep_*/wav/
+3d/node_modules/
+3d/out/
+3d/voz/*.onnx
 __pycache__/

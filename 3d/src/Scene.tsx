@@ -6,7 +6,7 @@ import { Expr, faceTex, clockTex, stoneTex, logoTex } from "./tex";
 
 // ---------- toon materials ----------
 let grad: THREE.DataTexture | null = null;
-const gradient = () => {
+export const gradient = () => {
   if (grad) return grad;
   const d = new Uint8Array([90, 90, 90, 255, 170, 170, 170, 255, 255, 255, 255, 255]);
   grad = new THREE.DataTexture(d, 3, 1, THREE.RGBAFormat);
@@ -15,7 +15,7 @@ const gradient = () => {
   return grad;
 };
 const matCache = new Map<string, THREE.Material>();
-const toon = (color: string, emissive = "#000000") => {
+export const toon = (color: string, emissive = "#000000") => {
   const k = color + emissive;
   if (!matCache.has(k)) matCache.set(k, new THREE.MeshToonMaterial({ color, gradientMap: gradient(), emissive }));
   return matCache.get(k)!;
@@ -55,12 +55,52 @@ export const IBox: React.FC<{
 };
 
 // ---------- characters ----------
+const NpcHair: React.FC<{ look: Look }> = ({ look }) => {
+  const h = look.hair;
+  const st = look.style ?? "short";
+  return (
+    <>
+      {st !== "bald" && st !== "cap" && st !== "chef" && <IBox size={[1.14, 0.3, 1.1]} color={h} position={[0, 0.5, -0.02]} r={0.1} />}
+      {(st === "short" || st === "curly") && <IBox size={[1.14, 0.6, 0.3]} color={h} position={[0, 0.22, -0.44]} r={0.1} />}
+      {st === "curly" && [-0.4, 0, 0.4].map((x) => <IBox key={x} size={[0.36, 0.3, 0.36]} color={h} position={[x, 0.66, 0.1]} r={0.15} />)}
+      {(st === "long" || st === "braids" || st === "bun") && <IBox size={[1.16, 0.95, 0.3]} color={h} position={[0, 0.05, -0.44]} r={0.1} />}
+      {st === "long" && (
+        <>
+          <IBox size={[0.18, 1.1, 0.8]} color={h} position={[-0.6, -0.1, -0.1]} r={0.06} />
+          <IBox size={[0.18, 1.1, 0.8]} color={h} position={[0.6, -0.1, -0.1]} r={0.06} />
+        </>
+      )}
+      {st === "bun" && <IBox size={[0.55, 0.45, 0.5]} color={h} position={[0, 0.78, -0.25]} r={0.2} />}
+      {st === "braids" && (
+        <>
+          <IBox size={[0.24, 1.1, 0.24]} color={h} position={[-0.66, -0.35, 0.05]} r={0.1} />
+          <IBox size={[0.24, 1.1, 0.24]} color={h} position={[0.66, -0.35, 0.05]} r={0.1} />
+          <IBox size={[0.3, 0.14, 0.3]} color="#e0457b" position={[-0.66, -0.88, 0.05]} r={0.05} />
+          <IBox size={[0.3, 0.14, 0.3]} color="#e0457b" position={[0.66, -0.88, 0.05]} r={0.05} />
+        </>
+      )}
+      {st === "cap" && (
+        <>
+          <IBox size={[1.16, 0.36, 1.12]} color={look.cap ?? "#c0392b"} position={[0, 0.58, 0]} r={0.1} />
+          <IBox size={[1.0, 0.08, 0.5]} color={look.cap ?? "#c0392b"} position={[0, 0.42, 0.7]} r={0.03} />
+        </>
+      )}
+      {st === "chef" && <IBox size={[1.0, 0.7, 1.0]} color="#ffffff" position={[0, 0.85, 0]} r={0.25} />}
+    </>
+  );
+};
 export type Look = {
   skin: string;
   shirt: string;
   pants: string;
   hair: string;
-  kind: "teo" | "bento" | "guard";
+  kind: "teo" | "bento" | "guard" | "npc";
+  style?: "bun" | "braids" | "short" | "long" | "cap" | "bald" | "chef" | "curly";
+  apron?: string;
+  mustache?: boolean;
+  cap?: string;
+  lash?: boolean;
+  glasses?: boolean;
 };
 export const TEO: Look = { skin: "#b9774f", shirt: "#f2b632", pants: "#2f4f8f", hair: "#2b1a12", kind: "teo" };
 export const BENTO: Look = { skin: "#e0ae86", shirt: "#7a4b2a", pants: "#4b4b55", hair: "#d9d9d9", kind: "bento" };
@@ -78,15 +118,20 @@ export const Char: React.FC<{
   armL?: number;
   silhouette?: boolean;
   bob?: number;
-}> = ({ look, pos, rotY = 0, expr = "neutral", mouth = 0, sweat, walk = null, armR = 0, armL = 0, silhouette, bob = 0 }) => {
+  blank?: boolean;
+  erase?: number;
+  tears?: boolean;
+  badge?: string;
+  scale?: number;
+}> = ({ look, pos, rotY = 0, expr = "neutral", mouth = 0, sweat, walk = null, armR = 0, armL = 0, silhouette, bob = 0, blank, erase = 0, tears, badge, scale = 1 }) => {
   const sw = walk === null ? 0 : Math.sin(walk) * 0.6;
   const yb = (walk === null ? 0 : Math.abs(Math.sin(walk)) * 0.06) + bob;
   const m = (c: string) => (silhouette ? toon("#05060a") : undefined) ?? toon(c);
   const q = (v: number) => Math.round(v * 4) / 4;
-  const face = faceTex(look.kind, expr, { mustache: look.kind === "bento", sweat, mouthOpen: q(mouth), old: look.kind === "bento" });
+  const face = faceTex(look.kind + (look.lash ? "L" : ""), expr, { mustache: look.kind === "bento" || look.mustache, sweat, mouthOpen: q(mouth), old: look.kind === "bento", tears, lash: look.lash });
   const B = (p: Omit<React.ComponentProps<typeof IBox>, "mat"> & { c: string }) => <IBox {...p} color={p.c} mat={m(p.c)} />;
   return (
-    <group position={[pos[0], pos[1] + yb, pos[2]]} rotation={[0, rotY, 0]}>
+    <group position={[pos[0], pos[1] + yb, pos[2]]} rotation={[0, rotY, 0]} scale={scale}>
       {/* legs */}
       <group position={[-0.28, 1.2, 0]} rotation={[sw, 0, 0]}>
         <B size={[0.52, 1.2, 0.58]} c={look.pants} position={[0, -0.6, 0]} />
@@ -99,6 +144,12 @@ export const Char: React.FC<{
       {/* torso */}
       <B size={[1.18, 1.28, 0.62]} c={look.shirt} position={[0, 1.84, 0]} r={0.12} />
       {look.kind === "bento" && <B size={[0.5, 1.0, 0.05]} c="#efe4cf" position={[0, 1.95, 0.31]} ink={0.02} />}
+      {look.apron && (
+        <>
+          <B size={[0.9, 1.5, 0.05]} c={look.apron} position={[0, 1.55, 0.33]} ink={0.02} />
+          <B size={[0.5, 0.35, 0.05]} c={look.apron} position={[0, 2.35, 0.33]} ink={0.02} />
+        </>
+      )}
       {look.kind === "guard" && (
         <>
           <B size={[1.22, 0.16, 0.66]} c="#111" position={[0, 1.3, 0]} ink={0.02} />
@@ -130,12 +181,25 @@ export const Char: React.FC<{
       {/* head */}
       <group position={[0, 3.03, 0]}>
         <B size={[1.08, 1.08, 1.04]} c={look.skin} r={0.2} />
-        {!silhouette && (
+        {!silhouette && !blank && (
           <mesh position={[0, -0.02, 0.528]}>
             <planeGeometry args={[0.98, 0.98]} />
             <meshBasicMaterial map={face} transparent toneMapped={false} />
           </mesh>
         )}
+        {!silhouette && !blank && erase > 0 && (
+          <mesh position={[0, -0.51 + (Math.min(1, erase) * 1.02) / 2, 0.532]}>
+            <planeGeometry args={[1.0, Math.min(1, erase) * 1.02]} />
+            <meshToonMaterial color={look.skin} gradientMap={gradient()} />
+          </mesh>
+        )}
+        {look.glasses && !blank && (
+          <group position={[0, 0.07, 0.56]}>
+            <B size={[0.34, 0.26, 0.04]} c="#1a1016" position={[-0.22, 0, 0]} r={0.04} ink={0} />
+            <B size={[0.34, 0.26, 0.04]} c="#1a1016" position={[0.22, 0, 0]} r={0.04} ink={0} />
+          </group>
+        )}
+        {look.kind === "npc" && <NpcHair look={look} />}
         {look.kind === "teo" && (
           <>
             <B size={[1.16, 0.34, 1.12]} c={look.hair} position={[0, 0.5, -0.02]} r={0.1} />
@@ -158,11 +222,33 @@ export const Char: React.FC<{
           </>
         )}
       </group>
+      {badge !== undefined && <Badge text={badge} />}
     </group>
   );
 };
 
-const Robot: React.FC<{ pos: [number, number, number]; on: number; t: number }> = ({ pos, on, t }) => {
+const badgeCache = new Map<string, THREE.CanvasTexture>();
+const Badge: React.FC<{ text: string }> = ({ text }) => {
+  let t = badgeCache.get(text);
+  if (!t) {
+    const c = document.createElement("canvas");
+    c.width = 256; c.height = 256;
+    const g = c.getContext("2d")!;
+    g.font = "900 190px Montserrat, Poppins, sans-serif";
+    g.textAlign = "center"; g.textBaseline = "middle";
+    g.lineWidth = 26; g.strokeStyle = "#000"; g.strokeText(text, 128, 138);
+    g.fillStyle = "#ffffff"; g.fillText(text, 128, 138);
+    t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; badgeCache.set(text, t);
+  }
+  return (
+    <mesh position={[0, 4.6, 0]}>
+      <planeGeometry args={[1.3, 1.3]} />
+      <meshBasicMaterial map={t} transparent toneMapped={false} depthTest={false} />
+    </mesh>
+  );
+};
+
+export const Robot: React.FC<{ pos: [number, number, number]; on: number; t: number }> = ({ pos, on, t }) => {
   const eye = toon("#0c1a22", on > 0.5 ? "#33e1ff" : "#06212a");
   return (
     <group position={pos} rotation={[0, 0.25, 0]}>

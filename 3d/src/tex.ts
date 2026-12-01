@@ -1,6 +1,6 @@
 import * as THREE from "three";
 
-export type Expr = "neutral" | "determined" | "shocked" | "worried" | "smile" | "angry" | "talk" | "smug";
+export type Expr = "neutral" | "determined" | "shocked" | "worried" | "smile" | "angry" | "talk" | "smug" | "happy" | "cry";
 
 const mk = (w: number, h: number) => {
   const c = document.createElement("canvas");
@@ -13,7 +13,7 @@ const mk = (w: number, h: number) => {
 export function drawFace(
   ctx: CanvasRenderingContext2D,
   expr: Expr,
-  opts: { mustache?: boolean; sweat?: boolean; mouthOpen?: number; old?: boolean } = {},
+  opts: { mustache?: boolean; sweat?: boolean; mouthOpen?: number; old?: boolean; tears?: boolean; lash?: boolean } = {},
 ) {
   const S = 512;
   ctx.clearRect(0, 0, S, S);
@@ -23,8 +23,17 @@ export function drawFace(
   const eyeY = 225;
   const ex = [170, 342];
   // eyes
-  for (const [i, x] of ex.entries()) {
-    const big = expr === "shocked" ? 1.45 : expr === "worried" ? 1.15 : 1;
+  if (expr === "happy") {
+    ctx.strokeStyle = ink;
+    ctx.lineWidth = 16;
+    for (const x of ex) {
+      ctx.beginPath();
+      ctx.arc(x, eyeY + 20, 38, Math.PI * 1.1, Math.PI * 1.9);
+      ctx.stroke();
+    }
+  }
+  for (const [i, x] of (expr === "happy" ? [] : ex).entries()) {
+    const big = expr === "shocked" ? 1.45 : expr === "worried" || expr === "cry" ? 1.15 : 1;
     ctx.fillStyle = "#fff";
     ctx.strokeStyle = ink;
     ctx.lineWidth = 12;
@@ -70,7 +79,7 @@ export function drawFace(
     let tilt = 0;
     let by = eyeY - 85;
     if (expr === "determined" || expr === "angry") tilt = 22 * sgn;
-    if (expr === "worried") tilt = -20 * sgn;
+    if (expr === "worried" || expr === "cry") tilt = -20 * sgn;
     if (expr === "shocked") by -= 25;
     if (expr === "smug") tilt = i === 0 ? 0 : -14;
     ctx.moveTo(x - 45, by - tilt);
@@ -87,6 +96,18 @@ export function drawFace(
     ctx.beginPath();
     ctx.ellipse(256, my + 10, 46, 40 + open * 20, 0, 0, Math.PI * 2);
     ctx.fill();
+    ctx.stroke();
+  } else if (expr === "happy") {
+    ctx.beginPath();
+    ctx.moveTo(170, my - 25);
+    ctx.quadraticCurveTo(256, my + 90 + open * 20, 342, my - 25);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+  } else if (expr === "cry") {
+    ctx.beginPath();
+    ctx.moveTo(200, my + 20);
+    ctx.bezierCurveTo(230, my - 25 - open * 10, 282, my - 25 - open * 10, 312, my + 20);
     ctx.stroke();
   } else if (expr === "smile" || expr === "smug") {
     ctx.beginPath();
@@ -143,6 +164,29 @@ export function drawFace(
     ctx.bezierCurveTo(362, my - 30, 312, my - 70, 256, my - 40);
     ctx.fill();
     ctx.stroke();
+  }
+  if (opts.lash) {
+    ctx.strokeStyle = ink;
+    ctx.lineWidth = 9;
+    for (const x of ex) {
+      for (const d of [-26, 0, 26]) {
+        ctx.beginPath();
+        ctx.moveTo(x + d * 1.2, eyeY - 52);
+        ctx.lineTo(x + d * 1.6, eyeY - 74);
+        ctx.stroke();
+      }
+    }
+  }
+  if (opts.tears) {
+    ctx.fillStyle = "#58c8ff";
+    ctx.strokeStyle = ink;
+    ctx.lineWidth = 6;
+    for (const x of [ex[0] - 10, ex[1] + 10]) {
+      ctx.beginPath();
+      ctx.roundRect(x - 13, eyeY + 50, 26, 120, 13);
+      ctx.fill();
+      ctx.stroke();
+    }
   }
   if (opts.sweat) {
     ctx.fillStyle = "#58c8ff";

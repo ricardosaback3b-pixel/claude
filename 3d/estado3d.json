@@ -12,6 +12,17 @@
   ],
   "historias_publicadas": [],
   "episodios": [],
-  "vozes": {},
-  "elenco": {}
+  "vozes": {
+    "teo": "Piper pt_BR-faber-medium --length-scale 0.88 (sem efeito)",
+    "narrador_canal": "ElevenLabs voice_id bpHcUMPGcBDm8xy573Qb (João Paulistano), eleven_multilingual_v2, generations_count 1 — só a 1ª frase",
+    "mae": "Piper faber 0.88 + ffmpeg asetrate=22050*1.07,aresample=22050,atempo=0.935",
+    "bia": "Piper faber 0.88 + ffmpeg asetrate=22050*1.13,aresample=22050,atempo=0.885",
+    "tico": "Piper faber 0.88 + ffmpeg asetrate=22050*1.03,aresample=22050,atempo=0.97,flanger=delay=1:depth=3:speed=6,aecho=0.8:0.5:14:0.35"
+  },
+  "elenco": {
+    "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",
+    "tico": "Robot em src/Scene.tsx",
+    "mae": "MAE em src/eps/Rosto.tsx: pele #c98a5c, vestido roxo #7a58a8, coque #3a2416, avental laranja #f08a24, cílios",
+    "bia": "BIA em src/eps/Rosto.tsx: pele #8d5a3b, jaqueta verde #3fa34d, tranças #1a1010 com elástico rosa, cílios"
+  }
 }

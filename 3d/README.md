@@ -10,6 +10,9 @@ Ficha: teo_mascote.png. Nunca muda de físico nem de voz.
 - Outros personagens 3D já desenhados em src/Scene.tsx: Seu Bento (relojoeiro), Guarda, robô Tico (voz = mesma voz com efeito robótico, ver mkvoice/ffmpeg em ROTEIRO), pombos.
 - Variações de voz para outros personagens: mesma voz com tom mais agudo (Bia) ou mais grave (Bento, prefeito) via ffmpeg asetrate.
 
+## Formato e estilo (regra do dono, 30/11 22h)
+Cada vídeo 3D é uma HISTÓRIA COMPLETA (90–150 s) com FINAL FELIZ, no estilo de 3d/ESTILO.md. Roteiros em 3d/historias/<slug>.md. Não há mais séries em partes no 3D.
+
 ## Tom das séries (regra do dono, 30/11)
 Cada série é marcada como LEVE ou SÉRIA na bíblia.
 - LEVE: usa gírias e memes virais do momento, no máximo 1 ou 2 por episódio, sempre na fala de um personagem (ex.: "xilindró", "blz tung tung"), nunca como o tema.

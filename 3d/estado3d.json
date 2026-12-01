@@ -24,5 +24,15 @@
     "tico": "Robot em src/Scene.tsx",
     "mae": "MAE em src/eps/Rosto.tsx: pele #c98a5c, vestido roxo #7a58a8, coque #3a2416, avental laranja #f08a24, cílios",
     "bia": "BIA em src/eps/Rosto.tsx: pele #8d5a3b, jaqueta verde #3fa34d, tranças #1a1010 com elástico rosa, cílios"
-  }
+  },
+  "em_breve": [
+    {
+      "data": "2026-12-01",
+      "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
+      "postado_em": "2026-12-01T08:19:00-03:00",
+      "imagem": "videos/teo3d/voltar-no-tempo-embreve-2026-12-01.jpg",
+      "media_id": "17931664302424775",
+      "horario_do_video": "21:52"
+    }
+  ]
 }

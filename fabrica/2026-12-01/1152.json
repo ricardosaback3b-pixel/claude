@@ -1,0 +1,935 @@
+{
+ "data": "2026-12-01",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11",
+ "criado_em": "2026-12-01T00:50:00Z",
+ "horario": "11:52",
+ "historia": "o-teleferico-parou",
+ "titulo": "O Teleférico Parou",
+ "parte": 2,
+ "votacao": true,
+ "tipo": "votacao",
+ "final": false,
+ "estilo": "andar",
+ "versao_padrao": "A",
+ "observacao": "Parte 2 (votação). Votos da P1 às 21:50 de 30/11: 0 A x 0 B (só 1 comentário 'Primeiro'). Se continuar sem votos, vale a versão padrão A (a mais dramática: escada/cabo), sem dizer que ninguém votou; a Produção e a Publicação recontam. Se ganhar, comece a legenda com 'Vocês escolheram X (n a m)!'. Bloco ANTERIORMENTE nas cenas 2–4 (regra do dono 30/11). POV 2ª pessoa: o VOCÊ não aparece. Operador (TONICO) só na voz, rosto escondido até a P5. Teste dos insights (parte curta 30–40 s) adaptado: 16 cenas curtas, alvo 45–55 s, porque o bloco ANTERIORMENTE é obrigatório. Cena do cabo: bg teleferico com moldura=false (POV fora da cabine).",
+ "versoes": {
+  "A": {
+   "resumo": "Escolha A (escada): você e o Paulo no cabo com a Bia; o vento para vocês a 9 m da torre; o tênis da Bia cai no rio; o canal 1 (parque) manda seguir pra torre, o canal 3 (operador) manda voltar e diz 'teu tênis caiu no rio, eu vi'. Votação: canal 3 (voltar 6 m) x canal 1 (torre 9 m).",
+   "anteriormente": "cenas 2–4 (sépia, ~1,2 s cada, máx. 5 s): cabine 7 caiu · rádio: esperar 40 min · chamou a Bia pelo nome",
+   "momento_zoom_tensao": "cenas 1, 4, 7, 8, 9, 10, 11, 13, 14, 15, 16",
+   "cenas_relogio": "banner 17:25; cena 4 etiqueta/placa; celular 17:27; placa 17:28 · ESPERA 32:00; etiquetas finais com metros/min",
+   "cena_celular_papel": "rádio do canal 1 como tela ('17:27 · RÁDIO CANAL 1 / PARQUE: Cabine oito, sigam pra torre AGORA.')",
+   "final": "Virada: o operador (quem sabe mais) diz que VIU o tênis/celular da Bia cair no rio: ele está vendo a cabine. Etiquetas A/B com números + cartão 'O QUE VOCÊ FARIA?'.",
+   "gatilho_compartilhar": "Manda pra quem sempre confia na voz errada",
+   "banner": {
+    "remetente": "PARQUE SERRA ALTA · 17:25",
+    "titulo": "VENTO · 60 km/h",
+    "instrucao": "Ninguém sai das cabines.",
+    "cor": [
+     200,
+     20,
+     40
+    ]
+   },
+   "cartao_final": {
+    "a": "CANAL 3 · voltar 6 m",
+    "b": "CANAL 1 · torre 9 m"
+   },
+   "legenda": "Você está pendurado no cabo, a 80 metros… e o operador viu o tênis da Bia cair. 🚡\nO Teleférico Parou · Parte 2 · história de suspense em partes onde VOCÊ decide\n\nComo o operador está vendo a cabine? Teoria aqui 👇\n\n🅰️ Ouvir o canal 3 e voltar 6 m pra cabine: confiar numa voz que ninguém conhece\n🅱️ Ouvir o canal 1 e seguir 9 m até a torre: no vento, com uma criança no braço\nA mais votada decide a Parte 3.\n\nManda pra quem sempre confia na voz errada 📻\n\nA Parte 3 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#suspense #teleferico #vocedecide",
+   "cenarios": [
+    "elevador",
+    "escuro",
+    "parque_diversoes",
+    "rio",
+    "teleferico"
+   ],
+   "script": {
+    "cover_text": "Dois rádios, duas ordens",
+    "faixa": "PARTE 2 · Dois rádios, duas ordens",
+    "banner": {
+     "remetente": "PARQUE SERRA ALTA · 17:25",
+     "titulo": "VENTO · 60 km/h",
+     "instrucao": "Ninguém sai das cabines.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "opcoes": [
+     "Ouvir o canal 3: voltar 6 m pra cabine que está descendo",
+     "Ouvir o canal 1: mais 9 m até a torre, no vento"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "PAULO",
+      "brows": "preocupado",
+      "mouth": "o"
+     },
+     {
+      "ref": "BIA",
+      "eyes": "arregalado",
+      "mouth": "o"
+     }
+    ],
+    "chamada": "Marca quem obedecia o rádio sem pensar",
+    "cartao_escolha": {
+     "a": "CANAL 3 · voltar 6 m",
+     "b": "CANAL 1 · torre 9 m"
+    },
+    "caption": "Você está pendurado no cabo, a 80 metros… e o operador viu o tênis da Bia cair. 🚡\nO Teleférico Parou · Parte 2 · história de suspense em partes onde VOCÊ decide\n\nComo o operador está vendo a cabine? Teoria aqui 👇\n\n🅰️ Ouvir o canal 3 e voltar 6 m pra cabine: confiar numa voz que ninguém conhece\n🅱️ Ouvir o canal 1 e seguir 9 m até a torre: no vento, com uma criança no braço\nA mais votada decide a Parte 3.\n\nManda pra quem sempre confia na voz errada 📻\n\nA Parte 3 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#suspense #teleferico #vocedecide",
+    "scenes": [
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Não solta a *minha mão*!"
+       }
+      ]
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "caindo",
+       "y_queda": 1250
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CABINE 7 · CAIU",
+        "x": 640,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A cabine sete *caiu*. Vazia."
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 4
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "prop": {
+       "type": "placa",
+       "title": "ESPERA · 40:00"
+      },
+      "text": "O rádio mandou esperar *quarenta minutos*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_rosto",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "text": "E chamou a Bia *pelo nome*."
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 3,
+       "moldura": false
+      },
+      "cam": "pan_l",
+      "etiquetas": [
+       {
+        "texto": "TORRE · 15 m",
+        "x": 470,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Cinco e vinte e cinco. Você saiu *pro cabo*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Pé no cabo. *Não olha pra baixo*."
+       }
+      ]
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "texto": "",
+       "hora": "tarde"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "RIO · 80 m",
+        "x": 615,
+        "y": 1300,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Você olhou. *Oitenta metros*."
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 5,
+       "moldura": false
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "TORRE · 9 m",
+        "x": 470,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Faltavam nove metros. E o vento *bateu*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.21,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       },
+       {
+        "ref": "BIA",
+        "x": 0.67,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Meu tênis! *Caiu*!"
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "17:27 · RÁDIO CANAL 1",
+       "lines": [
+        "PARQUE: Cabine oito,",
+        "!sigam pra torre AGORA."
+       ]
+      },
+      "text": "Aí entrou *outro canal*. O do parque."
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 7
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "placa",
+       "title": "CANAL 3 · OPERADOR"
+      },
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Não! Volta pra cabine. *Confia em mim*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Dois rádios. *Duas ordens*."
+       }
+      ]
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 6,
+       "moldura": false
+      },
+      "cam": "pan_r",
+      "tensao": true,
+      "prop": {
+       "type": "placa",
+       "title": "17:28 · ESPERA 32:00"
+      },
+      "etiquetas": [
+       {
+        "texto": "CABINE · 6 m",
+        "x": 760,
+        "y": 1500,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       },
+       {
+        "texto": "TORRE · 9 m",
+        "x": 470,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Você parado no meio. *Pendurado*."
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 9
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "placa",
+       "title": "CANAL 3 · OPERADOR"
+      },
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Bia, teu tênis caiu no rio. *Eu vi*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "foco_em": "BIA",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.21,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       },
+       {
+        "ref": "BIA",
+        "x": 0.67,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "text": "Ele tá *vendo a gente*. De onde?"
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 2,
+       "moldura": false
+      },
+      "cam": "in",
+      "hook": true,
+      "etiquetas": [
+       {
+        "texto": "A · CANAL 3 · voltar 6 m",
+        "x": 420,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · CANAL 1 · torre 9 m",
+        "x": 760,
+        "y": 1900,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "Volta pra cabine, ou segue pra torre? Comenta *A ou B*."
+     }
+    ]
+   },
+   "cenas": 16,
+   "palavras": 101,
+   "roteiro": [
+    "BIA: Não solta a *minha mão*!",
+    "A cabine sete *caiu*. Vazia.",
+    "O rádio mandou esperar *quarenta minutos*.",
+    "E chamou a Bia *pelo nome*.",
+    "Cinco e vinte e cinco. Você saiu *pro cabo*.",
+    "PAULO: Pé no cabo. *Não olha pra baixo*.",
+    "Você olhou. *Oitenta metros*.",
+    "Faltavam nove metros. E o vento *bateu*.",
+    "BIA: Meu tênis! *Caiu*!",
+    "Aí entrou *outro canal*. O do parque.",
+    "TONICO: Não! Volta pra cabine. *Confia em mim*.",
+    "PAULO: Dois rádios. *Duas ordens*.",
+    "Você parado no meio. *Pendurado*.",
+    "TONICO: Bia, teu tênis caiu no rio. *Eu vi*.",
+    "Ele tá *vendo a gente*. De onde?",
+    "Volta pra cabine, ou segue pra torre? Comenta *A ou B*."
+   ]
+  },
+  "B": {
+   "resumo": "Escolha B (esperar): a cabine desce mais um palmo; o operador manda puxar o freio de emergência e ela trava a 79 m; o celular da Bia cai no rio; o canal 1 (parque) manda ir pra torre, o canal 3 manda ficar e diz 'teu celular caiu no rio, eu vi'. Votação: canal 3 (ficar 32 min) x canal 1 (torre 15 m).",
+   "anteriormente": "cenas 2–4 (sépia, ~1,2 s cada, máx. 5 s): cabine 7 caiu · rádio: esperar 40 min · chamou a Bia pelo nome",
+   "momento_zoom_tensao": "cenas 1, 4, 7, 8, 9, 10, 11, 13, 14, 15, 16",
+   "cenas_relogio": "banner 17:25; cena 4 etiqueta/placa; celular 17:27; placa 17:28 · ESPERA 32:00; etiquetas finais com metros/min",
+   "cena_celular_papel": "rádio do canal 1 como tela ('17:27 · RÁDIO CANAL 1 / PARQUE: Cabine oito, sigam pra torre AGORA.')",
+   "final": "Virada: o operador (quem sabe mais) diz que VIU o tênis/celular da Bia cair no rio: ele está vendo a cabine. Etiquetas A/B com números + cartão 'O QUE VOCÊ FARIA?'.",
+   "gatilho_compartilhar": "Manda pra quem sempre confia na voz errada",
+   "banner": {
+    "remetente": "PARQUE SERRA ALTA · 17:25",
+    "titulo": "VENTO · 60 km/h",
+    "instrucao": "Ninguém sai das cabines.",
+    "cor": [
+     200,
+     20,
+     40
+    ]
+   },
+   "cartao_final": {
+    "a": "CANAL 3 · ficar 32 min",
+    "b": "CANAL 1 · torre 15 m"
+   },
+   "legenda": "A cabine travou no freio a 79 metros… e o operador viu o celular da Bia cair. 🚡\nO Teleférico Parou · Parte 2 · história de suspense em partes onde VOCÊ decide\n\nComo o operador está vendo a cabine? Teoria aqui 👇\n\n🅰️ Ouvir o canal 3 e ficar: 32 minutos num freio que range\n🅱️ Ouvir o canal 1 e ir pra torre: 15 m pelo cabo, com o vento batendo\nA mais votada decide a Parte 3.\n\nManda pra quem sempre confia na voz errada 📻\n\nA Parte 3 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#suspense #teleferico #vocedecide",
+   "cenarios": [
+    "elevador",
+    "escuro",
+    "parque_diversoes",
+    "rio",
+    "teleferico"
+   ],
+   "script": {
+    "cover_text": "Dois rádios, duas ordens",
+    "faixa": "PARTE 2 · Dois rádios, duas ordens",
+    "banner": {
+     "remetente": "PARQUE SERRA ALTA · 17:25",
+     "titulo": "VENTO · 60 km/h",
+     "instrucao": "Ninguém sai das cabines.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "opcoes": [
+     "Ouvir o canal 3: ficar 32 min no freio que range",
+     "Ouvir o canal 1: 15 m pelo cabo até a torre"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "PAULO",
+      "brows": "preocupado",
+      "mouth": "o"
+     },
+     {
+      "ref": "BIA",
+      "eyes": "arregalado",
+      "mouth": "o"
+     }
+    ],
+    "chamada": "Marca quem obedecia o rádio sem pensar",
+    "cartao_escolha": {
+     "a": "CANAL 3 · ficar 32 min",
+     "b": "CANAL 1 · torre 15 m"
+    },
+    "caption": "A cabine travou no freio a 79 metros… e o operador viu o celular da Bia cair. 🚡\nO Teleférico Parou · Parte 2 · história de suspense em partes onde VOCÊ decide\n\nComo o operador está vendo a cabine? Teoria aqui 👇\n\n🅰️ Ouvir o canal 3 e ficar: 32 minutos num freio que range\n🅱️ Ouvir o canal 1 e ir pra torre: 15 m pelo cabo, com o vento batendo\nA mais votada decide a Parte 3.\n\nManda pra quem sempre confia na voz errada 📻\n\nA Parte 3 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#suspense #teleferico #vocedecide",
+    "scenes": [
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Desceu de novo! *Segura*!"
+       }
+      ]
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "caindo",
+       "y_queda": 1250
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CABINE 7 · CAIU",
+        "x": 640,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A cabine sete *caiu*. Vazia."
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 4
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "prop": {
+       "type": "placa",
+       "title": "ESPERA · 40:00"
+      },
+      "text": "O rádio mandou esperar *quarenta minutos*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_rosto",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "text": "E chamou a Bia *pelo nome*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.21,
+        "brows": "preocupado"
+       },
+       {
+        "ref": "BIA",
+        "x": 0.67,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "prop": {
+       "type": "placa",
+       "title": "17:25 · ESPERA 35:00"
+      },
+      "text": "Vocês ficaram. A cabine caiu *mais um palmo*."
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 7
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "placa",
+       "title": "CANAL 3 · OPERADOR"
+      },
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Puxa a alavanca vermelha. *Agora*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Se for o freio errado, *a gente cai*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "FREIO · EMERGÊNCIA",
+        "x": 615,
+        "y": 1200,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Você puxou. A cabine *travou*."
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "tarde"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "RIO · 79 m",
+        "x": 615,
+        "y": 1300,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "O celular da Bia escorregou. *Caiu no rio*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "17:27 · RÁDIO CANAL 1",
+       "lines": [
+        "PARQUE: Cabine oito,",
+        "!sigam pra torre AGORA."
+       ]
+      },
+      "text": "Aí entrou *outro canal*. O do parque."
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 9
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "placa",
+       "title": "CANAL 3 · OPERADOR"
+      },
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Não! Fiquem aí. *Confia em mim*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Dois rádios. *Duas ordens*."
+       }
+      ]
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 6
+      },
+      "cam": "pan_r",
+      "tensao": true,
+      "prop": {
+       "type": "placa",
+       "title": "17:28 · ESPERA 32:00"
+      },
+      "etiquetas": [
+       {
+        "texto": "TORRE · 15 m",
+        "x": 470,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A torre a quinze metros. O freio *rangendo*."
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 11
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "placa",
+       "title": "CANAL 3 · OPERADOR"
+      },
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Bia, teu celular caiu no rio. *Eu vi*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "foco_em": "BIA",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.21,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       },
+       {
+        "ref": "BIA",
+        "x": 0.67,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "text": "Ele tá *vendo a gente*. De onde?"
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 2
+      },
+      "cam": "in",
+      "hook": true,
+      "etiquetas": [
+       {
+        "texto": "A · CANAL 3 · ficar 32 min",
+        "x": 420,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · CANAL 1 · torre 15 m",
+        "x": 760,
+        "y": 1900,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "Fica com o canal três, ou vai pra torre? Comenta *A ou B*."
+     }
+    ]
+   },
+   "cenas": 16,
+   "palavras": 108,
+   "roteiro": [
+    "BIA: Desceu de novo! *Segura*!",
+    "A cabine sete *caiu*. Vazia.",
+    "O rádio mandou esperar *quarenta minutos*.",
+    "E chamou a Bia *pelo nome*.",
+    "Vocês ficaram. A cabine caiu *mais um palmo*.",
+    "TONICO: Puxa a alavanca vermelha. *Agora*.",
+    "PAULO: Se for o freio errado, *a gente cai*.",
+    "Você puxou. A cabine *travou*.",
+    "O celular da Bia escorregou. *Caiu no rio*.",
+    "Aí entrou *outro canal*. O do parque.",
+    "TONICO: Não! Fiquem aí. *Confia em mim*.",
+    "PAULO: Dois rádios. *Duas ordens*.",
+    "A torre a quinze metros. O freio *rangendo*.",
+    "TONICO: Bia, teu celular caiu no rio. *Eu vi*.",
+    "Ele tá *vendo a gente*. De onde?",
+    "Fica com o canal três, ou vai pra torre? Comenta *A ou B*."
+   ]
+  }
+ },
+ "problemas": []
+}

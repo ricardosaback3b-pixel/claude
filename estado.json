@@ -188,5 +188,13 @@
    "estreou": null
   }
  ],
- "semana_economica": "3 posts/dia (11:52, 17:52, 20:52 Brasília) até o dono liberar; Ponte e Ônibus pausadas"
+ "semana_economica": "3 posts/dia (11:52, 17:52, 20:52 Brasília) até o dono liberar; Ponte e Ônibus pausadas",
+ "contos": [],
+ "cronograma_semanal": {
+  "definido_em": "2026-11-30",
+  "regra": "Terminar normalmente as séries 2D no ar (1 parte/dia no horário delas, até a última, final feliz). Depois: 2D-A todo dia 17:52; 2D-B só sexta/sábado/domingo 11:52; conto 2D quarta e sábado 14:52. Puxar da fila_novas só se precisar para cumprir isso. Téo 3D (qui/dom 21:52) é feito fora desta fábrica: não criar ficha; não usar personagens nem o nome 'Téo' no 2D.",
+  "2D-A_17:52": "linda-ate-sabado (meta, segue até bater a meta)",
+  "2D-B_11:52_sex_sab_dom": "o-teleferico-parou termina antes (P6 prevista 05/12, todo dia até lá); depois a próxima da fila_novas (apagao-as-21h07) só sex/sáb/dom",
+  "20:52": "o-sombra-da-sala-12 termina na P6 em 01/12; depois fica LIVRE (não puxar história nova)"
+ }
 }

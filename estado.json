@@ -1,240 +1,240 @@
 {
-  "horarios": "9h, 12h, 15h, 18h, 21h (America/Campo_Grande)",
-  "vez": 0,
-  "ativas": [
-    {
-      "slug": "ultimo-onibus",
-      "tipo": "continua",
-      "pausada": false,
-      "na_fila": true,
-      "obs": "volta pela fila_series de cronograma_semanal; nunca abandonar"
-    },
-    {
-      "slug": "o-teleferico-parou",
-      "tipo": "votacao",
-      "horario": "11:52 sex/sáb/dom",
-      "estreia": "2026-11-30",
-      "no_lugar_de": "elevador"
-    },
-    {
-      "slug": "linda-ate-sabado",
-      "tipo": "meta",
-      "horario": "17:52",
-      "estreia": "2026-11-30",
-      "no_lugar_de": "cidade-sirene"
-    },
-    {
-      "slug": "o-sombra-da-sala-12",
-      "tipo": "continua",
-      "horario": "17:52",
-      "obs": "P6 final em 1/12"
-    },
-    {
-      "slug": "a-ponte-caida",
-      "tipo": "votacao",
-      "pausada": false,
-      "na_fila": true,
-      "obs": "volta pela fila_series de cronograma_semanal; nunca abandonar"
-    }
-  ],
-  "historico": [
-    {
-      "quando": "2026-11-21T16:30:59Z",
-      "slug": "cidade-sirene",
-      "parte": 1,
-      "media_id": "18139054078658808"
-    },
-    {
-      "quando": "2026-11-21T19:45:47Z",
-      "slug": "elevador",
-      "parte": 1,
-      "media_id": "18125470915985816"
-    },
-    {
-      "quando": "2026-11-21T23:57:51Z",
-      "slug": "cidade-sirene",
-      "parte": 2,
-      "media_id": "17961883587257936"
-    },
-    {
-      "quando": "2026-11-22T13:55:28Z",
-      "slug": "elevador",
-      "parte": 2,
-      "media_id": "18094501607231847"
-    },
-    {
-      "quando": "2026-11-22T18:59:34Z",
-      "slug": "ultimo-onibus",
-      "parte": 1,
-      "media_id": "18116734688138689"
-    },
-    {
-      "quando": "2026-11-22T21:57:00Z",
-      "slug": "cidade-sirene",
-      "parte": 3,
-      "media_id": "18276159127306573"
-    },
-    {
-      "quando": "2026-11-23T00:59:07Z",
-      "slug": "o-sombra-da-sala-12",
-      "parte": 1,
-      "media_id": "18405150862204741"
-    },
-    {
-      "quando": "2026-11-23T13:03:29Z",
-      "slug": "a-ponte-caida",
-      "parte": 1,
-      "media_id": "18029895026874855"
-    },
-    {
-      "quando": "2026-11-23T15:55:29Z",
-      "slug": "ultimo-onibus",
-      "parte": 2,
-      "media_id": "18088148606330324"
-    },
-    {
-      "quando": "2026-11-23T18:55:21Z",
-      "slug": "elevador",
-      "parte": 3,
-      "media_id": "18137593846679833"
-    },
-    {
-      "quando": "2026-11-23T21:55:10Z",
-      "slug": "cidade-sirene",
-      "parte": 4,
-      "media_id": "18133967224835332"
-    },
-    {
-      "quando": "2026-11-24T00:55:08Z",
-      "slug": "o-sombra-da-sala-12",
-      "parte": 2,
-      "media_id": "17917481604551583"
-    },
-    {
-      "quando": "2026-11-24T15:55:12Z",
-      "slug": "elevador",
-      "parte": 4,
-      "media_id": "18077993924592764"
-    },
-    {
-      "quando": "2026-11-24T21:55:03Z",
-      "slug": "cidade-sirene",
-      "parte": 5,
-      "media_id": "18038856656667788"
-    },
-    {
-      "quando": "2026-11-25T00:55:24Z",
-      "slug": "o-sombra-da-sala-12",
-      "parte": 3,
-      "media_id": "17935027599167844"
-    },
-    {
-      "quando": "2026-11-25T15:56:00Z",
-      "slug": "elevador",
-      "parte": 5,
-      "media_id": "18114810845142582"
-    },
-    {
-      "quando": "2026-11-29T15:57:00Z",
-      "slug": "elevador",
-      "parte": 6,
-      "media_id": "17960350320273540"
-    },
-    {
-      "quando": "2026-11-29T21:56:00Z",
-      "slug": "cidade-sirene",
-      "parte": 6,
-      "media_id": "18112814675191229"
-    },
-    {
-      "quando": "2026-11-29T23:54:51Z",
-      "slug": "o-sombra-da-sala-12",
-      "parte": 4,
-      "media_id": "17962813467014894"
-    },
-    {
-      "quando": "2026-11-30T14:55:56Z",
-      "slug": "o-teleferico-parou",
-      "parte": 1,
-      "media_id": "17881107978650741"
-    },
-    {
-      "quando": "2026-11-30T20:55:25Z",
-      "slug": "linda-ate-sabado",
-      "parte": 1,
-      "media_id": "18005615283033018"
-    },
-    {
-      "quando": "2026-11-30T23:55:06Z",
-      "slug": "o-sombra-da-sala-12",
-      "parte": 5,
-      "media_id": "17932645605180210"
-    }
-  ],
-  "ultimo_estilo": "cartela",
-  "concluidas": [
-    "cidade-sirene",
-    "elevador"
-  ],
-  "fila_novas": [
-    {
-      "slug": "o-teleferico-parou",
-      "titulo": "O Teleférico Parou",
-      "estreou": "2026-11-30"
-    },
-    {
-      "slug": "apagao-as-21h07",
-      "titulo": "Apagão às 21h07",
-      "estreou": null
-    },
-    {
-      "slug": "trancado-no-shopping",
-      "titulo": "Trancado no Shopping",
-      "estreou": null
-    }
-  ],
-  "semana_economica": "substituída pelo cronograma_semanal de 30/11 22h",
-  "contos": [],
-  "cronograma_semanal": {
-    "definido_em": "2026-11-30 22h (vale a partir de 2026-12-01)",
-    "posts": {
-      "seg": [
-        "17:52 2D-A"
-      ],
-      "ter": [
-        "17:52 2D-A"
-      ],
-      "qua": [
-        "14:52 conto",
-        "17:52 2D-A"
-      ],
-      "qui": [
-        "17:52 2D-A",
-        "21:52 Téo 3D (fora da fábrica)"
-      ],
-      "sex": [
-        "11:52 2D-B",
-        "17:52 2D-A"
-      ],
-      "sab": [
-        "11:52 2D-B",
-        "14:52 conto",
-        "17:52 2D-A"
-      ],
-      "dom": [
-        "11:52 2D-B",
-        "17:52 2D-A",
-        "21:52 Téo 3D (fora da fábrica)"
-      ]
-    },
-    "regra": "Só existem fichas nesses horários (Brasília). Nunca 20:52. Cada série segue 1 parte por vez no seu slot até o fim, com final feliz. Nenhuma série é abandonada: quando um slot fica livre, entra a próxima de fila_series (retomando da parte onde parou). Téo 3D: não criar ficha, não usar personagens nem o nome 'Téo' no 2D.",
-    "2D-A_17:52_todo_dia": "terça 1/12: o-sombra-da-sala-12 P6 (final); de quarta 2/12 em diante: linda-ate-sabado (meta) até bater a meta",
-    "2D-B_11:52_sex_sab_dom": "o-teleferico-parou: P2 sex 4/12, P3 sáb 5/12, P4 dom 6/12, P5 sex 11/12, P6 sáb 12/12",
-    "fila_series": [
-      "a-ponte-caida (retoma na P2)",
-      "ultimo-onibus (retoma na P3)",
-      "apagao-as-21h07 (estreia)",
-      "trancado-no-shopping (estreia)"
-    ]
+ "horarios": "9h, 12h, 15h, 18h, 21h (America/Campo_Grande)",
+ "vez": 0,
+ "ativas": [
+  {
+   "slug": "ultimo-onibus",
+   "tipo": "continua",
+   "pausada": false,
+   "na_fila": true,
+   "obs": "volta pela fila_series de cronograma_semanal; nunca abandonar"
+  },
+  {
+   "slug": "o-teleferico-parou",
+   "tipo": "votacao",
+   "horario": "11:52 sex/sáb/dom",
+   "estreia": "2026-11-30",
+   "no_lugar_de": "elevador"
+  },
+  {
+   "slug": "linda-ate-sabado",
+   "tipo": "meta",
+   "horario": "17:52",
+   "estreia": "2026-11-30",
+   "no_lugar_de": "cidade-sirene"
+  },
+  {
+   "slug": "o-sombra-da-sala-12",
+   "tipo": "continua",
+   "horario": "17:52",
+   "obs": "P6 final em 1/12"
+  },
+  {
+   "slug": "a-ponte-caida",
+   "tipo": "votacao",
+   "pausada": false,
+   "na_fila": true,
+   "obs": "volta pela fila_series de cronograma_semanal; nunca abandonar"
   }
+ ],
+ "historico": [
+  {
+   "quando": "2026-11-21T16:30:59Z",
+   "slug": "cidade-sirene",
+   "parte": 1,
+   "media_id": "18139054078658808"
+  },
+  {
+   "quando": "2026-11-21T19:45:47Z",
+   "slug": "elevador",
+   "parte": 1,
+   "media_id": "18125470915985816"
+  },
+  {
+   "quando": "2026-11-21T23:57:51Z",
+   "slug": "cidade-sirene",
+   "parte": 2,
+   "media_id": "17961883587257936"
+  },
+  {
+   "quando": "2026-11-22T13:55:28Z",
+   "slug": "elevador",
+   "parte": 2,
+   "media_id": "18094501607231847"
+  },
+  {
+   "quando": "2026-11-22T18:59:34Z",
+   "slug": "ultimo-onibus",
+   "parte": 1,
+   "media_id": "18116734688138689"
+  },
+  {
+   "quando": "2026-11-22T21:57:00Z",
+   "slug": "cidade-sirene",
+   "parte": 3,
+   "media_id": "18276159127306573"
+  },
+  {
+   "quando": "2026-11-23T00:59:07Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 1,
+   "media_id": "18405150862204741"
+  },
+  {
+   "quando": "2026-11-23T13:03:29Z",
+   "slug": "a-ponte-caida",
+   "parte": 1,
+   "media_id": "18029895026874855"
+  },
+  {
+   "quando": "2026-11-23T15:55:29Z",
+   "slug": "ultimo-onibus",
+   "parte": 2,
+   "media_id": "18088148606330324"
+  },
+  {
+   "quando": "2026-11-23T18:55:21Z",
+   "slug": "elevador",
+   "parte": 3,
+   "media_id": "18137593846679833"
+  },
+  {
+   "quando": "2026-11-23T21:55:10Z",
+   "slug": "cidade-sirene",
+   "parte": 4,
+   "media_id": "18133967224835332"
+  },
+  {
+   "quando": "2026-11-24T00:55:08Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 2,
+   "media_id": "17917481604551583"
+  },
+  {
+   "quando": "2026-11-24T15:55:12Z",
+   "slug": "elevador",
+   "parte": 4,
+   "media_id": "18077993924592764"
+  },
+  {
+   "quando": "2026-11-24T21:55:03Z",
+   "slug": "cidade-sirene",
+   "parte": 5,
+   "media_id": "18038856656667788"
+  },
+  {
+   "quando": "2026-11-25T00:55:24Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 3,
+   "media_id": "17935027599167844"
+  },
+  {
+   "quando": "2026-11-25T15:56:00Z",
+   "slug": "elevador",
+   "parte": 5,
+   "media_id": "18114810845142582"
+  },
+  {
+   "quando": "2026-11-29T15:57:00Z",
+   "slug": "elevador",
+   "parte": 6,
+   "media_id": "17960350320273540"
+  },
+  {
+   "quando": "2026-11-29T21:56:00Z",
+   "slug": "cidade-sirene",
+   "parte": 6,
+   "media_id": "18112814675191229"
+  },
+  {
+   "quando": "2026-11-29T23:54:51Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 4,
+   "media_id": "17962813467014894"
+  },
+  {
+   "quando": "2026-11-30T14:55:56Z",
+   "slug": "o-teleferico-parou",
+   "parte": 1,
+   "media_id": "17881107978650741"
+  },
+  {
+   "quando": "2026-11-30T20:55:25Z",
+   "slug": "linda-ate-sabado",
+   "parte": 1,
+   "media_id": "18005615283033018"
+  },
+  {
+   "quando": "2026-11-30T23:55:06Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 5,
+   "media_id": "17932645605180210"
+  }
+ ],
+ "ultimo_estilo": "cartela",
+ "concluidas": [
+  "cidade-sirene",
+  "elevador"
+ ],
+ "fila_novas": [
+  {
+   "slug": "o-teleferico-parou",
+   "titulo": "O Teleférico Parou",
+   "estreou": "2026-11-30"
+  },
+  {
+   "slug": "apagao-as-21h07",
+   "titulo": "Apagão às 21h07",
+   "estreou": null
+  },
+  {
+   "slug": "trancado-no-shopping",
+   "titulo": "Trancado no Shopping",
+   "estreou": null
+  }
+ ],
+ "semana_economica": "substituída pelo cronograma_semanal de 30/11 22h",
+ "contos": [],
+ "cronograma_semanal": {
+  "definido_em": "2026-11-30 22h (vale a partir de 2026-12-01)",
+  "posts": {
+   "seg": [
+    "17:52 2D-A"
+   ],
+   "ter": [
+    "17:52 2D-A"
+   ],
+   "qua": [
+    "14:52 conto",
+    "17:52 2D-A"
+   ],
+   "qui": [
+    "17:52 2D-A",
+    "21:52 Téo 3D (fora da fábrica)"
+   ],
+   "sex": [
+    "11:52 2D-B",
+    "17:52 2D-A"
+   ],
+   "sab": [
+    "11:52 2D-B",
+    "14:52 conto",
+    "17:52 2D-A"
+   ],
+   "dom": [
+    "11:52 2D-B",
+    "17:52 2D-A",
+    "21:52 Téo 3D (fora da fábrica)"
+   ]
+  },
+  "regra": "Só existem fichas nesses horários (Brasília). Nunca 20:52. Cada série segue 1 parte por vez no seu slot até o fim, com final feliz. Nenhuma série é abandonada: quando um slot fica livre, entra a próxima de fila_series (retomando da parte onde parou). Téo 3D: não criar ficha, não usar personagens nem o nome 'Téo' no 2D.",
+  "2D-A_17:52_todo_dia": "terça 1/12: o-sombra-da-sala-12 P6 (final); de quarta 2/12 em diante: linda-ate-sabado (meta) até bater a meta",
+  "2D-B_11:52_sex_sab_dom": "o-teleferico-parou: P2 sex 4/12, P3 sáb 5/12, P4 dom 6/12, P5 sex 11/12, P6 sáb 12/12",
+  "fila_series": [
+   "a-ponte-caida (retoma na P2)",
+   "ultimo-onibus (retoma na P3)",
+   "apagao-as-21h07 (estreia)",
+   "trancado-no-shopping (estreia)"
+  ]
+ }
 }

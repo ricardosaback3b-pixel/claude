@@ -2337,6 +2337,512 @@
    "status": "pronta",
    "script": {
     "cover_text": "Quem é o Sombra",
+    "faixa": "PARTE 6 · FINAL",
+    "final": true,
+    "mood": "suspense",
+    "banner": {
+     "remetente": "DIRETORIA · SEXTA 19:00",
+     "titulo": "DIA DA PROVA",
+     "instrucao": "Teo: prova ou suspensão.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "caption": "A luz apagou às 19h… e o Sombra finalmente saiu do armário. 🖤✏️\nO Sombra da Sala 12 · Parte 6 (FINAL) · história de mistério na escola com final feliz\n\nVocê perdoaria o Caio? Conta aqui 👇\n\nManda pra quem precisa de um final feliz hoje 💛\n\nFIM. Começa da Parte 1 no perfil. Nova história em breve.\n\n#misterio #finalfeliz #escola",
+    "scenes": [
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "luz": "apagada",
+       "texto": "SEXTA 19H",
+       "relogio_hora": "19:00"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "TEO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "text": "Sexta, sete da noite. A luz *apagou*."
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "texto": "O SOMBRA",
+       "relogio_hora": "07:00"
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "MARTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "neutra"
+       }
+      ],
+      "text": "Acham que sou *o Sombra*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "corredor_escola",
+      "bg_params": {
+       "luz": "acesa",
+       "texto": "SAÍDA",
+       "seed": 9,
+       "desvio": -60
+      },
+      "cam": "pan_l",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "CAIO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "neutra"
+       }
+      ],
+      "text": "Caio tem *a estrela*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "texto": "TRAGA A DIRETORA.\nELA SABE O QUE\nA CHAVE ABRE.",
+       "relogio_hora": "18:41",
+       "luz": "apagada"
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "text": "O Sombra chamou *a diretora*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "luz": "apagada",
+       "texto": "SEXTA 19H",
+       "relogio_hora": "19:01",
+       "seed": 3
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.21,
+        "brows": "preocupado",
+        "mouth": "o"
+       },
+       {
+        "ref": "TEO",
+        "x": 0.67,
+        "brows": "bravo"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "NINA",
+        "texto": "Teo... *você não correu*."
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "shake",
+      "tensao": true,
+      "prop": {
+       "type": "placa",
+       "title": "CLIC · LANTERNA"
+      },
+      "text": "Liguei a lanterna. O armário do fundo *rangeu*."
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "luz": "apagada",
+       "texto": "SEXTA 19H",
+       "relogio_hora": "19:02",
+       "seed": 5
+      },
+      "cam": "zoom_rosto",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TEO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "ARMÁRIO DO FUNDO",
+        "x": 615,
+        "y": 1300,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TEO",
+        "texto": "Pode sair, *Caio*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "luz": "apagada",
+       "texto": "SEXTA 19H",
+       "relogio_hora": "19:02",
+       "seed": 6
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "CAIO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CAIO",
+        "texto": "Tá bom. *Fui eu*."
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "carta",
+       "title": "O ALÇAPÃO",
+       "lines": [
+        "armário do fundo",
+        "!porta pro porão",
+        "entrada da sala trancada"
+       ]
+      },
+      "text": "O armário tinha um *alçapão* pro porão."
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "texto": "O SOMBRA",
+       "relogio_hora": "19:03",
+       "luz": "acesa"
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "CAIO",
+        "x": 0.21,
+        "brows": "preocupado",
+        "mouth": "triste"
+       },
+       {
+        "ref": "BENTO",
+        "x": 0.67,
+        "brows": "bravo"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CAIO",
+        "texto": "Suas chaves, Seu Bento. *E o giz*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "texto": "O SOMBRA",
+       "relogio_hora": "19:03",
+       "luz": "acesa",
+       "seed": 4
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "BENTO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BENTO",
+        "texto": "Com juros, menino. *Com juros*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "texto": "POR QUÊ?",
+       "relogio_hora": "19:04",
+       "luz": "acesa"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "CAIO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CAIO",
+        "texto": "Iam derrubar a sala. *Ninguém ligava*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "texto": "POR QUÊ?",
+       "relogio_hora": "19:04",
+       "luz": "acesa",
+       "seed": 6
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "TEO",
+        "x": 0.21,
+        "brows": "surpreso",
+        "mouth": "o"
+       },
+       {
+        "ref": "CAIO",
+        "x": 0.67,
+        "brows": "preocupado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CAIO",
+        "texto": "Todo mundo escuta *você*, Teo."
+       }
+      ]
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "texto": "A CHAVE",
+       "relogio_hora": "19:05",
+       "luz": "acesa"
+      },
+      "cam": "zoom_rosto",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "MARTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MARTA",
+        "texto": "A chave. *Atrás da lousa*."
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "carta",
+       "title": "CÁPSULA 1996",
+       "lines": [
+        "Para quem abrir:",
+        "a sala 12 é nossa.",
+        "Cuidem dela.",
+        "!— Marta, 12 anos"
+       ]
+      },
+      "text": "Uma *cápsula do tempo*. A letra dela, aos doze anos."
+     },
+     {
+      "bg": "gabinete",
+      "bg_params": {
+       "texto": "DIRETORIA",
+       "hora": "noite",
+       "cor": [
+        40,
+        90,
+        170
+       ]
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "MARTA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "neutro"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MARTA",
+        "texto": "Com essa carta, *ninguém derruba*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "texto": "PATRIMÔNIO",
+       "relogio_hora": "19:10",
+       "luz": "acesa"
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "TEO",
+        "x": 0.21,
+        "brows": "preocupado",
+        "mouth": "o"
+       },
+       {
+        "ref": "MARTA",
+        "x": 0.67
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TEO",
+        "texto": "E a minha suspensão?"
+       },
+       {
+        "voz": "MARTA",
+        "texto": "*Suspensa*. A suspensão."
+       }
+      ]
+     },
+     {
+      "bg": "corredor_escola",
+      "bg_params": {
+       "luz": "acesa",
+       "texto": "SALA 12",
+       "desvio": 40
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.21
+       },
+       {
+        "ref": "CAIO",
+        "x": 0.67
+       }
+      ],
+      "text": "A turma ficou junta. O Caio varre o pátio *um mês*."
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "texto": "OBRIGADO, TURMA.\nO SOMBRA,\nAPOSENTADO.",
+       "relogio_hora": "07:00",
+       "luz": "acesa"
+      },
+      "cam": "zoom_forte",
+      "etiquetas": [
+       {
+        "texto": "SEGUNDA · 07:00",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Segunda, na lousa: *O Sombra, aposentado*."
+     },
+     {
+      "bg": "quarto_noite",
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TEO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "fechado",
+        "brows": "neutro"
+       }
+      ],
+      "text": "E eu dormi de luz *apagada*. Sem medo."
+     },
+     {
+      "bg": "sala_escola",
+      "bg_params": {
+       "texto": "FIM",
+       "relogio_hora": "07:01",
+       "luz": "acesa",
+       "seed": 8
+      },
+      "cam": "out",
+      "final_feliz": true,
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.21
+       },
+       {
+        "ref": "TEO",
+        "x": 0.67
+       }
+      ],
+      "text": "Comenta qual parte foi a *sua favorita*. Nova história em breve!"
+     }
+    ]
+   },
+   "script_antigo": {
+    "cover_text": "Quem é o Sombra",
     "final": true,
     "mood": "suspense",
     "scenes": [

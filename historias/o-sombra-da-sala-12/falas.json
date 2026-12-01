@@ -534,6 +534,118 @@
     "personagem": "TEO",
     "texto": "Comenta PARTE SEIS pra saber *o que a chave abre*."
    }
+  ],
+  "6": [
+   {
+    "cena": 1,
+    "personagem": "TEO",
+    "texto": "Sexta, sete da noite. A luz *apagou*."
+   },
+   {
+    "cena": 2,
+    "personagem": "TEO",
+    "texto": "Acham que sou *o Sombra*."
+   },
+   {
+    "cena": 3,
+    "personagem": "TEO",
+    "texto": "Caio tem *a estrela*."
+   },
+   {
+    "cena": 4,
+    "personagem": "TEO",
+    "texto": "O Sombra chamou *a diretora*."
+   },
+   {
+    "cena": 5,
+    "personagem": "NINA",
+    "texto": "Teo... *você não correu*."
+   },
+   {
+    "cena": 6,
+    "personagem": "TEO",
+    "texto": "Liguei a lanterna. O armário do fundo *rangeu*."
+   },
+   {
+    "cena": 7,
+    "personagem": "TEO",
+    "texto": "Pode sair, *Caio*."
+   },
+   {
+    "cena": 8,
+    "personagem": "CAIO",
+    "texto": "Tá bom. *Fui eu*."
+   },
+   {
+    "cena": 9,
+    "personagem": "TEO",
+    "texto": "O armário tinha um *alçapão* pro porão."
+   },
+   {
+    "cena": 10,
+    "personagem": "CAIO",
+    "texto": "Suas chaves, Seu Bento. *E o giz*."
+   },
+   {
+    "cena": 11,
+    "personagem": "BENTO",
+    "texto": "Com juros, menino. *Com juros*."
+   },
+   {
+    "cena": 12,
+    "personagem": "CAIO",
+    "texto": "Iam derrubar a sala. *Ninguém ligava*."
+   },
+   {
+    "cena": 13,
+    "personagem": "CAIO",
+    "texto": "Todo mundo escuta *você*, Teo."
+   },
+   {
+    "cena": 14,
+    "personagem": "MARTA",
+    "texto": "A chave. *Atrás da lousa*."
+   },
+   {
+    "cena": 15,
+    "personagem": "TEO",
+    "texto": "Uma *cápsula do tempo*. A letra dela, aos doze anos."
+   },
+   {
+    "cena": 16,
+    "personagem": "MARTA",
+    "texto": "Com essa carta, *ninguém derruba*."
+   },
+   {
+    "cena": 17,
+    "personagem": "TEO",
+    "texto": "E a minha suspensão?"
+   },
+   {
+    "cena": 17,
+    "personagem": "MARTA",
+    "texto": "*Suspensa*. A suspensão."
+   },
+   {
+    "cena": 18,
+    "personagem": "TEO",
+    "texto": "A turma ficou junta. O Caio varre o pátio *um mês*."
+   },
+   {
+    "cena": 19,
+    "personagem": "TEO",
+    "texto": "Segunda, na lousa: *O Sombra, aposentado*."
+   },
+   {
+    "cena": 20,
+    "personagem": "TEO",
+    "texto": "E eu dormi de luz *apagada*. Sem medo."
+   },
+   {
+    "cena": 21,
+    "personagem": "TEO",
+    "texto": "Comenta qual parte foi a *sua favorita*. Nova história em breve!"
+   }
   ]
  }
 }

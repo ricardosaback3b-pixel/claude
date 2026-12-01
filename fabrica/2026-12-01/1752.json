@@ -1,7 +1,7 @@
 {
   "data": "2026-12-01",
   "fuso": "America/Sao_Paulo",
-  "status": "planejado",
+  "status": "produzido",
   "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11",
   "criado_em": "2026-12-01T00:50:00Z",
   "horario": "17:52",
@@ -17,7 +17,7 @@
   "versoes": {
     "unica": {
       "resumo": "Sexta 19h, luz apaga; Teo não foge do escuro e chama o Caio no armário do fundo; Caio confessa e explica o motivo; a chave abre a cápsula do tempo da Marta; a sala vira patrimônio, a turma fica junta, a suspensão é suspensa; 'O Sombra, aposentado'; Teo dorme de luz apagada.",
-      "anteriormente": "cenas 2–5 (sépia, ~1,2 s cada, máx. 5 s): acham que sou o Sombra · sala vai cair · Caio tem a estrela · o Sombra chamou a diretora",
+      "anteriormente": "cenas 2–4 (sépia + faixa ANTERIORMENTE, ~3,5 s no total): 'Acham que sou o Sombra.' · 'Caio tem a estrela.' · 'O Sombra chamou a diretora.'",
       "momento_zoom_tensao": "cenas 1, 7, 8, 9, 15, 16",
       "cenas_relogio": "banner SEXTA 19:00; relógio da sala 19:01, 19:02, 19:03, 19:04, 19:05, 19:10; etiqueta SEGUNDA · 07:00",
       "cena_celular_papel": "carta 'O ALÇAPÃO'; carta 'CÁPSULA 1996 — Marta, 12 anos'",
@@ -100,23 +100,8 @@
                 "mouth": "neutra"
               }
             ],
-            "text": "Acham que eu sou *o Sombra*."
-          },
-          {
-            "bg": "corredor_escola",
-            "bg_params": {
-              "luz": "acesa",
-              "texto": "SALA 12",
-              "seed": 7
-            },
-            "cam": "zoom_forte",
-            "anteriormente": true,
-            "prop": {
-              "type": "placa",
-              "title": "DEMOLIÇÃO: DEZ",
-              "y": 820
-            },
-            "text": "A sala doze vai *cair*."
+            "text": "Acham que sou *o Sombra*.",
+            "hold": -0.25
           },
           {
             "bg": "corredor_escola",
@@ -137,7 +122,8 @@
                 "mouth": "neutra"
               }
             ],
-            "text": "O Caio tem *a estrela*."
+            "text": "Caio tem *a estrela*.",
+            "hold": -0.25
           },
           {
             "bg": "sala_escola",
@@ -148,7 +134,8 @@
             },
             "cam": "zoom_forte",
             "anteriormente": true,
-            "text": "E o Sombra chamou *a diretora*."
+            "text": "O Sombra chamou *a diretora*.",
+            "hold": -0.25
           },
           {
             "bg": "sala_escola",
@@ -512,7 +499,7 @@
               {
                 "texto": "SEGUNDA · 07:00",
                 "x": 615,
-                "y": 1550,
+                "y": 820,
                 "cor": [
                   200,
                   20,
@@ -561,14 +548,13 @@
           }
         ]
       },
-      "cenas": 22,
-      "palavras": 141,
+      "cenas": 21,
+      "palavras": 133,
       "roteiro": [
         "Sexta, sete da noite. A luz *apagou*.",
-        "Acham que eu sou *o Sombra*.",
-        "A sala doze vai *cair*.",
-        "O Caio tem *a estrela*.",
-        "E o Sombra chamou *a diretora*.",
+        "Acham que sou *o Sombra*.",
+        "Caio tem *a estrela*.",
+        "O Sombra chamou *a diretora*.",
         "NINA: Teo... *você não correu*.",
         "Liguei a lanterna. O armário do fundo *rangeu*.",
         "TEO: Pode sair, *Caio*.",
@@ -587,15 +573,22 @@
         "Segunda, na lousa: *O Sombra, aposentado*.",
         "E eu dormi de luz *apagada*. Sem medo.",
         "Comenta qual parte foi a *sua favorita*. Nova história em breve!"
-      ]
+      ],
+      "video": "videos/o-sombra-da-sala-12/parte6.mp4",
+      "capa": "videos/o-sombra-da-sala-12/capa6.jpg",
+      "duracao": 52.6
     }
   },
   "problemas": [
-    "Nome 'Teo' mantido na parte final (elenco travado); ver observação."
+    "Nome 'Teo' mantido na parte final (elenco travado); ver observação.",
+    "Produção: 132 palavras (abaixo de 190), aceito pela R6 (vídeo de 52,6 s)."
   ],
   "em_breve": {
     "postado_em": "2026-12-01T07:19:00-03:00",
     "imagem": "videos/o-sombra-da-sala-12/embreve6.jpg",
     "media_id": "18135528161494207"
-  }
+  },
+  "anteriormente": true,
+  "produzido_em": "2026-12-01T17:58:00Z",
+  "regras_virais": "Roteiro do Planejamento mantido (fatos, falas, vozes iguais). Produção: renderizado com tools/sobreposicoes.py (o render_part.py puro saía SEM banner e SEM faixa/sépia do ANTERIORMENTE). R1 banner 'DIA DA PROVA' em 0,0 s; R2 falas curtas; R3 câmera sempre em movimento; relógio da sala 19:00→19:10 + etiqueta SEGUNDA · 07:00 (subida para não cobrir a legenda); cartas 'O ALÇAPÃO' e 'CÁPSULA 1996'; final feliz (regra 29/11) com chamada 'qual parte foi a sua favorita'; 'Manda pra quem...' na legenda. ANTERIORMENTE encurtado de 4 cenas/~7 s para 3 cenas/~3,5 s (cena 'DEMOLIÇÃO: DEZ' saiu do recap; a demolição continua dita pelo Caio)."
 }

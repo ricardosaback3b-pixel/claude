@@ -30,3 +30,23 @@ Usar SÓ a técnica. Nunca copiar premissa, falas, nomes, personagens ou cenas d
 - Clima de mistério gostoso no começo (menor/modal), e nos últimos 15–20 s a harmonia abre para maior e ganha um pouco mais de brilho, acompanhando o final feliz.
 - Efeitos sonoros curtos só nos momentos marcantes (estalo, buzina, porta, sino), mais baixos que a voz.
 - Guarde a trilha base em 3d/public/trilha_base.wav na 1ª vez e reuse em todos os vídeos (identidade do canal), mudando só a duração e o final em maior.
+
+## Medidas tiradas dos 3 vídeos de referência (30/11) — o QC compara com isto
+| | Ref. 1 (números na cabeça) | Ref. 2 (botão de apagar) | Ref. 3 (cidade que flutua) |
+|---|---|---|---|
+| Duração | 159 s | 78 s | 118 s |
+| Fala | ~3,6 palavras/s | ~3,2 palavras/s | ~3,8 palavras/s |
+| Cortes | ~1 a cada 1,6 s | ~1 a cada 1,4 s | ~1 a cada 2,6 s (com câmeras longas em movimento) |
+Alvo do Téo: 90–130 s, 3,2–3,8 palavras/s (ajuste o --length-scale do Piper só se a fala ficar abaixo de 3,0 palavras/s, sempre o mesmo valor para o Téo), 1 corte a cada 1,3–2,0 s (mínimo 50 cortes em 100 s).
+
+O que as 3 têm em comum (copiar a técnica, nunca o conteúdo):
+- Abertura: a regra é dita em 0,0 s sobre um plano que já mostra a regra (rosto em close ou a cidade inteira acontecendo). Nada de título, logo ou tela parada antes.
+- Exemplos dos moradores: cada exemplo tem 1 plano próprio com o morador fazendo a coisa + 1 plano do resultado (número, objeto, reação). Números grandes na tela quando a regra tem número (contador em cima da cabeça, relógio, placa).
+- Rostos: bonecos de blocos com rosto desenhado bem expressivo (olhos grandes, sobrancelha, boca que muda), lágrimas visíveis, corações nos olhos, gota de suor. Metade do vídeo é close de rosto.
+- Objetos que contam a história em close, legíveis em 1 s: calendário, carta escrita à mão, relógio, placa, tela de celular.
+- Câmera: nunca parada; push-in lento nos closes, travellings e planos aéreos na cidade; cortes secos nas viradas.
+- Luz e cor: cenário bem colorido e iluminado (dia ensolarado ou noite azul com janelas acesas), sombras suaves, fundo levemente desfocado nos closes.
+- Legenda: CAIXA ALTA, 1–3 palavras por vez, branca com contorno preto grosso, palavra-chave em AMARELO, posicionada no terço de baixo do centro (sem cobrir o rosto).
+- Fim: a última frase fecha a regra/bordão de um jeito novo e o vídeo corta logo em seguida para um cartão final de 2–3 s com @mundoemhistorias (sem música alta, sem pedir nada falado).
+- Voz: um só narrador (o Téo) contando em 1ª pessoa, ritmo constante, sem gritar; falas dos outros personagens curtas e raras.
+- Música: constante e baixa do primeiro ao último segundo, sem pausas; a voz sempre domina.

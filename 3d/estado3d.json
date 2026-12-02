@@ -1,6 +1,6 @@
 {
   "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
-  "historia_atual": "voltar-no-tempo",
+  "historia_atual": "cada-mentira-apaga-uma-luz",
   "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
   "fila_historias": [
     {
@@ -10,13 +10,20 @@
       "fonte": "https://claude.ai/artifact/S1od9b1PLnBXbob4yMoR5f (era série de 6 partes: reescrever como história completa com final feliz)"
     }
   ],
-  "historias_publicadas": [],
+  "historias_publicadas": [
+    {
+      "slug": "voltar-no-tempo",
+      "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
+      "premissa": "Nessa cidade, voltar 10 segundos no tempo apaga o rosto de quem você ama",
+      "data": "2026-12-01"
+    }
+  ],
   "episodios": [
     {
       "historia": "voltar-no-tempo",
       "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
       "data": "2026-12-01",
-      "status": "aprovado",
+      "status": "publicado",
       "aprovado_pelo_dono": true,
       "video": "videos/teo3d/voltar-no-tempo.mp4",
       "capa": "videos/teo3d/voltar-no-tempo-capa.jpg",
@@ -28,7 +35,9 @@
         "quadros_piscando_consertados": 270,
         "musica": "baixinha (-42 LUFS antes do mix)",
         "volume": "-14.7 LUFS"
-      }
+      },
+      "media_id": "17996912292098942",
+      "publicado_em": "2026-12-02T00:55:00-03:00 (exceção do dono: terça 1/12, publicada na execução de 1/12 21:52)"
     }
   ],
   "vozes": {

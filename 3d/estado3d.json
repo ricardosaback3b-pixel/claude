@@ -37,7 +37,13 @@
         "volume": "-14.7 LUFS"
       },
       "media_id": "17996912292098942",
-      "publicado_em": "2026-12-02T00:55:00-03:00 (exceção do dono: terça 1/12, publicada na execução de 1/12 21:52)"
+      "publicado_em": "2026-12-02T00:55:00-03:00 (exceção do dono: terça 1/12, publicada na execução de 1/12 21:52)",
+      "tiktok": {
+        "id": "7714742507489429524",
+        "privacidade": "so_eu (teste de 2/12; o dono torna público no app)",
+        "postado_em": "2026-12-02T12:22:00-04:00",
+        "video": "videos/teo3d/voltar-no-tempo-tiktok.mp4"
+      }
     }
   ],
   "vozes": {

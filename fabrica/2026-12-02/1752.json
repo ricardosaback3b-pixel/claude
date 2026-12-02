@@ -1,1315 +1,1490 @@
 {
-  "data": "2026-12-02",
-  "fuso": "America/Sao_Paulo",
-  "status": "planejado",
-  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · contexto antes do pedido 1/12",
-  "criado_em": "2026-12-01T00:50:00Z",
-  "horario": "17:52",
-  "historia": "linda-ate-sabado",
-  "titulo": "Linda Até Sábado",
-  "parte": 2,
-  "votacao": true,
-  "tipo": "meta",
-  "final": false,
-  "estilo": "cartela",
-  "versao_padrao": "A",
-  "observacao": "História de META, 2D 17:52 de quarta 2/12 (calendário do rodízio de 1/12). REORDENADA em 1/12 (regra do dono 'Contexto antes do pedido'): nada de saldo/pedido antes de ~55%; banner de 0,0 s = CONVITE magenta (como na P1); o saldo, as regras e a BARRA DE PROGRESSO (cena.barra, tools/sobreposicoes.py) só no bloco do pedido (cenas 15–17). SALDO: NUNCA inventar. Antes de produzir, puxe no Windsor (media_total_like_count, media_total_comments_count, media_shares) e rode python3 tools/meta.py linda-ate-sabado calcular /tmp/insights.json; troque {GANHO} (ganho da P1), {SALDO}, {FALTA} (= 400 − saldo) em falas, etiquetas, barra e legenda. Se o total de comentários vier null mas houver comentários de outras pessoas na lista, conte pela lista (× R$ 5) e anote o critério. Cenas com 'variante_saldo': se o saldo < 'minimo', use 'se_nao_tem' (corte fiado / vestido seguro até sábado, sem citar o público) e apague o campo; se GANHO = 0 use 'se_ganho_zero' na cena 17. Campos 'pedido' e 'olhando_camera' são só marcação do plano (o motor ignora). Votos da P1: 0 x 0 em 1/12 → padrão A (cabelo), sem dizer que ninguém votou; recontar na Produção/Publicação. Faixa do topo sem '/6'. Fecho da legenda: 'Segue @mundoemhistorias pra não perder a Parte 3' (a P3 sai sáb 5/12 17:52; nunca 'em até 24h').",
-  "versoes": {
-    "A": {
-      "resumo": "Escolha A (cabelo): Dona Rose corta o cabelo da Tati (pago ou fiado, conforme o saldo real); Tati se reconhece no espelho; mensagem da Vanessa: 'confirma até amanhã? guardei um lugar do meu lado'; Rose (quem sabe mais): 'ela veio aqui ontem, perguntou de você'. Depois (bloco do pedido, ~57%): Rose/Kel 'sozinha não dá', Tati explica a regra olhando pra câmera e mostra o saldo real com barra. Votação: sapato R$ 60 x vestido R$ 150.",
-      "anteriormente": "cenas 2–5 (sépia, ~1,2 s cada, ~4,8 s): Vanessa vendeu a receita · casa sábado 16h · verso 'me perdoa?' · e eu, com zero reais",
-      "momento_zoom_tensao": "cenas 1, 11, 12, 13, 14",
-      "cenas_relogio": "banner do convite 'Faltam 4 dias.' (0,0 s); bg banheiro '4 DIAS'; celular 'TER · 18:40'; placa 'FALTAM 4 DIAS' + etiqueta 'FALTAM {FALTA}' + barra '{SALDO} / R$ 400' no bloco do pedido; etiquetas A/B com preço",
-      "cena_celular_papel": "mensagem da Vanessa no celular ('Tati, confirma até amanhã? Guardei um lugar do meu lado.')",
-      "final": "Virada antes do pedido: quem sabe mais (Rose na A / Kel na B): 'Ela veio/comprou aqui ontem. Perguntou de você.' Depois o bloco do pedido, as opções A/B com preço, cartão 'O QUE VOCÊ FARIA?' e a última frase 'Ela guardou um lugar pra mim. Eu chego linda? Comenta A ou B.'",
-      "gatilho_compartilhar": "Manda pra amiga que vai sentar do seu lado no casamento",
-      "banner": {
-        "remetente": "CONVITE · VANESSA & RUAN",
-        "titulo": "CASAMENTO · SÁBADO 16H",
-        "instrucao": "Faltam 4 dias.",
-        "cor": [
-          170,
-          40,
-          120
-        ]
-      },
-      "cartao_final": {
-        "a": "SAPATO · R$ 60",
-        "b": "VESTIDO · R$ 150"
-      },
-      "legenda": "A amiga que vendeu minha receita guardou um lugar do lado dela no casamento. 💍\nLinda Até Sábado · Parte 2 · Cabelo feito ✂️ e faltam 4 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400 · faltam {FALTA}\n\nO que a Tati compra agora?\n🅰️ Sapato agora (R$ 60): ela já anda bonita, mas o vestido pode não dar\n🅱️ Guardar pro vestido (R$ 150): o vestido vem, mas o pé fica no tênis velho\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#historiaempartes #casamento #vocedecide",
-      "cenarios": [
-        "banheiro",
-        "brecho",
-        "cozinha",
-        "escuro",
-        "lanchonete",
-        "sala_estar"
-      ],
-      "script": {
-        "cover_text": "Um lugar do lado dela",
-        "faixa": "PARTE 2 · Um lugar do lado dela",
-        "opcoes": [
-          "Sapato agora (R$ 60)",
-          "Guardar pro vestido (R$ 150)"
-        ],
-        "opcoes_rostos": [
-          {
-            "ref": "TATI",
-            "mouth": "o"
-          },
-          {
-            "ref": "ROSE",
-            "mouth": "o"
-          }
-        ],
-        "chamada": "Compartilhar vale R$ 20 pra Tati",
-        "cartao_escolha": {
-          "a": "SAPATO · R$ 60",
-          "b": "VESTIDO · R$ 150"
-        },
-        "caption": "A amiga que vendeu minha receita guardou um lugar do lado dela no casamento. 💍\nLinda Até Sábado · Parte 2 · Cabelo feito ✂️ e faltam 4 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400 · faltam {FALTA}\n\nO que a Tati compra agora?\n🅰️ Sapato agora (R$ 60): ela já anda bonita, mas o vestido pode não dar\n🅱️ Guardar pro vestido (R$ 150): o vestido vem, mas o pé fica no tênis velho\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#historiaempartes #casamento #vocedecide",
-        "scenes": [
-          {
-            "bg": "banheiro",
-            "bg_params": {
-              "texto": "4 DIAS"
-            },
-            "cam": "zoom_tremido",
-            "hook": true,
-            "cover": true,
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "text": "Faltam *quatro dias* pro casamento da Vanessa."
-          },
-          {
-            "bg": "cozinha",
-            "bg_params": {
-              "hora": "dia"
-            },
-            "cam": "pan_r",
-            "anteriormente": true,
-            "chars": [
-              {
-                "ref": "VANESSA",
-                "x": 0.5,
-                "scale": 0.95
-              }
-            ],
-            "text": "A Vanessa vendeu a *minha receita*."
-          },
-          {
-            "bg": "escuro",
-            "cam": "zoom_forte",
-            "anteriormente": true,
-            "prop": {
-              "type": "celular",
-              "title": "CONVITE",
-              "lines": [
-                "Vanessa & Ruan",
-                "!SÁBADO · 16H"
-              ],
-              "y": 640
-            },
-            "text": "Agora ela casa. *Sábado*, quatro da tarde."
-          },
-          {
-            "bg": "escuro",
-            "cam": "in",
-            "anteriormente": true,
-            "prop": {
-              "type": "bilhete",
-              "lines": [
-                "!Me perdoa? — V."
-              ],
-              "y": 820,
-              "grande": true
-            },
-            "text": "E no verso: *me perdoa*?"
-          },
-          {
-            "bg": "lanchonete",
-            "bg_params": {
-              "texto": "LANCHES 24H",
-              "cor": [
-                255,
-                80,
-                160
-              ],
-              "seed": 3
-            },
-            "cam": "pan_l",
-            "anteriormente": true,
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "triste"
-              }
-            ],
-            "text": "E eu, com *zero reais*."
-          },
-          {
-            "bg": "sala_estar",
-            "bg_params": {
-              "texto": "SALÃO DA ROSE",
-              "hora": "dia"
-            },
-            "cam": "pan_l",
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "text": "Fui direto na Dona Rose. *Cabelo primeiro*."
-          },
-          {
-            "bg": "sala_estar",
-            "bg_params": {
-              "texto": "SALÃO DA ROSE",
-              "hora": "dia",
-              "seed": 6
-            },
-            "cam": "zoom_rosto",
-            "chars": [
-              {
-                "ref": "ROSE",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "ROSE",
-                "texto": "Senta aí. *Hoje eu te salvo*."
-              }
-            ]
-          },
-          {
-            "bg": "sala_estar",
-            "bg_params": {
-              "texto": "SALÃO DA ROSE",
-              "hora": "dia"
-            },
-            "cam": "zoom_rosto",
-            "variante_saldo": {
-              "minimo": 80,
-              "se_nao_tem": [
-                [
-                  "TATI",
-                  "Rose, *não dá oitenta*."
-                ]
-              ]
-            },
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "TATI",
-                "texto": "Oitenta. *Tá aqui*."
-              }
-            ]
-          },
-          {
-            "bg": "sala_estar",
-            "bg_params": {
-              "texto": "SALÃO DA ROSE",
-              "hora": "dia",
-              "seed": 4
-            },
-            "cam": "pan_r",
-            "variante_saldo": {
-              "minimo": 80,
-              "se_nao_tem": [
-                [
-                  "ROSE",
-                  "Corto fiado. *Me paga depois*."
-                ]
-              ]
-            },
-            "chars": [
-              {
-                "ref": "ROSE",
-                "x": 0.3,
-                "scale": 0.95,
-                "mouth": "o"
-              },
-              {
-                "ref": "TATI",
-                "x": 0.72,
-                "scale": 0.95
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "ROSE",
-                "texto": "Guarda o troco pro *sapato*."
-              }
-            ]
-          },
-          {
-            "bg": "sala_estar",
-            "bg_params": {
-              "texto": "SALÃO DA ROSE",
-              "hora": "dia",
-              "seed": 8
-            },
-            "cam": "in",
-            "chars": [
-              {
-                "ref": "ROSE",
-                "x": 0.3,
-                "scale": 0.95
-              },
-              {
-                "ref": "TATI",
-                "x": 0.72,
-                "scale": 0.95
-              }
-            ],
-            "etiquetas": [
-              {
-                "texto": "CABELO · R$ 80",
-                "x": 615,
-                "y": 700,
-                "cor": [
-                  170,
-                  40,
-                  120
-                ]
-              }
-            ],
-            "text": "Quarenta minutos de tesoura. *Sem espelho*."
-          },
-          {
-            "bg": "banheiro",
-            "bg_params": {
-              "texto": "UAU"
-            },
-            "cam": "zoom_rosto",
-            "tensao": true,
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "TATI",
-                "texto": "Essa sou *eu*?"
-              }
-            ]
-          },
-          {
-            "bg": "escuro",
-            "cam": "zoom_forte",
-            "tensao": true,
-            "prop": {
-              "type": "celular",
-              "title": "TER · 18:40 · VANESSA",
-              "lines": [
-                "Tati, confirma até amanhã?",
-                "!Guardei um lugar do meu lado."
-              ],
-              "y": 640
-            },
-            "text": "Aí o celular vibrou. *Era ela*."
-          },
-          {
-            "bg": "banheiro",
-            "bg_params": {
-              "texto": "DO LADO DELA?"
-            },
-            "cam": "zoom_rosto",
-            "tensao": true,
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "TATI",
-                "texto": "Do lado *dela*?"
-              }
-            ]
-          },
-          {
-            "bg": "sala_estar",
-            "bg_params": {
-              "texto": "SALÃO DA ROSE",
-              "hora": "dia",
-              "seed": 3
-            },
-            "cam": "zoom_tremido",
-            "tensao": true,
-            "chars": [
-              {
-                "ref": "ROSE",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "ROSE",
-                "texto": "Ela veio aqui ontem. *Perguntou de você*."
-              }
-            ]
-          },
-          {
-            "bg": "sala_estar",
-            "bg_params": {
-              "texto": "SALÃO DA ROSE",
-              "hora": "dia",
-              "seed": 5
-            },
-            "cam": "zoom_rosto",
-            "pedido": true,
-            "chars": [
-              {
-                "ref": "ROSE",
-                "x": 0.3,
-                "scale": 0.95,
-                "mouth": "o"
-              },
-              {
-                "ref": "TATI",
-                "x": 0.72,
-                "scale": 0.95
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "ROSE",
-                "texto": "Quer chegar linda? *Sozinha não dá*."
-              }
-            ]
-          },
-          {
-            "bg": "lanchonete",
-            "bg_params": {
-              "texto": "LANCHES 24H",
-              "cor": [
-                255,
-                80,
-                160
-              ]
-            },
-            "cam": "zoom_rosto",
-            "pedido": true,
-            "olhando_camera": true,
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "etiquetas": [
-              {
-                "texto": "CURTIU · R$ 1",
-                "x": 615,
-                "y": 520,
-                "cor": [
-                  20,
-                  140,
-                  60
-                ]
-              },
-              {
-                "texto": "COMENTOU · R$ 5",
-                "x": 615,
-                "y": 660,
-                "cor": [
-                  20,
-                  140,
-                  60
-                ]
-              },
-              {
-                "texto": "COMPARTILHOU · R$ 20",
-                "x": 615,
-                "y": 800,
-                "cor": [
-                  20,
-                  140,
-                  60
-                ]
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "TATI",
-                "texto": "Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*."
-              }
-            ]
-          },
-          {
-            "bg": "lanchonete",
-            "bg_params": {
-              "texto": "LANCHES 24H",
-              "cor": [
-                255,
-                80,
-                160
-              ],
-              "seed": 5
-            },
-            "cam": "in",
-            "pedido": true,
-            "prop": {
-              "type": "placa",
-              "title": "FALTAM 4 DIAS",
-              "y": 420
-            },
-            "etiquetas": [
-              {
-                "texto": "FALTAM {FALTA}",
-                "x": 615,
-                "y": 960,
-                "cor": [
-                  200,
-                  20,
-                  40
-                ]
-              }
-            ],
-            "barra": {
-              "saldo": "{SALDO}",
-              "meta": "R$ 400",
-              "titulo": "META · IR LINDA AO CASAMENTO",
-              "y": 1350,
-              "cor": [
-                20,
-                140,
-                60
-              ]
-            },
-            "variante_saldo": {
-              "se_ganho_zero": "Até agora: *{SALDO}*. A barra ainda tá *vazia*."
-            },
-            "text": "Ontem vocês me deram *{GANHO}*. Tenho *{SALDO}*."
-          },
-          {
-            "bg": "brecho",
-            "bg_params": {
-              "texto": "BRECHÓ DA KEL",
-              "hora": "dia"
-            },
-            "cam": "pan_l",
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "etiquetas": [
-              {
-                "texto": "A · SAPATO · R$ 60",
-                "x": 615,
-                "y": 700,
-                "cor": [
-                  200,
-                  20,
-                  40
-                ]
-              }
-            ],
-            "text": "A: sapato agora. Mas o vestido *pode não dar*."
-          },
-          {
-            "bg": "brecho",
-            "bg_params": {
-              "texto": "BRECHÓ DA KEL",
-              "hora": "dia",
-              "seed": 4
-            },
-            "cam": "pan_r",
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95
-              }
-            ],
-            "etiquetas": [
-              {
-                "texto": "B · VESTIDO · R$ 150",
-                "x": 615,
-                "y": 700,
-                "cor": [
-                  30,
-                  90,
-                  200
-                ]
-              }
-            ],
-            "text": "B: guarda pro vestido. E vai de *tênis velho*?"
-          },
-          {
-            "bg": "lanchonete",
-            "bg_params": {
-              "texto": "LANCHES 24H",
-              "cor": [
-                255,
-                80,
-                160
-              ],
-              "seed": 8
-            },
-            "cam": "zoom_rosto",
-            "hook": true,
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "etiquetas": [
-              {
-                "texto": "A · SAPATO · R$ 60",
-                "x": 615,
-                "y": 700,
-                "cor": [
-                  200,
-                  20,
-                  40
-                ]
-              },
-              {
-                "texto": "B · VESTIDO · R$ 150",
-                "x": 615,
-                "y": 860,
-                "cor": [
-                  30,
-                  90,
-                  200
-                ]
-              }
-            ],
-            "text": "Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*."
-          }
-        ],
-        "banner": {
-          "remetente": "CONVITE · VANESSA & RUAN",
-          "titulo": "CASAMENTO · SÁBADO 16H",
-          "instrucao": "Faltam 4 dias.",
-          "cor": [
-            170,
-            40,
-            120
-          ]
-        }
-      },
-      "cenas": 20,
-      "palavras": 131,
-      "roteiro": [
-        "Faltam *quatro dias* pro casamento da Vanessa.",
-        "A Vanessa vendeu a *minha receita*.",
-        "Agora ela casa. *Sábado*, quatro da tarde.",
-        "E no verso: *me perdoa*?",
-        "E eu, com *zero reais*.",
-        "Fui direto na Dona Rose. *Cabelo primeiro*.",
-        "ROSE: Senta aí. *Hoje eu te salvo*.",
-        "TATI: Oitenta. *Tá aqui*.",
-        "ROSE: Guarda o troco pro *sapato*.",
-        "Quarenta minutos de tesoura. *Sem espelho*.",
-        "TATI: Essa sou *eu*?",
-        "Aí o celular vibrou. *Era ela*.",
-        "TATI: Do lado *dela*?",
-        "ROSE: Ela veio aqui ontem. *Perguntou de você*.",
-        "ROSE: Quer chegar linda? *Sozinha não dá*.",
-        "TATI: Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*.",
-        "Ontem vocês me deram *{GANHO}*. Tenho *{SALDO}*.",
-        "A: sapato agora. Mas o vestido *pode não dar*.",
-        "B: guarda pro vestido. E vai de *tênis velho*?",
-        "Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*."
-      ],
-      "bloco_pedido": "cenas 15–17: Rose/Kel 'Quer chegar linda? Sozinha não dá.' → Tati olhando pra câmera com as regras (etiquetas verdes) → 'Ontem vocês me deram {GANHO}. Tenho {SALDO}.' com BARRA '{SALDO} / R$ 400' + placa FALTAM 4 DIAS + etiqueta FALTAM {FALTA}",
-      "contexto_antes_do_pedido": "pedido em ~35 s de 59 s (59%; o bloco abre em ~32 s com a fala de quem sabe mais)"
+ "data": "2026-12-02",
+ "fuso": "America/Sao_Paulo",
+ "status": "produzido",
+ "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · contexto antes do pedido 1/12",
+ "criado_em": "2026-12-01T00:50:00Z",
+ "horario": "17:52",
+ "historia": "linda-ate-sabado",
+ "titulo": "Linda Até Sábado",
+ "parte": 2,
+ "votacao": true,
+ "tipo": "meta",
+ "final": false,
+ "estilo": "cartela",
+ "versao_padrao": "A",
+ "observacao": "História de META, 2D 17:52 de quarta 2/12 (calendário do rodízio de 1/12). REORDENADA em 1/12 (regra do dono 'Contexto antes do pedido'): nada de saldo/pedido antes de ~55%; banner de 0,0 s = CONVITE magenta (como na P1); o saldo, as regras e a BARRA DE PROGRESSO (cena.barra, tools/sobreposicoes.py) só no bloco do pedido (cenas 15–17). SALDO: NUNCA inventar. Antes de produzir, puxe no Windsor (media_total_like_count, media_total_comments_count, media_shares) e rode python3 tools/meta.py linda-ate-sabado calcular /tmp/insights.json; troque {GANHO} (ganho da P1), {SALDO}, {FALTA} (= 400 − saldo) em falas, etiquetas, barra e legenda. Se o total de comentários vier null mas houver comentários de outras pessoas na lista, conte pela lista (× R$ 5) e anote o critério. Cenas com 'variante_saldo': se o saldo < 'minimo', use 'se_nao_tem' (corte fiado / vestido seguro até sábado, sem citar o público) e apague o campo; se GANHO = 0 use 'se_ganho_zero' na cena 17. Campos 'pedido' e 'olhando_camera' são só marcação do plano (o motor ignora). Votos da P1: 0 x 0 em 1/12 → padrão A (cabelo), sem dizer que ninguém votou; recontar na Produção/Publicação. Faixa do topo sem '/6'. Fecho da legenda: 'Segue @mundoemhistorias pra não perder a Parte 3' (a P3 sai sáb 5/12 17:52; nunca 'em até 24h').",
+ "versoes": {
+  "A": {
+   "resumo": "Escolha A (cabelo): Dona Rose corta o cabelo da Tati (pago ou fiado, conforme o saldo real); Tati se reconhece no espelho; mensagem da Vanessa: 'confirma até amanhã? guardei um lugar do meu lado'; Rose (quem sabe mais): 'ela veio aqui ontem, perguntou de você'. Depois (bloco do pedido, ~57%): Rose/Kel 'sozinha não dá', Tati explica a regra olhando pra câmera e mostra o saldo real com barra. Votação: sapato R$ 60 x vestido R$ 150.",
+   "anteriormente": "cenas 2–5 (sépia, ~1,2 s cada, ~4,8 s): Vanessa vendeu a receita · casa sábado 16h · verso 'me perdoa?' · e eu, com zero reais",
+   "momento_zoom_tensao": "cenas 1, 11, 12, 13, 14",
+   "cenas_relogio": "banner do convite 'Faltam 4 dias.' (0,0 s); bg banheiro '4 DIAS'; celular 'TER · 18:40'; placa 'FALTAM 4 DIAS' + etiqueta 'FALTAM {FALTA}' + barra '{SALDO} / R$ 400' no bloco do pedido; etiquetas A/B com preço",
+   "cena_celular_papel": "mensagem da Vanessa no celular ('Tati, confirma até amanhã? Guardei um lugar do meu lado.')",
+   "final": "Virada antes do pedido: quem sabe mais (Rose na A / Kel na B): 'Ela veio/comprou aqui ontem. Perguntou de você.' Depois o bloco do pedido, as opções A/B com preço, cartão 'O QUE VOCÊ FARIA?' e a última frase 'Ela guardou um lugar pra mim. Eu chego linda? Comenta A ou B.'",
+   "gatilho_compartilhar": "Manda pra amiga que vai sentar do seu lado no casamento",
+   "banner": {
+    "remetente": "CONVITE · VANESSA & RUAN",
+    "titulo": "CASAMENTO · SÁBADO 16H",
+    "instrucao": "Faltam 4 dias.",
+    "cor": [
+     170,
+     40,
+     120
+    ]
+   },
+   "cartao_final": {
+    "a": "SAPATO · R$ 60",
+    "b": "VESTIDO · R$ 150"
+   },
+   "legenda": "A amiga que vendeu minha receita guardou um lugar do lado dela no casamento. 💍\nLinda Até Sábado · Parte 2 · Cabelo feito ✂️ e faltam 4 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 4 de R$ 400 · faltam R$ 396\n\nO que a Tati compra agora?\n🅰️ Sapato agora (R$ 60): ela já anda bonita, mas o vestido pode não dar\n🅱️ Guardar pro vestido (R$ 150): o vestido vem, mas o pé fica no tênis velho\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#historiaempartes #casamento #vocedecide",
+   "cenarios": [
+    "banheiro",
+    "brecho",
+    "cozinha",
+    "escuro",
+    "lanchonete",
+    "sala_estar"
+   ],
+   "script": {
+    "cover_text": "Um lugar do lado dela",
+    "faixa": "PARTE 2 · Um lugar do lado dela",
+    "opcoes": [
+     "Sapato agora (R$ 60)",
+     "Guardar pro vestido (R$ 150)"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "TATI",
+      "mouth": "o"
+     },
+     {
+      "ref": "ROSE",
+      "mouth": "o"
+     }
+    ],
+    "chamada": "Compartilhar vale R$ 20 pra Tati",
+    "cartao_escolha": {
+     "a": "SAPATO · R$ 60",
+     "b": "VESTIDO · R$ 150"
     },
-    "B": {
-      "resumo": "Escolha B (vestido): Kel separa/vende o vestido azul (pago ou seguro até sábado, conforme o saldo real); o cabelo ainda é um socorro; mensagem da Vanessa 'guardei um lugar do meu lado'; Kel (quem sabe mais): 'ela comprou aqui ontem, perguntou de você'. Depois (bloco do pedido, ~57%): Rose/Kel 'sozinha não dá', Tati explica a regra olhando pra câmera e mostra o saldo real com barra. Votação: cabelo R$ 80 x sapato R$ 60.",
-      "anteriormente": "cenas 2–5 (sépia, ~1,2 s cada, ~4,8 s): Vanessa vendeu a receita · casa sábado 16h · verso 'me perdoa?' · e eu, com zero reais",
-      "momento_zoom_tensao": "cenas 1, 11, 12, 13, 14",
-      "cenas_relogio": "banner do convite 'Faltam 4 dias.' (0,0 s); bg banheiro '4 DIAS'; celular 'TER · 18:40'; placa 'FALTAM 4 DIAS' + etiqueta 'FALTAM {FALTA}' + barra '{SALDO} / R$ 400' no bloco do pedido; etiquetas A/B com preço",
-      "cena_celular_papel": "mensagem da Vanessa no celular ('Tati, confirma até amanhã? Guardei um lugar do meu lado.')",
-      "final": "Virada antes do pedido: quem sabe mais (Rose na A / Kel na B): 'Ela veio/comprou aqui ontem. Perguntou de você.' Depois o bloco do pedido, as opções A/B com preço, cartão 'O QUE VOCÊ FARIA?' e a última frase 'Ela guardou um lugar pra mim. Eu chego linda? Comenta A ou B.'",
-      "gatilho_compartilhar": "Manda pra amiga que vai sentar do seu lado no casamento",
-      "banner": {
-        "remetente": "CONVITE · VANESSA & RUAN",
-        "titulo": "CASAMENTO · SÁBADO 16H",
-        "instrucao": "Faltam 4 dias.",
+    "caption": "A amiga que vendeu minha receita guardou um lugar do lado dela no casamento. 💍\nLinda Até Sábado · Parte 2 · Cabelo feito ✂️ e faltam 4 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 4 de R$ 400 · faltam R$ 396\n\nO que a Tati compra agora?\n🅰️ Sapato agora (R$ 60): ela já anda bonita, mas o vestido pode não dar\n🅱️ Guardar pro vestido (R$ 150): o vestido vem, mas o pé fica no tênis velho\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#historiaempartes #casamento #vocedecide",
+    "scenes": [
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "4 DIAS"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "text": "Faltam *quatro dias* pro casamento da Vanessa."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia"
+      },
+      "cam": "pan_r",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "VANESSA",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "text": "A Vanessa vendeu a *minha receita*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "prop": {
+       "type": "celular",
+       "title": "CONVITE",
+       "lines": [
+        "Vanessa & Ruan",
+        "!SÁBADO · 16H"
+       ],
+       "y": 640
+      },
+      "text": "Agora ela casa. *Sábado*, quatro da tarde."
+     },
+     {
+      "bg": "escuro",
+      "cam": "in",
+      "anteriormente": true,
+      "prop": {
+       "type": "bilhete",
+       "lines": [
+        "!Me perdoa? — V."
+       ],
+       "y": 820,
+       "grande": true
+      },
+      "text": "E no verso: *me perdoa*?"
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 3
+      },
+      "cam": "pan_l",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "text": "E eu, com *zero reais*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia"
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "text": "Fui direto na Dona Rose. *Cabelo primeiro*.",
+      "etiquetas": [
+       {
+        "texto": "CABELO PRIMEIRO",
+        "x": 615,
+        "y": 700,
         "cor": [
-          170,
-          40,
-          120
+         170,
+         40,
+         120
         ]
-      },
-      "cartao_final": {
-        "a": "CABELO · R$ 80",
-        "b": "SAPATO · R$ 60"
-      },
-      "legenda": "A amiga que vendeu minha receita guardou um lugar do lado dela no casamento. 💍\nLinda Até Sábado · Parte 2 · Vestido separado 👗 e faltam 4 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400 · faltam {FALTA}\n\nO que a Tati compra agora?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o sapato fica pra depois\n🅱️ Sapato agora (R$ 60): resolve o pé, e o cabelo fica pra última hora\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#historiaempartes #casamento #vocedecide",
-      "cenarios": [
-        "banheiro",
-        "brecho",
-        "cozinha",
-        "escuro",
-        "lanchonete",
-        "sala_estar"
+       }
       ],
-      "script": {
-        "cover_text": "Um lugar do lado dela",
-        "faixa": "PARTE 2 · Um lugar do lado dela",
-        "opcoes": [
-          "Cabelo com a Rose (R$ 80)",
-          "Sapato agora (R$ 60)"
-        ],
-        "opcoes_rostos": [
-          {
-            "ref": "TATI",
-            "mouth": "o"
-          },
-          {
-            "ref": "KEL",
-            "mouth": "o"
-          }
-        ],
-        "chamada": "Compartilhar vale R$ 20 pra Tati",
-        "cartao_escolha": {
-          "a": "CABELO · R$ 80",
-          "b": "SAPATO · R$ 60"
-        },
-        "caption": "A amiga que vendeu minha receita guardou um lugar do lado dela no casamento. 💍\nLinda Até Sábado · Parte 2 · Vestido separado 👗 e faltam 4 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400 · faltam {FALTA}\n\nO que a Tati compra agora?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o sapato fica pra depois\n🅱️ Sapato agora (R$ 60): resolve o pé, e o cabelo fica pra última hora\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#historiaempartes #casamento #vocedecide",
-        "scenes": [
-          {
-            "bg": "banheiro",
-            "bg_params": {
-              "texto": "4 DIAS"
-            },
-            "cam": "zoom_tremido",
-            "hook": true,
-            "cover": true,
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "text": "Faltam *quatro dias* pro casamento da Vanessa."
-          },
-          {
-            "bg": "cozinha",
-            "bg_params": {
-              "hora": "dia"
-            },
-            "cam": "pan_r",
-            "anteriormente": true,
-            "chars": [
-              {
-                "ref": "VANESSA",
-                "x": 0.5,
-                "scale": 0.95
-              }
-            ],
-            "text": "A Vanessa vendeu a *minha receita*."
-          },
-          {
-            "bg": "escuro",
-            "cam": "zoom_forte",
-            "anteriormente": true,
-            "prop": {
-              "type": "celular",
-              "title": "CONVITE",
-              "lines": [
-                "Vanessa & Ruan",
-                "!SÁBADO · 16H"
-              ],
-              "y": 640
-            },
-            "text": "Agora ela casa. *Sábado*, quatro da tarde."
-          },
-          {
-            "bg": "escuro",
-            "cam": "in",
-            "anteriormente": true,
-            "prop": {
-              "type": "bilhete",
-              "lines": [
-                "!Me perdoa? — V."
-              ],
-              "y": 820,
-              "grande": true
-            },
-            "text": "E no verso: *me perdoa*?"
-          },
-          {
-            "bg": "lanchonete",
-            "bg_params": {
-              "texto": "LANCHES 24H",
-              "cor": [
-                255,
-                80,
-                160
-              ],
-              "seed": 3
-            },
-            "cam": "pan_l",
-            "anteriormente": true,
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "triste"
-              }
-            ],
-            "text": "E eu, com *zero reais*."
-          },
-          {
-            "bg": "brecho",
-            "bg_params": {
-              "texto": "BRECHÓ DA KEL",
-              "hora": "dia"
-            },
-            "cam": "pan_l",
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "text": "Fui direto no brechó da Kel. *Vestido primeiro*."
-          },
-          {
-            "bg": "brecho",
-            "bg_params": {
-              "texto": "BRECHÓ DA KEL",
-              "hora": "dia",
-              "seed": 6
-            },
-            "cam": "zoom_rosto",
-            "chars": [
-              {
-                "ref": "KEL",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "KEL",
-                "texto": "Esse aqui. *Cento e cinquenta*."
-              }
-            ]
-          },
-          {
-            "bg": "brecho",
-            "bg_params": {
-              "texto": "BRECHÓ DA KEL",
-              "hora": "dia"
-            },
-            "cam": "zoom_rosto",
-            "variante_saldo": {
-              "minimo": 150,
-              "se_nao_tem": [
-                [
-                  "TATI",
-                  "Kel, *não dá cento e cinquenta*."
-                ]
-              ]
-            },
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "TATI",
-                "texto": "Cento e cinquenta. *Tá aqui*."
-              }
-            ]
-          },
-          {
-            "bg": "brecho",
-            "bg_params": {
-              "texto": "BRECHÓ DA KEL",
-              "hora": "dia",
-              "seed": 4
-            },
-            "cam": "pan_r",
-            "variante_saldo": {
-              "minimo": 150,
-              "se_nao_tem": [
-                [
-                  "KEL",
-                  "Seguro até sábado. *Nem um dia a mais*."
-                ]
-              ]
-            },
-            "chars": [
-              {
-                "ref": "KEL",
-                "x": 0.3,
-                "scale": 0.95,
-                "mouth": "o"
-              },
-              {
-                "ref": "TATI",
-                "x": 0.72,
-                "scale": 0.95
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "KEL",
-                "texto": "Leva. *Foi feito pra você*."
-              }
-            ]
-          },
-          {
-            "bg": "brecho",
-            "bg_params": {
-              "texto": "BRECHÓ DA KEL",
-              "hora": "dia",
-              "seed": 8
-            },
-            "cam": "in",
-            "chars": [
-              {
-                "ref": "KEL",
-                "x": 0.3,
-                "scale": 0.95
-              },
-              {
-                "ref": "TATI",
-                "x": 0.72,
-                "scale": 0.95
-              }
-            ],
-            "etiquetas": [
-              {
-                "texto": "VESTIDO · R$ 150",
-                "x": 615,
-                "y": 700,
-                "cor": [
-                  170,
-                  40,
-                  120
-                ]
-              }
-            ],
-            "text": "Vestido azul. Do meu *tamanho*."
-          },
-          {
-            "bg": "banheiro",
-            "bg_params": {
-              "texto": "SOCORRO"
-            },
-            "cam": "zoom_rosto",
-            "tensao": true,
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "triste"
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "TATI",
-                "texto": "Mas esse cabelo... *socorro*."
-              }
-            ]
-          },
-          {
-            "bg": "escuro",
-            "cam": "zoom_forte",
-            "tensao": true,
-            "prop": {
-              "type": "celular",
-              "title": "TER · 18:40 · VANESSA",
-              "lines": [
-                "Tati, confirma até amanhã?",
-                "!Guardei um lugar do meu lado."
-              ],
-              "y": 640
-            },
-            "text": "Aí o celular vibrou. *Era ela*."
-          },
-          {
-            "bg": "banheiro",
-            "bg_params": {
-              "texto": "DO LADO DELA?"
-            },
-            "cam": "zoom_rosto",
-            "tensao": true,
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "TATI",
-                "texto": "Do lado *dela*?"
-              }
-            ]
-          },
-          {
-            "bg": "brecho",
-            "bg_params": {
-              "texto": "BRECHÓ DA KEL",
-              "hora": "dia",
-              "seed": 3
-            },
-            "cam": "zoom_tremido",
-            "tensao": true,
-            "chars": [
-              {
-                "ref": "KEL",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "KEL",
-                "texto": "Ela comprou aqui ontem. *Perguntou de você*."
-              }
-            ]
-          },
-          {
-            "bg": "brecho",
-            "bg_params": {
-              "texto": "BRECHÓ DA KEL",
-              "hora": "dia",
-              "seed": 5
-            },
-            "cam": "zoom_rosto",
-            "pedido": true,
-            "chars": [
-              {
-                "ref": "KEL",
-                "x": 0.3,
-                "scale": 0.95,
-                "mouth": "o"
-              },
-              {
-                "ref": "TATI",
-                "x": 0.72,
-                "scale": 0.95
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "KEL",
-                "texto": "Quer chegar linda? *Sozinha não dá*."
-              }
-            ]
-          },
-          {
-            "bg": "lanchonete",
-            "bg_params": {
-              "texto": "LANCHES 24H",
-              "cor": [
-                255,
-                80,
-                160
-              ]
-            },
-            "cam": "zoom_rosto",
-            "pedido": true,
-            "olhando_camera": true,
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "etiquetas": [
-              {
-                "texto": "CURTIU · R$ 1",
-                "x": 615,
-                "y": 520,
-                "cor": [
-                  20,
-                  140,
-                  60
-                ]
-              },
-              {
-                "texto": "COMENTOU · R$ 5",
-                "x": 615,
-                "y": 660,
-                "cor": [
-                  20,
-                  140,
-                  60
-                ]
-              },
-              {
-                "texto": "COMPARTILHOU · R$ 20",
-                "x": 615,
-                "y": 800,
-                "cor": [
-                  20,
-                  140,
-                  60
-                ]
-              }
-            ],
-            "linhas": [
-              {
-                "voz": "TATI",
-                "texto": "Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*."
-              }
-            ]
-          },
-          {
-            "bg": "lanchonete",
-            "bg_params": {
-              "texto": "LANCHES 24H",
-              "cor": [
-                255,
-                80,
-                160
-              ],
-              "seed": 5
-            },
-            "cam": "in",
-            "pedido": true,
-            "prop": {
-              "type": "placa",
-              "title": "FALTAM 4 DIAS",
-              "y": 420
-            },
-            "etiquetas": [
-              {
-                "texto": "FALTAM {FALTA}",
-                "x": 615,
-                "y": 960,
-                "cor": [
-                  200,
-                  20,
-                  40
-                ]
-              }
-            ],
-            "barra": {
-              "saldo": "{SALDO}",
-              "meta": "R$ 400",
-              "titulo": "META · IR LINDA AO CASAMENTO",
-              "y": 1350,
-              "cor": [
-                20,
-                140,
-                60
-              ]
-            },
-            "variante_saldo": {
-              "se_ganho_zero": "Até agora: *{SALDO}*. A barra ainda tá *vazia*."
-            },
-            "text": "Ontem vocês me deram *{GANHO}*. Tenho *{SALDO}*."
-          },
-          {
-            "bg": "sala_estar",
-            "bg_params": {
-              "texto": "SALÃO DA ROSE",
-              "hora": "dia"
-            },
-            "cam": "pan_l",
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "etiquetas": [
-              {
-                "texto": "A · CABELO · R$ 80",
-                "x": 615,
-                "y": 700,
-                "cor": [
-                  200,
-                  20,
-                  40
-                ]
-              }
-            ],
-            "text": "A: cabelo com a Rose. Mas o sapato *fica pra depois*."
-          },
-          {
-            "bg": "brecho",
-            "bg_params": {
-              "texto": "BRECHÓ DA KEL",
-              "hora": "dia",
-              "seed": 5
-            },
-            "cam": "pan_r",
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95
-              }
-            ],
-            "etiquetas": [
-              {
-                "texto": "B · SAPATO · R$ 60",
-                "x": 615,
-                "y": 700,
-                "cor": [
-                  30,
-                  90,
-                  200
-                ]
-              }
-            ],
-            "text": "B: sapato agora. E o cabelo *na última hora*."
-          },
-          {
-            "bg": "lanchonete",
-            "bg_params": {
-              "texto": "LANCHES 24H",
-              "cor": [
-                255,
-                80,
-                160
-              ],
-              "seed": 8
-            },
-            "cam": "zoom_rosto",
-            "hook": true,
-            "chars": [
-              {
-                "ref": "TATI",
-                "x": 0.5,
-                "scale": 0.95,
-                "mouth": "o"
-              }
-            ],
-            "etiquetas": [
-              {
-                "texto": "A · CABELO · R$ 80",
-                "x": 615,
-                "y": 700,
-                "cor": [
-                  200,
-                  20,
-                  40
-                ]
-              },
-              {
-                "texto": "B · SAPATO · R$ 60",
-                "x": 615,
-                "y": 860,
-                "cor": [
-                  30,
-                  90,
-                  200
-                ]
-              }
-            ],
-            "text": "Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*."
-          }
-        ],
-        "banner": {
-          "remetente": "CONVITE · VANESSA & RUAN",
-          "titulo": "CASAMENTO · SÁBADO 16H",
-          "instrucao": "Faltam 4 dias.",
-          "cor": [
-            170,
-            40,
-            120
-          ]
-        }
+      "placar": "TER · 18H · FALTAM 4 DIAS"
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 6
       },
-      "cenas": 20,
-      "palavras": 135,
-      "roteiro": [
-        "Faltam *quatro dias* pro casamento da Vanessa.",
-        "A Vanessa vendeu a *minha receita*.",
-        "Agora ela casa. *Sábado*, quatro da tarde.",
-        "E no verso: *me perdoa*?",
-        "E eu, com *zero reais*.",
-        "Fui direto no brechó da Kel. *Vestido primeiro*.",
-        "KEL: Esse aqui. *Cento e cinquenta*.",
-        "TATI: Cento e cinquenta. *Tá aqui*.",
-        "KEL: Leva. *Foi feito pra você*.",
-        "Vestido azul. Do meu *tamanho*.",
-        "TATI: Mas esse cabelo... *socorro*.",
-        "Aí o celular vibrou. *Era ela*.",
-        "TATI: Do lado *dela*?",
-        "KEL: Ela comprou aqui ontem. *Perguntou de você*.",
-        "KEL: Quer chegar linda? *Sozinha não dá*.",
-        "TATI: Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*.",
-        "Ontem vocês me deram *{GANHO}*. Tenho *{SALDO}*.",
-        "A: cabelo com a Rose. Mas o sapato *fica pra depois*.",
-        "B: sapato agora. E o cabelo *na última hora*.",
-        "Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*."
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
       ],
-      "bloco_pedido": "cenas 15–17: Rose/Kel 'Quer chegar linda? Sozinha não dá.' → Tati olhando pra câmera com as regras (etiquetas verdes) → 'Ontem vocês me deram {GANHO}. Tenho {SALDO}.' com BARRA '{SALDO} / R$ 400' + placa FALTAM 4 DIAS + etiqueta FALTAM {FALTA}",
-      "contexto_antes_do_pedido": "pedido em ~35 s de 60 s (59%; o bloco abre em ~32 s com a fala de quem sabe mais)"
-    }
+      "linhas": [
+       {
+        "voz": "ROSE",
+        "texto": "Senta aí. *Hoje eu te salvo*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CORTE · R$ 80",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Rose, *não dá oitenta*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 4
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "TATI",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "ROSE",
+        "texto": "Corto fiado. *Me paga depois*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "FIADO · TATI R$ 80",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 8
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "TATI",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CABELO · R$ 80 · FIADO",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "Quarenta minutos de tesoura. *Sem espelho*."
+     },
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "UAU"
+      },
+      "cam": "in",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Essa sou *eu*?"
+       }
+      ],
+      "placar": "TER · 18:35 · FALTAM 4 DIAS"
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "TER · 18:40 · VANESSA",
+       "lines": [
+        "Tati, confirma até amanhã?",
+        "!Guardei um lugar do meu lado."
+       ],
+       "y": 640
+      },
+      "text": "Aí o celular vibrou. *Era ela*.",
+      "placar": "TER · 18:40 · FALTAM 4 DIAS"
+     },
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "DO LADO DELA?"
+      },
+      "cam": "in",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Do lado *dela*?"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 3
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "ROSE",
+        "texto": "Ela veio aqui ontem."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VANESSA VEIO ONTEM",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 7
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "TATI",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "foco_em": "TATI",
+      "linhas": [
+       {
+        "voz": "ROSE",
+        "texto": "*Perguntou de você*."
+       }
+      ]
+     },
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "E SE EU TRAVAR?"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "E se eu chegar lá *e travar*?"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 5
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "TATI",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "ROSE",
+        "texto": "Quer chegar linda? *Sozinha não dá*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ]
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CURTIU · R$ 1",
+        "x": 360,
+        "y": 700,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       },
+       {
+        "texto": "COMENTOU · R$ 5",
+        "x": 870,
+        "y": 700,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       },
+       {
+        "texto": "COMPARTILHOU · R$ 20",
+        "x": 540,
+        "y": 845,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*."
+       }
+      ],
+      "placar": "TER · 19H · FALTAM 4 DIAS"
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 5
+      },
+      "cam": "in",
+      "etiquetas": [
+       {
+        "texto": "FALTAM R$ 396",
+        "x": 615,
+        "y": 960,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "barra": {
+       "saldo": "R$ 4",
+       "meta": "R$ 400",
+       "titulo": "META · IR LINDA AO CASAMENTO",
+       "y": 1350,
+       "cor": [
+        20,
+        140,
+        60
+       ]
+      },
+      "text": "Ontem vocês me deram *quatro reais*. É *tudo* que eu tenho."
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia"
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "A · SAPATO · R$ 60",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A: sapato agora. Mas o vestido *pode não dar*."
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 4
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "B · VESTIDO · R$ 150",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "B: guarda pro vestido. E vai de *tênis velho*?"
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 8
+      },
+      "cam": "zoom_rosto",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "A · SAPATO · R$ 60",
+        "x": 615,
+        "y": 770,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · VESTIDO · R$ 150",
+        "x": 615,
+        "y": 915,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*."
+     }
+    ],
+    "banner": {
+     "remetente": "CONVITE · VANESSA & RUAN",
+     "titulo": "CASAMENTO · SÁBADO 16H",
+     "instrucao": "Faltam 4 dias.",
+     "cor": [
+      170,
+      40,
+      120
+     ]
+    },
+    "placar": {
+     "cor": [
+      170,
+      40,
+      120
+     ]
+    },
+    "sem_total": true
+   },
+   "cenas": 22,
+   "palavras": 143,
+   "roteiro": "1 banheiro | Faltam *quatro dias* pro casamento da Vanessa.\n2 cozinha | A Vanessa vendeu a *minha receita*.\n3 escuro | Agora ela casa. *Sábado*, quatro da tarde.\n4 escuro | E no verso: *me perdoa*?\n5 lanchonete | E eu, com *zero reais*.\n6 sala_estar | Fui direto na Dona Rose. *Cabelo primeiro*.\n7 sala_estar | ROSE: Senta aí. *Hoje eu te salvo*.\n8 sala_estar | TATI: Rose, *não dá oitenta*.\n9 sala_estar | ROSE: Corto fiado. *Me paga depois*.\n10 sala_estar | Quarenta minutos de tesoura. *Sem espelho*.\n11 banheiro | TATI: Essa sou *eu*?\n12 escuro | Aí o celular vibrou. *Era ela*.\n13 banheiro | TATI: Do lado *dela*?\n14 sala_estar | ROSE: Ela veio aqui ontem.\n15 sala_estar | ROSE: *Perguntou de você*.\n16 banheiro | TATI: E se eu chegar lá *e travar*?\n17 sala_estar | ROSE: Quer chegar linda? *Sozinha não dá*.\n18 lanchonete | TATI: Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*.\n19 lanchonete | Ontem vocês me deram *quatro reais*. É *tudo* que eu tenho.\n20 brecho | A: sapato agora. Mas o vestido *pode não dar*.\n21 brecho | B: guarda pro vestido. E vai de *tênis velho*?\n22 lanchonete | Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*.\n",
+   "bloco_pedido": "cenas 15–17: Rose/Kel 'Quer chegar linda? Sozinha não dá.' → Tati olhando pra câmera com as regras (etiquetas verdes) → 'Ontem vocês me deram {GANHO}. Tenho {SALDO}.' com BARRA '{SALDO} / R$ 400' + placa FALTAM 4 DIAS + etiqueta FALTAM {FALTA}",
+   "contexto_antes_do_pedido": "pedido em ~34 s de 57.0 s (bloco abre com 'Rose: Quer chegar linda? Sozinha não dá.'; regras + barra em ~36 s, ~62%)",
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/parte2A.mp4",
+   "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/capa2A.jpg",
+   "capa": {
+    "titulo": "Linda Até Sábado",
+    "parte": "Parte 2",
+    "cover_text": "Um lugar do lado dela"
+   },
+   "duracao": "57.0"
   },
-  "problemas": [
-    "Leve: Windsor devolve curtidas/comentários null; o saldo pode ficar em R$ 0. A história funciona (fiado/seguro; barra vazia com 'se_ganho_zero'), mas a meta não avança sem dado real."
-  ],
-  "contexto_antes_do_pedido": "reordenado em 1/12 a pedido do dono · pedido em ~35 s de 59 s (59%; o bloco abre em ~32 s com a fala de quem sabe mais) (A)",
-  "revisado_em": "2026-12-02T00:55:00Z",
-  "em_breve": {
-    "postado_em": "2026-12-02T07:19:00-03:00",
-    "imagem": "videos/linda-ate-sabado/embreve2.jpg",
-    "media_id": "18113833489914560"
+  "B": {
+   "resumo": "Escolha B (vestido): Kel separa/vende o vestido azul (pago ou seguro até sábado, conforme o saldo real); o cabelo ainda é um socorro; mensagem da Vanessa 'guardei um lugar do meu lado'; Kel (quem sabe mais): 'ela comprou aqui ontem, perguntou de você'. Depois (bloco do pedido, ~57%): Rose/Kel 'sozinha não dá', Tati explica a regra olhando pra câmera e mostra o saldo real com barra. Votação: cabelo R$ 80 x sapato R$ 60.",
+   "anteriormente": "cenas 2–5 (sépia, ~1,2 s cada, ~4,8 s): Vanessa vendeu a receita · casa sábado 16h · verso 'me perdoa?' · e eu, com zero reais",
+   "momento_zoom_tensao": "cenas 1, 11, 12, 13, 14",
+   "cenas_relogio": "banner do convite 'Faltam 4 dias.' (0,0 s); bg banheiro '4 DIAS'; celular 'TER · 18:40'; placa 'FALTAM 4 DIAS' + etiqueta 'FALTAM {FALTA}' + barra '{SALDO} / R$ 400' no bloco do pedido; etiquetas A/B com preço",
+   "cena_celular_papel": "mensagem da Vanessa no celular ('Tati, confirma até amanhã? Guardei um lugar do meu lado.')",
+   "final": "Virada antes do pedido: quem sabe mais (Rose na A / Kel na B): 'Ela veio/comprou aqui ontem. Perguntou de você.' Depois o bloco do pedido, as opções A/B com preço, cartão 'O QUE VOCÊ FARIA?' e a última frase 'Ela guardou um lugar pra mim. Eu chego linda? Comenta A ou B.'",
+   "gatilho_compartilhar": "Manda pra amiga que vai sentar do seu lado no casamento",
+   "banner": {
+    "remetente": "CONVITE · VANESSA & RUAN",
+    "titulo": "CASAMENTO · SÁBADO 16H",
+    "instrucao": "Faltam 4 dias.",
+    "cor": [
+     170,
+     40,
+     120
+    ]
+   },
+   "cartao_final": {
+    "a": "CABELO · R$ 80",
+    "b": "SAPATO · R$ 60"
+   },
+   "legenda": "A amiga que vendeu minha receita guardou um lugar do lado dela no casamento. 💍\nLinda Até Sábado · Parte 2 · Vestido separado 👗 e faltam 4 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 4 de R$ 400 · faltam R$ 396\n\nO que a Tati compra agora?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o sapato fica pra depois\n🅱️ Sapato agora (R$ 60): resolve o pé, e o cabelo fica pra última hora\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#historiaempartes #casamento #vocedecide",
+   "cenarios": [
+    "banheiro",
+    "brecho",
+    "cozinha",
+    "escuro",
+    "lanchonete",
+    "sala_estar"
+   ],
+   "script": {
+    "cover_text": "Um lugar do lado dela",
+    "faixa": "PARTE 2 · Um lugar do lado dela",
+    "opcoes": [
+     "Cabelo com a Rose (R$ 80)",
+     "Sapato agora (R$ 60)"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "TATI",
+      "mouth": "o"
+     },
+     {
+      "ref": "KEL",
+      "mouth": "o"
+     }
+    ],
+    "chamada": "Compartilhar vale R$ 20 pra Tati",
+    "cartao_escolha": {
+     "a": "CABELO · R$ 80",
+     "b": "SAPATO · R$ 60"
+    },
+    "caption": "A amiga que vendeu minha receita guardou um lugar do lado dela no casamento. 💍\nLinda Até Sábado · Parte 2 · Vestido separado 👗 e faltam 4 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 4 de R$ 400 · faltam R$ 396\n\nO que a Tati compra agora?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o sapato fica pra depois\n🅱️ Sapato agora (R$ 60): resolve o pé, e o cabelo fica pra última hora\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#historiaempartes #casamento #vocedecide",
+    "scenes": [
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "4 DIAS"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "text": "Faltam *quatro dias* pro casamento da Vanessa."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia"
+      },
+      "cam": "pan_r",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "VANESSA",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "text": "A Vanessa vendeu a *minha receita*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "prop": {
+       "type": "celular",
+       "title": "CONVITE",
+       "lines": [
+        "Vanessa & Ruan",
+        "!SÁBADO · 16H"
+       ],
+       "y": 640
+      },
+      "text": "Agora ela casa. *Sábado*, quatro da tarde."
+     },
+     {
+      "bg": "escuro",
+      "cam": "in",
+      "anteriormente": true,
+      "prop": {
+       "type": "bilhete",
+       "lines": [
+        "!Me perdoa? — V."
+       ],
+       "y": 820,
+       "grande": true
+      },
+      "text": "E no verso: *me perdoa*?"
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 3
+      },
+      "cam": "pan_l",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "text": "E eu, com *zero reais*."
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia"
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "text": "Fui direto no brechó da Kel. *Vestido primeiro*.",
+      "etiquetas": [
+       {
+        "texto": "VESTIDO PRIMEIRO",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "placar": "TER · 18H · FALTAM 4 DIAS"
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 6
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "KEL",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "KEL",
+        "texto": "Esse aqui. *Cento e cinquenta*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VESTIDO AZUL · R$ 150",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Kel, *não dá cento e cinquenta*."
+       }
+      ]
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 4
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "KEL",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "TATI",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "KEL",
+        "texto": "Seguro até sábado. *Nem um dia a mais*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SEGURO ATÉ SÁBADO",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 8
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "KEL",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "TATI",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VESTIDO · R$ 150 · SEPARADO",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "Vestido azul. Do meu *tamanho*."
+     },
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "SOCORRO"
+      },
+      "cam": "in",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Mas esse cabelo... *socorro*."
+       }
+      ],
+      "placar": "TER · 18:35 · FALTAM 4 DIAS"
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "TER · 18:40 · VANESSA",
+       "lines": [
+        "Tati, confirma até amanhã?",
+        "!Guardei um lugar do meu lado."
+       ],
+       "y": 640
+      },
+      "text": "Aí o celular vibrou. *Era ela*.",
+      "placar": "TER · 18:40 · FALTAM 4 DIAS"
+     },
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "DO LADO DELA?"
+      },
+      "cam": "in",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Do lado *dela*?"
+       }
+      ]
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 3
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "KEL",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "KEL",
+        "texto": "Ela comprou aqui ontem."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VANESSA COMPROU ONTEM",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 7
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "KEL",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "TATI",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "foco_em": "TATI",
+      "linhas": [
+       {
+        "voz": "KEL",
+        "texto": "*Perguntou de você*."
+       }
+      ]
+     },
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "E SE EU TRAVAR?"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "E se eu chegar lá *e travar*?"
+       }
+      ]
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 5
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "KEL",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "TATI",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "KEL",
+        "texto": "Quer chegar linda? *Sozinha não dá*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ]
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CURTIU · R$ 1",
+        "x": 360,
+        "y": 700,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       },
+       {
+        "texto": "COMENTOU · R$ 5",
+        "x": 870,
+        "y": 700,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       },
+       {
+        "texto": "COMPARTILHOU · R$ 20",
+        "x": 540,
+        "y": 845,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*."
+       }
+      ],
+      "placar": "TER · 19H · FALTAM 4 DIAS"
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 5
+      },
+      "cam": "in",
+      "etiquetas": [
+       {
+        "texto": "FALTAM R$ 396",
+        "x": 615,
+        "y": 960,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "barra": {
+       "saldo": "R$ 4",
+       "meta": "R$ 400",
+       "titulo": "META · IR LINDA AO CASAMENTO",
+       "y": 1350,
+       "cor": [
+        20,
+        140,
+        60
+       ]
+      },
+      "text": "Ontem vocês me deram *quatro reais*. É *tudo* que eu tenho."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia"
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "A · CABELO · R$ 80",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A: cabelo com a Rose. Mas o sapato *fica pra depois*."
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 5
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "B · SAPATO · R$ 60",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "B: sapato agora. E o cabelo *na última hora*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 8
+      },
+      "cam": "zoom_rosto",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "A · CABELO · R$ 80",
+        "x": 615,
+        "y": 770,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · SAPATO · R$ 60",
+        "x": 615,
+        "y": 915,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*."
+     }
+    ],
+    "banner": {
+     "remetente": "CONVITE · VANESSA & RUAN",
+     "titulo": "CASAMENTO · SÁBADO 16H",
+     "instrucao": "Faltam 4 dias.",
+     "cor": [
+      170,
+      40,
+      120
+     ]
+    },
+    "placar": {
+     "cor": [
+      170,
+      40,
+      120
+     ]
+    },
+    "sem_total": true
+   },
+   "cenas": 22,
+   "palavras": 135,
+   "roteiro": "1 banheiro | Faltam *quatro dias* pro casamento da Vanessa.\n2 cozinha | A Vanessa vendeu a *minha receita*.\n3 escuro | Agora ela casa. *Sábado*, quatro da tarde.\n4 escuro | E no verso: *me perdoa*?\n5 lanchonete | E eu, com *zero reais*.\n6 brecho | Fui direto no brechó da Kel. *Vestido primeiro*.\n7 brecho | KEL: Esse aqui. *Cento e cinquenta*.\n8 brecho | TATI: Kel, *não dá cento e cinquenta*.\n9 brecho | KEL: Seguro até sábado. *Nem um dia a mais*.\n10 brecho | Vestido azul. Do meu *tamanho*.\n11 banheiro | TATI: Mas esse cabelo... *socorro*.\n12 escuro | Aí o celular vibrou. *Era ela*.\n13 banheiro | TATI: Do lado *dela*?\n14 brecho | KEL: Ela comprou aqui ontem.\n15 brecho | KEL: *Perguntou de você*.\n16 banheiro | TATI: E se eu chegar lá *e travar*?\n17 brecho | KEL: Quer chegar linda? *Sozinha não dá*.\n18 lanchonete | TATI: Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*.\n19 lanchonete | Ontem vocês me deram *quatro reais*. É *tudo* que eu tenho.\n20 sala_estar | A: cabelo com a Rose. Mas o sapato *fica pra depois*.\n21 brecho | B: sapato agora. E o cabelo *na última hora*.\n22 lanchonete | Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*.\n",
+   "bloco_pedido": "cenas 15–17: Rose/Kel 'Quer chegar linda? Sozinha não dá.' → Tati olhando pra câmera com as regras (etiquetas verdes) → 'Ontem vocês me deram {GANHO}. Tenho {SALDO}.' com BARRA '{SALDO} / R$ 400' + placa FALTAM 4 DIAS + etiqueta FALTAM {FALTA}",
+   "contexto_antes_do_pedido": "pedido em ~35 s de 58.2 s (bloco abre com 'Kel: Quer chegar linda? Sozinha não dá.'; regras + barra em ~36 s, ~62%)",
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/parte2B.mp4",
+   "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/capa2B.jpg",
+   "capa": {
+    "titulo": "Linda Até Sábado",
+    "parte": "Parte 2",
+    "cover_text": "Um lugar do lado dela"
+   },
+   "duracao": "58.2"
   }
+ },
+ "problemas": [
+  "Leve: Windsor devolve curtidas/comentários null; o saldo pode ficar em R$ 0. A história funciona (fiado/seguro; barra vazia com 'se_ganho_zero'), mas a meta não avança sem dado real.",
+  "Produção: Windsor ainda devolve media_total_like_count null; curtidas lidas em media_like_count (4). Saldo real R$ 4. Vídeos sem o '/6' no selo (pedido do Planejamento)."
+ ],
+ "contexto_antes_do_pedido": "pedido em ~34 s de 57 s (A) / ~35 s de 58 s (B); nada de saldo ou pedido antes; 'R$ 4' só no bloco do pedido com a barra",
+ "revisado_em": "2026-12-02T00:55:00Z",
+ "em_breve": {
+  "postado_em": "2026-12-02T07:19:00-03:00",
+  "imagem": "videos/linda-ate-sabado/embreve2.jpg",
+  "media_id": "18113833489914560"
+ },
+ "produzido_em": "2026-12-02T18:35:00Z",
+ "placar_parcial": {
+  "A": 0,
+  "B": 0,
+  "lido_em": "2026-12-02T18:00Z",
+  "obs": "Na P1 (media 18005615283033018) só há o comentário fixado da própria conta; nenhum voto. Padrão A (cabelo), sem dizer que ninguém votou. Nenhum comentário para responder."
+ },
+ "saldo_real": {
+  "curtidas_p1": 4,
+  "comentarios_p1_de_outras_pessoas": 0,
+  "compartilhamentos_p1": 0,
+  "ganho_p1": "R$ 4",
+  "saldo": "R$ 4",
+  "falta": "R$ 396",
+  "criterio": "Windsor: media_total_like_count/media_total_comments_count vieram null; usei media_like_count = 4. media_comments_count = 1 é o comentário da própria conta, então 0 comentários contam. media_shares = 0. Gravado em historia.json > meta (tools/meta.py)."
+ },
+ "resultado_cedo": "não se aplica: saldo real da P1 = R$ 4 (quase zero), bloco 'VOCÊS FIZERAM CHOVER DINHEIRO' pulado",
+ "anteriormente": {
+  "ativo": true,
+  "cenas": [
+   "A Vanessa vendeu a minha receita.",
+   "Agora ela casa. Sábado, quatro da tarde.",
+   "E no verso: me perdoa?",
+   "E eu, com zero reais."
+  ]
+ },
+ "regras_virais": "Mantidos: banner do convite em 0,0 s (R1), falas curtas, câmera sempre em movimento, celular com a mensagem da Vanessa, virada de quem sabe mais (Rose/Kel: 'ela veio/comprou aqui ontem'), etiquetas com preço nas opções A/B, cartão final 'O QUE VOCÊ FARIA?', 'Manda pra amiga...'. Ajustes: saldo real R$ 4 → variantes 'fiado' (A: Rose corta fiado) / 'seguro até sábado' (B: Kel segura o vestido); fala do saldo 'Ontem vocês me deram quatro reais. É tudo que eu tenho.' (ganho ≠ 0, então sem 'barra vazia'); placa FALTAM 4 DIAS do bloco do pedido saiu porque o prazo agora está no placar fixo; selo 'PARTE 2' sem '/6'. 143 palavras / 22 cenas (R6 permite menos de 190).",
+ "estilo_v1_v7": {
+  "V1": "aplicado: etiquetas CABELO PRIMEIRO, CORTE · R$ 80, FIADO · TATI R$ 80, CABELO · R$ 80 · FIADO, VANESSA VEIO ONTEM (B: VESTIDO PRIMEIRO, VESTIDO AZUL · R$ 150, SEGURO ATÉ SÁBADO, VESTIDO · R$ 150 · SEPARADO, VANESSA COMPROU ONTEM) + convite, bilhete, celular, espelho escrito, barra; nunca 2 cenas seguidas só com personagem parado",
+  "V2": "aplicado: placar fixo no topo 'TER · 18H → 18:35 → 18:40 → 19H · FALTAM 4 DIAS' (novo placar_img em tools/sobreposicoes.py; estilo gravado em historia.json > placar)",
+  "V3": "aplicado: no pico 'Do lado dela?' / 'Ela veio aqui ontem.' / 'Perguntou de você.' em cortes separados; fim 'Eu chego linda?'",
+  "V4": "aplicado: caderno do fiado com R$ 80, 'quarenta minutos de tesoura, sem espelho', mensagem 'confirma até amanhã?'",
+  "V5": "aplicado: cena nova antes do pedido, Tati no espelho 'E se eu chegar lá e travar?'",
+  "V6": "aplicado sem %: P1 teve 0 votos, só o fato da escolha ('Cabelo primeiro' / 'Vestido primeiro')",
+  "V7": "não se aplica: ficha planejada em 1/12 (antes da noite de 2/12); continua 'Comenta A ou B' e cartão O QUE VOCÊ FARIA?"
+ }
 }

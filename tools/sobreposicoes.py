@@ -20,6 +20,11 @@ O que dá para pôr no roteiro (tudo opcional; sem esses campos o vídeo sai igu
   cena.anteriormente = true
       -> bloco "ANTERIORMENTE..." (pedido do dono 30/11, partes 2+): filtro sépia leve + faixa
          "ANTERIORMENTE" no topo. Use em 3–4 cenas curtas logo depois da cena 1 (gancho), máx. 5 s no total.
+  script.placar = {"cor": [170, 40, 120]} + cena.placar = "TER · 10H · FALTAM 4 DIAS"
+      -> V2 (regra do dono 1/12): PLACAR FIXO no topo (pílula pequena logo abaixo do título da parte), com o
+         prazo/lugar/hora da história. A cena sem "placar" herda o valor da anterior; não aparece na cena 1
+         (banner do gancho) nem nas cenas "anteriormente". Mesmo estilo em todas as partes (historia.json > placar).
+  script.sem_total = true -> selo do topo "PARTE N" sem o "/6".
   cena.cam = "shake" / "zoom_tremido" já fazem o tremor (R3) no motor.
 Funções soltas (banner_img, etiqueta_img, cartao_escolha_img) também servem para cartazes.
 """
@@ -163,6 +168,27 @@ def cartao_escolha_img(a, b, pergunta="O QUE VOCÊ FARIA?"):
     return im
 
 
+def placar_img(texto, cor=(170, 40, 120)):
+    """V2: placar fixo no topo (camada W x H), entre o título da parte e o terço de cima. Não cobre rosto nem legenda."""
+    key = ("placar", texto, tuple(cor))
+    if key in _cache:
+        return _cache[key]
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    f = _f(engine.ANTON, 46)
+    t = texto.upper()
+    while f.getlength(t) > W - 200 and f.size > 30:
+        f = _f(engine.ANTON, f.size - 2)
+    tw = f.getlength(t)
+    y = 300
+    d.rounded_rectangle([W / 2 - tw / 2 - 56, y - 34, W / 2 + tw / 2 + 28, y + 34], 34, fill=(18, 18, 24, 215),
+                        outline=tuple(cor) + (255,), width=5)
+    d.ellipse([W / 2 - tw / 2 - 40, y - 9, W / 2 - tw / 2 - 22, y + 9], fill=tuple(cor) + (255,))
+    d.text((W / 2 + 14, y + 1), t, font=f, fill=(255, 255, 255), anchor="mm")
+    _cache[key] = lay
+    return lay
+
+
 def faixa_anteriormente_img():
     """Faixa "ANTERIORMENTE..." logo abaixo da faixa branca da parte."""
     if "anteriormente" in _cache:
@@ -211,6 +237,18 @@ def instalar():
             if c.get("anteriormente"):
                 c["filtro"] = "tv"
                 c["tv_hora"] = "__ANTERIORMENTE__"  # o filtro_tv abaixo troca pela sépia + faixa
+        if sc.get("sem_total"):  # faixa do topo "PARTE N" sem "/6"
+            data["meta"]["total"] = None
+        if sc.get("placar") is not None:  # V2: placar fixo (herda o valor da cena anterior)
+            cor = tuple((sc["placar"] or {}).get("cor", (170, 40, 120)))
+            atual = None
+            for i, c in enumerate(data["scenes"]):
+                if c.get("placar"):
+                    atual = c["placar"]
+                if i == 0 or c.get("anteriormente") or not atual or c.get("filtro") == "tv":
+                    continue
+                c["filtro"] = "tv"
+                c["tv_hora"] = "__PLACAR__|" + atual + "|" + ",".join(str(int(v)) for v in cor)
         if sc.get("banner") and not data["meta"].get("gancho_tela"):
             data["meta"]["gancho_tela"] = sc["banner"].get("titulo", " ")  # liga o desenho na cena 1
         return data
@@ -261,6 +299,11 @@ def instalar():
     def filtro_tv(frame, ft, *a, **k):
         if k.get("hora") == "__ANTERIORMENTE__":
             return filtro_anteriormente(frame)
+        if str(k.get("hora", "")).startswith("__PLACAR__|"):
+            _, txt, cor = k["hora"].split("|")
+            frame = frame.convert("RGBA")
+            frame.alpha_composite(placar_img(txt, tuple(int(v) for v in cor.split(","))))
+            return frame
         return _tv(frame, ft, *a, **k)
 
     engine.filtro_tv = filtro_tv

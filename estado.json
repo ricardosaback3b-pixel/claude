@@ -6,7 +6,7 @@
    "slug": "linda-ate-sabado",
    "tipo": "meta",
    "estilo": "cartela",
-   "proxima": "P2 qua 2/12 17:52",
+   "proxima": "P3 sáb 5/12 17:52",
    "termina": "P6 sex 18/12 11:52"
   },
   {
@@ -169,6 +169,12 @@
    "slug": "o-sombra-da-sala-12",
    "parte": 6,
    "media_id": "18119561831019659"
+  },
+  {
+   "quando": "2026-12-02T20:55:23Z",
+   "slug": "linda-ate-sabado",
+   "parte": 2,
+   "media_id": "17882062263651442"
   }
  ],
  "ultimo_estilo": "andar",
@@ -257,7 +263,8 @@
     },
     "17:52": {
      "historia": "linda-ate-sabado",
-     "parte": 2
+     "parte": 2,
+     "publicado": true
     }
    },
    "2026-12-03": {

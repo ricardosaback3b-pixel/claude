@@ -1,7 +1,7 @@
 {
  "data": "2026-12-02",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · contexto antes do pedido 1/12",
  "criado_em": "2026-12-01T00:50:00Z",
  "horario": "17:52",
@@ -1521,5 +1521,13 @@
    "e": 2
   },
   "motivo": "Banner do convite + rosto em 0,0 s; gancho com prazo, mas o conflito pessoal (a amiga que traiu) só fica claro na 2ª cena (b=1); cortes de ~2 s com objeto/etiqueta (V1); placar fixo V2 e pergunta 'chego linda?'; virada 'ela perguntou de você' + escolha com preço e 'Manda pra amiga...'."
+ },
+ "versao_escolhida": "A",
+ "media_id": "17882062263651442",
+ "publicado_em": "2026-12-02T20:55:23Z",
+ "placar": {
+  "A": 0,
+  "B": 0,
+  "obs": "sem votos; padrão A"
  }
 }

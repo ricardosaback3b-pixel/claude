@@ -583,7 +583,7 @@
   },
   {
    "n": 2,
-   "status": "pronta",
+   "status": "publicada",
    "script": {
     "cover_text": "Um lugar do lado dela",
     "faixa": "PARTE 2 · Um lugar do lado dela",
@@ -1241,7 +1241,8 @@
     },
     "sem_total": true
    },
-   "versao": "A"
+   "versao": "A",
+   "media_id": "17882062263651442"
   },
   {
    "n": 3,

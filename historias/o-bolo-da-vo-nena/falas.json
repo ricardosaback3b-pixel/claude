@@ -1,0 +1,233 @@
+{
+ "vozes": {
+  "DUDA": {
+   "nome": "Duda",
+   "sprite": "andar_artista",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.05,
+   "speed": 1.04
+  },
+  "NENA": {
+   "nome": "Vó Nena",
+   "sprite": "andar_idosa",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.94,
+   "speed": 0.9
+  },
+  "LURDES": {
+   "nome": "Dona Lurdes",
+   "sprite": "andar_vizinha",
+   "escuro": null,
+   "voz": "kokoro:mix:pf_dora*0.85+pm_alex*0.15",
+   "pitch": 0.99,
+   "speed": 1.0
+  },
+  "MARCOS": {
+   "nome": "Marcos",
+   "sprite": "andar_cozinheiro",
+   "escuro": null,
+   "voz": "piper:cadu",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "JUCA": {
+   "nome": "Seu Juca",
+   "sprite": "andar_vizinho",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.95,
+   "speed": 0.92
+  }
+ },
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "DUDA",
+    "texto": "Faltam duas horas pros oitenta anos da minha vó. E o bolo *caiu no chão*."
+   },
+   {
+    "cena": 2,
+    "personagem": "DUDA",
+    "texto": "Três andares de chocolate. *Todos no piso*."
+   },
+   {
+    "cena": 3,
+    "personagem": "DUDA",
+    "texto": "Ela *não pode* saber!"
+   },
+   {
+    "cena": 4,
+    "personagem": "DUDA",
+    "texto": "A vó Nena tá na sala. Achando que vai ser *um cafezinho*."
+   },
+   {
+    "cena": 5,
+    "personagem": "NENA",
+    "texto": "Duda? *Que barulho foi esse*?"
+   },
+   {
+    "cena": 6,
+    "personagem": "DUDA",
+    "texto": "Nada, vó! *Foi o gato*!"
+   },
+   {
+    "cena": 7,
+    "personagem": "DUDA",
+    "texto": "A gente *não tem gato*."
+   },
+   {
+    "cena": 8,
+    "personagem": "DUDA",
+    "texto": "Bolo novo? Só com *dois dias* de antecedência."
+   },
+   {
+    "cena": 9,
+    "personagem": "DUDA",
+    "texto": "Eu tinha *uma hora e cinquenta*. E um prédio."
+   },
+   {
+    "cena": 10,
+    "personagem": "LURDES",
+    "texto": "Bolo caiu? *Entra, menina*."
+   },
+   {
+    "cena": 11,
+    "personagem": "DUDA",
+    "texto": "A Dona Lurdes tinha ovos. *Só dois*."
+   },
+   {
+    "cena": 12,
+    "personagem": "JUCA",
+    "texto": "Farinha eu tenho. *Açúcar também*."
+   },
+   {
+    "cena": 13,
+    "personagem": "DUDA",
+    "texto": "Em dez minutos, o prédio inteiro *sabia*."
+   },
+   {
+    "cena": 14,
+    "personagem": "DUDA",
+    "texto": "Só faltava o principal: *chocolate*."
+   },
+   {
+    "cena": 15,
+    "personagem": "DUDA",
+    "texto": "Três e quarenta. A massa foi *pro forno*. Branca."
+   },
+   {
+    "cena": 16,
+    "personagem": "DUDA",
+    "texto": "Sem chocolate, vira *bolo de nada*."
+   },
+   {
+    "cena": 17,
+    "personagem": "NENA",
+    "texto": "Duda, cadê *todo mundo*?"
+   },
+   {
+    "cena": 18,
+    "personagem": "DUDA",
+    "texto": "Já vai, vó! *Daqui a pouco*!"
+   },
+   {
+    "cena": 19,
+    "personagem": "DUDA",
+    "texto": "Aí chegou uma mensagem. *De um número novo*."
+   },
+   {
+    "cena": 20,
+    "personagem": "DUDA",
+    "texto": "Marcos? *Que Marcos*?"
+   },
+   {
+    "cena": 21,
+    "personagem": "JUCA",
+    "texto": "O menino do cento e um! *Lembra*?"
+   },
+   {
+    "cena": 22,
+    "personagem": "DUDA",
+    "texto": "Vinte anos atrás, a vó dava lanche pra ele. *Todo dia*."
+   },
+   {
+    "cena": 23,
+    "personagem": "DUDA",
+    "texto": "A mãe dele chegava tarde. A vó *esperava ele na escada*."
+   },
+   {
+    "cena": 24,
+    "personagem": "MARCOS",
+    "texto": "Tô indo. *Não deixa ela descer*."
+   },
+   {
+    "cena": 25,
+    "personagem": "LURDES",
+    "texto": "Ai. O bolo *afundou no meio*."
+   },
+   {
+    "cena": 26,
+    "personagem": "DUDA",
+    "texto": "Quatro e cinquenta. Faltavam *dez minutos*."
+   },
+   {
+    "cena": 27,
+    "personagem": "DUDA",
+    "texto": "Aí a porta do elevador *abriu*."
+   },
+   {
+    "cena": 28,
+    "personagem": "MARCOS",
+    "texto": "Bolo de chocolate. *Três andares*."
+   },
+   {
+    "cena": 29,
+    "personagem": "DUDA",
+    "texto": "Como você *sabia*?"
+   },
+   {
+    "cena": 30,
+    "personagem": "MARCOS",
+    "texto": "Ela me ensinou. *A receita é dela*."
+   },
+   {
+    "cena": 31,
+    "personagem": "DUDA",
+    "texto": "Cinco em ponto. A gente *entrou na sala*."
+   },
+   {
+    "cena": 32,
+    "personagem": "NENA",
+    "texto": "Marcos? *Meu menino do cento e um*?"
+   },
+   {
+    "cena": 33,
+    "personagem": "MARCOS",
+    "texto": "Hoje quem traz o lanche *sou eu*, Dona Nena."
+   },
+   {
+    "cena": 34,
+    "personagem": "DUDA",
+    "texto": "Ela chorou. Eu chorei. O Seu Juca *fingiu que não*."
+   },
+   {
+    "cena": 35,
+    "personagem": "LURDES",
+    "texto": "E o meu bolo afundado? *Virou pudim*. De propósito."
+   },
+   {
+    "cena": 36,
+    "personagem": "NENA",
+    "texto": "Duda... e esse *gato*, hein?"
+   },
+   {
+    "cena": 37,
+    "personagem": "DUDA",
+    "texto": "Oitenta velinhas. Manda pra quem tem uma vó que *alimenta o prédio inteiro*."
+   }
+  ]
+ }
+}

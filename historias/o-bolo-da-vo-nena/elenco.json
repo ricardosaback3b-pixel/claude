@@ -1,0 +1,49 @@
+{
+ "slug": "o-bolo-da-vo-nena",
+ "titulo": "O Bolo da Vó Nena",
+ "estilo": "andar",
+ "narrador": "DUDA",
+ "status": "planejada",
+ "personagens": {
+  "DUDA": {
+   "nome": "Duda",
+   "sprite": "andar_artista",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.05,
+   "speed": 1.04
+  },
+  "NENA": {
+   "nome": "Vó Nena",
+   "sprite": "andar_idosa",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.94,
+   "speed": 0.9
+  },
+  "LURDES": {
+   "nome": "Dona Lurdes",
+   "sprite": "andar_vizinha",
+   "escuro": null,
+   "voz": "kokoro:mix:pf_dora*0.85+pm_alex*0.15",
+   "pitch": 0.99,
+   "speed": 1.0
+  },
+  "MARCOS": {
+   "nome": "Marcos",
+   "sprite": "andar_cozinheiro",
+   "escuro": null,
+   "voz": "piper:cadu",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "JUCA": {
+   "nome": "Seu Juca",
+   "sprite": "andar_vizinho",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.95,
+   "speed": 0.92
+  }
+ }
+}

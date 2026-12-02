@@ -26,7 +26,14 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Kel** (KEL): desenho `vendedora`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
 - **Davi** (DAVI): desenho `garcom`, voz `piper:faber` pitch 1.0 speed 1.0
 
-## O Sombra da Sala 12 (`o-sombra-da-sala-12`) — estilo `andar`, ativa
+## O Bolo da Vó Nena (`o-bolo-da-vo-nena`) — estilo `andar`, planejada
+- **Duda** (DUDA): desenho `andar_artista`, voz `kokoro:pf_dora` pitch 1.05 speed 1.04
+- **Vó Nena** (NENA): desenho `andar_idosa`, voz `kokoro:pf_dora` pitch 0.94 speed 0.9
+- **Dona Lurdes** (LURDES): desenho `andar_vizinha`, voz `kokoro:mix:pf_dora*0.85+pm_alex*0.15` pitch 0.99 speed 1.0
+- **Marcos** (MARCOS): desenho `andar_cozinheiro`, voz `piper:cadu` pitch 1.0 speed 1.0
+- **Seu Juca** (JUCA): desenho `andar_vizinho`, voz `kokoro:pm_santa` pitch 0.95 speed 0.92
+
+## O Sombra da Sala 12 (`o-sombra-da-sala-12`) — estilo `andar`, concluida
 - **Teo** (TEO): desenho `andar_menino`, voz `kokoro:pm_alex` pitch 1.12 speed 1.04
 - **Nina** (NINA): desenho `andar_leitora`, voz `kokoro:pf_dora` pitch 1.14 speed 1.05
 - **Caio** (CAIO): desenho `andar_rival`, voz `piper:faber` pitch 1.1 speed 1.04

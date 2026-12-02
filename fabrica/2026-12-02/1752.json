@@ -2,7 +2,7 @@
   "data": "2026-12-02",
   "fuso": "America/Sao_Paulo",
   "status": "planejado",
-  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11",
+  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · contexto antes do pedido 1/12",
   "criado_em": "2026-12-01T00:50:00Z",
   "horario": "17:52",
   "historia": "linda-ate-sabado",
@@ -13,31 +13,31 @@
   "final": false,
   "estilo": "cartela",
   "versao_padrao": "A",
-  "observacao": "História de META (2D-A do cronograma novo: todo dia 17:52). SALDO: NUNCA inventar. Antes de produzir, puxe no Windsor (media_total_like_count, media_total_comments_count, media_shares) e rode python3 tools/meta.py linda-ate-sabado calcular /tmp/insights.json; troque {GANHO} (ganho da P1), {SALDO}, {FALTA} (= 400 − saldo) e {SOBRA} em banner, placas, etiquetas, falas e legenda. Às 21:50 de 30/11: curtidas/comentários vêm null no Windsor, 0 compartilhamentos e só o comentário da própria conta → provavelmente R$ 0. Se o comentário de outras pessoas existir na lista de comentários mas o total vier null, conte pela lista (comentários de terceiros × R$ 5) e anote o critério. Cenas com 'variante_saldo': se o saldo < 'minimo', use as falas de 'se_nao_tem' (cabelo fiado / vestido seguro até sábado) e apague o campo; se GANHO = 0 use 'se_ganho_zero' na cena 1. Votos da P1 às 21:50: 0 x 0 → padrão A (cabelo, a mais dramática: transformação no espelho), sem dizer que ninguém votou. Faixa do topo sem '/6' (META pode passar da Parte 6). | Cronograma novo: passou de 1/12 para quarta 2/12 17:52 (pré-roteiro mantido; Planejamento só revisa).",
+  "observacao": "História de META, 2D 17:52 de quarta 2/12 (calendário do rodízio de 1/12). REORDENADA em 1/12 (regra do dono 'Contexto antes do pedido'): nada de saldo/pedido antes de ~55%; banner de 0,0 s = CONVITE magenta (como na P1); o saldo, as regras e a BARRA DE PROGRESSO (cena.barra, tools/sobreposicoes.py) só no bloco do pedido (cenas 15–17). SALDO: NUNCA inventar. Antes de produzir, puxe no Windsor (media_total_like_count, media_total_comments_count, media_shares) e rode python3 tools/meta.py linda-ate-sabado calcular /tmp/insights.json; troque {GANHO} (ganho da P1), {SALDO}, {FALTA} (= 400 − saldo) em falas, etiquetas, barra e legenda. Se o total de comentários vier null mas houver comentários de outras pessoas na lista, conte pela lista (× R$ 5) e anote o critério. Cenas com 'variante_saldo': se o saldo < 'minimo', use 'se_nao_tem' (corte fiado / vestido seguro até sábado, sem citar o público) e apague o campo; se GANHO = 0 use 'se_ganho_zero' na cena 17. Campos 'pedido' e 'olhando_camera' são só marcação do plano (o motor ignora). Votos da P1: 0 x 0 em 1/12 → padrão A (cabelo), sem dizer que ninguém votou; recontar na Produção/Publicação. Faixa do topo sem '/6'. Fecho da legenda: 'Segue @mundoemhistorias pra não perder a Parte 3' (a P3 sai sáb 5/12 17:52; nunca 'em até 24h').",
   "versoes": {
     "A": {
-      "resumo": "Escolha A (cabelo): Dona Rose corta o cabelo da Tati (pago ou fiado, conforme o saldo real); Tati se reconhece no espelho; mensagem da Vanessa: 'confirma até amanhã? guardei um lugar do meu lado'; Rose (quem sabe mais): 'ela veio aqui ontem, perguntou de você'. Votação: sapato R$ 60 x guardar pro vestido R$ 150.",
-      "anteriormente": "cenas 2–4 (sépia, ~1,2 s cada): Vanessa vendeu a receita · casa sábado 16h · verso 'me perdoa?'",
-      "momento_zoom_tensao": "cenas 1, 10, 11, 12, 13",
-      "cenas_relogio": "banner com saldo; cena 5 placa 'SALDO · {SALDO}'; celular 'TER · 18:40'; placa 'FALTAM 4 DIAS' + etiqueta 'FALTAM {FALTA}'; etiquetas A/B com preço",
+      "resumo": "Escolha A (cabelo): Dona Rose corta o cabelo da Tati (pago ou fiado, conforme o saldo real); Tati se reconhece no espelho; mensagem da Vanessa: 'confirma até amanhã? guardei um lugar do meu lado'; Rose (quem sabe mais): 'ela veio aqui ontem, perguntou de você'. Depois (bloco do pedido, ~57%): Rose/Kel 'sozinha não dá', Tati explica a regra olhando pra câmera e mostra o saldo real com barra. Votação: sapato R$ 60 x vestido R$ 150.",
+      "anteriormente": "cenas 2–5 (sépia, ~1,2 s cada, ~4,8 s): Vanessa vendeu a receita · casa sábado 16h · verso 'me perdoa?' · e eu, com zero reais",
+      "momento_zoom_tensao": "cenas 1, 11, 12, 13, 14",
+      "cenas_relogio": "banner do convite 'Faltam 4 dias.' (0,0 s); bg banheiro '4 DIAS'; celular 'TER · 18:40'; placa 'FALTAM 4 DIAS' + etiqueta 'FALTAM {FALTA}' + barra '{SALDO} / R$ 400' no bloco do pedido; etiquetas A/B com preço",
       "cena_celular_papel": "mensagem da Vanessa no celular ('Tati, confirma até amanhã? Guardei um lugar do meu lado.')",
-      "final": "Virada: quem sabe mais (Rose na A / Kel na B) conta que a Vanessa esteve lá ontem e perguntou da Tati. Votação de gasto + 'compartilhar vale vinte' + cartão 'O QUE VOCÊ FARIA?'.",
+      "final": "Virada antes do pedido: quem sabe mais (Rose na A / Kel na B): 'Ela veio/comprou aqui ontem. Perguntou de você.' Depois o bloco do pedido, as opções A/B com preço, cartão 'O QUE VOCÊ FARIA?' e a última frase 'Ela guardou um lugar pra mim. Eu chego linda? Comenta A ou B.'",
       "gatilho_compartilhar": "Manda pra amiga que vai sentar do seu lado no casamento",
       "banner": {
-        "remetente": "META · IR LINDA AO CASAMENTO",
-        "titulo": "{SALDO} DE R$ 400",
-        "instrucao": "Faltam {FALTA}. Comenta e compartilha!",
+        "remetente": "CONVITE · VANESSA & RUAN",
+        "titulo": "CASAMENTO · SÁBADO 16H",
+        "instrucao": "Faltam 4 dias.",
         "cor": [
-          20,
-          140,
-          60
+          170,
+          40,
+          120
         ]
       },
       "cartao_final": {
         "a": "SAPATO · R$ 60",
         "b": "VESTIDO · R$ 150"
       },
-      "legenda": "Cabelo feito ✂️ Saldo: {SALDO}. Faltam {FALTA} e 4 dias… e a Vanessa guardou um lugar do lado dela.\nLinda Até Sábado · Parte 2 · história em partes onde VOCÊ junta o dinheiro\n\nCurtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\n\nO que a Tati compra agora?\n🅰️ Sapato agora (R$ 60): ela já anda bonita, mas o vestido pode não dar\n🅱️ Guardar pro vestido (R$ 150): o vestido vem, mas o pé fica no tênis velho\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nA Parte 3 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historiaempartes #casamento #vocedecide",
+      "legenda": "A amiga que vendeu minha receita guardou um lugar do lado dela no casamento. 💍\nLinda Até Sábado · Parte 2 · Cabelo feito ✂️ e faltam 4 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400 · faltam {FALTA}\n\nO que a Tati compra agora?\n🅰️ Sapato agora (R$ 60): ela já anda bonita, mas o vestido pode não dar\n🅱️ Guardar pro vestido (R$ 150): o vestido vem, mas o pé fica no tênis velho\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#historiaempartes #casamento #vocedecide",
       "cenarios": [
         "banheiro",
         "brecho",
@@ -49,16 +49,6 @@
       "script": {
         "cover_text": "Um lugar do lado dela",
         "faixa": "PARTE 2 · Um lugar do lado dela",
-        "banner": {
-          "remetente": "META · IR LINDA AO CASAMENTO",
-          "titulo": "{SALDO} DE R$ 400",
-          "instrucao": "Faltam {FALTA}. Comenta e compartilha!",
-          "cor": [
-            20,
-            140,
-            60
-          ]
-        },
         "opcoes": [
           "Sapato agora (R$ 60)",
           "Guardar pro vestido (R$ 150)"
@@ -78,7 +68,7 @@
           "a": "SAPATO · R$ 60",
           "b": "VESTIDO · R$ 150"
         },
-        "caption": "Cabelo feito ✂️ Saldo: {SALDO}. Faltam {FALTA} e 4 dias… e a Vanessa guardou um lugar do lado dela.\nLinda Até Sábado · Parte 2 · história em partes onde VOCÊ junta o dinheiro\n\nCurtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\n\nO que a Tati compra agora?\n🅰️ Sapato agora (R$ 60): ela já anda bonita, mas o vestido pode não dar\n🅱️ Guardar pro vestido (R$ 150): o vestido vem, mas o pé fica no tênis velho\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nA Parte 3 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historiaempartes #casamento #vocedecide",
+        "caption": "A amiga que vendeu minha receita guardou um lugar do lado dela no casamento. 💍\nLinda Até Sábado · Parte 2 · Cabelo feito ✂️ e faltam 4 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400 · faltam {FALTA}\n\nO que a Tati compra agora?\n🅰️ Sapato agora (R$ 60): ela já anda bonita, mas o vestido pode não dar\n🅱️ Guardar pro vestido (R$ 150): o vestido vem, mas o pé fica no tênis velho\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#historiaempartes #casamento #vocedecide",
         "scenes": [
           {
             "bg": "banheiro",
@@ -88,9 +78,6 @@
             "cam": "zoom_tremido",
             "hook": true,
             "cover": true,
-            "variante_saldo": {
-              "se_ganho_zero": "Terça. Faltam *quatro dias*. E eu ainda tô no *zero*."
-            },
             "chars": [
               {
                 "ref": "TATI",
@@ -99,7 +86,7 @@
                 "mouth": "o"
               }
             ],
-            "text": "Terça. Faltam *quatro dias*. Vocês me deram *{GANHO}*."
+            "text": "Faltam *quatro dias* pro casamento da Vanessa."
           },
           {
             "bg": "cozinha",
@@ -147,16 +134,43 @@
             "text": "E no verso: *me perdoa*?"
           },
           {
+            "bg": "lanchonete",
+            "bg_params": {
+              "texto": "LANCHES 24H",
+              "cor": [
+                255,
+                80,
+                160
+              ],
+              "seed": 3
+            },
+            "cam": "pan_l",
+            "anteriormente": true,
+            "chars": [
+              {
+                "ref": "TATI",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "triste"
+              }
+            ],
+            "text": "E eu, com *zero reais*."
+          },
+          {
             "bg": "sala_estar",
             "bg_params": {
               "texto": "SALÃO DA ROSE",
               "hora": "dia"
             },
             "cam": "pan_l",
-            "prop": {
-              "type": "placa",
-              "title": "SALDO · {SALDO}"
-            },
+            "chars": [
+              {
+                "ref": "TATI",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "o"
+              }
+            ],
             "text": "Fui direto na Dona Rose. *Cabelo primeiro*."
           },
           {
@@ -194,7 +208,7 @@
               "se_nao_tem": [
                 [
                   "TATI",
-                  "Só tenho *{SALDO}*, Rose."
+                  "Rose, *não dá oitenta*."
                 ]
               ]
             },
@@ -226,7 +240,7 @@
               "se_nao_tem": [
                 [
                   "ROSE",
-                  "Corto fiado. Paga quando *bater a meta*."
+                  "Corto fiado. *Me paga depois*."
                 ]
               ]
             },
@@ -368,6 +382,95 @@
             ]
           },
           {
+            "bg": "sala_estar",
+            "bg_params": {
+              "texto": "SALÃO DA ROSE",
+              "hora": "dia",
+              "seed": 5
+            },
+            "cam": "zoom_rosto",
+            "pedido": true,
+            "chars": [
+              {
+                "ref": "ROSE",
+                "x": 0.3,
+                "scale": 0.95,
+                "mouth": "o"
+              },
+              {
+                "ref": "TATI",
+                "x": 0.72,
+                "scale": 0.95
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "ROSE",
+                "texto": "Quer chegar linda? *Sozinha não dá*."
+              }
+            ]
+          },
+          {
+            "bg": "lanchonete",
+            "bg_params": {
+              "texto": "LANCHES 24H",
+              "cor": [
+                255,
+                80,
+                160
+              ]
+            },
+            "cam": "zoom_rosto",
+            "pedido": true,
+            "olhando_camera": true,
+            "chars": [
+              {
+                "ref": "TATI",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "CURTIU · R$ 1",
+                "x": 615,
+                "y": 520,
+                "cor": [
+                  20,
+                  140,
+                  60
+                ]
+              },
+              {
+                "texto": "COMENTOU · R$ 5",
+                "x": 615,
+                "y": 660,
+                "cor": [
+                  20,
+                  140,
+                  60
+                ]
+              },
+              {
+                "texto": "COMPARTILHOU · R$ 20",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  20,
+                  140,
+                  60
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "TATI",
+                "texto": "Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*."
+              }
+            ]
+          },
+          {
             "bg": "lanchonete",
             "bg_params": {
               "texto": "LANCHES 24H",
@@ -379,15 +482,17 @@
               "seed": 5
             },
             "cam": "in",
+            "pedido": true,
             "prop": {
               "type": "placa",
-              "title": "FALTAM 4 DIAS"
+              "title": "FALTAM 4 DIAS",
+              "y": 420
             },
             "etiquetas": [
               {
                 "texto": "FALTAM {FALTA}",
                 "x": 615,
-                "y": 1450,
+                "y": 960,
                 "cor": [
                   200,
                   20,
@@ -395,7 +500,21 @@
                 ]
               }
             ],
-            "text": "Faltam quatro dias. E ainda falta *{FALTA}*."
+            "barra": {
+              "saldo": "{SALDO}",
+              "meta": "R$ 400",
+              "titulo": "META · IR LINDA AO CASAMENTO",
+              "y": 1350,
+              "cor": [
+                20,
+                140,
+                60
+              ]
+            },
+            "variante_saldo": {
+              "se_ganho_zero": "Até agora: *{SALDO}*. A barra ainda tá *vazia*."
+            },
+            "text": "Ontem vocês me deram *{GANHO}*. Tenho *{SALDO}*."
           },
           {
             "bg": "brecho",
@@ -498,17 +617,28 @@
                 ]
               }
             ],
-            "text": "Comenta *A ou B*. Compartilhar vale *vinte* pra mim."
+            "text": "Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*."
           }
-        ]
+        ],
+        "banner": {
+          "remetente": "CONVITE · VANESSA & RUAN",
+          "titulo": "CASAMENTO · SÁBADO 16H",
+          "instrucao": "Faltam 4 dias.",
+          "cor": [
+            170,
+            40,
+            120
+          ]
+        }
       },
-      "cenas": 17,
-      "palavras": 104,
+      "cenas": 20,
+      "palavras": 131,
       "roteiro": [
-        "Terça. Faltam *quatro dias*. Vocês me deram *{GANHO}*.",
+        "Faltam *quatro dias* pro casamento da Vanessa.",
         "A Vanessa vendeu a *minha receita*.",
         "Agora ela casa. *Sábado*, quatro da tarde.",
         "E no verso: *me perdoa*?",
+        "E eu, com *zero reais*.",
         "Fui direto na Dona Rose. *Cabelo primeiro*.",
         "ROSE: Senta aí. *Hoje eu te salvo*.",
         "TATI: Oitenta. *Tá aqui*.",
@@ -518,35 +648,39 @@
         "Aí o celular vibrou. *Era ela*.",
         "TATI: Do lado *dela*?",
         "ROSE: Ela veio aqui ontem. *Perguntou de você*.",
-        "Faltam quatro dias. E ainda falta *{FALTA}*.",
+        "ROSE: Quer chegar linda? *Sozinha não dá*.",
+        "TATI: Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*.",
+        "Ontem vocês me deram *{GANHO}*. Tenho *{SALDO}*.",
         "A: sapato agora. Mas o vestido *pode não dar*.",
         "B: guarda pro vestido. E vai de *tênis velho*?",
-        "Comenta *A ou B*. Compartilhar vale *vinte* pra mim."
-      ]
+        "Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*."
+      ],
+      "bloco_pedido": "cenas 15–17: Rose/Kel 'Quer chegar linda? Sozinha não dá.' → Tati olhando pra câmera com as regras (etiquetas verdes) → 'Ontem vocês me deram {GANHO}. Tenho {SALDO}.' com BARRA '{SALDO} / R$ 400' + placa FALTAM 4 DIAS + etiqueta FALTAM {FALTA}",
+      "contexto_antes_do_pedido": "pedido em ~35 s de 59 s (59%; o bloco abre em ~32 s com a fala de quem sabe mais)"
     },
     "B": {
-      "resumo": "Escolha B (vestido): Kel separa/vende o vestido azul (pago ou seguro até sábado, conforme o saldo real); o cabelo ainda é um socorro; mensagem da Vanessa 'guardei um lugar do meu lado'; Kel (quem sabe mais): 'ela comprou aqui ontem, perguntou de você'. Votação: cabelo R$ 80 x sapato R$ 60.",
-      "anteriormente": "cenas 2–4 (sépia, ~1,2 s cada): Vanessa vendeu a receita · casa sábado 16h · verso 'me perdoa?'",
-      "momento_zoom_tensao": "cenas 1, 10, 11, 12, 13",
-      "cenas_relogio": "banner com saldo; cena 5 placa 'SALDO · {SALDO}'; celular 'TER · 18:40'; placa 'FALTAM 4 DIAS' + etiqueta 'FALTAM {FALTA}'; etiquetas A/B com preço",
+      "resumo": "Escolha B (vestido): Kel separa/vende o vestido azul (pago ou seguro até sábado, conforme o saldo real); o cabelo ainda é um socorro; mensagem da Vanessa 'guardei um lugar do meu lado'; Kel (quem sabe mais): 'ela comprou aqui ontem, perguntou de você'. Depois (bloco do pedido, ~57%): Rose/Kel 'sozinha não dá', Tati explica a regra olhando pra câmera e mostra o saldo real com barra. Votação: cabelo R$ 80 x sapato R$ 60.",
+      "anteriormente": "cenas 2–5 (sépia, ~1,2 s cada, ~4,8 s): Vanessa vendeu a receita · casa sábado 16h · verso 'me perdoa?' · e eu, com zero reais",
+      "momento_zoom_tensao": "cenas 1, 11, 12, 13, 14",
+      "cenas_relogio": "banner do convite 'Faltam 4 dias.' (0,0 s); bg banheiro '4 DIAS'; celular 'TER · 18:40'; placa 'FALTAM 4 DIAS' + etiqueta 'FALTAM {FALTA}' + barra '{SALDO} / R$ 400' no bloco do pedido; etiquetas A/B com preço",
       "cena_celular_papel": "mensagem da Vanessa no celular ('Tati, confirma até amanhã? Guardei um lugar do meu lado.')",
-      "final": "Virada: quem sabe mais (Rose na A / Kel na B) conta que a Vanessa esteve lá ontem e perguntou da Tati. Votação de gasto + 'compartilhar vale vinte' + cartão 'O QUE VOCÊ FARIA?'.",
+      "final": "Virada antes do pedido: quem sabe mais (Rose na A / Kel na B): 'Ela veio/comprou aqui ontem. Perguntou de você.' Depois o bloco do pedido, as opções A/B com preço, cartão 'O QUE VOCÊ FARIA?' e a última frase 'Ela guardou um lugar pra mim. Eu chego linda? Comenta A ou B.'",
       "gatilho_compartilhar": "Manda pra amiga que vai sentar do seu lado no casamento",
       "banner": {
-        "remetente": "META · IR LINDA AO CASAMENTO",
-        "titulo": "{SALDO} DE R$ 400",
-        "instrucao": "Faltam {FALTA}. Comenta e compartilha!",
+        "remetente": "CONVITE · VANESSA & RUAN",
+        "titulo": "CASAMENTO · SÁBADO 16H",
+        "instrucao": "Faltam 4 dias.",
         "cor": [
-          20,
-          140,
-          60
+          170,
+          40,
+          120
         ]
       },
       "cartao_final": {
         "a": "CABELO · R$ 80",
         "b": "SAPATO · R$ 60"
       },
-      "legenda": "Vestido separado 👗 Saldo: {SALDO}. Faltam {FALTA} e 4 dias… e a Vanessa guardou um lugar do lado dela.\nLinda Até Sábado · Parte 2 · história em partes onde VOCÊ junta o dinheiro\n\nCurtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\n\nO que a Tati compra agora?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o sapato fica pra depois\n🅱️ Sapato agora (R$ 60): resolve o pé, e o cabelo fica pra última hora\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nA Parte 3 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historiaempartes #casamento #vocedecide",
+      "legenda": "A amiga que vendeu minha receita guardou um lugar do lado dela no casamento. 💍\nLinda Até Sábado · Parte 2 · Vestido separado 👗 e faltam 4 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400 · faltam {FALTA}\n\nO que a Tati compra agora?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o sapato fica pra depois\n🅱️ Sapato agora (R$ 60): resolve o pé, e o cabelo fica pra última hora\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#historiaempartes #casamento #vocedecide",
       "cenarios": [
         "banheiro",
         "brecho",
@@ -558,16 +692,6 @@
       "script": {
         "cover_text": "Um lugar do lado dela",
         "faixa": "PARTE 2 · Um lugar do lado dela",
-        "banner": {
-          "remetente": "META · IR LINDA AO CASAMENTO",
-          "titulo": "{SALDO} DE R$ 400",
-          "instrucao": "Faltam {FALTA}. Comenta e compartilha!",
-          "cor": [
-            20,
-            140,
-            60
-          ]
-        },
         "opcoes": [
           "Cabelo com a Rose (R$ 80)",
           "Sapato agora (R$ 60)"
@@ -587,7 +711,7 @@
           "a": "CABELO · R$ 80",
           "b": "SAPATO · R$ 60"
         },
-        "caption": "Vestido separado 👗 Saldo: {SALDO}. Faltam {FALTA} e 4 dias… e a Vanessa guardou um lugar do lado dela.\nLinda Até Sábado · Parte 2 · história em partes onde VOCÊ junta o dinheiro\n\nCurtiu = R$ 1 · Comentou = R$ 5 · Compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\n\nO que a Tati compra agora?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o sapato fica pra depois\n🅱️ Sapato agora (R$ 60): resolve o pé, e o cabelo fica pra última hora\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nA Parte 3 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historiaempartes #casamento #vocedecide",
+        "caption": "A amiga que vendeu minha receita guardou um lugar do lado dela no casamento. 💍\nLinda Até Sábado · Parte 2 · Vestido separado 👗 e faltam 4 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400 · faltam {FALTA}\n\nO que a Tati compra agora?\n🅰️ Cabelo com a Dona Rose (R$ 80): ela se reconhece no espelho, mas o sapato fica pra depois\n🅱️ Sapato agora (R$ 60): resolve o pé, e o cabelo fica pra última hora\nComenta A ou B 👇\n\nManda pra amiga que vai sentar do seu lado no casamento 💜\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#historiaempartes #casamento #vocedecide",
         "scenes": [
           {
             "bg": "banheiro",
@@ -597,9 +721,6 @@
             "cam": "zoom_tremido",
             "hook": true,
             "cover": true,
-            "variante_saldo": {
-              "se_ganho_zero": "Terça. Faltam *quatro dias*. E eu ainda tô no *zero*."
-            },
             "chars": [
               {
                 "ref": "TATI",
@@ -608,7 +729,7 @@
                 "mouth": "o"
               }
             ],
-            "text": "Terça. Faltam *quatro dias*. Vocês me deram *{GANHO}*."
+            "text": "Faltam *quatro dias* pro casamento da Vanessa."
           },
           {
             "bg": "cozinha",
@@ -656,16 +777,43 @@
             "text": "E no verso: *me perdoa*?"
           },
           {
+            "bg": "lanchonete",
+            "bg_params": {
+              "texto": "LANCHES 24H",
+              "cor": [
+                255,
+                80,
+                160
+              ],
+              "seed": 3
+            },
+            "cam": "pan_l",
+            "anteriormente": true,
+            "chars": [
+              {
+                "ref": "TATI",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "triste"
+              }
+            ],
+            "text": "E eu, com *zero reais*."
+          },
+          {
             "bg": "brecho",
             "bg_params": {
               "texto": "BRECHÓ DA KEL",
               "hora": "dia"
             },
             "cam": "pan_l",
-            "prop": {
-              "type": "placa",
-              "title": "SALDO · {SALDO}"
-            },
+            "chars": [
+              {
+                "ref": "TATI",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "o"
+              }
+            ],
             "text": "Fui direto no brechó da Kel. *Vestido primeiro*."
           },
           {
@@ -703,7 +851,7 @@
               "se_nao_tem": [
                 [
                   "TATI",
-                  "Só tenho *{SALDO}*, Kel."
+                  "Kel, *não dá cento e cinquenta*."
                 ]
               ]
             },
@@ -877,6 +1025,95 @@
             ]
           },
           {
+            "bg": "brecho",
+            "bg_params": {
+              "texto": "BRECHÓ DA KEL",
+              "hora": "dia",
+              "seed": 5
+            },
+            "cam": "zoom_rosto",
+            "pedido": true,
+            "chars": [
+              {
+                "ref": "KEL",
+                "x": 0.3,
+                "scale": 0.95,
+                "mouth": "o"
+              },
+              {
+                "ref": "TATI",
+                "x": 0.72,
+                "scale": 0.95
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "KEL",
+                "texto": "Quer chegar linda? *Sozinha não dá*."
+              }
+            ]
+          },
+          {
+            "bg": "lanchonete",
+            "bg_params": {
+              "texto": "LANCHES 24H",
+              "cor": [
+                255,
+                80,
+                160
+              ]
+            },
+            "cam": "zoom_rosto",
+            "pedido": true,
+            "olhando_camera": true,
+            "chars": [
+              {
+                "ref": "TATI",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "CURTIU · R$ 1",
+                "x": 615,
+                "y": 520,
+                "cor": [
+                  20,
+                  140,
+                  60
+                ]
+              },
+              {
+                "texto": "COMENTOU · R$ 5",
+                "x": 615,
+                "y": 660,
+                "cor": [
+                  20,
+                  140,
+                  60
+                ]
+              },
+              {
+                "texto": "COMPARTILHOU · R$ 20",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  20,
+                  140,
+                  60
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "TATI",
+                "texto": "Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*."
+              }
+            ]
+          },
+          {
             "bg": "lanchonete",
             "bg_params": {
               "texto": "LANCHES 24H",
@@ -888,15 +1125,17 @@
               "seed": 5
             },
             "cam": "in",
+            "pedido": true,
             "prop": {
               "type": "placa",
-              "title": "FALTAM 4 DIAS"
+              "title": "FALTAM 4 DIAS",
+              "y": 420
             },
             "etiquetas": [
               {
                 "texto": "FALTAM {FALTA}",
                 "x": 615,
-                "y": 1450,
+                "y": 960,
                 "cor": [
                   200,
                   20,
@@ -904,7 +1143,21 @@
                 ]
               }
             ],
-            "text": "Faltam quatro dias. E ainda falta *{FALTA}*."
+            "barra": {
+              "saldo": "{SALDO}",
+              "meta": "R$ 400",
+              "titulo": "META · IR LINDA AO CASAMENTO",
+              "y": 1350,
+              "cor": [
+                20,
+                140,
+                60
+              ]
+            },
+            "variante_saldo": {
+              "se_ganho_zero": "Até agora: *{SALDO}*. A barra ainda tá *vazia*."
+            },
+            "text": "Ontem vocês me deram *{GANHO}*. Tenho *{SALDO}*."
           },
           {
             "bg": "sala_estar",
@@ -1007,17 +1260,28 @@
                 ]
               }
             ],
-            "text": "Comenta *A ou B*. Compartilhar vale *vinte* pra mim."
+            "text": "Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*."
           }
-        ]
+        ],
+        "banner": {
+          "remetente": "CONVITE · VANESSA & RUAN",
+          "titulo": "CASAMENTO · SÁBADO 16H",
+          "instrucao": "Faltam 4 dias.",
+          "cor": [
+            170,
+            40,
+            120
+          ]
+        }
       },
-      "cenas": 17,
-      "palavras": 108,
+      "cenas": 20,
+      "palavras": 135,
       "roteiro": [
-        "Terça. Faltam *quatro dias*. Vocês me deram *{GANHO}*.",
+        "Faltam *quatro dias* pro casamento da Vanessa.",
         "A Vanessa vendeu a *minha receita*.",
         "Agora ela casa. *Sábado*, quatro da tarde.",
         "E no verso: *me perdoa*?",
+        "E eu, com *zero reais*.",
         "Fui direto no brechó da Kel. *Vestido primeiro*.",
         "KEL: Esse aqui. *Cento e cinquenta*.",
         "TATI: Cento e cinquenta. *Tá aqui*.",
@@ -1027,14 +1291,20 @@
         "Aí o celular vibrou. *Era ela*.",
         "TATI: Do lado *dela*?",
         "KEL: Ela comprou aqui ontem. *Perguntou de você*.",
-        "Faltam quatro dias. E ainda falta *{FALTA}*.",
+        "KEL: Quer chegar linda? *Sozinha não dá*.",
+        "TATI: Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*.",
+        "Ontem vocês me deram *{GANHO}*. Tenho *{SALDO}*.",
         "A: cabelo com a Rose. Mas o sapato *fica pra depois*.",
         "B: sapato agora. E o cabelo *na última hora*.",
-        "Comenta *A ou B*. Compartilhar vale *vinte* pra mim."
-      ]
+        "Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*."
+      ],
+      "bloco_pedido": "cenas 15–17: Rose/Kel 'Quer chegar linda? Sozinha não dá.' → Tati olhando pra câmera com as regras (etiquetas verdes) → 'Ontem vocês me deram {GANHO}. Tenho {SALDO}.' com BARRA '{SALDO} / R$ 400' + placa FALTAM 4 DIAS + etiqueta FALTAM {FALTA}",
+      "contexto_antes_do_pedido": "pedido em ~35 s de 60 s (59%; o bloco abre em ~32 s com a fala de quem sabe mais)"
     }
   },
   "problemas": [
-    "Leve: Windsor devolve curtidas/comentários null; o saldo pode ficar em R$ 0 de novo. A história funciona assim (fiado/seguro), mas a meta não avança sem dado real."
-  ]
+    "Leve: Windsor devolve curtidas/comentários null; o saldo pode ficar em R$ 0. A história funciona (fiado/seguro; barra vazia com 'se_ganho_zero'), mas a meta não avança sem dado real."
+  ],
+  "contexto_antes_do_pedido": "reordenado em 1/12 a pedido do dono · pedido em ~35 s de 59 s (59%; o bloco abre em ~32 s com a fala de quem sabe mais) (A)",
+  "revisado_em": "2026-12-02T00:55:00Z"
 }

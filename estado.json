@@ -3,40 +3,32 @@
  "vez": 0,
  "ativas": [
   {
-   "slug": "ultimo-onibus",
-   "tipo": "continua",
-   "pausada": false,
-   "na_fila": true,
-   "obs": "volta pela fila_series de cronograma_semanal; nunca abandonar"
-  },
-  {
-   "slug": "o-teleferico-parou",
-   "tipo": "votacao",
-   "horario": "11:52 sex/sáb/dom",
-   "estreia": "2026-11-30",
-   "no_lugar_de": "elevador"
-  },
-  {
    "slug": "linda-ate-sabado",
    "tipo": "meta",
-   "horario": "17:52",
-   "estreia": "2026-11-30",
-   "no_lugar_de": "cidade-sirene"
-  },
-  {
-   "slug": "o-sombra-da-sala-12",
-   "tipo": "continua",
-   "horario": "17:52",
-   "obs": "P6 final publicada 1/12 (media_id 18119561831019659)",
-   "pausada": true,
-   "concluida": true
+   "estilo": "cartela",
+   "proxima": "P2 qua 2/12 17:52",
+   "termina": "P6 sex 18/12 11:52"
   },
   {
    "slug": "a-ponte-caida",
    "tipo": "votacao",
-   "pausada": false,
-   "na_fila": true,
-   "obs": "volta pela fila_series de cronograma_semanal; nunca abandonar"
+   "estilo": "cartela",
+   "proxima": "P2 qui 3/12 17:52 (retomada)",
+   "termina": "P6 sex 18/12 17:52"
+  },
+  {
+   "slug": "o-teleferico-parou",
+   "tipo": "votacao",
+   "estilo": "andar",
+   "proxima": "P2 sex 4/12 11:52",
+   "termina": "P6 sáb 19/12 17:52"
+  },
+  {
+   "slug": "ultimo-onibus",
+   "tipo": "continua",
+   "estilo": "andar",
+   "proxima": "P3 sex 4/12 17:52 (retomada)",
+   "termina": "P6 qua 16/12 17:52"
   }
  ],
  "historico": [
@@ -179,10 +171,11 @@
    "media_id": "18119561831019659"
   }
  ],
- "ultimo_estilo": "cartela",
+ "ultimo_estilo": "andar",
  "concluidas": [
   "cidade-sirene",
-  "elevador"
+  "elevador",
+  "o-sombra-da-sala-12"
  ],
  "fila_novas": [
   {
@@ -202,47 +195,274 @@
   }
  ],
  "semana_economica": "substituída pelo cronograma_semanal de 30/11 22h",
- "contos": [],
+ "contos": [
+  {
+   "slug": "o-bolo-da-vo-nena",
+   "titulo": "O Bolo da Vó Nena",
+   "data": "2026-12-02",
+   "resumo": "Neta derruba o bolo dos 80 anos da vó 2 h antes da festa; o prédio ajuda e o menino que a vó alimentava há 20 anos chega com um bolo feito com a receita dela."
+  }
+ ],
  "cronograma_semanal": {
-  "definido_em": "2026-11-30 22h (vale a partir de 2026-12-01)",
+  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3)",
   "posts": {
    "seg": [
-    "17:52 2D-A"
+    "17:52 série 2D"
    ],
    "ter": [
-    "17:52 2D-A"
+    "17:52 série 2D"
    ],
    "qua": [
     "14:52 conto",
-    "17:52 2D-A"
+    "17:52 série 2D"
    ],
    "qui": [
-    "17:52 2D-A",
+    "17:52 série 2D",
     "21:52 Téo 3D (fora da fábrica)"
    ],
    "sex": [
-    "11:52 2D-B",
-    "17:52 2D-A"
+    "11:52 série 2D",
+    "17:52 série 2D"
    ],
    "sab": [
-    "11:52 2D-B",
+    "11:52 série 2D",
     "14:52 conto",
-    "17:52 2D-A"
+    "17:52 série 2D"
    ],
    "dom": [
-    "11:52 2D-B",
-    "17:52 2D-A",
+    "11:52 série 2D",
+    "17:52 série 2D",
     "21:52 Téo 3D (fora da fábrica)"
    ]
   },
-  "regra": "Só existem fichas nesses horários (Brasília). Nunca 20:52. Cada série segue 1 parte por vez no seu slot até o fim, com final feliz. Nenhuma série é abandonada: quando um slot fica livre, entra a próxima de fila_series (retomando da parte onde parou). Téo 3D: não criar ficha, não usar personagens nem o nome 'Téo' no 2D.",
-  "2D-A_17:52_todo_dia": "terça 1/12: o-sombra-da-sala-12 P6 (final); de quarta 2/12 em diante: linda-ate-sabado (meta) até bater a meta",
-  "2D-B_11:52_sex_sab_dom": "o-teleferico-parou: P2 sex 4/12, P3 sáb 5/12, P4 dom 6/12, P5 sex 11/12, P6 sáb 12/12",
-  "fila_series": [
-   "a-ponte-caida (retoma na P2)",
-   "ultimo-onibus (retoma na P3)",
-   "apagao-as-21h07 (estreia)",
-   "trancado-no-shopping (estreia)"
-  ]
- }
+  "regra": "Horário de Brasília; nunca 08:52 nem 20:52. Séries 2D em RODÍZIO: nunca a mesma série em 2 posts 2D seguidos nem 2 vezes no mesmo dia. Estreias espalhadas (~1 a cada 6 dias); finais nunca vários no mesmo dia. Parte que falhar vai para o próximo post livre e o rodízio anda (atualizar 'calendario'). ANTERIORMENTE obrigatório nas partes 2+; chamada final 'Segue pra não perder a Parte N+1' (nunca 'em até 24h'/'amanhã' sem o calendário confirmar). Linda termina na P6 (18/12). Téo 3D: sem ficha, sem personagens nem nome 'Téo' no 2D.",
+  "por_que": "Insights até 30/11: Partes 1 rendem 1.4–1.6 mil views e partes 2+ 129–315 → estreias espalhadas; alcance de não seguidores ~0 em dia sem post → todo dia tem post; público quase todo de não seguidores e horário não explicou desempenho → distância entre partes pesa pouco com ANTERIORMENTE; finais sem alcance extra → finais espalhados.",
+  "ativas": [
+   "linda-ate-sabado",
+   "a-ponte-caida",
+   "o-teleferico-parou",
+   "ultimo-onibus"
+  ],
+  "estreias_futuras": [
+   "apagao-as-21h07 (5/12)",
+   "trancado-no-shopping (11/12)"
+  ],
+  "aviso_fila": "A fila de histórias novas acaba em 23/12: a partir de 10/12, se o dono não liberar história nova, avisar no resumo.",
+  "calendario": {
+   "2026-12-02": {
+    "14:52": {
+     "historia": "o-bolo-da-vo-nena",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
+    },
+    "17:52": {
+     "historia": "linda-ate-sabado",
+     "parte": 2
+    }
+   },
+   "2026-12-03": {
+    "17:52": {
+     "historia": "a-ponte-caida",
+     "parte": 2,
+     "obs": "retomada"
+    }
+   },
+   "2026-12-04": {
+    "11:52": {
+     "historia": "o-teleferico-parou",
+     "parte": 2
+    },
+    "17:52": {
+     "historia": "ultimo-onibus",
+     "parte": 3,
+     "obs": "retomada"
+    }
+   },
+   "2026-12-05": {
+    "11:52": {
+     "historia": "apagao-as-21h07",
+     "parte": 1,
+     "obs": "ESTREIA"
+    },
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
+    },
+    "17:52": {
+     "historia": "linda-ate-sabado",
+     "parte": 3
+    }
+   },
+   "2026-12-06": {
+    "11:52": {
+     "historia": "a-ponte-caida",
+     "parte": 3
+    },
+    "17:52": {
+     "historia": "o-teleferico-parou",
+     "parte": 3
+    }
+   },
+   "2026-12-07": {
+    "17:52": {
+     "historia": "ultimo-onibus",
+     "parte": 4
+    }
+   },
+   "2026-12-08": {
+    "17:52": {
+     "historia": "apagao-as-21h07",
+     "parte": 2
+    }
+   },
+   "2026-12-09": {
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
+    },
+    "17:52": {
+     "historia": "linda-ate-sabado",
+     "parte": 4
+    }
+   },
+   "2026-12-10": {
+    "17:52": {
+     "historia": "a-ponte-caida",
+     "parte": 4
+    }
+   },
+   "2026-12-11": {
+    "11:52": {
+     "historia": "trancado-no-shopping",
+     "parte": 1,
+     "obs": "ESTREIA"
+    },
+    "17:52": {
+     "historia": "o-teleferico-parou",
+     "parte": 4
+    }
+   },
+   "2026-12-12": {
+    "11:52": {
+     "historia": "ultimo-onibus",
+     "parte": 5
+    },
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
+    },
+    "17:52": {
+     "historia": "apagao-as-21h07",
+     "parte": 3
+    }
+   },
+   "2026-12-13": {
+    "11:52": {
+     "historia": "linda-ate-sabado",
+     "parte": 5
+    },
+    "17:52": {
+     "historia": "a-ponte-caida",
+     "parte": 5
+    }
+   },
+   "2026-12-14": {
+    "17:52": {
+     "historia": "trancado-no-shopping",
+     "parte": 2
+    }
+   },
+   "2026-12-15": {
+    "17:52": {
+     "historia": "o-teleferico-parou",
+     "parte": 5
+    }
+   },
+   "2026-12-16": {
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
+    },
+    "17:52": {
+     "historia": "ultimo-onibus",
+     "parte": 6,
+     "obs": "FINAL"
+    }
+   },
+   "2026-12-17": {
+    "17:52": {
+     "historia": "apagao-as-21h07",
+     "parte": 4
+    }
+   },
+   "2026-12-18": {
+    "11:52": {
+     "historia": "linda-ate-sabado",
+     "parte": 6,
+     "obs": "FINAL"
+    },
+    "17:52": {
+     "historia": "a-ponte-caida",
+     "parte": 6,
+     "obs": "FINAL"
+    }
+   },
+   "2026-12-19": {
+    "11:52": {
+     "historia": "trancado-no-shopping",
+     "parte": 3
+    },
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
+    },
+    "17:52": {
+     "historia": "o-teleferico-parou",
+     "parte": 6,
+     "obs": "FINAL"
+    }
+   },
+   "2026-12-20": {
+    "11:52": {
+     "historia": "apagao-as-21h07",
+     "parte": 5
+    },
+    "17:52": {
+     "historia": "trancado-no-shopping",
+     "parte": 4
+    }
+   },
+   "2026-12-21": {
+    "17:52": {
+     "historia": "apagao-as-21h07",
+     "parte": 6,
+     "obs": "FINAL"
+    }
+   },
+   "2026-12-22": {
+    "17:52": {
+     "historia": "trancado-no-shopping",
+     "parte": 5
+    }
+   },
+   "2026-12-23": {
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
+    },
+    "17:52": {
+     "historia": "trancado-no-shopping",
+     "parte": 6,
+     "obs": "FINAL"
+    }
+   }
+  }
+ },
+ "obs_estilo": "1/12: o conto O Bolo da Vó Nena usou 'andar'; a próxima história nova (Apagão às 21h07, estreia 5/12) usa 'cartela'."
 }

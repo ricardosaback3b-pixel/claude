@@ -284,13 +284,29 @@ Quando AMANHÃ for QUARTA-FEIRA ou SÁBADO (Brasília), o Planejamento cria, al�
 - Ficha 1452.json: status "planejado", historia, parte 1, horario "14:52", tipo "unica", votacao false, `"em_breve": {"pulado": "conto: sem cartaz EM BREVE; a tarefa Conto 2 posta o story NOVA HISTÓRIA ao publicar"}`, e o pré-roteiro completo (cenas, falas, cenários, personagens, legenda, texto da capa).
 - No resumo do Planejamento, inclua a linha do conto (14:52 → título, 1ª frase do gancho).
 
-## Cronograma semanal (regra do dono, 30/11 22h; vale por cima de horários antigos deste manual)
-Horários de Brasília. Só existem posts 2D (e fichas) nestes horários:
-- Segunda e terça: 17:52 (2D-A).
-- Quarta: 14:52 (conto) + 17:52 (2D-A).
-- Quinta: 17:52 (2D-A). O Téo 3D das 21:52 é feito fora da fábrica.
-- Sexta: 11:52 (2D-B) + 17:52 (2D-A).
-- Sábado: 11:52 (2D-B) + 14:52 (conto) + 17:52 (2D-A).
-- Domingo: 11:52 (2D-B) + 17:52 (2D-A). Téo 3D às 21:52 (fora da fábrica).
-Nunca há post às 8:52 nem às 20:52. Se uma tarefa rodar num dia/horário sem post previsto e sem ficha, ela para na hora, sem criar nada.
-Nenhuma série é abandonada: cada uma termina com final feliz. Quando o slot 2D-A ou 2D-B fica livre, entra a próxima de estado.json > cronograma_semanal > fila_series, retomando da parte onde parou (A Ponte Caída, O Último Ônibus, depois as histórias novas da fila). Com "ANTERIORMENTE" sempre nas partes 2+.
+## Cronograma semanal (regras do dono, 1/12; vale por cima de horários antigos deste manual)
+Horários de Brasília. Posts por dia (contando contos e Téo 3D):
+- Segunda e terça: 1 (17:52 série 2D).
+- Quarta: 2 (14:52 conto + 17:52 série 2D).
+- Quinta: 2 (17:52 série 2D + 21:52 Téo 3D, feito fora da fábrica).
+- Sexta: 2 (11:52 + 17:52 séries 2D).
+- Sábado: 3 (11:52 série 2D + 14:52 conto + 17:52 série 2D).
+- Domingo: 3 (11:52 série 2D + 17:52 série 2D + 21:52 Téo 3D, fora da fábrica).
+Nunca há post às 08:52 nem às 20:52. Se uma tarefa rodar num dia/horário sem post previsto e sem ficha, ela para na hora, sem criar nada.
+- **Rodízio:** várias séries 2D correm ao mesmo tempo e se revezam; nunca a mesma série em 2 posts 2D seguidos nem 2 vezes no mesmo dia. O calendário (data → horário → história/parte) fica em `estado.json > cronograma_semanal > calendario` e em PLANO.md; o Planejamento segue o calendário toda noite.
+- **Por quê (insights até 30/11):** Partes 1 rendem muito mais que partes 2+ → estreias espalhadas (uma nova série a cada ~6 dias); sem post o alcance de não seguidores vai a ~0 → todo dia tem post; público quase todo de não seguidores → a distância entre partes pesa pouco com o ANTERIORMENTE; finais não trazem alcance extra → finais espalhados, nunca vários no mesmo dia.
+- Como as partes de uma série ficam a 2–5 dias de distância, o ANTERIORMENTE é obrigatório em toda parte 2+ e reconta o essencial para quem nunca viu; a legenda diz "Parte N" e a chamada final convida a seguir para não perder a próxima parte (nunca "em até 24h" nem "amanhã", a não ser que o calendário confirme).
+- Parte que falhar vai para o próximo post livre e o resto do rodízio anda (nada é pulado, nunca 2 partes da mesma série seguidas); atualize o calendário.
+- Linda Até Sábado termina na P6 (dia do casamento na história) com o final feliz, mesmo que o saldo real não bata a meta (quem sabe mais completa o que falta; barra "META BATIDA").
+- Retomadas continuam exatamente de onde pararam (mesmo elenco e vozes); estreias seguem a fila de histórias novas. Quando a fila acabar, avisar o dono no resumo para liberar história nova.
+- Fichas: só para os horários 2D de amanhã (seg–qui 1752; sex/sáb/dom 1152 + 1752) e, quando amanhã for quarta ou sábado, 1452 (conto). Téo 3D: sem ficha, sem personagens nem o nome "Téo" nas histórias 2D.
+Nenhuma série é abandonada: cada uma termina com final feliz.
+
+## Contexto antes do pedido (regra do dono, 1/12)
+Vale por cima de qualquer regra deste manual (inclusive "Histórias de META", R1 e a regra 1 dos virais) quando falam de saldo ou interação no começo do vídeo. O dono achou a Linda P1 "horrível e sem sentido" porque aos 4 s ela já pedia curtida; as referências virais (Dona Cida, que precisa de minutos para ver a formatura do filho; Lia, que só fala as palavras que comentam pra ela) contam a história primeiro e só pedem ajuda depois.
+1. Nunca abra o vídeo com pedido de curtida/comentário/compartilhamento, valores da interação, saldo ou "vocês me deram". O 1º quadro, o banner de 0,0 s e as cenas até ~55% da duração contam a HISTÓRIA: quem é, o que quer, o que perdeu, o problema novo (com o prazo na tela).
+2. O pedido ao público vem SÓ depois de ~55% do vídeo, como resposta a um problema que a história mostrou (ninguém mais pôde ajudar → "aqui, vocês podem"), num bloco curto (2–3 cenas): a regra (curtida/comentário/compartilhar) + o saldo real + uma BARRA DE PROGRESSO na tela ("R$ X / R$ 400" ou equivalente; `cena.barra` em tools/sobreposicoes.py). Depois, a escolha A/B ou o pedido concreto e o cartão final.
+3. Na META: o banner de 0,0 s é da história (convite, prazo, mensagem), nunca o saldo; o "Vocês me deram R$ X ontem" sai da abertura e vai para esse bloco do pedido. Partes 2+: gancho → ANTERIORMENTE → história → pedido. Legenda: linha 1 = gancho da HISTÓRIA (não o saldo); os valores vêm depois.
+4. Histórias novas com interação do público: prefira uma moeda do próprio mundo (minutos, palavras, coragem, luz...) em vez de dinheiro, com a regra do mundo na 1ª frase ("Nesse mundo..."), 3–4 exemplos rápidos de outras pessoas e só depois o protagonista. Nunca soar como pedido de esmola.
+5. Última frase = pergunta aberta ("Ela chega linda?") + a chamada.
+Toda ficha registra `"contexto_antes_do_pedido": "pedido em ~X s de Y s"`.

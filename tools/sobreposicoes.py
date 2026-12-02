@@ -13,6 +13,10 @@ O que dá para pôr no roteiro (tudo opcional; sem esses campos o vídeo sai igu
   script.cartao_escolha = {"a": "ESCADA · 40 degraus", "b": "JANELA · 3 m"}
       -> R5: cartão final "O QUE VOCÊ FARIA?" com botão A vermelho, B azul e "Comenta aqui embaixo ↓"
          no lugar da tela final (o vídeo termina ali).
+  cena.barra = {"saldo": "R$ 87", "meta": 400, "y": 1250, "cor": [20, 140, 60]}
+      -> BARRA DE PROGRESSO da história de META (regra do dono 1/12, só no bloco do pedido, depois de ~55%):
+         trilho com o preenchimento proporcional e "R$ 87 / R$ 400" em cima (y em pixels do fundo).
+         "saldo" aceita texto ("R$ 1.230") ou número; "titulo" opcional em cima da barra.
   cena.anteriormente = true
       -> bloco "ANTERIORMENTE..." (pedido do dono 30/11, partes 2+): filtro sépia leve + faixa
          "ANTERIORMENTE" no topo. Use em 3–4 cenas curtas logo depois da cena 1 (gancho), máx. 5 s no total.
@@ -88,6 +92,43 @@ def etiqueta_img(texto, cor=(200, 20, 40)):
     d.polygon([(w / 2 - 24, h - 3), (w / 2 + 24, h - 3), (w / 2, h + 32)], fill=(255, 255, 255))
     d.polygon([(w / 2 - 15, h - 6), (w / 2 + 15, h - 6), (w / 2, h + 20)], fill=tuple(cor))
     d.text((w / 2, h / 2 + 2), texto.upper(), font=f, fill=(255, 255, 255), anchor="mm")
+    return im
+
+
+def _num(v):
+    if isinstance(v, (int, float)):
+        return float(v)
+    dig = "".join(ch for ch in str(v).split(",")[0] if ch.isdigit())
+    return float(dig) if dig else 0.0
+
+
+def barra_img(saldo, meta, titulo="", cor=(20, 140, 60), largura=1000):
+    """Barra de progresso da META: '{saldo} / R$ meta' em cima e o preenchimento proporcional."""
+    atual, total = _num(saldo), max(1.0, _num(meta))
+    frac = max(0.0, min(1.0, atual / total))
+    txt_s = saldo if isinstance(saldo, str) else "R$ " + f"{int(atual):,}".replace(",", ".")
+    txt_m = meta if isinstance(meta, str) else "R$ " + f"{int(total):,}".replace(",", ".")
+    ft = _f(engine.ANTON, 78)
+    fh = _f(engine.MONT, 40, True)
+    h_tit = 56 if titulo else 0
+    w, h = largura, h_tit + 104 + 120
+    im = Image.new("RGBA", (w + 20, h + 20), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, w + 19, h + 19], 40, fill=(10, 10, 14, 200))
+    y = 18
+    if titulo:
+        d.text((w / 2 + 10, y + 22), titulo.upper(), font=fh, fill=(255, 255, 255), anchor="mm")
+        y += h_tit
+    d.text((w / 2 + 10, y + 46), f"{txt_s.upper()} / {txt_m.upper()}", font=ft, fill=(255, 255, 255), anchor="mm",
+           stroke_width=4, stroke_fill=(0, 0, 0))
+    y += 104
+    x0, x1 = 40, w - 20
+    d.rounded_rectangle([x0, y, x1, y + 80], 40, fill=(235, 235, 235), outline=(255, 255, 255), width=5)
+    if frac > 0:
+        xf = x0 + max(80, (x1 - x0) * frac)
+        d.rounded_rectangle([x0, y, xf, y + 80], 40, fill=tuple(cor))
+    d.text(((x0 + x1) / 2, y + 40), f"{int(round(frac * 100))}%", font=_f(engine.ANTON, 56), fill=(30, 30, 30),
+           anchor="mm")
     return im
 
 
@@ -184,6 +225,16 @@ def instalar():
                 x = int(min(max(e.get("x", bw / 2) - et.width / 2, 20), bw - et.width - 20))
                 y = int(min(max(e.get("y", bh / 3) - et.height, 20), bh - et.height - 20))
                 img.alpha_composite(et, (x, y))
+            img = img.convert("RGB")
+        if sc.get("barra"):
+            b = sc["barra"]
+            img = img.convert("RGBA")
+            bw, bh = img.size
+            bi = barra_img(b.get("saldo", 0), b.get("meta", 400), b.get("titulo", ""),
+                           tuple(b.get("cor", (20, 140, 60))))
+            x = int((bw - bi.width) / 2)
+            y = int(min(max(b.get("y", bh * 0.57) - bi.height / 2, 20), bh - bi.height - 20))
+            img.alpha_composite(bi, (x, y))
             img = img.convert("RGB")
         return img
 

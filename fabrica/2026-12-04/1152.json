@@ -931,5 +931,6 @@
       ]
     }
   },
-  "problemas": []
+  "problemas": [],
+  "contexto_antes_do_pedido": "sem pedido de interação no meio; só 'Comenta A ou B' + cartão na última cena (~95%)"
 }

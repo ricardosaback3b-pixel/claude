@@ -640,7 +640,8 @@
         "scale": 0.95
        }
       ],
-      "text": "A Vanessa vendeu a *minha receita*."
+      "text": "Ela vendeu *minha receita*.",
+      "hold": -0.25
      },
      {
       "bg": "escuro",
@@ -651,25 +652,13 @@
        "title": "CONVITE",
        "lines": [
         "Vanessa & Ruan",
-        "!SÁBADO · 16H"
+        "!SÁBADO · 16H",
+        "Me perdoa? — V."
        ],
        "y": 640
       },
-      "text": "Agora ela casa. *Sábado*, quatro da tarde."
-     },
-     {
-      "bg": "escuro",
-      "cam": "in",
-      "anteriormente": true,
-      "prop": {
-       "type": "bilhete",
-       "lines": [
-        "!Me perdoa? — V."
-       ],
-       "y": 820,
-       "grande": true
-      },
-      "text": "E no verso: *me perdoa*?"
+      "text": "Casa sábado. E pede *perdão*.",
+      "hold": -0.25
      },
      {
       "bg": "lanchonete",
@@ -692,7 +681,8 @@
         "mouth": "triste"
        }
       ],
-      "text": "E eu, com *zero reais*."
+      "text": "E eu? *Zero reais*.",
+      "hold": -0.25
      },
      {
       "bg": "sala_estar",

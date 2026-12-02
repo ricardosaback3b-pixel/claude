@@ -148,105 +148,100 @@
    {
     "cena": 2,
     "personagem": "TATI",
-    "texto": "A Vanessa vendeu a *minha receita*."
+    "texto": "Ela vendeu *minha receita*."
    },
    {
     "cena": 3,
     "personagem": "TATI",
-    "texto": "Agora ela casa. *Sábado*, quatro da tarde."
+    "texto": "Casa sábado. E pede *perdão*."
    },
    {
     "cena": 4,
     "personagem": "TATI",
-    "texto": "E no verso: *me perdoa*?"
+    "texto": "E eu? *Zero reais*."
    },
    {
     "cena": 5,
     "personagem": "TATI",
-    "texto": "E eu, com *zero reais*."
-   },
-   {
-    "cena": 6,
-    "personagem": "TATI",
     "texto": "Fui direto no brechó da Kel. *Vestido primeiro*."
    },
    {
-    "cena": 7,
+    "cena": 6,
     "personagem": "KEL",
     "texto": "Esse aqui. *Cento e cinquenta*."
    },
    {
-    "cena": 8,
+    "cena": 7,
     "personagem": "TATI",
     "texto": "Kel, *não dá cento e cinquenta*."
    },
    {
-    "cena": 9,
+    "cena": 8,
     "personagem": "KEL",
     "texto": "Seguro até sábado. *Nem um dia a mais*."
    },
    {
-    "cena": 10,
+    "cena": 9,
     "personagem": "TATI",
     "texto": "Vestido azul. Do meu *tamanho*."
    },
    {
-    "cena": 11,
+    "cena": 10,
     "personagem": "TATI",
     "texto": "Mas esse cabelo... *socorro*."
    },
    {
-    "cena": 12,
+    "cena": 11,
     "personagem": "TATI",
     "texto": "Aí o celular vibrou. *Era ela*."
    },
    {
-    "cena": 13,
+    "cena": 12,
     "personagem": "TATI",
     "texto": "Do lado *dela*?"
    },
    {
-    "cena": 14,
+    "cena": 13,
     "personagem": "KEL",
     "texto": "Ela comprou aqui ontem."
    },
    {
-    "cena": 15,
+    "cena": 14,
     "personagem": "KEL",
     "texto": "*Perguntou de você*."
    },
    {
-    "cena": 16,
+    "cena": 15,
     "personagem": "TATI",
     "texto": "E se eu chegar lá *e travar*?"
    },
    {
-    "cena": 17,
+    "cena": 16,
     "personagem": "KEL",
     "texto": "Quer chegar linda? *Sozinha não dá*."
    },
    {
-    "cena": 18,
+    "cena": 17,
     "personagem": "TATI",
     "texto": "Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*."
    },
    {
-    "cena": 19,
+    "cena": 18,
     "personagem": "TATI",
     "texto": "Ontem vocês me deram *quatro reais*. É *tudo* que eu tenho."
    },
    {
-    "cena": 20,
+    "cena": 19,
     "personagem": "TATI",
     "texto": "A: cabelo com a Rose. Mas o sapato *fica pra depois*."
    },
    {
-    "cena": 21,
+    "cena": 20,
     "personagem": "TATI",
     "texto": "B: sapato agora. E o cabelo *na última hora*."
    },
    {
-    "cena": 22,
+    "cena": 21,
     "personagem": "TATI",
     "texto": "Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*."
    }

@@ -1,7 +1,7 @@
 {
  "data": "2026-12-02",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · contexto antes do pedido 1/12",
  "criado_em": "2026-12-01T00:50:00Z",
  "horario": "17:52",
@@ -17,7 +17,7 @@
  "versoes": {
   "A": {
    "resumo": "Escolha A (cabelo): Dona Rose corta o cabelo da Tati (pago ou fiado, conforme o saldo real); Tati se reconhece no espelho; mensagem da Vanessa: 'confirma até amanhã? guardei um lugar do meu lado'; Rose (quem sabe mais): 'ela veio aqui ontem, perguntou de você'. Depois (bloco do pedido, ~57%): Rose/Kel 'sozinha não dá', Tati explica a regra olhando pra câmera e mostra o saldo real com barra. Votação: sapato R$ 60 x vestido R$ 150.",
-   "anteriormente": "cenas 2–5 (sépia, ~1,2 s cada, ~4,8 s): Vanessa vendeu a receita · casa sábado 16h · verso 'me perdoa?' · e eu, com zero reais",
+   "anteriormente": "cenas 2–4 (sépia, 3,04–7,79 s = 4,75 s): Ela vendeu minha receita · Casa sábado. E pede perdão (convite + Me perdoa? — V.) · E eu? Zero reais",
    "momento_zoom_tensao": "cenas 1, 11, 12, 13, 14",
    "cenas_relogio": "banner do convite 'Faltam 4 dias.' (0,0 s); bg banheiro '4 DIAS'; celular 'TER · 18:40'; placa 'FALTAM 4 DIAS' + etiqueta 'FALTAM {FALTA}' + barra '{SALDO} / R$ 400' no bloco do pedido; etiquetas A/B com preço",
    "cena_celular_papel": "mensagem da Vanessa no celular ('Tati, confirma até amanhã? Guardei um lugar do meu lado.')",
@@ -102,7 +102,8 @@
         "scale": 0.95
        }
       ],
-      "text": "A Vanessa vendeu a *minha receita*."
+      "text": "Ela vendeu *minha receita*.",
+      "hold": -0.25
      },
      {
       "bg": "escuro",
@@ -113,25 +114,13 @@
        "title": "CONVITE",
        "lines": [
         "Vanessa & Ruan",
-        "!SÁBADO · 16H"
+        "!SÁBADO · 16H",
+        "Me perdoa? — V."
        ],
        "y": 640
       },
-      "text": "Agora ela casa. *Sábado*, quatro da tarde."
-     },
-     {
-      "bg": "escuro",
-      "cam": "in",
-      "anteriormente": true,
-      "prop": {
-       "type": "bilhete",
-       "lines": [
-        "!Me perdoa? — V."
-       ],
-       "y": 820,
-       "grande": true
-      },
-      "text": "E no verso: *me perdoa*?"
+      "text": "Casa sábado. E pede *perdão*.",
+      "hold": -0.25
      },
      {
       "bg": "lanchonete",
@@ -154,7 +143,8 @@
         "mouth": "triste"
        }
       ],
-      "text": "E eu, com *zero reais*."
+      "text": "E eu? *Zero reais*.",
+      "hold": -0.25
      },
      {
       "bg": "sala_estar",
@@ -713,11 +703,11 @@
     },
     "sem_total": true
    },
-   "cenas": 22,
+   "cenas": 21,
    "palavras": 143,
    "roteiro": "1 banheiro | Faltam *quatro dias* pro casamento da Vanessa.\n2 cozinha | A Vanessa vendeu a *minha receita*.\n3 escuro | Agora ela casa. *Sábado*, quatro da tarde.\n4 escuro | E no verso: *me perdoa*?\n5 lanchonete | E eu, com *zero reais*.\n6 sala_estar | Fui direto na Dona Rose. *Cabelo primeiro*.\n7 sala_estar | ROSE: Senta aí. *Hoje eu te salvo*.\n8 sala_estar | TATI: Rose, *não dá oitenta*.\n9 sala_estar | ROSE: Corto fiado. *Me paga depois*.\n10 sala_estar | Quarenta minutos de tesoura. *Sem espelho*.\n11 banheiro | TATI: Essa sou *eu*?\n12 escuro | Aí o celular vibrou. *Era ela*.\n13 banheiro | TATI: Do lado *dela*?\n14 sala_estar | ROSE: Ela veio aqui ontem.\n15 sala_estar | ROSE: *Perguntou de você*.\n16 banheiro | TATI: E se eu chegar lá *e travar*?\n17 sala_estar | ROSE: Quer chegar linda? *Sozinha não dá*.\n18 lanchonete | TATI: Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*.\n19 lanchonete | Ontem vocês me deram *quatro reais*. É *tudo* que eu tenho.\n20 brecho | A: sapato agora. Mas o vestido *pode não dar*.\n21 brecho | B: guarda pro vestido. E vai de *tênis velho*?\n22 lanchonete | Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*.\n",
    "bloco_pedido": "cenas 15–17: Rose/Kel 'Quer chegar linda? Sozinha não dá.' → Tati olhando pra câmera com as regras (etiquetas verdes) → 'Ontem vocês me deram {GANHO}. Tenho {SALDO}.' com BARRA '{SALDO} / R$ 400' + placa FALTAM 4 DIAS + etiqueta FALTAM {FALTA}",
-   "contexto_antes_do_pedido": "pedido em ~34 s de 57.0 s (bloco abre com 'Rose: Quer chegar linda? Sozinha não dá.'; regras + barra em ~36 s, ~62%)",
+   "contexto_antes_do_pedido": "ok, pedido em 32,1 s de 53,1 s (60%; \"Sozinha não dá\" em 29,8 s = 56%)",
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/parte2A.mp4",
    "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/capa2A.jpg",
    "capa": {
@@ -725,11 +715,11 @@
     "parte": "Parte 2",
     "cover_text": "Um lugar do lado dela"
    },
-   "duracao": "57.0"
+   "duracao": "53.1"
   },
   "B": {
    "resumo": "Escolha B (vestido): Kel separa/vende o vestido azul (pago ou seguro até sábado, conforme o saldo real); o cabelo ainda é um socorro; mensagem da Vanessa 'guardei um lugar do meu lado'; Kel (quem sabe mais): 'ela comprou aqui ontem, perguntou de você'. Depois (bloco do pedido, ~57%): Rose/Kel 'sozinha não dá', Tati explica a regra olhando pra câmera e mostra o saldo real com barra. Votação: cabelo R$ 80 x sapato R$ 60.",
-   "anteriormente": "cenas 2–5 (sépia, ~1,2 s cada, ~4,8 s): Vanessa vendeu a receita · casa sábado 16h · verso 'me perdoa?' · e eu, com zero reais",
+   "anteriormente": "cenas 2–4 (sépia, 3,04–7,79 s = 4,75 s): Ela vendeu minha receita · Casa sábado. E pede perdão (convite + Me perdoa? — V.) · E eu? Zero reais",
    "momento_zoom_tensao": "cenas 1, 11, 12, 13, 14",
    "cenas_relogio": "banner do convite 'Faltam 4 dias.' (0,0 s); bg banheiro '4 DIAS'; celular 'TER · 18:40'; placa 'FALTAM 4 DIAS' + etiqueta 'FALTAM {FALTA}' + barra '{SALDO} / R$ 400' no bloco do pedido; etiquetas A/B com preço",
    "cena_celular_papel": "mensagem da Vanessa no celular ('Tati, confirma até amanhã? Guardei um lugar do meu lado.')",
@@ -814,7 +804,8 @@
         "scale": 0.95
        }
       ],
-      "text": "A Vanessa vendeu a *minha receita*."
+      "text": "Ela vendeu *minha receita*.",
+      "hold": -0.25
      },
      {
       "bg": "escuro",
@@ -825,25 +816,13 @@
        "title": "CONVITE",
        "lines": [
         "Vanessa & Ruan",
-        "!SÁBADO · 16H"
+        "!SÁBADO · 16H",
+        "Me perdoa? — V."
        ],
        "y": 640
       },
-      "text": "Agora ela casa. *Sábado*, quatro da tarde."
-     },
-     {
-      "bg": "escuro",
-      "cam": "in",
-      "anteriormente": true,
-      "prop": {
-       "type": "bilhete",
-       "lines": [
-        "!Me perdoa? — V."
-       ],
-       "y": 820,
-       "grande": true
-      },
-      "text": "E no verso: *me perdoa*?"
+      "text": "Casa sábado. E pede *perdão*.",
+      "hold": -0.25
      },
      {
       "bg": "lanchonete",
@@ -866,7 +845,8 @@
         "mouth": "triste"
        }
       ],
-      "text": "E eu, com *zero reais*."
+      "text": "E eu? *Zero reais*.",
+      "hold": -0.25
      },
      {
       "bg": "brecho",
@@ -1425,11 +1405,11 @@
     },
     "sem_total": true
    },
-   "cenas": 22,
+   "cenas": 21,
    "palavras": 135,
    "roteiro": "1 banheiro | Faltam *quatro dias* pro casamento da Vanessa.\n2 cozinha | A Vanessa vendeu a *minha receita*.\n3 escuro | Agora ela casa. *Sábado*, quatro da tarde.\n4 escuro | E no verso: *me perdoa*?\n5 lanchonete | E eu, com *zero reais*.\n6 brecho | Fui direto no brechó da Kel. *Vestido primeiro*.\n7 brecho | KEL: Esse aqui. *Cento e cinquenta*.\n8 brecho | TATI: Kel, *não dá cento e cinquenta*.\n9 brecho | KEL: Seguro até sábado. *Nem um dia a mais*.\n10 brecho | Vestido azul. Do meu *tamanho*.\n11 banheiro | TATI: Mas esse cabelo... *socorro*.\n12 escuro | Aí o celular vibrou. *Era ela*.\n13 banheiro | TATI: Do lado *dela*?\n14 brecho | KEL: Ela comprou aqui ontem.\n15 brecho | KEL: *Perguntou de você*.\n16 banheiro | TATI: E se eu chegar lá *e travar*?\n17 brecho | KEL: Quer chegar linda? *Sozinha não dá*.\n18 lanchonete | TATI: Mas eu tenho *vocês*. Curtida, um real. Comentário, cinco. Compartilhar, *vinte*.\n19 lanchonete | Ontem vocês me deram *quatro reais*. É *tudo* que eu tenho.\n20 sala_estar | A: cabelo com a Rose. Mas o sapato *fica pra depois*.\n21 brecho | B: sapato agora. E o cabelo *na última hora*.\n22 lanchonete | Ela guardou um lugar pra mim. Eu chego *linda*? Comenta *A ou B*.\n",
    "bloco_pedido": "cenas 15–17: Rose/Kel 'Quer chegar linda? Sozinha não dá.' → Tati olhando pra câmera com as regras (etiquetas verdes) → 'Ontem vocês me deram {GANHO}. Tenho {SALDO}.' com BARRA '{SALDO} / R$ 400' + placa FALTAM 4 DIAS + etiqueta FALTAM {FALTA}",
-   "contexto_antes_do_pedido": "pedido em ~35 s de 58.2 s (bloco abre com 'Kel: Quer chegar linda? Sozinha não dá.'; regras + barra em ~36 s, ~62%)",
+   "contexto_antes_do_pedido": "ok, pedido em 32,7 s de 54,2 s (60%; \"Sozinha não dá\" em 30,5 s = 56%)",
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/parte2B.mp4",
    "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/capa2B.jpg",
    "capa": {
@@ -1437,14 +1417,14 @@
     "parte": "Parte 2",
     "cover_text": "Um lugar do lado dela"
    },
-   "duracao": "58.2"
+   "duracao": "54.2"
   }
  },
  "problemas": [
   "Leve: Windsor devolve curtidas/comentários null; o saldo pode ficar em R$ 0. A história funciona (fiado/seguro; barra vazia com 'se_ganho_zero'), mas a meta não avança sem dado real.",
   "Produção: Windsor ainda devolve media_total_like_count null; curtidas lidas em media_like_count (4). Saldo real R$ 4. Vídeos sem o '/6' no selo (pedido do Planejamento)."
  ],
- "contexto_antes_do_pedido": "pedido em ~34 s de 57 s (A) / ~35 s de 58 s (B); nada de saldo ou pedido antes; 'R$ 4' só no bloco do pedido com a barra",
+ "contexto_antes_do_pedido": "corrigido/ok: pedido em 32,1 s de 53,1 s (A) / 32,7 s de 54,2 s (B); banner de 0,0 s = convite; saldo R$ 4 só no bloco com barra",
  "revisado_em": "2026-12-02T00:55:00Z",
  "em_breve": {
   "postado_em": "2026-12-02T07:19:00-03:00",
@@ -1479,12 +1459,67 @@
  },
  "regras_virais": "Mantidos: banner do convite em 0,0 s (R1), falas curtas, câmera sempre em movimento, celular com a mensagem da Vanessa, virada de quem sabe mais (Rose/Kel: 'ela veio/comprou aqui ontem'), etiquetas com preço nas opções A/B, cartão final 'O QUE VOCÊ FARIA?', 'Manda pra amiga...'. Ajustes: saldo real R$ 4 → variantes 'fiado' (A: Rose corta fiado) / 'seguro até sábado' (B: Kel segura o vestido); fala do saldo 'Ontem vocês me deram quatro reais. É tudo que eu tenho.' (ganho ≠ 0, então sem 'barra vazia'); placa FALTAM 4 DIAS do bloco do pedido saiu porque o prazo agora está no placar fixo; selo 'PARTE 2' sem '/6'. 143 palavras / 22 cenas (R6 permite menos de 190).",
  "estilo_v1_v7": {
-  "V1": "aplicado: etiquetas CABELO PRIMEIRO, CORTE · R$ 80, FIADO · TATI R$ 80, CABELO · R$ 80 · FIADO, VANESSA VEIO ONTEM (B: VESTIDO PRIMEIRO, VESTIDO AZUL · R$ 150, SEGURO ATÉ SÁBADO, VESTIDO · R$ 150 · SEPARADO, VANESSA COMPROU ONTEM) + convite, bilhete, celular, espelho escrito, barra; nunca 2 cenas seguidas só com personagem parado",
-  "V2": "aplicado: placar fixo no topo 'TER · 18H → 18:35 → 18:40 → 19H · FALTAM 4 DIAS' (novo placar_img em tools/sobreposicoes.py; estilo gravado em historia.json > placar)",
-  "V3": "aplicado: no pico 'Do lado dela?' / 'Ela veio aqui ontem.' / 'Perguntou de você.' em cortes separados; fim 'Eu chego linda?'",
-  "V4": "aplicado: caderno do fiado com R$ 80, 'quarenta minutos de tesoura, sem espelho', mensagem 'confirma até amanhã?'",
-  "V5": "aplicado: cena nova antes do pedido, Tati no espelho 'E se eu chegar lá e travar?'",
-  "V6": "aplicado sem %: P1 teve 0 votos, só o fato da escolha ('Cabelo primeiro' / 'Vestido primeiro')",
-  "V7": "não se aplica: ficha planejada em 1/12 (antes da noite de 2/12); continua 'Comenta A ou B' e cartão O QUE VOCÊ FARIA?"
+  "V1": "ok",
+  "V2": "ok (placar TER · 18H → 18:35 → 18:40 → 19H · FALTAM 4 DIAS)",
+  "V3": "ok",
+  "V4": "ok",
+  "V5": "ok ('E se eu chegar lá e travar?')",
+  "V6": "ok sem % (0 votos na P1; só o fato da escolha)",
+  "V7": "não se aplica (ficha planejada em 1/12)"
+ },
+ "controle_qualidade": {
+  "revisado_em": "2026-12-02T19:50:00Z",
+  "nota_antes": "bloco ANTERIORMENTE com 8,7 s (4 cenas de 1,8–2,8 s), acima do máximo de 5 s; resto ok",
+  "corrigido": [
+   "ANTERIORMENTE comprimido para 3 cenas curtas (4,75 s): frases encurtadas e hold -0,25; convite do celular passou a mostrar também 'Me perdoa? — V.' (mesmos fatos da P1)",
+   "re-render A e B com tools/sobreposicoes.py (53,1 s / 54,2 s)"
+  ],
+  "checado": [
+   "ficha x cartaz embreve2 (nome, Parte 2, Tati/Rose/Kel/Vanessa) ok",
+   "personagens == personagens_travados e mesmas vozes (preparar.py + checar_catalogos ok)",
+   "calendário do rodízio: qua 2/12 17:52 = Linda P2; P3 sáb 5/12; sem 'amanhã'/'24h' em legenda, falas e cartão",
+   "áudio: tem áudio, sem silêncios > 1,2 s",
+   "links raw do vídeo e da capa 200",
+   "22→21 cenas, troca de plano a cada ~2 s, nunca 2 cenas iguais seguidas",
+   "cenários: salão/brechó/banheiro/lanchonete/cozinha, 'escuro' só nas 2 telas de celular"
+  ],
+  "avisos_para_planejamento": [
+   "letreiro neon 'LANCHES 24H' (e às vezes 'BRECHÓ DA KEL') fica atrás do selo PARTE 2 no topo; legível, mas vale criar parâmetro de altura do letreiro em cenarios.py",
+   "cena 'Do lado dela?' com zoom_rosto empurra o texto do espelho para baixo do placar: manter cam 'in'"
+  ]
+ },
+ "anteriormente_ok": "ok (corrigido): 3 cenas, 4,75 s, depois do gancho de 3,0 s, fatos certos da P1",
+ "resultado_cedo_ok": "não se aplica: saldo real da P1 = R$ 4 (sem bloco de agradecimento); Parte 2 sem saldo no começo",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (banner + placar)",
+  "5": "ok (convite e mensagem no celular)",
+  "6": "ok (Rose/Kel: ela veio/comprou aqui ontem)",
+  "7": "ok (Comenta A ou B, custos claros)",
+  "8": "ok",
+  "9": "ok (rosto + banner em 0,0 s)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok",
+  "R5": "ok (etiquetas com preço + cartão O QUE VOCÊ FARIA?)",
+  "R6": "ok (53–54 s)",
+  "R7": "não se aplica (série em andamento)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a": 2,
+   "b": 1,
+   "c": 2,
+   "d": 2,
+   "e": 2
+  },
+  "motivo": "Banner do convite + rosto em 0,0 s; gancho com prazo, mas o conflito pessoal (a amiga que traiu) só fica claro na 2ª cena (b=1); cortes de ~2 s com objeto/etiqueta (V1); placar fixo V2 e pergunta 'chego linda?'; virada 'ela perguntou de você' + escolha com preço e 'Manda pra amiga...'."
  }
 }

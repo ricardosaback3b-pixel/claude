@@ -1306,5 +1306,10 @@
     "Leve: Windsor devolve curtidas/comentários null; o saldo pode ficar em R$ 0. A história funciona (fiado/seguro; barra vazia com 'se_ganho_zero'), mas a meta não avança sem dado real."
   ],
   "contexto_antes_do_pedido": "reordenado em 1/12 a pedido do dono · pedido em ~35 s de 59 s (59%; o bloco abre em ~32 s com a fala de quem sabe mais) (A)",
-  "revisado_em": "2026-12-02T00:55:00Z"
+  "revisado_em": "2026-12-02T00:55:00Z",
+  "em_breve": {
+    "postado_em": "2026-12-02T07:19:00-03:00",
+    "imagem": "videos/linda-ate-sabado/embreve2.jpg",
+    "media_id": "18113833489914560"
+  }
 }

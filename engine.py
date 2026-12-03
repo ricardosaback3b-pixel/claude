@@ -1023,7 +1023,7 @@ def render(script, out_dir):
     meta = script["meta"]
     scenes = script["scenes"]
     timeline, voice, t = build_timeline(meta, scenes)
-    end_len = 4.5 if meta.get("vote") else 3.0
+    end_len = meta.get("fim_dur") or (4.5 if meta.get("vote") else 3.0)
     total = t + end_len
     imgs = [build_scene(sc) for sc in scenes]
     over = overlay_static(meta)

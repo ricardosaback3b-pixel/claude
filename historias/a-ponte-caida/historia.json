@@ -572,7 +572,8 @@
       "anteriormente": true,
       "prop": {
        "type": "placa",
-       "title": "FIIIU x3"
+       "title": "FIIIU x3",
+       "y": 820
       },
       "text": "O Júnior apitou três vezes. *Silêncio*.",
       "hold": -0.25

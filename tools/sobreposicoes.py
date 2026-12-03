@@ -271,6 +271,8 @@ def instalar():
         for k in ("banner", "cartao_escolha"):
             if sc.get(k):
                 data["meta"][k] = sc[k]
+        if sc.get("cartao_escolha"):  # R5: cartão final de 2–3 s (nunca 3 s+ de imagem parada)
+            data["meta"]["fim_dur"] = float(sc["cartao_escolha"].get("dur", 3.0))
         for c in data["scenes"]:
             if c.get("anteriormente"):
                 c["filtro"] = "tv"

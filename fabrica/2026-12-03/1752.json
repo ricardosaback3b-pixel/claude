@@ -1,7 +1,7 @@
 {
  "data": "2026-12-03",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-03T00:50:00Z",
@@ -23,7 +23,7 @@
   "Para renderizar, o motor exige partes[0].escolha; foi posto só durante a renderização (A/B) e removido depois: a Publicação registra a escolha real da P1 (0 votos, padrão A).",
   "Menor: a placa FIIIU x3 (cena 4, ANTERIORMENTE) encosta na faixa ANTERIORMENTE; olhos \"fechado\" da Célia não aparecem no sprite (em B o texto diz que ela dorme). 134/140 palavras (abaixo de 190, permitido pela R6)."
  ],
- "contexto_antes_do_pedido": "pedido em ~52 s de 55 s (A) / ~54 s de 57,5 s (B): só a escolha por palavra na última cena + cartão; nenhum pedido antes; fecho \"Segue pra não perder a Parte 3\" (sem amanhã/24h)",
+ "contexto_antes_do_pedido": "ok, pedido em ~49 s de 53,8 s (A) / ~51 s de 56 s (B): só a escolha por palavra na última cena + cartão; fecho \"Segue pra não perder a Parte 3\"",
  "anteriormente": {
   "ativo": true,
   "cenas": [
@@ -234,7 +234,8 @@
       "anteriormente": true,
       "prop": {
        "type": "placa",
-       "title": "FIIIU x3"
+       "title": "FIIIU x3",
+       "y": 820
       },
       "text": "O Júnior apitou três vezes. *Silêncio*.",
       "hold": -0.25
@@ -678,7 +679,7 @@
    },
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/parte2A.mp4",
    "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/capa2A.jpg",
-   "duracao": 55.3
+   "duracao": 53.8
   },
   "B": {
    "momento_zoom_tensao": "cenas 1, 9, 13, 15–18 (A) / 1, 11, 15–18 (B)",
@@ -876,7 +877,8 @@
       "anteriormente": true,
       "prop": {
        "type": "placa",
-       "title": "FIIIU x3"
+       "title": "FIIIU x3",
+       "y": 820
       },
       "text": "O Júnior apitou três vezes. *Silêncio*.",
       "hold": -0.25
@@ -1387,7 +1389,7 @@
    },
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/parte2B.mp4",
    "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/capa2B.jpg",
-   "duracao": 57.5
+   "duracao": 56.0
   }
  },
  "produzido_em": "2026-12-03T15:35:00-03:00",
@@ -1398,5 +1400,64 @@
   "obs": "P1 (media 18029895026874855): só o comentário fixado da @mundoemhistorias; nenhum voto e nada para responder. Padrão A, sem dizer que ninguém votou."
  },
  "regras_virais": "Roteiro do Planejamento mantido (já cumpre 1–8 e R1–R6: banner de alerta em 0,0 s, falas curtas, câmera em movimento, relógio/placar em todas as cenas novas, celular com o vídeo, virada pelo vídeo do Júnior, A/B com custo e número). Produção: só posições de etiquetas e câmeras (ver problemas). R7 não se aplica (série em andamento, 1ª pessoa do Rafa).",
- "estilo_v1_v7": "aplicado: V1 objetos/etiquetas, V2 placar LANTERNA no topo, V3 martelo Casaco roxo/Dona Célia, V4 tênis/casaco, V5 medo antes da escolha, V6 só o fato da escolha (P1 <5 votos), V7 cartão em TELA DIVIDIDA (novo cartao_palavra_img em tools/sobreposicoes.py, ligado por cartao_escolha.palavra=true)"
+ "estilo_v1_v7": {
+  "V1": "corrigido (placa FIIIU x3 legível); objetos/etiquetas a cada 1–2 cenas",
+  "V2": "ok (placar LANTERNA 31%→9%)",
+  "V3": "ok (Casaco roxo. / Dona Célia. / Sozinha com a Marina.)",
+  "V4": "ok (tênis na lama, casaco)",
+  "V5": "ok (medo do Júnior antes da escolha)",
+  "V6": "ok (P1 <5 votos: só o fato da escolha)",
+  "V7": "ok (tela dividida CONTA/CALA, última frase com pergunta + \"Comenta uma palavra\")"
+ },
+ "controle_qualidade": {
+  "em": "2026-12-03T16:40:00-03:00",
+  "checado": [
+   "ficha x cartaz embreve2 (nome, parte 2, Rafa/Célia/Júnior/Marina) ok",
+   "elenco == personagens_travados e catálogos ok; vozes travadas (Rafa piper:cadu, Júnior pm_alex)",
+   "rodízio: P3 dom 6/12 11:52 no calendário; sem amanhã/24h",
+   "áudio sem silêncios (silencedetect), 1080x1920 com áudio",
+   "folha de quadros A e B: cenários floresta_noite/ponte/rio/caverna(B), etiquetas legíveis, placar V2",
+   "preparar.py: só o erro conhecido da escolha da P1 (Publicação registra) e avisos de 134/140 palavras",
+   "links raw 200"
+  ],
+  "corrigido": [
+   "placa FIIIU x3 (cena 4, ANTERIORMENTE) ficava meio escondida pela faixa ANTERIORMENTE: desceu (prop.y=820)",
+   "cartão final parado 4,4 s (regra 9: nunca 3 s parado; R5: 2–3 s): agora 2,9 s (engine fim_dur + sobreposicoes: cartao_escolha.dur, padrão 3,0)",
+   "A e B re-renderizados: A 53,8 s, B 56,0 s"
+  ]
+ },
+ "anteriormente_ok": "ok: depois do gancho (~1,7 s), 4 cenas até ~6,9 s (≈5 s), sépia + faixa, fatos certos da P1 (corda cortada, Célia \"sorte\", 3 apitos e silêncio, escolha A/B)",
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (placar em todas as cenas novas)",
+  "5": "ok (celular VÍDEO 16:47, lista NO VALE/NO RIO)",
+  "6": "ok (vídeo do Júnior: casaco roxo)",
+  "7": "ok (substituída por V7)",
+  "8": "ok",
+  "9": "corrigido (cartão final 4,4 s parado → 2,9 s)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok (banner CELULAR DO JÚNIOR · 19:58, rosto em 0,0 s)",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok",
+  "R5": "corrigido (etiquetas A/B com número; cartão 2,9 s)",
+  "R6": "ok (53,8/56 s)",
+  "R7": "não se aplica (série em andamento, 1ª pessoa)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a": 2,
+   "b": 1,
+   "c": 2,
+   "d": 2,
+   "e": 2
+  },
+  "motivo": "Banner + fala em 0,0 s com o Rafa; gancho forte e entende-se sozinho, mas a frase falada não tem número (a hora fica só no banner); ritmo com fato/objeto a cada corte e placar; mistério \"quem cortou a corda\" + lanterna caindo; virada pelo vídeo do Júnior e escolha CONTA x CALA com custo + \"Manda pra quem confia em todo mundo numa trilha\"."
+ }
 }

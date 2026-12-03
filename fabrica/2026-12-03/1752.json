@@ -22,7 +22,11 @@
  ],
  "contexto_antes_do_pedido": "pedido em ~56 s de ~60 s (só a escolha por palavra na última cena + cartão; nenhum pedido antes)",
  "anteriormente": "cenas 2–5 (sépia, ~1,2 s cada, máx. 5 s): ponte caiu/corda cortada · Célia: foi sorte · apito 3x e silêncio · fato da escolha (V6)",
- "em_breve": {},
+ "em_breve": {
+  "postado_em": "2026-12-03T07:19:00-03:00",
+  "imagem": "videos/a-ponte-caida/embreve2.jpg",
+  "media_id": "17968901838220689"
+ },
  "versoes": {
   "A": {
    "momento_zoom_tensao": "cenas 1, 9, 13, 15–18 (A) / 1, 11, 15–18 (B)",

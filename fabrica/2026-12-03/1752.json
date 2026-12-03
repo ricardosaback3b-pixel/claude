@@ -1,7 +1,7 @@
 {
  "data": "2026-12-03",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-03T00:50:00Z",
@@ -18,10 +18,23 @@
  "palavra_B": "CALA",
  "observacao": "Retomada da Ponte (P1 em 23/11). Votos da P1 (media 18029895026874855) lidos em 2/12 ~21:50: 0 A x 0 B (só o comentário fixado da conta). Padrão A (buscar o Júnior), sem dizer que ninguém votou; a Produção e a Publicação recontam (A = 'buscar/descer/Júnior/🅰️', B = 'ficar/abrigo/🅱️'). Elenco travado (Rafa piper:cadu; Célia kokoro:pf_dora 0.88/0.9; Júnior kokoro:pm_alex 1.12/1.06; Marina kokoro:pf_dora 1.02/1.0). Estilo cartela, 1ª pessoa do Rafa (não converter para POV). V7: cartão final em TELA DIVIDIDA (A vermelho 'CONTA' à esquerda, B azul 'CALA' à direita, palavra grande + 'COMENTA UMA PALAVRA'). tools/sobreposicoes.py ainda só tem o cartão de botões empilhados: se a Produção não implementar a tela dividida, use script.cartao_escolha como está (pergunta 'COMENTA UMA PALAVRA', botões 'CONTA'/'CALA') e anote em problemas. Campos 'v4','v5','v6','martelo','sinal_errado','palavra' são marcação do plano (o motor ignora). Contagem dos votos da P2: vale a palavra (CONTA/CALA), a letra (A/B) ou o emoji. Fecho: 'Segue pra não perder a Parte 3' (P3 sai dom 6/12 11:52; nunca 'amanhã' nem 'em até 24h'). Bíblia: a Célia cortou a corda para salvar o grupo (deslizamento do outro lado); rio +40 cm e formigas subindo são pistas disso para o final feliz da P6.",
  "problemas": [
-  "V7: cartão em tela dividida ainda não existe em tools/sobreposicoes.py (há fallback com o cartão atual)."
+  "Resolvido: V7 cartão em tela dividida implementado em tools/sobreposicoes.py (cartao_palavra_img).",
+  "Ajuste visual da Produção: etiquetas PEDRA GRANDE, FORMIGAS, CASACO ROXO, MEU CASACO e A/B da última cena ficavam atrás dos personagens ou cortadas pelo zoom; movidas para cima das cabeças. Cenas com 2 personagens em zoom_rosto/zoom_tremido passaram para cam \"in\" (a Marina saía cortada).",
+  "Para renderizar, o motor exige partes[0].escolha; foi posto só durante a renderização (A/B) e removido depois: a Publicação registra a escolha real da P1 (0 votos, padrão A).",
+  "Menor: a placa FIIIU x3 (cena 4, ANTERIORMENTE) encosta na faixa ANTERIORMENTE; olhos \"fechado\" da Célia não aparecem no sprite (em B o texto diz que ela dorme). 134/140 palavras (abaixo de 190, permitido pela R6)."
  ],
- "contexto_antes_do_pedido": "pedido em ~56 s de ~60 s (só a escolha por palavra na última cena + cartão; nenhum pedido antes)",
- "anteriormente": "cenas 2–5 (sépia, ~1,2 s cada, máx. 5 s): ponte caiu/corda cortada · Célia: foi sorte · apito 3x e silêncio · fato da escolha (V6)",
+ "contexto_antes_do_pedido": "pedido em ~52 s de 55 s (A) / ~54 s de 57,5 s (B): só a escolha por palavra na última cena + cartão; nenhum pedido antes; fecho \"Segue pra não perder a Parte 3\" (sem amanhã/24h)",
+ "anteriormente": {
+  "ativo": true,
+  "cenas": [
+   "A ponte caiu. A corda, cortada.",
+   "A Dona Célia disse: foi sorte.",
+   "O Júnior apitou três vezes. Silêncio.",
+   "Eu escolhi descer atrás dele. (A) / Eu escolhi ficar com elas. (B)"
+  ],
+  "filtro": "sépia + faixa ANTERIORMENTE",
+  "duracao": "~1,5 s a ~6 s"
+ },
  "em_breve": {
   "postado_em": "2026-12-03T07:19:00-03:00",
   "imagem": "videos/a-ponte-caida/embreve2.jpg",
@@ -271,8 +284,8 @@
       "etiquetas": [
        {
         "texto": "PEDRA GRANDE · ABRIGO",
-        "x": 820,
-        "y": 1300,
+        "x": 540,
+        "y": 640,
         "cor": [
          40,
          140,
@@ -422,8 +435,8 @@
       "etiquetas": [
        {
         "texto": "FORMIGAS ↑ TODAS",
-        "x": 300,
-        "y": 1000,
+        "x": 540,
+        "y": 810,
         "cor": [
          200,
          20,
@@ -515,8 +528,8 @@
       "etiquetas": [
        {
         "texto": "CASACO ROXO",
-        "x": 615,
-        "y": 1500,
+        "x": 540,
+        "y": 810,
         "cor": [
          120,
          40,
@@ -531,7 +544,7 @@
        "hora": "noite",
        "chuva": true
       },
-      "cam": "zoom_tremido",
+      "cam": "in",
       "tensao": true,
       "chars": [
        {
@@ -600,8 +613,8 @@
       "etiquetas": [
        {
         "texto": "MEU CASACO",
-        "x": 615,
-        "y": 1500,
+        "x": 540,
+        "y": 810,
         "cor": [
          40,
          140,
@@ -618,7 +631,7 @@
        "hora": "noite",
        "chuva": true
       },
-      "cam": "zoom_rosto",
+      "cam": "in",
       "hook": true,
       "chars": [
        {
@@ -639,8 +652,8 @@
       "etiquetas": [
        {
         "texto": "A · CONTA · Marina a 1 m dela",
-        "x": 420,
-        "y": 900,
+        "x": 540,
+        "y": 720,
         "cor": [
          200,
          20,
@@ -649,8 +662,8 @@
        },
        {
         "texto": "B · CALA · 9 h até o sol",
-        "x": 760,
-        "y": 1750,
+        "x": 540,
+        "y": 880,
         "cor": [
          30,
          90,
@@ -662,7 +675,10 @@
       "text": "De volta na pedra. Conto agora, ou espero o sol? Comenta uma palavra: *CONTA ou CALA*."
      }
     ]
-   }
+   },
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/parte2A.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/capa2A.jpg",
+   "duracao": 55.3
   },
   "B": {
    "momento_zoom_tensao": "cenas 1, 9, 13, 15–18 (A) / 1, 11, 15–18 (B)",
@@ -910,8 +926,8 @@
       "etiquetas": [
        {
         "texto": "PEDRA GRANDE · 200 m",
-        "x": 820,
-        "y": 1300,
+        "x": 540,
+        "y": 640,
         "cor": [
          40,
          140,
@@ -1117,8 +1133,8 @@
       "etiquetas": [
        {
         "texto": "FORMIGAS ↑ TODAS",
-        "x": 300,
-        "y": 1000,
+        "x": 540,
+        "y": 810,
         "cor": [
          200,
          20,
@@ -1217,8 +1233,8 @@
       "etiquetas": [
        {
         "texto": "CASACO ROXO",
-        "x": 615,
-        "y": 1500,
+        "x": 540,
+        "y": 810,
         "cor": [
          120,
          40,
@@ -1237,7 +1253,7 @@
        ],
        "seed": 5
       },
-      "cam": "zoom_tremido",
+      "cam": "in",
       "tensao": true,
       "chars": [
        {
@@ -1324,7 +1340,7 @@
        ],
        "seed": 9
       },
-      "cam": "zoom_rosto",
+      "cam": "in",
       "hook": true,
       "chars": [
        {
@@ -1345,8 +1361,8 @@
       "etiquetas": [
        {
         "texto": "A · CONTA · Marina a 1 m dela",
-        "x": 420,
-        "y": 900,
+        "x": 540,
+        "y": 720,
         "cor": [
          200,
          20,
@@ -1355,8 +1371,8 @@
        },
        {
         "texto": "B · CALA · 9 h até o sol",
-        "x": 760,
-        "y": 1750,
+        "x": 540,
+        "y": 880,
         "cor": [
          30,
          90,
@@ -1368,7 +1384,19 @@
       "text": "Conto agora, ou espero o sol? Comenta uma palavra: *CONTA ou CALA*."
      }
     ]
-   }
+   },
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/parte2B.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/capa2B.jpg",
+   "duracao": 57.5
   }
- }
+ },
+ "produzido_em": "2026-12-03T15:35:00-03:00",
+ "placar_parcial": {
+  "A": 0,
+  "B": 0,
+  "lido_em": "2026-12-03T17:55Z",
+  "obs": "P1 (media 18029895026874855): só o comentário fixado da @mundoemhistorias; nenhum voto e nada para responder. Padrão A, sem dizer que ninguém votou."
+ },
+ "regras_virais": "Roteiro do Planejamento mantido (já cumpre 1–8 e R1–R6: banner de alerta em 0,0 s, falas curtas, câmera em movimento, relógio/placar em todas as cenas novas, celular com o vídeo, virada pelo vídeo do Júnior, A/B com custo e número). Produção: só posições de etiquetas e câmeras (ver problemas). R7 não se aplica (série em andamento, 1ª pessoa do Rafa).",
+ "estilo_v1_v7": "aplicado: V1 objetos/etiquetas, V2 placar LANTERNA no topo, V3 martelo Casaco roxo/Dona Célia, V4 tênis/casaco, V5 medo antes da escolha, V6 só o fato da escolha (P1 <5 votos), V7 cartão em TELA DIVIDIDA (novo cartao_palavra_img em tools/sobreposicoes.py, ligado por cartao_escolha.palavra=true)"
 }

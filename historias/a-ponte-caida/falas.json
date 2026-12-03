@@ -135,6 +135,118 @@
     "personagem": "RAFA",
     "texto": "Se eu ficar, o Júnior passa a noite *sozinho* lá embaixo. E você, o que faria?"
    }
+  ],
+  "2": [
+   {
+    "cena": 1,
+    "personagem": "RAFA",
+    "texto": "O Júnior gravou quem cortou a corda. *E tá aqui do meu lado*."
+   },
+   {
+    "cena": 2,
+    "personagem": "RAFA",
+    "texto": "A ponte caiu. A corda, *cortada*."
+   },
+   {
+    "cena": 3,
+    "personagem": "RAFA",
+    "texto": "A Dona Célia disse: *foi sorte*."
+   },
+   {
+    "cena": 4,
+    "personagem": "RAFA",
+    "texto": "O Júnior apitou três vezes. *Silêncio*."
+   },
+   {
+    "cena": 5,
+    "personagem": "RAFA",
+    "texto": "Eu escolhi *ficar com elas*."
+   },
+   {
+    "cena": 6,
+    "personagem": "RAFA",
+    "texto": "Carreguei a Marina até a *pedra grande*."
+   },
+   {
+    "cena": 7,
+    "personagem": "CELIA",
+    "texto": "Aqui não. *Mais pra cima*."
+   },
+   {
+    "cena": 8,
+    "personagem": "CELIA",
+    "texto": "Porque o rio *vai subir*."
+   },
+   {
+    "cena": 9,
+    "personagem": "RAFA",
+    "texto": "E subiu. *Quarenta centímetros* em dez minutos."
+   },
+   {
+    "cena": 10,
+    "personagem": "MARINA",
+    "texto": "Rafa... e o *Júnior*?"
+   },
+   {
+    "cena": 11,
+    "personagem": "RAFA",
+    "texto": "Um apito. Mais perto. *Subindo*."
+   },
+   {
+    "cena": 12,
+    "personagem": "JUNIOR",
+    "texto": "Vocês me *deixaram* lá!"
+   },
+   {
+    "cena": 13,
+    "personagem": "RAFA",
+    "texto": "Subiu sozinho. Com um pé só de meia. *Sem me olhar*."
+   },
+   {
+    "cena": 14,
+    "personagem": "RAFA",
+    "texto": "As formigas subiam as árvores. *Todas*."
+   },
+   {
+    "cena": 15,
+    "personagem": "JUNIOR",
+    "texto": "Rafa. Eu *gravei* uma coisa."
+   },
+   {
+    "cena": 16,
+    "personagem": "RAFA",
+    "texto": "Gravado às quatro e quarenta e sete. *Antes da queda*."
+   },
+   {
+    "cena": 17,
+    "personagem": "RAFA",
+    "texto": "Casaco *roxo*."
+   },
+   {
+    "cena": 18,
+    "personagem": "RAFA",
+    "texto": "Dona *Célia*."
+   },
+   {
+    "cena": 19,
+    "personagem": "RAFA",
+    "texto": "Dormindo do lado da Marina. *A um metro*."
+   },
+   {
+    "cena": 20,
+    "personagem": "JUNIOR",
+    "texto": "Desculpa ter *gritado*."
+   },
+   {
+    "cena": 21,
+    "personagem": "RAFA",
+    "texto": "Ele encostou em mim, tremendo. *Eu também tremia*."
+   },
+   {
+    "cena": 22,
+    "personagem": "RAFA",
+    "texto": "Conto agora, ou espero o sol? Comenta uma palavra: *CONTA ou CALA*."
+   }
   ]
  }
 }

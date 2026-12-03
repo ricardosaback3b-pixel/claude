@@ -453,7 +453,568 @@
    "n": 2,
    "status": "planejada",
    "ficha": "fabrica/2026-12-03/1752.json",
-   "versao_padrao": "A"
+   "versao_padrao": "A",
+   "script": {
+    "cover_text": "Quem cortou a corda",
+    "faixa": "PARTE 2 · O vídeo do Júnior",
+    "banner": {
+     "remetente": "CELULAR DO JÚNIOR · 19:58",
+     "titulo": "1 VÍDEO NÃO ENVIADO",
+     "instrucao": "Sem sinal. Tentar de novo?",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "placar": {
+     "cor": [
+      40,
+      140,
+      70
+     ]
+    },
+    "opcoes": [
+     "CONTA: mostrar o vídeo agora, com a Marina a 1 m da Célia",
+     "CALA: fingir que não viu e esperar 9 h pelo sol do lado dela"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "RAFA",
+      "brows": "bravo",
+      "mouth": "o"
+     },
+     {
+      "ref": "JUNIOR",
+      "eyes": "arregalado",
+      "mouth": "o"
+     }
+    ],
+    "palavra_A": "CONTA",
+    "palavra_B": "CALA",
+    "chamada": "Manda pra quem confia em todo mundo numa trilha",
+    "cartao_escolha": {
+     "a": "CONTA",
+     "b": "CALA",
+     "pergunta": "COMENTA UMA PALAVRA",
+     "palavra": true,
+     "v7": "tela dividida: A vermelho à esquerda 'CONTA', B azul à direita 'CALA', palavra grande + 'COMENTA UMA PALAVRA'"
+    },
+    "caption": "O Júnior gravou quem cortou a corda. E essa pessoa tá dormindo do nosso lado. 🌧️🌉\nA Ponte Caída · Parte 2 · história de sobrevivência em partes onde VOCÊ decide\n\nO que o Rafa faz agora?\n✍️ CONTA: mostra o vídeo agora, no escuro, com a Marina a 1 metro dela\n✍️ CALA: finge que não viu e espera 9 horas pelo sol, do lado dela\nComenta uma palavra: CONTA ou CALA 👇 A mais comentada decide a Parte 3.\n\nManda pra quem confia em todo mundo numa trilha 👀\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#suspense #sobrevivencia #historiaempartes",
+    "scenes": [
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "text": "O Júnior gravou quem cortou a corda. *E tá aqui do meu lado*."
+     },
+     {
+      "bg": "ponte",
+      "bg_params": {
+       "hora": "noite",
+       "quebrada": true,
+       "neblina": true
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CORDA · CORTADA",
+        "x": 615,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A ponte caiu. A corda, *cortada*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "floresta_noite",
+      "cam": "pan_r",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "fechado",
+        "mouth": "sorriso"
+       }
+      ],
+      "text": "A Dona Célia disse: *foi sorte*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "noite",
+       "neblina": true
+      },
+      "cam": "shake",
+      "anteriormente": true,
+      "prop": {
+       "type": "placa",
+       "title": "FIIIU x3"
+      },
+      "text": "O Júnior apitou três vezes. *Silêncio*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "pan_l",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado"
+       }
+      ],
+      "text": "Eu escolhi *descer atrás dele*.",
+      "hold": -0.25,
+      "v6": "fato da escolha (P1 teve menos de 5 votos: sem % nem contagem)"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.3,
+        "scale": 0.95,
+        "look": 1
+       },
+       {
+        "ref": "MARINA",
+        "x": 0.72,
+        "scale": 0.95,
+        "look": -1,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PEDRA GRANDE · ABRIGO",
+        "x": 540,
+        "y": 640,
+        "cor": [
+         40,
+         140,
+         70
+        ]
+       }
+      ],
+      "placar": "19:40 · LANTERNA 31%",
+      "text": "Deixei as duas na pedra. Levei a *única lanterna*."
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true,
+       "neblina": true
+      },
+      "cam": "in",
+      "prop": {
+       "type": "lista",
+       "title": "NO VALE",
+       "lines": [
+        "Trilha: lama",
+        "!Rio: +40 cm",
+        "Apito: 19:12"
+       ]
+      },
+      "placar": "19:52 · LANTERNA 27%",
+      "text": "Em dez minutos, o rio subiu *quarenta centímetros*.",
+      "sinal_errado": 1
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "RAFA",
+        "texto": "Júnior! *Responde*!"
+       }
+      ]
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "shake",
+      "prop": {
+       "type": "placa",
+       "title": "FIIIU · 1x"
+      },
+      "placar": "20:05 · LANTERNA 22%",
+      "text": "Um apito. *Fraco*. Embaixo da encosta."
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "chars": [
+       {
+        "ref": "JUNIOR",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BURACO · 2 m",
+        "x": 615,
+        "y": 1700,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JUNIOR",
+        "texto": "Meu pé *prendeu*, Rafa!"
+       }
+      ]
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.3,
+        "scale": 0.95,
+        "look": 1
+       },
+       {
+        "ref": "JUNIOR",
+        "x": 0.72,
+        "scale": 0.95,
+        "look": -1,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TÊNIS · FICOU NA LAMA",
+        "x": 820,
+        "y": 1850,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Puxei. Ele saiu. *Sem um tênis*.",
+      "v4": "tênis perdido"
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_forte",
+      "etiquetas": [
+       {
+        "texto": "FORMIGAS ↑ TODAS",
+        "x": 540,
+        "y": 810,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "As formigas subiam as árvores. *Todas*.",
+      "sinal_errado": 2
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "JUNIOR",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JUNIOR",
+        "texto": "Rafa. Eu *gravei* uma coisa."
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "VÍDEO · 16:47",
+       "lines": [
+        "Ponte · lado de cá",
+        "!Alguém na corda",
+        "!Casaco ROXO"
+       ]
+      },
+      "text": "Gravado às quatro e quarenta e sete. *Antes da queda*.",
+      "placar": "20:11 · LANTERNA 19%"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "text": "Casaco *roxo*.",
+      "martelo": true
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "fechado",
+        "mouth": "sorriso"
+       }
+      ],
+      "text": "Dona *Célia*.",
+      "martelo": true,
+      "etiquetas": [
+       {
+        "texto": "CASACO ROXO",
+        "x": 540,
+        "y": 810,
+        "cor": [
+         120,
+         40,
+         160
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.3,
+        "scale": 0.95,
+        "eyes": "fechado",
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "MARINA",
+        "x": 0.72,
+        "scale": 0.95,
+        "look": -1,
+        "mouth": "triste"
+       }
+      ],
+      "text": "Sozinha com a Marina. *Lá em cima*.",
+      "martelo": true,
+      "sinal_errado": 3
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "JUNIOR",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "triste"
+       },
+       {
+        "ref": "RAFA",
+        "x": 0.72,
+        "scale": 0.95,
+        "look": -1
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JUNIOR",
+        "texto": "Eu tô com *medo*, Rafa."
+       }
+      ],
+      "v5": "vulnerabilidade antes da escolha"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "MEU CASACO",
+        "x": 540,
+        "y": 810,
+        "cor": [
+         40,
+         140,
+         70
+        ]
+       }
+      ],
+      "text": "Dei meu casaco pra ele. *Eu também tava com medo*.",
+      "v5": "coragem: Rafa admite o medo"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.3,
+        "scale": 0.9,
+        "eyes": "fechado",
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "MARINA",
+        "x": 0.72,
+        "scale": 0.9,
+        "look": -1,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "A · CONTA · Marina a 1 m dela",
+        "x": 540,
+        "y": 720,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · CALA · 9 h até o sol",
+        "x": 540,
+        "y": 880,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "placar": "20:34 · LANTERNA 9%",
+      "text": "De volta na pedra. Conto agora, ou espero o sol? Comenta uma palavra: *CONTA ou CALA*."
+     }
+    ]
+   },
+   "versao": "A"
   },
   {
    "n": 3,

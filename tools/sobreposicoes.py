@@ -168,6 +168,44 @@ def cartao_escolha_img(a, b, pergunta="O QUE VOCÊ FARIA?"):
     return im
 
 
+def cartao_palavra_img(a, b, pergunta="COMENTA UMA PALAVRA"):
+    """V7: cartão final em tela dividida. A vermelho à esquerda, B azul à direita, palavra grande de cada lado,
+    'COMENTA UMA PALAVRA' no meio de cima e o @ embaixo."""
+    key = ("cartao_palavra", a, b, pergunta)
+    if key in _cache:
+        return _cache[key]
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+    d = ImageDraw.Draw(im)
+    meio = W // 2
+    for x0, x1, c0, c1 in ((0, meio, (225, 40, 50), (120, 10, 20)), (meio, W, (40, 100, 225), (10, 30, 120))):
+        g = engine.vgrad(x1 - x0, H, c0, c1).convert("RGBA")
+        im.alpha_composite(g, (x0, 0))
+    d.line([(meio, 0), (meio, H)], fill=(255, 255, 255), width=10)
+    # pergunta no topo
+    fp = _f(engine.ANTON, 104)
+    y = 360
+    for ln in engine.wrap(pergunta.upper(), fp, W - 120):
+        d.text((W / 2, y), ln, font=fp, fill=engine.YELLOW, anchor="mm", stroke_width=10, stroke_fill=(0, 0, 0))
+        y += 118
+    # letra + palavra de cada lado
+    for cx, lab, txt in ((meio / 2, "A", a), (meio + meio / 2, "B", b)):
+        d.ellipse([cx - 80, 760, cx + 80, 920], fill=(255, 255, 255))
+        d.text((cx, 842), lab, font=_f(engine.ANTON, 110), fill=(30, 30, 30), anchor="mm")
+        t = txt.upper()
+        f = _f(engine.ANTON, 190)
+        while f.getlength(t) > meio - 70 and f.size > 60:
+            f = _f(engine.ANTON, f.size - 6)
+        d.text((cx, 1130), t, font=f, fill=(255, 255, 255), anchor="mm", stroke_width=8, stroke_fill=(0, 0, 0))
+    d.text((W / 2, 1420), "OU", font=_f(engine.ANTON, 90), fill=(255, 255, 255), anchor="mm",
+           stroke_width=8, stroke_fill=(0, 0, 0))
+    d.text((W / 2, 1600), "Comenta aqui embaixo ↓", font=_f(engine.MONT, 58, True), fill=(255, 255, 255),
+           anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
+    d.text((W / 2, 1700), engine.HANDLE, font=_f(engine.ANTON, 70), fill=engine.YELLOW, anchor="mm",
+           stroke_width=5, stroke_fill=(0, 0, 0))
+    _cache[key] = im
+    return im
+
+
 def placar_img(texto, cor=(170, 40, 120)):
     """V2: placar fixo no topo (camada W x H), entre o título da parte e o terço de cima. Não cobre rosto nem legenda."""
     key = ("placar", texto, tuple(cor))
@@ -285,6 +323,8 @@ def instalar():
 
     def end_card(meta, base):
         c = meta.get("cartao_escolha")
+        if c and c.get("palavra"):
+            return cartao_palavra_img(c["a"], c["b"], c.get("pergunta", "COMENTA UMA PALAVRA")).convert("RGB")
         if c:
             return cartao_escolha_img(c["a"], c["b"], c.get("pergunta", "O QUE VOCÊ FARIA?")).convert("RGB")
         return _end(meta, base)

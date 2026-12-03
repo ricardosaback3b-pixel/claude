@@ -1,7 +1,7 @@
 {
     "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
-    "historia_atual": "cada-mentira-apaga-uma-luz",
-    "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
+    "historia_atual": "primeira-palavra",
+    "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
     "fila_historias": [
         {
             "slug": "cada-mentira-apaga-uma-luz",
@@ -44,6 +44,32 @@
                 "postado_em": "2026-12-02T12:22:00-04:00",
                 "video": "videos/teo3d/voltar-no-tempo-tiktok.mp4"
             }
+        },
+        {
+            "historia": "primeira-palavra",
+            "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
+            "data": "2026-12-03",
+            "status": "aprovado",
+            "video": "videos/teo3d/primeira-palavra.mp4",
+            "capa": "videos/teo3d/primeira-palavra-capa.jpg",
+            "legenda": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder. ✨\nA minha era segredo. Até o dia em que a minha melhor amiga precisou dela.\n\nManda pra quem sempre te diz sim 💛\n\n#historiacurta #animacao3d #nessacidade",
+            "duracao": 126.6,
+            "premissa": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder (história de PODERES, P1–P9)",
+            "qc": {
+                "referencias_ok": "sim: 126,6 s (até 150 nas de poderes), 419 palavras = 3,4 palavras/s, ~68 planos (1 corte a cada ~1,8 s), plano médio, legenda CAIXA ALTA 1–3 palavras com amarelo e nomes de poder grandes na cor do poder, cartão final 2,8 s",
+                "nota_viral": 9,
+                "nota_detalhe": "parada do dedo 1 (Bia flutuando e nuvem de chuva em 0,0 s, mas plano ainda calmo), gancho 2, ritmo 3–20 s 2, curiosidade/emoção 2 (palavra secreta, fita, promessa), final 2",
+                "estilo_ok": "sim: regra em 0,0 s sobre a rua com poderes; 4 moradores com número (40 plantas, ônibus 22, 10 s, 3 andares) e cor própria; Téo sem poder conhecido (P2); pistas fita/frase da mãe/lâmpada voltam (P3); promessa quebrada para salvar a Bia (P4); 'não apaga, sim acende' (P5); batidas Sim dourado/Salto rosa/Turbo laranja/Chuva azul (P6); final feliz com o Nestor dizendo sim e última frase fechando a regra (P7); sem violência (P8)",
+                "imagem": "ok (folha do vídeo todo + quadros 0/1,5/3/6/10/15 s); 2 olhos e 1 boca em todos; nada preto ou congelado",
+                "personagens": "Téo, mãe, Bia iguais ao registro; Osmar/Célia/Caio iguais a Rosto.tsx; Nestor novo registrado",
+                "vozes": "transcrição do áudio final = 419 palavras, igual ao roteiro (whisper só erra nomes: Célia/Osmar/Téo); gancho ElevenLabs só na 1ª frase; mãe, Bia, Nestor com seus ajustes",
+                "narracao": "3,4 palavras/s, sem silêncio > 1,2 s",
+                "musica": "trilha original do som.py (caixinha + pad, menor → maior no SIM dourado), -26 dB abaixo da voz",
+                "volume": "-14.7 LUFS",
+                "tecnica": "1080x1920, 30 fps, com áudio AAC",
+                "quadros_piscando_consertados": 4,
+                "problemas": "leves: luz azul da aura deixa o rosto da dona Célia mais claro; o plano da rede (~8 s) mostra pouco da Célia; não refeito (custaria novo render de 30 min)"
+            }
         }
     ],
     "vozes": {
@@ -51,13 +77,16 @@
         "narrador_canal": "ElevenLabs voice_id bpHcUMPGcBDm8xy573Qb (João Paulistano), eleven_multilingual_v2, generations_count 1 — só a 1ª frase",
         "mae": "Piper faber 0.88 + ffmpeg asetrate=22050*1.07,aresample=22050,atempo=0.935",
         "bia": "Piper faber 0.88 + ffmpeg asetrate=22050*1.13,aresample=22050,atempo=0.885",
-        "tico": "Piper faber 0.88 + ffmpeg asetrate=22050*1.03,aresample=22050,atempo=0.97,flanger=delay=1:depth=3:speed=6,aecho=0.8:0.5:14:0.35"
+        "tico": "Piper faber 0.88 + ffmpeg asetrate=22050*1.03,aresample=22050,atempo=0.97,flanger=delay=1:depth=3:speed=6,aecho=0.8:0.5:14:0.35",
+        "nestor": "Piper faber 0.88 + ffmpeg asetrate=22050*0.9,aresample=22050,atempo=1.08"
     },
     "elenco": {
         "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",
         "tico": "Robot em src/Scene.tsx",
         "mae": "MAE em src/eps/Rosto.tsx: pele #c98a5c, vestido roxo #7a58a8, coque #3a2416, avental laranja #f08a24, cílios",
-        "bia": "BIA em src/eps/Rosto.tsx: pele #8d5a3b, jaqueta verde #3fa34d, tranças #1a1010 com elástico rosa, cílios"
+        "bia": "BIA em src/eps/Rosto.tsx: pele #8d5a3b, jaqueta verde #3fa34d, tranças #1a1010 com elástico rosa, cílios",
+        "nestor": "NESTOR em src/eps/Palavra.tsx: pele #e8c0a0, careca, bigode branco, camisa cinza #6a6a72, calça #3a3a44; poder NÃO (cinza)",
+        "osmar_celia_caio": "OSMAR, CELIA, CAIO em src/eps/Rosto.tsx (copiados iguais em Palavra.tsx)"
     },
     "em_breve": [
         {

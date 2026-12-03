@@ -52,3 +52,15 @@ O que as 3 têm em comum (copiar a técnica, nunca o conteúdo):
 - Fim: a última frase fecha a regra/bordão de um jeito novo e o vídeo corta logo em seguida para um cartão final de 2–3 s com @mundoemhistorias (sem música alta, sem pedir nada falado).
 - Voz: um só narrador (o Téo) contando em 1ª pessoa, ritmo constante, sem gritar; falas dos outros personagens curtas e raras.
 - Música: constante e baixa do primeiro ao último segundo, sem pausas; a voz sempre domina.
+
+## Referências de poderes (2/12)
+Pedido do dono em 2/12/2026, depois de 3 vídeos virais de poderes. Tire só a técnica; nunca copie mundo, tema, nomes, falas, golpes ou visual das referências.
+- P1. SISTEMA DE PODERES numa frase só, em 0,0 s: "Nessa cidade, [algo com que você nasce ou que você faz] decide o seu poder." Depois, 3–4 tipos rápidos, cada um com um USO DO DIA A DIA engraçado ou fofo (não de luta) e uma cor de brilho própria na tela.
+- P2. O TÉO É A EXCEÇÃO: o poder dele é diferente, escondido ou parece "não ter poder", com um mistério dito cedo ("ninguém sabe o que...", "nunca vi o meu").
+- P3. PISTAS PLANTADAS: 2–3 detalhes estranhos no começo (um objeto, uma frase carinhosa de alguém da família, uma promessa) que voltam na virada e passam a fazer sentido.
+- P4. PROMESSA OU REGRA QUE O TÉO QUEBRA no clímax, por um motivo bom (proteger alguém que ama).
+- P5. VIRADA = a própria regra do poder, repetida, explica o final; o poder raro do Téo resolve tudo.
+- P6. AÇÃO EM BATIDAS no clímax: nomes de poder/golpe em 2 palavras, falados e em legenda grande; uma frase curta por corte, ação → reação; câmera rápida e brilho da cor do poder.
+- P7. FINAL FELIZ e caloroso (família, amigos, cidade), última frase que fecha a regra do começo. Sem cliffhanger sombrio.
+- P8. Lutas leves, sem sangue, sem morte, sem violência gráfica.
+- P9. Histórias de poderes podem ir até 150 s (360–420 palavras faladas), mantendo 1 corte a cada 1,3–2,0 s; o resto do QC continua igual.

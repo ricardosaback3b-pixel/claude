@@ -286,7 +286,8 @@ Quando AMANHÃ for QUARTA-FEIRA ou SÁBADO (Brasília), o Planejamento cria, al�
 
 ## Cronograma semanal (regras do dono, 1/12; vale por cima de horários antigos deste manual)
 Horários de Brasília. Posts por dia (contando contos e Téo 3D):
-- Segunda e terça: 1 (17:52 série 2D).
+- Segunda: 1 (17:52 série 2D).
+- Terça: 1 (17:52 série 2D até 15/12; **a partir de 22/12, 21:52 Téo 3D**, feito fora da fábrica pelas tarefas "Téo 3D terça · Produzir" e "Téo 3D terça · Publicar").
 - Quarta: 2 (14:52 conto + 17:52 série 2D).
 - Quinta: 2 (17:52 série 2D + 21:52 Téo 3D, feito fora da fábrica).
 - Sexta: 2 (11:52 + 17:52 séries 2D).
@@ -299,7 +300,8 @@ Nunca há post às 08:52 nem às 20:52. Se uma tarefa rodar num dia/horário sem
 - Parte que falhar vai para o próximo post livre e o resto do rodízio anda (nada é pulado, nunca 2 partes da mesma série seguidas); atualize o calendário.
 - Linda Até Sábado termina na P6 (dia do casamento na história) com o final feliz, mesmo que o saldo real não bata a meta (quem sabe mais completa o que falta; barra "META BATIDA").
 - Retomadas continuam exatamente de onde pararam (mesmo elenco e vozes); estreias seguem a fila de histórias novas. Quando a fila acabar, avisar o dono no resumo para liberar história nova.
-- Fichas: só para os horários 2D de amanhã (seg–qui 1752; sex/sáb/dom 1152 + 1752) e, quando amanhã for quarta ou sábado, 1452 (conto). Téo 3D: sem ficha, sem personagens nem o nome "Téo" nas histórias 2D.
+- **Terça vira Téo 3D (pedido do dono, 2/12):** a partir de ter 22/12 nenhuma terça tem post 2D: nunca crie ficha 2D para terça nem planeje série 2D na terça (até 15/12 as terças seguem com 17:52 série 2D). O Téo sai 3 vezes por semana (terça, quinta e domingo, 21:52). Em 22/12 o Shopping P5 foi para qua 23/12 17:52 e o P6 FINAL para qui 24/12 17:52. Ao encaixar histórias novas, nunca 2D na terça.
+- Fichas: só para os horários 2D de amanhã (seg–qui 1752, exceto terça a partir de 22/12; sex/sáb/dom 1152 + 1752) e, quando amanhã for quarta ou sábado, 1452 (conto). Téo 3D: sem ficha, sem personagens nem o nome "Téo" nas histórias 2D.
 Nenhuma série é abandonada: cada uma termina com final feliz.
 
 ## Contexto antes do pedido (regra do dono, 1/12)
@@ -310,3 +312,13 @@ Vale por cima de qualquer regra deste manual (inclusive "Histórias de META", R1
 4. Histórias novas com interação do público: prefira uma moeda do próprio mundo (minutos, palavras, coragem, luz...) em vez de dinheiro, com a regra do mundo na 1ª frase ("Nesse mundo..."), 3–4 exemplos rápidos de outras pessoas e só depois o protagonista. Nunca soar como pedido de esmola.
 5. Última frase = pergunta aberta ("Ela chega linda?") + a chamada.
 Toda ficha registra `"contexto_antes_do_pedido": "pedido em ~X s de Y s"`.
+
+## Regras de estilo dos virais (V1–V7, regra do dono)
+As referências servem para tirar regra geral de estilo, nunca para copiar: nunca copie história, tema, nome, fala, número ou visual de um vídeo de referência, nem crie história para imitar uma referência. Valem por cima do resto do manual só nestes pontos, sem mudar história, parte, personagens, vozes nem fatos já planejados, e sem quebrar "Contexto antes do pedido" nem o ANTERIORMENTE.
+- **V1. Fato vira objeto** (séries e contos): cada fato concreto da narração aparece na imagem na mesma cena, como objeto ou etiqueta legível em 1 s, tirado da nossa própria história (ficha, bilhete, lista, mapa, contador, seta com etiqueta, carimbo, tela de celular). Pelo menos 1 objeto novo a cada 2–3 cenas; nunca 2 cenas seguidas só com personagem parado.
+- **V2. Placar fixo no topo** (séries com prazo ou contagem; não nos contos): faixa pequena e fixa no topo do vídeo inteiro (fora do ANTERIORMENTE) com o prazo, lugar ou hora da própria história, mudando de valor durante o vídeo e de parte em parte, no mesmo estilo em todas as partes da série (`historia.json > placar`; `script.placar` + `cena.placar` em tools/sobreposicoes.py). Não cobre rosto, banner do gancho nem legenda; conta como relógio na tela da regra 4. Na META, a barra de progresso continua só no bloco do pedido.
+- **V3. Frases-martelo:** nos picos de tensão e no fim, 2–4 frases de 1–3 palavras, uma por corte. Nas séries de suspense, empilhe 2–3 sinais de que algo está errado antes da chamada final.
+- **V4. Detalhe concreto** (histórias leves, META e contos): 2–3 detalhes específicos e visuais (um valor exato, um objeto com história, uma mensagem sem resposta) que façam rir ou doer, mostrados como objeto. Nunca humilhar ninguém; o protagonista é o lado que a gente torce.
+- **V5. Momento emocional antes de pedir:** em toda parte com votação ou META, logo antes do pedido/escolha, 1 momento pequeno de coragem ou vulnerabilidade mostrado; só depois o pedido.
+- **V6. Resultado da votação no começo** (partes 2+ com votação): dentro do ANTERIORMENTE (sem passar dos 5 s), ~1,5 s com o resultado da parte anterior em % real, só se teve 5 votos ou mais; com menos, só o fato da escolha, sem % nem contagem. Nunca faixa permanente.
+- **V7. Votação por palavra** (fichas planejadas a partir de 2/12 à noite; as já planejadas ficam como estão): cada opção ganha uma palavra curta e fácil de escrever, tirada da própria história; cartão final em tela dividida (A vermelho, B azul) com a palavra grande de cada lado + "COMENTA UMA PALAVRA"; última frase: "[pergunta]? Comenta uma palavra: X ou Y." Internamente continua A/B (ficha com `palavra_A`/`palavra_B`); na contagem valem a palavra, a letra ou o emoji. Esse cartão substitui o "O QUE VOCÊ FARIA?" de R5 e a chamada "Comenta A ou B" da regra 7 (inclusive na Linda P3+). Teste: fichas com votação por palavra levam `"teste_voto_palavra": true` para o Fechamento comparar com a votação por letra (0–4 votos por vídeo até 2/12).

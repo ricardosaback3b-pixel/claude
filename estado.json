@@ -13,7 +13,7 @@
    "slug": "a-ponte-caida",
    "tipo": "votacao",
    "estilo": "cartela",
-   "proxima": "P2 qui 3/12 17:52 (retomada)",
+   "proxima": "P2 qui 3/12 17:52 (retomada; ficha pronta, padrão A)",
    "termina": "P6 sex 18/12 17:52"
   },
   {
@@ -210,13 +210,14 @@
   }
  ],
  "cronograma_semanal": {
-  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3)",
+  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12",
   "posts": {
    "seg": [
     "17:52 série 2D"
    ],
    "ter": [
-    "17:52 série 2D"
+    "17:52 série 2D até 15/12",
+    "21:52 Téo 3D (fora da fábrica) a partir de 22/12"
    ],
    "qua": [
     "14:52 conto",
@@ -241,7 +242,7 @@
     "21:52 Téo 3D (fora da fábrica)"
    ]
   },
-  "regra": "Horário de Brasília; nunca 08:52 nem 20:52. Séries 2D em RODÍZIO: nunca a mesma série em 2 posts 2D seguidos nem 2 vezes no mesmo dia. Estreias espalhadas (~1 a cada 6 dias); finais nunca vários no mesmo dia. Parte que falhar vai para o próximo post livre e o rodízio anda (atualizar 'calendario'). ANTERIORMENTE obrigatório nas partes 2+; chamada final 'Segue pra não perder a Parte N+1' (nunca 'em até 24h'/'amanhã' sem o calendário confirmar). Linda termina na P6 (18/12). Téo 3D: sem ficha, sem personagens nem nome 'Téo' no 2D.",
+  "regra": "Horário de Brasília; nunca 08:52 nem 20:52. Séries 2D em RODÍZIO: nunca a mesma série em 2 posts 2D seguidos nem 2 vezes no mesmo dia. Estreias espalhadas (~1 a cada 6 dias); finais nunca vários no mesmo dia. Parte que falhar vai para o próximo post livre e o rodízio anda (atualizar 'calendario'). ANTERIORMENTE obrigatório nas partes 2+; chamada final 'Segue pra não perder a Parte N+1' (nunca 'em até 24h'/'amanhã' sem o calendário confirmar). Linda termina na P6 (18/12). TERÇA VIRA 3D (dono, 2/12): a partir de ter 22/12 nenhuma terça tem post 2D nem ficha (17:52 sai; entra Téo 3D 21:52, feito fora da fábrica pelas tarefas 'Téo 3D terça · Produzir/Publicar'); Téo sai 3x/semana (ter, qui, dom 21:52); ao encaixar histórias novas, nunca planejar 2D na terça a partir de 22/12. Téo 3D: sem ficha, sem personagens nem nome 'Téo' no 2D.",
   "por_que": "Insights até 30/11: Partes 1 rendem 1.4–1.6 mil views e partes 2+ 129–315 → estreias espalhadas; alcance de não seguidores ~0 em dia sem post → todo dia tem post; público quase todo de não seguidores e horário não explicou desempenho → distância entre partes pesa pouco com ANTERIORMENTE; finais sem alcance extra → finais espalhados.",
   "ativas": [
    "linda-ate-sabado",
@@ -253,13 +254,14 @@
    "apagao-as-21h07 (5/12)",
    "trancado-no-shopping (11/12)"
   ],
-  "aviso_fila": "A fila de histórias novas acaba em 23/12: a partir de 10/12, se o dono não liberar história nova, avisar no resumo.",
+  "aviso_fila": "A fila de histórias novas acaba em 24/12 (Shopping P6 FINAL): a partir de 10/12, se o dono não liberar história nova, avisar no resumo.",
   "calendario": {
    "2026-12-02": {
     "14:52": {
      "historia": "o-bolo-da-vo-nena",
      "parte": 1,
-     "obs": "conto (criado na véspera)"
+     "obs": "conto (criado na véspera)",
+     "publicado": true
     },
     "17:52": {
      "historia": "linda-ate-sabado",
@@ -271,7 +273,8 @@
     "17:52": {
      "historia": "a-ponte-caida",
      "parte": 2,
-     "obs": "retomada"
+     "obs": "retomada",
+     "ficha": "fabrica/2026-12-03/1752.json"
     }
    },
    "2026-12-04": {
@@ -452,9 +455,10 @@
     }
    },
    "2026-12-22": {
-    "17:52": {
-     "historia": "trancado-no-shopping",
-     "parte": 5
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); sem post 2D"
     }
    },
    "2026-12-23": {
@@ -465,8 +469,14 @@
     },
     "17:52": {
      "historia": "trancado-no-shopping",
+     "parte": 5
+    }
+   },
+   "2026-12-24": {
+    "17:52": {
+     "historia": "trancado-no-shopping",
      "parte": 6,
-     "obs": "FINAL"
+     "obs": "FINAL (única série restante: pode repetir em posts seguidos)"
     }
    }
   }

@@ -448,6 +448,28 @@
    },
    "media_id": "18029895026874855",
    "publicada_em": "2026-11-23T13:03:29Z"
+  },
+  {
+   "n": 2,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-03/1752.json",
+   "versao_padrao": "A"
+  },
+  {
+   "n": 3,
+   "status": "a_escrever"
+  },
+  {
+   "n": 4,
+   "status": "a_escrever"
+  },
+  {
+   "n": 5,
+   "status": "a_escrever"
+  },
+  {
+   "n": 6,
+   "status": "a_escrever"
   }
  ],
  "personagens_travados": {
@@ -480,5 +502,24 @@
    "speed": 1.0
   }
  },
- "estilo": "cartela"
+ "estilo": "cartela",
+ "placar": {
+  "formato": "HH:MM · LANTERNA N% (hora da noite na serra + bateria da única lanterna do Rafa; a hora avança e a bateria cai de parte em parte)",
+  "cor": [
+   40,
+   140,
+   70
+  ],
+  "como": "script.placar + cena.placar (tools/sobreposicoes.py); pílula no topo; fora da cena 1 e do ANTERIORMENTE",
+  "desde": "P2 (3/12)",
+  "p2": "19:40·31% → 20:34·9%"
+ },
+ "votacao_por_palavra": {
+  "desde": "P2 (3/12)",
+  "regra": "V7: cada opção com uma palavra curta da história; cartão em tela dividida A vermelho / B azul + 'COMENTA UMA PALAVRA'; conta palavra, letra ou emoji",
+  "p2": {
+   "A": "CONTA",
+   "B": "CALA"
+  }
+ }
 }

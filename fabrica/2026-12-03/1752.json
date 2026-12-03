@@ -1,7 +1,7 @@
 {
  "data": "2026-12-03",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-03T00:50:00Z",
@@ -1459,5 +1459,13 @@
    "e": 2
   },
   "motivo": "Banner + fala em 0,0 s com o Rafa; gancho forte e entende-se sozinho, mas a frase falada não tem número (a hora fica só no banner); ritmo com fato/objeto a cada corte e placar; mistério \"quem cortou a corda\" + lanterna caindo; virada pelo vídeo do Júnior e escolha CONTA x CALA com custo + \"Manda pra quem confia em todo mundo numa trilha\"."
- }
+ },
+ "versao_escolhida": "A",
+ "placar": {
+  "A": 0,
+  "B": 0,
+  "obs": "sem votos; padrão A"
+ },
+ "media_id": "18116469566338247",
+ "publicada_em": "2026-12-03T20:54:50Z"
 }

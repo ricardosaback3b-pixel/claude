@@ -447,11 +447,16 @@
     ]
    },
    "media_id": "18029895026874855",
-   "publicada_em": "2026-11-23T13:03:29Z"
+   "publicada_em": "2026-11-23T13:03:29Z",
+   "votos": {
+    "A": 0,
+    "B": 0
+   },
+   "escolha": "A"
   },
   {
    "n": 2,
-   "status": "planejada",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-03/1752.json",
    "versao_padrao": "A",
    "script": {
@@ -1015,7 +1020,9 @@
      }
     ]
    },
-   "versao": "A"
+   "versao": "A",
+   "media_id": "18116469566338247",
+   "publicada_em": "2026-12-03T20:54:50Z"
   },
   {
    "n": 3,

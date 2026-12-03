@@ -13,7 +13,7 @@
    "slug": "a-ponte-caida",
    "tipo": "votacao",
    "estilo": "cartela",
-   "proxima": "P2 qui 3/12 17:52 (retomada; ficha pronta, padrão A)",
+   "proxima": "P3 dom 6/12 11:52",
    "termina": "P6 sex 18/12 17:52"
   },
   {
@@ -175,6 +175,12 @@
    "slug": "linda-ate-sabado",
    "parte": 2,
    "media_id": "17882062263651442"
+  },
+  {
+   "quando": "2026-12-03T20:54:50Z",
+   "slug": "a-ponte-caida",
+   "parte": 2,
+   "media_id": "18116469566338247"
   }
  ],
  "ultimo_estilo": "andar",
@@ -274,7 +280,9 @@
      "historia": "a-ponte-caida",
      "parte": 2,
      "obs": "retomada",
-     "ficha": "fabrica/2026-12-03/1752.json"
+     "ficha": "fabrica/2026-12-03/1752.json",
+     "publicado": true,
+     "media_id": "18116469566338247"
     }
    },
    "2026-12-04": {

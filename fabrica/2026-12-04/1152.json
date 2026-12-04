@@ -1,7 +1,7 @@
 {
   "data": "2026-12-04",
   "fuso": "America/Sao_Paulo",
-  "status": "planejado",
+  "status": "produzido",
   "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V6 (revisão 3/12)",
   "criado_em": "2026-12-01T00:50:00Z",
   "horario": "11:52",
@@ -140,12 +140,20 @@
             },
             "cam": "in",
             "anteriormente": true,
-            "prop": {
-              "type": "placa",
-              "title": "ESPERA · 40:00"
-            },
             "text": "O rádio mandou esperar *quarenta minutos*.",
-            "hold": -0.25
+            "hold": -0.25,
+            "etiquetas": [
+              {
+                "texto": "ESPERA · 40:00",
+                "x": 615,
+                "y": 1000,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ]
           },
           {
             "bg": "elevador",
@@ -242,8 +250,8 @@
             "etiquetas": [
               {
                 "texto": "CABO · 3 cm",
-                "x": 540,
-                "y": 560,
+                "x": 615,
+                "y": 640,
                 "cor": [
                   200,
                   20,
@@ -330,9 +338,9 @@
             ],
             "etiquetas": [
               {
-                "texto": "TÊNIS ROSA ↓ RIO",
-                "x": 540,
-                "y": 560,
+                "texto": "TÊNIS · CAINDO",
+                "x": 615,
+                "y": 800,
                 "cor": [
                   200,
                   20,
@@ -365,14 +373,22 @@
             },
             "cam": "zoom_forte",
             "tensao": true,
-            "prop": {
-              "type": "placa",
-              "title": "CANAL 3 · OPERADOR"
-            },
             "linhas": [
               {
                 "voz": "TONICO",
                 "texto": "Não! Volta pra cabine. *Confia em mim*."
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "CANAL 3 · OPERADOR",
+                "x": 615,
+                "y": 950,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
               }
             ]
           },
@@ -400,19 +416,9 @@
             ],
             "etiquetas": [
               {
-                "texto": "CANAL 1 · PARQUE",
-                "x": 300,
-                "y": 560,
-                "cor": [
-                  30,
-                  90,
-                  200
-                ]
-              },
-              {
-                "texto": "CANAL 3 · ???",
-                "x": 780,
-                "y": 560,
+                "texto": "CANAL 1 x CANAL 3",
+                "x": 615,
+                "y": 640,
                 "cor": [
                   200,
                   20,
@@ -465,14 +471,22 @@
             },
             "cam": "zoom_forte",
             "tensao": true,
-            "prop": {
-              "type": "placa",
-              "title": "CANAL 3 · OPERADOR"
-            },
             "linhas": [
               {
                 "voz": "TONICO",
                 "texto": "Bia, teu tênis caiu no rio. *Eu vi*."
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "CANAL 3 · OPERADOR",
+                "x": 615,
+                "y": 950,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
               }
             ]
           },
@@ -525,9 +539,9 @@
             "text": "Ele tá *vendo a gente*.",
             "etiquetas": [
               {
-                "texto": "CÂMERA? · NENHUMA",
-                "x": 540,
-                "y": 560,
+                "texto": "CÂMERA · NENHUMA",
+                "x": 824,
+                "y": 640,
                 "cor": [
                   200,
                   20,
@@ -579,8 +593,8 @@
             "etiquetas": [
               {
                 "texto": "MÃO DA BIA · NA SUA",
-                "x": 540,
-                "y": 1450,
+                "x": 615,
+                "y": 640,
                 "cor": [
                   30,
                   90,
@@ -682,7 +696,10 @@
       "objetos_v1": "cabine 7 · CAIU · placa ESPERA 40:00 · etiqueta da escolha · TORRE 15/9 m · CABO 3 cm · RIO 80 m · TÊNIS ↓ RIO · celular RÁDIO CANAL 1 · placa CANAL 3 · etiquetas CANAL 1/CANAL 3 ??? · TÊNIS NO RIO · CÂMERA? NENHUMA · CABO RANGENDO · MÃO DA BIA · etiquetas A/B com número",
       "frases_martelo_v3": "'Ele viu.' → 'Ele tá vendo a gente.' → 'De onde?' (um por corte); sinais empilhados antes da chamada: objeto no rio que só ele viu, nenhuma câmera, cabo rangendo",
       "momento_emocional_v5": "Bia (busto, mão na sua): 'Eu parei de chorar. Vou com você.' logo antes da escolha",
-      "resultado_v6": "P1 teve 0 votos (<5): só o fato da escolha na 4ª cena do ANTERIORMENTE, sem % nem contagem e sem dizer que ninguém votou"
+      "resultado_v6": "P1 teve 0 votos (<5): só o fato da escolha na 4ª cena do ANTERIORMENTE, sem % nem contagem e sem dizer que ninguém votou",
+      "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/parte2A.mp4",
+      "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/capa2A.jpg",
+      "duracao": 45.8
     },
     "B": {
       "resumo": "Escolha B (esperar): a cabine desce mais um palmo; o operador manda puxar o freio de emergência e ela trava a 79 m; o celular da Bia cai no rio; o canal 1 (parque) manda ir pra torre, o canal 3 manda ficar e diz 'teu celular caiu no rio, eu vi'. Votação: canal 3 (ficar 32 min) x canal 1 (torre 15 m).",
@@ -809,12 +826,20 @@
             },
             "cam": "in",
             "anteriormente": true,
-            "prop": {
-              "type": "placa",
-              "title": "ESPERA · 40:00"
-            },
             "text": "O rádio mandou esperar *quarenta minutos*.",
-            "hold": -0.25
+            "hold": -0.25,
+            "etiquetas": [
+              {
+                "texto": "ESPERA · 40:00",
+                "x": 615,
+                "y": 1000,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ]
           },
           {
             "bg": "elevador",
@@ -887,7 +912,7 @@
             "etiquetas": [
               {
                 "texto": "CABINE · -1 palmo",
-                "x": 540,
+                "x": 615,
                 "y": 640,
                 "cor": [
                   200,
@@ -906,14 +931,22 @@
             },
             "cam": "zoom_forte",
             "tensao": true,
-            "prop": {
-              "type": "placa",
-              "title": "CANAL 3 · OPERADOR"
-            },
             "linhas": [
               {
                 "voz": "TONICO",
                 "texto": "Puxa a alavanca vermelha. *Agora*."
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "CANAL 3 · OPERADOR",
+                "x": 615,
+                "y": 950,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
               }
             ]
           },
@@ -942,8 +975,8 @@
             "etiquetas": [
               {
                 "texto": "FREIO ERRADO = QUEDA",
-                "x": 540,
-                "y": 560,
+                "x": 615,
+                "y": 640,
                 "cor": [
                   200,
                   20,
@@ -963,7 +996,7 @@
               {
                 "texto": "FREIO · EMERGÊNCIA",
                 "x": 615,
-                "y": 1200,
+                "y": 1240,
                 "cor": [
                   200,
                   20,
@@ -1019,14 +1052,22 @@
             },
             "cam": "zoom_forte",
             "tensao": true,
-            "prop": {
-              "type": "placa",
-              "title": "CANAL 3 · OPERADOR"
-            },
             "linhas": [
               {
                 "voz": "TONICO",
                 "texto": "Não! Fiquem aí. *Confia em mim*."
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "CANAL 3 · OPERADOR",
+                "x": 615,
+                "y": 950,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
               }
             ]
           },
@@ -1054,19 +1095,9 @@
             ],
             "etiquetas": [
               {
-                "texto": "CANAL 1 · PARQUE",
-                "x": 300,
-                "y": 560,
-                "cor": [
-                  30,
-                  90,
-                  200
-                ]
-              },
-              {
-                "texto": "CANAL 3 · ???",
-                "x": 780,
-                "y": 560,
+                "texto": "CANAL 1 x CANAL 3",
+                "x": 615,
+                "y": 640,
                 "cor": [
                   200,
                   20,
@@ -1108,14 +1139,22 @@
             },
             "cam": "zoom_forte",
             "tensao": true,
-            "prop": {
-              "type": "placa",
-              "title": "CANAL 3 · OPERADOR"
-            },
             "linhas": [
               {
                 "voz": "TONICO",
                 "texto": "Bia, teu celular caiu no rio. *Eu vi*."
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "CANAL 3 · OPERADOR",
+                "x": 615,
+                "y": 950,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
               }
             ]
           },
@@ -1168,9 +1207,9 @@
             "text": "Ele tá *vendo a gente*.",
             "etiquetas": [
               {
-                "texto": "CÂMERA? · NENHUMA",
-                "x": 540,
-                "y": 560,
+                "texto": "CÂMERA · NENHUMA",
+                "x": 824,
+                "y": 640,
                 "cor": [
                   200,
                   20,
@@ -1222,8 +1261,8 @@
             "etiquetas": [
               {
                 "texto": "MÃO DA BIA · NA SUA",
-                "x": 540,
-                "y": 1450,
+                "x": 615,
+                "y": 640,
                 "cor": [
                   30,
                   90,
@@ -1322,15 +1361,32 @@
       "objetos_v1": "cabine 7 · CAIU · placa ESPERA 40:00 · etiqueta da escolha · TORRE 15/9 m · CABINE -1 palmo · FREIO ERRADO = QUEDA · FREIO EMERGÊNCIA · CELULAR ↓ RIO 79 m · celular RÁDIO CANAL 1 · placa CANAL 3 · etiquetas CANAL 1/CANAL 3 ??? · CELULAR NO RIO · CÂMERA? NENHUMA · CABO RANGENDO · MÃO DA BIA · etiquetas A/B com número",
       "frases_martelo_v3": "'Ele viu.' → 'Ele tá vendo a gente.' → 'De onde?' (um por corte); sinais empilhados antes da chamada: objeto no rio que só ele viu, nenhuma câmera, cabo rangendo",
       "momento_emocional_v5": "Bia (busto, mão na sua): 'Eu parei de chorar. Vou com você.' logo antes da escolha",
-      "resultado_v6": "P1 teve 0 votos (<5): só o fato da escolha na 4ª cena do ANTERIORMENTE, sem % nem contagem e sem dizer que ninguém votou"
+      "resultado_v6": "P1 teve 0 votos (<5): só o fato da escolha na 4ª cena do ANTERIORMENTE, sem % nem contagem e sem dizer que ninguém votou",
+      "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/parte2B.mp4",
+      "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/capa2B.jpg",
+      "duracao": 47.7
     }
   },
-  "problemas": [],
-  "contexto_antes_do_pedido": "sem pedido de interação no meio; só a escolha A/B na última cena + cartão (~95% do vídeo)",
+  "problemas": [
+    "Ajuste visual da Produção (sem mudar falas/fatos): placas \"CANAL 3 · OPERADOR\" e \"ESPERA · 40:00\" viraram etiquetas no meio da tela (cobriam o placar e a faixa ANTERIORMENTE); etiquetas das cenas da cabine centralizadas acima da cabeça (ficavam sob o placar, cortadas pelo zoom ou atrás do corpo); cena 13 com 2 etiquetas virou uma só \"CANAL 1 x CANAL 3\"; \"TÊNIS ROSA ↓ RIO\" → \"TÊNIS · CAINDO\" (a fonte não tem a seta).",
+    "Para renderizar, partes[0].escolha foi posta só durante a renderização e removida depois: a Publicação registra a escolha real da P1 (0 votos, padrão A).",
+    "Menor: placar fixo fica bem pequeno e meio encostado na faixa branca do topo (estilo já usado nas outras séries)."
+  ],
+  "contexto_antes_do_pedido": "sem pedido de interação no meio; escolha A/B só na última frase (~42 s de 46 s) + cartão",
   "revisado_em": "2026-12-04T00:50:00Z",
   "em_breve": {
     "postado_em": "2026-12-04T07:19:00-03:00",
     "imagem": "videos/o-teleferico-parou/embreve2.jpg",
     "media_id": "18106200683556580"
-  }
+  },
+  "produzido_em": "2026-12-04T11:45:00Z",
+  "placar_parcial": {
+    "A": 0,
+    "B": 0,
+    "lido_em": "2026-12-04T11:40Z",
+    "obs": "P1 (media 17881107978650741): só o comentário \"Primeiro\" (já respondido pela @mundoemhistorias) e o fixado; nenhum voto, nada novo para responder. Sem votos → padrão A."
+  },
+  "anteriormente": true,
+  "regras_virais": "Roteiro do Planejamento mantido (R1 banner 17:25, falas curtas, câmera sempre em movimento, Bia em perigo, etiquetas com números, cartão O QUE VOCÊ FARIA? A/B, 20 cenas, 45,8 s/47,7 s; 114/120 palavras, abaixo de 190 permitido pela R6). Produção só ajustou posição das etiquetas.",
+  "estilo_v1_v7": "V1 aplicado (etiquetas/objeto em quase toda cena: CABO 3 cm, RIO 80 m, TÊNIS, rádio canal 1 no celular, CANAL 1 x CANAL 3); V2 aplicado (placar 17:25·ESPERA 35:00 → 17:29·31:00); V3 aplicado (Ele viu. / Ele tá vendo a gente. / De onde?); V4 não se aplica (suspense); V5 aplicado (Bia: Eu parei de chorar. Vou com você.); V6 aplicado (só o fato \"Você escolheu a escada/esperar\", 0 votos); V7 não se aplica (ficha planejada em 1/12): cartão A/B mantido."
 }

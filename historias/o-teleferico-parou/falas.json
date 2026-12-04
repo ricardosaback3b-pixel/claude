@@ -120,6 +120,108 @@
     "personagem": "VOCE",
     "texto": "Você desce pela escada, ou espera o cabo ceder? Comenta *A ou B*."
    }
+  ],
+  "2": [
+   {
+    "cena": 1,
+    "personagem": "BIA",
+    "texto": "Desceu de novo! *Segura*!"
+   },
+   {
+    "cena": 2,
+    "personagem": "VOCE",
+    "texto": "A cabine sete *caiu*. Vazia."
+   },
+   {
+    "cena": 3,
+    "personagem": "VOCE",
+    "texto": "O rádio mandou esperar *quarenta minutos*."
+   },
+   {
+    "cena": 4,
+    "personagem": "VOCE",
+    "texto": "E chamou a Bia *pelo nome*."
+   },
+   {
+    "cena": 5,
+    "personagem": "VOCE",
+    "texto": "Você escolheu *esperar*."
+   },
+   {
+    "cena": 6,
+    "personagem": "VOCE",
+    "texto": "Vocês ficaram. A cabine caiu *mais um palmo*."
+   },
+   {
+    "cena": 7,
+    "personagem": "TONICO",
+    "texto": "Puxa a alavanca vermelha. *Agora*."
+   },
+   {
+    "cena": 8,
+    "personagem": "PAULO",
+    "texto": "Se for o freio errado, *a gente cai*."
+   },
+   {
+    "cena": 9,
+    "personagem": "VOCE",
+    "texto": "Você puxou. A cabine *travou*."
+   },
+   {
+    "cena": 10,
+    "personagem": "VOCE",
+    "texto": "O celular da Bia escorregou. *Caiu no rio*."
+   },
+   {
+    "cena": 11,
+    "personagem": "VOCE",
+    "texto": "Aí entrou *outro canal*. O do parque."
+   },
+   {
+    "cena": 12,
+    "personagem": "TONICO",
+    "texto": "Não! Fiquem aí. *Confia em mim*."
+   },
+   {
+    "cena": 13,
+    "personagem": "PAULO",
+    "texto": "Dois rádios. *Duas ordens*."
+   },
+   {
+    "cena": 14,
+    "personagem": "VOCE",
+    "texto": "A torre a quinze metros. O freio *rangendo*."
+   },
+   {
+    "cena": 15,
+    "personagem": "TONICO",
+    "texto": "Bia, teu celular caiu no rio. *Eu vi*."
+   },
+   {
+    "cena": 16,
+    "personagem": "VOCE",
+    "texto": "Ele *viu*."
+   },
+   {
+    "cena": 17,
+    "personagem": "VOCE",
+    "texto": "Ele tá *vendo a gente*."
+   },
+   {
+    "cena": 18,
+    "personagem": "VOCE",
+    "texto": "De *onde*?"
+   },
+   {
+    "cena": 19,
+    "personagem": "BIA",
+    "texto": "Eu parei de chorar. *Vou com você*."
+   },
+   {
+    "cena": 20,
+    "personagem": "VOCE",
+    "texto": "Fica com o canal três, ou vai pra torre? Comenta *A ou B*."
+   }
   ]
  }
 }

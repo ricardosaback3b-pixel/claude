@@ -1,7 +1,7 @@
 {
   "data": "2026-12-04",
   "fuso": "America/Sao_Paulo",
-  "status": "produzido",
+  "status": "aprovado",
   "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V6 (revisão 3/12)",
   "criado_em": "2026-12-01T00:50:00Z",
   "horario": "11:52",
@@ -226,9 +226,12 @@
             "placar": "17:25 · ESPERA 35:00"
           },
           {
-            "bg": "elevador",
+            "bg": "teleferico",
             "bg_params": {
-              "floor": "80 m"
+              "texto": "TORRE 3",
+              "cabine7": "sem",
+              "seed": 11,
+              "moldura": false
             },
             "cam": "zoom_rosto",
             "chars": [
@@ -308,9 +311,12 @@
             "placar": "17:26 · ESPERA 34:00"
           },
           {
-            "bg": "elevador",
+            "bg": "teleferico",
             "bg_params": {
-              "floor": "80 m"
+              "texto": "TORRE 3",
+              "cabine7": "sem",
+              "seed": 12,
+              "moldura": false
             },
             "cam": "zoom_tremido",
             "tensao": true,
@@ -339,7 +345,7 @@
             "etiquetas": [
               {
                 "texto": "TÊNIS · CAINDO",
-                "x": 615,
+                "x": 560,
                 "y": 800,
                 "cor": [
                   200,
@@ -393,9 +399,12 @@
             ]
           },
           {
-            "bg": "elevador",
+            "bg": "teleferico",
             "bg_params": {
-              "floor": "80 m"
+              "texto": "TORRE 3",
+              "cabine7": "sem",
+              "seed": 13,
+              "moldura": false
             },
             "cam": "zoom_rosto",
             "chars": [
@@ -513,9 +522,12 @@
             "text": "Ele *viu*."
           },
           {
-            "bg": "elevador",
+            "bg": "teleferico",
             "bg_params": {
-              "floor": "80 m"
+              "texto": "TORRE 3",
+              "cabine7": "sem",
+              "seed": 14,
+              "moldura": false
             },
             "cam": "zoom_tremido",
             "tensao": true,
@@ -541,7 +553,7 @@
               {
                 "texto": "CÂMERA · NENHUMA",
                 "x": 824,
-                "y": 640,
+                "y": 740,
                 "cor": [
                   200,
                   20,
@@ -575,9 +587,12 @@
             "text": "De *onde*?"
           },
           {
-            "bg": "elevador",
+            "bg": "teleferico",
             "bg_params": {
-              "floor": "80 m"
+              "texto": "TORRE 3",
+              "cabine7": "sem",
+              "seed": 15,
+              "moldura": false
             },
             "cam": "zoom_rosto",
             "chars": [
@@ -913,7 +928,7 @@
               {
                 "texto": "CABINE · -1 palmo",
                 "x": 615,
-                "y": 640,
+                "y": 740,
                 "cor": [
                   200,
                   20,
@@ -1209,7 +1224,7 @@
               {
                 "texto": "CÂMERA · NENHUMA",
                 "x": 824,
-                "y": 640,
+                "y": 740,
                 "cor": [
                   200,
                   20,
@@ -1372,7 +1387,7 @@
     "Para renderizar, partes[0].escolha foi posta só durante a renderização e removida depois: a Publicação registra a escolha real da P1 (0 votos, padrão A).",
     "Menor: placar fixo fica bem pequeno e meio encostado na faixa branca do topo (estilo já usado nas outras séries)."
   ],
-  "contexto_antes_do_pedido": "sem pedido de interação no meio; escolha A/B só na última frase (~42 s de 46 s) + cartão",
+  "contexto_antes_do_pedido": "ok, pedido em ~42 s de 45,8 s (A) e ~44 s de 47,7 s (B): só a escolha A/B na última frase + cartão; nada de curtida/saldo antes",
   "revisado_em": "2026-12-04T00:50:00Z",
   "em_breve": {
     "postado_em": "2026-12-04T07:19:00-03:00",
@@ -1388,5 +1403,70 @@
   },
   "anteriormente": true,
   "regras_virais": "Roteiro do Planejamento mantido (R1 banner 17:25, falas curtas, câmera sempre em movimento, Bia em perigo, etiquetas com números, cartão O QUE VOCÊ FARIA? A/B, 20 cenas, 45,8 s/47,7 s; 114/120 palavras, abaixo de 190 permitido pela R6). Produção só ajustou posição das etiquetas.",
-  "estilo_v1_v7": "V1 aplicado (etiquetas/objeto em quase toda cena: CABO 3 cm, RIO 80 m, TÊNIS, rádio canal 1 no celular, CANAL 1 x CANAL 3); V2 aplicado (placar 17:25·ESPERA 35:00 → 17:29·31:00); V3 aplicado (Ele viu. / Ele tá vendo a gente. / De onde?); V4 não se aplica (suspense); V5 aplicado (Bia: Eu parei de chorar. Vou com você.); V6 aplicado (só o fato \"Você escolheu a escada/esperar\", 0 votos); V7 não se aplica (ficha planejada em 1/12): cartão A/B mantido."
+  "estilo_v1_v7": "V1 ok (etiqueta/objeto em quase toda cena, nunca 2 cenas só com personagem parado); V2 corrigido (placar ficava meio escondido atrás da faixa 'PARTE 2'; desceu para y 348 em tools/sobreposicoes.py, agora legível, 17:25·35:00 → 17:29·31:00); V3 ok (Ele viu. / Ele tá vendo a gente. / De onde?); V4 não se aplica (suspense); V5 ok (Bia: 'Vou com você.' antes da escolha); V6 ok (só o fato da escolha, P1 com 0 votos); V7 não se aplica (ficha planejada em 1/12)",
+  "qc_em": "2026-12-04T10:50:00-03:00",
+  "anteriormente_ok": "ok: cenas 2–5 depois do gancho de 0,0 s, sépia, ~4,4 s, fatos certos da P1 (cabine 7 caiu, rádio mandou esperar 40 min, chamou a Bia pelo nome) + fato da escolha",
+  "resultado_cedo_ok": "não se aplica (não é META)",
+  "regras_virais_ok": {
+    "1": "ok",
+    "2": "ok",
+    "3": "ok",
+    "4": "corrigido (placar legível)",
+    "5": "ok (rádio canal 1 na tela)",
+    "6": "ok (operador viu o tênis/celular cair)",
+    "7": "ok (A ou B com custo)",
+    "8": "ok",
+    "9": "ok (Bia em close + banner em 0,0 s)"
+  },
+  "referencia_25_11_ok": {
+    "R1": "ok (banner PARQUE SERRA ALTA · VENTO 60 km/h + fala em 0,0 s, rosto da Bia)",
+    "R2": "ok",
+    "R3": "ok",
+    "R4": "ok (Bia)",
+    "R5": "ok (etiquetas A/B com metros/minutos + cartão O QUE VOCÊ FARIA?)",
+    "R6": "ok (45,8 s / 47,7 s)",
+    "R7": "ok (série já em POV)",
+    "R8": "ok"
+  },
+  "nota_viral": {
+    "A": {
+      "nota": 9,
+      "itens": {
+        "a": 2,
+        "b": 2,
+        "c": 2,
+        "d": 2,
+        "e": 1
+      },
+      "motivo": "banner + fala + close em 0 s; conflito com 60 km/h e 80 m; corte a cada ~2,3 s com objeto novo; placar + 'como o operador vê?'; virada forte, mas o 'Manda pra quem confia na voz errada' liga pouco a um momento do vídeo"
+    },
+    "B": {
+      "nota": 8,
+      "itens": {
+        "a": 2,
+        "b": 1,
+        "c": 2,
+        "d": 2,
+        "e": 1
+      },
+      "motivo": "igual à A, mas a 1ª fala 'Desceu de novo! Segura!' pede um pouco a parte anterior"
+    }
+  },
+  "qc": {
+    "checado": [
+      "ficha x cartaz embreve2 (nome, parte 2, Bia/Paulo/operador só voz)",
+      "rodízio: P3 dom 6/12 17:52, legenda sem 'amanhã/24h'",
+      "folha de quadros A e B",
+      "áudio: com áudio, sem silêncio >1,2 s, vozes iguais às registradas",
+      "coerência com a P1 e com a opção A/B",
+      "preparar.py (só o ERRO esperado da escolha da P1, que a Publicação registra) e checar_catalogos ok"
+    ],
+    "corrigido": [
+      "placar V2 meio coberto pela faixa branca nas duas versões → tools/sobreposicoes.py y 300→348",
+      "A: cenas 7, 10, 13, 17 e 19 (você e o Paulo/Bia já no cabo) tinham o fundo de dentro da cabine (elevador); trocadas por teleferico sem moldura (céu, torre, cabine 6), sem mudar falas, câmera nem personagens",
+      "B: etiquetas 'CABINE · -1 palmo' (cena 6) e 'CÂMERA · NENHUMA' (cena 17) batiam no placar → y 740; A: 'CÂMERA · NENHUMA' y 740 e 'TÊNIS · CAINDO' x 560",
+      "re-render das duas com tools/sobreposicoes.py (o render_part.py puro sai sem banner/etiquetas)"
+    ],
+    "obs": "capa (cena 1) não mudou"
+  }
 }

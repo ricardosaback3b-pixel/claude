@@ -655,9 +655,12 @@
       "placar": "17:25 · ESPERA 35:00"
      },
      {
-      "bg": "elevador",
+      "bg": "teleferico",
       "bg_params": {
-       "floor": "80 m"
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 11,
+       "moldura": false
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -737,9 +740,12 @@
       "placar": "17:26 · ESPERA 34:00"
      },
      {
-      "bg": "elevador",
+      "bg": "teleferico",
       "bg_params": {
-       "floor": "80 m"
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 12,
+       "moldura": false
       },
       "cam": "zoom_tremido",
       "tensao": true,
@@ -768,7 +774,7 @@
       "etiquetas": [
        {
         "texto": "TÊNIS · CAINDO",
-        "x": 615,
+        "x": 560,
         "y": 800,
         "cor": [
          200,
@@ -822,9 +828,12 @@
       ]
      },
      {
-      "bg": "elevador",
+      "bg": "teleferico",
       "bg_params": {
-       "floor": "80 m"
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 13,
+       "moldura": false
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -942,9 +951,12 @@
       "text": "Ele *viu*."
      },
      {
-      "bg": "elevador",
+      "bg": "teleferico",
       "bg_params": {
-       "floor": "80 m"
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 14,
+       "moldura": false
       },
       "cam": "zoom_tremido",
       "tensao": true,
@@ -970,7 +982,7 @@
        {
         "texto": "CÂMERA · NENHUMA",
         "x": 824,
-        "y": 640,
+        "y": 740,
         "cor": [
          200,
          20,
@@ -1004,9 +1016,12 @@
       "text": "De *onde*?"
      },
      {
-      "bg": "elevador",
+      "bg": "teleferico",
       "bg_params": {
-       "floor": "80 m"
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 15,
+       "moldura": false
       },
       "cam": "zoom_rosto",
       "chars": [

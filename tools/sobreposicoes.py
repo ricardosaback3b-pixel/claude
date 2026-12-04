@@ -218,7 +218,7 @@ def placar_img(texto, cor=(170, 40, 120)):
     while f.getlength(t) > W - 200 and f.size > 30:
         f = _f(engine.ANTON, f.size - 2)
     tw = f.getlength(t)
-    y = 300
+    y = 348  # abaixo da faixa branca 'PARTE N' (que vai até ~y 295); em 300 ficava meio coberto
     d.rounded_rectangle([W / 2 - tw / 2 - 56, y - 34, W / 2 + tw / 2 + 28, y + 34], 34, fill=(18, 18, 24, 215),
                         outline=tuple(cor) + (255,), width=5)
     d.ellipse([W / 2 - tw / 2 - 40, y - 9, W / 2 - tw / 2 - 22, y + 9], fill=tuple(cor) + (255,))

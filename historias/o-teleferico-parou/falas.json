@@ -125,7 +125,7 @@
    {
     "cena": 1,
     "personagem": "BIA",
-    "texto": "Desceu de novo! *Segura*!"
+    "texto": "Não solta a *minha mão*!"
    },
    {
     "cena": 2,
@@ -145,32 +145,32 @@
    {
     "cena": 5,
     "personagem": "VOCE",
-    "texto": "Você escolheu *esperar*."
+    "texto": "Você escolheu *a escada*."
    },
    {
     "cena": 6,
     "personagem": "VOCE",
-    "texto": "Vocês ficaram. A cabine caiu *mais um palmo*."
+    "texto": "Cinco e vinte e cinco. Você saiu *pro cabo*."
    },
    {
     "cena": 7,
-    "personagem": "TONICO",
-    "texto": "Puxa a alavanca vermelha. *Agora*."
+    "personagem": "PAULO",
+    "texto": "Pé no cabo. *Não olha pra baixo*."
    },
    {
     "cena": 8,
-    "personagem": "PAULO",
-    "texto": "Se for o freio errado, *a gente cai*."
+    "personagem": "VOCE",
+    "texto": "Você olhou. *Oitenta metros*."
    },
    {
     "cena": 9,
     "personagem": "VOCE",
-    "texto": "Você puxou. A cabine *travou*."
+    "texto": "Faltavam nove metros. E o vento *bateu*."
    },
    {
     "cena": 10,
-    "personagem": "VOCE",
-    "texto": "O celular da Bia escorregou. *Caiu no rio*."
+    "personagem": "BIA",
+    "texto": "Meu tênis! *Caiu*!"
    },
    {
     "cena": 11,
@@ -180,7 +180,7 @@
    {
     "cena": 12,
     "personagem": "TONICO",
-    "texto": "Não! Fiquem aí. *Confia em mim*."
+    "texto": "Não! Volta pra cabine. *Confia em mim*."
    },
    {
     "cena": 13,
@@ -190,12 +190,12 @@
    {
     "cena": 14,
     "personagem": "VOCE",
-    "texto": "A torre a quinze metros. O freio *rangendo*."
+    "texto": "Você parado no meio. *Pendurado*."
    },
    {
     "cena": 15,
     "personagem": "TONICO",
-    "texto": "Bia, teu celular caiu no rio. *Eu vi*."
+    "texto": "Bia, teu tênis caiu no rio. *Eu vi*."
    },
    {
     "cena": 16,
@@ -220,7 +220,7 @@
    {
     "cena": 20,
     "personagem": "VOCE",
-    "texto": "Fica com o canal três, ou vai pra torre? Comenta *A ou B*."
+    "texto": "Volta pra cabine, ou segue pra torre? Comenta *A ou B*."
    }
   ]
  }

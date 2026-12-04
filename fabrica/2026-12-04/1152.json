@@ -1,7 +1,7 @@
 {
   "data": "2026-12-04",
   "fuso": "America/Sao_Paulo",
-  "status": "aprovado",
+  "status": "publicado",
   "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V6 (revisão 3/12)",
   "criado_em": "2026-12-01T00:50:00Z",
   "horario": "11:52",
@@ -1468,5 +1468,16 @@
       "re-render das duas com tools/sobreposicoes.py (o render_part.py puro sai sem banner/etiquetas)"
     ],
     "obs": "capa (cena 1) não mudou"
+  },
+  "publicado": {
+    "versao": "A",
+    "placar": {
+      "A": 0,
+      "B": 0,
+      "obs": "sem votos, padrão A"
+    },
+    "media_id": "18067660823789678",
+    "primeiro_comentario_id": "18031880282867337",
+    "quando": "2026-12-04T11:56:00-03:00"
   }
 }

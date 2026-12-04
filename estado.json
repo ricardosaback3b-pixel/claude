@@ -20,7 +20,7 @@
    "slug": "o-teleferico-parou",
    "tipo": "votacao",
    "estilo": "andar",
-   "proxima": "P2 sex 4/12 11:52",
+   "proxima": "P3 dom 6/12 17:52",
    "termina": "P6 sáb 19/12 17:52"
   },
   {
@@ -181,6 +181,12 @@
    "slug": "a-ponte-caida",
    "parte": 2,
    "media_id": "18116469566338247"
+  },
+  {
+   "quando": "2026-12-04T14:56:00Z",
+   "slug": "o-teleferico-parou",
+   "parte": 2,
+   "media_id": "18067660823789678"
   }
  ],
  "ultimo_estilo": "andar",
@@ -290,7 +296,9 @@
      "historia": "o-teleferico-parou",
      "parte": 2,
      "ficha": "fabrica/2026-12-04/1152.json",
-     "obs": "ficha de 1/12 revisada em 3/12 (V1–V6)"
+     "obs": "ficha de 1/12 revisada em 3/12 (V1–V6)",
+     "publicado": true,
+     "media_id": "18067660823789678"
     },
     "17:52": {
      "historia": "ultimo-onibus",

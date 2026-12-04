@@ -304,7 +304,8 @@
      "historia": "ultimo-onibus",
      "parte": 3,
      "obs": "retomada",
-     "ficha": "fabrica/2026-12-04/1752.json"
+     "ficha": "fabrica/2026-12-04/1752.json",
+     "produzido": true
     }
    },
    "2026-12-05": {

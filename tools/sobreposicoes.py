@@ -38,6 +38,26 @@ from PIL import Image, ImageDraw, ImageFilter  # noqa: E402
 W, H = engine.W, engine.H
 _meta_atual = {}
 _cache = {}
+_etq_fixas = {}  # id -> lista de etiquetas desenhadas por cima do quadro final (script.etiquetas_fixas)
+_AVISO_24H = "Ainda não saiu? Chega em até 24h"
+
+
+def etiquetas_fixas_img(lista):
+    """Etiquetas em coordenadas do quadro final (1080x1920), por cima de personagens e câmera.
+    x/y das etiquetas continuam no padrão do fundo (1231x2188) e são convertidos; y é a BASE da etiqueta,
+    presa entre 560 (abaixo do placar) e 1300 (acima do nome de quem fala e da legenda)."""
+    key = ("etqf", repr(lista))
+    if key in _cache:
+        return _cache[key]
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    for e in lista:
+        et = etiqueta_img(e["texto"], tuple(e.get("cor", (200, 20, 40))))
+        fx = e.get("x", 615) * W / 1231
+        fy = min(max(e.get("y", 900) * H / 2188, 560), 1300)
+        x = int(min(max(fx - et.width / 2, 20), W - et.width - 20))
+        lay.alpha_composite(et, (x, int(fy - et.height)))
+    _cache[key] = lay
+    return lay
 
 
 def _f(path, size, bold=False):
@@ -265,6 +285,13 @@ def instalar():
     _resolve, _build, _gancho, _end, _render = (render_part.resolve, engine.build_scene, engine.gancho_img,
                                                  engine.end_card, engine.render)
 
+    import inspect, textwrap
+    _src = textwrap.dedent(inspect.getsource(_end)).replace(repr(_AVISO_24H).replace("'", '"'),
+                                                          'meta.get("aviso_fim", "")')
+    _ns = dict(vars(engine))
+    exec(_src.replace("def end_card(", "def _end_aviso_fn("), _ns)
+    _end_aviso = _ns["_end_aviso_fn"]
+
     def resolve(story, part):
         data = _resolve(story, part)
         sc = part["script"]
@@ -277,6 +304,13 @@ def instalar():
             if c.get("anteriormente"):
                 c["filtro"] = "tv"
                 c["tv_hora"] = "__ANTERIORMENTE__"  # o filtro_tv abaixo troca pela sépia + faixa
+        if sc.get("aviso_fim") is not None:  # troca o "Chega em até 24h" do cartão final (rodízio 2–4 dias)
+            data["meta"]["aviso_fim"] = sc["aviso_fim"]
+        if sc.get("etiquetas_fixas"):  # etiquetas por cima do quadro final (não somem no zoom nem atrás do personagem)
+            for i, c in enumerate(data["scenes"]):
+                if c.get("etiquetas"):
+                    _etq_fixas[i] = c.pop("etiquetas")
+                    c["_etq"] = i
         if sc.get("sem_total"):  # faixa do topo "PARTE N" sem "/6"
             data["meta"]["total"] = None
         if sc.get("placar") is not None:  # V2: placar fixo (herda o valor da cena anterior)
@@ -288,7 +322,12 @@ def instalar():
                 if i == 0 or c.get("anteriormente") or not atual or c.get("filtro") == "tv":
                     continue
                 c["filtro"] = "tv"
-                c["tv_hora"] = "__PLACAR__|" + atual + "|" + ",".join(str(int(v)) for v in cor)
+                c["tv_hora"] = "__PLACAR__|" + atual + "|" + ",".join(str(int(v)) for v in cor) + \
+                    ("|" + str(c["_etq"]) if c.get("_etq") is not None else "")
+        for c in data["scenes"]:
+            if c.get("_etq") is not None and c.get("filtro") != "tv":
+                c["filtro"] = "tv"
+                c["tv_hora"] = "__ETQ__|" + str(c["_etq"])
         if sc.get("banner") and not data["meta"].get("gancho_tela"):
             data["meta"]["gancho_tela"] = sc["banner"].get("titulo", " ")  # liga o desenho na cena 1
         return data
@@ -329,6 +368,8 @@ def instalar():
             return cartao_palavra_img(c["a"], c["b"], c.get("pergunta", "COMENTA UMA PALAVRA")).convert("RGB")
         if c:
             return cartao_escolha_img(c["a"], c["b"], c.get("pergunta", "O QUE VOCÊ FARIA?")).convert("RGB")
+        if meta.get("aviso_fim") is not None:
+            return _end_aviso(meta, base)
         return _end(meta, base)
 
     def render(script, out_dir):
@@ -341,10 +382,17 @@ def instalar():
     def filtro_tv(frame, ft, *a, **k):
         if k.get("hora") == "__ANTERIORMENTE__":
             return filtro_anteriormente(frame)
+        if str(k.get("hora", "")).startswith("__ETQ__|"):
+            frame = frame.convert("RGBA")
+            frame.alpha_composite(etiquetas_fixas_img(_etq_fixas[int(k["hora"].split("|")[1])]))
+            return frame
         if str(k.get("hora", "")).startswith("__PLACAR__|"):
-            _, txt, cor = k["hora"].split("|")
+            partes = k["hora"].split("|")
+            txt, cor = partes[1], partes[2]
             frame = frame.convert("RGBA")
             frame.alpha_composite(placar_img(txt, tuple(int(v) for v in cor.split(","))))
+            if len(partes) > 3:
+                frame.alpha_composite(etiquetas_fixas_img(_etq_fixas[int(partes[3])]))
             return frame
         return _tv(frame, ft, *a, **k)
 

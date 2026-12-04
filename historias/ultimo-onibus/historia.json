@@ -580,47 +580,229 @@
    "status": "pronta",
    "script": {
     "cover_text": "A porta que não abre",
+    "faixa": "PARTE 3 · A porta que não abre",
+    "banner": {
+     "remetente": "ÔNIBUS SEM NÚMERO · 00:31",
+     "titulo": "PORTA TRAVADA",
+     "instrucao": "Próxima: PARADA 3.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "placar": {
+     "cor": [
+      120,
+      40,
+      170
+     ]
+    },
+    "caption": "A porta do ônibus não abriu… e uma menina me passou um bilhete: “Não conta pra ele.” 🚌\nO Último Ônibus · Parte 3 — A porta que não abre\n\nQuem é a menina do bilhete? Conta sua teoria 👇\n\nManda pra quem já deixou alguém sem resposta 📵\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#historiasempartes #suspense #misterio",
     "scenes": [
      {
       "bg": "onibus_dentro",
-      "cam": "shake",
+      "cam": "zoom_tremido",
       "hook": true,
       "cover": true,
       "chars": [
        {
         "ref": "LIA",
+        "enquadramento": "busto",
         "x": 0.5,
-        "scale": 1.0,
+        "scale": 0.9,
+        "eyes": "arregalado",
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "text": "Meia-noite e trinta e um. A porta do ônibus *não abre*."
+     },
+     {
+      "bg": "rua_noite",
+      "cam": "in",
+      "anteriormente": true,
+      "hold": -0.25,
+      "prop": {
+       "type": "placa",
+       "title": "00:00"
+      },
+      "text": "Perdi o último ônibus. Subi no *sem número*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "pan_r",
+      "anteriormente": true,
+      "hold": -0.25,
+      "chars": [
+       {
+        "ref": "IVO",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado"
+       }
+      ],
+      "text": "Seu Ivo, morto há um ano, *estava lá*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite"
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "hold": -0.25,
+      "prop": {
+       "type": "bilhete",
+       "y": 660,
+       "lines": [
+        "ENVELOPE BRANCO",
+        "escondido no chão"
+       ]
+      },
+      "text": "Na Parada 1, vi o *envelope* que escondi."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "hold": -0.25,
+      "prop": {
+       "type": "lista",
+       "title": "PASSAGEIROS",
+       "lines": [
+        "Rosa - desceu",
+        "Tião - desceu",
+        "!LIA - 23/11"
+       ],
+       "y": 640
+      },
+      "text": "Último nome da lista: *o meu*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "shake",
+      "tensao": true,
+      "placar": "00:31 · PARADA 2",
+      "chars": [
+       {
+        "ref": "LIA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
         "eyes": "arregalado",
         "mouth": "o"
        }
       ],
-      "text": "Eu corri pra porta. Apertei o botão. *Nada.* Ela não abria."
+      "etiquetas": [
+       {
+        "texto": "BOTÃO PARE · x10",
+        "x": 540,
+        "y": 1450,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Apertei o botão de parada *dez vezes*. Nada."
      },
      {
       "bg": "onibus_dentro",
-      "cam": "in",
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MOTORISTA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PORTA · TRAVADA",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MOTORISTA",
+        "texto": "Senta, moça. *Ainda não*."
+       }
+      ]
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "pan_l",
       "chars": [
        {
         "ref": "MENINA",
-        "x": 0.3,
-        "scale": 0.75,
-        "y": 0.82,
-        "prop": "papel",
-        "flip": true
+        "x": 0.21
        },
        {
         "ref": "LIA",
-        "x": 0.72,
-        "scale": 0.85,
-        "look": -1
+        "x": 0.67,
+        "eyes": "arregalado",
+        "mouth": "o"
        }
       ],
-      "text": "Uma menina de laço no cabelo sentou do meu lado. Sem falar nada, me passou um *bilhete*."
+      "etiquetas": [
+       {
+        "texto": "BANCO VAZIO · 1 s ATRÁS",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Do nada, uma menina de laço *sentou do meu lado*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MENINA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BILHETE DOBRADO",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MENINA",
+        "texto": "Shhh. *Lê rápido*."
+       }
+      ]
      },
      {
       "bg": "escuro",
-      "cam": "in",
+      "cam": "zoom_forte",
+      "tensao": true,
       "prop": {
        "type": "bilhete",
        "lines": [
@@ -628,24 +810,63 @@
         "É a única porta",
         "que abre.",
         "!Não conta pra ele."
-       ]
+       ],
+       "y": 700
       },
-      "text": "*Desce na parada 4.* É a única porta que abre. *Não conta pra ele.*",
-      "linhas": [
-       {
-        "voz": "MENINA",
-        "texto": "*Desce na parada 4.* É a única porta que abre. *Não conta pra ele.*"
-       }
-      ]
+      "text": "*Desce na parada quatro.* Única porta que abre. *Não conta pra ele.*"
      },
      {
-      "bg": "escuro",
-      "cam": "in",
+      "bg": "onibus_dentro",
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "MOTORISTA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "ESPELHO · SEM REFLEXO",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Pelo espelho, o quepe do motorista *virou pra mim*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_forte",
+      "placar": "00:38 · PARADA 3",
       "prop": {
        "type": "placa",
        "title": "PARADA 3"
       },
-      "text": "O letreiro mudou. *Parada 3.*"
+      "text": "O letreiro vermelho mudou. *Parada três*."
+     },
+     {
+      "bg": "quarto_noite",
+      "cam": "in",
+      "etiquetas": [
+       {
+        "texto": "23:58 · A NOITE DA LIGAÇÃO",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "Lá fora não era rua. Era *o meu quarto*, anos atrás."
      },
      {
       "bg": "escuro",
@@ -654,29 +875,179 @@
        "type": "celular",
        "title": "BIA",
        "lines": [
-        "Chamada perdida",
-        "17 chamadas"
+        "17 chamadas perdidas",
+        "!Última: 23:58"
        ]
       },
-      "text": "Na janela, eu vi a noite em que minha irmã me ligou *17 vezes*. E eu não atendi."
+      "text": "Minha irmã me ligou *dezessete vezes*. Eu não atendi."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "IVO",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PARADA 3 · DA LIA",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "IVO",
+        "texto": "Essa parada é *sua*, minha filha."
+       }
+      ]
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "LIA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CELULAR · VIRADO PRA BAIXO",
+        "x": 540,
+        "y": 1450,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LIA",
+        "texto": "Eu tava brava. *Deixei tocar*."
+       }
+      ]
      },
      {
       "bg": "onibus_dentro",
       "cam": "shake",
-      "hook": true,
+      "tensao": true,
+      "placar": "00:39 · PARADA 3",
+      "etiquetas": [
+       {
+        "texto": "PORTA · ABRINDO",
+        "x": 540,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Aí a porta da frente *abriu*. Sozinha."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "PRA MIM · TRAVADA",
+        "x": 540,
+        "y": 700,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "PRA ELA · ABERTA",
+        "x": 540,
+        "y": 880,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "Não pra eu sair. *Pra alguém entrar*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "in",
+      "tensao": true,
       "chars": [
        {
         "ref": "BIA",
         "x": 0.5,
-        "scale": 1.05,
-        "y": 0.9,
-        "eyes": "normal"
+        "enquadramento": "corpo",
+        "scale": 1.1
        }
       ],
-      "text": "A porta abriu. E quem entrou... foi a *minha irmã*."
+      "etiquetas": [
+       {
+        "texto": "MOLETOM ROSA",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "Moletom *rosa*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_tremido",
+      "hook": true,
+      "foco_em": "BIA",
+      "chars": [
+       {
+        "ref": "BIA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BIA · PARADA 3",
+        "x": 540,
+        "y": 1450,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Era a *minha irmã*. Comenta PARTE QUATRO pra saber *como ela entrou aqui*."
      }
     ],
-    "caption": "O Último Ônibus · Parte 3 — A porta que não abre 🚪\n\nQuem é a menina do bilhete? Conta sua teoria 👇\n\nA Parte 4 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historia #misterio #suspense #terror #historiasempartes #contos"
+    "etiquetas_fixas": true,
+    "aviso_fim": "Ative o sininho pra não perder"
    }
   },
   {

@@ -1,7 +1,7 @@
 {
   "data": "2026-12-04",
   "fuso": "America/Sao_Paulo",
-  "status": "planejado",
+  "status": "produzido",
   "teste": "alerta 25/11 · ANTERIORMENTE 30/11 · V1–V3 2/12",
   "criado_em": "2026-12-04T00:50:00Z",
   "horario": "17:52",
@@ -14,8 +14,11 @@
   "estilo": "andar",
   "versao_padrao": "A",
   "observacao": "Retomada (P2 saiu em 23/11, há 11 dias): ANTERIORMENTE de 4 cenas reconta o essencial para quem nunca viu. Fatos da P3 'pronta' mantidos (porta não abre; menina de laço passa o bilhete 'Desce na PARADA 4 · única porta que abre · Não conta pra ele'; Parada 3 mostra a noite das 17 ligações perdidas da Bia; a Bia entra no ônibus) e expandidos de 6 para 20 cenas. Elenco travado: LIA kokoro:pf_dora 1.0/1.0; IVO kokoro:pm_santa 0.94/0.92; MOTORISTA piper:jeff 0.93/0.86 (escuro, rosto na sombra até a P4); MENINA kokoro:pf_dora 1.08/1.08; BIA mix pf_dora*0.85+pm_alex*0.15 1.05/1.0 (não fala na P3). Série contínua, sem votação: sem V5/V6/V7. A P4 'pronta' abre com 'Eu chamei Bia! Ela olhou como se nunca tivesse me visto' — continua daqui. Produção: copiar este script para historias/ultimo-onibus/historia.json > partes[2].script (a P3 'pronta' antiga tinha só 6 cenas).",
-  "problemas": [],
-  "contexto_antes_do_pedido": "sem pedido de interação; só 'Comenta PARTE QUATRO...' na última cena (~96% do vídeo)",
+  "problemas": [
+    "Corrigido na Produção: o cartão final padrão do motor dizia 'Ainda não saiu? Chega em até 24h' (falso no rodízio). Novo campo script.aviso_fim em tools/sobreposicoes.py; as próximas fichas devem usá-lo (ou o motor precisa trocar o padrão).",
+    "Novo campo script.etiquetas_fixas (tools/sobreposicoes.py): etiquetas por cima do quadro final; recomendado em todas as partes com zoom/busto."
+  ],
+  "contexto_antes_do_pedido": "sem pedido de interação; só 'Comenta PARTE QUATRO...' na última cena (~55 s de 57,9 s); sem '24h/amanhã' em legenda, falas ou cartão",
   "anteriormente": {
     "ativo": true,
     "cenas": [
@@ -25,7 +28,13 @@
       "Último nome da lista: *o meu*."
     ],
     "filtro": "sépia + faixa ANTERIORMENTE",
-    "duracao": "~4,5 s (hold -0,25)"
+    "duracao": "~4,5 s (hold -0,25)",
+    "texto_cenas": [
+      "Perdi o último ônibus. Subi no *sem número*.",
+      "Seu Ivo, morto há um ano, *estava lá*.",
+      "Na Parada 1, vi o *envelope* que escondi.",
+      "Último nome da lista: *o meu*."
+    ]
   },
   "versoes": {
     "A": {
@@ -175,9 +184,10 @@
             "hold": -0.25,
             "prop": {
               "type": "bilhete",
+              "y": 660,
               "lines": [
-                "(envelope branco,",
-                "escondido no chão)"
+                "ENVELOPE BRANCO",
+                "escondido no chão"
               ]
             },
             "text": "Na Parada 1, vi o *envelope* que escondi."
@@ -194,7 +204,8 @@
                 "Rosa - desceu",
                 "Tião - desceu",
                 "!LIA - 23/11"
-              ]
+              ],
+              "y": 640
             },
             "text": "Último nome da lista: *o meu*."
           },
@@ -242,7 +253,7 @@
               {
                 "texto": "PORTA · TRAVADA",
                 "x": 540,
-                "y": 1450,
+                "y": 520,
                 "cor": [
                   200,
                   20,
@@ -302,7 +313,7 @@
               {
                 "texto": "BILHETE DOBRADO",
                 "x": 540,
-                "y": 1450,
+                "y": 520,
                 "cor": [
                   120,
                   40,
@@ -328,7 +339,8 @@
                 "É a única porta",
                 "que abre.",
                 "!Não conta pra ele."
-              ]
+              ],
+              "y": 700
             },
             "text": "*Desce na parada quatro.* Única porta que abre. *Não conta pra ele.*"
           },
@@ -348,7 +360,7 @@
               {
                 "texto": "ESPELHO · SEM REFLEXO",
                 "x": 540,
-                "y": 1450,
+                "y": 520,
                 "cor": [
                   200,
                   20,
@@ -414,7 +426,7 @@
               {
                 "texto": "PARADA 3 · DA LIA",
                 "x": 540,
-                "y": 1450,
+                "y": 520,
                 "cor": [
                   120,
                   40,
@@ -562,13 +574,22 @@
             ],
             "text": "Era a *minha irmã*. Comenta PARTE QUATRO pra saber *como ela entrou aqui*."
           }
-        ]
-      }
+        ],
+        "etiquetas_fixas": true,
+        "aviso_fim": "Ative o sininho pra não perder"
+      },
+      "video": "videos/ultimo-onibus/parte3.mp4",
+      "capa": "videos/ultimo-onibus/capa3.jpg",
+      "duracao": 57.9
     }
   },
   "em_breve": {
     "postado_em": "2026-12-04T08:19:00-03:00",
     "imagem": "videos/ultimo-onibus/embreve3.jpg",
     "media_id": "18006249987006158"
-  }
+  },
+  "produzido_em": "2026-12-04T15:10:00-03:00",
+  "placar_parcial": "não se aplica (sem votação)",
+  "regras_virais": "Roteiro do Planejamento mantido (20 cenas, 153 palavras, 57,9 s): frase 1 com hora e conflito, banner R1 'PORTA TRAVADA' em 0,0 s, ANTERIORMENTE 4 cenas, relógio no placar fixo, bilhete + celular, virada da Bia, chamada 'Comenta PARTE QUATRO...'. Ajustes da Produção: etiquetas desenhadas por cima do quadro final (antes ficavam atrás dos personagens e saíam da tela no zoom); etiquetas das cenas de close (motorista, menina, Ivo) acima da cabeça para não cobrir a boca; bilhete/lista do ANTERIORMENTE e bilhete da menina descidos para não ficar sob a faixa/placar; envelope com texto 'ENVELOPE BRANCO / escondido no chão'; cartão final sem 'Chega em até 24h' (P4 só sai 7/12) → 'Ative o sininho pra não perder'.",
+  "estilo_v1_v7": "V1 aplicado (objeto/etiqueta em todas as cenas novas); V2 aplicado (placar 00:31·PARADA 2 → 00:38·PARADA 3 → 00:39·PARADA 3); V3 aplicado ('Pra alguém entrar.' → 'Moletom rosa.' → 'Era a minha irmã.'); V4 aplicado (17 chamadas, 23:58, celular virado); V5/V6/V7 não se aplicam (sem votação/META)."
 }

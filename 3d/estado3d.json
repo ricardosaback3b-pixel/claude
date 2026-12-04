@@ -80,13 +80,12 @@
       "publicado_em": "2026-12-03T21:53:00-03:00",
       "story_estreou_media_id": "18023739650958201",
       "tiktok": {
-        "id": null,
+        "id": "7715248764386102549",
         "metricool_id": 453435548,
-        "status": "agendado",
+        "status": "publicado",
         "privacidade": "publico",
         "postado_em": "2026-12-03T21:00:00-04:00",
-        "video": "videos/teo3d/primeira-palavra-tiktok.mp4",
-        "obs": "Metricool estava em 'publishing' na conferência; confirmar o id"
+        "video": "videos/teo3d/primeira-palavra-tiktok.mp4"
       }
     }
   ],

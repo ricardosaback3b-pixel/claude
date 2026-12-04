@@ -622,18 +622,19 @@
       "bg": "rua_noite",
       "cam": "in",
       "anteriormente": true,
-      "hold": -0.25,
+      "hold": -0.32,
       "prop": {
        "type": "placa",
-       "title": "00:00"
+       "title": "00:00",
+       "y": 760
       },
-      "text": "Perdi o último ônibus. Subi no *sem número*."
+      "text": "Subi no ônibus *sem número*."
      },
      {
       "bg": "onibus_dentro",
       "cam": "pan_r",
       "anteriormente": true,
-      "hold": -0.25,
+      "hold": -0.32,
       "chars": [
        {
         "ref": "IVO",
@@ -643,31 +644,13 @@
         "brows": "preocupado"
        }
       ],
-      "text": "Seu Ivo, morto há um ano, *estava lá*."
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite"
-      },
-      "cam": "in",
-      "anteriormente": true,
-      "hold": -0.25,
-      "prop": {
-       "type": "bilhete",
-       "y": 660,
-       "lines": [
-        "ENVELOPE BRANCO",
-        "escondido no chão"
-       ]
-      },
-      "text": "Na Parada 1, vi o *envelope* que escondi."
+      "text": "Seu Ivo, morto, *estava lá*."
      },
      {
       "bg": "escuro",
       "cam": "zoom_forte",
       "anteriormente": true,
-      "hold": -0.25,
+      "hold": -0.32,
       "prop": {
        "type": "lista",
        "title": "PASSAGEIROS",
@@ -678,7 +661,7 @@
        ],
        "y": 640
       },
-      "text": "Último nome da lista: *o meu*."
+      "text": "Na lista, *o meu nome*."
      },
      {
       "bg": "onibus_dentro",

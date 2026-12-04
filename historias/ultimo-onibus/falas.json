@@ -223,95 +223,90 @@
    {
     "cena": 2,
     "personagem": "LIA",
-    "texto": "Perdi o último ônibus. Subi no *sem número*."
+    "texto": "Subi no ônibus *sem número*."
    },
    {
     "cena": 3,
     "personagem": "LIA",
-    "texto": "Seu Ivo, morto há um ano, *estava lá*."
+    "texto": "Seu Ivo, morto, *estava lá*."
    },
    {
     "cena": 4,
     "personagem": "LIA",
-    "texto": "Na Parada 1, vi o *envelope* que escondi."
+    "texto": "Na lista, *o meu nome*."
    },
    {
     "cena": 5,
     "personagem": "LIA",
-    "texto": "Último nome da lista: *o meu*."
-   },
-   {
-    "cena": 6,
-    "personagem": "LIA",
     "texto": "Apertei o botão de parada *dez vezes*. Nada."
    },
    {
-    "cena": 7,
+    "cena": 6,
     "personagem": "MOTORISTA",
     "texto": "Senta, moça. *Ainda não*."
    },
    {
-    "cena": 8,
+    "cena": 7,
     "personagem": "LIA",
     "texto": "Do nada, uma menina de laço *sentou do meu lado*."
    },
    {
-    "cena": 9,
+    "cena": 8,
     "personagem": "MENINA",
     "texto": "Shhh. *Lê rápido*."
    },
    {
-    "cena": 10,
+    "cena": 9,
     "personagem": "LIA",
     "texto": "*Desce na parada quatro.* Única porta que abre. *Não conta pra ele.*"
    },
    {
-    "cena": 11,
+    "cena": 10,
     "personagem": "LIA",
     "texto": "Pelo espelho, o quepe do motorista *virou pra mim*."
    },
    {
-    "cena": 12,
+    "cena": 11,
     "personagem": "LIA",
     "texto": "O letreiro vermelho mudou. *Parada três*."
    },
    {
-    "cena": 13,
+    "cena": 12,
     "personagem": "LIA",
     "texto": "Lá fora não era rua. Era *o meu quarto*, anos atrás."
    },
    {
-    "cena": 14,
+    "cena": 13,
     "personagem": "LIA",
     "texto": "Minha irmã me ligou *dezessete vezes*. Eu não atendi."
    },
    {
-    "cena": 15,
+    "cena": 14,
     "personagem": "IVO",
     "texto": "Essa parada é *sua*, minha filha."
    },
    {
-    "cena": 16,
+    "cena": 15,
     "personagem": "LIA",
     "texto": "Eu tava brava. *Deixei tocar*."
    },
    {
-    "cena": 17,
+    "cena": 16,
     "personagem": "LIA",
     "texto": "Aí a porta da frente *abriu*. Sozinha."
    },
    {
-    "cena": 18,
+    "cena": 17,
     "personagem": "LIA",
     "texto": "Não pra eu sair. *Pra alguém entrar*."
    },
    {
-    "cena": 19,
+    "cena": 18,
     "personagem": "LIA",
     "texto": "Moletom *rosa*."
    },
    {
-    "cena": 20,
+    "cena": 19,
     "personagem": "LIA",
     "texto": "Era a *minha irmã*. Comenta PARTE QUATRO pra saber *como ela entrou aqui*."
    }

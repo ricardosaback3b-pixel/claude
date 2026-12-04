@@ -1,7 +1,7 @@
 {
   "data": "2026-12-04",
   "fuso": "America/Sao_Paulo",
-  "status": "produzido",
+  "status": "aprovado",
   "teste": "alerta 25/11 · ANTERIORMENTE 30/11 · V1–V3 2/12",
   "criado_em": "2026-12-04T00:50:00Z",
   "horario": "17:52",
@@ -18,28 +18,26 @@
     "Corrigido na Produção: o cartão final padrão do motor dizia 'Ainda não saiu? Chega em até 24h' (falso no rodízio). Novo campo script.aviso_fim em tools/sobreposicoes.py; as próximas fichas devem usá-lo (ou o motor precisa trocar o padrão).",
     "Novo campo script.etiquetas_fixas (tools/sobreposicoes.py): etiquetas por cima do quadro final; recomendado em todas as partes com zoom/busto."
   ],
-  "contexto_antes_do_pedido": "sem pedido de interação; só 'Comenta PARTE QUATRO...' na última cena (~55 s de 57,9 s); sem '24h/amanhã' em legenda, falas ou cartão",
+  "contexto_antes_do_pedido": "ok, pedido em 49,8 s de 53,4 s (só 'Comenta PARTE QUATRO...' na última cena; sem pedido de curtida/saldo)",
   "anteriormente": {
     "ativo": true,
     "cenas": [
-      "Perdi o último ônibus. Subi no *sem número*.",
-      "Seu Ivo, morto há um ano, *estava lá*.",
-      "Na Parada 1, vi o *envelope* que escondi.",
-      "Último nome da lista: *o meu*."
+      "Subi no ônibus *sem número*.",
+      "Seu Ivo, morto, *estava lá*.",
+      "Na lista, *o meu nome*."
     ],
     "filtro": "sépia + faixa ANTERIORMENTE",
-    "duracao": "~4,5 s (hold -0,25)",
+    "duracao": "4,6 s (3,6–8,2 s)",
     "texto_cenas": [
-      "Perdi o último ônibus. Subi no *sem número*.",
-      "Seu Ivo, morto há um ano, *estava lá*.",
-      "Na Parada 1, vi o *envelope* que escondi.",
-      "Último nome da lista: *o meu*."
+      "Subi no ônibus *sem número*.",
+      "Seu Ivo, morto, *estava lá*.",
+      "Na lista, *o meu nome*."
     ]
   },
   "versoes": {
     "A": {
       "resumo": "A porta do ônibus não abre; uma menina de laço surge do nada e passa um bilhete ('Desce na parada 4, única porta que abre, não conta pra ele'); o motorista vira o quepe pelo espelho; na Parada 3 a janela mostra a noite em que a Bia ligou 17 vezes e Lia não atendeu; a porta abre, mas pra alguém entrar: a Bia.",
-      "anteriormente": "cenas 2–5 (sépia, ~1,1 s cada, ≤5 s): perdi o ônibus, subi no sem número · Seu Ivo, morto, estava lá · na Parada 1, o envelope que escondi · último nome da lista: o meu",
+      "anteriormente": "cenas 2–4 (sépia, 3,6–8,2 s = 4,6 s): subi no ônibus sem número · Seu Ivo, morto, estava lá · na lista, o meu nome",
       "banner": {
         "remetente": "ÔNIBUS SEM NÚMERO · 00:31",
         "titulo": "PORTA TRAVADA",
@@ -80,17 +78,15 @@
         "escuro",
         "onibus_dentro",
         "quarto_noite",
-        "rua_noite",
-        "sala_estar"
+        "rua_noite"
       ],
-      "cenas": 20,
-      "palavras": 153,
+      "cenas": 19,
+      "palavras": 138,
       "roteiro": [
         "Meia-noite e trinta e um. A porta do ônibus *não abre*.",
-        "Perdi o último ônibus. Subi no *sem número*.",
-        "Seu Ivo, morto há um ano, *estava lá*.",
-        "Na Parada 1, vi o *envelope* que escondi.",
-        "Último nome da lista: *o meu*.",
+        "Subi no ônibus *sem número*.",
+        "Seu Ivo, morto, *estava lá*.",
+        "Na lista, *o meu nome*.",
         "Apertei o botão de parada *dez vezes*. Nada.",
         "MOTORISTA: Senta, moça. *Ainda não*.",
         "Do nada, uma menina de laço *sentou do meu lado*.",
@@ -151,18 +147,19 @@
             "bg": "rua_noite",
             "cam": "in",
             "anteriormente": true,
-            "hold": -0.25,
+            "hold": -0.32,
             "prop": {
               "type": "placa",
-              "title": "00:00"
+              "title": "00:00",
+              "y": 760
             },
-            "text": "Perdi o último ônibus. Subi no *sem número*."
+            "text": "Subi no ônibus *sem número*."
           },
           {
             "bg": "onibus_dentro",
             "cam": "pan_r",
             "anteriormente": true,
-            "hold": -0.25,
+            "hold": -0.32,
             "chars": [
               {
                 "ref": "IVO",
@@ -172,31 +169,13 @@
                 "brows": "preocupado"
               }
             ],
-            "text": "Seu Ivo, morto há um ano, *estava lá*."
-          },
-          {
-            "bg": "sala_estar",
-            "bg_params": {
-              "hora": "noite"
-            },
-            "cam": "in",
-            "anteriormente": true,
-            "hold": -0.25,
-            "prop": {
-              "type": "bilhete",
-              "y": 660,
-              "lines": [
-                "ENVELOPE BRANCO",
-                "escondido no chão"
-              ]
-            },
-            "text": "Na Parada 1, vi o *envelope* que escondi."
+            "text": "Seu Ivo, morto, *estava lá*."
           },
           {
             "bg": "escuro",
             "cam": "zoom_forte",
             "anteriormente": true,
-            "hold": -0.25,
+            "hold": -0.32,
             "prop": {
               "type": "lista",
               "title": "PASSAGEIROS",
@@ -207,7 +186,7 @@
               ],
               "y": 640
             },
-            "text": "Último nome da lista: *o meu*."
+            "text": "Na lista, *o meu nome*."
           },
           {
             "bg": "onibus_dentro",
@@ -580,7 +559,7 @@
       },
       "video": "videos/ultimo-onibus/parte3.mp4",
       "capa": "videos/ultimo-onibus/capa3.jpg",
-      "duracao": 57.9
+      "duracao": 53.4
     }
   },
   "em_breve": {
@@ -591,5 +570,67 @@
   "produzido_em": "2026-12-04T15:10:00-03:00",
   "placar_parcial": "não se aplica (sem votação)",
   "regras_virais": "Roteiro do Planejamento mantido (20 cenas, 153 palavras, 57,9 s): frase 1 com hora e conflito, banner R1 'PORTA TRAVADA' em 0,0 s, ANTERIORMENTE 4 cenas, relógio no placar fixo, bilhete + celular, virada da Bia, chamada 'Comenta PARTE QUATRO...'. Ajustes da Produção: etiquetas desenhadas por cima do quadro final (antes ficavam atrás dos personagens e saíam da tela no zoom); etiquetas das cenas de close (motorista, menina, Ivo) acima da cabeça para não cobrir a boca; bilhete/lista do ANTERIORMENTE e bilhete da menina descidos para não ficar sob a faixa/placar; envelope com texto 'ENVELOPE BRANCO / escondido no chão'; cartão final sem 'Chega em até 24h' (P4 só sai 7/12) → 'Ative o sininho pra não perder'.",
-  "estilo_v1_v7": "V1 aplicado (objeto/etiqueta em todas as cenas novas); V2 aplicado (placar 00:31·PARADA 2 → 00:38·PARADA 3 → 00:39·PARADA 3); V3 aplicado ('Pra alguém entrar.' → 'Moletom rosa.' → 'Era a minha irmã.'); V4 aplicado (17 chamadas, 23:58, celular virado); V5/V6/V7 não se aplicam (sem votação/META)."
+  "estilo_v1_v7": {
+    "V1": "ok (objeto/etiqueta em todas as cenas novas)",
+    "V2": "ok (placar 00:31·PARADA 2 → 00:38·PARADA 3 → 00:39·PARADA 3, fora do gancho e do ANTERIORMENTE)",
+    "V3": "ok ('Pra alguém entrar.' → 'Moletom rosa.' → 'Era a minha irmã.'; sinais empilhados)",
+    "V4": "ok (17 chamadas, 23:58, celular virado)",
+    "V5": "não se aplica",
+    "V6": "não se aplica",
+    "V7": "não se aplica"
+  },
+  "controle_qualidade": {
+    "revisado_em": "2026-12-04T16:55:00-03:00",
+    "correcoes": [
+      "ANTERIORMENTE tinha 9,1 s (3,6–12,7 s), acima do máx. de 5 s: reduzido para 3 cenas curtas (tirada a do envelope da P2, que a P3 não usa), hold -0,32 → 4,6 s; fatos certos das partes anteriores",
+      "placa '00:00' da 1ª cena do ANTERIORMENTE ficava sob a faixa 'ANTERIORMENTE...': descida (y 760)",
+      "cartão final dizia 'A Parte 4 fica no perfil' (soa como se já estivesse lá; P4 só sai 7/12): com aviso_fim agora diz 'A Parte 4 sai no perfil' (tools/sobreposicoes.py)",
+      "re-render com tools/sobreposicoes.py: 53,4 s, 19 cenas"
+    ],
+    "checado": [
+      "ficha x cartaz embreve3 (nome, Parte 3, Lia) ok",
+      "calendário: P3 hoje, P4 em 7/12; sem '24h/amanhã' em legenda/falas/cartão",
+      "personagens == elenco travado (Lia, Ivo, Motorista na sombra, Menina, Bia) e vozes registradas (preparar.py ok)",
+      "catálogos ok",
+      "áudio presente, sem silêncio ≥1 s, 53,4 s",
+      "boca mexendo nas falas, legenda/banner/etiquetas/placar legíveis",
+      "escuro só em 3 cenas (lista, bilhete, celular)",
+      "links raw 200 (conferir de novo após o push)"
+    ],
+    "nota_antes": "8/10 (c=1: ANTERIORMENTE de 9 s travava os primeiros 15 s)"
+  },
+  "anteriormente_ok": "corrigido: 3 cenas, 4,6 s, depois do gancho (3,6 s), sépia + faixa, fatos certos",
+  "resultado_cedo_ok": "não se aplica (não é META)",
+  "regras_virais_ok": {
+    "1": "ok",
+    "2": "ok",
+    "3": "ok",
+    "4": "ok (placar + banner 00:31 + 23:58)",
+    "5": "ok (bilhete e celular)",
+    "6": "ok (Bia entra)",
+    "7": "ok ('Comenta PARTE QUATRO pra saber como ela entrou aqui')",
+    "8": "ok",
+    "9": "ok (rosto da Lia + banner em 0,0 s, fala em 0,0 s)"
+  },
+  "referencia_25_11_ok": {
+    "R1": "ok (banner PORTA TRAVADA)",
+    "R2": "ok",
+    "R3": "ok",
+    "R4": "ok (Lia/Bia)",
+    "R5": "não se aplica (sem votação; regra 7 cumprida)",
+    "R6": "ok (53,4 s)",
+    "R7": "não se aplica (série em andamento)",
+    "R8": "ok"
+  },
+  "nota_viral": {
+    "nota": 9,
+    "itens": {
+      "a": 2,
+      "b": 2,
+      "c": 1,
+      "d": 2,
+      "e": 2
+    },
+    "motivo": "Banner + close + fala em 0,0 s; frase 1 com hora e conflito; ANTERIORMENTE agora no formato; algumas cenas de 3 s+ (bilhete, quarto) seguram c em 1; placar V2 e bilhete deixam a pergunta 'quem é a menina?' aberta; virada da Bia + 'Manda pra quem já deixou alguém sem resposta'."
+  }
 }

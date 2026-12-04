@@ -287,7 +287,9 @@ def instalar():
 
     import inspect, textwrap
     _src = textwrap.dedent(inspect.getsource(_end)).replace(repr(_AVISO_24H).replace("'", '"'),
-                                                          'meta.get("aviso_fim", "")')
+                                                          'meta.get("aviso_fim", "")').replace(
+        'f"A Parte {nxt} fica no perfil"',
+        '(f"A Parte {nxt} sai no perfil" if meta.get("aviso_fim") else f"A Parte {nxt} fica no perfil")')
     _ns = dict(vars(engine))
     exec(_src.replace("def end_card(", "def _end_aviso_fn("), _ns)
     _end_aviso = _ns["_end_aviso_fn"]

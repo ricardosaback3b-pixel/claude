@@ -1,6 +1,6 @@
 {
     "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
-    "historia_atual": "primeira-palavra",
+    "historia_atual": "cada-mentira-apaga-uma-luz",
     "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
     "fila_historias": [
         {
@@ -16,6 +16,12 @@
             "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
             "premissa": "Nessa cidade, voltar 10 segundos no tempo apaga o rosto de quem você ama",
             "data": "2026-12-01"
+        },
+        {
+            "slug": "primeira-palavra",
+            "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
+            "premissa": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder",
+            "data": "2026-12-03"
         }
     ],
     "episodios": [
@@ -49,7 +55,7 @@
             "historia": "primeira-palavra",
             "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
             "data": "2026-12-03",
-            "status": "aprovado",
+            "status": "publicado",
             "video": "videos/teo3d/primeira-palavra.mp4",
             "capa": "videos/teo3d/primeira-palavra-capa.jpg",
             "legenda": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder. ✨\nA minha era segredo. Até o dia em que a minha melhor amiga precisou dela.\n\nManda pra quem sempre te diz sim 💛\n\n#historiacurta #animacao3d #nessacidade",
@@ -69,7 +75,10 @@
                 "tecnica": "1080x1920, 30 fps, com áudio AAC",
                 "quadros_piscando_consertados": 4,
                 "problemas": "leves: luz azul da aura deixa o rosto da dona Célia mais claro; o plano da rede (~8 s) mostra pouco da Célia; não refeito (custaria novo render de 30 min)"
-            }
+            },
+            "media_id": "18138165592813027",
+            "publicado_em": "2026-12-03T21:53:00-03:00",
+            "story_estreou_media_id": "18023739650958201"
         }
     ],
     "vozes": {

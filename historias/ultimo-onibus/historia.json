@@ -577,7 +577,7 @@
   },
   {
    "n": 3,
-   "status": "pronta",
+   "status": "publicada",
    "script": {
     "cover_text": "A porta que não abre",
     "faixa": "PARTE 3 · A porta que não abre",
@@ -1031,7 +1031,9 @@
     ],
     "etiquetas_fixas": true,
     "aviso_fim": "Ative o sininho pra não perder"
-   }
+   },
+   "media_id": "18116597633520594",
+   "publicada_em": "2026-12-04T20:54:00Z"
   },
   {
    "n": 4,

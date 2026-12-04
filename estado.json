@@ -187,6 +187,12 @@
    "slug": "o-teleferico-parou",
    "parte": 2,
    "media_id": "18067660823789678"
+  },
+  {
+   "quando": "2026-12-04T20:54:25Z",
+   "slug": "ultimo-onibus",
+   "parte": 3,
+   "media_id": "18116597633520594"
   }
  ],
  "ultimo_estilo": "andar",
@@ -305,7 +311,9 @@
      "parte": 3,
      "obs": "retomada",
      "ficha": "fabrica/2026-12-04/1752.json",
-     "produzido": true
+     "produzido": true,
+     "publicado": true,
+     "media_id": "18116597633520594"
     }
    },
    "2026-12-05": {

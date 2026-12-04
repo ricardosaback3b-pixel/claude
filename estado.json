@@ -216,7 +216,7 @@
   }
  ],
  "cronograma_semanal": {
-  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12",
+  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3)",
   "posts": {
    "seg": [
     "17:52 série 2D"
@@ -288,12 +288,15 @@
    "2026-12-04": {
     "11:52": {
      "historia": "o-teleferico-parou",
-     "parte": 2
+     "parte": 2,
+     "ficha": "fabrica/2026-12-04/1152.json",
+     "obs": "ficha de 1/12 revisada em 3/12 (V1–V6)"
     },
     "17:52": {
      "historia": "ultimo-onibus",
      "parte": 3,
-     "obs": "retomada"
+     "obs": "retomada",
+     "ficha": "fabrica/2026-12-04/1752.json"
     }
    },
    "2026-12-05": {

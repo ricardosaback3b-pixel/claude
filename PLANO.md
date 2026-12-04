@@ -1,18 +1,19 @@
-# PLANO — 03/12/2026 (quinta)
+# PLANO — 04/12/2026 (sexta)
 
-Estação 1 (Planejamento), feito em 02/12 21:47 (Brasília). Quinta = 2 posts: **17:52 série 2D** + 21:52 Téo 3D (fora desta fábrica). Ficha: `fabrica/2026-12-03/1752.json`.
+Estação 1 (Planejamento), feito em 03/12 21:47 (Brasília). Sexta = 2 posts 2D: **11:52** e **17:52**. Fichas: `fabrica/2026-12-04/1152.json` (já existia, revisada) e `fabrica/2026-12-04/1752.json` (nova).
 
 ## Cronograma do dia
 
 | Horário | História | Parte | Tipo | Estilo | Versão padrão | Capa | 1ª frase |
 |---|---|---|---|---|---|---|---|
-| 17:52 | A Ponte Caída | 2 (retomada) | votação por palavra (CONTA x CALA) | cartela | A (buscar o Júnior) | Parte 2 — Quem cortou a corda | "O Júnior gravou quem cortou a corda. E tá aqui do meu lado." |
+| 11:52 | O Teleférico Parou | 2 | votação A/B (CANAL 3 x CANAL 1) | andar (POV) | A (escada) | Parte 2 — Dois rádios, duas ordens | "Não solta a minha mão!" (banner VENTO · 60 km/h) |
+| 17:52 | O Último Ônibus | 3 (retomada) | contínua, sem votação | andar | — | Parte 3 — A porta que não abre | "Meia-noite e trinta e um. A porta do ônibus não abre." |
 
-## Mudanças do dono aplicadas nesta noite
+## O que mudou nesta noite
 
-- **Terça vira Téo 3D a partir de 22/12:** `estado.json > cronograma_semanal > posts > ter` e seção "Cronograma semanal" do AGENTE.md atualizadas; 22/12 sem 2D; Shopping P5 → qua 23/12 17:52 e P6 FINAL → qui 24/12 17:52.
-- **Regras de estilo V1–V7:** seção nova no AGENTE.md. Ponte P2 já escrita com objeto de cada fato, placar `HH:MM · LANTERNA N%` (gravado em historia.json > placar), frases-martelo, sinais empilhados, detalhe do tênis, momento emocional antes da escolha, fato da escolha no ANTERIORMENTE (P1 teve 0 votos) e votação por palavra CONTA/CALA (`teste_voto_palavra: true`).
-- Fichas de 25/11 apagadas (mais de 7 dias).
+- **Teleférico P2:** ficha de 1/12 mantida (história, parte, fatos e pré-roteiro) e completada com V1–V6: placar fixo `HH:MM · ESPERA MM:SS` (17:25·35:00 → 17:29·31:00; gravado em historia.json > placar), 4ª cena do ANTERIORMENTE com o fato da escolha (P1 teve 0 votos → sem %), frases-martelo "Ele viu. / Ele tá vendo a gente. / De onde?", momento de coragem da Bia antes da escolha, etiquetas de objeto. V7 não se aplica (ficha anterior à regra): cartão A/B mantido. Legenda sem "em até 24h" (P3 só no dom 6/12).
+- **Ônibus P3:** a P3 "pronta" antiga tinha 6 cenas; expandida para 20 cenas mantendo todos os fatos, com banner, ANTERIORMENTE (P2 saiu há 11 dias), placar `HH:MM · PARADA N` (gravado em historia.json > placar) e frases-martelo. A Produção copia o script da ficha para historia.json.
+- Nenhuma ficha com mais de 7 dias para apagar.
 
 ## Calendário do rodízio (2D + contos)
 
@@ -58,91 +59,138 @@ Estação 1 (Planejamento), feito em 02/12 21:47 (Brasília). Quinta = 2 posts: 
 | qua 23/12 | 17:52 | Trancado no Shopping | 5 |  |
 | qui 24/12 | 17:52 | Trancado no Shopping | 6 | FINAL (única série restante: pode repetir em posts seguidos) |
 
-## Pré-roteiro — A Ponte Caída · Parte 2 (qui 3/12 17:52)
+## Pré-roteiro — O Teleférico Parou · Parte 2 (sex 4/12 11:52)
 
-- **Votos da P1:** 0 A x 0 B (lidos em 2/12 ~21:50) → padrão **A**, sem dizer que ninguém votou. Produção/Publicação recontam.
-- **Banner 0,0 s (R1):** CELULAR DO JÚNIOR · 19:58 / **1 VÍDEO NÃO ENVIADO** / Sem sinal. Tentar de novo? (vermelho)
-- **ANTERIORMENTE (cenas 2–5, ≤5 s):** ponte caiu/corda cortada · Célia: foi sorte · apito 3x, silêncio · "Eu escolhi descer atrás dele" (B: "ficar com elas") (V6).
-- **Placar V2:** 19:40·31% → 19:52·27% → 20:05·22% → 20:11·19% → 20:34·9%.
-- **Virada:** o vídeo do Júnior (16:47, antes da queda) mostra alguém de **casaco roxo** na corda → Dona Célia, que está ao lado da Marina machucada.
-- **Escolha (V7):** A = **CONTA** (mostrar o vídeo agora; Marina a 1 m dela) · B = **CALA** (fingir e esperar 9 h pelo sol do lado dela). Última frase: "Conto agora, ou espero o sol? Comenta uma palavra: CONTA ou CALA." Cartão em tela dividida (fallback: cartão atual com 'COMENTA UMA PALAVRA').
-- **Contexto antes do pedido:** pedido só na última cena (~56 s de ~60 s).
+- **Votos da P1:** 0 A x 0 B (relidos em 3/12 21:50; só "Primeiro") → padrão **A**, sem dizer que ninguém votou. Produção/Publicação recontam.
+- **Banner 0,0 s (R1):** PARQUE SERRA ALTA · 17:25 / **VENTO · 60 km/h** / Ninguém sai das cabines.
+- **ANTERIORMENTE (cenas 2–5):** cabine 7 caiu · esperar 40 min · chamou a Bia pelo nome · "Você escolheu a escada" (B: "esperar") (V6).
+- **Placar V2:** 17:25 · ESPERA 35:00 → 17:26 · ESPERA 34:00 → 17:27 · ESPERA 33:00 → 17:28 · ESPERA 32:00 → 17:29 · ESPERA 31:00.
+- **Virada:** o operador do canal 3 diz que VIU o tênis (B: celular) da Bia cair no rio → ele está vendo a cabine.
+- **Escolha:** A = CANAL 3 · voltar 6 m (B: ficar 32 min) · B = CANAL 1 · torre 9 m (B: 15 m). Cartão "O QUE VOCÊ FARIA?".
 
-### Versão A — 20 cenas, 134 palavras faladas
+### Versão A — 20 cenas, 114 palavras faladas
 
-Escolha A (buscar o Júnior): Rafa deixa Marina e Célia na pedra grande e desce com a única lanterna; o rio sobe 40 cm; acha o Júnior com o pé preso num buraco, sem um tênis; formigas subindo as árvores; o Júnior mostra o vídeo das 16:47: alguém de casaco roxo na corda — a Dona Célia, que ficou sozinha com a Marina. Escolha: CONTA x CALA.
+Escolha A (escada): você e o Paulo no cabo com a Bia; o vento para vocês a 9 m da torre; o tênis da Bia cai no rio; o canal 1 (parque) manda seguir pra torre, o canal 3 (operador) manda voltar e diz 'teu tênis caiu no rio, eu vi'. Votação: canal 3 (voltar 6 m) x canal 1 (torre 9 m).
 
-1. O Júnior gravou quem cortou a corda. E tá aqui do meu lado.
-2. A ponte caiu. A corda, cortada.
-3. A Dona Célia disse: foi sorte.
-4. O Júnior apitou três vezes. Silêncio.
-5. Eu escolhi descer atrás dele.
-6. Deixei as duas na pedra. Levei a única lanterna.
-7. Em dez minutos, o rio subiu quarenta centímetros.
-8. RAFA: Júnior! Responde!
-9. Um apito. Fraco. Embaixo da encosta.
-10. JUNIOR: Meu pé prendeu, Rafa!
-11. Puxei. Ele saiu. Sem um tênis.
-12. As formigas subiam as árvores. Todas.
-13. JUNIOR: Rafa. Eu gravei uma coisa.
-14. Gravado às quatro e quarenta e sete. Antes da queda.
-15. Casaco roxo.
-16. Dona Célia.
-17. Sozinha com a Marina. Lá em cima.
-18. JUNIOR: Eu tô com medo, Rafa.
-19. Dei meu casaco pra ele. Eu também tava com medo.
-20. De volta na pedra. Conto agora, ou espero o sol? Comenta uma palavra: CONTA ou CALA.
+1. BIA: Não solta a minha mão!
+2. A cabine sete caiu. Vazia.
+3. O rádio mandou esperar quarenta minutos.
+4. E chamou a Bia pelo nome.
+5. Você escolheu a escada.
+6. Cinco e vinte e cinco. Você saiu pro cabo.
+7. PAULO: Pé no cabo. Não olha pra baixo.
+8. Você olhou. Oitenta metros.
+9. Faltavam nove metros. E o vento bateu.
+10. BIA: Meu tênis! Caiu!
+11. Aí entrou outro canal. O do parque.
+12. TONICO: Não! Volta pra cabine. Confia em mim.
+13. PAULO: Dois rádios. Duas ordens.
+14. Você parado no meio. Pendurado.
+15. TONICO: Bia, teu tênis caiu no rio. Eu vi.
+16. Ele viu.
+17. Ele tá vendo a gente.
+18. De onde?
+19. BIA: Eu parei de chorar. Vou com você.
+20. Volta pra cabine, ou segue pra torre? Comenta A ou B.
 
-### Versão B — 22 cenas, 140 palavras faladas
+### Versão B — 20 cenas, 120 palavras faladas
 
-Escolha B (ficar e montar abrigo): Rafa carrega a Marina até a pedra grande; a Célia manda subir mais ('o rio vai subir') e o rio sobe 40 cm; o Júnior volta sozinho, sem um tênis, magoado; formigas subindo; ele mostra o vídeo das 16:47: casaco roxo na corda — a Célia, dormindo a 1 m da Marina. Escolha: CONTA x CALA.
+Escolha B (esperar): a cabine desce mais um palmo; o operador manda puxar o freio de emergência e ela trava a 79 m; o celular da Bia cai no rio; o canal 1 (parque) manda ir pra torre, o canal 3 manda ficar e diz 'teu celular caiu no rio, eu vi'. Votação: canal 3 (ficar 32 min) x canal 1 (torre 15 m).
 
-1. O Júnior gravou quem cortou a corda. E tá aqui do meu lado.
-2. A ponte caiu. A corda, cortada.
-3. A Dona Célia disse: foi sorte.
-4. O Júnior apitou três vezes. Silêncio.
-5. Eu escolhi ficar com elas.
-6. Carreguei a Marina até a pedra grande.
-7. CELIA: Aqui não. Mais pra cima.
-8. CELIA: Porque o rio vai subir.
-9. E subiu. Quarenta centímetros em dez minutos.
-10. MARINA: Rafa... e o Júnior?
-11. Um apito. Mais perto. Subindo.
-12. JUNIOR: Vocês me deixaram lá!
-13. Subiu sozinho. Com um pé só de meia. Sem me olhar.
-14. As formigas subiam as árvores. Todas.
-15. JUNIOR: Rafa. Eu gravei uma coisa.
-16. Gravado às quatro e quarenta e sete. Antes da queda.
-17. Casaco roxo.
-18. Dona Célia.
-19. Dormindo do lado da Marina. A um metro.
-20. JUNIOR: Desculpa ter gritado.
-21. Ele encostou em mim, tremendo. Eu também tremia.
-22. Conto agora, ou espero o sol? Comenta uma palavra: CONTA ou CALA.
+1. BIA: Desceu de novo! Segura!
+2. A cabine sete caiu. Vazia.
+3. O rádio mandou esperar quarenta minutos.
+4. E chamou a Bia pelo nome.
+5. Você escolheu esperar.
+6. Vocês ficaram. A cabine caiu mais um palmo.
+7. TONICO: Puxa a alavanca vermelha. Agora.
+8. PAULO: Se for o freio errado, a gente cai.
+9. Você puxou. A cabine travou.
+10. O celular da Bia escorregou. Caiu no rio.
+11. Aí entrou outro canal. O do parque.
+12. TONICO: Não! Fiquem aí. Confia em mim.
+13. PAULO: Dois rádios. Duas ordens.
+14. A torre a quinze metros. O freio rangendo.
+15. TONICO: Bia, teu celular caiu no rio. Eu vi.
+16. Ele viu.
+17. Ele tá vendo a gente.
+18. De onde?
+19. BIA: Eu parei de chorar. Vou com você.
+20. Fica com o canal três, ou vai pra torre? Comenta A ou B.
+
+**Legenda (A):**
+
+```
+Você está pendurado no cabo, a 80 metros… e o operador viu o tênis da Bia cair. 🚡
+O Teleférico Parou · Parte 2 · história de suspense em partes onde VOCÊ decide
+
+Como o operador está vendo a cabine? Teoria aqui 👇
+
+🅰️ Ouvir o canal 3 e voltar 6 m pra cabine: confiar numa voz que ninguém conhece
+🅱️ Ouvir o canal 1 e seguir 9 m até a torre: no vento, com uma criança no braço
+A mais votada decide a Parte 3.
+
+Manda pra quem sempre confia na voz errada 📻
+
+Segue @mundoemhistorias pra não perder a Parte 3 🔔
+
+#suspense #teleferico #vocedecide
+```
+
+## Pré-roteiro — O Último Ônibus · Parte 3 (sex 4/12 17:52)
+
+- **Banner 0,0 s (R1):** ÔNIBUS SEM NÚMERO · 00:31 / **PORTA TRAVADA** / Próxima: PARADA 3.
+- **ANTERIORMENTE (cenas 2–5):** perdi o ônibus, subi no sem número · Seu Ivo, morto há um ano, estava lá · na Parada 1, o envelope que escondi · último nome da lista: o meu.
+- **Placar V2:** 00:31 · PARADA 2 → 00:38 · PARADA 3 → 00:39 · PARADA 3.
+- **Celular/papel:** bilhete da menina ("Desce na PARADA 4 / única porta que abre / Não conta pra ele") e celular "BIA · 17 chamadas perdidas · Última: 23:58".
+- **Virada:** a porta que não abre pra Lia sair abre pra alguém entrar: a Bia. Chamada: "Comenta PARTE QUATRO pra saber como ela entrou aqui".
+
+### Versão A — 20 cenas, 153 palavras faladas
+
+A porta do ônibus não abre; uma menina de laço surge do nada e passa um bilhete ('Desce na parada 4, única porta que abre, não conta pra ele'); o motorista vira o quepe pelo espelho; na Parada 3 a janela mostra a noite em que a Bia ligou 17 vezes e Lia não atendeu; a porta abre, mas pra alguém entrar: a Bia.
+
+1. Meia-noite e trinta e um. A porta do ônibus não abre.
+2. Perdi o último ônibus. Subi no sem número.
+3. Seu Ivo, morto há um ano, estava lá.
+4. Na Parada 1, vi o envelope que escondi.
+5. Último nome da lista: o meu.
+6. Apertei o botão de parada dez vezes. Nada.
+7. MOTORISTA: Senta, moça. Ainda não.
+8. Do nada, uma menina de laço sentou do meu lado.
+9. MENINA: Shhh. Lê rápido.
+10. Desce na parada quatro. Única porta que abre. Não conta pra ele.
+11. Pelo espelho, o quepe do motorista virou pra mim.
+12. O letreiro vermelho mudou. Parada três.
+13. Lá fora não era rua. Era o meu quarto, anos atrás.
+14. Minha irmã me ligou dezessete vezes. Eu não atendi.
+15. IVO: Essa parada é sua, minha filha.
+16. LIA: Eu tava brava. Deixei tocar.
+17. Aí a porta da frente abriu. Sozinha.
+18. Não pra eu sair. Pra alguém entrar.
+19. Moletom rosa.
+20. Era a minha irmã. Comenta PARTE QUATRO pra saber como ela entrou aqui.
 
 **Legenda:**
 
 ```
-O Júnior gravou quem cortou a corda. E essa pessoa tá dormindo do nosso lado. 🌧️🌉
-A Ponte Caída · Parte 2 · história de sobrevivência em partes onde VOCÊ decide
+A porta do ônibus não abriu… e uma menina me passou um bilhete: “Não conta pra ele.” 🚌
+O Último Ônibus · Parte 3 — A porta que não abre
 
-O que o Rafa faz agora?
-✍️ CONTA: mostra o vídeo agora, no escuro, com a Marina a 1 metro dela
-✍️ CALA: finge que não viu e espera 9 horas pelo sol, do lado dela
-Comenta uma palavra: CONTA ou CALA 👇 A mais comentada decide a Parte 3.
+Quem é a menina do bilhete? Conta sua teoria 👇
 
-Manda pra quem confia em todo mundo numa trilha 👀
+Manda pra quem já deixou alguém sem resposta 📵
 
-Segue @mundoemhistorias pra não perder a Parte 3 🔔
+Segue @mundoemhistorias pra não perder a Parte 4 🔔
 
-#suspense #sobrevivencia #historiaempartes
+#historiasempartes #suspense #misterio
 ```
 
 ## Elenco e vozes (travados, sem personagens novos)
 
-- Rafa (fotografo) piper:cadu 1.0/1.0 · Dona Célia (vovozinha) kokoro:pf_dora 0.88/0.9 · Júnior (garoto_gorro_preto) kokoro:pm_alex 1.12/1.06 · Marina (moca_loira) kokoro:pf_dora 1.02/1.0
+- Teleférico (andar, POV): Você (andar_esportista) piper:cadu 1.02/1.02 · Dr. Paulo (andar_cientista) kokoro:pm_alex 0.98/1.0 · Bia (andar_garota_loira) kokoro:pf_dora 1.08/1.06 · Operador/Tonico (andar_idoso, só voz) kokoro:pm_santa 0.94/0.9
+- Ônibus (andar): Lia (andar_adolescente_menina) kokoro:pf_dora 1.0/1.0 · Seu Ivo (andar_porteiro) kokoro:pm_santa 0.94/0.92 · Motorista (andar_motorista, escuro) piper:jeff 0.93/0.86 · Menina (andar_menina) kokoro:pf_dora 1.08/1.08 · Bia (andar_estudante_ana) mix pf_dora*0.85+pm_alex*0.15 1.05/1.0
 
 ## Cenários
 
-- A: floresta_noite (chuva), ponte (quebrada, neblina), rio (noite, chuva/neblina), escuro (1, celular).
-- B: + caverna (abrigo da pedra grande, tocha laranja).
+- Teleférico: elevador (cabine, visor 80 m), teleferico (torre 3, sem moldura no cabo), rio (tarde), parque_diversoes (TELEFÉRICO), escuro (1, rádio).
+- Ônibus: onibus_dentro, rua_noite (ANTERIORMENTE), sala_estar noite (envelope), quarto_noite (a noite da ligação), escuro (lista, bilhete, celular).

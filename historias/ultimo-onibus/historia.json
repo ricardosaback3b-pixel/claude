@@ -1048,5 +1048,16 @@
  "estilo": "andar",
  "notas_dono": [
   "23/11 08h31: o dono aprovou passar a série para o estilo 'andar' a partir da Parte 2 (Seu Ivo = porteiro de quepe verde; Lia = adolescente de moletom roxo). Fica travado assim até o fim."
- ]
+ ],
+ "placar": {
+  "formato": "HH:MM · PARADA N (hora da madrugada + parada atual do ônibus sem número; avança de parte em parte)",
+  "cor": [
+   120,
+   40,
+   170
+  ],
+  "como": "script.placar + cena.placar (tools/sobreposicoes.py); pílula no topo; fora da cena 1 e do ANTERIORMENTE",
+  "desde": "P3 (4/12)",
+  "p3": "00:31·PARADA 2 → 00:39·PARADA 3"
+ }
 }

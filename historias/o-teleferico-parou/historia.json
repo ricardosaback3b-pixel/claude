@@ -522,5 +522,16 @@
    "pitch": 0.94,
    "speed": 0.9
   }
+ },
+ "placar": {
+  "formato": "HH:MM · ESPERA MM:SS (hora no parque + contagem dos 40 min do rádio; avança de parte em parte)",
+  "cor": [
+   30,
+   90,
+   200
+  ],
+  "como": "script.placar + cena.placar (tools/sobreposicoes.py); pílula no topo; fora da cena 1 e do ANTERIORMENTE",
+  "desde": "P2 (4/12)",
+  "p2": "17:25·35:00 → 17:29·31:00 (B termina em 17:28·32:00)"
  }
 }

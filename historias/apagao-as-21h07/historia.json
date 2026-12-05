@@ -313,7 +313,9 @@
         "1. Não abra a porta.",
         "2. Não diga o seu nome.",
         "!3. Ela ainda não sabe o seu."
-       ]
+       ],
+       "y": 700,
+       "grande": true
       },
       "text": "Chegou outra mensagem. *Do mesmo número do aviso*."
      },
@@ -348,7 +350,8 @@
         "ref": "LAURO"
        }
       ],
-      "text": "Na câmera da portaria, o Seu Lauro. *Olhando pro seu andar*."
+      "text": "Na câmera da portaria, o Seu Lauro. *Olhando pro seu andar*.",
+      "tv_hora": "21:10"
      },
      {
       "bg": "corredor_predio",

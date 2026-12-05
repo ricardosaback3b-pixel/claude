@@ -1,7 +1,7 @@
 {
  "data": "2026-12-05",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "teste": "alerta+POV 25/11 · estreia em POV sem abrir a 1ª frase com 'Você…' (Teleférico P1 negativo, n=1)",
  "criado_em": "2026-12-05T00:50:00Z",
  "horario": "11:52",
@@ -19,7 +19,7 @@
   "Corrigido na produção: o cartão final do motor dizia \"Ainda não saiu? Chega em até 24h\" (a P2 só sai ter 8/12) → aviso_fim \"Ative as notificações pra não perder\".",
   "Corrigido na produção: etiquetas cortadas pelo zoom e por cima do placar/@ → script.etiquetas_fixas=true e y=800; cena da lista AS REGRAS com cam \"in\" para não subir por baixo do placar."
  ],
- "contexto_antes_do_pedido": "pedido em ~44 s de ~47 s (só a chamada final 'Comenta PARTE 2'; nenhum pedido de curtida/compartilhar)",
+ "contexto_antes_do_pedido": "ok, pedido em ~44 s de 49,8 s (só a chamada final Comenta PARTE 2; nenhum pedido de curtida/compartilhar)",
  "regras_virais": "1 ok (21h07 + porta + irmão com a chave); 2 ok (Pedrinho entra pela chave na mão, Cida pelo elevador); 3 ok (fato novo em toda cena dos 15 s); 4 ok (banner 21:07 + placar SOL EM 8H41→8H35 + celular 21:08/21:12); 5 ok (mensagens da Cida + AS REGRAS); 6 ok (quem sabe mais: o número do aviso e o Seu Lauro na câmera; a Cida ouve a própria voz no seu andar); 7 ok ('Comenta PARTE 2 pra saber quem bate'); 8 ok; 9 ok (POV + regras de sobrevivência). | Produção: roteiro da ficha mantido (já cumpre as regras); 123 palavras/49,8 s (R6 permite menos de 190); renderizado com tools/sobreposicoes.py (banner R1, placar V2, etiquetas R5/V1).",
  "referencia_25_11": "R1 banner PRÉDIO SOLAR · AVISO / NÃO ABRA A PORTA / Até amanhecer. (vermelho) + rosto do Pedrinho até 1,5 s; R2 falas de 2–6 palavras; R3 câmera sempre em movimento (shake nas batidas); R4 Pedrinho (chave na mão) e Dona Cida (elevador) visíveis; R5 sem votação: etiquetas com número (APTO 203, ENTRE 2º E 3º, SOL EM 8H35); R6 18 cenas, ~45–50 s; R7 POV 2ª pessoa; R8 'Manda pra quem abre a porta sem olhar no olho mágico'.",
  "estilo_v1_v7": {
@@ -30,7 +30,8 @@
   "V5": "não se aplica (sem votação/META)",
   "V6": "não se aplica (Parte 1)",
   "V7": "não se aplica (sem votação)",
-  "producao": "V1–V3 aplicados como planejado; etiquetas fixas no quadro (script.etiquetas_fixas, y=800) para não cortar no zoom nem bater no @; V4–V7 não se aplicam"
+  "producao": "V1–V3 aplicados como planejado; etiquetas fixas no quadro (script.etiquetas_fixas, y=800) para não cortar no zoom nem bater no @; V4–V7 não se aplicam",
+  "qc": "V1 ok (corrigido: lista AS REGRAS legível e câmera 21:10); V2 ok (21:07·8H41→21:13·8H35); V3 ok (Silêncio./A maçaneta./Girou.); V4–V7 não se aplicam"
  },
  "versoes": {
   "A": {
@@ -297,7 +298,9 @@
         "1. Não abra a porta.",
         "2. Não diga o seu nome.",
         "!3. Ela ainda não sabe o seu."
-       ]
+       ],
+       "y": 700,
+       "grande": true
       },
       "text": "Chegou outra mensagem. *Do mesmo número do aviso*."
      },
@@ -332,7 +335,8 @@
         "ref": "LAURO"
        }
       ],
-      "text": "Na câmera da portaria, o Seu Lauro. *Olhando pro seu andar*."
+      "text": "Na câmera da portaria, o Seu Lauro. *Olhando pro seu andar*.",
+      "tv_hora": "21:10"
      },
      {
       "bg": "corredor_predio",
@@ -583,5 +587,56 @@
  "produzido_em": "2026-12-05T12:20:00Z",
  "placar_parcial": "não se aplica (sem votação)",
  "anteriormente": "não se aplica (Parte 1)",
- "resultado_cedo": "não se aplica (não é META)"
+ "resultado_cedo": "não se aplica (não é META)",
+ "aprovado_em": "2026-12-05T13:45:00Z",
+ "controle_qualidade": {
+  "correcoes": [
+   "cena 10 (câmera da portaria): relógio da câmera dizia 23:59:26 e a história está em 21:10 → tv_hora 21:10",
+   "cena 8 (AS REGRAS): @mundoemhistorias caía em cima da linha 1 e as linhas eram pequenas → lista com y=700 e grande=true (legível em 1 s)",
+   "re-renderizado com tools/sobreposicoes.py (49,8 s, sem silêncios ≥1,2 s); capa1 regerada com a mesma cena de capa"
+  ],
+  "checado": [
+   "ficha x cartaz embreve1 (nome, Parte 1, Pedrinho) ok",
+   "calendário: sáb 5/12 11:52 Apagão P1; P2 ter 8/12 → sem \"24h\"/\"amanhã\" (legenda e cartão final ok)",
+   "cenários: sala_estar/corredor_predio/elevador_dentro/rua_noite/recepcao_hotel(tv), luz apagada, 3 escuro (2 celulares + lista)",
+   "ritmo: 18 cenas de 2–3 s, câmera sempre em movimento, zoom/tremor nos picos",
+   "áudio: 49,8 s, com áudio, sem silêncio longo; vozes pf_dora/pm_alex/pm_santa/cadu iguais à trava",
+   "técnica: raw do vídeo e capa 200; preparar.py sem erro (aviso 123 palavras, ok pela R6); checar_catalogos ok"
+  ],
+  "pendencia_dono": "Dona Cida usa o sprite \"vovo\" (vovô careca de bigode) com voz feminina e nome Dona Cida; o catálogo tem \"vovozinha\". Não mudei (elenco travado; não aparece no cartaz). Precisa da decisão do dono antes da Parte 2 (ter 8/12)."
+ },
+ "anteriormente_ok": "não se aplica (Parte 1)",
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (banner 21:07 + placar + celulares + câmera 21:10 corrigida)",
+  "5": "ok (corrigido: lista legível)",
+  "6": "ok",
+  "7": "ok",
+  "8": "ok",
+  "9": "ok"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok",
+  "R5": "ok (sem votação, etiquetas com número)",
+  "R6": "ok 49,8 s",
+  "R7": "ok POV",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a": 2,
+   "b": 2,
+   "c": 2,
+   "d": 2,
+   "e": 1
+  },
+  "motivo": "banner NÃO ABRA A PORTA + Pedrinho em close + fala em 0,0 s; frase 1 com 21h07 e a sua porta; fato/objeto novo a cada corte; placar SOL EM e pergunta quem bate; virada forte (a Cida ouve a própria voz) mas a Dona Cida aparece como um vovô de bigode, o que confunde as \"Duas Cidas\" (e=1)"
+ }
 }

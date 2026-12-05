@@ -1410,5 +1410,5 @@
    "variantes_saldo": "Troque {GANHO} (ganho real da P2, media 17882062263651442), {SALDO} (total juntado P1+P2) e {FALTA} (400 − saldo) com python3 tools/meta.py linda-ate-sabado calcular <insights>; nunca inventar. Na fala, escreva o valor por extenso (ex.: 'doze reais')."
   }
  },
- "em_breve": {}
+ "em_breve": {"postado_em": "2026-12-05T08:19:00-03:00", "imagem": "videos/linda-ate-sabado/embreve3.jpg", "media_id": "18138326404683043"}
 }

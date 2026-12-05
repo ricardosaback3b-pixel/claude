@@ -82,7 +82,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "planejada",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-05/1152.json",
    "script": {
     "cover_text": "Não abra a porta",
@@ -586,7 +586,9 @@
      }
     ],
     "etiquetas_fixas": true
-   }
+   },
+   "media_id": "18399066250165107",
+   "publicada_em": "2026-12-05T14:56:22Z"
   },
   {
    "n": 2,

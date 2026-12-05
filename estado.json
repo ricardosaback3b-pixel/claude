@@ -34,7 +34,7 @@
    "slug": "apagao-as-21h07",
    "tipo": "continua",
    "estilo": "cartela",
-   "proxima": "P1 sáb 5/12 11:52 (ESTREIA)",
+   "proxima": "P2 ter 8/12 17:52",
    "termina": "P6 seg 21/12 17:52"
   }
  ],
@@ -200,6 +200,12 @@
    "slug": "ultimo-onibus",
    "parte": 3,
    "media_id": "18116597633520594"
+  },
+  {
+   "quando": "2026-12-05T14:56:22Z",
+   "slug": "apagao-as-21h07",
+   "parte": 1,
+   "media_id": "18399066250165107"
   }
  ],
  "ultimo_estilo": "andar",
@@ -335,7 +341,9 @@
      "historia": "apagao-as-21h07",
      "parte": 1,
      "obs": "ESTREIA",
-     "ficha": "fabrica/2026-12-05/1152.json"
+     "ficha": "fabrica/2026-12-05/1152.json",
+     "publicado": true,
+     "media_id": "18399066250165107"
     },
     "14:52": {
      "historia": "a-carta-da-quarta-serie",

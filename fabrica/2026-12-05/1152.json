@@ -1,7 +1,7 @@
 {
  "data": "2026-12-05",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "teste": "alerta+POV 25/11 · estreia em POV sem abrir a 1ª frase com 'Você…' (Teleférico P1 negativo, n=1)",
  "criado_em": "2026-12-05T00:50:00Z",
  "horario": "11:52",
@@ -638,5 +638,11 @@
    "e": 1
   },
   "motivo": "banner NÃO ABRA A PORTA + Pedrinho em close + fala em 0,0 s; frase 1 com 21h07 e a sua porta; fato/objeto novo a cada corte; placar SOL EM e pergunta quem bate; virada forte (a Cida ouve a própria voz) mas a Dona Cida aparece como um vovô de bigode, o que confunde as \"Duas Cidas\" (e=1)"
- }
+ },
+ "versao_escolhida": "A",
+ "placar": "não se aplica (sem votação)",
+ "media_id": "18399066250165107",
+ "publicado_em": "2026-12-05T14:56:22Z",
+ "primeiro_comentario_id": "17909067651353872",
+ "story_id": "18254371096311900"
 }

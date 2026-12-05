@@ -273,7 +273,7 @@ Vale por cima de qualquer regra que proíba recapitulação. Em todo pré-roteir
 - Depois, a 1ª cena nova com fato NOVO. Isso substitui a "retomada do gancho (máx. 3 s)". Nunca abra o vídeo pelo recap.
 
 ## Contos de uma parte só (regra do dono, 30/11)
-Quando AMANHÃ for QUARTA-FEIRA ou SÁBADO (Brasília), o Planejamento cria, além das fichas das séries, `fabrica/<amanhã>/1452.json`: um CONTO, história completa numa parte só. É um POST EXTRA; as séries continuam iguais nos horários delas. Nos outros dias, não crie 1452.json. (Exceção autorizada a "não invente histórias novas" e a "não crie 1452".)
+CONTO REMARCADO (dono, 5/12): se `fabrica/<amanhã>/1452.json` JÁ EXISTIR (conto remarcado pelo dono, campo "remarcado"), NÃO crie outro conto nem sobrescreva a ficha: só confira e ajuste o necessário. Quando AMANHÃ for QUARTA-FEIRA ou SÁBADO (Brasília), o Planejamento cria, além das fichas das séries, `fabrica/<amanhã>/1452.json`: um CONTO, história completa numa parte só. É um POST EXTRA; as séries continuam iguais nos horários delas. Nos outros dias, não crie 1452.json. (Exceção autorizada a "não invente histórias novas" e a "não crie 1452".)
 - História NOVA e original a cada conto, LEVE, aconchegante ou engraçada, SEMPRE com FINAL FELIZ (nada de terror, morte, violência ou suspense pesado). Varie os temas (amizade, família, bicho de estimação, vizinhos, primeiro emprego, reencontro, gentileza que volta, surpresa de aniversário...). Não repita premissas (veja `estado.json > contos`).
 - Duração 1,5 a 2 min: 28 a 40 cenas curtas (2–4 s), 230–320 palavras faladas, começo, meio e fim fechados no vídeo.
 - SEM votação, SEM "Parte N", SEM "Comenta PARTE N+1" e sem cliffhanger. Capa com o título do conto (sem número de parte).

@@ -296,6 +296,9 @@ import cenarios as _cenarios  # noqa: E402
 BACKGROUNDS.update(_cenarios.fundos(sys.modules[__name__]))
 # casa_noite antiga (desenho simples) agora usa a casa caprichada dos cenários
 BACKGROUNDS["casa_noite"] = lambda p: BACKGROUNDS["casa"](dict({"hora": "noite"}, **(p or {})))
+# ruas antigas também recebem o clima comum (chuva, neblina, luz apagada, alerta) dos cenários
+for _k in ("rua_noite", "rua_amanhecer"):
+    BACKGROUNDS[_k] = (lambda f: (lambda p: _cenarios.acabamento(f(p or {}).convert("RGBA"), p or {})))(BACKGROUNDS[_k])
 
 
 # ---------------------------------------------------------------- personagens

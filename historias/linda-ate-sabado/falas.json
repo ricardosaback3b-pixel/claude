@@ -250,7 +250,7 @@
    {
     "cena": 1,
     "personagem": "TATI",
-    "texto": "Faltam *três dias*. E eu ando de *tênis com fita*."
+    "texto": "Faltam *três dias*."
    },
    {
     "cena": 2,
@@ -265,32 +265,32 @@
    {
     "cena": 4,
     "personagem": "TATI",
-    "texto": "Cabelo feito. *Fiado*."
+    "texto": "A escolha: *sapato*."
    },
    {
     "cena": 5,
     "personagem": "TATI",
-    "texto": "A escolha: *o vestido*."
+    "texto": "E eu ando de *tênis com fita*."
    },
    {
     "cena": 6,
     "personagem": "KEL",
-    "texto": "O azul. *Separado pra você*."
+    "texto": "Trinta e seis. *O último par*."
    },
    {
     "cena": 7,
     "personagem": "TATI",
-    "texto": "Ainda tem *a etiqueta de mil novecentos e noventa e oito*."
+    "texto": "Eu levo."
    },
    {
     "cena": 7,
     "personagem": "KEL",
-    "texto": "Ninguém teve coragem. *Esperou você*."
+    "texto": "Leva. *Me paga depois do sábado*."
    },
    {
     "cena": 8,
     "personagem": "TATI",
-    "texto": "Voltei a pé. *Na chuva*."
+    "texto": "Quatro anos sem salto. *Primeiro passo*."
    },
    {
     "cena": 9,
@@ -299,8 +299,8 @@
    },
    {
     "cena": 10,
-    "personagem": "TATI",
-    "texto": "Agora eu não tenho *nem tênis*."
+    "personagem": "KEL",
+    "texto": "Conserto até sexta. *Se der*."
    },
    {
     "cena": 11,
@@ -330,7 +330,7 @@
    {
     "cena": 16,
     "personagem": "TATI",
-    "texto": "Sandália e batom *não cabem* no meu bolso. Mas eu tenho *vocês*."
+    "texto": "Vestido e batom *não cabem* no meu bolso. Mas eu tenho *vocês*."
    },
    {
     "cena": 17,
@@ -345,17 +345,17 @@
    {
     "cena": 19,
     "personagem": "TATI",
-    "texto": "PRATA: a sandália trinta e seis. *Sessenta*. Mas sem maquiagem."
+    "texto": "AZUL: o vestido da arara. *Cento e cinquenta*. Mas sem maquiagem."
    },
    {
     "cena": 20,
     "personagem": "TATI",
-    "texto": "BATOM: a Rose me maquia. *Cinquenta*. Mas de tênis furado."
+    "texto": "BATOM: a Rose me maquia. *Cinquenta*. Mas com o vestido velho."
    },
    {
     "cena": 21,
     "personagem": "TATI",
-    "texto": "Ela tá com medo. E eu, chego *linda*? Comenta uma palavra: *prata ou batom*."
+    "texto": "Ela tá com medo. E eu, chego *linda*? Comenta uma palavra: *azul ou batom*."
    }
   ]
  }

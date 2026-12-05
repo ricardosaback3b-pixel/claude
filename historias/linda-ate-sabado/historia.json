@@ -1312,7 +1312,7 @@
         "mouth": "o"
        }
       ],
-      "text": "Faltam *três dias*. E eu ando de *tênis com fita*."
+      "text": "Faltam *três dias*."
      },
      {
       "bg": "cozinha",
@@ -1349,30 +1349,6 @@
       "text": "Casa sábado. Pede *perdão*."
      },
      {
-      "bg": "sala_estar",
-      "bg_params": {
-       "texto": "SALÃO DA ROSE",
-       "hora": "dia",
-       "seed": 6
-      },
-      "cam": "pan_l",
-      "anteriormente": true,
-      "hold": -0.25,
-      "chars": [
-       {
-        "ref": "TATI",
-        "x": 0.3,
-        "scale": 0.95
-       },
-       {
-        "ref": "ROSE",
-        "x": 0.72,
-        "scale": 0.95
-       }
-      ],
-      "text": "Cabelo feito. *Fiado*."
-     },
-     {
       "bg": "brecho",
       "bg_params": {
        "texto": "BRECHÓ DA KEL",
@@ -1382,6 +1358,37 @@
       "anteriormente": true,
       "hold": -0.25,
       "text": "A escolha: *sapato*."
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 2
+      },
+      "cam": "pan_r",
+      "placar": "QUA · 10H · FALTAM 3 DIAS",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TÊNIS COM FITA · 4 ANOS",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "E eu ando de *tênis com fita*."
      },
      {
       "bg": "brecho",
@@ -1599,7 +1606,8 @@
        "title": "QUA · 21:10 · VANESSA",
        "lines": [
         "Lembra disso?",
-        "!FOTO: nós duas · 2014 · nosso 1º bolo"
+        "!FOTO: nós duas · 2014",
+        "!nosso 1º bolo"
        ],
        "y": 640
       },
@@ -1646,7 +1654,8 @@
        "type": "celular",
        "title": "QUA · 21:11 · VANESSA",
        "lines": [
-        "!Tô com medo de você não vir."
+        "!Tô com medo",
+        "!de você não vir."
        ],
        "y": 640
       },

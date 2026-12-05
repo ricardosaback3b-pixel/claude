@@ -1,0 +1,33 @@
+{
+ "slug": "a-carta-da-quarta-serie",
+ "titulo": "A Carta da Quarta Série",
+ "estilo": "andar",
+ "narrador": "LU",
+ "status": "planejada",
+ "personagens": {
+  "LU": {
+   "nome": "Lu",
+   "sprite": "andar_enfermeira",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.02,
+   "speed": 1.02
+  },
+  "JULIA": {
+   "nome": "Júlia",
+   "sprite": "andar_medica",
+   "escuro": null,
+   "voz": "kokoro:mix:pf_dora*0.85+pm_alex*0.15",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "TONHO": {
+   "nome": "Seu Tonho",
+   "sprite": "andar_pai",
+   "escuro": null,
+   "voz": "piper:faber",
+   "pitch": 0.97,
+   "speed": 0.95
+  }
+ }
+}

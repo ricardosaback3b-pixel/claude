@@ -1,0 +1,41 @@
+{
+ "slug": "apagao-as-21h07",
+ "titulo": "Apagão às 21h07",
+ "estilo": "cartela",
+ "narrador": "VOCE",
+ "status": "ativa",
+ "personagens": {
+  "VOCE": {
+   "nome": "Você",
+   "sprite": "homem_camiseta_amarela",
+   "escuro": null,
+   "voz": "piper:cadu",
+   "pitch": 1.0,
+   "speed": 1.02
+  },
+  "PEDRO": {
+   "nome": "Pedrinho",
+   "sprite": "menino_camiseta_amarela",
+   "escuro": null,
+   "voz": "kokoro:pm_alex",
+   "pitch": 1.08,
+   "speed": 1.06
+  },
+  "CIDA": {
+   "nome": "Dona Cida",
+   "sprite": "vovo",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.94,
+   "speed": 0.9
+  },
+  "LAURO": {
+   "nome": "Seu Lauro",
+   "sprite": "porteiro",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.95,
+   "speed": 0.92
+  }
+ }
+}

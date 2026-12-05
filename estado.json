@@ -27,8 +27,15 @@
    "slug": "ultimo-onibus",
    "tipo": "continua",
    "estilo": "andar",
-   "proxima": "P3 sex 4/12 17:52 (retomada)",
+   "proxima": "P4 seg 7/12 17:52",
    "termina": "P6 qua 16/12 17:52"
+  },
+  {
+   "slug": "apagao-as-21h07",
+   "tipo": "continua",
+   "estilo": "cartela",
+   "proxima": "P1 sáb 5/12 11:52 (ESTREIA)",
+   "termina": "P6 seg 21/12 17:52"
   }
  ],
  "historico": [
@@ -210,7 +217,8 @@
   {
    "slug": "apagao-as-21h07",
    "titulo": "Apagão às 21h07",
-   "estreou": null
+   "estreou": "2026-12-05",
+   "obs": "bíblia/elenco criados em 4/12 21:47; P1 sáb 5/12 11:52"
   },
   {
    "slug": "trancado-no-shopping",
@@ -225,10 +233,16 @@
    "titulo": "O Bolo da Vó Nena",
    "data": "2026-12-02",
    "resumo": "Neta derruba o bolo dos 80 anos da vó 2 h antes da festa; o prédio ajuda e o menino que a vó alimentava há 20 anos chega com um bolo feito com a receita dela."
+  },
+  {
+   "slug": "a-carta-da-quarta-serie",
+   "titulo": "A Carta da Quarta Série",
+   "data": "2026-12-05",
+   "resumo": "Enfermeira acha a carta da 4ª série que marca reencontro com a melhor amiga para 5/12 15h no banco do coreto; o banco sumiu na obra, o pipoqueiro aponta o banco novo e a amiga veio de Recife com a outra metade da carta."
   }
  ],
  "cronograma_semanal": {
-  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3)",
+  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra)",
   "posts": {
    "seg": [
     "17:52 série 2D"
@@ -266,10 +280,10 @@
    "linda-ate-sabado",
    "a-ponte-caida",
    "o-teleferico-parou",
-   "ultimo-onibus"
+   "ultimo-onibus",
+   "apagao-as-21h07"
   ],
   "estreias_futuras": [
-   "apagao-as-21h07 (5/12)",
    "trancado-no-shopping (11/12)"
   ],
   "aviso_fila": "A fila de histórias novas acaba em 24/12 (Shopping P6 FINAL): a partir de 10/12, se o dono não liberar história nova, avisar no resumo.",
@@ -320,16 +334,20 @@
     "11:52": {
      "historia": "apagao-as-21h07",
      "parte": 1,
-     "obs": "ESTREIA"
+     "obs": "ESTREIA",
+     "ficha": "fabrica/2026-12-05/1152.json"
     },
     "14:52": {
-     "historia": "conto",
+     "historia": "a-carta-da-quarta-serie",
      "parte": 1,
-     "obs": "conto (criado na véspera)"
+     "obs": "conto (criado na véspera)",
+     "ficha": "fabrica/2026-12-05/1452.json"
     },
     "17:52": {
      "historia": "linda-ate-sabado",
-     "parte": 3
+     "parte": 3,
+     "ficha": "fabrica/2026-12-05/1752.json",
+     "obs": "votação por palavra (V7)"
     }
    },
    "2026-12-06": {
@@ -509,5 +527,5 @@
    }
   }
  },
- "obs_estilo": "1/12: o conto O Bolo da Vó Nena usou 'andar'; a próxima história nova (Apagão às 21h07, estreia 5/12) usa 'cartela'."
+ "obs_estilo": "4/12: Apagão às 21h07 (estreia 5/12) usa 'cartela'; o conto A Carta da Quarta Série (5/12) usa 'andar'; a próxima história nova (Trancado no Shopping, 11/12) usa 'cartela'."
 }

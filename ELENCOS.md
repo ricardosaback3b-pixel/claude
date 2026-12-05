@@ -2,11 +2,22 @@
 
 O visual e a voz de cada personagem ficam travados até o fim da história.
 
+## A Carta da Quarta Série (`a-carta-da-quarta-serie`) — estilo `andar`, planejada
+- **Lu** (LU): desenho `andar_enfermeira`, voz `kokoro:pf_dora` pitch 1.02 speed 1.02
+- **Júlia** (JULIA): desenho `andar_medica`, voz `kokoro:mix:pf_dora*0.85+pm_alex*0.15` pitch 1.0 speed 1.0
+- **Seu Tonho** (TONHO): desenho `andar_pai`, voz `piper:faber` pitch 0.97 speed 0.95
+
 ## A Ponte Caída (`a-ponte-caida`) — estilo `cartela`, ativa
 - **Rafa** (RAFA): desenho `fotografo`, voz `piper:cadu` pitch 1.0 speed 1.0
 - **Dona Célia** (CELIA): desenho `vovozinha`, voz `kokoro:pf_dora` pitch 0.88 speed 0.9
 - **Júnior** (JUNIOR): desenho `garoto_gorro_preto`, voz `kokoro:pm_alex` pitch 1.12 speed 1.06
 - **Marina** (MARINA): desenho `moca_loira`, voz `kokoro:pf_dora` pitch 1.02 speed 1.0
+
+## Apagão às 21h07 (`apagao-as-21h07`) — estilo `cartela`, ativa
+- **Você** (VOCE): desenho `homem_camiseta_amarela`, voz `piper:cadu` pitch 1.0 speed 1.02
+- **Pedrinho** (PEDRO): desenho `menino_camiseta_amarela`, voz `kokoro:pm_alex` pitch 1.08 speed 1.06
+- **Dona Cida** (CIDA): desenho `vovo`, voz `kokoro:pf_dora` pitch 0.94 speed 0.9
+- **Seu Lauro** (LAURO): desenho `porteiro`, voz `kokoro:pm_santa` pitch 0.95 speed 0.92
 
 ## Nessa Cidade, a Sirene Toca às 18h (`cidade-sirene`) — estilo `cartela`, concluida
 - **Eu** (PROTAGONISTA): desenho `protagonista`, voz `piper:cadu` pitch 1.0 speed 1.0

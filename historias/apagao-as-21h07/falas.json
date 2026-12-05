@@ -1,0 +1,140 @@
+{
+ "vozes": {
+  "VOCE": {
+   "nome": "Você",
+   "sprite": "homem_camiseta_amarela",
+   "escuro": null,
+   "voz": "piper:cadu",
+   "pitch": 1.0,
+   "speed": 1.02
+  },
+  "PEDRO": {
+   "nome": "Pedrinho",
+   "sprite": "menino_camiseta_amarela",
+   "escuro": null,
+   "voz": "kokoro:pm_alex",
+   "pitch": 1.08,
+   "speed": 1.06
+  },
+  "CIDA": {
+   "nome": "Dona Cida",
+   "sprite": "vovo",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.94,
+   "speed": 0.9
+  },
+  "LAURO": {
+   "nome": "Seu Lauro",
+   "sprite": "porteiro",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.95,
+   "speed": 0.92
+  }
+ },
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "VOCE",
+    "texto": "Às 21h07 o prédio apagou. E alguém bateu na *sua porta*."
+   },
+   {
+    "cena": 2,
+    "personagem": "CIDA",
+    "texto": "Abre, meu filho. *Sou eu, a Cida*."
+   },
+   {
+    "cena": 3,
+    "personagem": "VOCE",
+    "texto": "Seu irmão já tá com *a chave na mão*."
+   },
+   {
+    "cena": 3,
+    "personagem": "PEDRO",
+    "texto": "É a Dona Cida!"
+   },
+   {
+    "cena": 4,
+    "personagem": "VOCE",
+    "texto": "Aí o celular vibrou. *Era ela*."
+   },
+   {
+    "cena": 5,
+    "personagem": "CIDA",
+    "texto": "Tô presa aqui *desde as nove*."
+   },
+   {
+    "cena": 6,
+    "personagem": "CIDA",
+    "texto": "Pedrinho, abre. *Tá frio aqui*."
+   },
+   {
+    "cena": 7,
+    "personagem": "VOCE",
+    "texto": "Duas Cidas. *No mesmo minuto*."
+   },
+   {
+    "cena": 8,
+    "personagem": "VOCE",
+    "texto": "Chegou outra mensagem. *Do mesmo número do aviso*."
+   },
+   {
+    "cena": 9,
+    "personagem": "VOCE",
+    "texto": "A rua inteira acesa. *Só o seu prédio no escuro*."
+   },
+   {
+    "cena": 10,
+    "personagem": "VOCE",
+    "texto": "Na câmera da portaria, o Seu Lauro. *Olhando pro seu andar*."
+   },
+   {
+    "cena": 11,
+    "personagem": "CIDA",
+    "texto": "Fala seu nome, filho. *Só o nome*."
+   },
+   {
+    "cena": 12,
+    "personagem": "PEDRO",
+    "texto": "Eu sou o Pe..."
+   },
+   {
+    "cena": 12,
+    "personagem": "VOCE",
+    "texto": "Você *tapou a boca dele*."
+   },
+   {
+    "cena": 13,
+    "personagem": "VOCE",
+    "texto": "Ela, de novo."
+   },
+   {
+    "cena": 14,
+    "personagem": "CIDA",
+    "texto": "Não abre. *Aquilo não sou eu*."
+   },
+   {
+    "cena": 15,
+    "personagem": "VOCE",
+    "texto": "*Silêncio*."
+   },
+   {
+    "cena": 16,
+    "personagem": "VOCE",
+    "texto": "A *maçaneta*."
+   },
+   {
+    "cena": 17,
+    "personagem": "VOCE",
+    "texto": "*Girou*."
+   },
+   {
+    "cena": 18,
+    "personagem": "VOCE",
+    "texto": "Quem tá do outro lado? Comenta *PARTE 2* pra saber quem bate."
+   }
+  ]
+ }
+}

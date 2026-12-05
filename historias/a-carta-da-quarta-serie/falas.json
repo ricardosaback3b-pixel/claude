@@ -1,0 +1,202 @@
+{
+ "vozes": {
+  "LU": {
+   "nome": "Lu",
+   "sprite": "andar_enfermeira",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.02,
+   "speed": 1.02
+  },
+  "JULIA": {
+   "nome": "Júlia",
+   "sprite": "andar_medica",
+   "escuro": null,
+   "voz": "kokoro:mix:pf_dora*0.85+pm_alex*0.15",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "TONHO": {
+   "nome": "Seu Tonho",
+   "sprite": "andar_pai",
+   "escuro": null,
+   "voz": "piper:faber",
+   "pitch": 0.97,
+   "speed": 0.95
+  }
+ },
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "LU",
+    "texto": "Achei uma carta que eu escrevi aos nove anos. E ela *vence hoje*."
+   },
+   {
+    "cena": 2,
+    "personagem": "LU",
+    "texto": "Cinco de dezembro. *Três da tarde*. No banco do coreto."
+   },
+   {
+    "cena": 3,
+    "personagem": "LU",
+    "texto": "Hoje é *cinco de dezembro*."
+   },
+   {
+    "cena": 4,
+    "personagem": "LU",
+    "texto": "A Júlia mudou pra Recife *na quinta série*."
+   },
+   {
+    "cena": 5,
+    "personagem": "LU",
+    "texto": "O número dela tava no meu braço. *Saiu no banho*."
+   },
+   {
+    "cena": 6,
+    "personagem": "LU",
+    "texto": "Na carta, um desenho: *duas meninas de jaleco*."
+   },
+   {
+    "cena": 7,
+    "personagem": "LU",
+    "texto": "Eu virei enfermeira. *E ela?*"
+   },
+   {
+    "cena": 8,
+    "personagem": "LU",
+    "texto": "Peguei o primeiro ônibus. *Ainda de uniforme*."
+   },
+   {
+    "cena": 9,
+    "personagem": "LU",
+    "texto": "Trânsito *parado*. Doze minutos no mesmo sinal."
+   },
+   {
+    "cena": 10,
+    "personagem": "LU",
+    "texto": "Minha mãe, *achando que eu fugi*."
+   },
+   {
+    "cena": 11,
+    "personagem": "LU",
+    "texto": "Motorista, *eu desço aqui*!"
+   },
+   {
+    "cena": 12,
+    "personagem": "LU",
+    "texto": "Seis quarteirões correndo. *De tamanco*."
+   },
+   {
+    "cena": 13,
+    "personagem": "LU",
+    "texto": "Duas e cinquenta e oito. O coreto, *em obra*."
+   },
+   {
+    "cena": 14,
+    "personagem": "LU",
+    "texto": "Cadê *o banco*?"
+   },
+   {
+    "cena": 15,
+    "personagem": "LU",
+    "texto": "Três em ponto. Sentei num *balde de tinta*."
+   },
+   {
+    "cena": 16,
+    "personagem": "LU",
+    "texto": "Três e dez. *Ninguém*."
+   },
+   {
+    "cena": 17,
+    "personagem": "LU",
+    "texto": "Três e vinte e cinco."
+   },
+   {
+    "cena": 18,
+    "personagem": "LU",
+    "texto": "*Ela não veio*."
+   },
+   {
+    "cena": 19,
+    "personagem": "TONHO",
+    "texto": "Tá esperando alguém, moça?"
+   },
+   {
+    "cena": 20,
+    "personagem": "LU",
+    "texto": "Uma amiga. *De vinte anos atrás*."
+   },
+   {
+    "cena": 21,
+    "personagem": "TONHO",
+    "texto": "Tem uma moça de jaleco rodando a praça *desde as duas*."
+   },
+   {
+    "cena": 22,
+    "personagem": "TONHO",
+    "texto": "Esperando no *banco novo*. Do outro lado."
+   },
+   {
+    "cena": 23,
+    "personagem": "LU",
+    "texto": "Oitenta metros. *De tamanco de novo*."
+   },
+   {
+    "cena": 24,
+    "personagem": "LU",
+    "texto": "E lá estava ela. *Com uma carta igualzinha*."
+   },
+   {
+    "cena": 25,
+    "personagem": "JULIA",
+    "texto": "Eu vim de Recife *só pra isso*."
+   },
+   {
+    "cena": 26,
+    "personagem": "LU",
+    "texto": "Você *guardou* a sua?"
+   },
+   {
+    "cena": 27,
+    "personagem": "JULIA",
+    "texto": "Todo ano eu *lia de novo*."
+   },
+   {
+    "cena": 28,
+    "personagem": "JULIA",
+    "texto": "Você virou *enfermeira*!"
+   },
+   {
+    "cena": 29,
+    "personagem": "LU",
+    "texto": "E você, *médica*!"
+   },
+   {
+    "cena": 29,
+    "personagem": "JULIA",
+    "texto": "Saí do plantão *direto pro avião*."
+   },
+   {
+    "cena": 30,
+    "personagem": "LU",
+    "texto": "O Seu Tonho deu pipoca *de graça*. Disse que era *a festa do ano* da praça."
+   },
+   {
+    "cena": 31,
+    "personagem": "JULIA",
+    "texto": "Mesmo banco, daqui a *vinte anos*?"
+   },
+   {
+    "cena": 32,
+    "personagem": "LU",
+    "texto": "Não. *Amanhã*. Eu não espero mais vinte."
+   },
+   {
+    "cena": 33,
+    "personagem": "LU",
+    "texto": "Manda pra amiga que você *não vê faz tempo*. Hoje pode ser o dia do reencontro."
+   }
+  ]
+ }
+}

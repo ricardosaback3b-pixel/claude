@@ -1,0 +1,1020 @@
+{
+ "slug": "a-carta-da-quarta-serie",
+ "titulo": "A Carta da Quarta Série",
+ "tipo": "unica",
+ "genero": "conto leve de amizade e reencontro (final feliz)",
+ "status": "planejada",
+ "estilo": "andar",
+ "narrador": "LU",
+ "biblia": "Conto de uma parte só (regra do dono 30/11), sábado 5/12 14:52. Tema: amizade / reencontro. Leve, com final feliz, sem votação. Lu (29, enfermeira) arruma o sótão da casa da mãe (a casa é entregue amanhã) e acha a carta que escreveu aos 9 anos com a melhor amiga, Júlia: 'daqui a 20 anos, 5/12/2026, 15h, no banco do coreto'. É hoje e faltam 40 minutos. A Júlia mudou pra Recife na 5ª série e o número dela, escrito no braço da Lu, saiu no banho. No desenho da carta: duas meninas de jaleco. Ônibus, trânsito, mãe achando que ela fugiu, seis quarteirões de tamanco; o coreto está em obra e o banco sumiu; ela espera num balde de tinta até 15h25 e manda pra mãe 'ela não veio'. Quem sabe mais: Seu Tonho, o pipoqueiro: uma moça de jaleco roda a praça desde as duas e espera no banco novo, do outro lado. Final feliz: é a Júlia, médica, com a outra metade da carta (lida todo ano), que saiu do plantão direto pro avião; pipoca de graça; 'Mesmo banco daqui a 20 anos?' — 'Não. Amanhã.' Obs.: a data da carta (5/12, 15h) é a data real do post (sáb 5/12 14:52).",
+ "personagens": {
+  "LU": {
+   "nome": "Lu",
+   "sprite": "andar_enfermeira",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.02,
+   "speed": 1.02
+  },
+  "JULIA": {
+   "nome": "Júlia",
+   "sprite": "andar_medica",
+   "voz": "kokoro:mix:pf_dora*0.85+pm_alex*0.15",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "TONHO": {
+   "nome": "Seu Tonho",
+   "sprite": "andar_pai",
+   "voz": "piper:faber",
+   "pitch": 0.97,
+   "speed": 0.95
+  }
+ },
+ "personagens_travados": {
+  "LU": {
+   "nome": "Lu",
+   "sprite": "andar_enfermeira",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.02,
+   "speed": 1.02
+  },
+  "JULIA": {
+   "nome": "Júlia",
+   "sprite": "andar_medica",
+   "voz": "kokoro:mix:pf_dora*0.85+pm_alex*0.15",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "TONHO": {
+   "nome": "Seu Tonho",
+   "sprite": "andar_pai",
+   "voz": "piper:faber",
+   "pitch": 0.97,
+   "speed": 0.95
+  }
+ },
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-05/1452.json",
+   "script": {
+    "cover_text": "A Carta da Quarta Série",
+    "faixa": "CONTO · A Carta da Quarta Série",
+    "banner": {
+     "remetente": "CAIXA DA 4ª SÉRIE · 14:20",
+     "titulo": "ABRIR EM 5/12",
+     "instrucao": "Hoje. 15h. Banco do coreto. 💌",
+     "cor": [
+      40,
+      140,
+      210
+     ]
+    },
+    "caption": "História curta com final feliz: a carta que eu escrevi aos 9 anos vencia hoje, às 15h 💌\nUma promessa de amizade de 20 anos, um banco que sumiu… e um pipoqueiro que sabia de tudo.\n\nManda pra amiga que você não vê faz tempo 💛\n\nSegue @mundoemhistorias pra mais histórias com final feliz 🔔\n\n#historiadeamizade #finalfeliz #historiacurta",
+    "scenes": [
+     {
+      "bg": "sotao",
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "LU",
+        "mouth": "o"
+       }
+      ],
+      "text": "Achei uma carta que eu escrevi aos nove anos. E ela *vence hoje*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "carta",
+       "title": "PROMESSA · 4ª SÉRIE",
+       "lines": [
+        "Lu e Júlia, melhores amigas.",
+        "Daqui a 20 anos:",
+        "!5/12/2026 · 15h · banco do coreto"
+       ]
+      },
+      "text": "Cinco de dezembro. *Três da tarde*. No banco do coreto."
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "LU",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "HOJE · 14:20 · FALTAM 40 MIN",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LU",
+        "texto": "Hoje é *cinco de dezembro*."
+       }
+      ]
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "seed": 5
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "LU"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "JÚLIA · MUDOU PRA RECIFE · 2007",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "A Júlia mudou pra Recife *na quinta série*."
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "seed": 7
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "LU",
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "NÚMERO DELA · NO MEU BRAÇO · SAIU NO BANHO",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "O número dela tava no meu braço. *Saiu no banho*."
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "seed": 9
+      },
+      "cam": "in",
+      "etiquetas": [
+       {
+        "texto": "DESENHO: 2 MENINAS DE JALECO",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "Na carta, um desenho: *duas meninas de jaleco*."
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "seed": 11
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "LU"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "LU · ENFERMEIRA · CUMPRIDO",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LU",
+        "texto": "Eu virei enfermeira. *E ela?*"
+       }
+      ]
+     },
+     {
+      "bg": "onibus_fora",
+      "bg_params": {
+       "number": "315"
+      },
+      "cam": "pan_l",
+      "etiquetas": [
+       {
+        "texto": "14:31 · FALTAM 29 MIN",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "Peguei o primeiro ônibus. *Ainda de uniforme*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "shake",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.5
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TRÂNSITO · PARADO",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Trânsito *parado*. Doze minutos no mesmo sinal."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "14:40 · MÃE",
+       "lines": [
+        "Filha, a chave da casa é amanhã.",
+        "!Você sumiu do sótão??"
+       ],
+       "y": 640
+      },
+      "text": "Minha mãe, *achando que eu fugi*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "bg_params": {
+       "seed": 4
+      },
+      "cam": "zoom_tremido",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "LU",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "14:48 · FALTAM 12 MIN",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LU",
+        "texto": "Motorista, *eu desço aqui*!"
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "PRAÇA DO CORETO",
+       "seed": 2
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.5,
+        "enquadramento": "corpo",
+        "scale": 1.1
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "6 QUARTEIRÕES · DE TAMANCO",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "Seis quarteirões correndo. *De tamanco*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "CORETO · EM OBRA",
+       "seed": 4
+      },
+      "cam": "zoom_forte",
+      "etiquetas": [
+       {
+        "texto": "14:58 · CORETO EM OBRA",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Duas e cinquenta e oito. O coreto, *em obra*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "CORETO · EM OBRA",
+       "seed": 6
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "LU",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BANCO · SUMIU",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LU",
+        "texto": "Cadê *o banco*?"
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "CORETO · EM OBRA",
+       "seed": 8
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.5
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "15:00 · BALDE DE TINTA",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "Três em ponto. Sentei num *balde de tinta*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "CORETO · EM OBRA",
+       "seed": 10
+      },
+      "cam": "pan_l",
+      "etiquetas": [
+       {
+        "texto": "15:10 · NINGUÉM",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "Três e dez. *Ninguém*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "CORETO · EM OBRA",
+       "seed": 12
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "LU",
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "15:25",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "Três e vinte e cinco."
+     },
+     {
+      "bg": "escuro",
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "15:26 · PARA: MÃE",
+       "lines": [
+        "!Ela não veio.",
+        "Eu sabia que era bobeira."
+       ],
+       "y": 640
+      },
+      "text": "*Ela não veio*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "PIPOCA DO TONHO",
+       "seed": 3
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.21,
+        "mouth": "triste"
+       },
+       {
+        "ref": "TONHO",
+        "x": 0.67
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PIPOCA DO TONHO · R$ 5",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TONHO",
+        "texto": "Tá esperando alguém, moça?"
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "PIPOCA DO TONHO",
+       "seed": 5
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "LU"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LU",
+        "texto": "Uma amiga. *De vinte anos atrás*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "PIPOCA DO TONHO",
+       "seed": 7
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "TONHO"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "MOÇA DE JALECO · DESDE AS 14H",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TONHO",
+        "texto": "Tem uma moça de jaleco rodando a praça *desde as duas*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "PIPOCA DO TONHO",
+       "seed": 9
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "TONHO"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BANCO NOVO · OUTRO LADO · 80 m",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TONHO",
+        "texto": "Esperando no *banco novo*. Do outro lado."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "PRAÇA DO CORETO",
+       "seed": 11
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.5,
+        "enquadramento": "corpo",
+        "scale": 1.1
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "80 m · DE TAMANCO DE NOVO",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "Oitenta metros. *De tamanco de novo*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "BANCO NOVO",
+       "seed": 13
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "JULIA",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "A OUTRA METADE DA CARTA",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "E lá estava ela. *Com uma carta igualzinha*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "BANCO NOVO",
+       "seed": 15
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "JULIA"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PASSAGEM DE RECIFE · COMPRADA HÁ 1 ANO",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JULIA",
+        "texto": "Eu vim de Recife *só pra isso*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "BANCO NOVO",
+       "seed": 17
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.28,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto"
+       },
+       {
+        "ref": "JULIA",
+        "x": 0.72,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LU",
+        "texto": "Você *guardou* a sua?"
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "BANCO NOVO",
+       "seed": 19
+      },
+      "cam": "zoom_rosto",
+      "foco_em": "JULIA",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.28,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto"
+       },
+       {
+        "ref": "JULIA",
+        "x": 0.72,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "LIDA 20 VEZES · 1 POR ANO",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JULIA",
+        "texto": "Todo ano eu *lia de novo*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "BANCO NOVO",
+       "seed": 21
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "JULIA"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JULIA",
+        "texto": "Você virou *enfermeira*!"
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "BANCO NOVO",
+       "seed": 23
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.28,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto"
+       },
+       {
+        "ref": "JULIA",
+        "x": 0.72,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PLANTÃO → AEROPORTO → PRAÇA",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LU",
+        "texto": "E você, *médica*!"
+       },
+       {
+        "voz": "JULIA",
+        "texto": "Saí do plantão *direto pro avião*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "PIPOCA DO TONHO",
+       "seed": 25
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.21
+       },
+       {
+        "ref": "JULIA",
+        "x": 0.67
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PIPOCA · R$ 0 · PRESENTE DO TONHO",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "O Seu Tonho deu pipoca *de graça*. Disse que era *a festa do ano* da praça."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "BANCO NOVO",
+       "seed": 27
+      },
+      "cam": "zoom_rosto",
+      "foco_em": "JULIA",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.28,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto"
+       },
+       {
+        "ref": "JULIA",
+        "x": 0.72,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JULIA",
+        "texto": "Mesmo banco, daqui a *vinte anos*?"
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "BANCO NOVO",
+       "seed": 29
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "ref": "LU"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PRÓXIMO ENCONTRO · AMANHÃ",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LU",
+        "texto": "Não. *Amanhã*. Eu não espero mais vinte."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "BANCO NOVO",
+       "seed": 31
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.21
+       },
+       {
+        "ref": "JULIA",
+        "x": 0.67
+       }
+      ],
+      "final_feliz": true,
+      "text": "Manda pra amiga que você *não vê faz tempo*. Hoje pode ser o dia do reencontro."
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "data": "2026-12-05",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "teste": "contexto antes do pedido 1/12 · V1–V7 · votação por palavra (V7)",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-05T00:50:00Z",
@@ -30,9 +30,11 @@
  },
  "observacao": "Parte 3 da META (sáb 5/12 17:52, calendário do rodízio; P4 qua 9/12). Na história é QUARTA (FALTAM 3 DIAS). A versão depende do voto da P2 (A = sapato R$ 60 / B = guardar pro vestido R$ 150); sem votos → padrão A (sapato, que leva ao problema planejado do arco: 'o sapato rasga'), sem dizer que ninguém votou. A Produção e a Publicação recontam os comentários da P2 (media 17882062263651442): valem A/B, 🅰️/🅱️, 'sapato'/'vestido'. ORDEM (regra do dono 1/12): banner do convite em 0,0 s (nunca saldo) → ANTERIORMENTE (4 cenas sépia, ≤ 5 s, com o fato da escolha) → história (compra paga ou fiada conforme o saldo real, sem citar o público) → virada da Vanessa (foto do 1º bolo + 'tô com medo') → V5 'Quem perdeu fui eu' → só então o BLOCO DO PEDIDO com saldo real e barra → opções → cartão por PALAVRA (V7). Saldo: NUNCA inventar ({GANHO}/{SALDO}/{FALTA} via tools/meta.py). Como a P2 saiu há 3 dias, a fala diz 'Na última parte vocês me deram…' (não 'ontem'). Davi continua fora até a P4/P5 (bíblia).",
  "problemas": [
-  "Leve: Windsor costuma devolver curtidas/comentários null (ver ficha da P2); a Produção usou media_like_count. Se o ganho da P2 vier R$ 0, usar a variante da cena 18."
+  "Leve: Windsor costuma devolver curtidas/comentários null (ver ficha da P2); a Produção usou media_like_count. Se o ganho da P2 vier R$ 0, usar a variante da cena 18.",
+  "Produção: saldo real só R$ 7 (P1 R$ 5 + P2 R$ 2); a meta mal anda. Windsor segue com media_total_like_count = 0; usado media_like_count. Comentários contam 1 em cada parte, mas é o comentário fixado da própria conta (descontado).",
+  "Produção: 148 palavras faladas (abaixo de 190, permitido pela R6); duração 58,5 s (A) / 60,7 s (B)."
  ],
- "contexto_antes_do_pedido": "pedido em ~34 s de ~52 s (cena 16 de 21 nas duas versões, ~65%)",
+ "contexto_antes_do_pedido": "A: pedido em ~32 s de 58,5 s (cena 16 de 21, 55%) · B: pedido em ~36 s de 60,7 s (cena 16 de 21, 59%)",
  "anteriormente": {
   "ativo": true,
   "cenas": [
@@ -42,7 +44,7 @@
    "Vocês escolheram: sapato. / o vestido."
   ]
  },
- "regras_virais": "1 ok (faltam 3 dias + tênis com fita); 2 ok; 3 ok; 4 ok (banner + placar + celulares + barra); 5 ok (foto e mensagem da Vanessa); 6 ok (a Vanessa com medo: quem traiu sabe algo que a Tati não sabe); 7 substituída pela V7 (palavra); 8 ok ('Manda pra amiga que fez o primeiro bolo com você').",
+ "regras_virais": "1 ok (faltam 3 dias + tênis com fita); 2 ok; 3 ok; 4 ok (banner + placar + celulares + barra); 5 ok (foto e mensagem da Vanessa); 6 ok (a Vanessa com medo: quem traiu sabe algo que a Tati não sabe); 7 substituída pela V7 (palavra); 8 ok ('Manda pra amiga que fez o primeiro bolo com você'). | Produção: cena 5 'Vocês escolheram' → 'A escolha: sapato/o vestido' (P2 teve 0 votos, não dá pra dizer que o público escolheu); {GANHO}/{SALDO}/{FALTA} = R$ 2 / R$ 7 / R$ 393 reais; etiquetas_fixas=true (a 'SANDÁLIA PRATA · Nº 36' saía cortada e por cima do placar no zoom); cena 13 (2014) sem filtro 'tv' (o CAM/REC escondia a etiqueta 2014).",
  "referencia_25_11": "R1 banner do convite magenta + rosto da Tati em 0,0 s; R2 falas curtas; R3 câmera sempre em movimento; R4 a Tati (tira/sola arrebenta); R5 etiquetas com preço nas opções + cartão por palavra (V7 no lugar do 'O QUE VOCÊ FARIA?'); R6 21 cenas, ~52 s; R7 não se aplica (série em andamento); R8 ok.",
  "estilo_v1_v7": {
   "V1": "etiqueta/objeto em toda cena (SANDÁLIA Nº 36 · R$ 60 / VESTIDO AZUL · R$ 150, FIADO, 1º SALTO EM 4 ANOS / ETIQUETA 1998, TIRA ARREBENTOU / SOLA SOLTOU, CONSERTO SEXTA?, BALCÃO 21:10, foto 2014, CONFEITARIA T&V, celular 21:11, etiquetas verdes, barra, opções)",
@@ -51,7 +53,8 @@
   "V4": "tênis com fita; 1º salto em 4 anos / etiqueta de 1998; foto do 1º bolo de 2014",
   "V5": "'Medo de quê, Vanessa? Quem perdeu fui eu.' logo antes do pedido",
   "V6": "fato da escolha da P2 dentro do ANTERIORMENTE; % só com 5+ votos (P2 tinha 0 votos na publicação)",
-  "V7": "votação por palavra: A → AZUL x BATOM; B → PRATA x BATOM; cartão em tela dividida (script.cartao_escolha.palavra = true); teste_voto_palavra true"
+  "V7": "votação por palavra: A → AZUL x BATOM; B → PRATA x BATOM; cartão em tela dividida (script.cartao_escolha.palavra = true); teste_voto_palavra true",
+  "aplicado": "aplicado nas duas versões (V1–V5 sem mudar ordem/chamada; V6 só o fato da escolha; V7 cartão AZUL/PRATA x BATOM)"
  },
  "versoes": {
   "A": {
@@ -79,7 +82,7 @@
    },
    "palavra_A": "AZUL",
    "palavra_B": "BATOM",
-   "legenda": "Ela vendeu minha receita… e agora me mandou a foto do nosso primeiro bolo. 🎂\nLinda Até Sábado · Parte 3 · sandália comprada e a tira arrebentou · faltam 3 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400 · faltam {FALTA}\n\nO que a Tati compra agora? Comenta UMA PALAVRA 👇\n🔴 AZUL: vestido R$ 150 (sem maquiagem)\n🔵 BATOM: maquiagem R$ 50 (com o vestido velho)\n\nManda pra amiga que fez o primeiro bolo com você 💜\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#amizade #casamento #vocedecide",
+   "legenda": "Ela vendeu minha receita… e agora me mandou a foto do nosso primeiro bolo. 🎂\nLinda Até Sábado · Parte 3 · sandália comprada e a tira arrebentou · faltam 3 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 7 de R$ 400 · faltam R$ 393\n\nO que a Tati compra agora? Comenta UMA PALAVRA 👇\n🔴 AZUL: vestido R$ 150 (sem maquiagem)\n🔵 BATOM: maquiagem R$ 50 (com o vestido velho)\n\nManda pra amiga que fez o primeiro bolo com você 💜\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#amizade #casamento #vocedecide",
    "capa": "Linda Até Sábado · Parte 3 · Nosso primeiro bolo",
    "cenarios": [
     "banheiro",
@@ -116,7 +119,7 @@
      "pergunta": "COMENTA UMA PALAVRA",
      "dur": 2.5
     },
-    "caption": "Ela vendeu minha receita… e agora me mandou a foto do nosso primeiro bolo. 🎂\nLinda Até Sábado · Parte 3 · sandália comprada e a tira arrebentou · faltam 3 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400 · faltam {FALTA}\n\nO que a Tati compra agora? Comenta UMA PALAVRA 👇\n🔴 AZUL: vestido R$ 150 (sem maquiagem)\n🔵 BATOM: maquiagem R$ 50 (com o vestido velho)\n\nManda pra amiga que fez o primeiro bolo com você 💜\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#amizade #casamento #vocedecide",
+    "caption": "Ela vendeu minha receita… e agora me mandou a foto do nosso primeiro bolo. 🎂\nLinda Até Sábado · Parte 3 · sandália comprada e a tira arrebentou · faltam 3 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 7 de R$ 400 · faltam R$ 393\n\nO que a Tati compra agora? Comenta UMA PALAVRA 👇\n🔴 AZUL: vestido R$ 150 (sem maquiagem)\n🔵 BATOM: maquiagem R$ 50 (com o vestido velho)\n\nManda pra amiga que fez o primeiro bolo com você 💜\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#amizade #casamento #vocedecide",
     "banner": {
      "remetente": "CONVITE · VANESSA & RUAN",
      "titulo": "CASAMENTO · SÁBADO 16H",
@@ -222,8 +225,7 @@
       "cam": "in",
       "anteriormente": true,
       "hold": -0.25,
-      "text": "Vocês escolheram: *sapato*.",
-      "variante_v6": "se a P2 tiver 5 votos ou mais: 'Vocês escolheram: sapato. {PCT}%' com o % real; com menos, só o fato (como está)"
+      "text": "A escolha: *sapato*."
      },
      {
       "bg": "brecho",
@@ -245,7 +247,7 @@
        {
         "texto": "SANDÁLIA PRATA · Nº 36 · R$ 60",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -284,7 +286,7 @@
        {
         "texto": "FIADO · KEL R$ 60",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -301,8 +303,7 @@
         "voz": "KEL",
         "texto": "Leva. *Me paga depois do sábado*."
        }
-      ],
-      "variante_saldo": "se {SALDO} ≥ R$ 60: troque por TATI 'Eu levo. *Paguei os sessenta*.' e etiqueta 'SANDÁLIA · PAGA' (sem citar o público)"
+      ]
      },
      {
       "bg": "brecho",
@@ -324,7 +325,7 @@
        {
         "texto": "1º SALTO EM 4 ANOS",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -355,7 +356,7 @@
        {
         "texto": "TIRA · ARREBENTOU",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          200,
          20,
@@ -385,7 +386,7 @@
        {
         "texto": "CONSERTO · SEXTA?",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -424,7 +425,7 @@
        {
         "texto": "BALCÃO · 21:10",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -454,7 +455,6 @@
        "hora": "dia",
        "seed": 5
       },
-      "filtro": "tv",
       "cam": "in",
       "chars": [
        {
@@ -472,7 +472,7 @@
        {
         "texto": "2014 · CONFEITARIA T&V (SONHO)",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -574,7 +574,7 @@
        {
         "texto": "CURTIU · R$ 1",
         "x": 360,
-        "y": 700,
+        "y": 800,
         "cor": [
          20,
          140,
@@ -584,7 +584,7 @@
        {
         "texto": "COMENTOU · R$ 5",
         "x": 870,
-        "y": 700,
+        "y": 800,
         "cor": [
          20,
          140,
@@ -594,7 +594,7 @@
        {
         "texto": "COMPARTILHOU · R$ 20",
         "x": 540,
-        "y": 845,
+        "y": 945,
         "cor": [
          20,
          140,
@@ -622,7 +622,7 @@
       },
       "cam": "in",
       "barra": {
-       "saldo": "{SALDO}",
+       "saldo": 7,
        "meta": 400,
        "titulo": "META · IR LINDA AO CASAMENTO",
        "y": 1350,
@@ -634,7 +634,7 @@
       },
       "etiquetas": [
        {
-        "texto": "FALTAM {FALTA}",
+        "texto": "FALTAM R$ 393",
         "x": 615,
         "y": 960,
         "cor": [
@@ -644,8 +644,7 @@
         ]
        }
       ],
-      "text": "Na última parte vocês me deram *{GANHO}*. Tenho *{SALDO}*.",
-      "variante_saldo": "se {GANHO} = R$ 0: 'Na última parte não veio nada. Tenho {SALDO}. Ainda dá tempo.' (barra como está)"
+      "text": "Na última parte vocês me deram *dois reais*. Tenho *sete*."
      },
      {
       "bg": "brecho",
@@ -659,7 +658,7 @@
        {
         "texto": "AZUL · VESTIDO · R$ 150",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          200,
          20,
@@ -688,7 +687,7 @@
        {
         "texto": "BATOM · MAQUIAGEM · R$ 50",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          30,
          90,
@@ -722,7 +721,7 @@
        {
         "texto": "AZUL  x  BATOM",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -732,12 +731,18 @@
       ],
       "text": "Ela tá com medo. E eu, chego *linda*? Comenta uma palavra: *azul ou batom*."
      }
-    ]
+    ],
+    "etiquetas_fixas": true
    },
    "cenas": 21,
    "palavras": 147,
    "bloco_pedido": "cenas 16–18 (regra + saldo real + barra), depois opções e cartão",
-   "variantes_saldo": "Troque {GANHO} (ganho real da P2, media 17882062263651442), {SALDO} (total juntado P1+P2) e {FALTA} (400 − saldo) com python3 tools/meta.py linda-ate-sabado calcular <insights>; nunca inventar. Na fala, escreva o valor por extenso (ex.: 'doze reais')."
+   "variantes_saldo": "Troque {GANHO} (ganho real da P2, media 17882062263651442), {SALDO} (total juntado P1+P2) e {FALTA} (400 − saldo) com python3 tools/meta.py linda-ate-sabado calcular <insights>; nunca inventar. Na fala, escreva o valor por extenso (ex.: 'doze reais').",
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/parte3A.mp4",
+   "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/capa3A.jpg",
+   "duracao": "58.5",
+   "roteiro": "1 banheiro | Faltam *três dias*. E eu ando de *tênis com fita*.\n2 cozinha | Ela vendeu *minha receita*.\n3 escuro | Casa sábado. Pede *perdão*.\n4 sala_estar | Cabelo feito. *Fiado*.\n5 brecho | A escolha: *sapato*.\n6 brecho | KEL: Trinta e seis. *O último par*.\n7 brecho | TATI: Eu levo.\n7 brecho | KEL: Leva. *Me paga depois do sábado*.\n8 brecho | Quatro anos sem salto. *Primeiro passo*.\n9 brecho | *Créc*.\n10 brecho | KEL: Conserto até sexta. *Se der*.\n11 lanchonete | À noite, no balcão, *o celular vibrou*.\n12 escuro | Uma foto. *Nosso primeiro bolo*.\n13 cozinha | A gente tinha quinze anos. *E um sonho*.\n14 escuro | E depois: *tô com medo*.\n15 lanchonete | TATI: Medo de quê, Vanessa? *Quem perdeu fui eu*.\n16 lanchonete | TATI: Vestido e batom *não cabem* no meu bolso. Mas eu tenho *vocês*.\n17 lanchonete | TATI: Curtida, um real. Comentário, cinco. Compartilhar, *vinte*.\n18 lanchonete | Na última parte vocês me deram *dois reais*. Tenho *sete*.\n19 brecho | AZUL: o vestido da arara. *Cento e cinquenta*. Mas sem maquiagem.\n20 sala_estar | BATOM: a Rose me maquia. *Cinquenta*. Mas com o vestido velho.\n21 lanchonete | Ela tá com medo. E eu, chego *linda*? Comenta uma palavra: *azul ou batom*.",
+   "contexto_antes_do_pedido": "pedido em ~32 s de 58,5 s (cena 16 de 21, 55%)"
   },
   "B": {
    "resumo": "Escolha B (vestido): Kel separa o vestido azul (etiqueta de 1998); voltando a pé na chuva, a sola do tênis velho solta; à noite a Vanessa manda a foto do primeiro bolo das duas (2014) e 'tô com medo de você não vir'; Tati: 'Quem perdeu fui eu'. Depois (~65%): bloco do pedido com o saldo real e barra. Votação por palavra: PRATA x BATOM.",
@@ -764,7 +769,7 @@
    },
    "palavra_A": "PRATA",
    "palavra_B": "BATOM",
-   "legenda": "Ela vendeu minha receita… e agora me mandou a foto do nosso primeiro bolo. 🎂\nLinda Até Sábado · Parte 3 · vestido separado e o tênis morreu na chuva · faltam 3 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400 · faltam {FALTA}\n\nO que a Tati compra agora? Comenta UMA PALAVRA 👇\n🔴 PRATA: sandália R$ 60 (sem maquiagem)\n🔵 BATOM: maquiagem R$ 50 (de tênis furado)\n\nManda pra amiga que fez o primeiro bolo com você 💜\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#amizade #casamento #vocedecide",
+   "legenda": "Ela vendeu minha receita… e agora me mandou a foto do nosso primeiro bolo. 🎂\nLinda Até Sábado · Parte 3 · vestido separado e o tênis morreu na chuva · faltam 3 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 7 de R$ 400 · faltam R$ 393\n\nO que a Tati compra agora? Comenta UMA PALAVRA 👇\n🔴 PRATA: sandália R$ 60 (sem maquiagem)\n🔵 BATOM: maquiagem R$ 50 (de tênis furado)\n\nManda pra amiga que fez o primeiro bolo com você 💜\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#amizade #casamento #vocedecide",
    "capa": "Linda Até Sábado · Parte 3 · Nosso primeiro bolo",
    "cenarios": [
     "banheiro",
@@ -802,7 +807,7 @@
      "pergunta": "COMENTA UMA PALAVRA",
      "dur": 2.5
     },
-    "caption": "Ela vendeu minha receita… e agora me mandou a foto do nosso primeiro bolo. 🎂\nLinda Até Sábado · Parte 3 · vestido separado e o tênis morreu na chuva · faltam 3 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400 · faltam {FALTA}\n\nO que a Tati compra agora? Comenta UMA PALAVRA 👇\n🔴 PRATA: sandália R$ 60 (sem maquiagem)\n🔵 BATOM: maquiagem R$ 50 (de tênis furado)\n\nManda pra amiga que fez o primeiro bolo com você 💜\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#amizade #casamento #vocedecide",
+    "caption": "Ela vendeu minha receita… e agora me mandou a foto do nosso primeiro bolo. 🎂\nLinda Até Sábado · Parte 3 · vestido separado e o tênis morreu na chuva · faltam 3 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 7 de R$ 400 · faltam R$ 393\n\nO que a Tati compra agora? Comenta UMA PALAVRA 👇\n🔴 PRATA: sandália R$ 60 (sem maquiagem)\n🔵 BATOM: maquiagem R$ 50 (de tênis furado)\n\nManda pra amiga que fez o primeiro bolo com você 💜\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#amizade #casamento #vocedecide",
     "banner": {
      "remetente": "CONVITE · VANESSA & RUAN",
      "titulo": "CASAMENTO · SÁBADO 16H",
@@ -908,8 +913,7 @@
       "cam": "in",
       "anteriormente": true,
       "hold": -0.25,
-      "text": "Vocês escolheram: *o vestido*.",
-      "variante_v6": "se a P2 tiver 5 votos ou mais: 'Vocês escolheram: o vestido. {PCT}%' com o % real; com menos, só o fato (como está)"
+      "text": "A escolha: *o vestido*."
      },
      {
       "bg": "brecho",
@@ -931,7 +935,7 @@
        {
         "texto": "VESTIDO AZUL · R$ 150 · SEPARADO",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -944,8 +948,7 @@
         "voz": "KEL",
         "texto": "O azul. *Separado pra você*."
        }
-      ],
-      "variante_saldo": "se {SALDO} ≥ R$ 150: etiqueta 'VESTIDO AZUL · PAGO'; se menor: 'SEPARADO ATÉ SÁBADO' (sem citar o público)"
+      ]
      },
      {
       "bg": "brecho",
@@ -971,7 +974,7 @@
        {
         "texto": "ETIQUETA ORIGINAL · 1998",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -1008,7 +1011,7 @@
        {
         "texto": "TÊNIS · 4 ANOS · FITA",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -1038,7 +1041,7 @@
        {
         "texto": "SOLA · SOLTOU",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          200,
          20,
@@ -1094,7 +1097,7 @@
        {
         "texto": "BALCÃO · 21:10",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -1124,7 +1127,6 @@
        "hora": "dia",
        "seed": 5
       },
-      "filtro": "tv",
       "cam": "in",
       "chars": [
        {
@@ -1142,7 +1144,7 @@
        {
         "texto": "2014 · CONFEITARIA T&V (SONHO)",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -1244,7 +1246,7 @@
        {
         "texto": "CURTIU · R$ 1",
         "x": 360,
-        "y": 700,
+        "y": 800,
         "cor": [
          20,
          140,
@@ -1254,7 +1256,7 @@
        {
         "texto": "COMENTOU · R$ 5",
         "x": 870,
-        "y": 700,
+        "y": 800,
         "cor": [
          20,
          140,
@@ -1264,7 +1266,7 @@
        {
         "texto": "COMPARTILHOU · R$ 20",
         "x": 540,
-        "y": 845,
+        "y": 945,
         "cor": [
          20,
          140,
@@ -1292,7 +1294,7 @@
       },
       "cam": "in",
       "barra": {
-       "saldo": "{SALDO}",
+       "saldo": 7,
        "meta": 400,
        "titulo": "META · IR LINDA AO CASAMENTO",
        "y": 1350,
@@ -1304,7 +1306,7 @@
       },
       "etiquetas": [
        {
-        "texto": "FALTAM {FALTA}",
+        "texto": "FALTAM R$ 393",
         "x": 615,
         "y": 960,
         "cor": [
@@ -1314,8 +1316,7 @@
         ]
        }
       ],
-      "text": "Na última parte vocês me deram *{GANHO}*. Tenho *{SALDO}*.",
-      "variante_saldo": "se {GANHO} = R$ 0: 'Na última parte não veio nada. Tenho {SALDO}. Ainda dá tempo.' (barra como está)"
+      "text": "Na última parte vocês me deram *dois reais*. Tenho *sete*."
      },
      {
       "bg": "brecho",
@@ -1329,7 +1330,7 @@
        {
         "texto": "PRATA · SANDÁLIA · R$ 60",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          200,
          20,
@@ -1358,7 +1359,7 @@
        {
         "texto": "BATOM · MAQUIAGEM · R$ 50",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          30,
          90,
@@ -1392,7 +1393,7 @@
        {
         "texto": "PRATA  x  BATOM",
         "x": 615,
-        "y": 720,
+        "y": 820,
         "cor": [
          170,
          40,
@@ -1402,13 +1403,38 @@
       ],
       "text": "Ela tá com medo. E eu, chego *linda*? Comenta uma palavra: *prata ou batom*."
      }
-    ]
+    ],
+    "etiquetas_fixas": true
    },
    "cenas": 21,
    "palavras": 153,
    "bloco_pedido": "cenas 16–18 (regra + saldo real + barra), depois opções e cartão",
-   "variantes_saldo": "Troque {GANHO} (ganho real da P2, media 17882062263651442), {SALDO} (total juntado P1+P2) e {FALTA} (400 − saldo) com python3 tools/meta.py linda-ate-sabado calcular <insights>; nunca inventar. Na fala, escreva o valor por extenso (ex.: 'doze reais')."
+   "variantes_saldo": "Troque {GANHO} (ganho real da P2, media 17882062263651442), {SALDO} (total juntado P1+P2) e {FALTA} (400 − saldo) com python3 tools/meta.py linda-ate-sabado calcular <insights>; nunca inventar. Na fala, escreva o valor por extenso (ex.: 'doze reais').",
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/parte3B.mp4",
+   "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/capa3B.jpg",
+   "duracao": "60.7",
+   "roteiro": "1 banheiro | Faltam *três dias*. E eu ando de *tênis com fita*.\n2 cozinha | Ela vendeu *minha receita*.\n3 escuro | Casa sábado. Pede *perdão*.\n4 sala_estar | Cabelo feito. *Fiado*.\n5 brecho | A escolha: *o vestido*.\n6 brecho | KEL: O azul. *Separado pra você*.\n7 brecho | TATI: Ainda tem *a etiqueta de mil novecentos e noventa e oito*.\n7 brecho | KEL: Ninguém teve coragem. *Esperou você*.\n8 rua_noite | Voltei a pé. *Na chuva*.\n9 rua_noite | *Créc*.\n10 rua_noite | TATI: Agora eu não tenho *nem tênis*.\n11 lanchonete | À noite, no balcão, *o celular vibrou*.\n12 escuro | Uma foto. *Nosso primeiro bolo*.\n13 cozinha | A gente tinha quinze anos. *E um sonho*.\n14 escuro | E depois: *tô com medo*.\n15 lanchonete | TATI: Medo de quê, Vanessa? *Quem perdeu fui eu*.\n16 lanchonete | TATI: Sandália e batom *não cabem* no meu bolso. Mas eu tenho *vocês*.\n17 lanchonete | TATI: Curtida, um real. Comentário, cinco. Compartilhar, *vinte*.\n18 lanchonete | Na última parte vocês me deram *dois reais*. Tenho *sete*.\n19 brecho | PRATA: a sandália trinta e seis. *Sessenta*. Mas sem maquiagem.\n20 sala_estar | BATOM: a Rose me maquia. *Cinquenta*. Mas de tênis furado.\n21 lanchonete | Ela tá com medo. E eu, chego *linda*? Comenta uma palavra: *prata ou batom*.",
+   "contexto_antes_do_pedido": "pedido em ~36 s de 60,7 s (cena 16 de 21, 59%)"
   }
  },
- "em_breve": {"postado_em": "2026-12-05T08:19:00-03:00", "imagem": "videos/linda-ate-sabado/embreve3.jpg", "media_id": "18138326404683043"}
+ "em_breve": {
+  "postado_em": "2026-12-05T08:19:00-03:00",
+  "imagem": "videos/linda-ate-sabado/embreve3.jpg",
+  "media_id": "18138326404683043"
+ },
+ "produzido_em": "2026-12-05T18:20:00Z",
+ "placar_parcial": {
+  "A": 0,
+  "B": 0,
+  "lido_em": "2026-12-05T18:00Z",
+  "obs": "P2 (media 17882062263651442): só o comentário fixado da própria conta; nenhum voto (palavra/letra/emoji). Padrão A (sapato). Nenhum comentário para responder."
+ },
+ "saldo_meta": {
+  "P1": "5 curtidas = R$ 5",
+  "P2": "2 curtidas = R$ 2 (0 comentários de outras pessoas, 0 compartilhamentos)",
+  "saldo": "R$ 7",
+  "falta": "R$ 393",
+  "fonte": "Windsor media_like_count (media_total_like_count veio 0); tools/meta.py"
+ },
+ "resultado_cedo": "não se aplica: ganho real da P2 = R$ 2 (quase zero) → bloco 'VOCÊS FIZERAM CHOVER DINHEIRO' pulado"
 }

@@ -1246,8 +1246,651 @@
   },
   {
    "n": 3,
-   "status": "a_escrever",
-   "ficha": "fabrica/2026-12-05/1752.json"
+   "status": "produzida",
+   "ficha": "fabrica/2026-12-05/1752.json",
+   "script": {
+    "cover_text": "Nosso primeiro bolo",
+    "faixa": "PARTE 3 · Nosso primeiro bolo",
+    "opcoes": [
+     "AZUL: vestido R$ 150 (sem maquiagem)",
+     "BATOM: maquiagem R$ 50 (com o vestido velho)"
+    ],
+    "palavra_A": "AZUL",
+    "palavra_B": "BATOM",
+    "opcoes_rostos": [
+     {
+      "ref": "TATI",
+      "mouth": "o"
+     },
+     {
+      "ref": "ROSE",
+      "mouth": "o"
+     }
+    ],
+    "chamada": "Compartilhar vale R$ 20 pra Tati",
+    "cartao_escolha": {
+     "a": "AZUL",
+     "b": "BATOM",
+     "palavra": true,
+     "pergunta": "COMENTA UMA PALAVRA",
+     "dur": 2.5
+    },
+    "caption": "Ela vendeu minha receita… e agora me mandou a foto do nosso primeiro bolo. 🎂\nLinda Até Sábado · Parte 3 · sandália comprada e a tira arrebentou · faltam 3 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 7 de R$ 400 · faltam R$ 393\n\nO que a Tati compra agora? Comenta UMA PALAVRA 👇\n🔴 AZUL: vestido R$ 150 (sem maquiagem)\n🔵 BATOM: maquiagem R$ 50 (com o vestido velho)\n\nManda pra amiga que fez o primeiro bolo com você 💜\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#amizade #casamento #vocedecide",
+    "banner": {
+     "remetente": "CONVITE · VANESSA & RUAN",
+     "titulo": "CASAMENTO · SÁBADO 16H",
+     "instrucao": "Faltam 3 dias.",
+     "cor": [
+      170,
+      40,
+      120
+     ]
+    },
+    "placar": {
+     "cor": [
+      170,
+      40,
+      120
+     ]
+    },
+    "sem_total": true,
+    "aviso_fim": "A Parte 4 sai no perfil · segue pra não perder",
+    "scenes": [
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "3 DIAS"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "text": "Faltam *três dias*. E eu ando de *tênis com fita*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia"
+      },
+      "cam": "pan_r",
+      "anteriormente": true,
+      "hold": -0.25,
+      "chars": [
+       {
+        "ref": "VANESSA",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "text": "Ela vendeu *minha receita*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "hold": -0.25,
+      "prop": {
+       "type": "celular",
+       "title": "CONVITE",
+       "lines": [
+        "Vanessa & Ruan",
+        "!SÁBADO · 16H",
+        "Me perdoa? — V."
+       ],
+       "y": 640
+      },
+      "text": "Casa sábado. Pede *perdão*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 6
+      },
+      "cam": "pan_l",
+      "anteriormente": true,
+      "hold": -0.25,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "ROSE",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "text": "Cabelo feito. *Fiado*."
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia"
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "hold": -0.25,
+      "text": "A escolha: *sapato*."
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "placar": "QUA · 10H · FALTAM 3 DIAS",
+      "chars": [
+       {
+        "ref": "KEL",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SANDÁLIA PRATA · Nº 36 · R$ 60",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "KEL",
+        "texto": "Trinta e seis. *O último par*."
+       }
+      ]
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 5
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "KEL",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "FIADO · KEL R$ 60",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Eu levo."
+       },
+       {
+        "voz": "KEL",
+        "texto": "Leva. *Me paga depois do sábado*."
+       }
+      ]
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 7
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "1º SALTO EM 4 ANOS",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "Quatro anos sem salto. *Primeiro passo*."
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 9
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TIRA · ARREBENTOU",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "*Créc*."
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 11
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "KEL",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CONSERTO · SEXTA?",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "KEL",
+        "texto": "Conserto até sexta. *Se der*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 3
+      },
+      "cam": "pan_l",
+      "placar": "QUA · 21:10 · FALTAM 3 DIAS",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BALCÃO · 21:10",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "À noite, no balcão, *o celular vibrou*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "QUA · 21:10 · VANESSA",
+       "lines": [
+        "Lembra disso?",
+        "!FOTO: nós duas · 2014 · nosso 1º bolo"
+       ],
+       "y": 640
+      },
+      "text": "Uma foto. *Nosso primeiro bolo*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 5
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "VANESSA",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "2014 · CONFEITARIA T&V (SONHO)",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "A gente tinha quinze anos. *E um sonho*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "placar": "QUA · 21:11 · FALTAM 3 DIAS",
+      "prop": {
+       "type": "celular",
+       "title": "QUA · 21:11 · VANESSA",
+       "lines": [
+        "!Tô com medo de você não vir."
+       ],
+       "y": 640
+      },
+      "text": "E depois: *tô com medo*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 6
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Medo de quê, Vanessa? *Quem perdeu fui eu*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 8
+      },
+      "cam": "zoom_rosto",
+      "placar": "QUA · 21:15 · FALTAM 3 DIAS",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Vestido e batom *não cabem* no meu bolso. Mas eu tenho *vocês*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 2
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CURTIU · R$ 1",
+        "x": 360,
+        "y": 800,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       },
+       {
+        "texto": "COMENTOU · R$ 5",
+        "x": 870,
+        "y": 800,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       },
+       {
+        "texto": "COMPARTILHOU · R$ 20",
+        "x": 540,
+        "y": 945,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Curtida, um real. Comentário, cinco. Compartilhar, *vinte*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 5
+      },
+      "cam": "in",
+      "barra": {
+       "saldo": 7,
+       "meta": 400,
+       "titulo": "META · IR LINDA AO CASAMENTO",
+       "y": 1350,
+       "cor": [
+        20,
+        140,
+        60
+       ]
+      },
+      "etiquetas": [
+       {
+        "texto": "FALTAM R$ 393",
+        "x": 615,
+        "y": 960,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Na última parte vocês me deram *dois reais*. Tenho *sete*."
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 4
+      },
+      "cam": "pan_r",
+      "etiquetas": [
+       {
+        "texto": "AZUL · VESTIDO · R$ 150",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "AZUL: o vestido da arara. *Cento e cinquenta*. Mas sem maquiagem."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 9
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BATOM · MAQUIAGEM · R$ 50",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "BATOM: a Rose me maquia. *Cinquenta*. Mas com o vestido velho."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 7
+      },
+      "cam": "zoom_rosto",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "AZUL  x  BATOM",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "Ela tá com medo. E eu, chego *linda*? Comenta uma palavra: *azul ou batom*."
+     }
+    ],
+    "etiquetas_fixas": true
+   },
+   "versao": "A"
   },
   {
    "n": 4,
@@ -1292,16 +1935,25 @@
     "preco": 60
    }
   ],
-  "saldo": 4,
+  "saldo": 7,
   "historico": [
    {
     "parte": 1,
     "media_id": "18005615283033018",
-    "curtidas": 4,
+    "curtidas": 5,
     "comentarios": 0,
     "compartilhamentos": 0,
-    "ganho": 4,
-    "saldo": 4
+    "ganho": 5,
+    "saldo": 5
+   },
+   {
+    "parte": 2,
+    "media_id": "17882062263651442",
+    "curtidas": 2,
+    "comentarios": 0,
+    "compartilhamentos": 0,
+    "ganho": 2,
+    "saldo": 7
    }
   ],
   "votacao_de_gasto": true,

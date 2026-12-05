@@ -1,7 +1,7 @@
 {
  "data": "2026-12-05",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "teste": "contexto antes do pedido 1/12 · V1–V7 · votação por palavra (V7)",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-05T00:50:00Z",
@@ -1516,5 +1516,14 @@
    "e": 2
   },
   "motivo": "a) banner do convite + rosto + fala em 0,0 s; b) 'Faltam três dias' com o casamento no banner é concreto, mas o pessoal (traição) só aparece no ANTERIORMENTE → 1; c) fato/objeto novo a cada corte, câmera sempre em movimento (V1 ok); d) 'ela chega linda?' + placar FALTAM 3 DIAS (V2 ok); e) virada da Vanessa com medo + duas opções com preço e custo + 'Manda pra amiga que fez o primeiro bolo com você'. Antes da correção: 7 (a 2, b 1, c 1 pelo ANTERIORMENTE longo, d 2, e 1 pelo celular ilegível)."
- }
+ },
+ "versao_publicada": "A",
+ "placar": {
+  "A": 0,
+  "B": 0,
+  "obs": "P2 sem votos; padrão A"
+ },
+ "media_id": "18608377957067792",
+ "publicada_em": "2026-12-05T20:54:32Z",
+ "comentario_fixado": "17949064182362110"
 }

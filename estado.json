@@ -6,7 +6,7 @@
    "slug": "linda-ate-sabado",
    "tipo": "meta",
    "estilo": "cartela",
-   "proxima": "P3 sáb 5/12 17:52",
+   "proxima": "P4 qua 9/12 17:52",
    "termina": "P6 sex 18/12 11:52"
   },
   {
@@ -206,6 +206,12 @@
    "slug": "apagao-as-21h07",
    "parte": 1,
    "media_id": "18399066250165107"
+  },
+  {
+   "quando": "2026-12-05T20:54:32Z",
+   "slug": "linda-ate-sabado",
+   "parte": 3,
+   "media_id": "18608377957067792"
   }
  ],
  "ultimo_estilo": "andar",
@@ -356,7 +362,9 @@
      "historia": "linda-ate-sabado",
      "parte": 3,
      "ficha": "fabrica/2026-12-05/1752.json",
-     "obs": "votação por palavra (V7)"
+     "obs": "votação por palavra (V7)",
+     "publicado": true,
+     "media_id": "18608377957067792"
     }
    },
    "2026-12-06": {

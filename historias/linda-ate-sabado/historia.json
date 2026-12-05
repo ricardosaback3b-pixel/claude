@@ -1246,7 +1246,7 @@
   },
   {
    "n": 3,
-   "status": "produzida",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-05/1752.json",
    "script": {
     "cover_text": "Nosso primeiro bolo",
@@ -1899,7 +1899,13 @@
     ],
     "etiquetas_fixas": true
    },
-   "versao": "A"
+   "versao": "A",
+   "media_id": "18608377957067792",
+   "publicada_em": "2026-12-05T20:54:32Z",
+   "votos": {
+    "A": 0,
+    "B": 0
+   }
   },
   {
    "n": 4,

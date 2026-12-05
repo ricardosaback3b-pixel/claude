@@ -105,7 +105,7 @@
      ]
     },
     "sem_total": true,
-    "aviso_fim": "A Parte 2 sai no perfil · segue pra não perder",
+    "aviso_fim": "Ative as notificações pra não perder",
     "caption": "21h07: o prédio apagou e alguém bateu na sua porta com a voz da vizinha… que está presa no elevador. 🔦\nApagão às 21h07 · Parte 1 · história de suspense em partes\n\nVocê abriria? Quem você acha que está batendo? 👇\n\nManda pra quem abre a porta sem olhar no olho mágico 👀\n\nSegue @mundoemhistorias pra não perder a Parte 2 🔔\n\n#suspense #apagao #historiaempartes #misterio",
     "scenes": [
      {
@@ -141,7 +141,7 @@
        {
         "texto": "APTO 203 · TOC TOC TOC",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -176,7 +176,7 @@
        {
         "texto": "PEDRINHO · 9 ANOS · CHAVE NA MÃO",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          230,
          150,
@@ -229,7 +229,7 @@
        {
         "texto": "ELEVADOR · ENTRE 2º E 3º",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -257,7 +257,7 @@
        {
         "texto": "203 · TOC TOC",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -292,7 +292,7 @@
        {
         "texto": "ELEVADOR x PORTA · MESMO MINUTO",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -304,7 +304,7 @@
      },
      {
       "bg": "escuro",
-      "cam": "zoom_forte",
+      "cam": "in",
       "placar": "21:09 · SOL EM 8H39",
       "prop": {
        "type": "lista",
@@ -324,7 +324,7 @@
        {
         "texto": "RUA ACESA · SÓ O SOLAR APAGADO",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          230,
          150,
@@ -364,7 +364,7 @@
        {
         "texto": "OLHO MÁGICO · NINGUÉM",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -400,7 +400,7 @@
        {
         "texto": "REGRA 2 · NÃO DIGA O NOME",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -459,7 +459,7 @@
        {
         "texto": "CIDA · AINDA NO ELEVADOR",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -486,7 +486,7 @@
        {
         "texto": "TOC TOC · PAROU",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -509,7 +509,7 @@
        {
         "texto": "MAÇANETA · GIRANDO",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -539,7 +539,7 @@
        {
         "texto": "PORTA · 1 VOLTA NA CHAVE",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -571,7 +571,7 @@
        {
         "texto": "SOL EM 8H35",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          230,
          150,
@@ -581,7 +581,8 @@
       ],
       "text": "Quem tá do outro lado? Comenta *PARTE 2* pra saber quem bate."
      }
-    ]
+    ],
+    "etiquetas_fixas": true
    }
   },
   {

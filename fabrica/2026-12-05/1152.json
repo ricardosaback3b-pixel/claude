@@ -1,7 +1,7 @@
 {
  "data": "2026-12-05",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "teste": "alerta+POV 25/11 · estreia em POV sem abrir a 1ª frase com 'Você…' (Teleférico P1 negativo, n=1)",
  "criado_em": "2026-12-05T00:50:00Z",
  "horario": "11:52",
@@ -14,9 +14,13 @@
  "estilo": "cartela",
  "versao_padrao": "A",
  "observacao": "ESTREIA (calendário do rodízio: sáb 5/12 11:52; P2 ter 8/12 17:52). Sem votação. POV em 2ª pessoa: o VOCÊ não aparece (narrador VOCE só na voz). 1º quadro = rosto do Pedrinho em close + banner de alerta + fala em 0,0 s. Personagens novos (cartela) e vozes escolhidas agora; travar na 1ª renderização. historia.json já tem o script da P1 (copiado desta ficha) e o placar. Renderizar com tools/sobreposicoes.py (banner, placar, etiquetas). Se a Produção encurtar algo, manter: as 3 regras na lista, o Seu Lauro na câmera (filtro tv) e a ordem final Silêncio / A maçaneta / Girou.",
- "problemas": [],
+ "problemas": [
+  "DESTAQUE PARA O DONO DECIDIR: a Dona Cida (personagem feminina, voz pf_dora) usa o sprite \"vovo\", que é um VOVÔ de bigode e careca. O catálogo tem \"vovozinha\". Não mudei (regra do cartaz/elenco travado; a trava foi gravada nesta 1ª renderização). Se quiser trocar para vovozinha, é preciso liberar a mudança na trava antes da Parte 2 (e decidir se refaz este vídeo antes das 11:52).",
+  "Corrigido na produção: o cartão final do motor dizia \"Ainda não saiu? Chega em até 24h\" (a P2 só sai ter 8/12) → aviso_fim \"Ative as notificações pra não perder\".",
+  "Corrigido na produção: etiquetas cortadas pelo zoom e por cima do placar/@ → script.etiquetas_fixas=true e y=800; cena da lista AS REGRAS com cam \"in\" para não subir por baixo do placar."
+ ],
  "contexto_antes_do_pedido": "pedido em ~44 s de ~47 s (só a chamada final 'Comenta PARTE 2'; nenhum pedido de curtida/compartilhar)",
- "regras_virais": "1 ok (21h07 + porta + irmão com a chave); 2 ok (Pedrinho entra pela chave na mão, Cida pelo elevador); 3 ok (fato novo em toda cena dos 15 s); 4 ok (banner 21:07 + placar SOL EM 8H41→8H35 + celular 21:08/21:12); 5 ok (mensagens da Cida + AS REGRAS); 6 ok (quem sabe mais: o número do aviso e o Seu Lauro na câmera; a Cida ouve a própria voz no seu andar); 7 ok ('Comenta PARTE 2 pra saber quem bate'); 8 ok; 9 ok (POV + regras de sobrevivência).",
+ "regras_virais": "1 ok (21h07 + porta + irmão com a chave); 2 ok (Pedrinho entra pela chave na mão, Cida pelo elevador); 3 ok (fato novo em toda cena dos 15 s); 4 ok (banner 21:07 + placar SOL EM 8H41→8H35 + celular 21:08/21:12); 5 ok (mensagens da Cida + AS REGRAS); 6 ok (quem sabe mais: o número do aviso e o Seu Lauro na câmera; a Cida ouve a própria voz no seu andar); 7 ok ('Comenta PARTE 2 pra saber quem bate'); 8 ok; 9 ok (POV + regras de sobrevivência). | Produção: roteiro da ficha mantido (já cumpre as regras); 123 palavras/49,8 s (R6 permite menos de 190); renderizado com tools/sobreposicoes.py (banner R1, placar V2, etiquetas R5/V1).",
  "referencia_25_11": "R1 banner PRÉDIO SOLAR · AVISO / NÃO ABRA A PORTA / Até amanhecer. (vermelho) + rosto do Pedrinho até 1,5 s; R2 falas de 2–6 palavras; R3 câmera sempre em movimento (shake nas batidas); R4 Pedrinho (chave na mão) e Dona Cida (elevador) visíveis; R5 sem votação: etiquetas com número (APTO 203, ENTRE 2º E 3º, SOL EM 8H35); R6 18 cenas, ~45–50 s; R7 POV 2ª pessoa; R8 'Manda pra quem abre a porta sem olhar no olho mágico'.",
  "estilo_v1_v7": {
   "V1": "objeto/etiqueta em toda cena (APTO 203 · TOC TOC TOC, chave na mão, celular 21:08, ELEVADOR ENTRE 2º E 3º, ELEVADOR x PORTA, lista AS REGRAS, RUA ACESA, câmera da portaria, OLHO MÁGICO · NINGUÉM, REGRA 2, celular 21:12, MAÇANETA · GIRANDO, PORTA · 1 VOLTA); nunca 2 cenas seguidas só com personagem parado",
@@ -25,7 +29,8 @@
   "V4": "não se aplica (suspense)",
   "V5": "não se aplica (sem votação/META)",
   "V6": "não se aplica (Parte 1)",
-  "V7": "não se aplica (sem votação)"
+  "V7": "não se aplica (sem votação)",
+  "producao": "V1–V3 aplicados como planejado; etiquetas fixas no quadro (script.etiquetas_fixas, y=800) para não cortar no zoom nem bater no @; V4–V7 não se aplicam"
  },
  "versoes": {
   "A": {
@@ -48,7 +53,7 @@
    },
    "cartao_final": "sem votação: cartão padrão 'A Parte 2 sai no perfil · segue pra não perder' (script.aviso_fim)",
    "legenda": "21h07: o prédio apagou e alguém bateu na sua porta com a voz da vizinha… que está presa no elevador. 🔦\nApagão às 21h07 · Parte 1 · história de suspense em partes\n\nVocê abriria? Quem você acha que está batendo? 👇\n\nManda pra quem abre a porta sem olhar no olho mágico 👀\n\nSegue @mundoemhistorias pra não perder a Parte 2 🔔\n\n#suspense #apagao #historiaempartes #misterio",
-   "capa": "Apagão às 21h07 · Parte 1 · Não abra a porta",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/apagao-as-21h07/capa1.jpg",
    "cenarios": [
     "corredor_predio",
     "elevador_dentro",
@@ -84,7 +89,7 @@
      ]
     },
     "sem_total": true,
-    "aviso_fim": "A Parte 2 sai no perfil · segue pra não perder",
+    "aviso_fim": "Ative as notificações pra não perder",
     "caption": "21h07: o prédio apagou e alguém bateu na sua porta com a voz da vizinha… que está presa no elevador. 🔦\nApagão às 21h07 · Parte 1 · história de suspense em partes\n\nVocê abriria? Quem você acha que está batendo? 👇\n\nManda pra quem abre a porta sem olhar no olho mágico 👀\n\nSegue @mundoemhistorias pra não perder a Parte 2 🔔\n\n#suspense #apagao #historiaempartes #misterio",
     "scenes": [
      {
@@ -120,7 +125,7 @@
        {
         "texto": "APTO 203 · TOC TOC TOC",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -155,7 +160,7 @@
        {
         "texto": "PEDRINHO · 9 ANOS · CHAVE NA MÃO",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          230,
          150,
@@ -208,7 +213,7 @@
        {
         "texto": "ELEVADOR · ENTRE 2º E 3º",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -236,7 +241,7 @@
        {
         "texto": "203 · TOC TOC",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -271,7 +276,7 @@
        {
         "texto": "ELEVADOR x PORTA · MESMO MINUTO",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -283,7 +288,7 @@
      },
      {
       "bg": "escuro",
-      "cam": "zoom_forte",
+      "cam": "in",
       "placar": "21:09 · SOL EM 8H39",
       "prop": {
        "type": "lista",
@@ -303,7 +308,7 @@
        {
         "texto": "RUA ACESA · SÓ O SOLAR APAGADO",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          230,
          150,
@@ -343,7 +348,7 @@
        {
         "texto": "OLHO MÁGICO · NINGUÉM",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -379,7 +384,7 @@
        {
         "texto": "REGRA 2 · NÃO DIGA O NOME",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -438,7 +443,7 @@
        {
         "texto": "CIDA · AINDA NO ELEVADOR",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -465,7 +470,7 @@
        {
         "texto": "TOC TOC · PAROU",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -488,7 +493,7 @@
        {
         "texto": "MAÇANETA · GIRANDO",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -518,7 +523,7 @@
        {
         "texto": "PORTA · 1 VOLTA NA CHAVE",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          200,
          20,
@@ -550,7 +555,7 @@
        {
         "texto": "SOL EM 8H35",
         "x": 615,
-        "y": 720,
+        "y": 800,
         "cor": [
          230,
          150,
@@ -560,15 +565,23 @@
       ],
       "text": "Quem tá do outro lado? Comenta *PARTE 2* pra saber quem bate."
      }
-    ]
+    ],
+    "etiquetas_fixas": true
    },
    "cenas": 18,
-   "palavras": 123
+   "palavras": 123,
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/apagao-as-21h07/parte1.mp4",
+   "duracao": 49.8,
+   "roteiro": "Às 21h07 o prédio apagou. E alguém bateu na sua porta. / CIDA: Abre, meu filho. Sou eu, a Cida. / VOCE: Seu irmão já tá com a chave na mão. PEDRO: É a Dona Cida! / Aí o celular vibrou. Era ela. / CIDA: Tô presa aqui desde as nove. / CIDA: Pedrinho, abre. Tá frio aqui. / Duas Cidas. No mesmo minuto. / Chegou outra mensagem. Do mesmo número do aviso. / A rua inteira acesa. Só o seu prédio no escuro. / Na câmera da portaria, o Seu Lauro. Olhando pro seu andar. / CIDA: Fala seu nome, filho. Só o nome. / PEDRO: Eu sou o Pe... VOCE: Você tapou a boca dele. / Ela, de novo. / CIDA: Não abre. Aquilo não sou eu. / Silêncio. / A maçaneta. / Girou. / Quem tá do outro lado? Comenta PARTE 2 pra saber quem bate."
   }
  },
  "em_breve": {
   "postado_em": "2026-12-05T07:19:00-03:00",
   "imagem": "videos/apagao-as-21h07/embreve1.jpg",
   "media_id": "18132665852314067"
- }
+ },
+ "produzido_em": "2026-12-05T12:20:00Z",
+ "placar_parcial": "não se aplica (sem votação)",
+ "anteriormente": "não se aplica (Parte 1)",
+ "resultado_cedo": "não se aplica (não é META)"
 }

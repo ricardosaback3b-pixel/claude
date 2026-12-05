@@ -5,7 +5,7 @@ Copiar TUDO o que faz as referências viralizarem (formato, estrutura, ritmo, co
 
 ## Formato
 - Cada vídeo 3D é uma HISTÓRIA COMPLETA num vídeo só: 90 a 150 s (alvo 110–130 s, 280–360 palavras faladas). Não existe "Parte N", votação, "anteriormente" nem "continua".
-- Narração em 1ª pessoa pelo Téo, do começo ao fim, em tom de quem conta um causo (calmo, seco, com pausas curtas antes das viradas). Outros personagens falam pouco: frases curtas de 2 a 8 palavras.
+- Narração em 1ª pessoa pelo Téo, do começo ao fim, em tom ALEGRE de quem conta uma aventura (ver C4), com pausas curtas só antes das viradas. Outros personagens falam pouco: frases curtas de 2 a 8 palavras.
 - Final SEMPRE FELIZ e emocionante (regra do dono). Pode ter susto ou perigo no meio, mas a virada final resolve com afeto, coragem ou amizade.
 
 ## Estrutura (o que faz esse estilo prender)
@@ -20,8 +20,8 @@ Copiar TUDO o que faz as referências viralizarem (formato, estrutura, ritmo, co
 - Mundo 3D de blocos (estilo do motor): cidade colorida, casas, ruas, muitos moradores ao fundo. Planos abertos da cidade inteira para a regra; closes de rosto nas emoções.
 - Corte a cada 1–2,5 s acompanhando a frase (cada frase = 1 a 3 planos). Câmera sempre se movendo devagar (push-in, pan, travelling). Nunca imagem parada por mais de 2 s.
 - O que a narração diz, a imagem mostra literalmente (objetos e números na tela quando a regra tem número: contador em cima da cabeça, relógio, placa).
-- Expressões fortes nos rostos (olhos arregalados, lágrimas, sorriso grande). Lágrima e abraço no final.
-- Legenda grande no centro-baixo, 1 a 3 palavras por vez, branca com contorno preto, a palavra-chave em AMARELO.
+- Expressões fortes nos rostos (olhos arregalados, sorriso grande). Sorriso é o padrão; tristeza só no ponto baixo antes da virada. Abraço e alegria no final.
+- Legenda grande no centro, UMA palavra por vez (no máx. 2 se forem curtinhas), branca com contorno preto, a palavra-chave em AMARELO (ver C5).
 - Sem faixa "PARTE N". Capa com o título da história e o Téo em close.
 
 ## Música (pedido do dono, 30/11: "uma música suave de fundo, bem baixinha")
@@ -44,11 +44,11 @@ Alvo do Téo: 90–130 s, 3,2–3,8 palavras/s (ajuste o --length-scale do Piper
 O que as 3 têm em comum (copiar a técnica, nunca o conteúdo):
 - Abertura: a regra é dita em 0,0 s sobre um plano que já mostra a regra (rosto em close ou a cidade inteira acontecendo). Nada de título, logo ou tela parada antes.
 - Exemplos dos moradores: cada exemplo tem 1 plano próprio com o morador fazendo a coisa + 1 plano do resultado (número, objeto, reação). Números grandes na tela quando a regra tem número (contador em cima da cabeça, relógio, placa).
-- Rostos: bonecos de blocos com rosto desenhado bem expressivo (olhos grandes, sobrancelha, boca que muda), lágrimas visíveis, corações nos olhos, gota de suor. Metade do vídeo é close de rosto.
+- Rostos: bonecos de blocos com rosto desenhado bem expressivo (olhos grandes, sobrancelha, boca que muda), corações nos olhos, gota de suor. Close de rosto só nos momentos de emoção (até ~20% do vídeo); o padrão é o plano médio da regra C6.
 - Objetos que contam a história em close, legíveis em 1 s: calendário, carta escrita à mão, relógio, placa, tela de celular.
 - Câmera: nunca parada; push-in lento nos closes, travellings e planos aéreos na cidade; cortes secos nas viradas.
 - Luz e cor: cenário bem colorido e iluminado (dia ensolarado ou noite azul com janelas acesas), sombras suaves, fundo levemente desfocado nos closes.
-- Legenda: CAIXA ALTA, 1–3 palavras por vez, branca com contorno preto grosso, palavra-chave em AMARELO, posicionada no terço de baixo do centro (sem cobrir o rosto).
+- Legenda: UMA palavra por vez, branca com contorno preto grosso, palavra-chave em AMARELO, no centro da tela na altura da cintura dos personagens (sem cobrir o rosto).
 - Fim: a última frase fecha a regra/bordão de um jeito novo e o vídeo corta logo em seguida para um cartão final de 2–3 s com @mundoemhistorias (sem música alta, sem pedir nada falado).
 - Voz: um só narrador (o Téo) contando em 1ª pessoa, ritmo constante, sem gritar; falas dos outros personagens curtas e raras.
 - Música: constante e baixa do primeiro ao último segundo, sem pausas; a voz sempre domina.
@@ -64,3 +64,17 @@ Pedido do dono em 2/12/2026, depois de 3 vídeos virais de poderes. Tire só a t
 - P7. FINAL FELIZ e caloroso (família, amigos, cidade), última frase que fecha a regra do começo. Sem cliffhanger sombrio.
 - P8. Lutas leves, sem sangue, sem morte, sem violência gráfica.
 - P9. Histórias de poderes podem ir até 150 s (360–420 palavras faladas), mantendo 1 corte a cada 1,3–2,0 s; o resto do QC continua igual.
+
+## Regras tiradas das histórias do Custki (5/12)
+Pedido do dono em 5/12/2026, depois de estudar 5 histórias do Custki. Só a técnica; nunca copiar personagens, mundos, nomes, falas ou visual dele. O Téo continua o protagonista, com o visual original.
+- C1. COMEÇO SEMPRE ALEGRE (regra do dono): nada de começo triste. Proibido abrir com morte, doença, hospital, luto, orfanato, abandono ou família que odeia o Téo. Morte ou doença de pai, mãe ou parente nunca é o gancho nem o motivo da história. Os primeiros 25 s são a regra da cidade + o catálogo divertido.
+- C2. TOM ALEGRE DO COMEÇO AO FIM: cenas de dia, céu azul, cores saturadas e brilho; personagens sorrindo como padrão. O drama pode existir (valentão, perigo, injustiça), mas a tristeza fica curta e só no ponto baixo antes da virada.
+- C3. CATÁLOGO ENGRAÇADO: em toda história (não só nas de poderes), cada tipo/morador do catálogo ganha um uso bobo do dia a dia, que faz sorrir (ex. de técnica: o poder grandioso usado para algo pequeno de casa).
+- C4. VOZ ANIMADA: o Téo narra como quem conta uma aventura, não tenso. Sem mexer na voz travada (Piper faber, mesmo --length-scale): o ritmo vem do roteiro — frases curtíssimas (5–10 palavras), exclamação nas frases de descoberta e de vitória, pausa entre frases de no máx. 0,25 s. Alvo 3,6–4,2 palavras/s.
+- C5. LEGENDA DE UMA PALAVRA no centro, como na regra de Imagem; a palavra-chave da regra e o nome do poder em amarelo.
+- C6. ENQUADRAMENTO: câmera na altura do peito; personagem de corpo inteiro ou dos joelhos para cima, centralizado; muitas vezes 2–4 personagens lado a lado no mesmo plano; plano aberto com o cenário cheio para cada novo lugar; close só em emoção.
+- C7. PLANO NOVO A CADA 1,5–2,5 s, e cada plano mostra LITERALMENTE a frase (falou "caminhão", aparece o caminhão).
+- C8. PODER/REGRA VISÍVEL NO CORPO: cada morador mostra a sua categoria num quadro só (brilho no peito, aura, olhos ou mãos brilhando na cor do tipo), para saber quem é quem sem explicação.
+- C9. ELENCO COM PAPÉIS CLAROS (personagens sempre novos e originais): o campeão metido, uma dupla de implicantes, o amigo fraco e gentil, um adulto da família carinhoso que guarda um segredo. Arco: o Téo é a exceção, dá a volta por cima e, no fim, usa isso para defender o mais fraco.
+- C10. VILÃO/CAMPEÃO COM APELIDO de 1–2 palavras e golpes com nome (ver P6). Lutas sempre leves (P8).
+- Não usar: terminar sem final ou mandar o público para outra rede para ver o fim. A história é sempre completa e feliz.

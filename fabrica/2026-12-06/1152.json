@@ -1,7 +1,7 @@
 {
  "data": "2026-12-06",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-06T00:50:00Z",
@@ -1332,5 +1332,12 @@
    }
   },
   "motivo": "Antes da correção: 8 (c=1 pelo ANTERIORMENTE de ~7 s). Depois: 9 nas duas. A: frase 1 sem número próprio (o 62 mm/20:36 está no banner). B: cena da pedra sem personagem nem casaco desenhado."
- }
+ },
+ "versao_escolhida": "A",
+ "placar": {
+  "AMARRA/CONTA": 0,
+  "SOBE/CALA": 0,
+  "obs": "0 votos na P2; padrão A"
+ },
+ "media_id": "18091807280319824"
 }

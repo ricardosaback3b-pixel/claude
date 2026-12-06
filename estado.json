@@ -13,7 +13,7 @@
    "slug": "a-ponte-caida",
    "tipo": "votacao",
    "estilo": "cartela",
-   "proxima": "P3 dom 6/12 11:52 (planejada) · depois P4 qui 10/12 17:52",
+   "proxima": "P4 qui 10/12 17:52",
    "termina": "P6 sex 18/12 17:52"
   },
   {
@@ -212,6 +212,12 @@
    "slug": "linda-ate-sabado",
    "parte": 3,
    "media_id": "18608377957067792"
+  },
+  {
+   "quando": "2026-12-06T14:54:23Z",
+   "slug": "a-ponte-caida",
+   "parte": 3,
+   "media_id": "18091807280319824"
   }
  ],
  "ultimo_estilo": "andar",
@@ -373,7 +379,9 @@
      "historia": "a-ponte-caida",
      "parte": 3,
      "ficha": "fabrica/2026-12-06/1152.json",
-     "obs": "votação por palavra AMARRA x SOBE"
+     "obs": "votação por palavra AMARRA x SOBE",
+     "publicado": true,
+     "media_id": "18091807280319824"
     },
     "17:52": {
      "historia": "o-teleferico-parou",

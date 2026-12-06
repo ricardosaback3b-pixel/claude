@@ -1026,10 +1026,17 @@
   },
   {
    "n": 3,
-   "status": "planejada",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-06/1152.json",
    "versao_padrao": "A",
-   "resumo": "Célia admite ter cortado a corda ('e cortaria de novo'); relógio dela: 62 mm/encosta risco alto; rio +70 cm; Marina revela que é jornalista e o caderno diz 'o guia sabia'; a encosta estala; Rafa pede desculpa. Votação AMARRA (desconfiar → Final B) x SOBE (confiar → Final A)."
+   "resumo": "Célia admite ter cortado a corda ('e cortaria de novo'); relógio dela: 62 mm/encosta risco alto; rio +70 cm; Marina revela que é jornalista e o caderno diz 'o guia sabia'; a encosta estala; Rafa pede desculpa. Votação AMARRA (desconfiar → Final B) x SOBE (confiar → Final A).",
+   "media_id": "18091807280319824",
+   "publicada_em": "2026-12-06T14:55:00Z",
+   "escolha": "A",
+   "votos": {
+    "A": 0,
+    "B": 0
+   }
   },
   {
    "n": 4,

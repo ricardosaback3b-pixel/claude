@@ -1,7 +1,7 @@
 {
  "data": "2026-12-06",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-06T00:50:00Z",
@@ -17,18 +17,17 @@
  "palavra_A": "AMARRA",
  "palavra_B": "SOBE",
  "observacao": "Votos da P2 (media 18116469566338247) lidos em 5/12 ~21:50: 0 CONTA x 0 CALA (só o comentário fixado da conta). Padrão A (CONTA = a versão A desta ficha), sem dizer que ninguém votou; a Produção e a Publicação recontam (A = 'conta/🅰️/A', B = 'cala/🅱️/B'). Elenco travado (Rafa piper:cadu; Célia kokoro:pf_dora 0.88/0.9; Júnior kokoro:pm_alex 1.12/1.06; Marina kokoro:pf_dora 1.02/1.0). Estilo cartela, 1ª pessoa do Rafa. Revelações desta parte seguem a bíblia: Célia admite ter cortado (o PORQUÊ fica para a P6: só a pista do relógio 62 mm/encosta); Marina revela que é jornalista e que 'o guia sabia' (segredo do Rafa). Escolhas de confiar (SOBE) somam para o Final A; desconfiar (AMARRA) para o Final B; os dois finais são felizes. ANTERIORMENTE curto (4 cenas, ~5 s) porque a P2 teve pulo de 50%: a Produção deve manter cada cena ≤1,2 s.",
- "contexto_antes_do_pedido": "pedido em ~46 s de 51.0 s (A) / ~46 s de 50.7 s (B): só a escolha por palavra na última cena + cartão",
+ "contexto_antes_do_pedido": "ok, pedido em ~38 s de 47.8 s (A) / ~38 s de 47.6 s (B)",
  "anteriormente": {
   "ativo": true,
   "cenas": [
-   "A ponte caiu. A corda, cortada.",
-   "O Júnior gravou. Casaco roxo.",
-   "Só a Dona Célia usa roxo.",
-   "Eu escolhi: contar. (A) / Eu escolhi: calar. (B)"
+   "Corda cortada.",
+   "Roxo. Só a Dona Célia.",
+   "Escolhi: contar. (A) / Escolhi: calar. (B)"
   ],
   "filtro": "sépia + faixa ANTERIORMENTE",
   "duracao": "máx. 5 s",
-  "texto_renderizado": "cenas 2–5, sépia + faixa ANTERIORMENTE"
+  "texto_renderizado": "cenas 2–4, sépia + faixa ANTERIORMENTE (~3,9 s)"
  },
  "proxima_parte": "P4 qui 10/12 17:52",
  "problemas": [
@@ -52,13 +51,12 @@
    },
    "legenda": "Ela cortou a corda. E disse que cortaria de novo. 🌧️🌉\nA Ponte Caída · Parte 3 · história de sobrevivência em partes onde VOCÊ decide\n\nO que o Rafa faz agora?\n✍️ AMARRA: prende as mãos da Dona Célia até o sol, mas ela é a única que conhece a serra\n✍️ SOBE: segue a Dona Célia 200 m morro acima no escuro, com a lanterna em 6% e a Marina machucada\nComenta uma palavra: AMARRA ou SOBE 👇 A mais comentada decide a Parte 4.\n\nManda pra quem sempre desconfia da pessoa errada 👀\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#suspense #sobrevivencia #historiaempartes",
    "palavras": 124,
-   "cenas": 19,
+   "cenas": 18,
    "roteiro": [
     "Eu mostrei o vídeo. E a Dona Célia nem negou.",
-    "A ponte caiu. A corda, cortada.",
-    "O Júnior gravou. Casaco roxo.",
-    "Só a Dona Célia usa roxo.",
-    "Eu escolhi: contar.",
+    "Corda cortada.",
+    "Roxo. Só a Dona Célia.",
+    "Escolhi: contar.",
     "CELIA: Fui eu. E cortaria de novo.",
     "JUNIOR: Você quase matou a gente!",
     "CELIA: Quase. Do lado certo.",
@@ -169,8 +167,8 @@
         ]
        }
       ],
-      "text": "A ponte caiu. A corda, *cortada*.",
-      "hold": -0.25
+      "text": "Corda *cortada*.",
+      "hold": -0.3
      },
      {
       "bg": "escuro",
@@ -184,28 +182,8 @@
         "!Casaco ROXO"
        ]
       },
-      "text": "O Júnior gravou. *Casaco roxo*.",
-      "hold": -0.25
-     },
-     {
-      "bg": "floresta_noite",
-      "bg_params": {
-       "hora": "noite",
-       "chuva": true
-      },
-      "cam": "pan_r",
-      "anteriormente": true,
-      "chars": [
-       {
-        "ref": "CELIA",
-        "x": 0.5,
-        "scale": 0.95,
-        "eyes": "fechado",
-        "mouth": "sorriso"
-       }
-      ],
-      "text": "Só a Dona Célia usa *roxo*.",
-      "hold": -0.25
+      "text": "Roxo. Só a *Dona Célia*.",
+      "hold": -0.3
      },
      {
       "bg": "floresta_noite",
@@ -223,8 +201,8 @@
         "eyes": "arregalado"
        }
       ],
-      "text": "Eu escolhi: *contar*.",
-      "hold": -0.25,
+      "text": "Escolhi: *contar*.",
+      "hold": -0.3,
       "v6": "fato da escolha (P2 teve 0 votos, <5: sem % nem contagem)"
      },
      {
@@ -666,8 +644,8 @@
    "capa": "A Ponte Caída · Parte 3 — Ela não negou",
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/parte3A.mp4",
    "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/capa3A.jpg",
-   "duracao": "51.0",
-   "contexto_antes_do_pedido": "escolha só na última cena (~46 s de 51.0 s) + cartão final; sem pedido de interação"
+   "duracao": "47.8",
+   "contexto_antes_do_pedido": "ok, pedido em ~38 s de 47.8 s (só a escolha por palavra na última cena + cartão)"
   },
   "B": {
    "resumo": "Escolha B (CALA): às 23h a Célia some (só o casaco na pedra); Rafa a acha no rio com a faca, ouvindo a encosta; relógio dela: 62 mm / risco alto; ela admite 'fui eu, e cortaria de novo'; a Marina escreve no caderno ('laudo vencido · o guia sabia') e revela que é jornalista; a encosta estala; Rafa pede desculpa ao Júnior. Votação: AMARRA x SOBE.",
@@ -683,13 +661,12 @@
    },
    "legenda": "Às 23h ela sumiu. Achei a Dona Célia no rio, com a faca na mão. 🌧️🌉\nA Ponte Caída · Parte 3 · história de sobrevivência em partes onde VOCÊ decide\n\nO que o Rafa faz agora?\n✍️ AMARRA: prende as mãos da Dona Célia até o sol, mas ela é a única que conhece a serra\n✍️ SOBE: segue a Dona Célia 200 m morro acima no escuro, com a lanterna em 6% e a Marina machucada\nComenta uma palavra: AMARRA ou SOBE 👇 A mais comentada decide a Parte 4.\n\nManda pra quem sempre desconfia da pessoa errada 👀\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#suspense #sobrevivencia #historiaempartes",
    "palavras": 127,
-   "cenas": 19,
+   "cenas": 18,
    "roteiro": [
     "Eu calei. E às onze, a Dona Célia sumiu.",
-    "A ponte caiu. A corda, cortada.",
-    "O Júnior gravou. Casaco roxo.",
-    "Só a Dona Célia usa roxo.",
-    "Eu escolhi: calar.",
+    "Corda cortada.",
+    "Roxo. Só a Dona Célia.",
+    "Escolhi: calar.",
     "Na pedra, só o casaco roxo. Vazio.",
     "Desci até o rio. Setenta centímetros acima.",
     "CELIA: Apaga essa luz. Escuta.",
@@ -800,8 +777,8 @@
         ]
        }
       ],
-      "text": "A ponte caiu. A corda, *cortada*.",
-      "hold": -0.25
+      "text": "Corda *cortada*.",
+      "hold": -0.3
      },
      {
       "bg": "escuro",
@@ -815,28 +792,8 @@
         "!Casaco ROXO"
        ]
       },
-      "text": "O Júnior gravou. *Casaco roxo*.",
-      "hold": -0.25
-     },
-     {
-      "bg": "floresta_noite",
-      "bg_params": {
-       "hora": "noite",
-       "chuva": true
-      },
-      "cam": "pan_r",
-      "anteriormente": true,
-      "chars": [
-       {
-        "ref": "CELIA",
-        "x": 0.5,
-        "scale": 0.95,
-        "eyes": "fechado",
-        "mouth": "sorriso"
-       }
-      ],
-      "text": "Só a Dona Célia usa *roxo*.",
-      "hold": -0.25
+      "text": "Roxo. Só a *Dona Célia*.",
+      "hold": -0.3
      },
      {
       "bg": "floresta_noite",
@@ -854,8 +811,8 @@
         "eyes": "arregalado"
        }
       ],
-      "text": "Eu escolhi: *calar*.",
-      "hold": -0.25,
+      "text": "Escolhi: *calar*.",
+      "hold": -0.3,
       "v6": "fato da escolha (P2 teve 0 votos, <5: sem % nem contagem)"
      },
      {
@@ -1287,8 +1244,8 @@
    "capa": "A Ponte Caída · Parte 3 — Ela não negou",
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/parte3B.mp4",
    "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/capa3B.jpg",
-   "duracao": "50.7",
-   "contexto_antes_do_pedido": "escolha só na última cena (~46 s de 50.7 s) + cartão final; sem pedido de interação"
+   "duracao": "47.6",
+   "contexto_antes_do_pedido": "ok, pedido em ~38 s de 47.6 s (só a escolha por palavra na última cena + cartão)"
   }
  },
  "em_breve": {
@@ -1305,12 +1262,75 @@
  },
  "regras_virais": "Roteiro do Planejamento mantido (já cumpre 1–8 e R1–R8): banner do relógio da Célia em 0,0 s, falas curtas, câmera em movimento, relógio/lanterna no placar, celular/caderno, virada (Marina jornalista, encosta estalou), etiquetas A/B com número, cartão final. 124 palavras (abaixo de 190, permitido pela R6).",
  "estilo_v1_v7": {
-  "V1": "aplicado (corda, vídeo 16:47, faca, 71 anos, relógio 62 mm, rio +70 cm, tornozelo, caderno, crachá, CRAC, etiquetas A/B)",
-  "V2": "aplicado (placar HH:MM · LANTERNA N%: A 20:36·9%→20:58·6%; B 23:04·9%→23:28·6%)",
-  "V3": "aplicado (O guia sou eu. / Ela sabia. Desde o começo.; 3 sinais antes da chamada)",
-  "V4": "aplicado (71 anos na chuva com a faca; caderno \"o guia sabia\")",
-  "V5": "aplicado (Rafa pede desculpa ao Júnior antes da escolha)",
-  "V6": "aplicado (P2 com 0 votos: só o fato da escolha, sem %)",
-  "V7": "aplicado (cartão dividido AMARRA vermelho x SOBE azul + COMENTA UMA PALAVRA)"
+  "V1": "ok",
+  "V2": "ok",
+  "V3": "ok",
+  "V4": "ok",
+  "V5": "ok",
+  "V6": "ok (0 votos: só o fato da escolha)",
+  "V7": "ok"
+ },
+ "controle_qualidade": {
+  "revisado_em": "2026-12-06T10:45-03:00",
+  "correcoes": [
+   "ANTERIORMENTE estava com ~7 s (A 3,1→10,1 s; B 2,8→9,7 s), acima do máx. de 5 s: encurtado para 3 cenas (corda cortada / roxo: só a Dona Célia / escolhi contar|calar), hold -0.3, agora ~3,9 s nas duas versões; re-renderizado com tools/sobreposicoes.py (mesma história, parte, personagens, vozes e fatos; cena de capa intacta, capa idêntica). Duração 51,0→47,8 s (A) e 50,7→47,6 s (B)."
+  ],
+  "checado": [
+   "ficha x cartaz embreve3 (nome, parte, personagens)",
+   "calendário: Ponte P3 dom 6/12 11:52, P4 qui 10/12; legenda 'Segue... Parte 4', sem 'amanhã/24h'",
+   "personagens == personagens_travados, vozes iguais",
+   "folha de quadros das 2 versões: cenários floresta_noite/ponte quebrada/rio com chuva, escuro só no celular; 1 boca/2 olhos",
+   "ffprobe 1080x1920 com áudio, sem silêncio >1,2 s",
+   "pedido só na última cena (>55%)",
+   "links raw 200"
+  ],
+  "menores_sem_correcao": [
+   "marca d'água @mundoemhistorias encosta em algumas etiquetas (TORNOZELO · ROXO, CRAC) mas o texto continua legível",
+   "placar encosta no topo do celular nas cenas do relógio",
+   "B: cena 'Na pedra, só o casaco roxo' só com etiqueta, sem casaco desenhado"
+  ]
+ },
+ "anteriormente_ok": "corrigido (era ~7 s; agora 3 cenas, ~3,9 s, depois do gancho)",
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (placar HH:MM · LANTERNA)",
+  "5": "ok (relógio + caderno)",
+  "6": "ok (Marina jornalista, encosta estalou)",
+  "7": "ok (V7 palavra)",
+  "8": "ok",
+  "9": "ok (banner + rosto em 0,0 s)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok",
+  "R5": "ok (substituído por V7)",
+  "R6": "ok (47,8/47,6 s)",
+  "R7": "não se aplica (série em andamento)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "A": {
+    "a": 2,
+    "b": 1,
+    "c": 2,
+    "d": 2,
+    "e": 2
+   },
+   "B": {
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "d": 2,
+    "e": 2
+   }
+  },
+  "motivo": "Antes da correção: 8 (c=1 pelo ANTERIORMENTE de ~7 s). Depois: 9 nas duas. A: frase 1 sem número próprio (o 62 mm/20:36 está no banner). B: cena da pedra sem personagem nem casaco desenhado."
  }
 }

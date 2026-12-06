@@ -1,15 +1,8 @@
 {
   "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
   "historia_atual": "cada-mentira-apaga-uma-luz",
-  "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
-  "fila_historias": [
-    {
-      "slug": "cada-mentira-apaga-uma-luz",
-      "titulo": "Nessa cidade, cada mentira apaga uma luz",
-      "tom": "LEVE",
-      "fonte": "https://claude.ai/artifact/S1od9b1PLnBXbob4yMoR5f (era série de 6 partes: reescrever como história completa com final feliz)"
-    }
-  ],
+  "titulo": "Nessa cidade, cada mentira apaga uma luz",
+  "fila_historias": [],
   "historias_publicadas": [
     {
       "slug": "voltar-no-tempo",
@@ -86,6 +79,32 @@
         "privacidade": "publico",
         "postado_em": "2026-12-03T21:00:00-04:00",
         "video": "videos/teo3d/primeira-palavra-tiktok.mp4"
+      }
+    },
+    {
+      "historia": "cada-mentira-apaga-uma-luz",
+      "titulo": "Nessa cidade, cada mentira apaga uma luz",
+      "data": "2026-12-06",
+      "status": "aprovado",
+      "video": "videos/teo3d/cada-mentira-apaga-uma-luz.mp4",
+      "capa": "videos/teo3d/cada-mentira-apaga-uma-luz-capa.jpg",
+      "legenda": "Nessa cidade, cada mentira apaga uma luz da sua casa. 💡\nA minha nunca apagou nenhuma. E eu mentia muito. Até descobrir quem acendia tudo de volta.\n\nManda pra quem te conta uma lorota por dia 😂\n\n#historiacurta #animacao3d #nessacidade",
+      "duracao": 129.3,
+      "premissa": "Nessa cidade, cada mentira apaga uma luz da sua casa (10 lâmpadas na frente; verdade difícil acende de volta). Tom LEVE. Teste: FINAL EM LOOP.",
+      "qc": {
+        "referencias_ok": "sim: 129,3 s (126,4 s de fala + cartão 2,8 s; dentro de 90–130), 413 palavras = 3,3 palavras/s, ~90 planos (1 corte a cada ~1,4 s), plano médio, legenda CAIXA ALTA 1–3 palavras com amarelo; PLIM/PUF e números grandes nas batidas; cartão final 2,8 s",
+        "nota_viral": 8,
+        "nota_detalhe": "parada do dedo 1 (lâmpada do Osmar faz PUF em 0,3 s com ele assustado e o Téo sorrindo, mas o plano é de rua), gancho 2 (regra + 'a minha nunca apagou, e olha que eu minto muito' em 5 s), ritmo 3–20 s 2 (4 moradores com número: 9, 29/20 anos/3, cachorro, puf puf), curiosidade/emoção 2 (mãe falando com as lâmpadas, segredo, verdades em batida), final 1 (feliz e em loop, mas sem susto grande antes)",
+        "estilo_ok": "sim: regra em 0,0 s sobre plano com lâmpada apagando; exemplos com números; pistas (casa nunca apaga, mãe na varanda, 'a luz dessa casa é comigo') voltam no segredo; virada = a mãe dizia uma verdade por cada mentira; final feliz com abraço e árvore acesa; última frase fecha a regra e devolve a 2ª frase (loop); gírias só na Bia ('lorota', 'papo reto'); nenhuma imagem parada > 2 s",
+        "imagem": "ok (folha do vídeo todo + quadros 0/1,5/3/6/10/15 s); 2 olhos e 1 boca em todos; nada preto ou congelado; 1 plano corrigido depois do render (Bia de costas em 'Agora sim, papo reto' → refeito só esse trecho, 41 quadros)",
+        "personagens": "Téo, mãe, Bia iguais ao registro; Osmar, Célia, Caio, Nestor iguais a Rosto.tsx/Palavra.tsx; nenhum personagem novo",
+        "vozes": "transcrição do áudio final = 409/413 palavras, igual ao roteiro (whisper só erra 'Plim', nomes e números curtos); gancho ElevenLabs só na 1ª frase; mãe e Bia com seus ajustes; 'Plec'→'Puf', 'caô'→'lorota' e 'Plim! N'→'Plim! Agora são N' trocados antes do render por pronúncia",
+        "narracao": "3,3 palavras/s, pausas ≤ 0,25 s, sem silêncio > 1,2 s",
+        "musica": "trilha original do som.py (caixinha + pad, menor → maior na 1ª verdade), -42 LUFS sozinha = 26 dB abaixo da voz",
+        "volume": "-14.8 LUFS",
+        "tecnica": "1080x1920, 30 fps, com áudio AAC",
+        "quadros_piscando_consertados": 4,
+        "problemas": "leves: alguns planos de fachada cortam um pouco as placas largas ('VERDADE = PLIM'); cenas da festa à noite ficam alaranjadas pela luz das lâmpadas; o pedido de 'Agora são três' tem o rosto do Caio um pouco escuro. Não refeito (render completo ~30 min)"
       }
     }
   ],

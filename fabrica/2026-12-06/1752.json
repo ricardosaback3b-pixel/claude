@@ -1,7 +1,7 @@
 {
  "data": "2026-12-06",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-06T00:50:00Z",
@@ -17,7 +17,7 @@
  "palavra_A": "RÁDIO",
  "palavra_B": "LUZ",
  "observacao": "Votos da P2 (media 18067660823789678) lidos em 5/12 ~21:50: 0 A x 0 B (só o comentário fixado). Padrão A (canal 3: voltar 6 m pra cabine), sem dizer que ninguém votou; a Produção e a Publicação recontam (A = 'canal 3/voltar/cabine/🅰️', B = 'canal 1/torre/🅱️'). POV 2ª pessoa: o VOCÊ não aparece. Operador (TONICO) só na voz, rosto escondido até a P5; a Bia reconhece o assobio e o apelido 'passarinho' mas NÃO diz 'vô' (isso é na P5). P4 (sex 11/12 17:52): a torre treme e o parque diz que ninguém da operação falou no canal 3. Elenco travado (VOCE piper:cadu 1.02/1.02; PAULO kokoro:pm_alex 0.98/1.0; BIA kokoro:pf_dora 1.08/1.06; TONICO kokoro:pm_santa 0.94/0.9). 1ª fala não começa com 'Você' (sinal negativo da P1). Placar contínuo: 17:29·31:00 → 17:33·27:00.",
- "contexto_antes_do_pedido": "pedido em ~40 s de ~43 s (só a escolha por palavra na última cena + cartão)",
+ "contexto_antes_do_pedido": "ok, pedido em ~41 s de 48,6 s (A) / ~41 s de 49,0 s (B)",
  "anteriormente": {
   "ativo": true,
   "cenas": [
@@ -49,7 +49,7 @@
    },
    "legenda": "A voz do rádio sabe de um parafuso que ninguém vê… e chamou a Bia de passarinho. 🚡\nO Teleférico Parou · Parte 3 · história de suspense em partes onde VOCÊ decide\n\nE agora?\n✍️ RÁDIO: gastar a última barra do rádio perguntando quem é o canal 3 (e ficar sem rádio)\n✍️ LUZ: piscar o celular (12%) pro parque lá embaixo e pedir resgate pela torre do parafuso frouxo\nComenta uma palavra: RÁDIO ou LUZ 👇 A mais comentada decide a Parte 4.\n\nManda pra quem tem um apelido que só uma pessoa usa 🐦\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#suspense #teleferico #vocedecide",
    "palavras": 120,
-   "cenas": 18,
+   "cenas": 19,
    "roteiro": [
     "BIA: A cabine afundou um palmo!",
     "A cabine sete caiu.",
@@ -404,11 +404,12 @@
       "sinal_errado": 3
      },
      {
-      "bg": "parque_diversoes",
+      "bg": "teleferico",
       "bg_params": {
-       "texto": "TELEFÉRICO",
-       "hora": "tarde",
-       "seed": 9
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 10,
+       "moldura": false
       },
       "cam": "pan_l",
       "tensao": true,
@@ -598,11 +599,24 @@
          20,
          40
         ]
-       },
+       }
+      ],
+      "placar": "17:33 · ESPERA 27:00",
+      "text": "Gasto o rádio pra perguntar quem ele é,"
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 6
+      },
+      "cam": "zoom_forte",
+      "etiquetas": [
        {
         "texto": "B · LUZ · celular 12%",
-        "x": 760,
-        "y": 1900,
+        "x": 615,
+        "y": 1000,
         "cor": [
          30,
          90,
@@ -611,7 +625,7 @@
        }
       ],
       "placar": "17:33 · ESPERA 27:00",
-      "text": "Gasto o rádio pra perguntar quem ele é, ou pisco a luz pro parque? Comenta uma palavra: *RÁDIO ou LUZ*."
+      "text": "ou pisco a luz pro parque? Comenta uma palavra: *RÁDIO ou LUZ*."
      }
     ]
    },
@@ -648,7 +662,7 @@
    "capa": "O Teleférico Parou · Parte 3 — Ele apertou esse parafuso",
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/parte3A.mp4",
    "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/capa3A.jpg",
-   "duracao": "47.8",
+   "duracao": 48.6,
    "contexto_antes_do_pedido": "ok, pedido em ~40 s de 47.8 s (só a escolha por palavra na última cena + cartão)"
   },
   "B": {
@@ -665,7 +679,7 @@
    },
    "legenda": "Na torre a 80 m, o parafuso de cima girava sozinho. E o rádio sabia. 🚡\nO Teleférico Parou · Parte 3 · história de suspense em partes onde VOCÊ decide\n\nE agora?\n✍️ RÁDIO: gastar a última barra do rádio perguntando quem é o canal 3 (e ficar sem rádio)\n✍️ LUZ: piscar o celular (12%) pro parque lá embaixo e pedir resgate pela torre do parafuso frouxo\nComenta uma palavra: RÁDIO ou LUZ 👇 A mais comentada decide a Parte 4.\n\nManda pra quem tem um apelido que só uma pessoa usa 🐦\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#suspense #teleferico #vocedecide",
    "palavras": 120,
-   "cenas": 18,
+   "cenas": 19,
    "roteiro": [
     "BIA: A torre tá balançando!",
     "A cabine sete caiu.",
@@ -1028,11 +1042,12 @@
       "sinal_errado": 3
      },
      {
-      "bg": "parque_diversoes",
+      "bg": "teleferico",
       "bg_params": {
-       "texto": "TELEFÉRICO",
-       "hora": "tarde",
-       "seed": 9
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 10,
+       "moldura": false
       },
       "cam": "pan_l",
       "tensao": true,
@@ -1234,11 +1249,24 @@
          20,
          40
         ]
-       },
+       }
+      ],
+      "placar": "17:33 · ESPERA 27:00",
+      "text": "Gasto o rádio pra perguntar quem ele é,"
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 6
+      },
+      "cam": "zoom_forte",
+      "etiquetas": [
        {
         "texto": "B · LUZ · celular 12%",
-        "x": 760,
-        "y": 1900,
+        "x": 615,
+        "y": 1000,
         "cor": [
          30,
          90,
@@ -1247,7 +1275,7 @@
        }
       ],
       "placar": "17:33 · ESPERA 27:00",
-      "text": "Gasto o rádio pra perguntar quem ele é, ou pisco a luz pro parque? Comenta uma palavra: *RÁDIO ou LUZ*."
+      "text": "ou pisco a luz pro parque? Comenta uma palavra: *RÁDIO ou LUZ*."
      }
     ]
    },
@@ -1284,7 +1312,7 @@
    "capa": "O Teleférico Parou · Parte 3 — Ele apertou esse parafuso",
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/parte3B.mp4",
    "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/capa3B.jpg",
-   "duracao": "48.3",
+   "duracao": 49.0,
    "contexto_antes_do_pedido": "ok, pedido em ~40 s de 48.3 s (só a escolha por palavra na última cena + cartão)"
   }
  },
@@ -1302,12 +1330,66 @@
  },
  "regras_virais": "Roteiro do Planejamento mantido (já cumpre 1–8 e R1–R8): banner TORRE 3 · RANGENDO em 0,0 s, falas curtas, câmera em movimento, placar 17:30→17:33 · ESPERA, celular do rádio canal 1/canal 3, virada (operador que apertou o parafuso há 30 anos e chama a Bia de passarinho), etiquetas A/B com número, cartão final dividido. ~120 palavras (permitido pela R6).",
  "estilo_v1_v7": {
-  "V1": "aplicado",
-  "V2": "aplicado (placar ESPERA)",
-  "V3": "aplicado",
-  "V4": "aplicado",
-  "V5": "aplicado (cirurgia do Paulo + mão da Bia)",
-  "V6": "aplicado (0 votos: só o fato da escolha)",
-  "V7": "aplicado (RÁDIO x LUZ)"
+  "V1": "ok (etiqueta/objeto em quase toda cena; corrigido o par de cenas repetidas)",
+  "V2": "ok (placar 17:30·ESPERA 30:00 → 17:33·27:00)",
+  "V3": "ok (Silêncio. Só chiado.)",
+  "V4": "ok (passarinho, cirurgia 19:00)",
+  "V5": "ok (cirurgia + mão da Bia antes da escolha)",
+  "V6": "ok (0 votos: só o fato da escolha)",
+  "V7": "ok (cartão RÁDIO x LUZ + COMENTA UMA PALAVRA; última frase com Comenta uma palavra)"
+ },
+ "controle_qualidade": {
+  "em": "2026-12-06T16:40-03:00",
+  "corrigido": [
+   "Cenas 11–12 seguidas iguais (parque, sem personagem, mesmo plano: TONICO \"trinta anos\" → \"passarinho\"): cena do passarinho passou para o teleférico (torre 3 + cabine 6), sem mudar fala/voz",
+   "Última cena de ~6,5 s dividida em 2 (A · RÁDIO no teleférico; B · LUZ no parque lá embaixo), mesma narração",
+   "Re-render A e B com tools/sobreposicoes.py (historia.json restaurado; partes[1].escolha não gravada)"
+  ],
+  "checado": [
+   "ficha x cartaz embreve3 (título, Parte 3, Bia/Paulo, operador só voz)",
+   "calendário: dom 6/12 17:52 = Teleférico P3; P4 sex 11/12; chamada sem amanhã/24h",
+   "ANTERIORMENTE 4 cenas sépia ~4 s depois do gancho",
+   "personagens == travados, vozes BIA/PAULO/TONICO + narrador",
+   "rostos: 1 boca e 2 olhos em todos os quadros",
+   "áudio: tem áudio, sem silêncio >1,2 s",
+   "ffprobe 1080x1920, A 48,6 s / B 49,0 s",
+   "catálogos ok; preparar sem erros (aviso: 120 palavras)",
+   "legenda: linha 1 gancho, Manda pra quem, Segue pra Parte 4"
+  ]
+ },
+ "anteriormente_ok": "ok: 4 cenas sépia com faixa, ~4 s, depois do gancho de 0,0 s; fatos certos da P1/P2; V6 só o fato da escolha (0 votos)",
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (placar + banner 17:29 + cirurgia 19:00)",
+  "5": "ok (rádio canal 1/canal 3)",
+  "6": "ok (operador que apertou o parafuso e chama de passarinho)",
+  "7": "ok (V7)",
+  "8": "ok",
+  "9": "ok (Bia close + banner em 0,0 s)",
+  "cortes": "corrigido (cenas repetidas; última cena dividida)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok",
+  "R5": "ok via V7 (opções com número: última barra / 12%)",
+  "R6": "ok (48,6–49,0 s)",
+  "R7": "não se aplica (série em andamento, já POV)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a": 2,
+   "b": 1,
+   "c": 2,
+   "d": 2,
+   "e": 2
+  },
+  "motivo": "Banner TORRE 3 · RANGENDO + close da Bia com fala em 0,0 s; frase 1 concreta (afundou um palmo, 80 m) mas o que está em jogo pra quem chega agora só fica claro no ANTERIORMENTE; ritmo e objetos bons depois da correção; placar + pergunta (quem é o canal 3?); virada forte + RÁDIO x LUZ com custo + gatilho do apelido."
  }
 }

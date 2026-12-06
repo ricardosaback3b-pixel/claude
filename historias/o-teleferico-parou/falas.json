@@ -312,7 +312,12 @@
    {
     "cena": 18,
     "personagem": "VOCE",
-    "texto": "Gasto o rádio pra perguntar quem ele é, ou pisco a luz pro parque? Comenta uma palavra: *RÁDIO ou LUZ*."
+    "texto": "Gasto o rádio pra perguntar quem ele é,"
+   },
+   {
+    "cena": 19,
+    "personagem": "VOCE",
+    "texto": "ou pisco a luz pro parque? Comenta uma palavra: *RÁDIO ou LUZ*."
    }
   ]
  }

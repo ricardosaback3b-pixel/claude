@@ -1,7 +1,7 @@
 {
  "data": "2026-12-06",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-06T00:50:00Z",
@@ -30,7 +30,10 @@
   "duracao": "máx. 5 s"
  },
  "proxima_parte": "P4 sex 11/12 17:52",
- "problemas": [],
+ "problemas": [
+  "Produção: ajustes só visuais nas etiquetas (A e B): 'PASSARINHO · SÓ UMA PESSOA ME CHAMA ASSIM' saía cortada → 'APELIDO · PASSARINHO'; 'CÂMERA NA TORRE · NENHUMA' → '· 0'; símbolos ♪ e ▮ saíam como quadrado (removidos); etiqueta A da última cena e 'PARAFUSO · GIRANDO SOZINHO' (B) puxadas para dentro da tela.",
+  "Renderizado com tools/sobreposicoes.py; partes[1].escolha='A' posta só durante a renderização e removida depois (a Publicação registra a escolha real da P2: 0 votos, padrão A)."
+ ],
  "versoes": {
   "A": {
    "resumo": "Escolha A (canal 3, voltar): de volta à cabine ela desce 1 m; o canal 1 reclama; o canal 3 avisa que o parafuso de cima da torre 3 está frouxo ('eu apertei ele, 30 anos atrás'); Paulo desconfia; o operador assobia e chama a Bia de 'passarinho' — ela reconhece; Paulo: 'chegando onde?'; chiado. Votação: RÁDIO x LUZ.",
@@ -360,7 +363,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "CÂMERA NA TORRE · NENHUMA",
+        "texto": "CÂMERA NA TORRE · 0",
         "x": 615,
         "y": 640,
         "cor": [
@@ -417,7 +420,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "CANAL 3 · ♪ ASSOBIO",
+        "texto": "CANAL 3 · ASSOBIO",
         "x": 615,
         "y": 950,
         "cor": [
@@ -452,7 +455,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "PASSARINHO · SÓ UMA PESSOA ME CHAMA ASSIM",
+        "texto": "APELIDO · PASSARINHO",
         "x": 615,
         "y": 640,
         "cor": [
@@ -496,7 +499,7 @@
        "type": "celular",
        "title": "RÁDIO · CANAL 3",
        "lines": [
-        "Bateria: ▮ 1 barra",
+        "Bateria: 1 barra",
         "!Sinal: chiando"
        ]
       },
@@ -588,7 +591,7 @@
       "etiquetas": [
        {
         "texto": "A · RÁDIO · última barra",
-        "x": 420,
+        "x": 520,
         "y": 1050,
         "cor": [
          200,
@@ -642,7 +645,11 @@
     "b": "LUZ",
     "pergunta": "COMENTA UMA PALAVRA"
    },
-   "capa": "O Teleférico Parou · Parte 3 — Ele apertou esse parafuso"
+   "capa": "O Teleférico Parou · Parte 3 — Ele apertou esse parafuso",
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/parte3A.mp4",
+   "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/capa3A.jpg",
+   "duracao": "47.8",
+   "contexto_antes_do_pedido": "ok, pedido em ~40 s de 47.8 s (só a escolha por palavra na última cena + cartão)"
   },
   "B": {
    "resumo": "Escolha B (canal 1, torre): na plataforma de 1 m² da torre o canal 1 manda descer a escada; o canal 3 avisa que o parafuso de cima está frouxo ('eu apertei ele, 30 anos atrás') e ele gira; Paulo desconfia; o operador assobia e chama a Bia de 'passarinho' — ela reconhece; chiado. Votação: RÁDIO x LUZ.",
@@ -941,7 +948,7 @@
       "etiquetas": [
        {
         "texto": "PARAFUSO · GIRANDO SOZINHO",
-        "x": 470,
+        "x": 600,
         "y": 1050,
         "cor": [
          200,
@@ -980,7 +987,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "CÂMERA NA TORRE · NENHUMA",
+        "texto": "CÂMERA NA TORRE · 0",
         "x": 615,
         "y": 640,
         "cor": [
@@ -1037,7 +1044,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "CANAL 3 · ♪ ASSOBIO",
+        "texto": "CANAL 3 · ASSOBIO",
         "x": 615,
         "y": 950,
         "cor": [
@@ -1075,7 +1082,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "PASSARINHO · SÓ UMA PESSOA ME CHAMA ASSIM",
+        "texto": "APELIDO · PASSARINHO",
         "x": 615,
         "y": 640,
         "cor": [
@@ -1122,7 +1129,7 @@
        "type": "celular",
        "title": "RÁDIO · CANAL 3",
        "lines": [
-        "Bateria: ▮ 1 barra",
+        "Bateria: 1 barra",
         "!Sinal: chiando"
        ]
       },
@@ -1220,7 +1227,7 @@
       "etiquetas": [
        {
         "texto": "A · RÁDIO · última barra",
-        "x": 420,
+        "x": 520,
         "y": 1050,
         "cor": [
          200,
@@ -1274,12 +1281,33 @@
     "b": "LUZ",
     "pergunta": "COMENTA UMA PALAVRA"
    },
-   "capa": "O Teleférico Parou · Parte 3 — Ele apertou esse parafuso"
+   "capa": "O Teleférico Parou · Parte 3 — Ele apertou esse parafuso",
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/parte3B.mp4",
+   "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-teleferico-parou/capa3B.jpg",
+   "duracao": "48.3",
+   "contexto_antes_do_pedido": "ok, pedido em ~40 s de 48.3 s (só a escolha por palavra na última cena + cartão)"
   }
  },
  "em_breve": {
   "postado_em": "2026-12-06T08:19:00-03:00",
   "imagem": "videos/o-teleferico-parou/embreve3.jpg",
   "media_id": "18122623666809424"
+ },
+ "produzido_em": "2026-12-06T15:20-03:00",
+ "placar_parcial": {
+  "A": 0,
+  "B": 0,
+  "lido_em": "2026-12-06T14:55-03:00",
+  "obs": "P2 (media 18067660823789678): só o comentário fixado da @mundoemhistorias; nenhum voto e nada para responder. Padrão A, sem dizer que ninguém votou."
+ },
+ "regras_virais": "Roteiro do Planejamento mantido (já cumpre 1–8 e R1–R8): banner TORRE 3 · RANGENDO em 0,0 s, falas curtas, câmera em movimento, placar 17:30→17:33 · ESPERA, celular do rádio canal 1/canal 3, virada (operador que apertou o parafuso há 30 anos e chama a Bia de passarinho), etiquetas A/B com número, cartão final dividido. ~120 palavras (permitido pela R6).",
+ "estilo_v1_v7": {
+  "V1": "aplicado",
+  "V2": "aplicado (placar ESPERA)",
+  "V3": "aplicado",
+  "V4": "aplicado",
+  "V5": "aplicado (cirurgia do Paulo + mão da Bia)",
+  "V6": "aplicado (0 votos: só o fato da escolha)",
+  "V7": "aplicado (RÁDIO x LUZ)"
  }
 }

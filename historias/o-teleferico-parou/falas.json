@@ -222,6 +222,98 @@
     "personagem": "VOCE",
     "texto": "Volta pra cabine, ou segue pra torre? Comenta *A ou B*."
    }
+  ],
+  "3": [
+   {
+    "cena": 1,
+    "personagem": "BIA",
+    "texto": "A torre tá *balançando*!"
+   },
+   {
+    "cena": 2,
+    "personagem": "VOCE",
+    "texto": "A cabine sete *caiu*."
+   },
+   {
+    "cena": 3,
+    "personagem": "VOCE",
+    "texto": "Dois rádios. *Duas ordens*."
+   },
+   {
+    "cena": 4,
+    "personagem": "VOCE",
+    "texto": "O canal três *viu* o tênis cair."
+   },
+   {
+    "cena": 5,
+    "personagem": "VOCE",
+    "texto": "Você escolheu *seguir pra torre*."
+   },
+   {
+    "cena": 6,
+    "personagem": "VOCE",
+    "texto": "Cinco e meia. Vocês chegaram na torre. *Um metro quadrado*."
+   },
+   {
+    "cena": 7,
+    "personagem": "VOCE",
+    "texto": "O canal um: *desçam*."
+   },
+   {
+    "cena": 8,
+    "personagem": "TONICO",
+    "texto": "Não pisa na escada. *O parafuso de cima tá frouxo*."
+   },
+   {
+    "cena": 9,
+    "personagem": "VOCE",
+    "texto": "Você olhou pra cima. *Ele girava*."
+   },
+   {
+    "cena": 10,
+    "personagem": "PAULO",
+    "texto": "Como ele sabe *de parafuso*?"
+   },
+   {
+    "cena": 11,
+    "personagem": "TONICO",
+    "texto": "Porque eu apertei ele. *Trinta anos atrás*."
+   },
+   {
+    "cena": 12,
+    "personagem": "TONICO",
+    "texto": "Fica calma, *passarinho*. Já tô chegando."
+   },
+   {
+    "cena": 13,
+    "personagem": "BIA",
+    "texto": "Esse assobio... *eu conheço*."
+   },
+   {
+    "cena": 14,
+    "personagem": "PAULO",
+    "texto": "Chegando *onde*? Quem é você?"
+   },
+   {
+    "cena": 15,
+    "personagem": "VOCE",
+    "texto": "Silêncio. *Só chiado*."
+   },
+   {
+    "cena": 16,
+    "personagem": "PAULO",
+    "texto": "Minha cirurgia é às sete. *Um menino me espera*."
+   },
+   {
+    "cena": 17,
+    "personagem": "BIA",
+    "texto": "Segura minha mão. *Eu seguro a sua*."
+   },
+   {
+    "cena": 18,
+    "personagem": "VOCE",
+    "texto": "Gasto o rádio pra perguntar quem ele é, ou pisco a luz pro parque? Comenta uma palavra: *RÁDIO ou LUZ*."
+   }
   ]
  }
 }

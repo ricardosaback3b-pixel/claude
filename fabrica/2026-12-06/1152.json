@@ -1,7 +1,7 @@
 {
  "data": "2026-12-06",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-06T00:50:00Z",
@@ -17,7 +17,7 @@
  "palavra_A": "AMARRA",
  "palavra_B": "SOBE",
  "observacao": "Votos da P2 (media 18116469566338247) lidos em 5/12 ~21:50: 0 CONTA x 0 CALA (só o comentário fixado da conta). Padrão A (CONTA = a versão A desta ficha), sem dizer que ninguém votou; a Produção e a Publicação recontam (A = 'conta/🅰️/A', B = 'cala/🅱️/B'). Elenco travado (Rafa piper:cadu; Célia kokoro:pf_dora 0.88/0.9; Júnior kokoro:pm_alex 1.12/1.06; Marina kokoro:pf_dora 1.02/1.0). Estilo cartela, 1ª pessoa do Rafa. Revelações desta parte seguem a bíblia: Célia admite ter cortado (o PORQUÊ fica para a P6: só a pista do relógio 62 mm/encosta); Marina revela que é jornalista e que 'o guia sabia' (segredo do Rafa). Escolhas de confiar (SOBE) somam para o Final A; desconfiar (AMARRA) para o Final B; os dois finais são felizes. ANTERIORMENTE curto (4 cenas, ~5 s) porque a P2 teve pulo de 50%: a Produção deve manter cada cena ≤1,2 s.",
- "contexto_antes_do_pedido": "pedido em ~43 s de ~45 s (só a escolha por palavra na última cena + cartão)",
+ "contexto_antes_do_pedido": "pedido em ~46 s de 51.0 s (A) / ~46 s de 50.7 s (B): só a escolha por palavra na última cena + cartão",
  "anteriormente": {
   "ativo": true,
   "cenas": [
@@ -27,10 +27,16 @@
    "Eu escolhi: contar. (A) / Eu escolhi: calar. (B)"
   ],
   "filtro": "sépia + faixa ANTERIORMENTE",
-  "duracao": "máx. 5 s"
+  "duracao": "máx. 5 s",
+  "texto_renderizado": "cenas 2–5, sépia + faixa ANTERIORMENTE"
  },
  "proxima_parte": "P4 qui 10/12 17:52",
- "problemas": [],
+ "problemas": [
+  "Produção: a 1ª renderização pelo render_part.py saiu SEM banner, placar, etiquetas, ANTERIORMENTE e cartão dividido; o certo é renderizar com python3 tools/sobreposicoes.py <slug> <n> (foi o usado nos vídeos finais).",
+  "Ajuste visual da Produção: etiqueta TORNOZELO · ROXO (y 1750) ficava atrás da legenda, subiu para cima da cabeça; CORDA · CORTADA desceu (encostava na faixa ANTERIORMENTE); etiquetas A/B da última cena encurtadas (\"A · AMARRA · ela conhece a serra\" / \"B · SOBE · 200 m · lanterna 6%\") porque saíam cortadas nas laterais.",
+  "Para renderizar, o motor exige partes[1].escolha; foi posto só durante a renderização (A/B) e removido depois: a Publicação registra a escolha real da P2 (0 votos, padrão A).",
+  "Menor: o celular VÍDEO 16:47 (ANTERIORMENTE) encosta na faixa ANTERIORMENTE; olhos \"fechado\" da Célia não aparecem no sprite; no fim do zoom da última cena a etiqueta A encosta na borda esquerda."
+ ],
  "versoes": {
   "A": {
    "resumo": "Escolha A (CONTA): Rafa mostra o vídeo; a Célia admite 'fui eu, e cortaria de novo'; o relógio dela alerta 62 mm de chuva / encosta risco alto; o rio sobe 70 cm; cai o caderno da Marina ('laudo vencido · o guia sabia') e ela revela que é jornalista; a encosta estala; Rafa pede desculpa ao Júnior. Votação: AMARRA x SOBE.",
@@ -155,7 +161,7 @@
        {
         "texto": "CORDA · CORTADA",
         "x": 615,
-        "y": 900,
+        "y": 1150,
         "cor": [
          200,
          20,
@@ -405,7 +411,7 @@
        {
         "texto": "TORNOZELO · ROXO",
         "x": 540,
-        "y": 1750,
+        "y": 800,
         "cor": [
          200,
          120,
@@ -600,7 +606,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "A · AMARRA · a única que conhece a serra",
+        "texto": "A · AMARRA · ela conhece a serra",
         "x": 540,
         "y": 720,
         "cor": [
@@ -610,7 +616,7 @@
         ]
        },
        {
-        "texto": "B · SOBE · 200 m no escuro, lanterna 6%",
+        "texto": "B · SOBE · 200 m · lanterna 6%",
         "x": 540,
         "y": 880,
         "cor": [
@@ -657,7 +663,11 @@
     "b": "SOBE",
     "pergunta": "COMENTA UMA PALAVRA"
    },
-   "capa": "A Ponte Caída · Parte 3 — Ela não negou"
+   "capa": "A Ponte Caída · Parte 3 — Ela não negou",
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/parte3A.mp4",
+   "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/capa3A.jpg",
+   "duracao": "51.0",
+   "contexto_antes_do_pedido": "escolha só na última cena (~46 s de 51.0 s) + cartão final; sem pedido de interação"
   },
   "B": {
    "resumo": "Escolha B (CALA): às 23h a Célia some (só o casaco na pedra); Rafa a acha no rio com a faca, ouvindo a encosta; relógio dela: 62 mm / risco alto; ela admite 'fui eu, e cortaria de novo'; a Marina escreve no caderno ('laudo vencido · o guia sabia') e revela que é jornalista; a encosta estala; Rafa pede desculpa ao Júnior. Votação: AMARRA x SOBE.",
@@ -782,7 +792,7 @@
        {
         "texto": "CORDA · CORTADA",
         "x": 615,
-        "y": 900,
+        "y": 1150,
         "cor": [
          200,
          20,
@@ -1022,7 +1032,7 @@
        {
         "texto": "TORNOZELO · ROXO",
         "x": 540,
-        "y": 1750,
+        "y": 800,
         "cor": [
          200,
          120,
@@ -1217,7 +1227,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "A · AMARRA · a única que conhece a serra",
+        "texto": "A · AMARRA · ela conhece a serra",
         "x": 540,
         "y": 720,
         "cor": [
@@ -1227,7 +1237,7 @@
         ]
        },
        {
-        "texto": "B · SOBE · 200 m no escuro, lanterna 6%",
+        "texto": "B · SOBE · 200 m · lanterna 6%",
         "x": 540,
         "y": 880,
         "cor": [
@@ -1274,12 +1284,33 @@
     "b": "SOBE",
     "pergunta": "COMENTA UMA PALAVRA"
    },
-   "capa": "A Ponte Caída · Parte 3 — Ela não negou"
+   "capa": "A Ponte Caída · Parte 3 — Ela não negou",
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/parte3B.mp4",
+   "capa_img": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/capa3B.jpg",
+   "duracao": "50.7",
+   "contexto_antes_do_pedido": "escolha só na última cena (~46 s de 50.7 s) + cartão final; sem pedido de interação"
   }
  },
  "em_breve": {
   "postado_em": "2026-12-06T07:18:00-03:00",
   "imagem": "videos/a-ponte-caida/embreve3.jpg",
   "media_id": "18108291713015140"
+ },
+ "produzido_em": "2026-12-06T09:20-03:00",
+ "placar_parcial": {
+  "A": 0,
+  "B": 0,
+  "lido_em": "2026-12-06T08:55-03:00",
+  "obs": "P2 (media 18116469566338247): só o comentário fixado da @mundoemhistorias (cache Windsor ~9 h); nenhum voto e nada para responder. Padrão A, sem dizer que ninguém votou."
+ },
+ "regras_virais": "Roteiro do Planejamento mantido (já cumpre 1–8 e R1–R8): banner do relógio da Célia em 0,0 s, falas curtas, câmera em movimento, relógio/lanterna no placar, celular/caderno, virada (Marina jornalista, encosta estalou), etiquetas A/B com número, cartão final. 124 palavras (abaixo de 190, permitido pela R6).",
+ "estilo_v1_v7": {
+  "V1": "aplicado (corda, vídeo 16:47, faca, 71 anos, relógio 62 mm, rio +70 cm, tornozelo, caderno, crachá, CRAC, etiquetas A/B)",
+  "V2": "aplicado (placar HH:MM · LANTERNA N%: A 20:36·9%→20:58·6%; B 23:04·9%→23:28·6%)",
+  "V3": "aplicado (O guia sou eu. / Ela sabia. Desde o começo.; 3 sinais antes da chamada)",
+  "V4": "aplicado (71 anos na chuva com a faca; caderno \"o guia sabia\")",
+  "V5": "aplicado (Rafa pede desculpa ao Júnior antes da escolha)",
+  "V6": "aplicado (P2 com 0 votos: só o fato da escolha, sem %)",
+  "V7": "aplicado (cartão dividido AMARRA vermelho x SOBE azul + COMENTA UMA PALAVRA)"
  }
 }

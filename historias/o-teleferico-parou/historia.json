@@ -1104,10 +1104,16 @@
   },
   {
    "n": 3,
-   "status": "planejada",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-06/1752.json",
    "versao_padrao": "A",
-   "resumo": "Canal 1 contradiz; o canal 3 sabe que o parafuso de cima da torre 3 está frouxo ('eu apertei ele, trinta anos atrás'); Paulo desconfia; o operador assobia e chama a Bia de 'passarinho' e ela reconhece (sem dizer 'vô'). Votação RÁDIO (gastar a última barra perguntando quem é) x LUZ (piscar o celular 12% pro parque)."
+   "resumo": "Canal 1 contradiz; o canal 3 sabe que o parafuso de cima da torre 3 está frouxo ('eu apertei ele, trinta anos atrás'); Paulo desconfia; o operador assobia e chama a Bia de 'passarinho' e ela reconhece (sem dizer 'vô'). Votação RÁDIO (gastar a última barra perguntando quem é) x LUZ (piscar o celular 12% pro parque).",
+   "media_id": "17966563632252605",
+   "publicada_em": "2026-12-06T20:54:49Z",
+   "votos": {
+    "A": 0,
+    "B": 0
+   }
   },
   {
    "n": 4,

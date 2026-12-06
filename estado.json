@@ -218,6 +218,12 @@
    "slug": "a-ponte-caida",
    "parte": 3,
    "media_id": "18091807280319824"
+  },
+  {
+   "quando": "2026-12-06T20:54:49Z",
+   "slug": "o-teleferico-parou",
+   "parte": 3,
+   "media_id": "17966563632252605"
   }
  ],
  "ultimo_estilo": "andar",
@@ -387,7 +393,9 @@
      "historia": "o-teleferico-parou",
      "parte": 3,
      "ficha": "fabrica/2026-12-06/1752.json",
-     "obs": "votação por palavra RÁDIO x LUZ"
+     "obs": "votação por palavra RÁDIO x LUZ",
+     "publicado": true,
+     "media_id": "17966563632252605"
     }
    },
    "2026-12-07": {

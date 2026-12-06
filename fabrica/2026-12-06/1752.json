@@ -1,0 +1,1280 @@
+{
+ "data": "2026-12-06",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12",
+ "teste_voto_palavra": true,
+ "criado_em": "2026-12-06T00:50:00Z",
+ "horario": "17:52",
+ "historia": "o-teleferico-parou",
+ "titulo": "O Teleférico Parou",
+ "parte": 3,
+ "votacao": true,
+ "tipo": "votacao",
+ "final": false,
+ "estilo": "andar",
+ "versao_padrao": "A",
+ "palavra_A": "RÁDIO",
+ "palavra_B": "LUZ",
+ "observacao": "Votos da P2 (media 18067660823789678) lidos em 5/12 ~21:50: 0 A x 0 B (só o comentário fixado). Padrão A (canal 3: voltar 6 m pra cabine), sem dizer que ninguém votou; a Produção e a Publicação recontam (A = 'canal 3/voltar/cabine/🅰️', B = 'canal 1/torre/🅱️'). POV 2ª pessoa: o VOCÊ não aparece. Operador (TONICO) só na voz, rosto escondido até a P5; a Bia reconhece o assobio e o apelido 'passarinho' mas NÃO diz 'vô' (isso é na P5). P4 (sex 11/12 17:52): a torre treme e o parque diz que ninguém da operação falou no canal 3. Elenco travado (VOCE piper:cadu 1.02/1.02; PAULO kokoro:pm_alex 0.98/1.0; BIA kokoro:pf_dora 1.08/1.06; TONICO kokoro:pm_santa 0.94/0.9). 1ª fala não começa com 'Você' (sinal negativo da P1). Placar contínuo: 17:29·31:00 → 17:33·27:00.",
+ "contexto_antes_do_pedido": "pedido em ~40 s de ~43 s (só a escolha por palavra na última cena + cartão)",
+ "anteriormente": {
+  "ativo": true,
+  "cenas": [
+   "A cabine sete caiu.",
+   "Dois rádios. Duas ordens.",
+   "O canal três viu o tênis cair.",
+   "Você escolheu voltar pra cabine. (A) / seguir pra torre. (B)"
+  ],
+  "filtro": "sépia + faixa ANTERIORMENTE",
+  "duracao": "máx. 5 s"
+ },
+ "proxima_parte": "P4 sex 11/12 17:52",
+ "problemas": [],
+ "versoes": {
+  "A": {
+   "resumo": "Escolha A (canal 3, voltar): de volta à cabine ela desce 1 m; o canal 1 reclama; o canal 3 avisa que o parafuso de cima da torre 3 está frouxo ('eu apertei ele, 30 anos atrás'); Paulo desconfia; o operador assobia e chama a Bia de 'passarinho' — ela reconhece; Paulo: 'chegando onde?'; chiado. Votação: RÁDIO x LUZ.",
+   "banner": {
+    "remetente": "PARQUE SERRA ALTA · 17:29",
+    "titulo": "TORRE 3 · RANGENDO",
+    "instrucao": "Aguardem instruções.",
+    "cor": [
+     200,
+     20,
+     40
+    ]
+   },
+   "legenda": "A voz do rádio sabe de um parafuso que ninguém vê… e chamou a Bia de passarinho. 🚡\nO Teleférico Parou · Parte 3 · história de suspense em partes onde VOCÊ decide\n\nE agora?\n✍️ RÁDIO: gastar a última barra do rádio perguntando quem é o canal 3 (e ficar sem rádio)\n✍️ LUZ: piscar o celular (12%) pro parque lá embaixo e pedir resgate pela torre do parafuso frouxo\nComenta uma palavra: RÁDIO ou LUZ 👇 A mais comentada decide a Parte 4.\n\nManda pra quem tem um apelido que só uma pessoa usa 🐦\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#suspense #teleferico #vocedecide",
+   "palavras": 120,
+   "cenas": 18,
+   "roteiro": [
+    "BIA: A cabine afundou um palmo!",
+    "A cabine sete caiu.",
+    "Dois rádios. Duas ordens.",
+    "O canal três viu o tênis cair.",
+    "Você escolheu voltar pra cabine.",
+    "Cinco e meia. Vocês entraram. E ela desceu um metro.",
+    "O canal um, furioso.",
+    "TONICO: Torre três, parafuso de cima. Tá frouxo.",
+    "A torre onde vocês iam pendurar a Bia.",
+    "PAULO: Como ele sabe de parafuso?",
+    "TONICO: Porque eu apertei ele. Trinta anos atrás.",
+    "TONICO: Fica calma, passarinho. Já tô chegando.",
+    "BIA: Esse assobio... eu conheço.",
+    "PAULO: Chegando onde? Quem é você?",
+    "Silêncio. Só chiado.",
+    "PAULO: Minha cirurgia é às sete. Um menino me espera.",
+    "BIA: Segura minha mão. Eu seguro a sua.",
+    "Gasto o rádio pra perguntar quem ele é, ou pisco a luz pro parque? Comenta uma palavra: RÁDIO ou LUZ."
+   ],
+   "cenarios": [
+    "elevador",
+    "escuro",
+    "parque_diversoes",
+    "rio",
+    "teleferico"
+   ],
+   "script": {
+    "cover_text": "Ele apertou esse parafuso",
+    "faixa": "PARTE 3 · O assobio no rádio",
+    "banner": {
+     "remetente": "PARQUE SERRA ALTA · 17:29",
+     "titulo": "TORRE 3 · RANGENDO",
+     "instrucao": "Aguardem instruções.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "placar": {
+     "cor": [
+      30,
+      90,
+      200
+     ]
+    },
+    "opcoes": [
+     "RÁDIO: gastar a última barra do rádio perguntando quem é o canal 3",
+     "LUZ: piscar o celular (12%) pro parque e pedir resgate pela torre"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "PAULO",
+      "brows": "preocupado",
+      "mouth": "o"
+     },
+     {
+      "ref": "BIA",
+      "eyes": "arregalado",
+      "mouth": "o"
+     }
+    ],
+    "palavra_A": "RÁDIO",
+    "palavra_B": "LUZ",
+    "chamada": "Manda pra quem tem um apelido que só uma pessoa usa",
+    "cartao_escolha": {
+     "a": "RÁDIO",
+     "b": "LUZ",
+     "pergunta": "COMENTA UMA PALAVRA",
+     "palavra": true,
+     "v7": "tela dividida: A vermelho à esquerda 'RÁDIO', B azul à direita 'LUZ', palavra grande + 'COMENTA UMA PALAVRA'"
+    },
+    "caption": "A voz do rádio sabe de um parafuso que ninguém vê… e chamou a Bia de passarinho. 🚡\nO Teleférico Parou · Parte 3 · história de suspense em partes onde VOCÊ decide\n\nE agora?\n✍️ RÁDIO: gastar a última barra do rádio perguntando quem é o canal 3 (e ficar sem rádio)\n✍️ LUZ: piscar o celular (12%) pro parque lá embaixo e pedir resgate pela torre do parafuso frouxo\nComenta uma palavra: RÁDIO ou LUZ 👇 A mais comentada decide a Parte 4.\n\nManda pra quem tem um apelido que só uma pessoa usa 🐦\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#suspense #teleferico #vocedecide",
+    "scenes": [
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "A cabine *afundou um palmo*!"
+       }
+      ]
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "caindo",
+       "y_queda": 1250
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CABINE 7 · CAIU",
+        "x": 640,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A cabine sete *caiu*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 4
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CANAL 1 x CANAL 3",
+        "x": 615,
+        "y": 1000,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Dois rádios. *Duas ordens*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 3
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "TÊNIS · NO RIO",
+        "x": 615,
+        "y": 1300,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "O canal três *viu* o tênis cair.",
+      "hold": -0.25
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 8,
+       "moldura": false
+      },
+      "cam": "pan_r",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CABINE · 6 m",
+        "x": 760,
+        "y": 1500,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "Você escolheu *voltar pra cabine*.",
+      "hold": -0.25,
+      "v6": "fato da escolha (P2 teve 0 votos, <5: sem % nem contagem)"
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "79 m"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "ALTURA · 80 → 79 m",
+        "x": 615,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Cinco e meia. Vocês entraram. *E ela desceu um metro*.",
+      "placar": "17:30 · ESPERA 30:00"
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "17:30 · RÁDIO CANAL 1",
+       "lines": [
+        "PARQUE: Cabine oito,",
+        "!quem mandou VOLTAR?"
+       ]
+      },
+      "text": "O canal um, *furioso*.",
+      "sinal_errado": 1
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 7
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Torre três, parafuso de cima. *Tá frouxo*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CANAL 3 · OPERADOR",
+        "x": 615,
+        "y": 950,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "placar": "17:31 · ESPERA 29:00"
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 5,
+       "moldura": false
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "PARAFUSO · TORRE 3",
+        "x": 470,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A torre onde vocês *iam pendurar a Bia*.",
+      "sinal_errado": 2
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "79 m"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Como ele sabe *de parafuso*?"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CÂMERA NA TORRE · NENHUMA",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 11
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Porque eu apertei ele. *Trinta anos atrás*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CANAL 3 · 30 ANOS ATRÁS",
+        "x": 615,
+        "y": 950,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "sinal_errado": 3
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 9
+      },
+      "cam": "pan_l",
+      "tensao": true,
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Fica calma, *passarinho*. Já tô chegando."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CANAL 3 · ♪ ASSOBIO",
+        "x": 615,
+        "y": 950,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Esse assobio... *eu conheço*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PASSARINHO · SÓ UMA PESSOA ME CHAMA ASSIM",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Chegando *onde*? Quem é você?"
+       }
+      ],
+      "placar": "17:33 · ESPERA 27:00"
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "RÁDIO · CANAL 3",
+       "lines": [
+        "Bateria: ▮ 1 barra",
+        "!Sinal: chiando"
+       ]
+      },
+      "text": "Silêncio. *Só chiado*.",
+      "martelo": true
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Minha cirurgia é às sete. *Um menino me espera*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CIRURGIA · 19:00",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "v5": "vulnerabilidade do Paulo antes da escolha"
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Segura minha mão. *Eu seguro a sua*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "MÃO DA BIA · NA DO PAULO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "v5": "coragem da Bia"
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 2,
+       "moldura": false
+      },
+      "cam": "in",
+      "hook": true,
+      "etiquetas": [
+       {
+        "texto": "A · RÁDIO · última barra",
+        "x": 420,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · LUZ · celular 12%",
+        "x": 760,
+        "y": 1900,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "placar": "17:33 · ESPERA 27:00",
+      "text": "Gasto o rádio pra perguntar quem ele é, ou pisco a luz pro parque? Comenta uma palavra: *RÁDIO ou LUZ*."
+     }
+    ]
+   },
+   "momento_zoom_tensao": "gancho, cabine/torre descendo, parafuso, 'trinta anos atrás', 'Chegando onde?', chiado",
+   "cenas_relogio": "placar V2 'HH:MM · ESPERA MM:SS': 17:30 · ESPERA 30:00 → 17:31 · ESPERA 29:00 → 17:33 · ESPERA 27:00 → 17:33 · ESPERA 27:00; banner 17:29; celular RÁDIO CANAL 1 17:30; etiqueta CIRURGIA 19:00",
+   "cena_celular_papel": "rádio canal 1 na tela (17:30) + rádio canal 3 (1 barra, chiando)",
+   "placar_v2": {
+    "formato": "HH:MM · ESPERA MM:SS",
+    "cor": [
+     30,
+     90,
+     200
+    ],
+    "valores": [
+     "17:30 · ESPERA 30:00",
+     "17:31 · ESPERA 29:00",
+     "17:33 · ESPERA 27:00",
+     "17:33 · ESPERA 27:00"
+    ],
+    "fora": "cena 1 (banner) e cenas ANTERIORMENTE"
+   },
+   "objetos_v1": "cabine 7 · CANAL 1 x 3 · tênis no rio · altura 80→79 m / plataforma 1 m² · rádio canal 1 · parafuso torre 3 · câmera na torre: nenhuma · 30 anos atrás · ♪ assobio · passarinho · rádio 1 barra · cirurgia 19:00 · mão da Bia · etiquetas A/B",
+   "frases_martelo_v3": "'Silêncio. Só chiado.'; sinais empilhados: canal 1 contradiz, parafuso frouxo, 'eu apertei ele, trinta anos atrás'",
+   "detalhe_v4": "apelido 'passarinho' que só uma pessoa usa; cirurgia das 19h de um menino",
+   "momento_emocional_v5": "Paulo admite o medo pela cirurgia do menino e a Bia: 'Segura minha mão. Eu seguro a sua.'",
+   "resultado_v6": "P2 teve 0 votos (<5): só o fato da escolha na 4ª cena do ANTERIORMENTE",
+   "final": "Virada: o operador (quem sabe mais) apertou o parafuso da torre há 30 anos e chama a Bia de 'passarinho'; ela reconhece o assobio (sem dizer 'vô' — a revelação é na P5). Escolha RÁDIO x LUZ com custo; cartão V7.",
+   "gatilho_compartilhar": "Manda pra quem tem um apelido que só uma pessoa usa",
+   "cartao_final": {
+    "a": "RÁDIO",
+    "b": "LUZ",
+    "pergunta": "COMENTA UMA PALAVRA"
+   },
+   "capa": "O Teleférico Parou · Parte 3 — Ele apertou esse parafuso"
+  },
+  "B": {
+   "resumo": "Escolha B (canal 1, torre): na plataforma de 1 m² da torre o canal 1 manda descer a escada; o canal 3 avisa que o parafuso de cima está frouxo ('eu apertei ele, 30 anos atrás') e ele gira; Paulo desconfia; o operador assobia e chama a Bia de 'passarinho' — ela reconhece; chiado. Votação: RÁDIO x LUZ.",
+   "banner": {
+    "remetente": "PARQUE SERRA ALTA · 17:29",
+    "titulo": "TORRE 3 · RANGENDO",
+    "instrucao": "Aguardem instruções.",
+    "cor": [
+     200,
+     20,
+     40
+    ]
+   },
+   "legenda": "Na torre a 80 m, o parafuso de cima girava sozinho. E o rádio sabia. 🚡\nO Teleférico Parou · Parte 3 · história de suspense em partes onde VOCÊ decide\n\nE agora?\n✍️ RÁDIO: gastar a última barra do rádio perguntando quem é o canal 3 (e ficar sem rádio)\n✍️ LUZ: piscar o celular (12%) pro parque lá embaixo e pedir resgate pela torre do parafuso frouxo\nComenta uma palavra: RÁDIO ou LUZ 👇 A mais comentada decide a Parte 4.\n\nManda pra quem tem um apelido que só uma pessoa usa 🐦\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#suspense #teleferico #vocedecide",
+   "palavras": 120,
+   "cenas": 18,
+   "roteiro": [
+    "BIA: A torre tá balançando!",
+    "A cabine sete caiu.",
+    "Dois rádios. Duas ordens.",
+    "O canal três viu o tênis cair.",
+    "Você escolheu seguir pra torre.",
+    "Cinco e meia. Vocês chegaram na torre. Um metro quadrado.",
+    "O canal um: desçam.",
+    "TONICO: Não pisa na escada. O parafuso de cima tá frouxo.",
+    "Você olhou pra cima. Ele girava.",
+    "PAULO: Como ele sabe de parafuso?",
+    "TONICO: Porque eu apertei ele. Trinta anos atrás.",
+    "TONICO: Fica calma, passarinho. Já tô chegando.",
+    "BIA: Esse assobio... eu conheço.",
+    "PAULO: Chegando onde? Quem é você?",
+    "Silêncio. Só chiado.",
+    "PAULO: Minha cirurgia é às sete. Um menino me espera.",
+    "BIA: Segura minha mão. Eu seguro a sua.",
+    "Gasto o rádio pra perguntar quem ele é, ou pisco a luz pro parque? Comenta uma palavra: RÁDIO ou LUZ."
+   ],
+   "cenarios": [
+    "escuro",
+    "parque_diversoes",
+    "rio",
+    "teleferico"
+   ],
+   "script": {
+    "cover_text": "Ele apertou esse parafuso",
+    "faixa": "PARTE 3 · O assobio no rádio",
+    "banner": {
+     "remetente": "PARQUE SERRA ALTA · 17:29",
+     "titulo": "TORRE 3 · RANGENDO",
+     "instrucao": "Aguardem instruções.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "placar": {
+     "cor": [
+      30,
+      90,
+      200
+     ]
+    },
+    "opcoes": [
+     "RÁDIO: gastar a última barra do rádio perguntando quem é o canal 3",
+     "LUZ: piscar o celular (12%) pro parque e pedir resgate pela torre"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "PAULO",
+      "brows": "preocupado",
+      "mouth": "o"
+     },
+     {
+      "ref": "BIA",
+      "eyes": "arregalado",
+      "mouth": "o"
+     }
+    ],
+    "palavra_A": "RÁDIO",
+    "palavra_B": "LUZ",
+    "chamada": "Manda pra quem tem um apelido que só uma pessoa usa",
+    "cartao_escolha": {
+     "a": "RÁDIO",
+     "b": "LUZ",
+     "pergunta": "COMENTA UMA PALAVRA",
+     "palavra": true,
+     "v7": "tela dividida: A vermelho à esquerda 'RÁDIO', B azul à direita 'LUZ', palavra grande + 'COMENTA UMA PALAVRA'"
+    },
+    "caption": "Na torre a 80 m, o parafuso de cima girava sozinho. E o rádio sabia. 🚡\nO Teleférico Parou · Parte 3 · história de suspense em partes onde VOCÊ decide\n\nE agora?\n✍️ RÁDIO: gastar a última barra do rádio perguntando quem é o canal 3 (e ficar sem rádio)\n✍️ LUZ: piscar o celular (12%) pro parque lá embaixo e pedir resgate pela torre do parafuso frouxo\nComenta uma palavra: RÁDIO ou LUZ 👇 A mais comentada decide a Parte 4.\n\nManda pra quem tem um apelido que só uma pessoa usa 🐦\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#suspense #teleferico #vocedecide",
+    "scenes": [
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 12,
+       "moldura": false
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "A torre tá *balançando*!"
+       }
+      ]
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "caindo",
+       "y_queda": 1250
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CABINE 7 · CAIU",
+        "x": 640,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A cabine sete *caiu*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 4
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CANAL 1 x CANAL 3",
+        "x": 615,
+        "y": 1000,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Dois rádios. *Duas ordens*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 3
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "TÊNIS · NO RIO",
+        "x": 615,
+        "y": 1300,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "O canal três *viu* o tênis cair.",
+      "hold": -0.25
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 3,
+       "moldura": false
+      },
+      "cam": "pan_l",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "TORRE · 9 m",
+        "x": 470,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Você escolheu *seguir pra torre*.",
+      "hold": -0.25,
+      "v6": "fato da escolha (P2 teve 0 votos, <5: sem % nem contagem)"
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 6,
+       "moldura": false
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "PLATAFORMA · 1 m²",
+        "x": 470,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Cinco e meia. Vocês chegaram na torre. *Um metro quadrado*.",
+      "placar": "17:30 · ESPERA 30:00"
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "17:30 · RÁDIO CANAL 1",
+       "lines": [
+        "PARQUE: Ótimo, cabine oito.",
+        "!Agora DESÇAM a escada."
+       ]
+      },
+      "text": "O canal um: *desçam*.",
+      "sinal_errado": 1
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 7
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Não pisa na escada. *O parafuso de cima tá frouxo*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CANAL 3 · OPERADOR",
+        "x": 615,
+        "y": 950,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "placar": "17:31 · ESPERA 29:00"
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 5,
+       "moldura": false
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "PARAFUSO · GIRANDO SOZINHO",
+        "x": 470,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Você olhou pra cima. *Ele girava*.",
+      "sinal_errado": 2
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 13,
+       "moldura": false
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Como ele sabe *de parafuso*?"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CÂMERA NA TORRE · NENHUMA",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 11
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Porque eu apertei ele. *Trinta anos atrás*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CANAL 3 · 30 ANOS ATRÁS",
+        "x": 615,
+        "y": 950,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "sinal_errado": 3
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 9
+      },
+      "cam": "pan_l",
+      "tensao": true,
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Fica calma, *passarinho*. Já tô chegando."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CANAL 3 · ♪ ASSOBIO",
+        "x": 615,
+        "y": 950,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 14,
+       "moldura": false
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Esse assobio... *eu conheço*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PASSARINHO · SÓ UMA PESSOA ME CHAMA ASSIM",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 14,
+       "moldura": false
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Chegando *onde*? Quem é você?"
+       }
+      ],
+      "placar": "17:33 · ESPERA 27:00"
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "RÁDIO · CANAL 3",
+       "lines": [
+        "Bateria: ▮ 1 barra",
+        "!Sinal: chiando"
+       ]
+      },
+      "text": "Silêncio. *Só chiado*.",
+      "martelo": true
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 14,
+       "moldura": false
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Minha cirurgia é às sete. *Um menino me espera*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CIRURGIA · 19:00",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "v5": "vulnerabilidade do Paulo antes da escolha"
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 14,
+       "moldura": false
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Segura minha mão. *Eu seguro a sua*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "MÃO DA BIA · NA DO PAULO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "v5": "coragem da Bia"
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 2,
+       "moldura": false
+      },
+      "cam": "in",
+      "hook": true,
+      "etiquetas": [
+       {
+        "texto": "A · RÁDIO · última barra",
+        "x": 420,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · LUZ · celular 12%",
+        "x": 760,
+        "y": 1900,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "placar": "17:33 · ESPERA 27:00",
+      "text": "Gasto o rádio pra perguntar quem ele é, ou pisco a luz pro parque? Comenta uma palavra: *RÁDIO ou LUZ*."
+     }
+    ]
+   },
+   "momento_zoom_tensao": "gancho, cabine/torre descendo, parafuso, 'trinta anos atrás', 'Chegando onde?', chiado",
+   "cenas_relogio": "placar V2 'HH:MM · ESPERA MM:SS': 17:30 · ESPERA 30:00 → 17:31 · ESPERA 29:00 → 17:33 · ESPERA 27:00 → 17:33 · ESPERA 27:00; banner 17:29; celular RÁDIO CANAL 1 17:30; etiqueta CIRURGIA 19:00",
+   "cena_celular_papel": "rádio canal 1 na tela (17:30) + rádio canal 3 (1 barra, chiando)",
+   "placar_v2": {
+    "formato": "HH:MM · ESPERA MM:SS",
+    "cor": [
+     30,
+     90,
+     200
+    ],
+    "valores": [
+     "17:30 · ESPERA 30:00",
+     "17:31 · ESPERA 29:00",
+     "17:33 · ESPERA 27:00",
+     "17:33 · ESPERA 27:00"
+    ],
+    "fora": "cena 1 (banner) e cenas ANTERIORMENTE"
+   },
+   "objetos_v1": "cabine 7 · CANAL 1 x 3 · tênis no rio · altura 80→79 m / plataforma 1 m² · rádio canal 1 · parafuso torre 3 · câmera na torre: nenhuma · 30 anos atrás · ♪ assobio · passarinho · rádio 1 barra · cirurgia 19:00 · mão da Bia · etiquetas A/B",
+   "frases_martelo_v3": "'Silêncio. Só chiado.'; sinais empilhados: canal 1 contradiz, parafuso frouxo, 'eu apertei ele, trinta anos atrás'",
+   "detalhe_v4": "apelido 'passarinho' que só uma pessoa usa; cirurgia das 19h de um menino",
+   "momento_emocional_v5": "Paulo admite o medo pela cirurgia do menino e a Bia: 'Segura minha mão. Eu seguro a sua.'",
+   "resultado_v6": "P2 teve 0 votos (<5): só o fato da escolha na 4ª cena do ANTERIORMENTE",
+   "final": "Virada: o operador (quem sabe mais) apertou o parafuso da torre há 30 anos e chama a Bia de 'passarinho'; ela reconhece o assobio (sem dizer 'vô' — a revelação é na P5). Escolha RÁDIO x LUZ com custo; cartão V7.",
+   "gatilho_compartilhar": "Manda pra quem tem um apelido que só uma pessoa usa",
+   "cartao_final": {
+    "a": "RÁDIO",
+    "b": "LUZ",
+    "pergunta": "COMENTA UMA PALAVRA"
+   },
+   "capa": "O Teleférico Parou · Parte 3 — Ele apertou esse parafuso"
+  }
+ }
+}

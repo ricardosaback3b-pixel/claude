@@ -1026,7 +1026,10 @@
   },
   {
    "n": 3,
-   "status": "a_escrever"
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-06/1152.json",
+   "versao_padrao": "A",
+   "resumo": "Célia admite ter cortado a corda ('e cortaria de novo'); relógio dela: 62 mm/encosta risco alto; rio +70 cm; Marina revela que é jornalista e o caderno diz 'o guia sabia'; a encosta estala; Rafa pede desculpa. Votação AMARRA (desconfiar → Final B) x SOBE (confiar → Final A)."
   },
   {
    "n": 4,
@@ -1081,7 +1084,8 @@
   ],
   "como": "script.placar + cena.placar (tools/sobreposicoes.py); pílula no topo; fora da cena 1 e do ANTERIORMENTE",
   "desde": "P2 (3/12)",
-  "p2": "19:40·31% → 20:34·9%"
+  "p2": "19:40·31% → 20:34·9%",
+  "p3": "A: 20:36·9% → 20:58·6% · B (calou, noite avançou): 23:04·9% → 23:28·6%"
  },
  "votacao_por_palavra": {
   "desde": "P2 (3/12)",
@@ -1089,6 +1093,11 @@
   "p2": {
    "A": "CONTA",
    "B": "CALA"
+  },
+  "p3": {
+   "A": "AMARRA",
+   "B": "SOBE"
   }
- }
+ },
+ "arco_seguinte": "P4 (qui 10/12): consequência de AMARRA/SOBE; o deslizamento começa do outro lado; Marina e Rafa se acertam. P5: madrugada, a encosta cai (trilha/carro do outro lado) e a Célia conta do aviso que ninguém ouviu anos atrás. P6 FINAL FELIZ: helicóptero ao amanhecer; Célia heroína; Rafa assume o erro da ponte; Marina publica a reportagem com o Rafa ajudando."
 }

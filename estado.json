@@ -13,14 +13,14 @@
    "slug": "a-ponte-caida",
    "tipo": "votacao",
    "estilo": "cartela",
-   "proxima": "P3 dom 6/12 11:52",
+   "proxima": "P3 dom 6/12 11:52 (planejada) · depois P4 qui 10/12 17:52",
    "termina": "P6 sex 18/12 17:52"
   },
   {
    "slug": "o-teleferico-parou",
    "tipo": "votacao",
    "estilo": "andar",
-   "proxima": "P3 dom 6/12 17:52",
+   "proxima": "P3 dom 6/12 17:52 (planejada) · depois P4 sex 11/12 17:52",
    "termina": "P6 sáb 19/12 17:52"
   },
   {
@@ -255,7 +255,7 @@
   }
  ],
  "cronograma_semanal": {
-  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra)",
+  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ)",
   "posts": {
    "seg": [
     "17:52 série 2D"
@@ -355,8 +355,9 @@
     "14:52": {
      "historia": "a-carta-da-quarta-serie",
      "parte": 1,
-     "obs": "conto (criado na véspera)",
-     "ficha": "fabrica/2026-12-05/1452.json"
+     "obs": "conto remarcado pelo dono para qua 9/12 14:52 (não saiu em 5/12)",
+     "ficha": "fabrica/2026-12-05/1452.json",
+     "remarcado": "2026-12-09 14:52"
     },
     "17:52": {
      "historia": "linda-ate-sabado",
@@ -370,11 +371,15 @@
    "2026-12-06": {
     "11:52": {
      "historia": "a-ponte-caida",
-     "parte": 3
+     "parte": 3,
+     "ficha": "fabrica/2026-12-06/1152.json",
+     "obs": "votação por palavra AMARRA x SOBE"
     },
     "17:52": {
      "historia": "o-teleferico-parou",
-     "parte": 3
+     "parte": 3,
+     "ficha": "fabrica/2026-12-06/1752.json",
+     "obs": "votação por palavra RÁDIO x LUZ"
     }
    },
    "2026-12-07": {
@@ -391,9 +396,10 @@
    },
    "2026-12-09": {
     "14:52": {
-     "historia": "conto",
+     "historia": "a-carta-da-quarta-serie",
      "parte": 1,
-     "obs": "conto (criado na véspera)"
+     "obs": "conto remarcado de 5/12 (dono)",
+     "ficha": "fabrica/2026-12-09/1452.json"
     },
     "17:52": {
      "historia": "linda-ate-sabado",

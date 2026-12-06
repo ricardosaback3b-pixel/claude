@@ -1,0 +1,1280 @@
+{
+ "data": "2026-12-06",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12",
+ "teste_voto_palavra": true,
+ "criado_em": "2026-12-06T00:50:00Z",
+ "horario": "11:52",
+ "historia": "a-ponte-caida",
+ "titulo": "A Ponte Caída",
+ "parte": 3,
+ "votacao": true,
+ "tipo": "votacao",
+ "final": false,
+ "estilo": "cartela",
+ "versao_padrao": "A",
+ "palavra_A": "AMARRA",
+ "palavra_B": "SOBE",
+ "observacao": "Votos da P2 (media 18116469566338247) lidos em 5/12 ~21:50: 0 CONTA x 0 CALA (só o comentário fixado da conta). Padrão A (CONTA = a versão A desta ficha), sem dizer que ninguém votou; a Produção e a Publicação recontam (A = 'conta/🅰️/A', B = 'cala/🅱️/B'). Elenco travado (Rafa piper:cadu; Célia kokoro:pf_dora 0.88/0.9; Júnior kokoro:pm_alex 1.12/1.06; Marina kokoro:pf_dora 1.02/1.0). Estilo cartela, 1ª pessoa do Rafa. Revelações desta parte seguem a bíblia: Célia admite ter cortado (o PORQUÊ fica para a P6: só a pista do relógio 62 mm/encosta); Marina revela que é jornalista e que 'o guia sabia' (segredo do Rafa). Escolhas de confiar (SOBE) somam para o Final A; desconfiar (AMARRA) para o Final B; os dois finais são felizes. ANTERIORMENTE curto (4 cenas, ~5 s) porque a P2 teve pulo de 50%: a Produção deve manter cada cena ≤1,2 s.",
+ "contexto_antes_do_pedido": "pedido em ~43 s de ~45 s (só a escolha por palavra na última cena + cartão)",
+ "anteriormente": {
+  "ativo": true,
+  "cenas": [
+   "A ponte caiu. A corda, cortada.",
+   "O Júnior gravou. Casaco roxo.",
+   "Só a Dona Célia usa roxo.",
+   "Eu escolhi: contar. (A) / Eu escolhi: calar. (B)"
+  ],
+  "filtro": "sépia + faixa ANTERIORMENTE",
+  "duracao": "máx. 5 s"
+ },
+ "proxima_parte": "P4 qui 10/12 17:52",
+ "problemas": [],
+ "versoes": {
+  "A": {
+   "resumo": "Escolha A (CONTA): Rafa mostra o vídeo; a Célia admite 'fui eu, e cortaria de novo'; o relógio dela alerta 62 mm de chuva / encosta risco alto; o rio sobe 70 cm; cai o caderno da Marina ('laudo vencido · o guia sabia') e ela revela que é jornalista; a encosta estala; Rafa pede desculpa ao Júnior. Votação: AMARRA x SOBE.",
+   "banner": {
+    "remetente": "RELÓGIO DA DONA CÉLIA · 20:36",
+    "titulo": "CHUVA · 62 mm",
+    "instrucao": "Encosta: risco alto.",
+    "cor": [
+     200,
+     20,
+     40
+    ]
+   },
+   "legenda": "Ela cortou a corda. E disse que cortaria de novo. 🌧️🌉\nA Ponte Caída · Parte 3 · história de sobrevivência em partes onde VOCÊ decide\n\nO que o Rafa faz agora?\n✍️ AMARRA: prende as mãos da Dona Célia até o sol, mas ela é a única que conhece a serra\n✍️ SOBE: segue a Dona Célia 200 m morro acima no escuro, com a lanterna em 6% e a Marina machucada\nComenta uma palavra: AMARRA ou SOBE 👇 A mais comentada decide a Parte 4.\n\nManda pra quem sempre desconfia da pessoa errada 👀\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#suspense #sobrevivencia #historiaempartes",
+   "palavras": 124,
+   "cenas": 19,
+   "roteiro": [
+    "Eu mostrei o vídeo. E a Dona Célia nem negou.",
+    "A ponte caiu. A corda, cortada.",
+    "O Júnior gravou. Casaco roxo.",
+    "Só a Dona Célia usa roxo.",
+    "Eu escolhi: contar.",
+    "CELIA: Fui eu. E cortaria de novo.",
+    "JUNIOR: Você quase matou a gente!",
+    "CELIA: Quase. Do lado certo.",
+    "No relógio dela, um alerta. Sessenta e dois milímetros.",
+    "RAFA: Que encosta, Dona Célia?",
+    "Ela não respondeu. O rio, setenta centímetros acima.",
+    "A Marina tentou levantar. Caiu de novo.",
+    "Da mochila dela, caiu um caderno.",
+    "O guia sou eu.",
+    "MARINA: Eu não sou médica, Rafa. Sou jornalista.",
+    "Ela sabia. Desde o começo.",
+    "CELIA: Escuta. A encosta estalou.",
+    "RAFA: A ponte velha era culpa minha. Desculpa.",
+    "Ela quer subir agora. Amarro a Dona Célia, ou subo com ela? Comenta uma palavra: AMARRA ou SOBE."
+   ],
+   "cenarios": [
+    "escuro",
+    "floresta_noite",
+    "ponte",
+    "rio"
+   ],
+   "script": {
+    "cover_text": "Ela não negou",
+    "faixa": "PARTE 3 · O caderno da Marina",
+    "banner": {
+     "remetente": "RELÓGIO DA DONA CÉLIA · 20:36",
+     "titulo": "CHUVA · 62 mm",
+     "instrucao": "Encosta: risco alto.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "placar": {
+     "cor": [
+      40,
+      140,
+      70
+     ]
+    },
+    "opcoes": [
+     "AMARRA: prender as mãos da Dona Célia até o sol (ela é a única que conhece a serra)",
+     "SOBE: seguir a Dona Célia 200 m morro acima no escuro, lanterna 6%"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "RAFA",
+      "brows": "bravo",
+      "mouth": "o"
+     },
+     {
+      "ref": "CELIA",
+      "eyes": "arregalado",
+      "mouth": "o"
+     }
+    ],
+    "palavra_A": "AMARRA",
+    "palavra_B": "SOBE",
+    "chamada": "Manda pra quem sempre desconfia da pessoa errada",
+    "cartao_escolha": {
+     "a": "AMARRA",
+     "b": "SOBE",
+     "pergunta": "COMENTA UMA PALAVRA",
+     "palavra": true,
+     "v7": "tela dividida: A vermelho à esquerda 'AMARRA', B azul à direita 'SOBE', palavra grande + 'COMENTA UMA PALAVRA'"
+    },
+    "caption": "Ela cortou a corda. E disse que cortaria de novo. 🌧️🌉\nA Ponte Caída · Parte 3 · história de sobrevivência em partes onde VOCÊ decide\n\nO que o Rafa faz agora?\n✍️ AMARRA: prende as mãos da Dona Célia até o sol, mas ela é a única que conhece a serra\n✍️ SOBE: segue a Dona Célia 200 m morro acima no escuro, com a lanterna em 6% e a Marina machucada\nComenta uma palavra: AMARRA ou SOBE 👇 A mais comentada decide a Parte 4.\n\nManda pra quem sempre desconfia da pessoa errada 👀\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#suspense #sobrevivencia #historiaempartes",
+    "scenes": [
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "text": "Eu mostrei o vídeo. E a Dona Célia *nem negou*."
+     },
+     {
+      "bg": "ponte",
+      "bg_params": {
+       "hora": "noite",
+       "quebrada": true,
+       "neblina": true
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CORDA · CORTADA",
+        "x": 615,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A ponte caiu. A corda, *cortada*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "prop": {
+       "type": "celular",
+       "title": "VÍDEO · 16:47",
+       "lines": [
+        "Alguém na corda",
+        "!Casaco ROXO"
+       ]
+      },
+      "text": "O Júnior gravou. *Casaco roxo*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "pan_r",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "fechado",
+        "mouth": "sorriso"
+       }
+      ],
+      "text": "Só a Dona Célia usa *roxo*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "pan_l",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado"
+       }
+      ],
+      "text": "Eu escolhi: *contar*.",
+      "hold": -0.25,
+      "v6": "fato da escolha (P2 teve 0 votos, <5: sem % nem contagem)"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CELIA",
+        "texto": "Fui eu. *E cortaria de novo*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "FACA · NO BOLSO DELA",
+        "x": 540,
+        "y": 810,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "placar": "20:36 · LANTERNA 9%"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "JUNIOR",
+        "x": 0.3,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       },
+       {
+        "ref": "MARINA",
+        "x": 0.72,
+        "scale": 0.95,
+        "look": -1,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JUNIOR",
+        "texto": "Você quase *matou a gente*!"
+       }
+      ]
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "fechado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CELIA",
+        "texto": "Quase. *Do lado certo*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "71 ANOS · NA CHUVA",
+        "x": 540,
+        "y": 810,
+        "cor": [
+         120,
+         40,
+         160
+        ]
+       }
+      ],
+      "v4": "idade + chuva"
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "RELÓGIO DA CÉLIA · 20:41",
+       "lines": [
+        "Chuva hoje: 62 mm",
+        "!Encosta: risco ALTO"
+       ]
+      },
+      "text": "No relógio dela, um alerta. *Sessenta e dois milímetros*.",
+      "placar": "20:41 · LANTERNA 8%",
+      "sinal_errado": 1
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "RAFA",
+        "texto": "Que encosta, Dona Célia?"
+       }
+      ]
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true,
+       "neblina": true
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "RIO · +70 cm",
+        "x": 615,
+        "y": 1300,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Ela não respondeu. O rio, *setenta centímetros acima*.",
+      "placar": "20:47 · LANTERNA 7%",
+      "sinal_errado": 2
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "MARINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "look": -1,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TORNOZELO · ROXO",
+        "x": 540,
+        "y": 1750,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "A Marina tentou levantar. *Caiu de novo*."
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "prop": {
+       "type": "lista",
+       "title": "CADERNO · MARINA",
+       "lines": [
+        "Trilha Vento Ltda.",
+        "Ponte: laudo VENCIDO",
+        "!O guia sabia."
+       ]
+      },
+      "text": "Da mochila dela, caiu *um caderno*.",
+      "placar": "20:52 · LANTERNA 7%"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "text": "O guia *sou eu*.",
+      "martelo": true
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MARINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MARINA",
+        "texto": "Eu não sou médica, Rafa. *Sou jornalista*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CRACHÁ · IMPRENSA",
+        "x": 540,
+        "y": 810,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "text": "Ela sabia. *Desde o começo*.",
+      "martelo": true
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CELIA",
+        "texto": "Escuta. *A encosta estalou*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CRAC · DO OUTRO LADO",
+        "x": 540,
+        "y": 810,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "placar": "20:58 · LANTERNA 6%",
+      "sinal_errado": 3
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "JUNIOR",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "triste"
+       },
+       {
+        "ref": "RAFA",
+        "x": 0.72,
+        "scale": 0.95,
+        "look": -1,
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "RAFA",
+        "texto": "A ponte velha era culpa minha. *Desculpa*."
+       }
+      ],
+      "v5": "vulnerabilidade: Rafa assume o erro antes da escolha"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.3,
+        "scale": 0.9,
+        "eyes": "arregalado"
+       },
+       {
+        "ref": "MARINA",
+        "x": 0.72,
+        "scale": 0.9,
+        "look": -1,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "A · AMARRA · a única que conhece a serra",
+        "x": 540,
+        "y": 720,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · SOBE · 200 m no escuro, lanterna 6%",
+        "x": 540,
+        "y": 880,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "placar": "20:58 · LANTERNA 6%",
+      "text": "Ela quer subir agora. Amarro a Dona Célia, ou subo com ela? Comenta uma palavra: *AMARRA ou SOBE*."
+     }
+    ]
+   },
+   "momento_zoom_tensao": "gancho, relógio da Célia, rio +70 cm, 'O guia sou eu', 'Ela sabia', encosta estalou",
+   "cenas_relogio": "placar V2 'HH:MM · LANTERNA N%' nas cenas novas: 20:36 · LANTERNA 9% → 20:41 · LANTERNA 8% → 20:47 · LANTERNA 7% → 20:52 · LANTERNA 7% → 20:58 · LANTERNA 6% → 20:58 · LANTERNA 6%; banner do relógio; celular do relógio",
+   "cena_celular_papel": "relógio da Célia (62 mm · encosta risco ALTO) + caderno da Marina (laudo VENCIDO · o guia sabia)",
+   "placar_v2": {
+    "formato": "HH:MM · LANTERNA N%",
+    "cor": [
+     40,
+     140,
+     70
+    ],
+    "valores": [
+     "20:36 · LANTERNA 9%",
+     "20:41 · LANTERNA 8%",
+     "20:47 · LANTERNA 7%",
+     "20:52 · LANTERNA 7%",
+     "20:58 · LANTERNA 6%",
+     "20:58 · LANTERNA 6%"
+    ],
+    "fora": "cena 1 (banner) e cenas ANTERIORMENTE"
+   },
+   "objetos_v1": "corda cortada · celular VÍDEO 16:47 · faca · 71 ANOS · relógio 62 mm · RIO +70 cm · TORNOZELO ROXO · caderno · crachá IMPRENSA · CRAC · etiquetas A/B",
+   "frases_martelo_v3": "'O guia sou eu.' → 'Ela sabia. Desde o começo.'; sinais empilhados antes da chamada: 62 mm/risco alto, rio +70 cm, encosta estalou",
+   "detalhe_v4": "71 anos na chuva com a faca no bolso; caderno com 'o guia sabia'",
+   "momento_emocional_v5": "Rafa assume o erro da ponte e pede desculpa ao Júnior, logo antes da escolha",
+   "resultado_v6": "P2 teve 0 votos (<5): só o fato da escolha na 4ª cena do ANTERIORMENTE, sem % nem contagem",
+   "final": "Virada dupla: a Célia admite e não se arrepende (alguém que sabe mais: o relógio com 62 mm aponta o deslizamento); a Marina é jornalista e sabe que o Rafa sabia da ponte. A encosta estala. Escolha AMARRA x SOBE com custo; cartão V7.",
+   "gatilho_compartilhar": "Manda pra quem sempre desconfia da pessoa errada",
+   "cartao_final": {
+    "a": "AMARRA",
+    "b": "SOBE",
+    "pergunta": "COMENTA UMA PALAVRA"
+   },
+   "capa": "A Ponte Caída · Parte 3 — Ela não negou"
+  },
+  "B": {
+   "resumo": "Escolha B (CALA): às 23h a Célia some (só o casaco na pedra); Rafa a acha no rio com a faca, ouvindo a encosta; relógio dela: 62 mm / risco alto; ela admite 'fui eu, e cortaria de novo'; a Marina escreve no caderno ('laudo vencido · o guia sabia') e revela que é jornalista; a encosta estala; Rafa pede desculpa ao Júnior. Votação: AMARRA x SOBE.",
+   "banner": {
+    "remetente": "RELÓGIO DA DONA CÉLIA · 23:04",
+    "titulo": "CHUVA · 62 mm",
+    "instrucao": "Encosta: risco alto.",
+    "cor": [
+     200,
+     20,
+     40
+    ]
+   },
+   "legenda": "Às 23h ela sumiu. Achei a Dona Célia no rio, com a faca na mão. 🌧️🌉\nA Ponte Caída · Parte 3 · história de sobrevivência em partes onde VOCÊ decide\n\nO que o Rafa faz agora?\n✍️ AMARRA: prende as mãos da Dona Célia até o sol, mas ela é a única que conhece a serra\n✍️ SOBE: segue a Dona Célia 200 m morro acima no escuro, com a lanterna em 6% e a Marina machucada\nComenta uma palavra: AMARRA ou SOBE 👇 A mais comentada decide a Parte 4.\n\nManda pra quem sempre desconfia da pessoa errada 👀\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#suspense #sobrevivencia #historiaempartes",
+   "palavras": 127,
+   "cenas": 19,
+   "roteiro": [
+    "Eu calei. E às onze, a Dona Célia sumiu.",
+    "A ponte caiu. A corda, cortada.",
+    "O Júnior gravou. Casaco roxo.",
+    "Só a Dona Célia usa roxo.",
+    "Eu escolhi: calar.",
+    "Na pedra, só o casaco roxo. Vazio.",
+    "Desci até o rio. Setenta centímetros acima.",
+    "CELIA: Apaga essa luz. Escuta.",
+    "No relógio dela, um alerta. Sessenta e dois milímetros.",
+    "RAFA: Eu vi o vídeo. Foi você.",
+    "CELIA: Fui eu. E cortaria de novo.",
+    "Na volta, a Marina acordada. Escrevendo no escuro.",
+    "Li por cima do ombro dela.",
+    "O guia sou eu.",
+    "MARINA: Eu não sou médica, Rafa. Sou jornalista.",
+    "Ela sabia. Desde o começo.",
+    "CELIA: Escuta. A encosta estalou.",
+    "RAFA: A ponte velha era culpa minha. Desculpa.",
+    "Ela quer subir agora. Amarro a Dona Célia, ou subo com ela? Comenta uma palavra: AMARRA ou SOBE."
+   ],
+   "cenarios": [
+    "escuro",
+    "floresta_noite",
+    "ponte",
+    "rio"
+   ],
+   "script": {
+    "cover_text": "Ela não negou",
+    "faixa": "PARTE 3 · O caderno da Marina",
+    "banner": {
+     "remetente": "RELÓGIO DA DONA CÉLIA · 23:04",
+     "titulo": "CHUVA · 62 mm",
+     "instrucao": "Encosta: risco alto.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "placar": {
+     "cor": [
+      40,
+      140,
+      70
+     ]
+    },
+    "opcoes": [
+     "AMARRA: prender as mãos da Dona Célia até o sol (ela é a única que conhece a serra)",
+     "SOBE: seguir a Dona Célia 200 m morro acima no escuro, lanterna 6%"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "RAFA",
+      "brows": "bravo",
+      "mouth": "o"
+     },
+     {
+      "ref": "CELIA",
+      "eyes": "arregalado",
+      "mouth": "o"
+     }
+    ],
+    "palavra_A": "AMARRA",
+    "palavra_B": "SOBE",
+    "chamada": "Manda pra quem sempre desconfia da pessoa errada",
+    "cartao_escolha": {
+     "a": "AMARRA",
+     "b": "SOBE",
+     "pergunta": "COMENTA UMA PALAVRA",
+     "palavra": true,
+     "v7": "tela dividida: A vermelho à esquerda 'AMARRA', B azul à direita 'SOBE', palavra grande + 'COMENTA UMA PALAVRA'"
+    },
+    "caption": "Às 23h ela sumiu. Achei a Dona Célia no rio, com a faca na mão. 🌧️🌉\nA Ponte Caída · Parte 3 · história de sobrevivência em partes onde VOCÊ decide\n\nO que o Rafa faz agora?\n✍️ AMARRA: prende as mãos da Dona Célia até o sol, mas ela é a única que conhece a serra\n✍️ SOBE: segue a Dona Célia 200 m morro acima no escuro, com a lanterna em 6% e a Marina machucada\nComenta uma palavra: AMARRA ou SOBE 👇 A mais comentada decide a Parte 4.\n\nManda pra quem sempre desconfia da pessoa errada 👀\n\nSegue @mundoemhistorias pra não perder a Parte 4 🔔\n\n#suspense #sobrevivencia #historiaempartes",
+    "scenes": [
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "text": "Eu calei. E às onze, a Dona Célia *sumiu*."
+     },
+     {
+      "bg": "ponte",
+      "bg_params": {
+       "hora": "noite",
+       "quebrada": true,
+       "neblina": true
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CORDA · CORTADA",
+        "x": 615,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A ponte caiu. A corda, *cortada*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "prop": {
+       "type": "celular",
+       "title": "VÍDEO · 16:47",
+       "lines": [
+        "Alguém na corda",
+        "!Casaco ROXO"
+       ]
+      },
+      "text": "O Júnior gravou. *Casaco roxo*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "pan_r",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "fechado",
+        "mouth": "sorriso"
+       }
+      ],
+      "text": "Só a Dona Célia usa *roxo*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "pan_l",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado"
+       }
+      ],
+      "text": "Eu escolhi: *calar*.",
+      "hold": -0.25,
+      "v6": "fato da escolha (P2 teve 0 votos, <5: sem % nem contagem)"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "pan_r",
+      "etiquetas": [
+       {
+        "texto": "CASACO ROXO · SEM NINGUÉM",
+        "x": 540,
+        "y": 1500,
+        "cor": [
+         120,
+         40,
+         160
+        ]
+       }
+      ],
+      "text": "Na pedra, só o casaco roxo. *Vazio*.",
+      "placar": "23:04 · LANTERNA 9%"
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true,
+       "neblina": true
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "RIO · +70 cm",
+        "x": 615,
+        "y": 1300,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Desci até o rio. *Setenta centímetros acima*.",
+      "placar": "23:09 · LANTERNA 8%",
+      "sinal_errado": 1
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CELIA",
+        "texto": "Apaga essa luz. *Escuta*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "FACA · NA MÃO DELA",
+        "x": 540,
+        "y": 810,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "RELÓGIO DA CÉLIA · 23:11",
+       "lines": [
+        "Chuva hoje: 62 mm",
+        "!Encosta: risco ALTO"
+       ]
+      },
+      "text": "No relógio dela, um alerta. *Sessenta e dois milímetros*.",
+      "sinal_errado": 2
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "RAFA",
+        "texto": "Eu vi o vídeo. *Foi você*."
+       }
+      ]
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "fechado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CELIA",
+        "texto": "Fui eu. *E cortaria de novo*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "71 ANOS · NA CHUVA",
+        "x": 540,
+        "y": 810,
+        "cor": [
+         120,
+         40,
+         160
+        ]
+       }
+      ],
+      "placar": "23:15 · LANTERNA 7%"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "MARINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "look": -1,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TORNOZELO · ROXO",
+        "x": 540,
+        "y": 1750,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Na volta, a Marina acordada. *Escrevendo no escuro*."
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "prop": {
+       "type": "lista",
+       "title": "CADERNO · MARINA",
+       "lines": [
+        "Trilha Vento Ltda.",
+        "Ponte: laudo VENCIDO",
+        "!O guia sabia."
+       ]
+      },
+      "text": "Li por cima do ombro *dela*.",
+      "placar": "23:21 · LANTERNA 7%"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "text": "O guia *sou eu*.",
+      "martelo": true
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MARINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MARINA",
+        "texto": "Eu não sou médica, Rafa. *Sou jornalista*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CRACHÁ · IMPRENSA",
+        "x": 540,
+        "y": 810,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "text": "Ela sabia. *Desde o começo*.",
+      "martelo": true
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CELIA",
+        "texto": "Escuta. *A encosta estalou*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CRAC · DO OUTRO LADO",
+        "x": 540,
+        "y": 810,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "placar": "23:28 · LANTERNA 6%",
+      "sinal_errado": 3
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "JUNIOR",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "triste"
+       },
+       {
+        "ref": "RAFA",
+        "x": 0.72,
+        "scale": 0.95,
+        "look": -1,
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "RAFA",
+        "texto": "A ponte velha era culpa minha. *Desculpa*."
+       }
+      ],
+      "v5": "vulnerabilidade: Rafa assume o erro antes da escolha"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.3,
+        "scale": 0.9,
+        "eyes": "arregalado"
+       },
+       {
+        "ref": "MARINA",
+        "x": 0.72,
+        "scale": 0.9,
+        "look": -1,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "A · AMARRA · a única que conhece a serra",
+        "x": 540,
+        "y": 720,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · SOBE · 200 m no escuro, lanterna 6%",
+        "x": 540,
+        "y": 880,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "placar": "23:28 · LANTERNA 6%",
+      "text": "Ela quer subir agora. Amarro a Dona Célia, ou subo com ela? Comenta uma palavra: *AMARRA ou SOBE*."
+     }
+    ]
+   },
+   "momento_zoom_tensao": "gancho, relógio da Célia, rio +70 cm, 'O guia sou eu', 'Ela sabia', encosta estalou",
+   "cenas_relogio": "placar V2 'HH:MM · LANTERNA N%' nas cenas novas: 23:04 · LANTERNA 9% → 23:09 · LANTERNA 8% → 23:15 · LANTERNA 7% → 23:21 · LANTERNA 7% → 23:28 · LANTERNA 6% → 23:28 · LANTERNA 6%; banner do relógio; celular do relógio",
+   "cena_celular_papel": "relógio da Célia (62 mm · encosta risco ALTO) + caderno da Marina (laudo VENCIDO · o guia sabia)",
+   "placar_v2": {
+    "formato": "HH:MM · LANTERNA N%",
+    "cor": [
+     40,
+     140,
+     70
+    ],
+    "valores": [
+     "23:04 · LANTERNA 9%",
+     "23:09 · LANTERNA 8%",
+     "23:15 · LANTERNA 7%",
+     "23:21 · LANTERNA 7%",
+     "23:28 · LANTERNA 6%",
+     "23:28 · LANTERNA 6%"
+    ],
+    "fora": "cena 1 (banner) e cenas ANTERIORMENTE"
+   },
+   "objetos_v1": "corda cortada · celular VÍDEO 16:47 · faca · 71 ANOS · relógio 62 mm · RIO +70 cm · TORNOZELO ROXO · caderno · crachá IMPRENSA · CRAC · etiquetas A/B",
+   "frases_martelo_v3": "'O guia sou eu.' → 'Ela sabia. Desde o começo.'; sinais empilhados antes da chamada: 62 mm/risco alto, rio +70 cm, encosta estalou",
+   "detalhe_v4": "71 anos na chuva com a faca no bolso; caderno com 'o guia sabia'",
+   "momento_emocional_v5": "Rafa assume o erro da ponte e pede desculpa ao Júnior, logo antes da escolha",
+   "resultado_v6": "P2 teve 0 votos (<5): só o fato da escolha na 4ª cena do ANTERIORMENTE, sem % nem contagem",
+   "final": "Virada dupla: a Célia admite e não se arrepende (alguém que sabe mais: o relógio com 62 mm aponta o deslizamento); a Marina é jornalista e sabe que o Rafa sabia da ponte. A encosta estala. Escolha AMARRA x SOBE com custo; cartão V7.",
+   "gatilho_compartilhar": "Manda pra quem sempre desconfia da pessoa errada",
+   "cartao_final": {
+    "a": "AMARRA",
+    "b": "SOBE",
+    "pergunta": "COMENTA UMA PALAVRA"
+   },
+   "capa": "A Ponte Caída · Parte 3 — Ela não negou"
+  }
+ }
+}

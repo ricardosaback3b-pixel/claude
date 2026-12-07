@@ -1,7 +1,7 @@
 {
  "data": "2026-12-07",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V4 2/12",
  "criado_em": "2026-12-07T00:50:00Z",
  "horario": "17:52",
@@ -14,8 +14,10 @@
  "estilo": "andar",
  "versao_padrao": "A",
  "observacao": "Calendário: seg 7/12 17:52 Ônibus P4 (P3 publicada em 4/12 17:54). Elenco travado, sem personagem novo: LIA kokoro:pf_dora 1.0/1.0; IVO kokoro:pm_santa 0.94/0.92; MOTORISTA piper:jeff 0.93/0.86 (escuro até tirar o quepe); LIA_VELHA mix pf_dora*0.8+pm_santa*0.2 0.95/0.88 (estreia na tela: revelação da bíblia, 'motorista = Lia 40 anos mais velha'); MENINA kokoro:pf_dora 1.08/1.08; BIA mix pf_dora*0.85+pm_alex*0.15 1.05/1.0 (1ª fala). Placar V2 no formato de historia.json > placar. Use script.aviso_fim/etiquetas_fixas como na P3. Na P5 (sáb 12/12 11:52) a menina se revela e a Lia tenta contar a verdade; P6 (qua 16/12) final feliz da bíblia.",
- "problemas": [],
- "contexto_antes_do_pedido": "pedido em ~56 s de ~60 s (só a chamada 'Comenta PARTE CINCO...' na última cena; sem curtida/saldo)",
+ "problemas": [
+  "Aviso (não bloqueia): 127 palavras faladas, abaixo de 190, aceito pela REFERÊNCIA VIRAL 25/11 (R6, 51,3 s). Atenção: render_part.py sozinho NÃO aplica banner/placar/etiquetas/ANTERIORMENTE/aviso_fim (cartão sai com \"Chega em até 24h\"); use sempre python3 tools/sobreposicoes.py <slug> <n>."
+ ],
+ "contexto_antes_do_pedido": "pedido em ~48 s de 51,3 s (só a chamada \"Comenta PARTE CINCO...\" na última cena; sem curtida/saldo; cartão final \"Ative o sininho\", sem 24h/amanhã)",
  "anteriormente": {
   "ativo": true,
   "cenas": [
@@ -25,7 +27,8 @@
    "Ignorei *dezessete* ligações da minha irmã."
   ],
   "filtro": "sépia + faixa ANTERIORMENTE",
-  "duracao": "máx. 5 s (hold -0,32 como na P3)"
+  "duracao": "máx. 5 s (hold -0,32 como na P3)",
+  "texto_aplicado": "cenas 2–5 em sépia com faixa ANTERIORMENTE (~4,6 s)"
  },
  "versoes": {
   "A": {
@@ -173,7 +176,7 @@
      },
      {
       "bg": "escuro",
-      "cam": "zoom_forte",
+      "cam": "in",
       "anteriormente": true,
       "hold": -0.32,
       "prop": {
@@ -345,7 +348,7 @@
        {
         "texto": "RUA NOVE · SAÍDA",
         "x": 540,
-        "y": 700,
+        "y": 1150,
         "cor": [
          120,
          40,
@@ -557,10 +560,12 @@
       "tensao": true,
       "chars": [
        {
-        "ref": "MOTORISTA",
+        "ref": "LIA",
         "enquadramento": "busto",
         "x": 0.5,
-        "scale": 0.9
+        "scale": 0.9,
+        "eyes": "arregalado",
+        "mouth": "o"
        }
       ],
       "etiquetas": [
@@ -666,12 +671,44 @@
     ],
     "etiquetas_fixas": true,
     "aviso_fim": "Ative o sininho pra não perder"
-   }
+   },
+   "video": "videos/ultimo-onibus/parte4.mp4",
+   "capa": "videos/ultimo-onibus/capa4.jpg",
+   "duracao": 51.3,
+   "roteiro_final": [
+    "Meia-noite e quarenta e um. Minha irmã *não me reconhece*.",
+    "Subi num ônibus *sem número*.",
+    "Na lista, *o meu nome*.",
+    "Uma menina: *desce na quatro*.",
+    "Ignorei *dezessete* ligações da minha irmã.",
+    "LIA: Bia! *Sou eu*, a Lia!",
+    "BIA: Desculpa... *quem é você*?",
+    "No celular dela, a mensagem que eu *nunca abri*.",
+    "IVO: Ela esqueceu porque você *escondeu*.",
+    "O letreiro piscou. *Parada quatro*.",
+    "A porta abriu. Lá fora, *a Rua Nove*. Amanhecendo.",
+    "MENINA: *Agora!* Desce sozinha!",
+    "LIA: E a *minha irmã*?",
+    "MENINA: Ela *não pode*. Ela não lembra.",
+    "Três. *Dois*.",
+    "LIA: Eu *não vou* sem ela.",
+    "A porta *bateu*.",
+    "MOTORISTA: Boa escolha, moça. *Eu não fiz*.",
+    "Ele tirou o quepe. *Pela primeira vez*.",
+    "O rosto era *o meu*.",
+    "LIA_VELHA: Eu desci na quatro. *Sozinha*.",
+    "E a menina do bilhete? Comenta PARTE CINCO pra saber *quem ela é*."
+   ]
   }
  },
  "em_breve": {
   "postado_em": "2026-12-07T07:19:00-03:00",
   "imagem": "videos/ultimo-onibus/embreve4.jpg",
   "media_id": "18050009273684582"
- }
+ },
+ "produzido_em": "2026-12-07T17:15:00Z",
+ "placar_parcial": "não se aplica (sem votação)",
+ "regras_virais": "Roteiro do Planejamento já cumpria regras 1–8 e R1–R8 (banner 0,0 s, falas curtas, câmera em movimento, relógio/placar em várias cenas, celular legível, virada do motorista, chamada PARTE CINCO, Manda pra quem). Produção: cena 4 com cam \"in\" (cenas 3 e 4 eram iguais); cena 19 (\"tirou o quepe\") passou a mostrar a reação da Lia em vez do motorista ainda de quepe (imagem contradizia a narração); etiqueta RUA NOVE da cena 11 descida (sobrepunha PORTA ABERTA). Renderizado com tools/sobreposicoes.py (banner, placar, etiquetas, ANTERIORMENTE, aviso_fim).",
+ "estilo_v1_v7": "V1 aplicado (etiquetas/objetos em quase todas as cenas); V2 aplicado (placar 00:41·PARADA 3 → 00:50·PARADA 5); V3 aplicado (Três. Dois. / A porta bateu. / O rosto era o meu.); V4 aplicado (mensagem 23:58 não lida, contador da porta); V5, V6, V7 não se aplicam (sem votação/META)",
+ "resultado_cedo": "não se aplica (não é META)"
 }

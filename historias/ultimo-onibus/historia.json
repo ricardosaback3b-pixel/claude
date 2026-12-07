@@ -1037,7 +1037,7 @@
   },
   {
    "n": 4,
-   "status": "planejada",
+   "status": "publicada",
    "script": {
     "cover_text": "Ela não lembra de mim",
     "faixa": "PARTE 4 · Ela não lembra de mim",
@@ -1594,7 +1594,9 @@
     "aviso_fim": "Ative o sininho pra não perder"
    },
    "ficha": "fabrica/2026-12-07/1752.json",
-   "resumo": "Bia entra sem memória; mensagem 'Atende. É sobre o pai.' nunca aberta; na Parada 4 a Lia fica pela irmã; o motorista tira o quepe: é a Lia 40 anos mais velha, que desceu sozinha na quatro."
+   "resumo": "Bia entra sem memória; mensagem 'Atende. É sobre o pai.' nunca aberta; na Parada 4 a Lia fica pela irmã; o motorista tira o quepe: é a Lia 40 anos mais velha, que desceu sozinha na quatro.",
+   "media_id": "18121723417802587",
+   "publicada_em": "2026-12-07T20:55:27Z"
   },
   {
    "n": 5,

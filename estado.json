@@ -27,7 +27,7 @@
    "slug": "ultimo-onibus",
    "tipo": "continua",
    "estilo": "andar",
-   "proxima": "P4 seg 7/12 17:52",
+   "proxima": "P5 sáb 12/12 11:52",
    "termina": "P6 sex 18/12 11:52"
   },
   {
@@ -224,6 +224,12 @@
    "slug": "o-teleferico-parou",
    "parte": 3,
    "media_id": "17966563632252605"
+  },
+  {
+   "quando": "2026-12-07T20:55:27Z",
+   "slug": "ultimo-onibus",
+   "parte": 4,
+   "media_id": "18121723417802587"
   }
  ],
  "ultimo_estilo": "andar",
@@ -402,7 +408,9 @@
      "historia": "ultimo-onibus",
      "parte": 4,
      "ficha": "fabrica/2026-12-07/1752.json",
-     "obs": "revelação do motorista (Lia mais velha)"
+     "obs": "revelação do motorista (Lia mais velha)",
+     "publicado": true,
+     "media_id": "18121723417802587"
     }
    },
    "2026-12-08": {

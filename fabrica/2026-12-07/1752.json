@@ -1,7 +1,7 @@
 {
  "data": "2026-12-07",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V4 2/12",
  "criado_em": "2026-12-07T00:50:00Z",
  "horario": "17:52",
@@ -757,5 +757,9 @@
    "e": 1
   },
   "motivo": "Banner PASSAGEIRA NOVA + close da Lia com fala em 0,0 s; gancho pessoal com hora; cortes de 1,5–3 s com objeto/etiqueta e câmera em movimento; placar e contador da porta; virada forte (motorista = Lia mais velha). e=1: 'Manda pra quem tem uma mensagem que nunca abriu' é razoável mas sem momento de envio forte no vídeo. Antes da correção: 8 (c=1 pelo recap de 7,2 s)."
- }
+ },
+ "versao_escolhida": "A",
+ "placar": "não se aplica (sem votação)",
+ "media_id": "18121723417802587",
+ "publicado_em": "2026-12-07T20:55:27Z"
 }

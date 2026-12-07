@@ -320,105 +320,100 @@
    {
     "cena": 2,
     "personagem": "LIA",
-    "texto": "Subi num ônibus *sem número*."
+    "texto": "No ônibus sem número, *meu nome*."
    },
    {
     "cena": 3,
     "personagem": "LIA",
-    "texto": "Na lista, *o meu nome*."
+    "texto": "Bilhete: *desce na quatro*."
    },
    {
     "cena": 4,
     "personagem": "LIA",
-    "texto": "Uma menina: *desce na quatro*."
+    "texto": "Ignorei *dezessete* ligações."
    },
    {
     "cena": 5,
     "personagem": "LIA",
-    "texto": "Ignorei *dezessete* ligações da minha irmã."
-   },
-   {
-    "cena": 6,
-    "personagem": "LIA",
     "texto": "Bia! *Sou eu*, a Lia!"
    },
    {
-    "cena": 7,
+    "cena": 6,
     "personagem": "BIA",
     "texto": "Desculpa... *quem é você*?"
    },
    {
-    "cena": 8,
+    "cena": 7,
     "personagem": "LIA",
     "texto": "No celular dela, a mensagem que eu *nunca abri*."
    },
    {
-    "cena": 9,
+    "cena": 8,
     "personagem": "IVO",
     "texto": "Ela esqueceu porque você *escondeu*."
    },
    {
-    "cena": 10,
+    "cena": 9,
     "personagem": "LIA",
     "texto": "O letreiro piscou. *Parada quatro*."
    },
    {
-    "cena": 11,
+    "cena": 10,
     "personagem": "LIA",
     "texto": "A porta abriu. Lá fora, *a Rua Nove*. Amanhecendo."
    },
    {
-    "cena": 12,
+    "cena": 11,
     "personagem": "MENINA",
     "texto": "*Agora!* Desce sozinha!"
    },
    {
-    "cena": 13,
+    "cena": 12,
     "personagem": "LIA",
     "texto": "E a *minha irmã*?"
    },
    {
-    "cena": 14,
+    "cena": 13,
     "personagem": "MENINA",
     "texto": "Ela *não pode*. Ela não lembra."
    },
    {
-    "cena": 15,
+    "cena": 14,
     "personagem": "LIA",
     "texto": "Três. *Dois*."
    },
    {
-    "cena": 16,
+    "cena": 15,
     "personagem": "LIA",
     "texto": "Eu *não vou* sem ela."
    },
    {
-    "cena": 17,
+    "cena": 16,
     "personagem": "LIA",
     "texto": "A porta *bateu*."
    },
    {
-    "cena": 18,
+    "cena": 17,
     "personagem": "MOTORISTA",
     "texto": "Boa escolha, moça. *Eu não fiz*."
    },
    {
-    "cena": 19,
+    "cena": 18,
     "personagem": "LIA",
     "texto": "Ele tirou o quepe. *Pela primeira vez*."
    },
    {
-    "cena": 20,
+    "cena": 19,
     "personagem": "LIA",
     "texto": "O rosto era *o meu*."
    },
    {
-    "cena": 21,
+    "cena": 20,
     "personagem": "LIA_VELHA",
     "texto": "Eu desci na quatro. *Sozinha*."
    },
    {
-    "cena": 22,
+    "cena": 21,
     "personagem": "LIA",
     "texto": "E a menina do bilhete? Comenta PARTE CINCO pra saber *quem ela é*."
    }

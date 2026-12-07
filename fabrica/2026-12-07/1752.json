@@ -1,7 +1,7 @@
 {
  "data": "2026-12-07",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V4 2/12",
  "criado_em": "2026-12-07T00:50:00Z",
  "horario": "17:52",
@@ -17,23 +17,22 @@
  "problemas": [
   "Aviso (não bloqueia): 127 palavras faladas, abaixo de 190, aceito pela REFERÊNCIA VIRAL 25/11 (R6, 51,3 s). Atenção: render_part.py sozinho NÃO aplica banner/placar/etiquetas/ANTERIORMENTE/aviso_fim (cartão sai com \"Chega em até 24h\"); use sempre python3 tools/sobreposicoes.py <slug> <n>."
  ],
- "contexto_antes_do_pedido": "pedido em ~48 s de 51,3 s (só a chamada \"Comenta PARTE CINCO...\" na última cena; sem curtida/saldo; cartão final \"Ative o sininho\", sem 24h/amanhã)",
+ "contexto_antes_do_pedido": "ok, pedido em 42,0 s de 49,0 s (só a chamada 'Comenta PARTE CINCO' na última cena; cartão sem 24h/amanhã)",
  "anteriormente": {
   "ativo": true,
   "cenas": [
-   "Subi num ônibus *sem número*.",
-   "Na lista, *o meu nome*.",
-   "Uma menina: *desce na quatro*.",
-   "Ignorei *dezessete* ligações da minha irmã."
+   "No ônibus sem número, *meu nome*.",
+   "Bilhete: *desce na quatro*.",
+   "Ignorei *dezessete* ligações."
   ],
   "filtro": "sépia + faixa ANTERIORMENTE",
   "duracao": "máx. 5 s (hold -0,32 como na P3)",
-  "texto_aplicado": "cenas 2–5 em sépia com faixa ANTERIORMENTE (~4,6 s)"
+  "texto_aplicado": "cenas 2–4 em sépia com faixa ANTERIORMENTE (3,6→8,5 s = 4,9 s)"
  },
  "versoes": {
   "A": {
    "resumo": "A Bia entrou no ônibus sem memória e não reconhece a Lia; no celular dela está a mensagem que a Lia nunca abriu ('Atende. É sobre o pai.'); na Parada 4 a porta abre para a Rua Nove amanhecendo e a menina manda a Lia descer sozinha, mas a Lia fica pela irmã; a porta fecha e o motorista tira o quepe: é a própria Lia, 40 anos mais velha, que desceu sozinha na quatro.",
-   "anteriormente": "cenas 2–5 (sépia, hold -0,32, ~4,6–5 s): ônibus sem número · na lista, o meu nome · bilhete 'desce na quatro' · 17 ligações ignoradas da irmã",
+   "anteriormente": "cenas 2–4 (sépia, hold -0,42, 4,9 s: 3,6→8,5 s): no ônibus sem número, meu nome · bilhete 'desce na quatro' · 17 ligações ignoradas (etiqueta BIA · 17 CHAMADAS)",
    "banner": {
     "remetente": "ÔNIBUS SEM NÚMERO · 00:41",
     "titulo": "PASSAGEIRA NOVA",
@@ -79,8 +78,8 @@
     "quarto_noite",
     "rua_amanhecer (window: dentro do ônibus olhando pra fora)"
    ],
-   "cenas": 22,
-   "palavras": 127,
+   "cenas": 21,
+   "palavras": 119,
    "roteiro": [
     "Meia-noite e quarenta e um. Minha irmã *não me reconhece*.",
     "Subi num ônibus *sem número*.",
@@ -146,22 +145,10 @@
       "text": "Meia-noite e quarenta e um. Minha irmã *não me reconhece*."
      },
      {
-      "bg": "rua_noite",
-      "cam": "in",
-      "anteriormente": true,
-      "hold": -0.32,
-      "prop": {
-       "type": "placa",
-       "title": "00:00",
-       "y": 760
-      },
-      "text": "Subi num ônibus *sem número*."
-     },
-     {
       "bg": "escuro",
       "cam": "zoom_forte",
       "anteriormente": true,
-      "hold": -0.32,
+      "hold": -0.42,
       "prop": {
        "type": "lista",
        "title": "PASSAGEIROS",
@@ -170,15 +157,15 @@
         "Tião - desceu",
         "!LIA - 23/11"
        ],
-       "y": 640
+       "y": 760
       },
-      "text": "Na lista, *o meu nome*."
+      "text": "No ônibus sem número, *meu nome*."
      },
      {
       "bg": "escuro",
       "cam": "in",
       "anteriormente": true,
-      "hold": -0.32,
+      "hold": -0.42,
       "prop": {
        "type": "bilhete",
        "lines": [
@@ -187,18 +174,18 @@
        ],
        "y": 700
       },
-      "text": "Uma menina: *desce na quatro*."
+      "text": "Bilhete: *desce na quatro*."
      },
      {
       "bg": "quarto_noite",
       "cam": "pan_r",
       "anteriormente": true,
-      "hold": -0.32,
+      "hold": -0.42,
       "etiquetas": [
        {
         "texto": "BIA · 17 CHAMADAS",
         "x": 540,
-        "y": 520,
+        "y": 1150,
         "cor": [
          200,
          20,
@@ -206,7 +193,7 @@
         ]
        }
       ],
-      "text": "Ignorei *dezessete* ligações da minha irmã."
+      "text": "Ignorei *dezessete* ligações."
      },
      {
       "bg": "onibus_dentro",
@@ -674,13 +661,12 @@
    },
    "video": "videos/ultimo-onibus/parte4.mp4",
    "capa": "videos/ultimo-onibus/capa4.jpg",
-   "duracao": 51.3,
+   "duracao": 49.0,
    "roteiro_final": [
     "Meia-noite e quarenta e um. Minha irmã *não me reconhece*.",
-    "Subi num ônibus *sem número*.",
-    "Na lista, *o meu nome*.",
-    "Uma menina: *desce na quatro*.",
-    "Ignorei *dezessete* ligações da minha irmã.",
+    "No ônibus sem número, *meu nome*.",
+    "Bilhete: *desce na quatro*.",
+    "Ignorei *dezessete* ligações.",
     "LIA: Bia! *Sou eu*, a Lia!",
     "BIA: Desculpa... *quem é você*?",
     "No celular dela, a mensagem que eu *nunca abri*.",
@@ -709,6 +695,67 @@
  "produzido_em": "2026-12-07T17:15:00Z",
  "placar_parcial": "não se aplica (sem votação)",
  "regras_virais": "Roteiro do Planejamento já cumpria regras 1–8 e R1–R8 (banner 0,0 s, falas curtas, câmera em movimento, relógio/placar em várias cenas, celular legível, virada do motorista, chamada PARTE CINCO, Manda pra quem). Produção: cena 4 com cam \"in\" (cenas 3 e 4 eram iguais); cena 19 (\"tirou o quepe\") passou a mostrar a reação da Lia em vez do motorista ainda de quepe (imagem contradizia a narração); etiqueta RUA NOVE da cena 11 descida (sobrepunha PORTA ABERTA). Renderizado com tools/sobreposicoes.py (banner, placar, etiquetas, ANTERIORMENTE, aviso_fim).",
- "estilo_v1_v7": "V1 aplicado (etiquetas/objetos em quase todas as cenas); V2 aplicado (placar 00:41·PARADA 3 → 00:50·PARADA 5); V3 aplicado (Três. Dois. / A porta bateu. / O rosto era o meu.); V4 aplicado (mensagem 23:58 não lida, contador da porta); V5, V6, V7 não se aplicam (sem votação/META)",
- "resultado_cedo": "não se aplica (não é META)"
+ "estilo_v1_v7": {
+  "V1": "corrigido (etiqueta 17 CHAMADAS no recap; objeto/etiqueta em todas as cenas)",
+  "V2": "ok (00:41·PARADA 3 → 00:50·PARADA 5)",
+  "V3": "ok (Três. Dois. / A porta bateu. / O rosto era o meu.)",
+  "V4": "ok (mensagem 23:58 não lida, contador da porta 10→6→3 s)",
+  "V5": "não se aplica",
+  "V6": "não se aplica",
+  "V7": "não se aplica"
+ },
+ "resultado_cedo": "não se aplica (não é META)",
+ "controle_qualidade": {
+  "revisado_em": "2026-12-07T19:55:00Z",
+  "correcoes": [
+   "ANTERIORMENTE tinha 7,2 s (3,6→10,75 s), acima do máx. de 5 s: cena 'Subi num ônibus sem número' (placa 00:00) unida à da lista ('No ônibus sem número, *meu nome*.'), narração encurtada ('Bilhete: *desce na quatro*.', 'Ignorei *dezessete* ligações.') e hold -0,42 → 4,9 s. Fatos iguais; 22→21 cenas.",
+   "Etiqueta 'BIA · 17 CHAMADAS' não aparecia no recap (sobreposicoes.py ignorava etiquetas_fixas em cenas anteriormente): corrigido no tools/sobreposicoes.py e etiqueta posta sobre a parede do quarto (y 1150), sem cobrir a faixa; lista PASSAGEIROS descida (y 760) para não ficar sob a faixa.",
+   "Re-renderizado com tools/sobreposicoes.py (49,0 s)."
+  ],
+  "checado": [
+   "ficha x cartaz embreve4 x capa4 (nome, Parte 4, Lia de moletom roxo)",
+   "personagens == personagens_travados, vozes da trava (preparar ok)",
+   "checar_catalogos ok",
+   "coerência com P3 (00:39 PARADA 3 → 00:41; Bia de moletom rosa entrou na P3; bilhete Parada 4; 17 ligações) e bíblia (motorista = Lia 40 anos depois)",
+   "calendário: seg 7/12 17:52 Ônibus P4; P5 sáb 12/12 → sem 24h/amanhã; cartão 'Ative o sininho'",
+   "áudio: tem áudio, 49,0 s, sem silêncio ≥1 s",
+   "cenários: ônibus por dentro, quarto, rua amanhecendo pela janela (dentro do ônibus), 3 escuros (lista, bilhete, celular)",
+   "links raw 200 (vídeo e capa)",
+   "boca/olhos ok na folha; motorista escuro até o quepe"
+  ]
+ },
+ "anteriormente_ok": "corrigido: 7,2 s → 4,9 s, depois do gancho (3,6 s), 3 cenas sépia com faixa",
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (placar + contador da porta + celular 23:58)",
+  "5": "ok (celular BIA→LIA, bilhete)",
+  "6": "ok (motorista = Lia 40 anos depois)",
+  "7": "ok (Comenta PARTE CINCO pra saber quem ela é)",
+  "8": "ok",
+  "9": "ok (rosto em close + banner, fala em 0,0 s)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok (Bia/Lia)",
+  "R5": "ok (contador PORTA 10/6/3 s)",
+  "R6": "ok (49,0 s)",
+  "R7": "não se aplica (série em andamento)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a": 2,
+   "b": 2,
+   "c": 2,
+   "d": 2,
+   "e": 1
+  },
+  "motivo": "Banner PASSAGEIRA NOVA + close da Lia com fala em 0,0 s; gancho pessoal com hora; cortes de 1,5–3 s com objeto/etiqueta e câmera em movimento; placar e contador da porta; virada forte (motorista = Lia mais velha). e=1: 'Manda pra quem tem uma mensagem que nunca abriu' é razoável mas sem momento de envio forte no vídeo. Antes da correção: 8 (c=1 pelo recap de 7,2 s)."
+ }
 }

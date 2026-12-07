@@ -327,6 +327,8 @@ def instalar():
                 c["tv_hora"] = "__PLACAR__|" + atual + "|" + ",".join(str(int(v)) for v in cor) + \
                     ("|" + str(c["_etq"]) if c.get("_etq") is not None else "")
         for c in data["scenes"]:
+            if c.get("anteriormente") and c.get("_etq") is not None:  # etiqueta também no recap (V1)
+                c["tv_hora"] = "__ANTERIORMENTE__|" + str(c["_etq"])
             if c.get("_etq") is not None and c.get("filtro") != "tv":
                 c["filtro"] = "tv"
                 c["tv_hora"] = "__ETQ__|" + str(c["_etq"])
@@ -382,8 +384,12 @@ def instalar():
     _tv = engine.filtro_tv
 
     def filtro_tv(frame, ft, *a, **k):
-        if k.get("hora") == "__ANTERIORMENTE__":
-            return filtro_anteriormente(frame)
+        if str(k.get("hora", "")).startswith("__ANTERIORMENTE__"):
+            frame = filtro_anteriormente(frame)
+            if "|" in k["hora"]:
+                frame = frame.convert("RGBA")
+                frame.alpha_composite(etiquetas_fixas_img(_etq_fixas[int(k["hora"].split("|")[1])]))
+            return frame
         if str(k.get("hora", "")).startswith("__ETQ__|"):
             frame = frame.convert("RGBA")
             frame.alpha_composite(etiquetas_fixas_img(_etq_fixas[int(k["hora"].split("|")[1])]))

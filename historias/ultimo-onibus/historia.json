@@ -1079,22 +1079,10 @@
       "text": "Meia-noite e quarenta e um. Minha irmã *não me reconhece*."
      },
      {
-      "bg": "rua_noite",
-      "cam": "in",
-      "anteriormente": true,
-      "hold": -0.32,
-      "prop": {
-       "type": "placa",
-       "title": "00:00",
-       "y": 760
-      },
-      "text": "Subi num ônibus *sem número*."
-     },
-     {
       "bg": "escuro",
       "cam": "zoom_forte",
       "anteriormente": true,
-      "hold": -0.32,
+      "hold": -0.42,
       "prop": {
        "type": "lista",
        "title": "PASSAGEIROS",
@@ -1103,15 +1091,15 @@
         "Tião - desceu",
         "!LIA - 23/11"
        ],
-       "y": 640
+       "y": 760
       },
-      "text": "Na lista, *o meu nome*."
+      "text": "No ônibus sem número, *meu nome*."
      },
      {
       "bg": "escuro",
       "cam": "in",
       "anteriormente": true,
-      "hold": -0.32,
+      "hold": -0.42,
       "prop": {
        "type": "bilhete",
        "lines": [
@@ -1120,18 +1108,18 @@
        ],
        "y": 700
       },
-      "text": "Uma menina: *desce na quatro*."
+      "text": "Bilhete: *desce na quatro*."
      },
      {
       "bg": "quarto_noite",
       "cam": "pan_r",
       "anteriormente": true,
-      "hold": -0.32,
+      "hold": -0.42,
       "etiquetas": [
        {
         "texto": "BIA · 17 CHAMADAS",
         "x": 540,
-        "y": 520,
+        "y": 1150,
         "cor": [
          200,
          20,
@@ -1139,7 +1127,7 @@
         ]
        }
       ],
-      "text": "Ignorei *dezessete* ligações da minha irmã."
+      "text": "Ignorei *dezessete* ligações."
      },
      {
       "bg": "onibus_dentro",

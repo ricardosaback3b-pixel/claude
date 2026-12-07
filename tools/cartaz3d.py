@@ -98,10 +98,31 @@ def faixa(im, linhas):
         d.text((W / 2, top + 35 + lh * (i + 0.5)), l, font=f, fill=(0, 0, 0), anchor="mm")
 
 
+def capa_reduzida(caminho):
+    """Capa inteira (com o título dela) reduzida acima da faixa, sobre um fundo desfocado da própria capa.
+
+    Antes a capa ocupava a tela toda e a faixa amarela cobria o fim do título da capa
+    ("CADA MENTIRA APAGA..." sem o "UMA LUZ"). Agora nada da capa fica embaixo da faixa.
+    """
+    capa = Image.open(caminho).convert("RGB").resize((W, H))
+    im = capa.filter(ImageFilter.GaussianBlur(40))
+    im = Image.blend(im, Image.new("RGB", (W, H), (10, 12, 30)), 0.45)
+    topo, base = 230, 1460  # abaixo do nome do perfil no story, acima da faixa (top ~1506)
+    s = (base - topo) / H
+    pw, ph = int(W * s), int(H * s)
+    peq = capa.resize((pw, ph))
+    x = (W - pw) // 2
+    mask = Image.new("L", (pw, ph), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, pw - 1, ph - 1], 36, fill=255)
+    ImageDraw.Draw(im).rounded_rectangle([x - 8, topo - 8, x + pw + 8, topo + ph + 8], 44, fill=(0, 0, 0))
+    im.paste(peq, (x, topo), mask)
+    return im
+
+
 def main():
     modo, out, tit = sys.argv[1], sys.argv[2], sys.argv[3]
     if modo == "estreou" and len(sys.argv) > 4 and os.path.exists(sys.argv[4]):
-        im = Image.open(sys.argv[4]).convert("RGB").resize((W, H))
+        im = capa_reduzida(sys.argv[4])
     else:
         im = fundo()
         t, m = teo()

@@ -6,36 +6,36 @@
    "slug": "linda-ate-sabado",
    "tipo": "meta",
    "estilo": "cartela",
-   "proxima": "P4 qua 9/12 17:52",
-   "termina": "P6 sex 18/12 11:52"
+   "proxima": "P4 qui 10/12 17:52",
+   "termina": "P6 sáb 19/12 11:52"
   },
   {
    "slug": "a-ponte-caida",
    "tipo": "votacao",
    "estilo": "cartela",
-   "proxima": "P4 qui 10/12 17:52",
-   "termina": "P6 sex 18/12 17:52"
+   "proxima": "P4 sex 11/12 11:52",
+   "termina": "P6 sáb 19/12 17:52"
   },
   {
    "slug": "o-teleferico-parou",
    "tipo": "votacao",
    "estilo": "andar",
-   "proxima": "P3 dom 6/12 17:52 (planejada) · depois P4 sex 11/12 17:52",
-   "termina": "P6 sáb 19/12 17:52"
+   "proxima": "P4 sáb 12/12 11:52",
+   "termina": "P6 dom 20/12 17:52"
   },
   {
    "slug": "ultimo-onibus",
    "tipo": "continua",
    "estilo": "andar",
    "proxima": "P4 seg 7/12 17:52",
-   "termina": "P6 qua 16/12 17:52"
+   "termina": "P6 sex 18/12 11:52"
   },
   {
    "slug": "apagao-as-21h07",
    "tipo": "continua",
    "estilo": "cartela",
-   "proxima": "P2 ter 8/12 17:52",
-   "termina": "P6 seg 21/12 17:52"
+   "proxima": "P2 qua 9/12 17:52",
+   "termina": "P6 qui 24/12 17:52"
   }
  ],
  "historico": [
@@ -267,14 +267,13 @@
   }
  ],
  "cronograma_semanal": {
-  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois)",
+  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12)",
   "posts": {
    "seg": [
     "17:52 série 2D"
    ],
    "ter": [
-    "17:52 série 2D até 15/12",
-    "21:52 Téo 3D (fora da fábrica) a partir de 22/12"
+    "21:52 Téo 3D (fora da fábrica) a partir de 8/12; sem post 2D"
    ],
    "qua": [
     "14:52 conto",
@@ -299,7 +298,7 @@
     "21:52 Téo 3D (fora da fábrica)"
    ]
   },
-  "regra": "Horário de Brasília; nunca 08:52 nem 20:52. Séries 2D em RODÍZIO: nunca a mesma série em 2 posts 2D seguidos nem 2 vezes no mesmo dia. Estreias espalhadas (~1 a cada 6 dias); finais nunca vários no mesmo dia. Parte que falhar vai para o próximo post livre e o rodízio anda (atualizar 'calendario'). ANTERIORMENTE obrigatório nas partes 2+; chamada final 'Segue pra não perder a Parte N+1' (nunca 'em até 24h'/'amanhã' sem o calendário confirmar). Linda termina na P6 (18/12). TERÇA VIRA 3D (dono, 2/12): a partir de ter 22/12 nenhuma terça tem post 2D nem ficha (17:52 sai; entra Téo 3D 21:52, feito fora da fábrica pelas tarefas 'Téo 3D terça · Produzir/Publicar'); Téo sai 3x/semana (ter, qui, dom 21:52); ao encaixar histórias novas, nunca planejar 2D na terça a partir de 22/12. Téo 3D: sem ficha, sem personagens nem nome 'Téo' no 2D.",
+  "regra": "Horário de Brasília; nunca 08:52 nem 20:52. Séries 2D em RODÍZIO: nunca a mesma série em 2 posts 2D seguidos nem 2 vezes no mesmo dia. Estreias espalhadas (~1 a cada 6 dias); finais nunca vários no mesmo dia. Parte que falhar vai para o próximo post livre e o rodízio anda (atualizar 'calendario'). ANTERIORMENTE obrigatório nas partes 2+; chamada final 'Segue pra não perder a Parte N+1' (nunca 'em até 24h'/'amanhã' sem o calendário confirmar). Linda termina na P6 (19/12). TERÇA VIRA 3D (dono, 2/12; antecipado pelo dono em 7/12 para valer já): a partir de ter 8/12 nenhuma terça tem post 2D nem ficha (17:52 sai; entra Téo 3D 21:52, feito fora da fábrica pelas tarefas 'Téo 3D · Produzir/Publicar'); Téo sai 3x/semana (ter, qui, dom 21:52); as séries 2D continuam em rodízio nos outros horários; nunca planejar 2D na terça. Téo 3D: sem ficha, sem personagens nem nome 'Téo' no 2D.",
   "por_que": "Insights até 30/11: Partes 1 rendem 1.4–1.6 mil views e partes 2+ 129–315 → estreias espalhadas; alcance de não seguidores ~0 em dia sem post → todo dia tem post; público quase todo de não seguidores e horário não explicou desempenho → distância entre partes pesa pouco com ANTERIORMENTE; finais sem alcance extra → finais espalhados.",
   "ativas": [
    "linda-ate-sabado",
@@ -407,9 +406,10 @@
     }
    },
    "2026-12-08": {
-    "17:52": {
-     "historia": "apagao-as-21h07",
-     "parte": 2
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); sem post 2D"
     }
    },
    "2026-12-09": {
@@ -420,62 +420,63 @@
      "ficha": "fabrica/2026-12-09/1452.json"
     },
     "17:52": {
-     "historia": "linda-ate-sabado",
-     "parte": 4
+     "historia": "apagao-as-21h07",
+     "parte": 2
     }
    },
    "2026-12-10": {
     "17:52": {
-     "historia": "a-ponte-caida",
+     "historia": "linda-ate-sabado",
      "parte": 4
     }
    },
    "2026-12-11": {
     "11:52": {
+     "historia": "a-ponte-caida",
+     "parte": 4
+    },
+    "17:52": {
      "historia": "trancado-no-shopping",
      "parte": 1,
      "obs": "ESTREIA"
-    },
-    "17:52": {
-     "historia": "o-teleferico-parou",
-     "parte": 4
     }
    },
    "2026-12-12": {
-    "11:52": {
-     "historia": "ultimo-onibus",
-     "parte": 5
-    },
     "14:52": {
      "historia": "conto",
      "parte": 1,
      "obs": "conto (criado na véspera)"
     },
+    "11:52": {
+     "historia": "o-teleferico-parou",
+     "parte": 4
+    },
     "17:52": {
-     "historia": "apagao-as-21h07",
-     "parte": 3
+     "historia": "ultimo-onibus",
+     "parte": 5
     }
    },
    "2026-12-13": {
     "11:52": {
-     "historia": "linda-ate-sabado",
-     "parte": 5
+     "historia": "apagao-as-21h07",
+     "parte": 3
     },
     "17:52": {
-     "historia": "a-ponte-caida",
+     "historia": "linda-ate-sabado",
      "parte": 5
     }
    },
    "2026-12-14": {
     "17:52": {
-     "historia": "trancado-no-shopping",
-     "parte": 2
+     "historia": "a-ponte-caida",
+     "parte": 5
     }
    },
    "2026-12-15": {
-    "17:52": {
-     "historia": "o-teleferico-parou",
-     "parte": 5
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); sem post 2D"
     }
    },
    "2026-12-16": {
@@ -485,18 +486,33 @@
      "obs": "conto (criado na véspera)"
     },
     "17:52": {
-     "historia": "ultimo-onibus",
-     "parte": 6,
-     "obs": "FINAL"
+     "historia": "trancado-no-shopping",
+     "parte": 2
     }
    },
    "2026-12-17": {
+    "17:52": {
+     "historia": "o-teleferico-parou",
+     "parte": 5
+    }
+   },
+   "2026-12-18": {
+    "11:52": {
+     "historia": "ultimo-onibus",
+     "parte": 6,
+     "obs": "FINAL"
+    },
     "17:52": {
      "historia": "apagao-as-21h07",
      "parte": 4
     }
    },
-   "2026-12-18": {
+   "2026-12-19": {
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
+    },
     "11:52": {
      "historia": "linda-ate-sabado",
      "parte": 6,
@@ -508,15 +524,10 @@
      "obs": "FINAL"
     }
    },
-   "2026-12-19": {
+   "2026-12-20": {
     "11:52": {
      "historia": "trancado-no-shopping",
      "parte": 3
-    },
-    "14:52": {
-     "historia": "conto",
-     "parte": 1,
-     "obs": "conto (criado na véspera)"
     },
     "17:52": {
      "historia": "o-teleferico-parou",
@@ -524,21 +535,10 @@
      "obs": "FINAL"
     }
    },
-   "2026-12-20": {
-    "11:52": {
-     "historia": "apagao-as-21h07",
-     "parte": 5
-    },
-    "17:52": {
-     "historia": "trancado-no-shopping",
-     "parte": 4
-    }
-   },
    "2026-12-21": {
     "17:52": {
      "historia": "apagao-as-21h07",
-     "parte": 6,
-     "obs": "FINAL"
+     "parte": 5
     }
    },
    "2026-12-22": {
@@ -556,14 +556,28 @@
     },
     "17:52": {
      "historia": "trancado-no-shopping",
-     "parte": 5
+     "parte": 4
     }
    },
    "2026-12-24": {
     "17:52": {
+     "historia": "apagao-as-21h07",
+     "parte": 6,
+     "obs": "FINAL"
+    }
+   },
+   "2026-12-25": {
+    "17:52": {
+     "historia": "trancado-no-shopping",
+     "parte": 5,
+     "obs": "sexta 11:52 sem post (só resta o Shopping)"
+    }
+   },
+   "2026-12-26": {
+    "11:52": {
      "historia": "trancado-no-shopping",
      "parte": 6,
-     "obs": "FINAL (única série restante: pode repetir em posts seguidos)"
+     "obs": "FINAL (única série restante)"
     }
    }
   }

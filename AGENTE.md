@@ -288,7 +288,7 @@ CONTO REMARCADO (dono, 5/12): se `fabrica/<amanhã>/1452.json` JÁ EXISTIR (cont
 ## Cronograma semanal (regras do dono, 1/12; vale por cima de horários antigos deste manual)
 Horários de Brasília. Posts por dia (contando contos e Téo 3D):
 - Segunda: 1 (17:52 série 2D).
-- Terça: 1 (17:52 série 2D até 15/12; **a partir de 22/12, 21:52 Téo 3D**, feito fora da fábrica pelas tarefas "Téo 3D terça · Produzir" e "Téo 3D terça · Publicar").
+- Terça: 1 (**21:52 Téo 3D a partir de 8/12**, sem post 2D; feito fora da fábrica pelas tarefas "Téo 3D · Produzir história" e "Téo 3D · Publicar história").
 - Quarta: 2 (14:52 conto + 17:52 série 2D).
 - Quinta: 2 (17:52 série 2D + 21:52 Téo 3D, feito fora da fábrica).
 - Sexta: 2 (11:52 + 17:52 séries 2D).
@@ -299,10 +299,10 @@ Nunca há post às 08:52 nem às 20:52. Se uma tarefa rodar num dia/horário sem
 - **Por quê (insights até 30/11):** Partes 1 rendem muito mais que partes 2+ → estreias espalhadas (uma nova série a cada ~6 dias); sem post o alcance de não seguidores vai a ~0 → todo dia tem post; público quase todo de não seguidores → a distância entre partes pesa pouco com o ANTERIORMENTE; finais não trazem alcance extra → finais espalhados, nunca vários no mesmo dia.
 - Como as partes de uma série ficam a 2–5 dias de distância, o ANTERIORMENTE é obrigatório em toda parte 2+ e reconta o essencial para quem nunca viu; a legenda diz "Parte N" e a chamada final convida a seguir para não perder a próxima parte (nunca "em até 24h" nem "amanhã", a não ser que o calendário confirme).
 - Parte que falhar vai para o próximo post livre e o resto do rodízio anda (nada é pulado, nunca 2 partes da mesma série seguidas); atualize o calendário.
-- Linda Até Sábado termina na P6 (dia do casamento na história) com o final feliz, mesmo que o saldo real não bata a meta (quem sabe mais completa o que falta; barra "META BATIDA").
+- Linda Até Sábado termina na P6 (19/12; dia do casamento na história) com o final feliz, mesmo que o saldo real não bata a meta (quem sabe mais completa o que falta; barra "META BATIDA").
 - Retomadas continuam exatamente de onde pararam (mesmo elenco e vozes); estreias seguem a fila de histórias novas. Quando a fila acabar, avisar o dono no resumo para liberar história nova.
-- **Terça vira Téo 3D (pedido do dono, 2/12):** a partir de ter 22/12 nenhuma terça tem post 2D: nunca crie ficha 2D para terça nem planeje série 2D na terça (até 15/12 as terças seguem com 17:52 série 2D). O Téo sai 3 vezes por semana (terça, quinta e domingo, 21:52). Em 22/12 o Shopping P5 foi para qua 23/12 17:52 e o P6 FINAL para qui 24/12 17:52. Ao encaixar histórias novas, nunca 2D na terça.
-- Fichas: só para os horários 2D de amanhã (seg–qui 1752, exceto terça a partir de 22/12; sex/sáb/dom 1152 + 1752) e, quando amanhã for quarta ou sábado, 1452 (conto). Téo 3D: sem ficha, sem personagens nem o nome "Téo" nas histórias 2D.
+- **Terça vira Téo 3D (pedido do dono em 2/12, antecipado por ele em 7/12 para valer já):** a partir de ter 8/12 nenhuma terça tem post 2D: nunca crie ficha 2D para terça nem planeje série 2D na terça. O Téo sai 3 vezes por semana (terça, quinta e domingo, 21:52). As séries 2D continuam em rodízio nos outros horários; o calendário foi refeito em 7/12 sem as terças (a última parte, Shopping P6, ficou para sáb 26/12). Ao encaixar histórias novas, nunca 2D na terça.
+- Fichas: só para os horários 2D de amanhã (seg, qua e qui 1752, nunca terça; sex/sáb/dom 1152 + 1752) e, quando amanhã for quarta ou sábado, 1452 (conto). Téo 3D: sem ficha, sem personagens nem o nome "Téo" nas histórias 2D.
 Nenhuma série é abandonada: cada uma termina com final feliz.
 
 ## Contexto antes do pedido (regra do dono, 1/12)

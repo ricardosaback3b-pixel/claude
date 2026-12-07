@@ -29,36 +29,40 @@ Estação 1 (Planejamento), feito em 06/12 21:47 (Brasília). Segunda = 1 post 2
 | dom 6/12 | 11:52 | A Ponte Caída | 3 | votação por palavra AMARRA x SOBE · publicado |
 | dom 6/12 | 17:52 | O Teleférico Parou | 3 | votação por palavra RÁDIO x LUZ · publicado |
 | seg 7/12 | 17:52 | O Último Ônibus | 4 | ficha `fabrica/2026-12-07/1752.json` |
-| ter 8/12 | 17:52 | Apagão às 21h07 | 2 |  |
+| ter 8/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
 | qua 9/12 | 14:52 | A Carta da Quarta Série | 1 | conto remarcado de 5/12 (dono) |
-| qua 9/12 | 17:52 | Linda Até Sábado | 4 |  |
-| qui 10/12 | 17:52 | A Ponte Caída | 4 |  |
-| sex 11/12 | 11:52 | Trancado no Shopping | 1 | ESTREIA |
-| sex 11/12 | 17:52 | O Teleférico Parou | 4 |  |
-| sáb 12/12 | 11:52 | O Último Ônibus | 5 |  |
+| qua 9/12 | 17:52 | Apagão às 21h07 | 2 |  |
+| qui 10/12 | 17:52 | Linda Até Sábado | 4 |  |
+| sex 11/12 | 11:52 | A Ponte Caída | 4 |  |
+| sex 11/12 | 17:52 | Trancado no Shopping | 1 | ESTREIA |
+| sáb 12/12 | 11:52 | O Teleférico Parou | 4 |  |
 | sáb 12/12 | 14:52 | Conto (novo, criado na véspera) | 1 | conto (criado na véspera) |
-| sáb 12/12 | 17:52 | Apagão às 21h07 | 3 |  |
-| dom 13/12 | 11:52 | Linda Até Sábado | 5 |  |
-| dom 13/12 | 17:52 | A Ponte Caída | 5 |  |
-| seg 14/12 | 17:52 | Trancado no Shopping | 2 |  |
-| ter 15/12 | 17:52 | O Teleférico Parou | 5 |  |
+| sáb 12/12 | 17:52 | O Último Ônibus | 5 |  |
+| dom 13/12 | 11:52 | Apagão às 21h07 | 3 |  |
+| dom 13/12 | 17:52 | Linda Até Sábado | 5 |  |
+| seg 14/12 | 17:52 | A Ponte Caída | 5 |  |
+| ter 15/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
 | qua 16/12 | 14:52 | Conto (novo, criado na véspera) | 1 | conto (criado na véspera) |
-| qua 16/12 | 17:52 | O Último Ônibus | 6 | FINAL |
-| qui 17/12 | 17:52 | Apagão às 21h07 | 4 |  |
-| sex 18/12 | 11:52 | Linda Até Sábado | 6 | FINAL |
-| sex 18/12 | 17:52 | A Ponte Caída | 6 | FINAL |
-| sáb 19/12 | 11:52 | Trancado no Shopping | 3 |  |
+| qua 16/12 | 17:52 | Trancado no Shopping | 2 |  |
+| qui 17/12 | 17:52 | O Teleférico Parou | 5 |  |
+| sex 18/12 | 11:52 | O Último Ônibus | 6 | FINAL |
+| sex 18/12 | 17:52 | Apagão às 21h07 | 4 |  |
+| sáb 19/12 | 11:52 | Linda Até Sábado | 6 | FINAL |
 | sáb 19/12 | 14:52 | Conto (novo, criado na véspera) | 1 | conto (criado na véspera) |
-| sáb 19/12 | 17:52 | O Teleférico Parou | 6 | FINAL |
-| dom 20/12 | 11:52 | Apagão às 21h07 | 5 |  |
-| dom 20/12 | 17:52 | Trancado no Shopping | 4 |  |
-| seg 21/12 | 17:52 | Apagão às 21h07 | 6 | FINAL |
-| ter 22/12 | 21:52 | teo-3d | None | Téo 3D (fora da fábrica); sem post 2D |
+| sáb 19/12 | 17:52 | A Ponte Caída | 6 | FINAL |
+| dom 20/12 | 11:52 | Trancado no Shopping | 3 |  |
+| dom 20/12 | 17:52 | O Teleférico Parou | 6 | FINAL |
+| seg 21/12 | 17:52 | Apagão às 21h07 | 5 |  |
+| ter 22/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
 | qua 23/12 | 14:52 | Conto (novo, criado na véspera) | 1 | conto (criado na véspera) |
-| qua 23/12 | 17:52 | Trancado no Shopping | 5 |  |
-| qui 24/12 | 17:52 | Trancado no Shopping | 6 | FINAL (única série restante: pode repetir em posts seguidos) |
+| qua 23/12 | 17:52 | Trancado no Shopping | 4 |  |
+| qui 24/12 | 17:52 | Apagão às 21h07 | 6 | FINAL |
+| sex 25/12 | 17:52 | Trancado no Shopping | 5 | sexta 11:52 sem post (só resta o Shopping) |
+| sáb 26/12 | 11:52 | Trancado no Shopping | 6 | FINAL (única série restante) |
 
-Próximos 4 posts 2D depois de amanhã: ter 8/12 17:52 Apagão P2 · qua 9/12 17:52 Linda P4 (+ conto 14:52 A Carta da Quarta Série) · qui 10/12 17:52 Ponte P4 · sex 11/12 11:52 Trancado no Shopping P1 (ESTREIA).
+_Calendário refeito em 7/12 a pedido do dono: terça vira Téo 3D já a partir de 8/12 (sem 2D na terça); as séries continuam em rodízio nos outros horários._
+
+Próximos 4 posts 2D depois de hoje: qua 9/12 17:52 Apagão P2 (+ conto 14:52 A Carta da Quarta Série) · qui 10/12 17:52 Linda P4 · sex 11/12 11:52 Ponte P4 · sex 11/12 17:52 Trancado no Shopping P1 (ESTREIA). Ter 8/12: Téo 3D 21:52, sem 2D.
 
 ## Pré-roteiros
 

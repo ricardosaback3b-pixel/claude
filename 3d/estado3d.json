@@ -47,7 +47,8 @@
         "id": "7714742507489429524",
         "privacidade": "so_eu (teste de 2/12; o dono torna público no app)",
         "postado_em": "2026-12-02T12:22:00-04:00",
-        "video": "videos/teo3d/voltar-no-tempo-tiktok.mp4"
+        "video": "videos/teo3d/voltar-no-tempo-tiktok.mp4",
+        "id_windsor": "7714742793805090054"
       }
     },
     {
@@ -115,12 +116,14 @@
       "media_id": "17983887369152930",
       "publicado_em": "2026-12-06T21:55:00-03:00",
       "tiktok": {
-        "id": "7716359796886292488",
+        "id": "7716360405290847494",
         "metricool_id": 457042296,
         "status": "publicado",
         "privacidade": "publico",
         "postado_em": "2026-12-06T21:59:00-03:00",
-        "video": "videos/teo3d/cada-mentira-apaga-uma-luz-tiktok.mp4"
+        "video": "videos/teo3d/cada-mentira-apaga-uma-luz-tiktok.mp4",
+        "id_metricool_published": "7716359796886292488",
+        "obs_id": "fechamento 6/12: o id que o Metricool devolveu (7716359796886292488) não existe no Windsor; o video_id real do TikTok (criado 21:59) é 7716360405290847494"
       },
       "estreou_story_media_id": "17992061535084248"
     }

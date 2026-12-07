@@ -1037,7 +1037,7 @@
   },
   {
    "n": 4,
-   "status": "pronta",
+   "status": "planejada",
    "script": {
     "cover_text": "O rosto do motorista",
     "scenes": [
@@ -1147,7 +1147,9 @@
      }
     ],
     "caption": "O Último Ônibus · Parte 4 — O rosto do motorista 😨\n\nVocê descia na parada 4 ou ficava pela sua irmã? 👇\n\nA Parte 5 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historia #misterio #suspense #terror #historiasempartes #contos"
-   }
+   },
+   "ficha": "fabrica/2026-12-07/1752.json",
+   "resumo": "Bia entra sem memória; mensagem 'Atende. É sobre o pai.' nunca aberta; na Parada 4 a Lia fica pela irmã; o motorista tira o quepe: é a Lia 40 anos mais velha, que desceu sozinha na quatro."
   },
   {
    "n": 5,
@@ -1414,6 +1416,11 @@
   ],
   "como": "script.placar + cena.placar (tools/sobreposicoes.py); pílula no topo; fora da cena 1 e do ANTERIORMENTE",
   "desde": "P3 (4/12)",
-  "p3": "00:31·PARADA 2 → 00:39·PARADA 3"
+  "p3": "00:31·PARADA 2 → 00:39·PARADA 3",
+  "p4": "00:41·PARADA 3 → 00:47·PARADA 4 → 00:49·PARADA 4 → 00:50·PARADA 5"
+ },
+ "arco_seguinte": {
+  "P5 (sáb 12/12 11:52)": "a menina do bilhete se revela (é o medo da Lia de contar / a Lia de 8 anos que escondeu o envelope); a Lia tenta contar a verdade pra Bia e a Lia mais velha conta o que perdeu por fugir",
+  "P6 FINAL (qua 16/12)": "final feliz da bíblia: a Lia conta a verdade (a carta do pai sob o piso) antes da última parada, acorda no ponto ao amanhecer, a Bia atende, a carta está lá, o ônibus volta com número e o Seu Ivo acena"
  }
 }

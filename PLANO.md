@@ -1,20 +1,18 @@
-# PLANO — 06/12/2026 (domingo)
+# PLANO — 07/12/2026 (segunda)
 
-Estação 1 (Planejamento), feito em 05/12 21:47 (Brasília). Domingo = 2 posts 2D: **11:52** e **17:52** (+ Téo 3D 21:52, fora da fábrica). Fichas: `fabrica/2026-12-06/1152.json` e `1752.json` (novas, status `planejado`). Sem conto (amanhã não é quarta nem sábado).
+Estação 1 (Planejamento), feito em 06/12 21:47 (Brasília). Segunda = 1 post 2D: **17:52**. Ficha: `fabrica/2026-12-07/1752.json` (nova, status `planejado`). Sem conto (amanhã não é quarta nem sábado). Téo 3D não tem post na segunda.
 
 ## Cronograma do dia
 
 | Horário | História | Parte | Tipo | Estilo | Versão padrão | Capa | 1ª frase |
 |---|---|---|---|---|---|---|---|
-| 11:52 | A Ponte Caída | 3 | votação por PALAVRA (AMARRA x SOBE) | cartela (1ª pessoa do Rafa) | A (P2 = CONTA, 0 votos) | Parte 3 — Ela não negou | "Eu mostrei o vídeo. E a Dona Célia nem negou." (B: "Eu calei. E às onze, a Dona Célia sumiu.") · banner RELÓGIO DA DONA CÉLIA / CHUVA · 62 mm / Encosta: risco alto. |
-| 17:52 | O Teleférico Parou | 3 | votação por PALAVRA (RÁDIO x LUZ) | andar (POV 2ª pessoa) | A (P2 = canal 3, voltar; 0 votos) | Parte 3 — Ele apertou esse parafuso | BIA: "A cabine afundou um palmo!" (B: "A torre tá balançando!") · banner PARQUE SERRA ALTA · 17:29 / TORRE 3 · RANGENDO / Aguardem instruções. |
+| 17:52 | O Último Ônibus | 4 | contínua, sem votação | andar | A (única) | Parte 4 — Ela não lembra de mim | "Meia-noite e quarenta e um. Minha irmã *não me reconhece*." · banner ÔNIBUS SEM NÚMERO · 00:41 / PASSAGEIRA NOVA / Ela não lembra de você. |
 
 ## O que mudou nesta noite
 
-- Votos das P2 lidos (Windsor, 5/12 ~21:50): Ponte P2 0 CONTA x 0 CALA; Teleférico P2 0 x 0 (só comentários fixados da conta). Padrões A nas duas; a Produção/Publicação recontam.
-- Ponte P3: Célia admite o corte (o porquê fica para a P6; pista: relógio 62 mm/encosta), Marina revela que é jornalista e que 'o guia sabia'. Placar LANTERNA continua (9% → 6%). ANTERIORMENTE com 4 cenas curtas (P2 teve pulo 50%).
-- Teleférico P3: o canal 3 sabe do parafuso da torre 3 ('apertei ele, trinta anos atrás'), assobia e chama a Bia de 'passarinho'; ela reconhece sem dizer 'vô' (P5). Placar 17:29·31:00 → 17:33·27:00. Primeira votação por palavra do Teleférico (V7).
-- Bíblias atualizadas (placar p3, votacao_por_palavra, parte 3 planejada; Ponte ganhou `arco_seguinte` com final feliz). Calendário: conto A Carta da Quarta Série marcado como remarcado para qua 9/12 14:52. Nenhum personagem ou voz novo. Nenhuma ficha com mais de 7 dias.
+- Ônibus P4 planejada a partir da bíblia: Bia sem memória; mensagem dela 'Atende. É sobre o pai.' (23:58, nunca aberta) liga as 17 ligações da P3 ao envelope da P2; na Parada 4 a porta abre para a Rua Nove amanhecendo (contador 10 s → 3 s), a menina manda descer sozinha e a Lia fica pela irmã; o motorista tira o quepe e é a Lia 40 anos mais velha ('Eu desci na quatro. Sozinha.'). Final com chamada 'Comenta PARTE CINCO pra saber quem ela é' (a menina).
+- historia.json do Ônibus: P4 'planejada', placar p4 e `arco_seguinte` (P5 e P6 com o final feliz da bíblia). Nenhum personagem ou voz novo (LIA_VELHA já estava no elenco travado; aparece pela 1ª vez).
+- Ficha de 29/11 apagada (mais de 7 dias). Regras do dono (Terça vira 3D, V1–V7, Contexto antes do pedido, Anteriormente, Contos, Cronograma) já estavam no AGENTE.md e no estado.json; nada mudou no manual.
 
 ## Calendário do rodízio (2D + contos)
 
@@ -28,9 +26,9 @@ Estação 1 (Planejamento), feito em 05/12 21:47 (Brasília). Domingo = 2 posts 
 | sáb 5/12 | 11:52 | Apagão às 21h07 | 1 | ESTREIA · publicado |
 | sáb 5/12 | 14:52 | A Carta da Quarta Série | 1 | conto remarcado pelo dono para qua 9/12 14:52 (não saiu em 5/12) |
 | sáb 5/12 | 17:52 | Linda Até Sábado | 3 | votação por palavra (V7) · publicado |
-| dom 6/12 | 11:52 | A Ponte Caída | 3 | votação por palavra AMARRA x SOBE |
-| dom 6/12 | 17:52 | O Teleférico Parou | 3 | votação por palavra RÁDIO x LUZ |
-| seg 7/12 | 17:52 | O Último Ônibus | 4 |  |
+| dom 6/12 | 11:52 | A Ponte Caída | 3 | votação por palavra AMARRA x SOBE · publicado |
+| dom 6/12 | 17:52 | O Teleférico Parou | 3 | votação por palavra RÁDIO x LUZ · publicado |
+| seg 7/12 | 17:52 | O Último Ônibus | 4 | ficha `fabrica/2026-12-07/1752.json` |
 | ter 8/12 | 17:52 | Apagão às 21h07 | 2 |  |
 | qua 9/12 | 14:52 | A Carta da Quarta Série | 1 | conto remarcado de 5/12 (dono) |
 | qua 9/12 | 17:52 | Linda Até Sábado | 4 |  |
@@ -60,140 +58,70 @@ Estação 1 (Planejamento), feito em 05/12 21:47 (Brasília). Domingo = 2 posts 
 | qua 23/12 | 17:52 | Trancado no Shopping | 5 |  |
 | qui 24/12 | 17:52 | Trancado no Shopping | 6 | FINAL (única série restante: pode repetir em posts seguidos) |
 
-Próximos 4 posts 2D depois de amanhã: seg 7/12 17:52 Ônibus P4 · ter 8/12 17:52 Apagão P2 · qua 9/12 17:52 Linda P4 · qui 10/12 17:52 Ponte P4.
+Próximos 4 posts 2D depois de amanhã: ter 8/12 17:52 Apagão P2 · qua 9/12 17:52 Linda P4 (+ conto 14:52 A Carta da Quarta Série) · qui 10/12 17:52 Ponte P4 · sex 11/12 11:52 Trancado no Shopping P1 (ESTREIA).
 
 ## Pré-roteiros
 
-### 11:52 — A Ponte Caída · Parte 3 — versão A (padrão) — 19 cenas, 124 palavras
-Resumo: Escolha A (CONTA): Rafa mostra o vídeo; a Célia admite 'fui eu, e cortaria de novo'; o relógio dela alerta 62 mm de chuva / encosta risco alto; o rio sobe 70 cm; cai o caderno da Marina ('laudo vencido · o guia sabia') e ela revela que é jornalista; a encosta estala; Rafa pede desculpa ao Júnior. Votação: AMARRA x SOBE.
-Banner: RELÓGIO DA DONA CÉLIA · 20:36 / CHUVA · 62 mm / Encosta: risco alto.
-1. [floresta_noite · zoom_tremido · RAFA] Eu mostrei o vídeo. E a Dona Célia *nem negou*.
-2. [ponte · zoom_forte · —] A ponte caiu. A corda, *cortada*.  — ANTERIORMENTE; etiqueta «CORDA · CORTADA»
-3. [escuro · zoom_forte · —] O Júnior gravou. *Casaco roxo*.  — ANTERIORMENTE; celular «VÍDEO · 16:47: Alguém na corda | !Casaco ROXO»
-4. [floresta_noite · pan_r · CELIA] Só a Dona Célia usa *roxo*.  — ANTERIORMENTE
-5. [floresta_noite · pan_l · RAFA] Eu escolhi: *contar*.  — ANTERIORMENTE
-6. [floresta_noite · zoom_rosto · CELIA] CELIA: Fui eu. *E cortaria de novo*.  — placar 20:36 · LANTERNA 9%; etiqueta «FACA · NO BOLSO DELA»
-7. [floresta_noite · zoom_tremido · JUNIOR,MARINA] JUNIOR: Você quase *matou a gente*!
-8. [floresta_noite · in · CELIA] CELIA: Quase. *Do lado certo*.  — etiqueta «71 ANOS · NA CHUVA»
-9. [escuro · zoom_forte · —] No relógio dela, um alerta. *Sessenta e dois milímetros*.  — placar 20:41 · LANTERNA 8%; celular «RELÓGIO DA CÉLIA · 20:41: Chuva hoje: 62 mm | !Encosta: risco ALTO»
-10. [floresta_noite · zoom_rosto · RAFA] RAFA: Que encosta, Dona Célia?
-11. [rio · shake · —] Ela não respondeu. O rio, *setenta centímetros acima*.  — placar 20:47 · LANTERNA 7%; etiqueta «RIO · +70 cm»
-12. [floresta_noite · pan_r · MARINA] A Marina tentou levantar. *Caiu de novo*.  — etiqueta «TORNOZELO · ROXO»
-13. [floresta_noite · in · —] Da mochila dela, caiu *um caderno*.  — placar 20:52 · LANTERNA 7%; lista «CADERNO · MARINA: Trilha Vento Ltda. | Ponte: laudo VENCIDO | !O guia sabia.»
-14. [floresta_noite · zoom_tremido · RAFA] O guia *sou eu*.
-15. [floresta_noite · zoom_rosto · MARINA] MARINA: Eu não sou médica, Rafa. *Sou jornalista*.  — etiqueta «CRACHÁ · IMPRENSA»
-16. [floresta_noite · zoom_forte · RAFA] Ela sabia. *Desde o começo*.
-17. [floresta_noite · zoom_tremido · CELIA] CELIA: Escuta. *A encosta estalou*.  — placar 20:58 · LANTERNA 6%; etiqueta «CRAC · DO OUTRO LADO»
-18. [floresta_noite · in · JUNIOR,RAFA] RAFA: A ponte velha era culpa minha. *Desculpa*.
-19. [floresta_noite · in · CELIA,MARINA] Ela quer subir agora. Amarro a Dona Célia, ou subo com ela? Comenta uma palavra: *AMARRA ou SOBE*.  — placar 20:58 · LANTERNA 6%; etiqueta «A · AMARRA · a única que conhece a serra»; etiqueta «B · SOBE · 200 m no escuro, lanterna 6%»
+### 17:52 — O Último Ônibus · Parte 4 — versão A — 22 cenas, 127 palavras (~58–62 s)
+Resumo: A Bia entrou no ônibus sem memória e não reconhece a Lia; no celular dela está a mensagem que a Lia nunca abriu ('Atende. É sobre o pai.'); na Parada 4 a porta abre para a Rua Nove amanhecendo e a menina manda a Lia descer sozinha, mas a Lia fica pela irmã; a porta fecha e o motorista tira o quepe: é a própria Lia, 40 anos mais velha, que desceu sozinha na quatro.
+Banner (0,0 s): ÔNIBUS SEM NÚMERO · 00:41 / PASSAGEIRA NOVA / Ela não lembra de você.
+ANTERIORMENTE: cenas 2–5 (sépia, hold -0,32, ~4,6–5 s): ônibus sem número · na lista, o meu nome · bilhete 'desce na quatro' · 17 ligações ignoradas da irmã
+Placar V2: 00:41 · PARADA 3 → 00:47 · PARADA 4 → 00:49 · PARADA 4 → 00:50 · PARADA 5
+Relógio: banner 00:41; placar fixo 00:41·PARADA 3 → 00:47·PARADA 4 → 00:49·PARADA 4 → 00:50·PARADA 5; placa PARADA 4; contador da porta 10 s → 6 s → 3 s; celular 23:58
+Celular/papel: celular da Bia (cena 8) + bilhete no ANTERIORMENTE (cena 4)
+V1 objetos: placa 00:00 · lista PASSAGEIROS (LIA 23/11) · bilhete PARADA 4 · BIA 17 CHAMADAS · BIA MINHA IRMÃ · MEMÓRIA VAZIA · celular BIA→LIA 'Atende. É sobre o pai.' 23:58 não lida · ENVELOPE SOB O PISO · placa PARADA 4 · PORTA ABERTA 10 s / RUA NOVE SAÍDA · SÓ 1 PASSAGEIRA · PORTA 6 s · BIA NÃO DESCE · PORTA 3 s · LIA FICOU · PORTA FECHADA · ESPELHO SEM REFLEXO · QUEPE FORA · LIA 40 ANOS DEPOIS · DESCEU NA PARADA 4 · BILHETE DA MENINA
+V3: 'Três. Dois.' → 'A porta bateu.' → 'O rosto era o meu.' (um por corte); sinais empilhados antes da chamada: espelho sem reflexo, 'Eu não fiz', o quepe saindo pela primeira vez
+V4: mensagem 'Atende. É sobre o pai.' das 23:58, nunca aberta; contador da porta 10 s → 6 s → 3 s
+Final: Virada (regra 6, quem sabe mais): o motorista tira o quepe e é a Lia 40 anos mais velha — ela desceu sozinha na Parada 4, ou seja, o conselho da menina leva a virar o motorista. Chamada regra 7 + pergunta aberta: 'E a menina do bilhete? Comenta PARTE CINCO pra saber quem ela é.' Caminho do final feliz da P6 preservado (verdade antes da última parada → acorda no ponto ao amanhecer, Bia atende, carta no piso).
+Contexto antes do pedido: pedido em ~56 s de ~60 s (só a chamada 'Comenta PARTE CINCO...' na última cena; sem curtida/saldo)
 
-### 11:52 — A Ponte Caída · Parte 3 — versão B — 19 cenas, 127 palavras
-Resumo: Escolha B (CALA): às 23h a Célia some (só o casaco na pedra); Rafa a acha no rio com a faca, ouvindo a encosta; relógio dela: 62 mm / risco alto; ela admite 'fui eu, e cortaria de novo'; a Marina escreve no caderno ('laudo vencido · o guia sabia') e revela que é jornalista; a encosta estala; Rafa pede desculpa ao Júnior. Votação: AMARRA x SOBE.
-Banner: RELÓGIO DA DONA CÉLIA · 23:04 / CHUVA · 62 mm / Encosta: risco alto.
-1. [floresta_noite · zoom_tremido · RAFA] Eu calei. E às onze, a Dona Célia *sumiu*.
-2. [ponte · zoom_forte · —] A ponte caiu. A corda, *cortada*.  — ANTERIORMENTE; etiqueta «CORDA · CORTADA»
-3. [escuro · zoom_forte · —] O Júnior gravou. *Casaco roxo*.  — ANTERIORMENTE; celular «VÍDEO · 16:47: Alguém na corda | !Casaco ROXO»
-4. [floresta_noite · pan_r · CELIA] Só a Dona Célia usa *roxo*.  — ANTERIORMENTE
-5. [floresta_noite · pan_l · RAFA] Eu escolhi: *calar*.  — ANTERIORMENTE
-6. [floresta_noite · pan_r · —] Na pedra, só o casaco roxo. *Vazio*.  — placar 23:04 · LANTERNA 9%; etiqueta «CASACO ROXO · SEM NINGUÉM»
-7. [rio · shake · —] Desci até o rio. *Setenta centímetros acima*.  — placar 23:09 · LANTERNA 8%; etiqueta «RIO · +70 cm»
-8. [rio · zoom_rosto · CELIA] CELIA: Apaga essa luz. *Escuta*.  — etiqueta «FACA · NA MÃO DELA»
-9. [escuro · zoom_forte · —] No relógio dela, um alerta. *Sessenta e dois milímetros*.  — celular «RELÓGIO DA CÉLIA · 23:11: Chuva hoje: 62 mm | !Encosta: risco ALTO»
-10. [rio · zoom_tremido · RAFA] RAFA: Eu vi o vídeo. *Foi você*.
-11. [rio · zoom_rosto · CELIA] CELIA: Fui eu. *E cortaria de novo*.  — placar 23:15 · LANTERNA 7%; etiqueta «71 ANOS · NA CHUVA»
-12. [floresta_noite · pan_l · MARINA] Na volta, a Marina acordada. *Escrevendo no escuro*.  — etiqueta «TORNOZELO · ROXO»
-13. [floresta_noite · in · —] Li por cima do ombro *dela*.  — placar 23:21 · LANTERNA 7%; lista «CADERNO · MARINA: Trilha Vento Ltda. | Ponte: laudo VENCIDO | !O guia sabia.»
-14. [floresta_noite · zoom_tremido · RAFA] O guia *sou eu*.
-15. [floresta_noite · zoom_rosto · MARINA] MARINA: Eu não sou médica, Rafa. *Sou jornalista*.  — etiqueta «CRACHÁ · IMPRENSA»
-16. [floresta_noite · zoom_forte · RAFA] Ela sabia. *Desde o começo*.
-17. [floresta_noite · zoom_tremido · CELIA] CELIA: Escuta. *A encosta estalou*.  — placar 23:28 · LANTERNA 6%; etiqueta «CRAC · DO OUTRO LADO»
-18. [floresta_noite · in · JUNIOR,RAFA] RAFA: A ponte velha era culpa minha. *Desculpa*.
-19. [floresta_noite · in · CELIA,MARINA] Ela quer subir agora. Amarro a Dona Célia, ou subo com ela? Comenta uma palavra: *AMARRA ou SOBE*.  — placar 23:28 · LANTERNA 6%; etiqueta «A · AMARRA · a única que conhece a serra»; etiqueta «B · SOBE · 200 m no escuro, lanterna 6%»
+1. [onibus_dentro · zoom_tremido · LIA] Meia-noite e quarenta e um. Minha irmã *não me reconhece*.
+2. [rua_noite · in · — · ANTERIORMENTE; prop placa 00:00] Subi num ônibus *sem número*.
+3. [escuro · zoom_forte · — · ANTERIORMENTE; prop lista PASSAGEIROS] Na lista, *o meu nome*.
+4. [escuro · zoom_forte · — · ANTERIORMENTE; prop bilhete ] Uma menina: *desce na quatro*.
+5. [quarto_noite · pan_r · — · ANTERIORMENTE; etq BIA · 17 CHAMADAS] Ignorei *dezessete* ligações da minha irmã.
+6. [onibus_dentro · pan_l · BIA,LIA · placar 00:41 · PARADA 3; etq BIA · MINHA IRMÃ] LIA: Bia! *Sou eu*, a Lia!
+7. [onibus_dentro · zoom_rosto · BIA · etq MEMÓRIA · VAZIA] BIA: Desculpa... *quem é você*?
+8. [escuro · zoom_forte · — · prop celular BIA → LIA] No celular dela, a mensagem que eu *nunca abri*.
+9. [onibus_dentro · zoom_rosto · IVO · etq ENVELOPE · SOB O PISO] IVO: Ela esqueceu porque você *escondeu*.
+10. [onibus_dentro · shake · — · placar 00:47 · PARADA 4; prop placa PARADA 4] O letreiro piscou. *Parada quatro*.
+11. [rua_amanhecer · in · — · etq PORTA ABERTA · 10 s | RUA NOVE · SAÍDA] A porta abriu. Lá fora, *a Rua Nove*. Amanhecendo.
+12. [onibus_dentro · zoom_rosto · MENINA · etq SÓ 1 PASSAGEIRA] MENINA: *Agora!* Desce sozinha!
+13. [onibus_dentro · pan_r · MENINA,LIA · etq PORTA · 6 s] LIA: E a *minha irmã*?
+14. [onibus_dentro · zoom_rosto · MENINA · etq BIA · NÃO DESCE] MENINA: Ela *não pode*. Ela não lembra.
+15. [onibus_dentro · shake · — · etq PORTA · 3 s] Três. *Dois*.
+16. [onibus_dentro · in · LIA · etq LIA · FICOU] LIA: Eu *não vou* sem ela.
+17. [onibus_dentro · shake · — · placar 00:49 · PARADA 4; etq PORTA · FECHADA] A porta *bateu*.
+18. [onibus_dentro · zoom_tremido · MOTORISTA · etq ESPELHO · SEM REFLEXO] MOTORISTA: Boa escolha, moça. *Eu não fiz*.
+19. [onibus_dentro · zoom_forte · MOTORISTA · etq QUEPE · FORA] Ele tirou o quepe. *Pela primeira vez*.
+20. [onibus_dentro · zoom_forte · LIA_VELHA · etq LIA · 40 ANOS DEPOIS] O rosto era *o meu*.
+21. [onibus_dentro · zoom_rosto · LIA_VELHA · placar 00:50 · PARADA 5; etq DESCEU NA PARADA 4] LIA_VELHA: Eu desci na quatro. *Sozinha*.
+22. [onibus_dentro · zoom_tremido · LIA · etq BILHETE · DA MENINA] E a menina do bilhete? Comenta PARTE CINCO pra saber *quem ela é*.
 
-Legenda (A):
+Legenda:
 ```
-Ela cortou a corda. E disse que cortaria de novo. 🌧️🌉
-A Ponte Caída · Parte 3 · história de sobrevivência em partes onde VOCÊ decide
+Minha irmã entrou no ônibus sem número… e não sabe quem eu sou. 🚌
+O Último Ônibus · Parte 4 — Ela não lembra de mim
 
-O que o Rafa faz agora?
-✍️ AMARRA: prende as mãos da Dona Célia até o sol, mas ela é a única que conhece a serra
-✍️ SOBE: segue a Dona Célia 200 m morro acima no escuro, com a lanterna em 6% e a Marina machucada
-Comenta uma palavra: AMARRA ou SOBE 👇 A mais comentada decide a Parte 4.
+Você desceria sozinho e deixaria ela lá? Responde aqui 👇
 
-Manda pra quem sempre desconfia da pessoa errada 👀
+Manda pra quem tem uma mensagem que nunca abriu 📵
 
-Segue @mundoemhistorias pra não perder a Parte 4 🔔
+Segue @mundoemhistorias pra não perder a Parte 5 🔔
 
-#suspense #sobrevivencia #historiaempartes
+#historiasempartes #suspense #misterio
 ```
 
-### 17:52 — O Teleférico Parou · Parte 3 — versão A (padrão) — 18 cenas, 120 palavras
-Resumo: Escolha A (canal 3, voltar): de volta à cabine ela desce 1 m; o canal 1 reclama; o canal 3 avisa que o parafuso de cima da torre 3 está frouxo ('eu apertei ele, 30 anos atrás'); Paulo desconfia; o operador assobia e chama a Bia de 'passarinho' — ela reconhece; Paulo: 'chegando onde?'; chiado. Votação: RÁDIO x LUZ.
-Banner: PARQUE SERRA ALTA · 17:29 / TORRE 3 · RANGENDO / Aguardem instruções.
-1. [elevador · zoom_tremido · BIA] BIA: A cabine *afundou um palmo*!
-2. [teleferico · zoom_forte · —] A cabine sete *caiu*.  — ANTERIORMENTE; etiqueta «CABINE 7 · CAIU»
-3. [parque_diversoes · in · —] Dois rádios. *Duas ordens*.  — ANTERIORMENTE; etiqueta «CANAL 1 x CANAL 3»
-4. [rio · zoom_forte · —] O canal três *viu* o tênis cair.  — ANTERIORMENTE; etiqueta «TÊNIS · NO RIO»
-5. [teleferico · pan_r · —] Você escolheu *voltar pra cabine*.  — ANTERIORMENTE; etiqueta «CABINE · 6 m»
-6. [elevador · shake · —] Cinco e meia. Vocês entraram. *E ela desceu um metro*.  — placar 17:30 · ESPERA 30:00; etiqueta «ALTURA · 80 → 79 m»
-7. [escuro · zoom_forte · —] O canal um, *furioso*.  — celular «17:30 · RÁDIO CANAL 1: PARQUE: Cabine oito, | !quem mandou VOLTAR?»
-8. [parque_diversoes · zoom_forte · —] TONICO: Torre três, parafuso de cima. *Tá frouxo*.  — placar 17:31 · ESPERA 29:00; etiqueta «CANAL 3 · OPERADOR»
-9. [teleferico · zoom_forte · —] A torre onde vocês *iam pendurar a Bia*.  — etiqueta «PARAFUSO · TORRE 3»
-10. [elevador · zoom_rosto · PAULO] PAULO: Como ele sabe *de parafuso*?  — etiqueta «CÂMERA NA TORRE · NENHUMA»
-11. [parque_diversoes · zoom_forte · —] TONICO: Porque eu apertei ele. *Trinta anos atrás*.  — etiqueta «CANAL 3 · 30 ANOS ATRÁS»
-12. [parque_diversoes · pan_l · —] TONICO: Fica calma, *passarinho*. Já tô chegando.  — etiqueta «CANAL 3 · ♪ ASSOBIO»
-13. [elevador · zoom_rosto · BIA] BIA: Esse assobio... *eu conheço*.  — etiqueta «PASSARINHO · SÓ UMA PESSOA ME CHAMA ASSIM»
-14. [elevador · zoom_tremido · PAULO] PAULO: Chegando *onde*? Quem é você?  — placar 17:33 · ESPERA 27:00
-15. [escuro · zoom_forte · —] Silêncio. *Só chiado*.  — celular «RÁDIO · CANAL 3: Bateria: ▮ 1 barra | !Sinal: chiando»
-16. [elevador · zoom_rosto · PAULO] PAULO: Minha cirurgia é às sete. *Um menino me espera*.  — etiqueta «CIRURGIA · 19:00»
-17. [elevador · zoom_rosto · BIA] BIA: Segura minha mão. *Eu seguro a sua*.  — etiqueta «MÃO DA BIA · NA DO PAULO»
-18. [teleferico · in · —] Gasto o rádio pra perguntar quem ele é, ou pisco a luz pro parque? Comenta uma palavra: *RÁDIO ou LUZ*.  — placar 17:33 · ESPERA 27:00; etiqueta «A · RÁDIO · última barra»; etiqueta «B · LUZ · celular 12%»
+## Elenco e vozes (travados)
 
-### 17:52 — O Teleférico Parou · Parte 3 — versão B — 18 cenas, 120 palavras
-Resumo: Escolha B (canal 1, torre): na plataforma de 1 m² da torre o canal 1 manda descer a escada; o canal 3 avisa que o parafuso de cima está frouxo ('eu apertei ele, 30 anos atrás') e ele gira; Paulo desconfia; o operador assobia e chama a Bia de 'passarinho' — ela reconhece; chiado. Votação: RÁDIO x LUZ.
-Banner: PARQUE SERRA ALTA · 17:29 / TORRE 3 · RANGENDO / Aguardem instruções.
-1. [teleferico · zoom_tremido · BIA] BIA: A torre tá *balançando*!
-2. [teleferico · zoom_forte · —] A cabine sete *caiu*.  — ANTERIORMENTE; etiqueta «CABINE 7 · CAIU»
-3. [parque_diversoes · in · —] Dois rádios. *Duas ordens*.  — ANTERIORMENTE; etiqueta «CANAL 1 x CANAL 3»
-4. [rio · zoom_forte · —] O canal três *viu* o tênis cair.  — ANTERIORMENTE; etiqueta «TÊNIS · NO RIO»
-5. [teleferico · pan_l · —] Você escolheu *seguir pra torre*.  — ANTERIORMENTE; etiqueta «TORRE · 9 m»
-6. [teleferico · shake · —] Cinco e meia. Vocês chegaram na torre. *Um metro quadrado*.  — placar 17:30 · ESPERA 30:00; etiqueta «PLATAFORMA · 1 m²»
-7. [escuro · zoom_forte · —] O canal um: *desçam*.  — celular «17:30 · RÁDIO CANAL 1: PARQUE: Ótimo, cabine oito. | !Agora DESÇAM a escada.»
-8. [parque_diversoes · zoom_forte · —] TONICO: Não pisa na escada. *O parafuso de cima tá frouxo*.  — placar 17:31 · ESPERA 29:00; etiqueta «CANAL 3 · OPERADOR»
-9. [teleferico · zoom_forte · —] Você olhou pra cima. *Ele girava*.  — etiqueta «PARAFUSO · GIRANDO SOZINHO»
-10. [teleferico · zoom_rosto · PAULO] PAULO: Como ele sabe *de parafuso*?  — etiqueta «CÂMERA NA TORRE · NENHUMA»
-11. [parque_diversoes · zoom_forte · —] TONICO: Porque eu apertei ele. *Trinta anos atrás*.  — etiqueta «CANAL 3 · 30 ANOS ATRÁS»
-12. [parque_diversoes · pan_l · —] TONICO: Fica calma, *passarinho*. Já tô chegando.  — etiqueta «CANAL 3 · ♪ ASSOBIO»
-13. [teleferico · zoom_rosto · BIA] BIA: Esse assobio... *eu conheço*.  — etiqueta «PASSARINHO · SÓ UMA PESSOA ME CHAMA ASSIM»
-14. [teleferico · zoom_tremido · PAULO] PAULO: Chegando *onde*? Quem é você?  — placar 17:33 · ESPERA 27:00
-15. [escuro · zoom_forte · —] Silêncio. *Só chiado*.  — celular «RÁDIO · CANAL 3: Bateria: ▮ 1 barra | !Sinal: chiando»
-16. [teleferico · zoom_rosto · PAULO] PAULO: Minha cirurgia é às sete. *Um menino me espera*.  — etiqueta «CIRURGIA · 19:00»
-17. [teleferico · zoom_rosto · BIA] BIA: Segura minha mão. *Eu seguro a sua*.  — etiqueta «MÃO DA BIA · NA DO PAULO»
-18. [teleferico · in · —] Gasto o rádio pra perguntar quem ele é, ou pisco a luz pro parque? Comenta uma palavra: *RÁDIO ou LUZ*.  — placar 17:33 · ESPERA 27:00; etiqueta «A · RÁDIO · última barra»; etiqueta «B · LUZ · celular 12%»
-
-Legenda (A):
-```
-A voz do rádio sabe de um parafuso que ninguém vê… e chamou a Bia de passarinho. 🚡
-O Teleférico Parou · Parte 3 · história de suspense em partes onde VOCÊ decide
-
-E agora?
-✍️ RÁDIO: gastar a última barra do rádio perguntando quem é o canal 3 (e ficar sem rádio)
-✍️ LUZ: piscar o celular (12%) pro parque lá embaixo e pedir resgate pela torre do parafuso frouxo
-Comenta uma palavra: RÁDIO ou LUZ 👇 A mais comentada decide a Parte 4.
-
-Manda pra quem tem um apelido que só uma pessoa usa 🐦
-
-Segue @mundoemhistorias pra não perder a Parte 4 🔔
-
-#suspense #teleferico #vocedecide
-```
-
-## Elenco e vozes (travados, sem mudanças)
-
-- A Ponte Caída (cartela): Rafa fotografo piper:cadu · Dona Célia vovozinha kokoro:pf_dora 0.88/0.9 · Júnior garoto_gorro_preto kokoro:pm_alex 1.12/1.06 · Marina moca_loira kokoro:pf_dora 1.02/1.0.
-- O Teleférico Parou (andar, POV): Você andar_esportista piper:cadu 1.02/1.02 · Dr. Paulo andar_cientista kokoro:pm_alex 0.98/1.0 · Bia andar_garota_loira kokoro:pf_dora 1.08/1.06 · Operador (Tonico) andar_idoso kokoro:pm_santa 0.94/0.9 (só voz até a P5).
+| Personagem | Sprite | Voz |
+|---|---|---|
+| Lia | andar_adolescente_menina | kokoro:pf_dora 1.0/1.0 |
+| Seu Ivo | andar_porteiro | kokoro:pm_santa 0.94/0.92 |
+| Motorista | andar_motorista (escuro) | piper:jeff 0.93/0.86 |
+| Lia mais velha | andar_mae | mix pf_dora*0.8+pm_santa*0.2 0.95/0.88 |
+| Menina | andar_menina | kokoro:pf_dora 1.08/1.08 |
+| Bia | andar_estudante_ana | mix pf_dora*0.85+pm_alex*0.15 1.05/1.0 |
 
 ## Cenários
-
-- Ponte: floresta_noite (chuva, noite), ponte (quebrada, neblina), rio (noite, chuva, neblina), escuro (celular/relógio).
-- Teleférico: elevador (cabine, visor 80/79 m), teleferico (TORRE 3, seeds variados), parque_diversoes (TELEFÉRICO, tarde — rádio do canal 3), rio (tarde), escuro (rádio).
+onibus_dentro (base, com placar), rua_noite (ANTERIORMENTE, placa 00:00), escuro (3: lista, bilhete, celular), quarto_noite (ANTERIORMENTE, 17 chamadas), rua_amanhecer com `window: true` (a Lia dentro do ônibus vendo a saída da Parada 4).

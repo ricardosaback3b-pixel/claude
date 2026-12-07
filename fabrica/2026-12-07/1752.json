@@ -1,0 +1,672 @@
+{
+ "data": "2026-12-07",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V4 2/12",
+ "criado_em": "2026-12-07T00:50:00Z",
+ "horario": "17:52",
+ "historia": "ultimo-onibus",
+ "titulo": "O Último Ônibus",
+ "parte": 4,
+ "votacao": false,
+ "tipo": "continua",
+ "final": false,
+ "estilo": "andar",
+ "versao_padrao": "A",
+ "observacao": "Calendário: seg 7/12 17:52 Ônibus P4 (P3 publicada em 4/12 17:54). Elenco travado, sem personagem novo: LIA kokoro:pf_dora 1.0/1.0; IVO kokoro:pm_santa 0.94/0.92; MOTORISTA piper:jeff 0.93/0.86 (escuro até tirar o quepe); LIA_VELHA mix pf_dora*0.8+pm_santa*0.2 0.95/0.88 (estreia na tela: revelação da bíblia, 'motorista = Lia 40 anos mais velha'); MENINA kokoro:pf_dora 1.08/1.08; BIA mix pf_dora*0.85+pm_alex*0.15 1.05/1.0 (1ª fala). Placar V2 no formato de historia.json > placar. Use script.aviso_fim/etiquetas_fixas como na P3. Na P5 (sáb 12/12 11:52) a menina se revela e a Lia tenta contar a verdade; P6 (qua 16/12) final feliz da bíblia.",
+ "problemas": [],
+ "contexto_antes_do_pedido": "pedido em ~56 s de ~60 s (só a chamada 'Comenta PARTE CINCO...' na última cena; sem curtida/saldo)",
+ "anteriormente": {
+  "ativo": true,
+  "cenas": [
+   "Subi num ônibus *sem número*.",
+   "Na lista, *o meu nome*.",
+   "Uma menina: *desce na quatro*.",
+   "Ignorei *dezessete* ligações da minha irmã."
+  ],
+  "filtro": "sépia + faixa ANTERIORMENTE",
+  "duracao": "máx. 5 s (hold -0,32 como na P3)"
+ },
+ "versoes": {
+  "A": {
+   "resumo": "A Bia entrou no ônibus sem memória e não reconhece a Lia; no celular dela está a mensagem que a Lia nunca abriu ('Atende. É sobre o pai.'); na Parada 4 a porta abre para a Rua Nove amanhecendo e a menina manda a Lia descer sozinha, mas a Lia fica pela irmã; a porta fecha e o motorista tira o quepe: é a própria Lia, 40 anos mais velha, que desceu sozinha na quatro.",
+   "anteriormente": "cenas 2–5 (sépia, hold -0,32, ~4,6–5 s): ônibus sem número · na lista, o meu nome · bilhete 'desce na quatro' · 17 ligações ignoradas da irmã",
+   "banner": {
+    "remetente": "ÔNIBUS SEM NÚMERO · 00:41",
+    "titulo": "PASSAGEIRA NOVA",
+    "instrucao": "Ela não lembra de você.",
+    "cor": [
+     200,
+     20,
+     40
+    ]
+   },
+   "placar_v2": {
+    "formato": "HH:MM · PARADA N",
+    "cor": [
+     120,
+     40,
+     170
+    ],
+    "valores": [
+     "00:41 · PARADA 3",
+     "00:47 · PARADA 4",
+     "00:49 · PARADA 4",
+     "00:50 · PARADA 5"
+    ],
+    "fora": "cena 1 (banner) e cenas ANTERIORMENTE"
+   },
+   "objetos_v1": "placa 00:00 · lista PASSAGEIROS (LIA 23/11) · bilhete PARADA 4 · BIA 17 CHAMADAS · BIA MINHA IRMÃ · MEMÓRIA VAZIA · celular BIA→LIA 'Atende. É sobre o pai.' 23:58 não lida · ENVELOPE SOB O PISO · placa PARADA 4 · PORTA ABERTA 10 s / RUA NOVE SAÍDA · SÓ 1 PASSAGEIRA · PORTA 6 s · BIA NÃO DESCE · PORTA 3 s · LIA FICOU · PORTA FECHADA · ESPELHO SEM REFLEXO · QUEPE FORA · LIA 40 ANOS DEPOIS · DESCEU NA PARADA 4 · BILHETE DA MENINA",
+   "frases_martelo_v3": "'Três. Dois.' → 'A porta bateu.' → 'O rosto era o meu.' (um por corte); sinais empilhados antes da chamada: espelho sem reflexo, 'Eu não fiz', o quepe saindo pela primeira vez",
+   "detalhe_v4": "mensagem 'Atende. É sobre o pai.' das 23:58, nunca aberta; contador da porta 10 s → 6 s → 3 s",
+   "momento_emocional_v5": "não se aplica (sem votação/META); há o momento de coragem 'Eu não vou sem ela.'",
+   "resultado_v6": "não se aplica (sem votação)",
+   "palavras_v7": "não se aplica (sem votação)",
+   "momento_zoom_tensao": "cenas 1, 7, 10, 12, 15, 17, 18, 19, 20, 22",
+   "cenas_relogio": "banner 00:41; placar fixo 00:41·PARADA 3 → 00:47·PARADA 4 → 00:49·PARADA 4 → 00:50·PARADA 5; placa PARADA 4; contador da porta 10 s → 6 s → 3 s; celular 23:58",
+   "cena_celular_papel": "celular da Bia (cena 8) + bilhete no ANTERIORMENTE (cena 4)",
+   "final": "Virada (regra 6, quem sabe mais): o motorista tira o quepe e é a Lia 40 anos mais velha — ela desceu sozinha na Parada 4, ou seja, o conselho da menina leva a virar o motorista. Chamada regra 7 + pergunta aberta: 'E a menina do bilhete? Comenta PARTE CINCO pra saber quem ela é.' Caminho do final feliz da P6 preservado (verdade antes da última parada → acorda no ponto ao amanhecer, Bia atende, carta no piso).",
+   "gatilho_compartilhar": "Manda pra quem tem uma mensagem que nunca abriu",
+   "cartao_final": null,
+   "legenda": "Minha irmã entrou no ônibus sem número… e não sabe quem eu sou. 🚌\nO Último Ônibus · Parte 4 — Ela não lembra de mim\n\nVocê desceria sozinho e deixaria ela lá? Responde aqui 👇\n\nManda pra quem tem uma mensagem que nunca abriu 📵\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#historiasempartes #suspense #misterio",
+   "cenarios": [
+    "onibus_dentro",
+    "rua_noite",
+    "escuro (3: lista, bilhete, celular)",
+    "quarto_noite",
+    "rua_amanhecer (window: dentro do ônibus olhando pra fora)"
+   ],
+   "cenas": 22,
+   "palavras": 127,
+   "roteiro": [
+    "Meia-noite e quarenta e um. Minha irmã *não me reconhece*.",
+    "Subi num ônibus *sem número*.",
+    "Na lista, *o meu nome*.",
+    "Uma menina: *desce na quatro*.",
+    "Ignorei *dezessete* ligações da minha irmã.",
+    "LIA: Bia! *Sou eu*, a Lia!",
+    "BIA: Desculpa... *quem é você*?",
+    "No celular dela, a mensagem que eu *nunca abri*.",
+    "IVO: Ela esqueceu porque você *escondeu*.",
+    "O letreiro piscou. *Parada quatro*.",
+    "A porta abriu. Lá fora, *a Rua Nove*. Amanhecendo.",
+    "MENINA: *Agora!* Desce sozinha!",
+    "LIA: E a *minha irmã*?",
+    "MENINA: Ela *não pode*. Ela não lembra.",
+    "Três. *Dois*.",
+    "LIA: Eu *não vou* sem ela.",
+    "A porta *bateu*.",
+    "MOTORISTA: Boa escolha, moça. *Eu não fiz*.",
+    "Ele tirou o quepe. *Pela primeira vez*.",
+    "O rosto era *o meu*.",
+    "LIA_VELHA: Eu desci na quatro. *Sozinha*.",
+    "E a menina do bilhete? Comenta PARTE CINCO pra saber *quem ela é*."
+   ],
+   "script": {
+    "cover_text": "Ela não lembra de mim",
+    "faixa": "PARTE 4 · Ela não lembra de mim",
+    "banner": {
+     "remetente": "ÔNIBUS SEM NÚMERO · 00:41",
+     "titulo": "PASSAGEIRA NOVA",
+     "instrucao": "Ela não lembra de você.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "placar": {
+     "cor": [
+      120,
+      40,
+      170
+     ]
+    },
+    "caption": "Minha irmã entrou no ônibus sem número… e não sabe quem eu sou. 🚌\nO Último Ônibus · Parte 4 — Ela não lembra de mim\n\nVocê desceria sozinho e deixaria ela lá? Responde aqui 👇\n\nManda pra quem tem uma mensagem que nunca abriu 📵\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#historiasempartes #suspense #misterio",
+    "scenes": [
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "LIA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "eyes": "arregalado",
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "text": "Meia-noite e quarenta e um. Minha irmã *não me reconhece*."
+     },
+     {
+      "bg": "rua_noite",
+      "cam": "in",
+      "anteriormente": true,
+      "hold": -0.32,
+      "prop": {
+       "type": "placa",
+       "title": "00:00",
+       "y": 760
+      },
+      "text": "Subi num ônibus *sem número*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "hold": -0.32,
+      "prop": {
+       "type": "lista",
+       "title": "PASSAGEIROS",
+       "lines": [
+        "Rosa - desceu",
+        "Tião - desceu",
+        "!LIA - 23/11"
+       ],
+       "y": 640
+      },
+      "text": "Na lista, *o meu nome*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "hold": -0.32,
+      "prop": {
+       "type": "bilhete",
+       "lines": [
+        "Desce na PARADA 4.",
+        "!Não conta pra ele."
+       ],
+       "y": 700
+      },
+      "text": "Uma menina: *desce na quatro*."
+     },
+     {
+      "bg": "quarto_noite",
+      "cam": "pan_r",
+      "anteriormente": true,
+      "hold": -0.32,
+      "etiquetas": [
+       {
+        "texto": "BIA · 17 CHAMADAS",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Ignorei *dezessete* ligações da minha irmã."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "pan_l",
+      "placar": "00:41 · PARADA 3",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.25
+       },
+       {
+        "ref": "LIA",
+        "x": 0.7,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BIA · MINHA IRMÃ",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LIA",
+        "texto": "Bia! *Sou eu*, a Lia!"
+       }
+      ]
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_rosto",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "MEMÓRIA · VAZIA",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Desculpa... *quem é você*?"
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "BIA → LIA",
+       "lines": [
+        "Atende. É sobre o pai.",
+        "!23:58 · não lida"
+       ]
+      },
+      "text": "No celular dela, a mensagem que eu *nunca abri*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "IVO",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "ENVELOPE · SOB O PISO",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "IVO",
+        "texto": "Ela esqueceu porque você *escondeu*."
+       }
+      ]
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "shake",
+      "tensao": true,
+      "placar": "00:47 · PARADA 4",
+      "prop": {
+       "type": "placa",
+       "title": "PARADA 4"
+      },
+      "text": "O letreiro piscou. *Parada quatro*."
+     },
+     {
+      "bg": "rua_amanhecer",
+      "window": true,
+      "cam": "in",
+      "etiquetas": [
+       {
+        "texto": "PORTA ABERTA · 10 s",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "RUA NOVE · SAÍDA",
+        "x": 540,
+        "y": 700,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "A porta abriu. Lá fora, *a Rua Nove*. Amanhecendo."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_rosto",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "MENINA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SÓ 1 PASSAGEIRA",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MENINA",
+        "texto": "*Agora!* Desce sozinha!"
+       }
+      ]
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "MENINA",
+        "x": 0.21
+       },
+       {
+        "ref": "LIA",
+        "x": 0.67,
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PORTA · 6 s",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LIA",
+        "texto": "E a *minha irmã*?"
+       }
+      ]
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MENINA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BIA · NÃO DESCE",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MENINA",
+        "texto": "Ela *não pode*. Ela não lembra."
+       }
+      ]
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "PORTA · 3 s",
+        "x": 540,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Três. *Dois*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "LIA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "LIA · FICOU",
+        "x": 540,
+        "y": 1450,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LIA",
+        "texto": "Eu *não vou* sem ela."
+       }
+      ]
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "shake",
+      "tensao": true,
+      "placar": "00:49 · PARADA 4",
+      "etiquetas": [
+       {
+        "texto": "PORTA · FECHADA",
+        "x": 540,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A porta *bateu*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "MOTORISTA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "ESPELHO · SEM REFLEXO",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MOTORISTA",
+        "texto": "Boa escolha, moça. *Eu não fiz*."
+       }
+      ]
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "MOTORISTA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "QUEPE · FORA",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Ele tirou o quepe. *Pela primeira vez*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_forte",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "LIA_VELHA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "LIA · 40 ANOS DEPOIS",
+        "x": 540,
+        "y": 1450,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "O rosto era *o meu*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_rosto",
+      "placar": "00:50 · PARADA 5",
+      "chars": [
+       {
+        "ref": "LIA_VELHA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "DESCEU NA PARADA 4",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LIA_VELHA",
+        "texto": "Eu desci na quatro. *Sozinha*."
+       }
+      ]
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_tremido",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "LIA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BILHETE · DA MENINA",
+        "x": 540,
+        "y": 1450,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "E a menina do bilhete? Comenta PARTE CINCO pra saber *quem ela é*."
+     }
+    ],
+    "etiquetas_fixas": true,
+    "aviso_fim": "Ative o sininho pra não perder"
+   }
+  }
+ }
+}

@@ -1,6 +1,6 @@
 {
   "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
-  "historia_atual": "cada-mentira-apaga-uma-luz",
+  "historia_atual": "",
   "titulo": "Nessa cidade, cada mentira apaga uma luz",
   "fila_historias": [],
   "historias_publicadas": [
@@ -15,6 +15,12 @@
       "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
       "premissa": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder",
       "data": "2026-12-03"
+    },
+    {
+      "slug": "cada-mentira-apaga-uma-luz",
+      "titulo": "Nessa cidade, cada mentira apaga uma luz",
+      "premissa": "Nessa cidade, cada mentira apaga uma luz da sua casa (final em loop, tom leve)",
+      "data": "2026-12-06"
     }
   ],
   "episodios": [
@@ -107,7 +113,16 @@
         "problemas": "leves: alguns planos de fachada cortam um pouco as placas largas ('VERDADE = PLIM'); cenas da festa à noite ficam alaranjadas pela luz das lâmpadas; o pedido de 'Agora são três' tem o rosto do Caio um pouco escuro. Não refeito (render completo ~30 min)"
       },
       "media_id": "17983887369152930",
-      "publicado_em": "2026-12-06T21:55:00-03:00"
+      "publicado_em": "2026-12-06T21:55:00-03:00",
+      "tiktok": {
+        "id": "7716359796886292488",
+        "metricool_id": 457042296,
+        "status": "publicado",
+        "privacidade": "publico",
+        "postado_em": "2026-12-06T21:59:00-03:00",
+        "video": "videos/teo3d/cada-mentira-apaga-uma-luz-tiktok.mp4"
+      },
+      "estreou_story_media_id": "17992061535084248"
     }
   ],
   "vozes": {

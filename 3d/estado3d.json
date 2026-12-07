@@ -85,7 +85,7 @@
       "historia": "cada-mentira-apaga-uma-luz",
       "titulo": "Nessa cidade, cada mentira apaga uma luz",
       "data": "2026-12-06",
-      "status": "aprovado",
+      "status": "publicado",
       "video": "videos/teo3d/cada-mentira-apaga-uma-luz.mp4",
       "capa": "videos/teo3d/cada-mentira-apaga-uma-luz-capa.jpg",
       "legenda": "Nessa cidade, cada mentira apaga uma luz da sua casa. 💡\nA minha nunca apagou nenhuma. E eu mentia muito. Até descobrir quem acendia tudo de volta.\n\nManda pra quem te conta uma lorota por dia 😂\n\n#historiacurta #animacao3d #nessacidade",
@@ -105,7 +105,9 @@
         "tecnica": "1080x1920, 30 fps, com áudio AAC",
         "quadros_piscando_consertados": 4,
         "problemas": "leves: alguns planos de fachada cortam um pouco as placas largas ('VERDADE = PLIM'); cenas da festa à noite ficam alaranjadas pela luz das lâmpadas; o pedido de 'Agora são três' tem o rosto do Caio um pouco escuro. Não refeito (render completo ~30 min)"
-      }
+      },
+      "media_id": "17983887369152930",
+      "publicado_em": "2026-12-06T21:55:00-03:00"
     }
   ],
   "vozes": {

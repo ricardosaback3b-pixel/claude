@@ -101,6 +101,10 @@ for i, q in enumerate(QUEM):
                 for k, r in enumerate((0.9, 1.0, 1.12)): put(v, resample_poly(FRASE, 100, int(100 * r)) * g * 0.55, L[i] + k * 0.02)
             hs = [L[i] + h for h in HITS]
         words += [{'w': 'HUSS!', 's': round(h, 2), 'line': i} for h in hs]
+# gancho: o narrador (ElevenLabs) leu "RUSS" esquisito; no lugar da palavra entra o HUSS forte do meme (1,045-1,37 s no mp3)
+a0, a1 = int((L[0] + 1.03) * SR), int((L[0] + 1.38) * SR)
+gr = np.sqrt(np.mean(v[a0:a1] ** 2)); v[a0:a1] *= np.concatenate([np.linspace(1, 0, int(0.01*SR)), np.zeros(a1 - a0 - int(0.02*SR)), np.linspace(0, 1, int(0.01*SR))])
+put(v, FORTE * (gr / np.sqrt(np.mean(FORTE[np.abs(FORTE) > 0.01] ** 2))) * 1.1, L[0] + 1.07)
 words.sort(key=lambda w: (w['s'], w['line']))
 T['words'] = words
 json.dump(T, open(f'{D}/../src/eps/huss_timing.json', 'w'), ensure_ascii=False)

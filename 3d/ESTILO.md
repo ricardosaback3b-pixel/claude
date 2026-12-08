@@ -124,3 +124,16 @@ O dono definiu dois modelos para o Téo 3D. Antes de produzir, veja em 3d/estado
 - Tom: história TENSA e realista (mistério, perigo, lugar proibido, regra cruel do mundo — como a referência dos "andares" de 8/12), mas SEMPRE com um humor de boa: 1–2 piadas leves por minuto (um personagem engraçado, um comentário do Téo, um detalhe absurdo), nada de terror pesado, sangue ou morte. Regras D1–D10 em cheio (mundo em níveis/ranking, "dizem que...", promessa boa demais, pistas estranhas, contadores e placas, closes expressivos, flash na virada). Final FELIZ (pode guardar a revelação para os últimos 5–10 s).
 - O Téo no Modelo 2 é o TEO_R6 (mesmo rosto, cores, moletom com o logo e punho azul).
 - MODELO 2 COM FILMES (dono 8/12): as histórias do Modelo 2 mantêm o MESMO LUGAR de filmes tensos (prédio, trem, labirinto: para reconhecerem a referência) com uma PEQUENA ALTERAÇÃO no que move a regra (ex.: comida → luz do sol) e precisam ser interessantes (problema que dói, mistério, algo pessoal, virada), mudando também o motivo da regra e o final, sem nenhum nome, cena, fala ou personagem do filme e sem o nome do filme no vídeo/capa/legenda. Regras completas e fila em 3d/historias/fila/filmes-modelo2.md.
+
+## REGRAS DAS HISTÓRIAS DO MODELO 2 BASEADAS EM FILMES (dono, 8/12/2026 — obrigatórias)
+- F1. MESMO LUGAR DO FILME: prédio em andares continua prédio, trem continua trem, labirinto continua labirinto, cidade de câmeras continua cidade de câmeras. Quem assiste reconhece a referência no primeiro plano. Nunca trocar o tipo de lugar (nada de trem virar ônibus).
+- F2. MOTOR TROCADO: mude só a coisa que move a regra por outra do dia a dia (ex.: em O Poço desce comida → na nossa desce a luz do sol; tempo de vida → minutos de recreio; monstro → caminhão do silêncio).
+- F3. TEM QUE SER INTERESSANTE DE ASSISTIR. Sem estas 4 coisas a história não entra na fila nem é produzida:
+  1. um problema que DÓI nos primeiros 3 s (escuro, fome, frio, alguém sumiu, perigo);
+  2. uma PERGUNTA misteriosa que só se responde no final;
+  3. algo PESSOAL em jogo para o Téo (irmã, amiga, avó, ele mesmo);
+  4. uma VIRADA que muda o sentido da regra.
+  O humor é alívio (1–2 piadas leves por minuto), nunca o motor. Nada de "vilão fofo" que resolve tudo sem tensão.
+- F4. Tudo o mais é nosso: personagens, nomes, cenas, falas, virada e FINAL FELIZ. Nunca usar nome, cena, fala, personagem ou símbolo do filme, e nunca escrever o nome do filme no vídeo, na capa ou na legenda.
+- F5. Sem violência, sangue, morte ou terror pesado, mesmo que o filme tenha.
+- F6. A fila e os novos filmes ficam em 3d/historias/fila/filmes-modelo2.md; quando a fila baixar de 3, a produção busca filmes novos e só acrescenta os que passam em F1–F5.

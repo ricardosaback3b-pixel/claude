@@ -1,7 +1,7 @@
 # Som do "cada HUSS! te dá um poder aleatório": piano do dono (tools/musica_fundo.py) + efeitos + voz -> ../out/huss_mix.wav
 import numpy as np, json, wave, os, sys, math
 from scipy.signal import butter, lfilter, resample_poly
-sys.path.insert(0, '/home/claude/claude/tools')
+sys.path.insert(0, '/home/claude/claude/tools'); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from musica_fundo import trilha
 D = os.path.dirname(os.path.abspath(__file__))
 SR = 48000
@@ -45,10 +45,12 @@ def sparkle_burst(d=1.6):
     return x
 sfx = np.zeros(N)
 # todo HUSS!: whoosh curto + boom grave (bordão sonoro, sempre igual)
-for line in (1, 9, 17, 19, 21):
-    for h in HT(line): put(sfx, whoosh(0.35), h - 0.05, 0.7); put(sfx, boom(0.6), h, 0.55)
+for line in (1,):
+    put(sfx, whoosh(0.35), L[line] - 0.05, 0.7); put(sfx, boom(0.6), L[line], 0.55)
+for line in (9, 17, 19, 21):
+    for h in (0.04, 1.0): put(sfx, whoosh(0.35), L[line] + h - 0.05, 0.5); put(sfx, boom(0.5), L[line] + h, 0.4)
 for h in [0.15, 0.45, 0.75, 1.05]: put(sfx, whoosh(0.3), h, 0.5); put(sfx, boom(0.5, 140), h + 0.03, 0.3)   # gancho
-for h in HT(40): put(sfx, whoosh(0.4), h, 0.7); put(sfx, boom(0.7), h, 0.6)
+for h in (0.04, 1.0): put(sfx, whoosh(0.4), L[40] + h, 0.7); put(sfx, boom(0.7), L[40] + h, 0.6)
 put(sfx, whoosh(0.9), W(4, 4), 0.5)            # Célia voando
 put(sfx, whoosh(0.9), L[28], 0.5)
 for k in range(10): put(sfx, pop(), L[6] + 0.95 + k*0.05, 0.5)   # confete
@@ -71,24 +73,41 @@ for d in (0.2, 1.0, 1.8): put(sfx, whoosh(0.35), W(44, 9) + d, 0.5); put(sfx, bo
 # voz
 w = wave.open(f'{D}/voice.wav'); v = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float64) / 32768
 v = resample_poly(v, 320, 147); v = np.pad(v, (0, max(0, N - len(v))))[:N]
-# HUSS! do meme (áudio que o dono mandou em 7/12): troca o grito da voz grátis pelo som original, nos mesmos tempos
+# HUSS! do meme (áudios que o dono mandou em 7/12): a FRASE original (dois trios HUSS-HUSS-HUSS) nos HUSS repetidos
+# e o HUSS forte nos HUSS únicos. Os tempos de cada HUSS (legenda, onda de choque) são reescritos em huss_timing.json.
 QUEM = T['quem']
-mw = wave.open(f'{D}/../audio/huss-meme.wav'); meme = np.frombuffer(mw.readframes(mw.getnframes()), np.int16).astype(np.float64) / 32768
-if mw.getframerate() != SR: meme = resample_poly(meme, SR, mw.getframerate())
+def rdw(n):
+    mw = wave.open(f'{D}/../audio/{n}'); a = np.frombuffer(mw.readframes(mw.getnframes()), np.int16).astype(np.float64) / 32768
+    return a if mw.getframerate() == SR else resample_poly(a, SR, mw.getframerate())
+FRASE, FORTE = rdw('huss-meme-frase.wav'), rdw('huss-meme-forte.wav')
+HITS = [0.04, 0.26, 0.44, 1.00, 1.22, 1.40]   # batidas dentro da frase
 ref = []
 for i, q in enumerate(QUEM):
     if q in ('huss', 'todos'):
-        a, b = int(L[i] * SR), int((L[i + 1] if i + 1 < len(L) else TOT) * SR)
-        ref.append(np.sqrt(np.mean(v[a:b] ** 2)) / max(1e-9, np.sqrt(np.mean((v[a:b] != 0) * 1.0))))
+        a, b = int(L[i] * SR), int(L[i + 1] * SR)
+        seg = v[a:b]; ref.append(np.sqrt(np.mean(seg[np.abs(seg) > 0.01] ** 2)) if np.any(np.abs(seg) > 0.01) else 0.1)
         v[a:b] = 0
-g = np.median(ref) / np.sqrt(np.mean(meme ** 2)) * 1.1
+g = np.median(ref) / np.sqrt(np.mean(FORTE[np.abs(FORTE) > 0.01] ** 2))
+words = [w for w in T['words'] if QUEM[w['line']] not in ('huss', 'todos')]
 for i, q in enumerate(QUEM):
-    if q == 'huss':
-        for h in HT(i): put(v, meme * g, h)
-    if q == 'todos':
-        for h in HT(i):
-            for k, r in enumerate((0.9, 1.0, 1.12)):
-                put(v, resample_poly(meme, 100, int(100 * r)) * g * 0.55, h + k * 0.025)
+    if q in ('huss', 'todos'):
+        from falas import FALAS
+        reps = FALAS[i][1]
+        if reps == 1:
+            put(v, FORTE * g, L[i]); hs = [L[i]]
+        else:
+            if q == 'huss': put(v, FRASE * g, L[i])
+            else:
+                for k, r in enumerate((0.9, 1.0, 1.12)): put(v, resample_poly(FRASE, 100, int(100 * r)) * g * 0.55, L[i] + k * 0.02)
+            hs = [L[i] + h for h in HITS]
+        words += [{'w': 'HUSS!', 's': round(h, 2), 'line': i} for h in hs]
+words.sort(key=lambda w: (w['s'], w['line']))
+T['words'] = words
+json.dump(T, open(f'{D}/../src/eps/huss_timing.json', 'w'), ensure_ascii=False)
+# boca: amplitude por quadro da voz nova
+hop = SR // 30; nf = int(len(v) / hop) + 1
+ampv = [float(np.sqrt(np.mean(v[k*hop:(k+1)*hop] ** 2))) if k*hop < len(v) else 0 for k in range(nf)]
+mx = np.percentile(ampv, 98); json.dump([round(min(1, a / mx) ** 0.8, 2) for a in ampv], open(f'{D}/../src/eps/huss_amp.json', 'w'))
 # música: piano do canal, ~26 dB abaixo da voz (voz das falas em -18 LUFS -> piano em -44 antes do loudnorm final)
 mus = trilha(DUR, sr=SR, alvo_lufs=-44.0, mono=True)[:N]
 def wr(name, x):

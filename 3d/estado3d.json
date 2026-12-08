@@ -2,7 +2,44 @@
  "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
  "historia_atual": "huss-poder-aleatorio",
  "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
- "fila_historias": [],
+ "fila_historias": [
+  {
+   "slug": "predio-da-comida",
+   "modelo": "2",
+   "ideia_de": "O Poço",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
+  },
+  {
+   "slug": "trem-que-nunca-para",
+   "modelo": "2",
+   "ideia_de": "Expresso do Amanhã",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
+  },
+  {
+   "slug": "minutos-de-recreio",
+   "modelo": "2",
+   "ideia_de": "O Preço do Amanhã",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
+  },
+  {
+   "slug": "escola-que-muda",
+   "modelo": "2",
+   "ideia_de": "Maze Runner",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
+  },
+  {
+   "slug": "toque-de-silencio",
+   "modelo": "2",
+   "ideia_de": "Um Lugar Silencioso",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
+  },
+  {
+   "slug": "cidade-das-cameras",
+   "modelo": "2",
+   "ideia_de": "O Show de Truman",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
+  }
+ ],
  "historias_publicadas": [
   {
    "slug": "voltar-no-tempo",
@@ -217,5 +254,6 @@
   "2": "Modelo 2: CharR6 de bloco, luz de cinema e sombras, tenso e realista com humor de boa, base CharR6.tsx/TesteLuz.tsx"
  },
  "modelo_por_data": {},
- "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1)."
+ "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1).",
+ "regra_filmes": "Dono 8/12: histórias do Modelo 2 baseadas em filmes tensos (como O Poço), mudando a história; regras em 3d/historias/fila/filmes-modelo2.md"
 }

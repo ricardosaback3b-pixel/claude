@@ -1,0 +1,17 @@
+# Histórias do MODELO 2 inspiradas em filmes (pedido do dono, 8/12/2026)
+"Aquele vídeo que mandei é baseado em O Poço. Quero que você pegue filmes assim e, para reproduzir em 3D, use o modelo 2 e mude um pouco a história."
+
+## Regras para adaptar um filme
+- Pegue só a IDEIA CENTRAL do filme (o tipo de mundo e a regra que cria tensão). Todo o resto é nosso: cidade "Nessa cidade...", Téo como protagonista, personagens, nomes, cenas, falas, reviravolta e FINAL FELIZ.
+- Mude pelo menos 3 coisas grandes: o lugar, o porquê da regra e o final (sempre feliz e com humor de boa). Nunca reproduzir cenas, falas, nomes, personagens, figurinos ou símbolos marcantes do filme.
+- Nada de violência, sangue, morte ou terror pesado (o filme original pode ter; a nossa versão não tem). A tensão vem do mistério e da regra cruel; o alívio vem de 1–2 piadas leves por minuto.
+- Não escrever o nome do filme no vídeo, na capa nem na legenda.
+- Modelo 2 sempre (personagens de bloco, luz de cinema, sombras, lanternas suaves) e regras D1–D10 do ESTILO.md.
+
+## Fila (na ordem; cada uma vira 3d/historias/<slug>.md na produção)
+1. predio-da-comida — ideia de "O Poço". Nessa cidade, a comida do dia desce por um elevador num prédio de 50 andares: quem mora em cima come primeiro e lá embaixo sobra só o prato. O Téo mora no 47. Pistas: o elevador volta sempre vazio; alguém lá embaixo desenha carinhas no prato. Virada: o cozinheiro do térreo acha que ninguém gosta da comida, porque o prato sempre volta raspado e sem um "obrigado". Final: o Téo organiza o "bilhete do lanche" (cada andar pega só a sua parte e deixa um recado); a comida chega até o andar 50 e o cozinheiro recebe 50 bilhetes. Humor: seu Osmar escondendo pudim no capacete.
+2. trem-que-nunca-para — ideia de "Expresso do Amanhã". Nessa cidade, todo mundo mora dentro de um trem que nunca para; o seu vagão decide a sua vida (no fundo, gelatina cinza; na frente, piscina). O Téo atravessa os vagões até a locomotiva. Virada: o maquinista é um velhinho sozinho que nunca aprendeu a frear e tem vergonha de pedir ajuda. Final: a cidade inteira ajuda a puxar o freio e o trem para pela primeira vez numa estação de praia.
+3. minutos-de-recreio — ideia de "O Preço do Amanhã". Nessa cidade, tudo se paga com minutos de tempo livre (um sorvete = 10 minutos de recreio); quem é rico tem tarde livre infinita, e o Téo tem 3 minutos por dia. Virada: os minutos que você dá para alguém voltam em dobro. Final: a escola inteira doa minutos e todo mundo ganha um recreio gigante.
+4. escola-que-muda — ideia de "Maze Runner". Nessa cidade, a escola muda de lugar toda noite e vira um labirinto; quem não acha a sala antes do sinal fica preso até o dia seguinte. Virada: quem desenha o labirinto é o zelador, que só queria que as crianças brincassem juntas. Final: o labirinto vira o maior pega-pega da cidade.
+5. toque-de-silencio — ideia de "Um Lugar Silencioso". Nessa cidade, quem faz barulho depois das 22h é levado pelo "Caminhão do Silêncio". Todo mundo anda na ponta do pé e conversa por bilhete. Virada: o caminhão leva as pessoas para uma festa silenciosa com fones de ouvido; o prefeito só queria que o bebê dele dormisse. Final: a cidade inteira dança de fone.
+6. cidade-das-cameras — ideia de "O Show de Truman". Nessa cidade, tem uma câmera em cada poste e o Téo descobre que todo mundo está assistindo à vida dele numa telona. Virada: a cidade inteira estava gravando escondido para a festa surpresa de aniversário dele. Final: a telona mostra o "melhores momentos do Téo" e a cidade canta parabéns.

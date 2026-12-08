@@ -126,7 +126,7 @@ O dono definiu dois modelos para o Téo 3D. Antes de produzir, veja em 3d/estado
 - MODELO 2 COM FILMES (dono 8/12): as histórias do Modelo 2 mantêm o MESMO LUGAR de filmes tensos (prédio, trem, labirinto: para reconhecerem a referência) com uma PEQUENA ALTERAÇÃO no que move a regra (ex.: comida → luz do sol) e precisam ser interessantes (problema que dói, mistério, algo pessoal, virada), mudando também o motivo da regra e o final, sem nenhum nome, cena, fala ou personagem do filme e sem o nome do filme no vídeo/capa/legenda. Regras completas e fila em 3d/historias/fila/filmes-modelo2.md.
 
 ## REGRAS DAS HISTÓRIAS DO MODELO 2 BASEADAS EM FILMES (dono, 8/12/2026 — obrigatórias)
-- F1. MESMO LUGAR DO FILME: prédio em andares continua prédio, trem continua trem, labirinto continua labirinto, cidade de câmeras continua cidade de câmeras. Quem assiste reconhece a referência no primeiro plano. Nunca trocar o tipo de lugar (nada de trem virar ônibus).
+- F1. MESMO LUGAR DO FILME (confira na web qual é o lugar de verdade antes de escrever — O Poço é um poço vertical subterrâneo com níveis em volta de um vão, não um prédio): poço continua poço, trem continua trem, labirinto continua labirinto, cidade de câmeras continua cidade de câmeras. Quem assiste reconhece a referência no primeiro plano. Nunca trocar o tipo de lugar (nada de trem virar ônibus).
 - F2. MOTOR TROCADO: mude só a coisa que move a regra por outra do dia a dia (ex.: em O Poço desce comida → na nossa desce a luz do sol; tempo de vida → minutos de recreio; monstro → caminhão do silêncio).
 - F3. TEM QUE SER INTERESSANTE DE ASSISTIR. Sem estas 4 coisas a história não entra na fila nem é produzida:
   1. um problema que DÓI nos primeiros 3 s (escuro, fome, frio, alguém sumiu, perigo);

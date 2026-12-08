@@ -1,7 +1,7 @@
 // Personagem no formato de bloco clássico (pedido do dono 8/12/2026, referência @poderirvem):
 // cabeça arredondada menor que o tronco, tronco 2x2x1, braços e pernas 1x2x1 retos,
 // roupa com detalhes desenhados na superfície (alças, zíper, cinto, bolsos, botas com cadarço), plástico liso sem contorno.
-import React from "react";
+import React, { useLayoutEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 import { faceTex, logoTex, Expr } from "./tex";
@@ -162,27 +162,64 @@ const Box: React.FC<{ s: [number, number, number]; c: string; p?: [number, numbe
     )}
   </group>
 );
-const Hair: React.FC<{ L: R6Look; hidden?: boolean }> = ({ L }) => {
+// cabelo esculpido em mechas, com 3 tons (base, sombra e reflexo) — dono 8/12: "olhe como os cabelos são detalhados e de cores diferentes"
+const tone = (c: string, k: number) => "#" + new THREE.Color(c).multiplyScalar(k).getHexString();
+const Lock: React.FC<{ c: string; s: [number, number, number]; p: [number, number, number]; r?: [number, number, number] }> = ({ c, s, p, r }) => (
+  <mesh geometry={rb(s[0], s[1], s[2], Math.min(0.06, s[0] / 3, s[1] / 3, s[2] / 3))} material={plast(c, 0.62)} position={p} rotation={r} castShadow />
+);
+const Hair: React.FC<{ L: R6Look; under?: boolean }> = ({ L, under }) => {
   const h = L.hair ?? "#2b1a12";
   const st = L.hairStyle ?? (L.kind === "teo" ? "spiky" : "short");
   const H = 1.25 * U;
-  const P = (s: [number, number, number], p: [number, number, number], rot?: [number, number, number]) => (
-    <mesh geometry={rb(s[0], s[1], s[2], Math.min(0.1, s[0] / 3, s[1] / 3))} material={plast(h, 0.7)} position={p} rotation={rot} />
-  );
   if (st === "none") return null;
+  const C = [h, tone(h, 0.72), tone(h, 1.3), tone(h, 0.88)];
+  const locks: React.ReactElement[] = [];
+  // nuca e laterais em mechas verticais (não um bloco só)
+  for (let i = 0; i < 6; i++) {
+    const x = -H / 2 + 0.06 + (i * (H - 0.12)) / 5;
+    locks.push(<Lock key={"n" + i} c={C[i % 4]} s={[0.2, H * (0.62 + (i % 2) * 0.1), 0.16]} p={[x, H * 0.08 - (i % 2) * 0.05, -H / 2 - 0.04]} r={[0.08, 0, (i - 2.5) * 0.03]} />);
+  }
+  for (const sd of [-1, 1])
+    for (let k = 0; k < 3; k++)
+      locks.push(<Lock key={"l" + sd + k} c={C[(k + (sd > 0 ? 1 : 0)) % 4]} s={[0.14, H * (st === "bob" || st === "braids" ? 0.75 : 0.45) - k * 0.05, 0.26]} p={[sd * (H / 2 + 0.05), (st === "bob" ? -0.06 : 0.1) + k * 0.02, -0.28 + k * 0.24]} r={[0, 0, sd * 0.05]} />);
+  if (!under) {
+    // topo em camadas
+    for (let i = 0; i < 5; i++)
+      for (let j = 0; j < 3; j++)
+        locks.push(<Lock key={"t" + i + j} c={C[(i + j) % 4]} s={[0.26, 0.16 + ((i * j) % 3) * 0.04, 0.36]} p={[-H / 2 + 0.12 + i * ((H - 0.24) / 4), H / 2 + 0.06 + ((i + j) % 2) * 0.04, -H / 2 + 0.2 + j * 0.34]} r={[0.25 - j * 0.15, 0, (i - 2) * 0.08]} />);
+    // franja
+    for (let i = 0; i < 5; i++)
+      locks.push(<Lock key={"f" + i} c={C[i % 4]} s={[0.24, st === "spiky" ? 0.22 : 0.3 + (i % 2) * 0.06, 0.14]} p={[-H / 2 + 0.14 + i * ((H - 0.28) / 4), H / 2 - 0.12 - (i % 2) * 0.05, H / 2 + 0.02]} r={[0.35, 0, (i - 2) * 0.12]} />);
+    if (st === "spiky") [-0.3, -0.1, 0.1, 0.3].forEach((x, i) => locks.push(<Lock key={"s" + i} c={C[(i + 2) % 4]} s={[0.22, 0.3, 0.32]} p={[x, H / 2 + 0.2 + (i % 2) * 0.06, 0.08]} r={[0.45, 0, (i - 1.5) * 0.25]} />));
+    if (st === "bun") locks.push(<Lock key="bun" c={C[0]} s={[0.44, 0.38, 0.4]} p={[0, H / 2 + 0.26, -0.22]} />, <Lock key="bun2" c={C[2]} s={[0.2, 0.12, 0.42]} p={[0.06, H / 2 + 0.42, -0.22]} r={[0, 0, 0.3]} />);
+    if (st === "braids") [-1, 1].forEach((sd) => [0, 1, 2].forEach((k) => locks.push(<Lock key={"b" + sd + k} c={C[k % 4]} s={[0.2, 0.26, 0.2]} p={[sd * (H / 2 + 0.06), -0.3 - k * 0.24, 0.05]} r={[0, 0, (k % 2 ? 0.2 : -0.2)]} />)));
+  } else {
+    // franja aparecendo por baixo do capacete
+    for (let i = 0; i < 5; i++)
+      locks.push(<Lock key={"fu" + i} c={C[i % 4]} s={[0.24, 0.2 + (i % 2) * 0.06, 0.12]} p={[-H / 2 + 0.14 + i * ((H - 0.28) / 4), H / 2 - 0.2 - (i % 2) * 0.04, H / 2 + 0.03]} r={[0.3, 0, (i - 2) * 0.1]} />);
+  }
+  return <group>{locks}</group>;
+};
+// lanterna do capacete: luz de verdade (spot) que ilumina o cenário e faz sombra, + feixe visível
+const HeadLamp: React.FC<{ y: number; z: number; on: boolean; beam?: boolean }> = ({ y, z, on, beam = true }) => {
+  const tgt = useMemo(() => new THREE.Object3D(), []);
+  const ref = useRef<THREE.SpotLight>(null);
+  useLayoutEffect(() => { if (ref.current) ref.current.target = tgt; });
+  if (!on) return null;
   return (
-    <group>
-      {P([H + 0.08, 0.22, H + 0.06], [0, H / 2 + 0.02, -0.02])}
-      {P([H + 0.08, H * 0.7, 0.2], [0, H * 0.12, -H / 2 - 0.03])}
-      {(st === "bob" || st === "braids" || st === "bun") && [-1, 1].map((sd) => <React.Fragment key={sd}>{P([0.16, H * 0.8, H * 0.9], [sd * (H / 2 + 0.05), 0, -0.05])}</React.Fragment>)}
-      {st === "spiky" && [-0.3, -0.1, 0.1, 0.3].map((x, i) => <React.Fragment key={x}>{P([0.24, 0.24, 0.36], [x, H / 2 + 0.14 + (i % 2) * 0.05, 0.12], [0.35, 0, (i - 1.5) * 0.2])}</React.Fragment>)}
-      {(st === "spiky" || st === "short") && P([0.36, 0.18, 0.2], [-0.22, H / 2 - 0.08, H / 2 + 0.02], [0.4, 0, 0.2])}
-      {st === "bun" && P([0.4, 0.34, 0.36], [0, H / 2 + 0.24, -0.2])}
-      {st === "braids" && [-1, 1].map((sd) => <React.Fragment key={"b" + sd}>{P([0.18, 0.8, 0.18], [sd * (H / 2 + 0.04), -0.5, 0.05])}</React.Fragment>)}
+    <group position={[0, y, z]}>
+      <primitive object={tgt} position={[0, -1.2, 6]} />
+      <spotLight ref={ref} color="#fff1c8" intensity={60} distance={18} angle={0.42} penumbra={0.55} decay={1.6} castShadow shadow-mapSize-width={512} shadow-mapSize-height={512} shadow-bias={-0.002} />
+      {beam && (
+        <mesh position={[0, -0.5, 2.5]} rotation={[Math.PI / 2 - 0.2, 0, 0]}>
+          <coneGeometry args={[0.9, 5, 32, 1, true]} />
+          <meshBasicMaterial color="#fff3cf" transparent opacity={0.045} depthWrite={false} blending={THREE.AdditiveBlending} side={THREE.DoubleSide} toneMapped={false} />
+        </mesh>
+      )}
     </group>
   );
 };
-export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rotY?: number; expr?: Expr; mouth?: number; armR?: number; armL?: number; walk?: number | null; scale?: number; bob?: number; lamp?: boolean; idle?: number }> = ({ look: L, pos, rotY = 0, expr = "neutral", mouth = 0, armR = 0, armL = 0, walk = null, scale = 1, bob = 0, lamp = true, idle = 0 }) => {
+export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rotY?: number; expr?: Expr; mouth?: number; armR?: number; armL?: number; walk?: number | null; scale?: number; bob?: number; lamp?: boolean; idle?: number; beam?: boolean }> = ({ look: L, pos, rotY = 0, expr = "neutral", mouth = 0, armR = 0, armL = 0, walk = null, scale = 1, bob = 0, lamp = true, idle = 0, beam = true }) => {
   // movimento fluido: pernas em seno, braços com atraso de fase e "ease" (mais tempo nas pontas), corpo sobe/desce e balança
   const sw = walk === null ? 0 : Math.sin(walk) * 0.55;
   const ease = (x: number) => Math.sign(x) * Math.pow(Math.abs(x), 0.8);
@@ -193,8 +230,10 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
   const q = (v: number) => Math.round(v * 4) / 4;
   const face = faceTex((L.kind ?? "npc") + (L.lash ? "L" : ""), expr, { lash: L.lash, mouthOpen: q(mouth) });
   const tt = torsoTex(L);
+  const root = useRef<THREE.Group>(null);
+  useLayoutEffect(() => { root.current?.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh && !(m.material as THREE.Material).transparent) { m.castShadow = true; m.receiveShadow = true; } }); });
   return (
-    <group position={[pos[0], pos[1] + bob + yb, pos[2]]} rotation={[0, rotY, sway]} scale={scale}>
+    <group ref={root} position={[pos[0], pos[1] + bob + yb, pos[2]]} rotation={[0, rotY, sway]} scale={scale}>
       {/* pernas 1x2x1 (fenda entre elas) */}
       {[-1, 1].map((sd) => (
         <group key={sd} position={[sd * (U / 2 + 0.01), 2 * U, 0]} rotation={[sd * sw, 0, 0]}>
@@ -235,12 +274,7 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
         <mesh position={[0, -0.02, H / 2 + 0.004]}><planeGeometry args={[H * 0.9, H * 0.9]} /><meshBasicMaterial map={face} transparent toneMapped={false} /></mesh>
         {L.beard && <mesh geometry={rb(H * 0.7, H * 0.32, 0.12, 0.05)} material={plast(L.beard, 0.8)} position={[0, -H * 0.3, H / 2 + 0.03]} />}
         {!L.helmet && !L.cap && <Hair L={L} />}
-        {(L.helmet || L.cap) && L.hair && L.hairStyle !== "none" && (
-          <group>
-            {[-1, 1].map((sd) => <mesh key={sd} geometry={rb(0.14, H * 0.55, H * 0.8, 0.05)} material={plast(L.hair!, 0.7)} position={[sd * (H / 2 + 0.04), -0.05, -0.06]} />)}
-            <mesh geometry={rb(H + 0.06, H * 0.55, 0.16, 0.05)} material={plast(L.hair!, 0.7)} position={[0, -0.05, -H / 2 - 0.04]} />
-          </group>
-        )}
+        {(L.helmet || L.cap) && L.hair && L.hairStyle !== "none" && <Hair L={L} under />}
         {L.helmet && (
           <group position={[0, H / 2 - 0.12, 0]}>
             <mesh material={plast(L.helmet, 0.35)}><sphereGeometry args={[H * 0.62, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2]} /></mesh>
@@ -248,7 +282,7 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
             <mesh position={[0, 0.3, H * 0.55]} rotation={[Math.PI / 2, 0, 0]} material={plast("#cfcfcf", 0.25)}><cylinderGeometry args={[0.1, 0.12, 0.12, 20]} /></mesh>
             <mesh position={[0, 0.3, H * 0.55 + 0.065]}><circleGeometry args={[0.085, 20]} /><meshBasicMaterial color="#fffbe0" toneMapped={false} /></mesh>
             <sprite position={[0, 0.3, H * 0.55 + 0.12]} scale={[0.55, 0.55, 1]} material={glowMat()} />
-            {lamp && <pointLight position={[0, 0.3, H * 0.55 + 0.4]} color="#fff2c8" intensity={3} distance={4} />}
+            <HeadLamp y={0.3} z={H * 0.55 + 0.1} on={lamp} beam={beam} />
           </group>
         )}
         {L.cap && (

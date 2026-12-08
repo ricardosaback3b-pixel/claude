@@ -9,6 +9,7 @@ import { Huss, HUSS_FRAMES } from "./eps/Huss";
 import { TesteV2 } from "./eps/TesteV2";
 import { TesteR6 } from "./eps/TesteR6";
 import { TesteR6Anim } from "./eps/TesteR6Anim";
+import { TesteLuz } from "./eps/TesteLuz";
 export const Root: React.FC = () => (
   <>
   <Composition id="Mascote" component={Mascote} durationInFrames={1} fps={30} width={1920} height={1080} />
@@ -16,6 +17,7 @@ export const Root: React.FC = () => (
   <Composition id="Rosto" component={Rosto} durationInFrames={ROSTO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Palavra" component={Palavra} durationInFrames={PALAVRA_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Mentira" component={Mentira} durationInFrames={MENTIRA_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="TesteLuz" component={TesteLuz} durationInFrames={150} fps={30} width={1080} height={1920} />
   <Composition id="TesteR6Anim" component={TesteR6Anim} durationInFrames={150} fps={30} width={1080} height={1920} />
   <Composition id="TesteR6" component={TesteR6} durationInFrames={1} fps={30} width={1920} height={1080} />
   <Composition id="TesteV2" component={TesteV2} durationInFrames={1} fps={30} width={1920} height={1080} />

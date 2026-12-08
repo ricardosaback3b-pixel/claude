@@ -1,0 +1,45 @@
+"""Música de fundo do canal (pedido do dono em 07/12/2026: "Quero essa música nos vídeos").
+
+Piano enviado pelo dono, em loop sem emenda, usado em TODOS os vídeos (3D do Téo e séries 2D).
+Arquivo base: assets/musica/piano_fundo.wav (48 kHz, estéreo, 11,84 s, -13,5 LUFS).
+
+Uso:
+    import sys; sys.path.insert(0, '/home/claude/claude/tools')
+    from musica_fundo import trilha
+    mus = trilha(duracao_s, sr=48000)            # estéreo (N, 2), já em ~-40 LUFS
+    mus_mono = trilha(duracao_s, sr=48000, mono=True)
+
+A saída já vem no volume "bem baixinha" (alvo -40 LUFS sozinha). Some com a voz SEM
+normalizar a música de novo (não fazer music / max(abs(music))), senão ela volta alta.
+"""
+import os
+import wave
+
+import numpy as np
+
+ARQ = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "musica", "piano_fundo.wav")
+LUFS_BASE = -13.5   # medido com ffmpeg ebur128 no arquivo base
+ALVO_LUFS = -40.0   # regra do ESTILO.md: música sozinha ~-40 LUFS (nunca acima de -36)
+
+
+def _carregar(sr):
+    w = wave.open(ARQ)
+    x = np.frombuffer(w.readframes(w.getnframes()), np.int16).reshape(-1, 2).astype(np.float64) / 32768
+    sr0 = w.getframerate()
+    w.close()
+    if sr0 != sr:
+        from scipy.signal import resample_poly
+        g = np.gcd(sr, sr0)
+        x = resample_poly(x, sr // g, sr0 // g, axis=0)
+    return x
+
+
+def trilha(dur, sr=48000, alvo_lufs=ALVO_LUFS, mono=False, fade_in=1.0, fade_out=2.0):
+    base = _carregar(sr)
+    n = int(round(dur * sr))
+    reps = int(np.ceil(n / len(base))) + 1
+    x = np.tile(base, (reps, 1))[:n]
+    t = np.arange(n) / sr
+    env = np.minimum(1, t / max(fade_in, 1e-3)) * np.clip((dur - t) / max(fade_out, 1e-3), 0, 1)
+    x = x * env[:, None] * 10 ** ((alvo_lufs - LUFS_BASE) / 20)
+    return x.mean(1) if mono else x

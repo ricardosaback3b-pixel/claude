@@ -6,7 +6,8 @@ O dono da conta autorizou a publicação sem aprovação prévia.
 
 ## Arquivos
 
-- `engine.py`: motor de vídeo (1080x1920, legenda grande, trilha sintetizada, capa). Não altere sem necessidade.
+- `engine.py`: motor de vídeo (1080x1920, legenda grande, capa). Música de fundo: piano do dono (assets/musica/piano_fundo.wav via tools/musica_fundo.py, ~-40 LUFS, desde 07/12/2026) + efeitos sintetizados. Não altere sem necessidade.
+- Música: TODOS os vídeos (2D e 3D) usam o piano do dono (pedido de 07/12/2026). Se algum post for silenciado/bloqueado/marcado por direitos autorais, avisar o dono; não trocar a música sozinho.
 - `tts.py`: vozes grátis em português (Kokoro e Piper), uma por personagem. Antes de renderizar: `pip install --break-system-packages kokoro-onnx piper-tts soundfile` (os modelos baixam sozinhos do HuggingFace na 1ª vez).
 - `tools/render_part.py <slug> <n>`: renderiza a parte `n` e gera `videos/<slug>/parte<n>.mp4` e `capa<n>.jpg`.
 - `historias/<slug>/historia.json`: uma história (bíblia, personagens, roteiro de cada parte, status, votos).

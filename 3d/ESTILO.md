@@ -1,7 +1,7 @@
 # Estilo dos vídeos 3D do Téo (regra do dono, 30/11/2026)
 
 O dono mandou 3 vídeos de referência (histórias "Nesta cidade..." em 3D de blocos) e pediu: "quero nesse estilo, com a musiquinha de fundo do primeiro, mas histórias que terminam felizes".
-Copiar TUDO o que faz as referências viralizarem (formato, estrutura, ritmo, cortes, closes, legenda, câmera, números na tela, final emocionante, música baixinha). Nunca copiar premissa, falas, nomes, personagens, cenas ou a música delas: isso é do outro criador e o Instagram pode derrubar o vídeo por conteúdo repetido. Tudo é original e quem conta é sempre o Téo.
+Copiar TUDO o que faz as referências viralizarem (formato, estrutura, ritmo, cortes, closes, legenda, câmera, números na tela, final emocionante, música baixinha). Nunca copiar premissa, falas, nomes, personagens ou cenas delas (a música é sempre o piano do canal, ver Música): isso é do outro criador e o Instagram pode derrubar o vídeo por conteúdo repetido. Tudo é original e quem conta é sempre o Téo.
 
 ## Formato
 - Cada vídeo 3D é uma HISTÓRIA COMPLETA num vídeo só: 90 a 150 s (alvo 110–130 s, 280–360 palavras faladas). Não existe "Parte N", votação, "anteriormente" nem "continua".
@@ -24,14 +24,16 @@ Copiar TUDO o que faz as referências viralizarem (formato, estrutura, ritmo, co
 - Legenda grande no centro, UMA palavra por vez (no máx. 2 se forem curtinhas), branca com contorno preto, a palavra-chave em AMARELO (ver C5).
 - Sem faixa "PARTE N". Capa com o título da história e o Téo em close.
 
-## Música (pedido do dono, 30/11: "uma música suave de fundo, bem baixinha")
-- Trilha ORIGINAL feita no som.py (nunca usar a música das referências).
-- SUAVE: caixinha de música / sininho com notas espaçadas + pad macio. Sem bateria, sem batida marcada, sem grave forte, sem nada que chame atenção.
-- BEM BAIXINHA: a música fica cerca de 26 dB abaixo da voz (voz em ~-14 LUFS no final, música sozinha em ~-40 LUFS). Debaixo da fala ela quase some; aparece um pouco só nos respiros entre as frases. Nunca usar "ducking" que suba a música nas pausas mais que 3 dB.
-- Constante do primeiro ao último segundo, ~95–105 BPM, melodia simples de 4 compassos que se repete. Nos últimos 15–20 s a harmonia abre para maior, com o mesmo volume baixinho.
+## Música (pedido do dono, 07/12/2026: "Quero essa música nos vídeos")
+- A música de TODOS os vídeos (3D do Téo e séries 2D) é o PIANO que o dono enviou: assets/musica/piano_fundo.wav (loop sem emenda de 11,84 s). Não fazer mais trilha sintetizada (caixinha de música/pad/drone) e não trocar por outra música sem o dono pedir.
+- O dono escolheu usar o áudio exato sabendo do risco de o Instagram/TikTok silenciar ou marcar o vídeo por direitos autorais. Se algum post for silenciado, bloqueado ou marcado como conteúdo não original, AVISAR o dono (não trocar a música por conta própria).
+- No som.py do episódio, no lugar do bloco da trilha, use:
+  `import sys; sys.path.insert(0, '/home/claude/claude/tools'); from musica_fundo import trilha`
+  `music = trilha(DUR, sr=SR, mono=True)`  (já vem em loop, com fade de 1 s no começo e 2 s no fim)
+- BEM BAIXINHA (regra de 30/11 continua): música cerca de 26 dB abaixo da voz (voz ~-14 LUFS no final, música sozinha ~-40 LUFS). Debaixo da fala ela quase some; aparece um pouco nos respiros. Nunca usar "ducking" que suba a música nas pausas mais que 3 dB.
+- Constante do primeiro ao último segundo, sem pausas; o final feliz continua com o mesmo piano (não precisa "abrir para maior").
 - Efeitos sonoros curtos só nos momentos marcantes (estalo, buzina, porta, sino), também abaixo da voz.
-- Guarde a trilha base em 3d/public/trilha_base.wav na 1ª vez e reuse em todos os vídeos (identidade do canal), mudando só a duração e o final em maior.
-- QC: meça a música sozinha (antes do mix) com ebur128; se passar de -36 LUFS, abaixe e refaça o mix.
+- QC: meça a música sozinha (antes do mix) com ebur128; se passar de -36 LUFS, abaixe e refaça o mix. Confira também que o piano está audível nos respiros (não pode sumir de vez).
 
 ## Medidas tiradas dos 3 vídeos de referência (30/11) — o QC compara com isto
 | | Ref. 1 (números na cabeça) | Ref. 2 (botão de apagar) | Ref. 3 (cidade que flutua) |

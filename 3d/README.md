@@ -48,7 +48,8 @@ Render: ~11 min para 54 s em 2 núcleos (swangle). Revisar por folha de quadros:
 ## Modelo de produção de uma história completa (feito em 30/11 para "voltar-no-tempo")
 - ep_rosto/falas.py (falas, quem fala, pausas) → ep_rosto/voz.py (Piper + efeitos de voz + gancho do ElevenLabs em 3d/audio/) → ep_rosto/tempos.py (tempos por palavra com faster-whisper + boca) → src/eps/rosto_timing.json e rosto_amp.json.
 - src/eps/Rosto.tsx: cenários (cidade de dia/noite, cozinha, quarto, padaria, relojoaria, escola, close do relógio de pulso), elenco, planos (shotAt), legenda em grupos de 1–3 palavras com palavra-chave amarela, rebobinar, galeria do Tico, cartão final. Para uma história nova, copie para src/eps/<Nome>.tsx e troque só elenco, planos e telas.
-- ep_rosto/som.py: trilha ORIGINAL de caixinha de música + pad (menor → maior no final) e efeitos. Mix: voz -16 LUFS, música -26 dB (~-42 LUFS), efeitos +4 dB; loudnorm -14 no mux.
+- Música (desde 07/12/2026): piano do dono em assets/musica/piano_fundo.wav via tools/musica_fundo.py (ver ESTILO.md). Os ep_*/som.py antigos usavam caixinha de música sintetizada; não copiar esse bloco.
+- ep_rosto/som.py (antigo): caixinha de música + pad e efeitos. Mix: voz -16 LUFS, música -26 dB (~-42 LUFS), efeitos +4 dB; loudnorm -14 no mux.
 - Conferir planos rápido: node stills.mjs <Composição> out/x_ <frames separados por vírgula> 0.25 (um bundle só) e montar folha com ffmpeg tile.
 - Cuidados do Piper: "Robô" no começo de frase sai "ou bom" → use "Um robô...". Não deixe a câmera dentro das casas (fileira de casas da frente em z=21, de trás em z=-9).
 

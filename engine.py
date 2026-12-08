@@ -4,6 +4,8 @@ Gera: video.mp4, capa.jpg, legenda.txt
 """
 import json, math, os, random, subprocess, sys, wave
 import numpy as np
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+from musica_fundo import trilha as trilha_fundo  # noqa: E402
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -920,11 +922,12 @@ def synth_audio(total, cuts, hooks, end_t, mood="suspense", seed=1):
         tt = np.arange(i1 - i0) / SR
         nz = rng.standard_normal(i1 - i0)
         sfx[i0:i1] += 0.35 * nz * (tt / tt[-1]) ** 2 + 0.2 * np.sin(2 * np.pi * (200 + 300 * tt) * tt) * (tt / tt[-1])
-    mix = 0.35 * drone + 0.55 * beat + sfx
+    # 07/12/2026: o drone e o coração saíram; a música agora é o piano do canal (tools/musica_fundo.py), somado no render
+    mix = sfx
     fade = int(0.8 * SR)
     mix[:fade] *= np.linspace(0, 1, fade)
     mix[-fade:] *= np.linspace(1, 0, fade)
-    mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.85
+    mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.5  # só efeitos agora (antes 0.85 com drone)
     st = np.stack([mix, mix * 0.97], axis=1)
     return (st * 32767).astype(np.int16)
 
@@ -1039,7 +1042,11 @@ def render(script, out_dir):
         v = np.pad(v, (0, n - len(v)))
     has_voice = np.max(np.abs(v)) > 0.01
     gain = 0.32 if has_voice else 1.0
-    mix = bg * gain + v[:, None] * 0.95
+    # música de fundo do canal (piano do dono, 07/12/2026), bem baixinha e constante
+    piano = trilha_fundo(n / SR, sr=SR, alvo_lufs=-40.0 if has_voice else -30.0)[:n].astype(np.float32)
+    if len(piano) < n:
+        piano = np.pad(piano, ((0, n - len(piano)), (0, 0)))
+    mix = bg * gain + piano + v[:, None] * 0.95
     mix = mix / max(1.0, float(np.max(np.abs(mix))) / 0.97)
     audio = (mix * 32767).astype(np.int16)
     wav = os.path.join(out_dir, "audio.wav")

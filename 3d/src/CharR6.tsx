@@ -209,23 +209,21 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
           <mesh geometry={rb(1.5 * U, 0.38, 0.5, 0.12)} material={plast("#e09d1e")} position={[0, 4 * U + 0.02, -U / 2 + 0.05]} />
         </>
       )}
-      {/* braços em 3 peças com divisórias (dono 8/12): braço de cima → cotovelo → antebraço → punho → mão */}
+      {/* braços em 3 peças, COLADOS no tronco (dono 8/12): braço de cima 1U, antebraço 0,62U (com punho), mão 0,44U, mesma largura do braço */}
       {[-1, 1].map((sd) => {
         const shoulder = -sd * swA + (sd > 0 ? armR : armL);
-        const fwd = Math.max(0, -shoulder); // quanto o braço está indo pra frente
-        const bend = -(0.28 + 0.55 * Math.min(1, fwd / 0.6) + (walk === null ? 0.05 * Math.sin(idle * 1.6 + sd) : 0));
-        const UP = 0.95 * U, LO = 0.72 * U, HD = 0.42 * U;
+        const fwd = Math.max(0, -shoulder);
+        const bend = -(0.1 + 0.6 * Math.min(1, fwd / 0.6) + (walk === null ? 0.03 * Math.sin(idle * 1.6 + sd) : 0));
+        const AW = U - 0.005, UP = 1.0 * U, LO = 0.62 * U, HD = 0.44 * U, GAP = 0.018;
         return (
-          <group key={sd} position={[sd * (1.5 * U + 0.02), 4 * U - 0.1, 0]} rotation={[shoulder, 0, sd * (0.03 + Math.abs(swA) * 0.05)]}>
-            <Box s={[U - 0.02, UP, U]} c={L.top} p={[0, -UP / 2 + 0.1, 0]} front={upperTex(L)} r={0.06} />
-            {/* cotovelo: articulação escura + antebraço */}
-            <group position={[0, -UP + 0.08, 0]} rotation={[bend, 0, 0]}>
-              <mesh geometry={rb(U - 0.1, 0.06, U - 0.1, 0.02)} material={plast(dk(L.top, 0.4), 0.9)} />
-              <Box s={[U - 0.04, LO, U - 0.03]} c={L.top} p={[0, -LO / 2 - 0.04, 0]} front={lowerTex(L)} r={0.06} />
-              {/* punho + mão em bloco próprio */}
-              <group position={[0, -LO - 0.08, 0]} rotation={[bend * 0.25, 0, 0]}>
-                <mesh geometry={rb(U - 0.16, 0.05, U - 0.16, 0.02)} material={plast(dk(L.skin, 0.55), 0.9)} />
-                <mesh geometry={rb(U * 0.86, HD, U * 0.82, 0.08)} material={plast(L.skin, 0.45)} position={[0, -HD / 2 - 0.03, 0.02]} />
+          <group key={sd} position={[sd * (1.5 * U + 0.004), 4 * U - 0.02, 0]} rotation={[shoulder, 0, 0]}>
+            <Box s={[AW, UP, U]} c={L.top} p={[0, -UP / 2 + 0.02, 0]} front={upperTex(L)} r={0.04} />
+            <group position={[0, -UP + 0.02 - GAP, 0]} rotation={[bend, 0, 0]}>
+              <mesh geometry={rb(AW - 0.04, GAP * 2, U - 0.04, 0.008)} material={plast(dk(L.top, 0.45), 0.9)} position={[0, GAP, 0]} />
+              <Box s={[AW, LO, U]} c={L.top} p={[0, -LO / 2, 0]} front={lowerTex(L)} r={0.04} />
+              <group position={[0, -LO - GAP, 0]} rotation={[bend * 0.2, 0, 0]}>
+                <mesh geometry={rb(AW - 0.06, GAP * 2, U - 0.06, 0.008)} material={plast(dk(L.skin, 0.5), 0.9)} position={[0, GAP, 0]} />
+                <mesh geometry={rb(AW - 0.01, HD, U - 0.01, 0.07)} material={plast(L.skin, 0.45)} position={[0, -HD / 2, 0]} />
               </group>
             </group>
           </group>

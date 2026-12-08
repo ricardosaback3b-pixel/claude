@@ -7,8 +7,8 @@ import { Char, TEO } from "../Scene";
 import { CharR6, TEO_R6, R6Look } from "../CharR6";
 const Cam: React.FC = () => {
   const { camera } = useThree();
-  camera.position.set(0, 2.8, 23);
-  camera.lookAt(0, 2.0, 0);
+  camera.position.set(0, 3.0, 11.5);
+  camera.lookAt(0, 2.3, 0);
   return null;
 };
 const MAE: R6Look = { skin: "#c98a5c", top: "#7a58a8", pants: "#56407a", hair: "#3a2416", hairStyle: "bun", lash: true, apron: "#f08a24", boots: "#3a2a20" };
@@ -26,14 +26,11 @@ export const TesteR6: React.FC = () => (
       <pointLight position={[-4, 6, 4]} intensity={40} color="#ffb060" distance={16} />
       <mesh position={[0, 4, -2]}><planeGeometry args={[40, 14]} /><meshStandardMaterial color="#5a4030" roughness={0.9} /></mesh>
       <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[40, 14]} /><meshStandardMaterial color="#7a6a58" roughness={0.85} /></mesh>
-      <Char look={TEO} pos={[-8.3, 0, 0]} expr="happy" />
-      <CharR6 look={TEO_R6} pos={[-5.0, 0, 0]} expr="happy" />
-      <CharR6 look={CAIO} pos={[-1.7, 0, 0]} expr="smile" armR={-0.5} />
-      <CharR6 look={MAE} pos={[1.6, 0, 0]} expr="happy" />
-      <CharR6 look={MINER1} pos={[4.9, 0, 0]} expr="neutral" />
-      <CharR6 look={MINA} pos={[8.2, 0, 0]} expr="determined" />
+      <CharR6 look={TEO_R6} pos={[-3.2, 0, 0]} expr="happy" armR={-0.55} />
+      <CharR6 look={MINA} pos={[0, 0, 0]} expr="neutral" armL={-0.5} />
+      <CharR6 look={MINER1} pos={[3.2, 0, 0]} expr="neutral" />
     </ThreeCanvas>
-    {[["TÉO ATUAL", 250], ["TÉO NOVO", 545], ["CAIO", 820], ["MÃE", 1100], ["MORADOR", 1385], ["MORADORA", 1680]].map(([t, x]) => (
+    {[["TÉO", 470], ["MORADORA", 960], ["MORADOR", 1450]].map(([t, x]) => (
       <div key={t as string} style={{ position: "absolute", top: 40, left: (x as number) - 150, width: 300, textAlign: "center", fontFamily: "Montserrat", fontWeight: 900, fontSize: 34, color: t === "TÉO ATUAL" ? "#fff" : "#ffd400", WebkitTextStroke: "8px #000", paintOrder: "stroke fill" }}>{t}</div>
     ))}
   </AbsoluteFill>

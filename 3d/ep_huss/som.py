@@ -71,6 +71,24 @@ for d in (0.2, 1.0, 1.8): put(sfx, whoosh(0.35), W(44, 9) + d, 0.5); put(sfx, bo
 # voz
 w = wave.open(f'{D}/voice.wav'); v = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float64) / 32768
 v = resample_poly(v, 320, 147); v = np.pad(v, (0, max(0, N - len(v))))[:N]
+# HUSS! do meme (áudio que o dono mandou em 7/12): troca o grito da voz grátis pelo som original, nos mesmos tempos
+QUEM = T['quem']
+mw = wave.open(f'{D}/../audio/huss-meme.wav'); meme = np.frombuffer(mw.readframes(mw.getnframes()), np.int16).astype(np.float64) / 32768
+if mw.getframerate() != SR: meme = resample_poly(meme, SR, mw.getframerate())
+ref = []
+for i, q in enumerate(QUEM):
+    if q in ('huss', 'todos'):
+        a, b = int(L[i] * SR), int((L[i + 1] if i + 1 < len(L) else TOT) * SR)
+        ref.append(np.sqrt(np.mean(v[a:b] ** 2)) / max(1e-9, np.sqrt(np.mean((v[a:b] != 0) * 1.0))))
+        v[a:b] = 0
+g = np.median(ref) / np.sqrt(np.mean(meme ** 2)) * 1.1
+for i, q in enumerate(QUEM):
+    if q == 'huss':
+        for h in HT(i): put(v, meme * g, h)
+    if q == 'todos':
+        for h in HT(i):
+            for k, r in enumerate((0.9, 1.0, 1.12)):
+                put(v, resample_poly(meme, 100, int(100 * r)) * g * 0.55, h + k * 0.025)
 # música: piano do canal, ~26 dB abaixo da voz (voz das falas em -18 LUFS -> piano em -44 antes do loudnorm final)
 mus = trilha(DUR, sr=SR, alvo_lufs=-44.0, mono=True)[:N]
 def wr(name, x):

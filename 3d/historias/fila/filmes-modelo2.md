@@ -15,3 +15,10 @@
 4. escola-que-muda — ideia de "Maze Runner". Nessa cidade, a escola muda de lugar toda noite e vira um labirinto; quem não acha a sala antes do sinal fica preso até o dia seguinte. Virada: quem desenha o labirinto é o zelador, que só queria que as crianças brincassem juntas. Final: o labirinto vira o maior pega-pega da cidade.
 5. toque-de-silencio — ideia de "Um Lugar Silencioso". Nessa cidade, quem faz barulho depois das 22h é levado pelo "Caminhão do Silêncio". Todo mundo anda na ponta do pé e conversa por bilhete. Virada: o caminhão leva as pessoas para uma festa silenciosa com fones de ouvido; o prefeito só queria que o bebê dele dormisse. Final: a cidade inteira dança de fone.
 6. cidade-das-cameras — ideia de "O Show de Truman". Nessa cidade, tem uma câmera em cada poste e o Téo descobre que todo mundo está assistindo à vida dele numa telona. Virada: a cidade inteira estava gravando escondido para a festa surpresa de aniversário dele. Final: a telona mostra o "melhores momentos do Téo" e a cidade canta parabéns.
+
+## Achar novas histórias (dono 8/12: "quero que você ache essas histórias boas quando for fazer os vídeos")
+Sempre que a fila acima tiver menos de 3 histórias sem publicar, a produção do Téo 3D deve, antes de criar o roteiro do dia:
+1. Fazer 2–3 buscas na web por filmes e séries tensos de premissa forte e simples de explicar em 1 frase (distopia, regra cruel do mundo, lugar fechado, sobrevivência, hierarquia, jogo perigoso), de preferência os que estão em alta ou que viralizam em vídeos curtos.
+2. Escolher os que melhor viram "Nessa cidade, ..." com o Téo e final feliz, evitando os de terror pesado, sangue ou temas adultos.
+3. Para cada escolhido, escrever aqui na fila uma linha no mesmo formato das de cima (slug — ideia de "Filme". premissa nossa, pistas, virada, final feliz, humor), mudando lugar, motivo da regra e final, e acrescentar em 3d/estado3d.json > fila_historias com "modelo": "2".
+4. Acrescentar 3 novas por vez, nunca repetindo um filme já usado nem uma premissa de historias_publicadas.

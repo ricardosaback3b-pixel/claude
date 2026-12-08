@@ -46,7 +46,7 @@ const glowMat = () => {
   if (_glow) return _glow;
   const c = document.createElement("canvas"); c.width = c.height = 128;
   const g = c.getContext("2d")!; const gr = g.createRadialGradient(64, 64, 0, 64, 64, 64);
-  gr.addColorStop(0, "rgba(255,250,220,1)"); gr.addColorStop(0.25, "rgba(255,235,170,0.55)"); gr.addColorStop(1, "rgba(255,220,140,0)");
+  gr.addColorStop(0, "rgba(255,250,220,0.7)"); gr.addColorStop(0.25, "rgba(255,235,170,0.25)"); gr.addColorStop(1, "rgba(255,220,140,0)");
   g.fillStyle = gr; g.fillRect(0, 0, 128, 128);
   _glow = new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false });
   return _glow;
@@ -209,11 +209,11 @@ const HeadLamp: React.FC<{ y: number; z: number; on: boolean; beam?: boolean }> 
   return (
     <group position={[0, y, z]}>
       <primitive object={tgt} position={[0, -1.2, 6]} />
-      <spotLight ref={ref} color="#fff1c8" intensity={60} distance={18} angle={0.42} penumbra={0.55} decay={1.6} castShadow shadow-mapSize-width={512} shadow-mapSize-height={512} shadow-bias={-0.002} />
+      <spotLight ref={ref} color="#fff1c8" intensity={22} distance={12} angle={0.38} penumbra={0.8} decay={1.8} castShadow shadow-mapSize-width={512} shadow-mapSize-height={512} shadow-bias={-0.002} />
       {beam && (
         <mesh position={[0, -0.5, 2.5]} rotation={[Math.PI / 2 - 0.2, 0, 0]}>
           <coneGeometry args={[0.9, 5, 32, 1, true]} />
-          <meshBasicMaterial color="#fff3cf" transparent opacity={0.045} depthWrite={false} blending={THREE.AdditiveBlending} side={THREE.DoubleSide} toneMapped={false} />
+          <meshBasicMaterial color="#fff3cf" transparent opacity={0.015} depthWrite={false} blending={THREE.AdditiveBlending} side={THREE.DoubleSide} toneMapped={false} />
         </mesh>
       )}
     </group>
@@ -277,11 +277,11 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
         {(L.helmet || L.cap) && L.hair && L.hairStyle !== "none" && <Hair L={L} under />}
         {L.helmet && (
           <group position={[0, H / 2 - 0.12, 0]}>
-            <mesh material={plast(L.helmet, 0.35)}><sphereGeometry args={[H * 0.62, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2]} /></mesh>
-            <mesh material={plast(dk(L.helmet, 0.8), 0.35)}><cylinderGeometry args={[H * 0.74, H * 0.74, 0.05, 32]} /></mesh>
+            <mesh material={plast(L.helmet, 0.6)}><sphereGeometry args={[H * 0.62, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2]} /></mesh>
+            <mesh material={plast(dk(L.helmet, 0.8), 0.6)}><cylinderGeometry args={[H * 0.74, H * 0.74, 0.05, 32]} /></mesh>
             <mesh position={[0, 0.3, H * 0.55]} rotation={[Math.PI / 2, 0, 0]} material={plast("#cfcfcf", 0.25)}><cylinderGeometry args={[0.1, 0.12, 0.12, 20]} /></mesh>
-            <mesh position={[0, 0.3, H * 0.55 + 0.065]}><circleGeometry args={[0.085, 20]} /><meshBasicMaterial color="#fffbe0" toneMapped={false} /></mesh>
-            <sprite position={[0, 0.3, H * 0.55 + 0.12]} scale={[0.55, 0.55, 1]} material={glowMat()} />
+            <mesh position={[0, 0.3, H * 0.55 + 0.065]}><circleGeometry args={[0.085, 20]} /><meshBasicMaterial color="#f4ecc8" /></mesh>
+            <sprite position={[0, 0.3, H * 0.55 + 0.12]} scale={[0.32, 0.32, 1]} material={glowMat()} />
             <HeadLamp y={0.3} z={H * 0.55 + 0.1} on={lamp} beam={beam} />
           </group>
         )}

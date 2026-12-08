@@ -4,15 +4,21 @@
  "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
  "fila_historias": [
   {
-   "slug": "predio-do-wifi",
+   "slug": "predio-da-luz",
    "modelo": "2",
    "ideia_de": "O Poço",
    "doc": "3d/historias/fila/filmes-modelo2.md"
   },
   {
-   "slug": "onibus-que-nunca-para",
+   "slug": "trem-que-nunca-para",
    "modelo": "2",
    "ideia_de": "Expresso do Amanhã",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
+  },
+  {
+   "slug": "toque-de-silencio",
+   "modelo": "2",
+   "ideia_de": "Um Lugar Silencioso",
    "doc": "3d/historias/fila/filmes-modelo2.md"
   },
   {
@@ -22,15 +28,9 @@
    "doc": "3d/historias/fila/filmes-modelo2.md"
   },
   {
-   "slug": "escola-que-muda",
+   "slug": "labirinto-da-cidade",
    "modelo": "2",
    "ideia_de": "Maze Runner",
-   "doc": "3d/historias/fila/filmes-modelo2.md"
-  },
-  {
-   "slug": "toque-de-silencio",
-   "modelo": "2",
-   "ideia_de": "Um Lugar Silencioso",
    "doc": "3d/historias/fila/filmes-modelo2.md"
   },
   {

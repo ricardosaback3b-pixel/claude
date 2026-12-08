@@ -93,4 +93,18 @@ Regras gerais tiradas do episódio "cada HUSS! te dá um poder aleatório" (apro
 - T6. VIRADA ~45–50 s com um mistério curto ("Só que tinha uma coisa que ninguém sabia...") e troca forte de cenário/cor.
 - T7. CLÍMAX EM BATIDAS rápidas (cada morador tenta, falha de um jeito engraçado) e a solução vem do esforço acumulado do Téo, num efeito grande e dourado.
 - T8. FINAL: a cidade inteira copia o bordão do Téo (todos nas janelas/na praça) + uma última piada pequena com o animal ou um personagem secundário, e a última frase fecha a regra do começo.
-- T9. Meme sonoro: se o dono mandar um áudio de meme, use o áudio dele como bordão (ele aceita o risco). Sem áudio do dono, crie um som original curto e marcante; nunca baixe sons de vídeos de outros criadores por conta própria.
+- T9. (Ver também D1–D10 abaixo: nível de detalhe e atenção.) Meme sonoro: se o dono mandar um áudio de meme, use o áudio dele como bordão (ele aceita o risco). Sem áudio do dono, crie um som original curto e marcante; nunca baixe sons de vídeos de outros criadores por conta própria.
+
+## Nível de detalhe e como prender a atenção (referência do dono, 8/12/2026: "veja o nível de detalhes e como chamam atenção")
+Medidas da referência (135 s, ~107 cortes = 1 corte a cada ~1,3 s). Só a técnica, nada da história dela. Valem para todo Téo 3D, junto com T1–T9:
+- D1. CADA FRASE TEM O SEU CENÁRIO PRÓPRIO, montado para ela: se a fala cita um lugar, um objeto ou uma pessoa, o plano mostra exatamente isso, com 3–6 objetos de cena que contam a frase (ex.: falou "horta" → canteiros, regador, lâmpada roxa, avental). Nunca reaproveitar o mesmo plano vazio para frases diferentes.
+- D2. ABERTURA EM ESCALA DE MUNDO: o 1º plano é largo e misterioso (a cidade/o mundo inteiro, com um detalhe estranho no meio), câmera descendo ou avançando devagar, e em até 4 s um corte para um "mapa" que explica a regra (cidade em corte, níveis, ranking).
+- D3. NÚMEROS E PLACAS EM TODO LUGAR: placas com número/nome em cada lugar ("ANDAR 50", "SETOR", "$$$"), e contadores de HUD na tela que SOBEM/DESCEM com seta verde ▲ ou vermelha ▼ e um "POF!" quando mudam. O público entende a regra pelos números sem precisar ouvir.
+- D4. ILUMINAÇÃO DE CINEMA: luzes práticas na cena (lâmpadas penduradas, luminárias, neon), névoa leve, fundo mais escuro e personagem iluminado; cada ambiente com uma cor dominante (lugar ruim = marrom/escuro e quente; lugar bom = claro, verde e azul). A virada para o lugar bom vem com um FLASH BRANCO de 3–4 quadros.
+- D5. CLOSES EXPRESSIVOS alternados com planos largos: a cada 3–4 cortes, um rosto em close com expressão forte (susto, choro, risada, olhar de lado); nos outros, plano médio/largo com 2–5 personagens fazendo algo.
+- D6. MUNDO EM ESCALA/RANKING: regra que cria níveis do pior ao melhor (1 → 100, pobre → rico, fraco → forte) e mostra 3–4 níveis em sequência rápida, cada um mais caprichado que o anterior, terminando no "paraíso" que todo mundo deseja.
+- D7. "DIZEM QUE..." + PROMESSA BOA DEMAIS: o lugar/prêmio do topo é descrito como perfeito, e logo depois uma frase quebra ("pelo menos é o que todo mundo acha... porque quem chega lá nunca mais..."). Isso vira o mistério do vídeo (~40 s).
+- D8. PISTAS ESTRANHAS DO DIA A DIA que ninguém questiona (um tremor sempre na mesma hora, um cheiro que muda), mostradas com objeto/efeito na tela, e que explicam a virada.
+- D9. LEGENDA DE UMA PALAVRA POR VEZ, grande, branca com contorno preto, logo abaixo do centro; palavra-chave em amarelo e palavra de perigo em vermelho ("NUNCA"). (Substitui as legendas de 1–3 palavras.)
+- D10. PLANO "PROVA": quando a fala diz que algo é incrível ou absurdo, mostrar o detalhe que prova (piscina com boia de pato, sorvete que não acaba, rato do tamanho de um gato ao lado do gato), com humor visual.
+- Final: diferente da referência (que corta no suspense), o Téo continua com FINAL FELIZ e fechado (regra do dono), mas pode guardar a última revelação para os 5–10 s finais.

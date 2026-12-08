@@ -7,8 +7,8 @@ import { useThree } from "@react-three/fiber";
 import { CharR6, TEO_R6, R6Look } from "../CharR6";
 const Cam: React.FC<{ t: number }> = ({ t }) => {
   const { camera } = useThree();
-  camera.position.set(1.2 - t * 0.25, 3.4 - t * 0.06, 15 - t * 0.35);
-  camera.lookAt(0, 2.3, 0);
+  camera.position.set(0.2 - t * 0.2, 3.2 - t * 0.05, 9.5 - t * 0.3);
+  camera.lookAt(-0.2, 2.4, -1);
   return null;
 };
 const MINER1: R6Look = { skin: "#e8c4a0", top: "#b88a3a", pants: "#b88a3a", suit: true, straps: "#ff6a1f", belt: "#2a2a2a", zip: true, pockets: true, helmet: "#d9a62a", hair: "#5a4030", boots: "#3a2a20" };

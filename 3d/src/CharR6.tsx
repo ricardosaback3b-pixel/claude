@@ -134,6 +134,23 @@ const armTex = (L: R6Look) =>
     g.fillStyle = L.skin; g.fillRect(0, 370, 256, 142); // mão
     fold(g, 256, 512);
   });
+const upperTex = (L: R6Look) =>
+  tex("au" + JSON.stringify(L), 256, 256, (g) => {
+    g.fillStyle = L.top; g.fillRect(0, 0, 256, 256);
+    if (L.stripes) { g.fillStyle = L.stripes; g.fillRect(0, 120, 256, 40); }
+    wrinkle(g, 128, 200, 70, 0.2);
+    stitch(g, 0, 12, 256, 12, "rgba(0,0,0,0.25)");
+    fold(g, 256, 256);
+  });
+const lowerTex = (L: R6Look) =>
+  tex("al" + JSON.stringify(L), 256, 200, (g) => {
+    g.fillStyle = L.top; g.fillRect(0, 0, 256, 200);
+    if (L.stripes) { g.fillStyle = L.stripes; g.fillRect(0, 50, 256, 36); }
+    wrinkle(g, 128, 40, 60, -0.15);
+    g.fillStyle = L.kind === "teo" ? "#2f8cff" : dk(L.top, 0.72); g.fillRect(0, 150, 256, 50);
+    stitch(g, 0, 154, 256, 154, "rgba(0,0,0,0.25)");
+    fold(g, 256, 200);
+  });
 const Box: React.FC<{ s: [number, number, number]; c: string; p?: [number, number, number]; front?: THREE.Texture; r?: number }> = ({ s, c, p, front, r = 0.06 }) => (
   <group position={p}>
     <mesh geometry={rb(s[0], s[1], s[2], r)} material={plast(c)} />
@@ -192,12 +209,28 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
           <mesh geometry={rb(1.5 * U, 0.38, 0.5, 0.12)} material={plast("#e09d1e")} position={[0, 4 * U + 0.02, -U / 2 + 0.05]} />
         </>
       )}
-      {/* braços 1x2x1, mão na ponta */}
-      {[-1, 1].map((sd) => (
-        <group key={sd} position={[sd * (1.5 * U + 0.02), 4 * U - 0.1, 0]} rotation={[-sd * swA + (sd > 0 ? armR : armL), 0, sd * (0.03 + Math.abs(swA) * 0.05)]}>
-          <Box s={[U - 0.02, 2 * U, U]} c={L.top} p={[0, -U + 0.1, 0]} front={armTex(L)} r={0.05} />
-        </group>
-      ))}
+      {/* braços em 3 peças com divisórias (dono 8/12): braço de cima → cotovelo → antebraço → punho → mão */}
+      {[-1, 1].map((sd) => {
+        const shoulder = -sd * swA + (sd > 0 ? armR : armL);
+        const fwd = Math.max(0, -shoulder); // quanto o braço está indo pra frente
+        const bend = -(0.28 + 0.55 * Math.min(1, fwd / 0.6) + (walk === null ? 0.05 * Math.sin(idle * 1.6 + sd) : 0));
+        const UP = 0.95 * U, LO = 0.72 * U, HD = 0.42 * U;
+        return (
+          <group key={sd} position={[sd * (1.5 * U + 0.02), 4 * U - 0.1, 0]} rotation={[shoulder, 0, sd * (0.03 + Math.abs(swA) * 0.05)]}>
+            <Box s={[U - 0.02, UP, U]} c={L.top} p={[0, -UP / 2 + 0.1, 0]} front={upperTex(L)} r={0.06} />
+            {/* cotovelo: articulação escura + antebraço */}
+            <group position={[0, -UP + 0.08, 0]} rotation={[bend, 0, 0]}>
+              <mesh geometry={rb(U - 0.1, 0.06, U - 0.1, 0.02)} material={plast(dk(L.top, 0.4), 0.9)} />
+              <Box s={[U - 0.04, LO, U - 0.03]} c={L.top} p={[0, -LO / 2 - 0.04, 0]} front={lowerTex(L)} r={0.06} />
+              {/* punho + mão em bloco próprio */}
+              <group position={[0, -LO - 0.08, 0]} rotation={[bend * 0.25, 0, 0]}>
+                <mesh geometry={rb(U - 0.16, 0.05, U - 0.16, 0.02)} material={plast(dk(L.skin, 0.55), 0.9)} />
+                <mesh geometry={rb(U * 0.86, HD, U * 0.82, 0.08)} material={plast(L.skin, 0.45)} position={[0, -HD / 2 - 0.03, 0.02]} />
+              </group>
+            </group>
+          </group>
+        );
+      })}
       {/* cabeça arredondada */}
       <group position={[0, 4 * U + H / 2 + 0.02, 0]} rotation={[0, 0, -sway * 1.4]}>
         <mesh geometry={rb(H, H, H, 0.26)} material={plast(L.skin, 0.45)} />

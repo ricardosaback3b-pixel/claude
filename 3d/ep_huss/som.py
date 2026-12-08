@@ -113,11 +113,11 @@ hop = SR // 30; nf = int(len(v) / hop) + 1
 ampv = [float(np.sqrt(np.mean(v[k*hop:(k+1)*hop] ** 2))) if k*hop < len(v) else 0 for k in range(nf)]
 mx = np.percentile(ampv, 98); json.dump([round(min(1, a / mx) ** 0.8, 2) for a in ampv], open(f'{D}/../src/eps/huss_amp.json', 'w'))
 # música: piano do canal, ~26 dB abaixo da voz (voz das falas em -18 LUFS -> piano em -44 antes do loudnorm final)
-mus = trilha(DUR, sr=SR, alvo_lufs=-44.0, mono=True)[:N]
+mus = trilha(DUR, sr=SR, alvo_lufs=-44.0, mono=True, abertura_s=2.5, abertura_db=20)[:N]   # abertura alta (dono 7/12)
 def wr(name, x):
     y = np.clip(x, -1, 1); o = wave.open(f'{D}/../out/{name}', 'wb'); o.setnchannels(1); o.setsampwidth(2); o.setframerate(SR)
     o.writeframes((y * 32767).astype(np.int16).tobytes()); o.close()
-wr('huss_music.wav', mus * 10 ** (4/20))   # só para o QC (música sozinha medida depois do ganho final)
+wr('huss_music.wav', mus[int(4.5*SR):] * 10 ** (4/20))   # só para o QC (música sozinha medida depois do ganho final)
 mix = v + mus + sfx * 0.22
 mix = mix / max(1.0, np.max(np.abs(mix)) / 0.97)
 wr('huss_mix.wav', mix)

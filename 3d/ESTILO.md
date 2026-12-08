@@ -30,10 +30,11 @@ Copiar TUDO o que faz as referências viralizarem (formato, estrutura, ritmo, co
 - No som.py do episódio, no lugar do bloco da trilha, use:
   `import sys; sys.path.insert(0, '/home/claude/claude/tools'); from musica_fundo import trilha`
   `music = trilha(DUR, sr=SR, mono=True)`  (já vem em loop, com fade de 1 s no começo e 2 s no fim)
-- BEM BAIXINHA (regra de 30/11 continua): música cerca de 26 dB abaixo da voz (voz ~-14 LUFS no final, música sozinha ~-40 LUFS). Debaixo da fala ela quase some; aparece um pouco nos respiros. Nunca usar "ducking" que suba a música nas pausas mais que 3 dB.
+- ABERTURA ALTA (dono 7/12: "quero a música de fundo alta no começo para chamar atenção"): nos primeiros 2,5 s o piano entra FORTE (sem fade, ~6 dB abaixo da voz do gancho) e desce em 1,2 s para o nível baixinho. Use trilha(DUR, sr=SR, alvo_lufs=-44, mono=True, abertura_s=2.5, abertura_db=20) com a voz das falas em -18 LUFS antes do loudnorm final.
+- BEM BAIXINHA depois da abertura (regra de 30/11 continua): música cerca de 26 dB abaixo da voz (voz ~-14 LUFS no final, música sozinha ~-40 LUFS). Debaixo da fala ela quase some; aparece um pouco nos respiros. Nunca usar "ducking" que suba a música nas pausas mais que 3 dB.
 - Constante do primeiro ao último segundo, sem pausas; o final feliz continua com o mesmo piano (não precisa "abrir para maior").
 - Efeitos sonoros curtos só nos momentos marcantes (estalo, buzina, porta, sino), também abaixo da voz.
-- QC: meça a música sozinha (antes do mix) com ebur128; se passar de -36 LUFS, abaixe e refaça o mix. Confira também que o piano está audível nos respiros (não pode sumir de vez).
+- QC: meça a música sozinha DEPOIS dos 4,5 s (sem a abertura) com ebur128; se passar de -36 LUFS, abaixe e refaça o mix. Confira também que o piano está audível nos respiros (não pode sumir de vez).
 
 ## Medidas tiradas dos 3 vídeos de referência (30/11) — o QC compara com isto
 | | Ref. 1 (números na cabeça) | Ref. 2 (botão de apagar) | Ref. 3 (cidade que flutua) |
@@ -80,3 +81,16 @@ Pedido do dono em 5/12/2026, depois de estudar 5 histórias do Custki. Só a té
 - C9. ELENCO COM PAPÉIS CLAROS (personagens sempre novos e originais): o campeão metido, uma dupla de implicantes, o amigo fraco e gentil, um adulto da família carinhoso que guarda um segredo. Arco: o Téo é a exceção, dá a volta por cima e, no fim, usa isso para defender o mais fraco.
 - C10. VILÃO/CAMPEÃO COM APELIDO de 1–2 palavras e golpes com nome (ver P6). Lutas sempre leves (P8).
 - Não usar: terminar sem final ou mandar o público para outra rede para ver o fim. A história é sempre completa e feliz.
+
+
+## Temática "gostosa de assistir" (dono, 7/12/2026, depois do Téo do HUSS!: "quero que os próximos vídeos 3D tenham essa temática gostosa de assistir")
+Regras gerais tiradas do episódio "cada HUSS! te dá um poder aleatório" (aprovado pelo dono). Valem para TODO Téo 3D daqui pra frente, junto com o resto deste arquivo:
+- T1. TOM LEVE E ENGRAÇADO, de comédia do dia a dia: nada de medo, perda ou tristeza pesada. O "problema" é bobo e visual (um bolo gigante rolando, uma geladeira que recusa ajuda), nunca alguém em perigo de verdade.
+- T2. REGRA DO MUNDO ABSURDA E ALEATÓRIA, com 3–4 exemplos de moradores em que o poder/efeito é inútil ou dá errado de um jeito engraçado e bem visual (voar só de ré, ficar invisível menos o cabelo, espirrar confete na prova). Um exemplo por plano, com etiqueta curta na tela.
+- T3. BORDÃO SONORO: um som curto e marcante (de meme viral ou da própria história) que é o motor da história e volta 5–7 vezes: gancho, treino/tentativas, clímax e final. Sempre o MESMO áudio, com onda de choque na tela e a palavra GIGANTE na legenda em cada batida. Repetições em trio ("X-X-X... X-X-X") funcionam melhor que um som isolado.
+- T4. O TÉO É A EXCEÇÃO ZOADA que insiste: tenta, falha ("... nada."), treina em lugares cada vez mais engraçados (antes da escola, depois, até no banho) com um contador na tela subindo.
+- T5. PISTA FOFA que volta na virada (uma frase da mãe + um animal ou objeto que reage só ao Téo).
+- T6. VIRADA ~45–50 s com um mistério curto ("Só que tinha uma coisa que ninguém sabia...") e troca forte de cenário/cor.
+- T7. CLÍMAX EM BATIDAS rápidas (cada morador tenta, falha de um jeito engraçado) e a solução vem do esforço acumulado do Téo, num efeito grande e dourado.
+- T8. FINAL: a cidade inteira copia o bordão do Téo (todos nas janelas/na praça) + uma última piada pequena com o animal ou um personagem secundário, e a última frase fecha a regra do começo.
+- T9. Meme sonoro: se o dono mandar um áudio de meme, use o áudio dele como bordão (ele aceita o risco). Sem áudio do dono, crie um som original curto e marcante; nunca baixe sons de vídeos de outros criadores por conta própria.

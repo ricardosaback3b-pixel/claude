@@ -3,7 +3,7 @@
 Piano enviado pelo dono, em loop sem emenda, usado em TODOS os vídeos (3D do Téo e séries 2D).
 Arquivo base: assets/musica/piano_fundo.wav (48 kHz, estéreo, 11,84 s, -13,5 LUFS).
 
-Uso:
+Uso (abertura alta nos 3D: trilha(DUR, sr=SR, alvo_lufs=-44, mono=True, abertura_s=2.5, abertura_db=18)):
     import sys; sys.path.insert(0, '/home/claude/claude/tools')
     from musica_fundo import trilha
     mus = trilha(duracao_s, sr=48000)            # estéreo (N, 2), já em ~-40 LUFS
@@ -34,12 +34,18 @@ def _carregar(sr):
     return x
 
 
-def trilha(dur, sr=48000, alvo_lufs=ALVO_LUFS, mono=False, fade_in=1.0, fade_out=2.0):
+def trilha(dur, sr=48000, alvo_lufs=ALVO_LUFS, mono=False, fade_in=1.0, fade_out=2.0, abertura_s=0.0, abertura_db=0.0, descida_s=1.2):
+    """abertura_s/abertura_db: piano mais alto no começo (pedido do dono 7/12: 'música alta no começo para chamar atenção'),
+    abertura_db acima do alvo durante abertura_s segundos, descendo ao alvo em descida_s."""
     base = _carregar(sr)
     n = int(round(dur * sr))
     reps = int(np.ceil(n / len(base))) + 1
     x = np.tile(base, (reps, 1))[:n]
     t = np.arange(n) / sr
     env = np.minimum(1, t / max(fade_in, 1e-3)) * np.clip((dur - t) / max(fade_out, 1e-3), 0, 1)
+    if abertura_s > 0:
+        env = np.clip((dur - t) / max(fade_out, 1e-3), 0, 1) * np.minimum(1, t / 0.05)   # sem fade lento: já entra forte
+        k = np.clip((t - abertura_s) / max(descida_s, 1e-3), 0, 1)
+        env = env * 10 ** (abertura_db * (1 - k) / 20)
     x = x * env[:, None] * 10 ** ((alvo_lufs - LUFS_BASE) / 20)
     return x.mean(1) if mono else x

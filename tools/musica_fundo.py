@@ -3,7 +3,7 @@
 Piano enviado pelo dono, em loop sem emenda, usado em TODOS os vídeos (3D do Téo e séries 2D).
 Arquivo base: assets/musica/piano_fundo.wav (48 kHz, estéreo, 11,84 s, -13,5 LUFS).
 
-Uso (abertura alta nos 3D: trilha(DUR, sr=SR, alvo_lufs=-44, mono=True, abertura_s=2.5, abertura_db=18)):
+Uso (abertura alta nos 3D: trilha(DUR, sr=SR, alvo_lufs=-44, mono=True, abertura_s=2.5, abertura_db=14)):
     import sys; sys.path.insert(0, '/home/claude/claude/tools')
     from musica_fundo import trilha
     mus = trilha(duracao_s, sr=48000)            # estéreo (N, 2), já em ~-40 LUFS

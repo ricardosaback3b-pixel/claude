@@ -30,7 +30,7 @@ Copiar TUDO o que faz as referências viralizarem (formato, estrutura, ritmo, co
 - No som.py do episódio, no lugar do bloco da trilha, use:
   `import sys; sys.path.insert(0, '/home/claude/claude/tools'); from musica_fundo import trilha`
   `music = trilha(DUR, sr=SR, mono=True)`  (já vem em loop, com fade de 1 s no começo e 2 s no fim)
-- ABERTURA ALTA (dono 7/12: "quero a música de fundo alta no começo para chamar atenção"): nos primeiros 2,5 s o piano entra FORTE (sem fade, ~6 dB abaixo da voz do gancho) e desce em 1,2 s para o nível baixinho. Use trilha(DUR, sr=SR, alvo_lufs=-44, mono=True, abertura_s=2.5, abertura_db=20) com a voz das falas em -18 LUFS antes do loudnorm final.
+- ABERTURA ALTA (dono 7/12: "quero a música de fundo alta no começo para chamar atenção"): nos primeiros 2,5 s o piano entra num volume MÉDIO (sem fade, ~12 dB abaixo da voz do gancho; dono 8/12: "nos próximos faça com um som médio" — o +20 dB do HUSS! ficou forte demais) e desce em 1,2 s para o nível baixinho. Use trilha(DUR, sr=SR, alvo_lufs=-44, mono=True, abertura_s=2.5, abertura_db=14) com a voz das falas em -18 LUFS antes do loudnorm final.
 - BEM BAIXINHA depois da abertura (regra de 30/11 continua): música cerca de 26 dB abaixo da voz (voz ~-14 LUFS no final, música sozinha ~-40 LUFS). Debaixo da fala ela quase some; aparece um pouco nos respiros. Nunca usar "ducking" que suba a música nas pausas mais que 3 dB.
 - Constante do primeiro ao último segundo, sem pausas; o final feliz continua com o mesmo piano (não precisa "abrir para maior").
 - Efeitos sonoros curtos só nos momentos marcantes (estalo, buzina, porta, sino), também abaixo da voz.

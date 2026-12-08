@@ -4,13 +4,13 @@
  "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
  "fila_historias": [
   {
-   "slug": "predio-da-comida",
+   "slug": "predio-do-wifi",
    "modelo": "2",
    "ideia_de": "O Poço",
    "doc": "3d/historias/fila/filmes-modelo2.md"
   },
   {
-   "slug": "trem-que-nunca-para",
+   "slug": "onibus-que-nunca-para",
    "modelo": "2",
    "ideia_de": "Expresso do Amanhã",
    "doc": "3d/historias/fila/filmes-modelo2.md"

@@ -211,5 +211,11 @@
  "historia_huss": {
   "pedido": "dono 7/12/2026: usar o meme HUSS! como motor da história, 'o mais viral e aleatório', sair terça 8/12 21:52",
   "roteiro": "3d/historias/huss-poder-aleatorio.md"
- }
+ },
+ "modelos": {
+  "1": "Modelo 1 (HUSS!): Char toon, comédia leve, base ep_huss/Huss.tsx",
+  "2": "Modelo 2: CharR6 de bloco, luz de cinema e sombras, tenso e realista com humor de boa, base CharR6.tsx/TesteLuz.tsx"
+ },
+ "modelo_por_data": {},
+ "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1)."
 }

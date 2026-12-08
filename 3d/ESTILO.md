@@ -108,3 +108,18 @@ Medidas da referência (135 s, ~107 cortes = 1 corte a cada ~1,3 s). Só a técn
 - D9. LEGENDA DE UMA PALAVRA POR VEZ, grande, branca com contorno preto, logo abaixo do centro; palavra-chave em amarelo e palavra de perigo em vermelho ("NUNCA"). (Substitui as legendas de 1–3 palavras.)
 - D10. PLANO "PROVA": quando a fala diz que algo é incrível ou absurdo, mostrar o detalhe que prova (piscina com boia de pato, sorvete que não acaba, rato do tamanho de um gato ao lado do gato), com humor visual.
 - Final: diferente da referência (que corta no suspense), o Téo continua com FINAL FELIZ e fechado (regra do dono), mas pode guardar a última revelação para os 5–10 s finais.
+
+## DOIS MODELOS DE VÍDEO 3D (dono, 8/12/2026)
+O dono definiu dois modelos para o Téo 3D. Antes de produzir, veja em 3d/estado3d.json > "modelo_por_data" se o dono escolheu o modelo do dia ("1" ou "2"). Se não escolheu, a fábrica decide pela história: história tensa/mistério → Modelo 2; comédia leve → Modelo 1. Registre no episódio "modelo".
+
+### MODELO 1 — "o do HUSS!" (comédia gostosa de assistir)
+- Visual: personagens de Scene.tsx (Char, TEO, com contorno preto/toon), cidade colorida de dia, como src/eps/Huss.tsx. Base de produção: 3d/ep_huss + src/eps/Huss.tsx.
+- Tom: comédia leve do dia a dia, regras T1–T9 (bordão sonoro, poderes aleatórios inúteis, Téo zoado que treina, cidade copiando no final).
+
+### MODELO 2 — "tenso e realista, com humor de boa" (aprovado em 8/12 depois dos testes TesteR6/TesteLuz)
+- Visual: personagens de BLOCO de src/CharR6.tsx (CharR6, TEO_R6): tronco 2x2x1, braços COLADOS no tronco em 3 peças (braço, antebraço, mão) com linha fina de divisória e cotovelo que dobra; pernas 1x2x1 com botas e cadarço em X; roupa desenhada no corpo (zíper com dentes e argola, bolsos com tampa e costura, alças, cinto com fivela, listras, crachá, vincos e trama de tecido); cabelo em mechas de 3 tons com franja; capacete com lanterna; plástico liso sem contorno.
+- Movimento: andar fluido do CharR6 (walk = t*5 + fase diferente para cada personagem; braços com atraso e "ease", corpo sobe/desce e balança). Parado: idle = t.
+- Luz de cinema: fundo escuro com névoa, luz azul de recorte vindo de trás, uma luz quente principal de lado (spot com penumbra), lâmpadas práticas; ThreeCanvas com a prop shadows e gl.shadowMap PCFSoft; chão e paredes com receiveShadow. Lanternas dos capacetes SUAVES como no CharR6 atual (dono 8/12: "não reflita tanto a lanterna"): não aumentar intensidade, feixe quase invisível (opacidade ≤ 0,02), capacete fosco.
+- Cenários: realistas e detalhados (madeira, pedra, metal, cabos, placas com números), como src/eps/TesteLuz.tsx; cada frase com seu cenário (D1).
+- Tom: história TENSA e realista (mistério, perigo, lugar proibido, regra cruel do mundo — como a referência dos "andares" de 8/12), mas SEMPRE com um humor de boa: 1–2 piadas leves por minuto (um personagem engraçado, um comentário do Téo, um detalhe absurdo), nada de terror pesado, sangue ou morte. Regras D1–D10 em cheio (mundo em níveis/ranking, "dizem que...", promessa boa demais, pistas estranhas, contadores e placas, closes expressivos, flash na virada). Final FELIZ (pode guardar a revelação para os últimos 5–10 s).
+- O Téo no Modelo 2 é o TEO_R6 (mesmo rosto, cores, moletom com o logo e punho azul).

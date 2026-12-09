@@ -1,7 +1,7 @@
 {
   "data": "2026-12-09",
   "fuso": "America/Sao_Paulo",
-  "status": "planejado",
+  "status": "produzido",
   "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V4 2/12",
   "criado_em": "2026-12-09T00:50:00Z",
   "horario": "17:52",
@@ -16,20 +16,22 @@
   "observacao": "Calendário do rodízio: qua 9/12 17:52 Apagão P2 (P1 publicada sáb 5/12 11:52; P3 dom 13/12 11:52). Sem votação. POV em 2ª pessoa: o VOCÊ não aparece (narrador VOCE só na voz). Elenco travado, sem personagem novo: VOCE piper:cadu 1.0/1.02; PEDRO kokoro:pm_alex 1.08/1.06; CIDA kokoro:pf_dora 0.94/0.9 (sprite vovo); LAURO kokoro:pm_santa 0.95/0.92. 1º quadro = Pedrinho em close (busto) + banner + fala em 0,0 s com zoom tremido (APRENDIZADOS: rosto + gancho GRANDE + fala em 0,0 s, recap ≤5 s, mistério pessoal/família: o irmão). A 'Cida' do corredor/escada (voz copiada) fala com a voz CIDA, como na P1. Use sempre python3 tools/sobreposicoes.py apagao-as-21h07 2 (banner, placar, etiquetas, ANTERIORMENTE, aviso_fim). Chamada sem '24h'/'amanhã' (P3 só sai dom 13/12).",
   "problemas": [
     "PENDENTE DO DONO (desde a P1): a Dona Cida usa o sprite 'vovo' (vovô careca de bigode) com nome e voz femininos; o catálogo tem 'vovozinha'. Não mudei (elenco travado). Se o dono liberar a troca na trava, a P2 já pode sair com 'vovozinha'.",
-    "Aviso (não bloqueia): palavras faladas abaixo de 190, aceito pela REFERÊNCIA VIRAL 25/11 (R6)."
+    "Aviso (não bloqueia): palavras faladas abaixo de 190, aceito pela REFERÊNCIA VIRAL 25/11 (R6).",
+    "Produção 9/12: 21 cenas, 49,4 s, 123 palavras faladas (abaixo de 190, aceito por R6). Gancho (rosto+banner) dura 3,4 s, acima dos ~1,5 s ideais, por ter 2 frases; mantido para não mudar o fato planejado."
   ],
-  "contexto_antes_do_pedido": "ok, sem pedido de curtida/compartilhar; só a chamada 'Comenta PARTE 3' na última cena (~48 s de ~51 s estimados)",
+  "contexto_antes_do_pedido": "pedido em ~47 s de 49 s (só a chamada \"Comenta PARTE 3\" na última cena; sem curtida/saldo)",
   "anteriormente": {
     "ativo": true,
     "cenas": [
-      "Bateram com a *voz da Cida*.",
-      "Mas a Cida tá *presa no elevador*.",
-      "Regras: não abra. *Não diga seu nome*."
+      "Bateram com a voz da Cida.",
+      "A Cida tá presa no elevador.",
+      "Regra dois: não diga seu nome."
     ],
     "filtro": "sépia + faixa ANTERIORMENTE",
-    "duracao": "máx. 5 s (hold -0,42)"
+    "duracao": "máx. 5 s (hold -0,42)",
+    "medido": "3,4 s a 8,0 s (4,6 s)"
   },
-  "regras_virais": "1 ok (21h13 + a voz atrás da Cida, perigo pessoal); 2 ok (sem currículo); 3 ok (fato novo em toda cena dos 15 s: passos subindo, teto do elevador, interfone); 4 ok (banner 21:13 + placar SOL EM em 8 valores + celulares 21:31/22:29 + câmera 21:48); 5 ok (celulares da Cida + lista AS REGRAS com a nº 4); 6 ok (a voz do irmão no elevador; quem sabe mais: o número das regras e o Seu Lauro digitando); 7 ok ('A Cida vai responder? Comenta PARTE 3 pra saber quem bate.'); 8 ok (legenda: gancho + Manda pra quem); 9 n/a (série em andamento, já POV)",
+  "regras_virais": "1 ok (21h13 + a voz atrás da Cida, perigo pessoal); 2 ok (sem currículo); 3 ok (fato novo em toda cena dos 15 s: passos subindo, teto do elevador, interfone); 4 ok (banner 21:13 + placar SOL EM em 8 valores + celulares 21:31/22:29 + câmera 21:48); 5 ok (celulares da Cida + lista AS REGRAS com a nº 4); 6 ok (a voz do irmão no elevador; quem sabe mais: o número das regras e o Seu Lauro digitando); 7 ok ('A Cida vai responder? Comenta PARTE 3 pra saber quem bate.'); 8 ok (legenda: gancho + Manda pra quem); 9 n/a (série em andamento, já POV) · Produção 9/12: gancho encurtado (tirei \"Nove e treze.\" da fala, a hora já está no banner 21:13) para o rosto+banner virar o recap aos 3,4 s; recap encurtado (\"A Cida tá presa no elevador.\" / \"Regra dois: não diga seu nome.\", hold -0,5) porque media 5,5 s, agora 4,6 s.",
   "referencia_25_11": "R1 banner PRÉDIO SOLAR · AVISO · 21:13 / ELA SAIU DA PORTA / Não siga a voz. (vermelho) + rosto do Pedrinho em close; R2 falas de 2–6 palavras; R3 câmera sempre em movimento; R4 Dona Cida (elevador) e Pedrinho visíveis em perigo; R5 sem votação: etiquetas com número (BATERIA 9%/2%/1%, 3º ANDAR, SOL EM 7H18); R6 ~50 s, 21 cenas; R7 POV mantido; R8 Manda pra quem",
   "estilo_v1_v7": {
     "V1": "objeto/etiqueta em toda cena (lista em objetos_v1); nunca 2 cenas seguidas só com personagem parado",
@@ -38,7 +40,8 @@
     "V4": "bateria 9% → 2% → 1%, interfone mudo, lanterna 100%",
     "V5": "não se aplica (sem votação/META)",
     "V6": "não se aplica (sem votação)",
-    "V7": "não se aplica (sem votação)"
+    "V7": "não se aplica (sem votação)",
+    "status": "aplicado (V1–V4); V5–V7 não se aplicam (sem votação/META)"
   },
   "versoes": {
     "A": {
@@ -86,7 +89,7 @@
       "gatilho_compartilhar": "Manda pra quem atende o interfone sem perguntar quem é",
       "cartao_final": null,
       "legenda": "21h13: a voz que imita a vizinha largou a sua porta… e foi atrás dela no elevador. 🔦\nApagão às 21h07 · Parte 2 · história de suspense em partes\n\nVocê deixaria seu irmão ir até o elevador? Responde aqui 👇\n\nManda pra quem atende o interfone sem perguntar quem é 👀\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#suspense #apagao #historiaempartes #misterio",
-      "capa": "Ela foi atrás da Cida (faixa PARTE 2)",
+      "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/apagao-as-21h07/capa2.jpg",
       "cenarios": [
         "sala_estar (luz apagada, sala do 203)",
         "corredor_predio (apagado)",
@@ -96,30 +99,7 @@
       ],
       "cenas": 21,
       "palavras": 128,
-      "roteiro": [
-        "Nove e treze. A voz largou a sua porta. *E foi atrás da Dona Cida*.",
-        "Bateram com a *voz da Cida*.",
-        "Mas a Cida tá *presa no elevador*.",
-        "Regras: não abra. *Não diga seu nome*.",
-        "Passos no corredor. *Subindo pro terceiro*.",
-        "CIDA: Tão batendo *no teto*!",
-        "Você correu *pro interfone*.",
-        "LAURO: Leu as regras? *Segue elas*.",
-        "Seu Lauro, a Cida...!",
-        "*Ele desligou*.",
-        "Bateria dela: *nove por cento*.",
-        "PEDRO: A gente tem que *ir lá*!",
-        "CIDA: Qual é *o seu nome*, querido?",
-        "Regra nova. *Do mesmo número*.",
-        "Na câmera, o Seu Lauro. *Digitando no celular*.",
-        "PEDRO: Então *a gente leva luz*.",
-        "CIDA: Ela tá *em cima de mim*.",
-        "*Três batidas*.",
-        "*Depois, nada*.",
-        "A última mensagem dela.",
-        "Mas o Pedrinho *tá aqui*. Do seu lado.",
-        "A Cida vai responder? Comenta *PARTE 3* pra saber quem bate."
-      ],
+      "roteiro": "A voz largou a sua porta. E foi atrás da Dona Cida. / Bateram com a voz da Cida. / A Cida tá presa no elevador. / Regra dois: não diga seu nome. / Passos no corredor. Subindo pro terceiro. / CIDA: Tão batendo no teto! / Você correu pro interfone. / LAURO: Leu as regras? Segue elas. / VOCE: Seu Lauro, a Cida...! VOCE: Ele desligou. / Bateria dela: nove por cento. / PEDRO: A gente tem que ir lá! / CIDA: Qual é o seu nome, querido? / Regra nova. Do mesmo número. / Na câmera, o Seu Lauro. Digitando no celular. / PEDRO: Então a gente leva luz. / CIDA: Ela tá em cima de mim. / Três batidas. / Depois, nada. / A última mensagem dela. / Mas o Pedrinho tá aqui. Do seu lado. / A Cida vai responder? Comenta PARTE 3 pra saber quem bate.",
       "script": {
         "cover_text": "Ela foi atrás da Cida",
         "faixa": "PARTE 2 · Ela foi atrás da Cida",
@@ -163,7 +143,7 @@
                 "enquadramento": "busto"
               }
             ],
-            "text": "Nove e treze. A voz largou a sua porta. *E foi atrás da Dona Cida*."
+            "text": "A voz largou a sua porta. *E foi atrás da Dona Cida*."
           },
           {
             "bg": "corredor_predio",
@@ -174,7 +154,7 @@
             },
             "cam": "shake",
             "anteriormente": true,
-            "hold": -0.42,
+            "hold": -0.5,
             "etiquetas": [
               {
                 "texto": "APTO 203 · TOC TOC · 21:07",
@@ -196,7 +176,7 @@
             },
             "cam": "in",
             "anteriormente": true,
-            "hold": -0.42,
+            "hold": -0.5,
             "chars": [
               {
                 "ref": "CIDA",
@@ -217,7 +197,7 @@
                 ]
               }
             ],
-            "text": "Mas a Cida tá *presa no elevador*."
+            "text": "A Cida tá *presa no elevador*."
           },
           {
             "bg": "sala_estar",
@@ -228,7 +208,7 @@
             },
             "cam": "pan_r",
             "anteriormente": true,
-            "hold": -0.42,
+            "hold": -0.5,
             "chars": [
               {
                 "ref": "PEDRO",
@@ -249,7 +229,7 @@
                 ]
               }
             ],
-            "text": "Regras: não abra. *Não diga seu nome*."
+            "text": "Regra dois: *não diga seu nome*."
           },
           {
             "bg": "corredor_predio",
@@ -737,12 +717,15 @@
           }
         ],
         "etiquetas_fixas": true
-      }
+      },
+      "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/apagao-as-21h07/parte2.mp4",
+      "duracao": 49.4
     }
   },
   "em_breve": {
     "postado_em": "2026-12-09 07:18 (America/Sao_Paulo)",
     "imagem": "videos/apagao-as-21h07/embreve2.jpg",
     "media_id": "18023360075980941"
-  }
+  },
+  "produzido_em": "2026-12-09T18:05:00Z"
 }

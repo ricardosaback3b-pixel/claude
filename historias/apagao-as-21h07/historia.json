@@ -1,1235 +1,1235 @@
 {
- "slug": "apagao-as-21h07",
- "titulo": "Apagão às 21h07",
- "tipo": "continua",
- "genero": "suspense sobrenatural leve em prédio (POV 2ª pessoa)",
- "status": "ativa",
- "estilo": "cartela",
- "narrador": "VOCE",
- "pov": true,
- "biblia": "Gênero: suspense sobrenatural leve num prédio, SEM votação (contínua), POV em 2ª pessoa (o 'você' não aparece; a câmera é o olhar dele; narrador VOCE fala com o público). Mundo: Prédio Solar, sábado à noite. REGRA DO MUNDO: quando a luz do Solar apaga às 21h07, alguém bate nas portas com a voz de quem você conhece; quem abre ou diz o próprio nome fica no escuro até o sol. AS REGRAS (mensagem de número desconhecido, depois do alerta): 1. Não abra a porta. 2. Não diga o seu nome. 3. Ela ainda não sabe o seu. (Novas regras podem chegar nas partes seguintes, sempre do mesmo número.) ALERTA da P1 (R1): 'PRÉDIO SOLAR · AVISO / NÃO ABRA A PORTA / Até amanhecer.' PRAZO NO CENTRO: relógio 'faltam 8h41 pro sol' (21:07 → nascer do sol 05:48), diminuindo a cada parte; placar fixo V2 'HH:MM · SOL EM XHYY'. Personagens: VOCÊ (apto 203, sem nome, nunca aparece); Pedrinho (seu irmão, 9 anos, quer abrir a porta pra Dona Cida; é quem está em perigo visível, R4); Dona Cida (vizinha do 305, presa no elevador entre o 2º e o 3º desde as 21h; a voz dela é copiada na sua porta); Seu Lauro (porteiro; aparece na câmera da portaria olhando pro seu andar; quase não fala até a P5). Mistério: quem bate com a voz da Cida e quem mandou o aviso. FINAL PLANEJADO (não mudar): o aviso foi mandado pelo porteiro, e ele sabe quem está batendo. FINAL FELIZ (regra do dono 29/11): o que bate é 'o Eco do Solar', uma coisa que só copia vozes e só entra por porta aberta, e some com luz; o Seu Lauro enfrenta isso sozinho em todo apagão desde menino (o pai dele era o porteiro antes) e manda o aviso pra todos os apartamentos; na P6 ele, você, o Pedrinho e a Dona Cida juntam o prédio inteiro: todo mundo acende a lanterna do celular nas janelas na hora combinada pelo interfone, o gerador volta, o Eco some antes mesmo do sol, a Cida sai do elevador e o prédio vê o amanhecer junto no pátio. Arco: P1 (21:07–21:13) apagão, batida com a voz da Cida, mensagem da Cida presa no elevador, AS REGRAS, Seu Lauro na câmera olhando pro seu andar, Pedrinho quase diz o nome, a Cida 'ouve a própria voz no seu andar', a maçaneta gira; chamada 'Comenta PARTE 2 pra saber quem bate'. P2 (~21:13–22:30) a maçaneta para; você liga no interfone e o Seu Lauro só sussurra 'Você leu as regras? Segue elas.'; a voz sai da sua porta e vai pro 3º andar, na direção do elevador; bateria da Cida 9%; regra nº 4 chega: 'Ela não entra na luz.' P3 (~22:30–00:00) você e o Pedrinho saem pela porta de serviço com lanternas; na escada, a voz chama vocês com a voz da sua mãe; chegam ao elevador, a Cida responde pela fresta; falta a chave de emergência (fica na portaria). P4 (~00:00–02:00) descida até a portaria: cadeira do Seu Lauro vazia; no monitor, todas as portas do prédio com alguém batendo; no computador da portaria, o aviso e as regras enviados dali. P5 (~02:00–04:30) o Seu Lauro aparece com a chave e conta a verdade (quem sabe mais): foi ele que mandou o aviso, e ele sabe quem bate; plano das lanternas pelo interfone. P6 FINAL (04:30–05:48) o prédio inteiro acende as lanternas, o gerador volta, a Cida sai do elevador e abraça o Pedrinho ('Você não disse o seu nome, né?'), o Seu Lauro sorri pela primeira vez; última cena: amanhecer no pátio, todo mundo junto; chamada 'Manda pra quem sempre lê os avisos do condomínio' + 'Nova história em breve'. Cenários: sala_estar com luz apagada (sala do 203), corredor_predio apagado (porta/olho mágico), elevador_dentro apagado (Cida), recepcao_hotel 'PORTARIA · SOLAR' (câmera, filtro tv), rua_noite (a rua acesa), escada/porão/telhado nas partes seguintes. Estilo cartela (alternância: o último estilo novo foi 'andar'). Obs.: o nome 'Dona Cida' foi definido com o dono em 25/11 (fila de histórias novas), antes da referência viral de 1/12 que tem uma personagem com o mesmo nome; mantido porque a fila manda não mudar personagens com nome (história, tema e falas não têm nada a ver com a referência).",
- "personagens": {
-  "VOCE": {
-   "nome": "Você",
-   "sprite": "homem_camiseta_amarela",
-   "voz": "piper:cadu",
-   "pitch": 1.0,
-   "speed": 1.02
-  },
-  "PEDRO": {
-   "nome": "Pedrinho",
-   "sprite": "menino_camiseta_amarela",
-   "voz": "kokoro:pm_alex",
-   "pitch": 1.08,
-   "speed": 1.06
-  },
-  "CIDA": {
-   "nome": "Dona Cida",
-   "sprite": "vovo",
-   "voz": "kokoro:pf_dora",
-   "pitch": 0.94,
-   "speed": 0.9
-  },
-  "LAURO": {
-   "nome": "Seu Lauro",
-   "sprite": "porteiro",
-   "voz": "kokoro:pm_santa",
-   "pitch": 0.95,
-   "speed": 0.92
-  }
- },
- "personagens_travados": {
-  "VOCE": {
-   "nome": "Você",
-   "sprite": "homem_camiseta_amarela",
-   "voz": "piper:cadu",
-   "pitch": 1.0,
-   "speed": 1.02
-  },
-  "PEDRO": {
-   "nome": "Pedrinho",
-   "sprite": "menino_camiseta_amarela",
-   "voz": "kokoro:pm_alex",
-   "pitch": 1.08,
-   "speed": 1.06
-  },
-  "CIDA": {
-   "nome": "Dona Cida",
-   "sprite": "vovo",
-   "voz": "kokoro:pf_dora",
-   "pitch": 0.94,
-   "speed": 0.9
-  },
-  "LAURO": {
-   "nome": "Seu Lauro",
-   "sprite": "porteiro",
-   "voz": "kokoro:pm_santa",
-   "pitch": 0.95,
-   "speed": 0.92
-  }
- },
- "placar": {
-  "formato": "HH:MM · SOL EM XHYY (hora no prédio + o que falta pro sol nascer às 05:48; diminui a cada parte)",
-  "cor": [
-   230,
-   150,
-   20
-  ],
-  "como": "script.placar + cena.placar (tools/sobreposicoes.py); pílula no topo; fora da cena 1, do ANTERIORMENTE e das cenas com filtro tv",
-  "desde": "P1 (5/12)",
-  "p1": "21:07 · SOL EM 8H41 → 21:13 · SOL EM 8H35",
-  "p2": "21:13 · SOL EM 8H35 → 22:30 · SOL EM 7H18"
- },
- "partes": [
-  {
-   "n": 1,
-   "status": "publicada",
-   "ficha": "fabrica/2026-12-05/1152.json",
-   "script": {
-    "cover_text": "Não abra a porta",
-    "faixa": "PARTE 1 · Não abra a porta",
-    "banner": {
-     "remetente": "PRÉDIO SOLAR · AVISO · 21:07",
-     "titulo": "NÃO ABRA A PORTA",
-     "instrucao": "Até amanhecer.",
-     "cor": [
-      200,
-      20,
-      40
-     ]
+  "slug": "apagao-as-21h07",
+  "titulo": "Apagão às 21h07",
+  "tipo": "continua",
+  "genero": "suspense sobrenatural leve em prédio (POV 2ª pessoa)",
+  "status": "ativa",
+  "estilo": "cartela",
+  "narrador": "VOCE",
+  "pov": true,
+  "biblia": "Gênero: suspense sobrenatural leve num prédio, SEM votação (contínua), POV em 2ª pessoa (o 'você' não aparece; a câmera é o olhar dele; narrador VOCE fala com o público). Mundo: Prédio Solar, sábado à noite. REGRA DO MUNDO: quando a luz do Solar apaga às 21h07, alguém bate nas portas com a voz de quem você conhece; quem abre ou diz o próprio nome fica no escuro até o sol. AS REGRAS (mensagem de número desconhecido, depois do alerta): 1. Não abra a porta. 2. Não diga o seu nome. 3. Ela ainda não sabe o seu. (Novas regras podem chegar nas partes seguintes, sempre do mesmo número.) ALERTA da P1 (R1): 'PRÉDIO SOLAR · AVISO / NÃO ABRA A PORTA / Até amanhecer.' PRAZO NO CENTRO: relógio 'faltam 8h41 pro sol' (21:07 → nascer do sol 05:48), diminuindo a cada parte; placar fixo V2 'HH:MM · SOL EM XHYY'. Personagens: VOCÊ (apto 203, sem nome, nunca aparece); Pedrinho (seu irmão, 9 anos, quer abrir a porta pra Dona Cida; é quem está em perigo visível, R4); Dona Cida (vizinha do 305, presa no elevador entre o 2º e o 3º desde as 21h; a voz dela é copiada na sua porta); Seu Lauro (porteiro; aparece na câmera da portaria olhando pro seu andar; quase não fala até a P5). Mistério: quem bate com a voz da Cida e quem mandou o aviso. FINAL PLANEJADO (não mudar): o aviso foi mandado pelo porteiro, e ele sabe quem está batendo. FINAL FELIZ (regra do dono 29/11): o que bate é 'o Eco do Solar', uma coisa que só copia vozes e só entra por porta aberta, e some com luz; o Seu Lauro enfrenta isso sozinho em todo apagão desde menino (o pai dele era o porteiro antes) e manda o aviso pra todos os apartamentos; na P6 ele, você, o Pedrinho e a Dona Cida juntam o prédio inteiro: todo mundo acende a lanterna do celular nas janelas na hora combinada pelo interfone, o gerador volta, o Eco some antes mesmo do sol, a Cida sai do elevador e o prédio vê o amanhecer junto no pátio. Arco: P1 (21:07–21:13) apagão, batida com a voz da Cida, mensagem da Cida presa no elevador, AS REGRAS, Seu Lauro na câmera olhando pro seu andar, Pedrinho quase diz o nome, a Cida 'ouve a própria voz no seu andar', a maçaneta gira; chamada 'Comenta PARTE 2 pra saber quem bate'. P2 (~21:13–22:30) a maçaneta para; você liga no interfone e o Seu Lauro só sussurra 'Você leu as regras? Segue elas.'; a voz sai da sua porta e vai pro 3º andar, na direção do elevador; bateria da Cida 9%; regra nº 4 chega: 'Ela não entra na luz.' P3 (~22:30–00:00) você e o Pedrinho saem pela porta de serviço com lanternas; na escada, a voz chama vocês com a voz da sua mãe; chegam ao elevador, a Cida responde pela fresta; falta a chave de emergência (fica na portaria). P4 (~00:00–02:00) descida até a portaria: cadeira do Seu Lauro vazia; no monitor, todas as portas do prédio com alguém batendo; no computador da portaria, o aviso e as regras enviados dali. P5 (~02:00–04:30) o Seu Lauro aparece com a chave e conta a verdade (quem sabe mais): foi ele que mandou o aviso, e ele sabe quem bate; plano das lanternas pelo interfone. P6 FINAL (04:30–05:48) o prédio inteiro acende as lanternas, o gerador volta, a Cida sai do elevador e abraça o Pedrinho ('Você não disse o seu nome, né?'), o Seu Lauro sorri pela primeira vez; última cena: amanhecer no pátio, todo mundo junto; chamada 'Manda pra quem sempre lê os avisos do condomínio' + 'Nova história em breve'. Cenários: sala_estar com luz apagada (sala do 203), corredor_predio apagado (porta/olho mágico), elevador_dentro apagado (Cida), recepcao_hotel 'PORTARIA · SOLAR' (câmera, filtro tv), rua_noite (a rua acesa), escada/porão/telhado nas partes seguintes. Estilo cartela (alternância: o último estilo novo foi 'andar'). Obs.: o nome 'Dona Cida' foi definido com o dono em 25/11 (fila de histórias novas), antes da referência viral de 1/12 que tem uma personagem com o mesmo nome; mantido porque a fila manda não mudar personagens com nome (história, tema e falas não têm nada a ver com a referência).",
+  "personagens": {
+    "VOCE": {
+      "nome": "Você",
+      "sprite": "homem_camiseta_amarela",
+      "voz": "piper:cadu",
+      "pitch": 1.0,
+      "speed": 1.02
     },
-    "placar": {
-     "cor": [
+    "PEDRO": {
+      "nome": "Pedrinho",
+      "sprite": "menino_camiseta_amarela",
+      "voz": "kokoro:pm_alex",
+      "pitch": 1.08,
+      "speed": 1.06
+    },
+    "CIDA": {
+      "nome": "Dona Cida",
+      "sprite": "vovo",
+      "voz": "kokoro:pf_dora",
+      "pitch": 0.94,
+      "speed": 0.9
+    },
+    "LAURO": {
+      "nome": "Seu Lauro",
+      "sprite": "porteiro",
+      "voz": "kokoro:pm_santa",
+      "pitch": 0.95,
+      "speed": 0.92
+    }
+  },
+  "personagens_travados": {
+    "VOCE": {
+      "nome": "Você",
+      "sprite": "homem_camiseta_amarela",
+      "voz": "piper:cadu",
+      "pitch": 1.0,
+      "speed": 1.02
+    },
+    "PEDRO": {
+      "nome": "Pedrinho",
+      "sprite": "menino_camiseta_amarela",
+      "voz": "kokoro:pm_alex",
+      "pitch": 1.08,
+      "speed": 1.06
+    },
+    "CIDA": {
+      "nome": "Dona Cida",
+      "sprite": "vovo",
+      "voz": "kokoro:pf_dora",
+      "pitch": 0.94,
+      "speed": 0.9
+    },
+    "LAURO": {
+      "nome": "Seu Lauro",
+      "sprite": "porteiro",
+      "voz": "kokoro:pm_santa",
+      "pitch": 0.95,
+      "speed": 0.92
+    }
+  },
+  "placar": {
+    "formato": "HH:MM · SOL EM XHYY (hora no prédio + o que falta pro sol nascer às 05:48; diminui a cada parte)",
+    "cor": [
       230,
       150,
       20
-     ]
-    },
-    "sem_total": true,
-    "aviso_fim": "Ative as notificações pra não perder",
-    "caption": "21h07: o prédio apagou e alguém bateu na sua porta com a voz da vizinha… que está presa no elevador. 🔦\nApagão às 21h07 · Parte 1 · história de suspense em partes\n\nVocê abriria? Quem você acha que está batendo? 👇\n\nManda pra quem abre a porta sem olhar no olho mágico 👀\n\nSegue @mundoemhistorias pra não perder a Parte 2 🔔\n\n#suspense #apagao #historiaempartes #misterio",
-    "scenes": [
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada"
-      },
-      "cam": "zoom_tremido",
-      "hook": true,
-      "cover": true,
-      "chars": [
-       {
-        "x": 0.5,
-        "scale": 0.95,
-        "ref": "PEDRO",
-        "mouth": "o"
-       }
-      ],
-      "text": "Às 21h07 o prédio apagou. E alguém bateu na *sua porta*."
-     },
-     {
-      "bg": "corredor_predio",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 2
-      },
-      "cam": "shake",
-      "tensao": true,
-      "placar": "21:07 · SOL EM 8H41",
-      "etiquetas": [
-       {
-        "texto": "APTO 203 · TOC TOC TOC",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "CIDA",
-        "texto": "Abre, meu filho. *Sou eu, a Cida*."
-       }
-      ]
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 4
-      },
-      "cam": "pan_r",
-      "chars": [
-       {
-        "x": 0.5,
-        "scale": 0.95,
-        "ref": "PEDRO",
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "PEDRINHO · 9 ANOS · CHAVE NA MÃO",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         230,
-         150,
-         20
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "VOCE",
-        "texto": "Seu irmão já tá com *a chave na mão*."
-       },
-       {
-        "voz": "PEDRO",
-        "texto": "É a Dona Cida!"
-       }
-      ]
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "placar": "21:08 · SOL EM 8H40",
-      "prop": {
-       "type": "celular",
-       "title": "21:08 · DONA CIDA (305)",
-       "lines": [
-        "Tô presa no elevador.",
-        "!Entre o 2º e o 3º andar."
-       ],
-       "y": 640
-      },
-      "text": "Aí o celular vibrou. *Era ela*."
-     },
-     {
-      "bg": "elevador_dentro",
-      "bg_params": {
-       "luz": "apagada"
-      },
-      "cam": "zoom_tremido",
-      "tensao": true,
-      "chars": [
-       {
-        "x": 0.5,
-        "scale": 0.95,
-        "ref": "CIDA",
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "ELEVADOR · ENTRE 2º E 3º",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "CIDA",
-        "texto": "Tô presa aqui *desde as nove*."
-       }
-      ]
-     },
-     {
-      "bg": "corredor_predio",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 3
-      },
-      "cam": "shake",
-      "tensao": true,
-      "etiquetas": [
-       {
-        "texto": "203 · TOC TOC",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "CIDA",
-        "texto": "Pedrinho, abre. *Tá frio aqui*."
-       }
-      ]
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 6
-      },
-      "cam": "zoom_rosto",
-      "chars": [
-       {
-        "x": 0.5,
-        "scale": 0.95,
-        "ref": "PEDRO",
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "ELEVADOR x PORTA · MESMO MINUTO",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "Duas Cidas. *No mesmo minuto*."
-     },
-     {
-      "bg": "escuro",
-      "cam": "in",
-      "placar": "21:09 · SOL EM 8H39",
-      "prop": {
-       "type": "lista",
-       "title": "AS REGRAS · PRÉDIO SOLAR",
-       "lines": [
-        "1. Não abra a porta.",
-        "2. Não diga o seu nome.",
-        "!3. Ela ainda não sabe o seu."
-       ],
-       "y": 700,
-       "grande": true
-      },
-      "text": "Chegou outra mensagem. *Do mesmo número do aviso*."
-     },
-     {
-      "bg": "rua_noite",
-      "cam": "pan_l",
-      "etiquetas": [
-       {
-        "texto": "RUA ACESA · SÓ O SOLAR APAGADO",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         230,
-         150,
-         20
-        ]
-       }
-      ],
-      "text": "A rua inteira acesa. *Só o seu prédio no escuro*."
-     },
-     {
-      "bg": "recepcao_hotel",
-      "bg_params": {
-       "texto": "PORTARIA · SOLAR",
-       "luz": "apagada"
-      },
-      "filtro": "tv",
-      "chars": [
-       {
-        "x": 0.5,
-        "scale": 0.95,
-        "ref": "LAURO"
-       }
-      ],
-      "text": "Na câmera da portaria, o Seu Lauro. *Olhando pro seu andar*.",
-      "tv_hora": "21:10"
-     },
-     {
-      "bg": "corredor_predio",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 5
-      },
-      "cam": "zoom_forte",
-      "tensao": true,
-      "placar": "21:11 · SOL EM 8H37",
-      "etiquetas": [
-       {
-        "texto": "OLHO MÁGICO · NINGUÉM",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "CIDA",
-        "texto": "Fala seu nome, filho. *Só o nome*."
-       }
-      ]
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 2
-      },
-      "cam": "zoom_rosto",
-      "tensao": true,
-      "chars": [
-       {
-        "x": 0.5,
-        "scale": 0.95,
-        "ref": "PEDRO",
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "REGRA 2 · NÃO DIGA O NOME",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "PEDRO",
-        "texto": "Eu sou o Pe..."
-       },
-       {
-        "voz": "VOCE",
-        "texto": "Você *tapou a boca dele*."
-       }
-      ]
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "placar": "21:12 · SOL EM 8H36",
-      "prop": {
-       "type": "celular",
-       "title": "21:12 · DONA CIDA (305)",
-       "lines": [
-        "Quem tá falando aí?",
-        "!Tô ouvindo a MINHA voz no seu andar."
-       ],
-       "y": 640
-      },
-      "text": "Ela, de novo."
-     },
-     {
-      "bg": "elevador_dentro",
-      "bg_params": {
-       "luz": "apagada",
-       "seed": 3
-      },
-      "cam": "zoom_tremido",
-      "tensao": true,
-      "tint": [
-       120,
-       20,
-       20
-      ],
-      "chars": [
-       {
-        "x": 0.5,
-        "scale": 0.95,
-        "ref": "CIDA",
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "CIDA · AINDA NO ELEVADOR",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "CIDA",
-        "texto": "Não abre. *Aquilo não sou eu*."
-       }
-      ]
-     },
-     {
-      "bg": "corredor_predio",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 7
-      },
-      "cam": "shake",
-      "etiquetas": [
-       {
-        "texto": "TOC TOC · PAROU",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "*Silêncio*."
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 8
-      },
-      "cam": "zoom_forte",
-      "tensao": true,
-      "etiquetas": [
-       {
-        "texto": "MAÇANETA · GIRANDO",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "A *maçaneta*."
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 9
-      },
-      "cam": "shake",
-      "chars": [
-       {
-        "x": 0.5,
-        "scale": 0.95,
-        "ref": "PEDRO",
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "PORTA · 1 VOLTA NA CHAVE",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "*Girou*."
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 1
-      },
-      "cam": "zoom_tremido",
-      "hook": true,
-      "placar": "21:13 · SOL EM 8H35",
-      "chars": [
-       {
-        "x": 0.5,
-        "scale": 0.95,
-        "ref": "PEDRO",
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "SOL EM 8H35",
-        "x": 615,
-        "y": 800,
-        "cor": [
-         230,
-         150,
-         20
-        ]
-       }
-      ],
-      "text": "Quem tá do outro lado? Comenta *PARTE 2* pra saber quem bate."
-     }
     ],
-    "etiquetas_fixas": true
-   },
-   "media_id": "18399066250165107",
-   "publicada_em": "2026-12-05T14:56:22Z"
+    "como": "script.placar + cena.placar (tools/sobreposicoes.py); pílula no topo; fora da cena 1, do ANTERIORMENTE e das cenas com filtro tv",
+    "desde": "P1 (5/12)",
+    "p1": "21:07 · SOL EM 8H41 → 21:13 · SOL EM 8H35",
+    "p2": "21:13 · SOL EM 8H35 → 22:30 · SOL EM 7H18"
   },
-  {
-   "n": 2,
-   "status": "planejada",
-   "ficha": "fabrica/2026-12-09/1752.json",
-   "resumo": "A maçaneta para e a voz que imita a Dona Cida sobe pro 3º andar, atrás da Cida de verdade presa no elevador; no interfone o Seu Lauro só sussurra 'Leu as regras? Segue elas.' e desliga; a bateria da Cida cai de 9% a 1%, a voz pergunta o SEU nome, chega a regra nº 4 ('Ela não entra na luz.') e o Pedrinho acende a lanterna; na câmera o Seu Lauro digita no celular; a última mensagem da Cida: a coisa falou com ela com a voz do seu irmão, que está do seu lado.",
-   "script": {
-    "cover_text": "Ela foi atrás da Cida",
-    "faixa": "PARTE 2 · Ela foi atrás da Cida",
-    "banner": {
-     "remetente": "PRÉDIO SOLAR · AVISO · 21:13",
-     "titulo": "ELA SAIU DA PORTA",
-     "instrucao": "Não siga a voz.",
-     "cor": [
-      200,
-      20,
-      40
-     ]
+  "partes": [
+    {
+      "n": 1,
+      "status": "publicada",
+      "ficha": "fabrica/2026-12-05/1152.json",
+      "script": {
+        "cover_text": "Não abra a porta",
+        "faixa": "PARTE 1 · Não abra a porta",
+        "banner": {
+          "remetente": "PRÉDIO SOLAR · AVISO · 21:07",
+          "titulo": "NÃO ABRA A PORTA",
+          "instrucao": "Até amanhecer.",
+          "cor": [
+            200,
+            20,
+            40
+          ]
+        },
+        "placar": {
+          "cor": [
+            230,
+            150,
+            20
+          ]
+        },
+        "sem_total": true,
+        "aviso_fim": "Ative as notificações pra não perder",
+        "caption": "21h07: o prédio apagou e alguém bateu na sua porta com a voz da vizinha… que está presa no elevador. 🔦\nApagão às 21h07 · Parte 1 · história de suspense em partes\n\nVocê abriria? Quem você acha que está batendo? 👇\n\nManda pra quem abre a porta sem olhar no olho mágico 👀\n\nSegue @mundoemhistorias pra não perder a Parte 2 🔔\n\n#suspense #apagao #historiaempartes #misterio",
+        "scenes": [
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada"
+            },
+            "cam": "zoom_tremido",
+            "hook": true,
+            "cover": true,
+            "chars": [
+              {
+                "x": 0.5,
+                "scale": 0.95,
+                "ref": "PEDRO",
+                "mouth": "o"
+              }
+            ],
+            "text": "Às 21h07 o prédio apagou. E alguém bateu na *sua porta*."
+          },
+          {
+            "bg": "corredor_predio",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 2
+            },
+            "cam": "shake",
+            "tensao": true,
+            "placar": "21:07 · SOL EM 8H41",
+            "etiquetas": [
+              {
+                "texto": "APTO 203 · TOC TOC TOC",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CIDA",
+                "texto": "Abre, meu filho. *Sou eu, a Cida*."
+              }
+            ]
+          },
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 4
+            },
+            "cam": "pan_r",
+            "chars": [
+              {
+                "x": 0.5,
+                "scale": 0.95,
+                "ref": "PEDRO",
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "PEDRINHO · 9 ANOS · CHAVE NA MÃO",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  230,
+                  150,
+                  20
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "VOCE",
+                "texto": "Seu irmão já tá com *a chave na mão*."
+              },
+              {
+                "voz": "PEDRO",
+                "texto": "É a Dona Cida!"
+              }
+            ]
+          },
+          {
+            "bg": "escuro",
+            "cam": "zoom_forte",
+            "placar": "21:08 · SOL EM 8H40",
+            "prop": {
+              "type": "celular",
+              "title": "21:08 · DONA CIDA (305)",
+              "lines": [
+                "Tô presa no elevador.",
+                "!Entre o 2º e o 3º andar."
+              ],
+              "y": 640
+            },
+            "text": "Aí o celular vibrou. *Era ela*."
+          },
+          {
+            "bg": "elevador_dentro",
+            "bg_params": {
+              "luz": "apagada"
+            },
+            "cam": "zoom_tremido",
+            "tensao": true,
+            "chars": [
+              {
+                "x": 0.5,
+                "scale": 0.95,
+                "ref": "CIDA",
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "ELEVADOR · ENTRE 2º E 3º",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CIDA",
+                "texto": "Tô presa aqui *desde as nove*."
+              }
+            ]
+          },
+          {
+            "bg": "corredor_predio",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 3
+            },
+            "cam": "shake",
+            "tensao": true,
+            "etiquetas": [
+              {
+                "texto": "203 · TOC TOC",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CIDA",
+                "texto": "Pedrinho, abre. *Tá frio aqui*."
+              }
+            ]
+          },
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 6
+            },
+            "cam": "zoom_rosto",
+            "chars": [
+              {
+                "x": 0.5,
+                "scale": 0.95,
+                "ref": "PEDRO",
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "ELEVADOR x PORTA · MESMO MINUTO",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "Duas Cidas. *No mesmo minuto*."
+          },
+          {
+            "bg": "escuro",
+            "cam": "in",
+            "placar": "21:09 · SOL EM 8H39",
+            "prop": {
+              "type": "lista",
+              "title": "AS REGRAS · PRÉDIO SOLAR",
+              "lines": [
+                "1. Não abra a porta.",
+                "2. Não diga o seu nome.",
+                "!3. Ela ainda não sabe o seu."
+              ],
+              "y": 700,
+              "grande": true
+            },
+            "text": "Chegou outra mensagem. *Do mesmo número do aviso*."
+          },
+          {
+            "bg": "rua_noite",
+            "cam": "pan_l",
+            "etiquetas": [
+              {
+                "texto": "RUA ACESA · SÓ O SOLAR APAGADO",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  230,
+                  150,
+                  20
+                ]
+              }
+            ],
+            "text": "A rua inteira acesa. *Só o seu prédio no escuro*."
+          },
+          {
+            "bg": "recepcao_hotel",
+            "bg_params": {
+              "texto": "PORTARIA · SOLAR",
+              "luz": "apagada"
+            },
+            "filtro": "tv",
+            "chars": [
+              {
+                "x": 0.5,
+                "scale": 0.95,
+                "ref": "LAURO"
+              }
+            ],
+            "text": "Na câmera da portaria, o Seu Lauro. *Olhando pro seu andar*.",
+            "tv_hora": "21:10"
+          },
+          {
+            "bg": "corredor_predio",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 5
+            },
+            "cam": "zoom_forte",
+            "tensao": true,
+            "placar": "21:11 · SOL EM 8H37",
+            "etiquetas": [
+              {
+                "texto": "OLHO MÁGICO · NINGUÉM",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CIDA",
+                "texto": "Fala seu nome, filho. *Só o nome*."
+              }
+            ]
+          },
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 2
+            },
+            "cam": "zoom_rosto",
+            "tensao": true,
+            "chars": [
+              {
+                "x": 0.5,
+                "scale": 0.95,
+                "ref": "PEDRO",
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "REGRA 2 · NÃO DIGA O NOME",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "PEDRO",
+                "texto": "Eu sou o Pe..."
+              },
+              {
+                "voz": "VOCE",
+                "texto": "Você *tapou a boca dele*."
+              }
+            ]
+          },
+          {
+            "bg": "escuro",
+            "cam": "zoom_forte",
+            "placar": "21:12 · SOL EM 8H36",
+            "prop": {
+              "type": "celular",
+              "title": "21:12 · DONA CIDA (305)",
+              "lines": [
+                "Quem tá falando aí?",
+                "!Tô ouvindo a MINHA voz no seu andar."
+              ],
+              "y": 640
+            },
+            "text": "Ela, de novo."
+          },
+          {
+            "bg": "elevador_dentro",
+            "bg_params": {
+              "luz": "apagada",
+              "seed": 3
+            },
+            "cam": "zoom_tremido",
+            "tensao": true,
+            "tint": [
+              120,
+              20,
+              20
+            ],
+            "chars": [
+              {
+                "x": 0.5,
+                "scale": 0.95,
+                "ref": "CIDA",
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "CIDA · AINDA NO ELEVADOR",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CIDA",
+                "texto": "Não abre. *Aquilo não sou eu*."
+              }
+            ]
+          },
+          {
+            "bg": "corredor_predio",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 7
+            },
+            "cam": "shake",
+            "etiquetas": [
+              {
+                "texto": "TOC TOC · PAROU",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "*Silêncio*."
+          },
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 8
+            },
+            "cam": "zoom_forte",
+            "tensao": true,
+            "etiquetas": [
+              {
+                "texto": "MAÇANETA · GIRANDO",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "A *maçaneta*."
+          },
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 9
+            },
+            "cam": "shake",
+            "chars": [
+              {
+                "x": 0.5,
+                "scale": 0.95,
+                "ref": "PEDRO",
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "PORTA · 1 VOLTA NA CHAVE",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "*Girou*."
+          },
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 1
+            },
+            "cam": "zoom_tremido",
+            "hook": true,
+            "placar": "21:13 · SOL EM 8H35",
+            "chars": [
+              {
+                "x": 0.5,
+                "scale": 0.95,
+                "ref": "PEDRO",
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "SOL EM 8H35",
+                "x": 615,
+                "y": 800,
+                "cor": [
+                  230,
+                  150,
+                  20
+                ]
+              }
+            ],
+            "text": "Quem tá do outro lado? Comenta *PARTE 2* pra saber quem bate."
+          }
+        ],
+        "etiquetas_fixas": true
+      },
+      "media_id": "18399066250165107",
+      "publicada_em": "2026-12-05T14:56:22Z"
     },
-    "placar": {
-     "cor": [
-      230,
-      150,
-      20
-     ]
+    {
+      "n": 2,
+      "status": "produzida",
+      "ficha": "fabrica/2026-12-09/1752.json",
+      "resumo": "A maçaneta para e a voz que imita a Dona Cida sobe pro 3º andar, atrás da Cida de verdade presa no elevador; no interfone o Seu Lauro só sussurra 'Leu as regras? Segue elas.' e desliga; a bateria da Cida cai de 9% a 1%, a voz pergunta o SEU nome, chega a regra nº 4 ('Ela não entra na luz.') e o Pedrinho acende a lanterna; na câmera o Seu Lauro digita no celular; a última mensagem da Cida: a coisa falou com ela com a voz do seu irmão, que está do seu lado.",
+      "script": {
+        "cover_text": "Ela foi atrás da Cida",
+        "faixa": "PARTE 2 · Ela foi atrás da Cida",
+        "banner": {
+          "remetente": "PRÉDIO SOLAR · AVISO · 21:13",
+          "titulo": "ELA SAIU DA PORTA",
+          "instrucao": "Não siga a voz.",
+          "cor": [
+            200,
+            20,
+            40
+          ]
+        },
+        "placar": {
+          "cor": [
+            230,
+            150,
+            20
+          ]
+        },
+        "sem_total": true,
+        "aviso_fim": "Ative as notificações pra não perder",
+        "caption": "21h13: a voz que imita a vizinha largou a sua porta… e foi atrás dela no elevador. 🔦\nApagão às 21h07 · Parte 2 · história de suspense em partes\n\nVocê deixaria seu irmão ir até o elevador? Responde aqui 👇\n\nManda pra quem atende o interfone sem perguntar quem é 👀\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#suspense #apagao #historiaempartes #misterio",
+        "scenes": [
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 11
+            },
+            "cam": "zoom_tremido",
+            "hook": true,
+            "cover": true,
+            "chars": [
+              {
+                "ref": "PEDRO",
+                "x": 0.5,
+                "scale": 0.9,
+                "mouth": "o",
+                "enquadramento": "busto"
+              }
+            ],
+            "text": "A voz largou a sua porta. *E foi atrás da Dona Cida*."
+          },
+          {
+            "bg": "corredor_predio",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 2
+            },
+            "cam": "shake",
+            "anteriormente": true,
+            "hold": -0.5,
+            "etiquetas": [
+              {
+                "texto": "APTO 203 · TOC TOC · 21:07",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "Bateram com a *voz da Cida*."
+          },
+          {
+            "bg": "elevador_dentro",
+            "bg_params": {
+              "luz": "apagada"
+            },
+            "cam": "in",
+            "anteriormente": true,
+            "hold": -0.5,
+            "chars": [
+              {
+                "ref": "CIDA",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "ELEVADOR · ENTRE 2º E 3º",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "A Cida tá *presa no elevador*."
+          },
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 4
+            },
+            "cam": "pan_r",
+            "anteriormente": true,
+            "hold": -0.5,
+            "chars": [
+              {
+                "ref": "PEDRO",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "REGRAS · NÃO ABRA · NÃO DIGA O NOME",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "Regra dois: *não diga seu nome*."
+          },
+          {
+            "bg": "corredor_predio",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 5
+            },
+            "cam": "zoom_forte",
+            "tensao": true,
+            "placar": "21:13 · SOL EM 8H35",
+            "etiquetas": [
+              {
+                "texto": "PASSOS · ESCADA · SOBE PRO 3º",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "Passos no corredor. *Subindo pro terceiro*."
+          },
+          {
+            "bg": "elevador_dentro",
+            "bg_params": {
+              "luz": "apagada",
+              "seed": 2
+            },
+            "cam": "zoom_tremido",
+            "tensao": true,
+            "chars": [
+              {
+                "ref": "CIDA",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "TETO DO ELEVADOR · TOC TOC",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CIDA",
+                "texto": "Tão batendo *no teto*!"
+              }
+            ]
+          },
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 6
+            },
+            "cam": "pan_l",
+            "placar": "21:15 · SOL EM 8H33",
+            "chars": [
+              {
+                "ref": "PEDRO",
+                "x": 0.3,
+                "scale": 0.95,
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "INTERFONE · PORTARIA",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  230,
+                  150,
+                  20
+                ]
+              }
+            ],
+            "text": "Você correu *pro interfone*."
+          },
+          {
+            "bg": "recepcao_hotel",
+            "bg_params": {
+              "texto": "PORTARIA · SOLAR",
+              "luz": "apagada"
+            },
+            "cam": "zoom_rosto",
+            "placar": "21:16 · SOL EM 8H32",
+            "chars": [
+              {
+                "ref": "LAURO",
+                "x": 0.5,
+                "scale": 0.9,
+                "enquadramento": "busto",
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "SEU LAURO · SUSSURRANDO",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  230,
+                  150,
+                  20
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "LAURO",
+                "texto": "Leu as regras? *Segue elas*."
+              }
+            ]
+          },
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 8
+            },
+            "cam": "zoom_forte",
+            "chars": [
+              {
+                "ref": "PEDRO",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "INTERFONE · MUDO",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "VOCE",
+                "texto": "Seu Lauro, a Cida...!"
+              },
+              {
+                "voz": "VOCE",
+                "texto": "*Ele desligou*."
+              }
+            ]
+          },
+          {
+            "bg": "escuro",
+            "cam": "zoom_forte",
+            "placar": "21:31 · SOL EM 8H17",
+            "prop": {
+              "type": "celular",
+              "title": "21:31 · DONA CIDA (305) · BATERIA 9%",
+              "lines": [
+                "Tem uma voz em cima de mim.",
+                "!É a MINHA voz. Pedindo pra eu responder."
+              ],
+              "y": 640
+            },
+            "text": "Bateria dela: *nove por cento*."
+          },
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 9
+            },
+            "cam": "zoom_tremido",
+            "tensao": true,
+            "chars": [
+              {
+                "ref": "PEDRO",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "aberta"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "PEDRINHO · LANTERNA NA MÃO",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  230,
+                  150,
+                  20
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "PEDRO",
+                "texto": "A gente tem que *ir lá*!"
+              }
+            ]
+          },
+          {
+            "bg": "corredor_predio",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 7
+            },
+            "cam": "shake",
+            "tensao": true,
+            "etiquetas": [
+              {
+                "texto": "ESCADA · 3º ANDAR · A VOZ",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CIDA",
+                "texto": "Qual é *o seu nome*, querido?"
+              }
+            ]
+          },
+          {
+            "bg": "escuro",
+            "cam": "in",
+            "placar": "21:48 · SOL EM 8H00",
+            "prop": {
+              "type": "lista",
+              "title": "AS REGRAS · PRÉDIO SOLAR",
+              "lines": [
+                "1. Não abra a porta.",
+                "2. Não diga o seu nome.",
+                "3. Ela ainda não sabe o seu.",
+                "!4. Ela não entra na luz."
+              ],
+              "y": 700,
+              "grande": true
+            },
+            "text": "Regra nova. *Do mesmo número*."
+          },
+          {
+            "bg": "recepcao_hotel",
+            "bg_params": {
+              "texto": "PORTARIA · SOLAR",
+              "luz": "apagada",
+              "seed": 3
+            },
+            "filtro": "tv",
+            "tv_hora": "21:48",
+            "chars": [
+              {
+                "ref": "LAURO",
+                "x": 0.5,
+                "scale": 0.95
+              }
+            ],
+            "text": "Na câmera, o Seu Lauro. *Digitando no celular*."
+          },
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 3
+            },
+            "cam": "zoom_rosto",
+            "placar": "22:20 · SOL EM 7H28",
+            "chars": [
+              {
+                "ref": "PEDRO",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "aberta"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "LANTERNA · ACESA · 100%",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  230,
+                  150,
+                  20
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "PEDRO",
+                "texto": "Então *a gente leva luz*."
+              }
+            ]
+          },
+          {
+            "bg": "elevador_dentro",
+            "bg_params": {
+              "luz": "apagada",
+              "seed": 3
+            },
+            "cam": "zoom_tremido",
+            "tensao": true,
+            "tint": [
+              120,
+              20,
+              20
+            ],
+            "chars": [
+              {
+                "ref": "CIDA",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "CIDA · BATERIA 2%",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "linhas": [
+              {
+                "voz": "CIDA",
+                "texto": "Ela tá *em cima de mim*."
+              }
+            ]
+          },
+          {
+            "bg": "corredor_predio",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 9
+            },
+            "cam": "shake",
+            "etiquetas": [
+              {
+                "texto": "ELEVADOR · TOC TOC TOC",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "*Três batidas*."
+          },
+          {
+            "bg": "corredor_predio",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 10
+            },
+            "cam": "zoom_forte",
+            "etiquetas": [
+              {
+                "texto": "ELEVADOR · SILÊNCIO",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "*Depois, nada*."
+          },
+          {
+            "bg": "escuro",
+            "cam": "zoom_forte",
+            "placar": "22:29 · SOL EM 7H19",
+            "prop": {
+              "type": "celular",
+              "title": "22:29 · DONA CIDA (305) · BATERIA 1%",
+              "lines": [
+                "Ela falou comigo.",
+                "!Com a voz do seu irmão."
+              ],
+              "y": 640
+            },
+            "text": "A última mensagem dela."
+          },
+          {
+            "bg": "sala_estar",
+            "bg_params": {
+              "hora": "noite",
+              "luz": "apagada",
+              "seed": 1
+            },
+            "cam": "zoom_tremido",
+            "hook": true,
+            "tensao": true,
+            "chars": [
+              {
+                "ref": "PEDRO",
+                "x": 0.5,
+                "scale": 0.9,
+                "mouth": "o",
+                "enquadramento": "busto"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "PEDRINHO · AQUI DO SEU LADO",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  200,
+                  20,
+                  40
+                ]
+              }
+            ],
+            "text": "Mas o Pedrinho *tá aqui*. Do seu lado."
+          },
+          {
+            "bg": "elevador_dentro",
+            "bg_params": {
+              "luz": "apagada",
+              "seed": 5
+            },
+            "cam": "zoom_tremido",
+            "hook": true,
+            "placar": "22:30 · SOL EM 7H18",
+            "chars": [
+              {
+                "ref": "CIDA",
+                "x": 0.5,
+                "scale": 0.95,
+                "mouth": "o"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "CIDA · SOL EM 7H18",
+                "x": 540,
+                "y": 800,
+                "cor": [
+                  230,
+                  150,
+                  20
+                ]
+              }
+            ],
+            "text": "A Cida vai responder? Comenta *PARTE 3* pra saber quem bate.",
+            "tint": [
+              120,
+              20,
+              20
+            ]
+          }
+        ],
+        "etiquetas_fixas": true
+      }
     },
-    "sem_total": true,
-    "aviso_fim": "Ative as notificações pra não perder",
-    "caption": "21h13: a voz que imita a vizinha largou a sua porta… e foi atrás dela no elevador. 🔦\nApagão às 21h07 · Parte 2 · história de suspense em partes\n\nVocê deixaria seu irmão ir até o elevador? Responde aqui 👇\n\nManda pra quem atende o interfone sem perguntar quem é 👀\n\nSegue @mundoemhistorias pra não perder a Parte 3 🔔\n\n#suspense #apagao #historiaempartes #misterio",
-    "scenes": [
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 11
-      },
-      "cam": "zoom_tremido",
-      "hook": true,
-      "cover": true,
-      "chars": [
-       {
-        "ref": "PEDRO",
-        "x": 0.5,
-        "scale": 0.9,
-        "mouth": "o",
-        "enquadramento": "busto"
-       }
-      ],
-      "text": "Nove e treze. A voz largou a sua porta. *E foi atrás da Dona Cida*."
-     },
-     {
-      "bg": "corredor_predio",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 2
-      },
-      "cam": "shake",
-      "anteriormente": true,
-      "hold": -0.42,
-      "etiquetas": [
-       {
-        "texto": "APTO 203 · TOC TOC · 21:07",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "Bateram com a *voz da Cida*."
-     },
-     {
-      "bg": "elevador_dentro",
-      "bg_params": {
-       "luz": "apagada"
-      },
-      "cam": "in",
-      "anteriormente": true,
-      "hold": -0.42,
-      "chars": [
-       {
-        "ref": "CIDA",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "ELEVADOR · ENTRE 2º E 3º",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "Mas a Cida tá *presa no elevador*."
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 4
-      },
-      "cam": "pan_r",
-      "anteriormente": true,
-      "hold": -0.42,
-      "chars": [
-       {
-        "ref": "PEDRO",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "REGRAS · NÃO ABRA · NÃO DIGA O NOME",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "Regras: não abra. *Não diga seu nome*."
-     },
-     {
-      "bg": "corredor_predio",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 5
-      },
-      "cam": "zoom_forte",
-      "tensao": true,
-      "placar": "21:13 · SOL EM 8H35",
-      "etiquetas": [
-       {
-        "texto": "PASSOS · ESCADA · SOBE PRO 3º",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "Passos no corredor. *Subindo pro terceiro*."
-     },
-     {
-      "bg": "elevador_dentro",
-      "bg_params": {
-       "luz": "apagada",
-       "seed": 2
-      },
-      "cam": "zoom_tremido",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "CIDA",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "TETO DO ELEVADOR · TOC TOC",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "CIDA",
-        "texto": "Tão batendo *no teto*!"
-       }
-      ]
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 6
-      },
-      "cam": "pan_l",
-      "placar": "21:15 · SOL EM 8H33",
-      "chars": [
-       {
-        "ref": "PEDRO",
-        "x": 0.3,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "INTERFONE · PORTARIA",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         230,
-         150,
-         20
-        ]
-       }
-      ],
-      "text": "Você correu *pro interfone*."
-     },
-     {
-      "bg": "recepcao_hotel",
-      "bg_params": {
-       "texto": "PORTARIA · SOLAR",
-       "luz": "apagada"
-      },
-      "cam": "zoom_rosto",
-      "placar": "21:16 · SOL EM 8H32",
-      "chars": [
-       {
-        "ref": "LAURO",
-        "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "SEU LAURO · SUSSURRANDO",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         230,
-         150,
-         20
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "LAURO",
-        "texto": "Leu as regras? *Segue elas*."
-       }
-      ]
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 8
-      },
-      "cam": "zoom_forte",
-      "chars": [
-       {
-        "ref": "PEDRO",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "INTERFONE · MUDO",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "VOCE",
-        "texto": "Seu Lauro, a Cida...!"
-       },
-       {
-        "voz": "VOCE",
-        "texto": "*Ele desligou*."
-       }
-      ]
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "placar": "21:31 · SOL EM 8H17",
-      "prop": {
-       "type": "celular",
-       "title": "21:31 · DONA CIDA (305) · BATERIA 9%",
-       "lines": [
-        "Tem uma voz em cima de mim.",
-        "!É a MINHA voz. Pedindo pra eu responder."
-       ],
-       "y": 640
-      },
-      "text": "Bateria dela: *nove por cento*."
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 9
-      },
-      "cam": "zoom_tremido",
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "PEDRO",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "aberta"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "PEDRINHO · LANTERNA NA MÃO",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         230,
-         150,
-         20
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "PEDRO",
-        "texto": "A gente tem que *ir lá*!"
-       }
-      ]
-     },
-     {
-      "bg": "corredor_predio",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 7
-      },
-      "cam": "shake",
-      "tensao": true,
-      "etiquetas": [
-       {
-        "texto": "ESCADA · 3º ANDAR · A VOZ",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "CIDA",
-        "texto": "Qual é *o seu nome*, querido?"
-       }
-      ]
-     },
-     {
-      "bg": "escuro",
-      "cam": "in",
-      "placar": "21:48 · SOL EM 8H00",
-      "prop": {
-       "type": "lista",
-       "title": "AS REGRAS · PRÉDIO SOLAR",
-       "lines": [
-        "1. Não abra a porta.",
-        "2. Não diga o seu nome.",
-        "3. Ela ainda não sabe o seu.",
-        "!4. Ela não entra na luz."
-       ],
-       "y": 700,
-       "grande": true
-      },
-      "text": "Regra nova. *Do mesmo número*."
-     },
-     {
-      "bg": "recepcao_hotel",
-      "bg_params": {
-       "texto": "PORTARIA · SOLAR",
-       "luz": "apagada",
-       "seed": 3
-      },
-      "filtro": "tv",
-      "tv_hora": "21:48",
-      "chars": [
-       {
-        "ref": "LAURO",
-        "x": 0.5,
-        "scale": 0.95
-       }
-      ],
-      "text": "Na câmera, o Seu Lauro. *Digitando no celular*."
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 3
-      },
-      "cam": "zoom_rosto",
-      "placar": "22:20 · SOL EM 7H28",
-      "chars": [
-       {
-        "ref": "PEDRO",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "aberta"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "LANTERNA · ACESA · 100%",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         230,
-         150,
-         20
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "PEDRO",
-        "texto": "Então *a gente leva luz*."
-       }
-      ]
-     },
-     {
-      "bg": "elevador_dentro",
-      "bg_params": {
-       "luz": "apagada",
-       "seed": 3
-      },
-      "cam": "zoom_tremido",
-      "tensao": true,
-      "tint": [
-       120,
-       20,
-       20
-      ],
-      "chars": [
-       {
-        "ref": "CIDA",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "CIDA · BATERIA 2%",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "linhas": [
-       {
-        "voz": "CIDA",
-        "texto": "Ela tá *em cima de mim*."
-       }
-      ]
-     },
-     {
-      "bg": "corredor_predio",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 9
-      },
-      "cam": "shake",
-      "etiquetas": [
-       {
-        "texto": "ELEVADOR · TOC TOC TOC",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "*Três batidas*."
-     },
-     {
-      "bg": "corredor_predio",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 10
-      },
-      "cam": "zoom_forte",
-      "etiquetas": [
-       {
-        "texto": "ELEVADOR · SILÊNCIO",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "*Depois, nada*."
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "placar": "22:29 · SOL EM 7H19",
-      "prop": {
-       "type": "celular",
-       "title": "22:29 · DONA CIDA (305) · BATERIA 1%",
-       "lines": [
-        "Ela falou comigo.",
-        "!Com a voz do seu irmão."
-       ],
-       "y": 640
-      },
-      "text": "A última mensagem dela."
-     },
-     {
-      "bg": "sala_estar",
-      "bg_params": {
-       "hora": "noite",
-       "luz": "apagada",
-       "seed": 1
-      },
-      "cam": "zoom_tremido",
-      "hook": true,
-      "tensao": true,
-      "chars": [
-       {
-        "ref": "PEDRO",
-        "x": 0.5,
-        "scale": 0.9,
-        "mouth": "o",
-        "enquadramento": "busto"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "PEDRINHO · AQUI DO SEU LADO",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         200,
-         20,
-         40
-        ]
-       }
-      ],
-      "text": "Mas o Pedrinho *tá aqui*. Do seu lado."
-     },
-     {
-      "bg": "elevador_dentro",
-      "bg_params": {
-       "luz": "apagada",
-       "seed": 5
-      },
-      "cam": "zoom_tremido",
-      "hook": true,
-      "placar": "22:30 · SOL EM 7H18",
-      "chars": [
-       {
-        "ref": "CIDA",
-        "x": 0.5,
-        "scale": 0.95,
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
-       {
-        "texto": "CIDA · SOL EM 7H18",
-        "x": 540,
-        "y": 800,
-        "cor": [
-         230,
-         150,
-         20
-        ]
-       }
-      ],
-      "text": "A Cida vai responder? Comenta *PARTE 3* pra saber quem bate.",
-      "tint": [
-       120,
-       20,
-       20
-      ]
-     }
-    ],
-    "etiquetas_fixas": true
-   }
-  },
-  {
-   "n": 3,
-   "status": "a_escrever"
-  },
-  {
-   "n": 4,
-   "status": "a_escrever"
-  },
-  {
-   "n": 5,
-   "status": "a_escrever"
-  },
-  {
-   "n": 6,
-   "status": "a_escrever"
-  }
- ]
+    {
+      "n": 3,
+      "status": "a_escrever"
+    },
+    {
+      "n": 4,
+      "status": "a_escrever"
+    },
+    {
+      "n": 5,
+      "status": "a_escrever"
+    },
+    {
+      "n": 6,
+      "status": "a_escrever"
+    }
+  ]
 }

@@ -135,6 +135,118 @@
     "personagem": "VOCE",
     "texto": "Quem tá do outro lado? Comenta *PARTE 2* pra saber quem bate."
    }
+  ],
+  "2": [
+   {
+    "cena": 1,
+    "personagem": "VOCE",
+    "texto": "A voz largou a sua porta. *E foi atrás da Dona Cida*."
+   },
+   {
+    "cena": 2,
+    "personagem": "VOCE",
+    "texto": "Bateram com a *voz da Cida*."
+   },
+   {
+    "cena": 3,
+    "personagem": "VOCE",
+    "texto": "A Cida tá *presa no elevador*."
+   },
+   {
+    "cena": 4,
+    "personagem": "VOCE",
+    "texto": "Regra dois: *não diga seu nome*."
+   },
+   {
+    "cena": 5,
+    "personagem": "VOCE",
+    "texto": "Passos no corredor. *Subindo pro terceiro*."
+   },
+   {
+    "cena": 6,
+    "personagem": "CIDA",
+    "texto": "Tão batendo *no teto*!"
+   },
+   {
+    "cena": 7,
+    "personagem": "VOCE",
+    "texto": "Você correu *pro interfone*."
+   },
+   {
+    "cena": 8,
+    "personagem": "LAURO",
+    "texto": "Leu as regras? *Segue elas*."
+   },
+   {
+    "cena": 9,
+    "personagem": "VOCE",
+    "texto": "Seu Lauro, a Cida...!"
+   },
+   {
+    "cena": 9,
+    "personagem": "VOCE",
+    "texto": "*Ele desligou*."
+   },
+   {
+    "cena": 10,
+    "personagem": "VOCE",
+    "texto": "Bateria dela: *nove por cento*."
+   },
+   {
+    "cena": 11,
+    "personagem": "PEDRO",
+    "texto": "A gente tem que *ir lá*!"
+   },
+   {
+    "cena": 12,
+    "personagem": "CIDA",
+    "texto": "Qual é *o seu nome*, querido?"
+   },
+   {
+    "cena": 13,
+    "personagem": "VOCE",
+    "texto": "Regra nova. *Do mesmo número*."
+   },
+   {
+    "cena": 14,
+    "personagem": "VOCE",
+    "texto": "Na câmera, o Seu Lauro. *Digitando no celular*."
+   },
+   {
+    "cena": 15,
+    "personagem": "PEDRO",
+    "texto": "Então *a gente leva luz*."
+   },
+   {
+    "cena": 16,
+    "personagem": "CIDA",
+    "texto": "Ela tá *em cima de mim*."
+   },
+   {
+    "cena": 17,
+    "personagem": "VOCE",
+    "texto": "*Três batidas*."
+   },
+   {
+    "cena": 18,
+    "personagem": "VOCE",
+    "texto": "*Depois, nada*."
+   },
+   {
+    "cena": 19,
+    "personagem": "VOCE",
+    "texto": "A última mensagem dela."
+   },
+   {
+    "cena": 20,
+    "personagem": "VOCE",
+    "texto": "Mas o Pedrinho *tá aqui*. Do seu lado."
+   },
+   {
+    "cena": 21,
+    "personagem": "VOCE",
+    "texto": "A Cida vai responder? Comenta *PARTE 3* pra saber quem bate."
+   }
   ]
  }
 }

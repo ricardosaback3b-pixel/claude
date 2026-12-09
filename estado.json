@@ -237,6 +237,12 @@
    "parte": 1,
    "media_id": "18345766528276688",
    "tipo": "conto"
+  },
+  {
+   "quando": "2026-12-09T20:54:04Z",
+   "slug": "apagao-as-21h07",
+   "parte": 2,
+   "media_id": "18125955181944397"
   }
  ],
  "ultimo_estilo": "andar",
@@ -441,7 +447,9 @@
      "historia": "apagao-as-21h07",
      "parte": 2,
      "ficha": "fabrica/2026-12-09/1752.json",
-     "obs": "retomada (a voz vai atrás da Cida; regra nº 4)"
+     "obs": "retomada (a voz vai atrás da Cida; regra nº 4)",
+     "publicado": true,
+     "media_id": "18125955181944397"
     }
    },
    "2026-12-10": {

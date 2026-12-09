@@ -1,7 +1,7 @@
 {
  "data": "2026-12-09",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-05T00:50:00Z",
  "horario": "14:52",
  "historia": "a-carta-da-quarta-serie",
@@ -1087,5 +1087,7 @@
   "vozes": "Lu kokoro pf_dora 1.02; Júlia mix dora+alex 1.0; Seu Tonho piper faber 0.97 (preparar.py ok)",
   "coerencia": "leve, sem nada pesado, final feliz (reencontro + pipoca de graça + Amanhã), última frase Manda pra amiga",
   "capa": "só o título, sem número de parte; cartão final FIM. sem Parte 2"
- }
+ },
+ "media_id": "18345766528276688",
+ "publicado_em": "2026-12-09T17:53Z"
 }

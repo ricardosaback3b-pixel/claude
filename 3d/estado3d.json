@@ -197,13 +197,14 @@
       "publicado_em": "2026-12-08T21:55:00-03:00",
       "story_estreou_media_id": "18117964139331796",
       "tiktok": {
-        "id": "7717102017176553490",
+        "id": "7717102372912155911",
         "metricool_id": 460158371,
         "status": "publicado",
         "privacidade": "publico",
         "postado_em": "2026-12-08T21:58:00-03:00",
         "video": "videos/teo3d/huss-poder-aleatorio-tiktok.mp4",
-        "obs_id": "id devolvido pelo Metricool (Published:); conferir no fechamento contra o video_id do Windsor"
+        "obs_id": "fechamento 8/12: o id do Metricool (7717102017176553490) não é o video_id do Windsor; o real (criado 21:58) é 7717102372912155911",
+        "id_metricool_published": "7717102017176553490"
       }
     }
   ],

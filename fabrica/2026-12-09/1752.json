@@ -1,7 +1,7 @@
 {
   "data": "2026-12-09",
   "fuso": "America/Sao_Paulo",
-  "status": "produzido",
+  "status": "aprovado",
   "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V4 2/12",
   "criado_em": "2026-12-09T00:50:00Z",
   "horario": "17:52",
@@ -19,7 +19,7 @@
     "Aviso (não bloqueia): palavras faladas abaixo de 190, aceito pela REFERÊNCIA VIRAL 25/11 (R6).",
     "Produção 9/12: 21 cenas, 49,4 s, 123 palavras faladas (abaixo de 190, aceito por R6). Gancho (rosto+banner) dura 3,4 s, acima dos ~1,5 s ideais, por ter 2 frases; mantido para não mudar o fato planejado."
   ],
-  "contexto_antes_do_pedido": "pedido em ~47 s de 49 s (só a chamada \"Comenta PARTE 3\" na última cena; sem curtida/saldo)",
+  "contexto_antes_do_pedido": "ok, pedido em ~47 s de 49,3 s (só a chamada 'Comenta PARTE 3'; sem curtida/saldo)",
   "anteriormente": {
     "ativo": true,
     "cenas": [
@@ -727,5 +727,66 @@
     "imagem": "videos/apagao-as-21h07/embreve2.jpg",
     "media_id": "18023360075980941"
   },
-  "produzido_em": "2026-12-09T18:05:00Z"
+  "produzido_em": "2026-12-09T18:05:00Z",
+  "controle_qualidade": {
+    "revisado_em": "2026-12-09T19:40:00Z",
+    "resultado": "aprovado sem correções",
+    "checado": [
+      "ficha x cartaz embreve2.jpg x capa2.jpg: Apagão às 21h07, Parte 2, Pedrinho (menino_camiseta_amarela), mesmo título 'Ela foi atrás da Cida'",
+      "elenco == elencos_travados (VOCE piper:cadu, PEDRO kokoro:pm_alex, CIDA vovo/kokoro:pf_dora, LAURO porteiro/kokoro:pm_santa); checar_catalogos ok",
+      "rodízio: qua 9/12 17:52 Apagão P2 bate com o calendário; P3 dom 13/12; sem '24h'/'amanhã' na legenda, falas e cartão final",
+      "coerência com a P1: maçaneta girou → voz larga a porta; Cida presa entre 2º e 3º; regras 1–3 + nº 4 do mesmo número; Seu Lauro na câmera (pista do final planejado preservada)",
+      "imagem (folha 1/2 s): 21 cenas, troca de plano a cada corte, bocas/olhos ok, sem recorte solto, legendas/banner/placar/etiquetas legíveis e sem cobrir rosto; 3 fundos escuros (celular, lista, celular); câmera de segurança com filtro tv; luz apagada em todas as cenas",
+      "áudio: 49,3 s, com áudio, fala em 0,0 s, sem silêncio >1,2 s (só 1,3 s no cartão final), 22 falas gravadas, vozes por personagem",
+      "técnica: raw do vídeo e da capa 200; preparar.py ok (aviso de 123 palavras, aceito por R6)"
+    ],
+    "observacoes": [
+      "Gancho (rosto+banner) dura ~3,4 s (2 frases) — acima do ~1,5 s ideal, mas dentro do formato; mantido para não mudar o fato planejado.",
+      "Cenas 17–18 ('Três batidas.' / 'Depois, nada.') usam o mesmo corredor vazio, mas com câmera e etiqueta diferentes: frases-martelo V3, aceito.",
+      "Pendente do dono (não bloqueia): Dona Cida com sprite 'vovo' (elenco travado)."
+    ]
+  },
+  "resultado_cedo_ok": "não se aplica (não é META)",
+  "anteriormente_ok": "ok: depois do gancho (~3,4 s), 3 cenas sépia com faixa ANTERIORMENTE, ~4,6 s, fatos certos da P1",
+  "estilo_v1_v7_qc": {
+    "V1": "ok",
+    "V2": "ok (placar 21:13·SOL EM 8H35 → 22:30·SOL EM 7H18)",
+    "V3": "ok",
+    "V4": "ok",
+    "V5": "não se aplica",
+    "V6": "não se aplica",
+    "V7": "não se aplica"
+  },
+  "regras_virais_ok": {
+    "1": "ok",
+    "2": "ok",
+    "3": "ok",
+    "4": "ok",
+    "5": "ok",
+    "6": "ok",
+    "7": "ok",
+    "8": "ok",
+    "9": "ok (rosto em close + banner + fala em 0,0 s; sem faixas de votação)"
+  },
+  "referencia_25_11_ok": {
+    "R1": "ok",
+    "R2": "ok",
+    "R3": "ok",
+    "R4": "ok",
+    "R5": "ok (sem votação: etiquetas com número)",
+    "R6": "ok (49,3 s)",
+    "R7": "ok (POV mantido)",
+    "R8": "ok"
+  },
+  "nota_viral": {
+    "nota": 9,
+    "itens": {
+      "a": 2,
+      "b": 1,
+      "c": 2,
+      "d": 2,
+      "e": 2
+    },
+    "motivo": "a) banner ELA SAIU DA PORTA + rosto do Pedrinho em close + fala em 0,0 s; b) conflito pessoal claro, mas o detalhe concreto (21:13) está só no banner, não na frase (ponto menor por severidade); c) fato/ameaça a cada corte, falas curtas, câmera sempre em movimento, V1 cumprido; d) 'quem bate?' + placar SOL EM e bateria 9%→1%; e) virada forte (a coisa copia a voz do seu irmão, que está do seu lado) + 'Manda pra quem atende o interfone sem perguntar quem é'."
+  }
 }

@@ -1,259 +1,261 @@
 {
- "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
- "historia_atual": "huss-poder-aleatorio",
- "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
- "fila_historias": [
-  {
-   "slug": "poco-da-luz",
-   "modelo": "2",
-   "ideia_de": "O Poço",
-   "doc": "3d/historias/fila/filmes-modelo2.md"
+  "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
+  "historia_atual": "huss-poder-aleatorio",
+  "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
+  "fila_historias": [
+    {
+      "slug": "poco-da-luz",
+      "modelo": "2",
+      "ideia_de": "O Poço",
+      "doc": "3d/historias/fila/filmes-modelo2.md"
+    },
+    {
+      "slug": "trem-que-nunca-para",
+      "modelo": "2",
+      "ideia_de": "Expresso do Amanhã",
+      "doc": "3d/historias/fila/filmes-modelo2.md"
+    },
+    {
+      "slug": "toque-de-silencio",
+      "modelo": "2",
+      "ideia_de": "Um Lugar Silencioso",
+      "doc": "3d/historias/fila/filmes-modelo2.md"
+    },
+    {
+      "slug": "minutos-de-recreio",
+      "modelo": "2",
+      "ideia_de": "O Preço do Amanhã",
+      "doc": "3d/historias/fila/filmes-modelo2.md"
+    },
+    {
+      "slug": "labirinto-da-cidade",
+      "modelo": "2",
+      "ideia_de": "Maze Runner",
+      "doc": "3d/historias/fila/filmes-modelo2.md"
+    },
+    {
+      "slug": "cidade-das-cameras",
+      "modelo": "2",
+      "ideia_de": "O Show de Truman",
+      "doc": "3d/historias/fila/filmes-modelo2.md"
+    }
+  ],
+  "historias_publicadas": [
+    {
+      "slug": "voltar-no-tempo",
+      "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
+      "premissa": "Nessa cidade, voltar 10 segundos no tempo apaga o rosto de quem você ama",
+      "data": "2026-12-01"
+    },
+    {
+      "slug": "primeira-palavra",
+      "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
+      "premissa": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder",
+      "data": "2026-12-03"
+    },
+    {
+      "slug": "cada-mentira-apaga-uma-luz",
+      "titulo": "Nessa cidade, cada mentira apaga uma luz",
+      "premissa": "Nessa cidade, cada mentira apaga uma luz da sua casa (final em loop, tom leve)",
+      "data": "2026-12-06"
+    }
+  ],
+  "episodios": [
+    {
+      "historia": "voltar-no-tempo",
+      "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
+      "data": "2026-12-01",
+      "status": "publicado",
+      "aprovado_pelo_dono": true,
+      "video": "videos/teo3d/voltar-no-tempo.mp4",
+      "capa": "videos/teo3d/voltar-no-tempo-capa.jpg",
+      "legenda": "Nessa cidade, voltar 10 segundos no tempo apaga o rosto de quem você ama. ⏪\nEu voltei uma vez. Pra salvar a minha melhor amiga.\n\nManda pra quem guarda as suas fotos mais bonitas 📸\n\n#historiacurta #animacao3d #nessacidade",
+      "duracao": 102.6,
+      "qc": {
+        "vozes": "ok (transcrição conferida; 'robô' corrigido)",
+        "imagem": "ok",
+        "quadros_piscando_consertados": 270,
+        "musica": "baixinha (-42 LUFS antes do mix)",
+        "volume": "-14.7 LUFS"
+      },
+      "media_id": "17996912292098942",
+      "publicado_em": "2026-12-02T00:55:00-03:00 (exceção do dono: terça 1/12, publicada na execução de 1/12 21:52)",
+      "tiktok": {
+        "id": "7714742507489429524",
+        "privacidade": "so_eu (teste de 2/12; o dono torna público no app)",
+        "postado_em": "2026-12-02T12:22:00-04:00",
+        "video": "videos/teo3d/voltar-no-tempo-tiktok.mp4",
+        "id_windsor": "7714742793805090054"
+      }
+    },
+    {
+      "historia": "primeira-palavra",
+      "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
+      "data": "2026-12-03",
+      "status": "publicado",
+      "video": "videos/teo3d/primeira-palavra.mp4",
+      "capa": "videos/teo3d/primeira-palavra-capa.jpg",
+      "legenda": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder. ✨\nA minha era segredo. Até o dia em que a minha melhor amiga precisou dela.\n\nManda pra quem sempre te diz sim 💛\n\n#historiacurta #animacao3d #nessacidade",
+      "duracao": 126.6,
+      "premissa": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder (história de PODERES, P1–P9)",
+      "qc": {
+        "referencias_ok": "sim: 126,6 s (até 150 nas de poderes), 419 palavras = 3,4 palavras/s, ~68 planos (1 corte a cada ~1,8 s), plano médio, legenda CAIXA ALTA 1–3 palavras com amarelo e nomes de poder grandes na cor do poder, cartão final 2,8 s",
+        "nota_viral": 9,
+        "nota_detalhe": "parada do dedo 1 (Bia flutuando e nuvem de chuva em 0,0 s, mas plano ainda calmo), gancho 2, ritmo 3–20 s 2, curiosidade/emoção 2 (palavra secreta, fita, promessa), final 2",
+        "estilo_ok": "sim: regra em 0,0 s sobre a rua com poderes; 4 moradores com número (40 plantas, ônibus 22, 10 s, 3 andares) e cor própria; Téo sem poder conhecido (P2); pistas fita/frase da mãe/lâmpada voltam (P3); promessa quebrada para salvar a Bia (P4); 'não apaga, sim acende' (P5); batidas Sim dourado/Salto rosa/Turbo laranja/Chuva azul (P6); final feliz com o Nestor dizendo sim e última frase fechando a regra (P7); sem violência (P8)",
+        "imagem": "ok (folha do vídeo todo + quadros 0/1,5/3/6/10/15 s); 2 olhos e 1 boca em todos; nada preto ou congelado",
+        "personagens": "Téo, mãe, Bia iguais ao registro; Osmar/Célia/Caio iguais a Rosto.tsx; Nestor novo registrado",
+        "vozes": "transcrição do áudio final = 419 palavras, igual ao roteiro (whisper só erra nomes: Célia/Osmar/Téo); gancho ElevenLabs só na 1ª frase; mãe, Bia, Nestor com seus ajustes",
+        "narracao": "3,4 palavras/s, sem silêncio > 1,2 s",
+        "musica": "trilha original do som.py (caixinha + pad, menor → maior no SIM dourado), -26 dB abaixo da voz",
+        "volume": "-14.7 LUFS",
+        "tecnica": "1080x1920, 30 fps, com áudio AAC",
+        "quadros_piscando_consertados": 4,
+        "problemas": "leves: luz azul da aura deixa o rosto da dona Célia mais claro; o plano da rede (~8 s) mostra pouco da Célia; não refeito (custaria novo render de 30 min)"
+      },
+      "media_id": "18138165592813027",
+      "publicado_em": "2026-12-03T21:53:00-03:00",
+      "story_estreou_media_id": "18023739650958201",
+      "tiktok": {
+        "id": "7715248764386102549",
+        "metricool_id": 453435548,
+        "status": "publicado",
+        "privacidade": "publico",
+        "postado_em": "2026-12-03T21:00:00-04:00",
+        "video": "videos/teo3d/primeira-palavra-tiktok.mp4"
+      }
+    },
+    {
+      "historia": "cada-mentira-apaga-uma-luz",
+      "titulo": "Nessa cidade, cada mentira apaga uma luz",
+      "data": "2026-12-06",
+      "status": "publicado",
+      "video": "videos/teo3d/cada-mentira-apaga-uma-luz.mp4",
+      "capa": "videos/teo3d/cada-mentira-apaga-uma-luz-capa.jpg",
+      "legenda": "Nessa cidade, cada mentira apaga uma luz da sua casa. 💡\nA minha nunca apagou nenhuma. E eu mentia muito. Até descobrir quem acendia tudo de volta.\n\nManda pra quem te conta uma lorota por dia 😂\n\n#historiacurta #animacao3d #nessacidade",
+      "duracao": 129.3,
+      "premissa": "Nessa cidade, cada mentira apaga uma luz da sua casa (10 lâmpadas na frente; verdade difícil acende de volta). Tom LEVE. Teste: FINAL EM LOOP.",
+      "qc": {
+        "referencias_ok": "sim: 129,3 s (126,4 s de fala + cartão 2,8 s; dentro de 90–130), 413 palavras = 3,3 palavras/s, ~90 planos (1 corte a cada ~1,4 s), plano médio, legenda CAIXA ALTA 1–3 palavras com amarelo; PLIM/PUF e números grandes nas batidas; cartão final 2,8 s",
+        "nota_viral": 8,
+        "nota_detalhe": "parada do dedo 1 (lâmpada do Osmar faz PUF em 0,3 s com ele assustado e o Téo sorrindo, mas o plano é de rua), gancho 2 (regra + 'a minha nunca apagou, e olha que eu minto muito' em 5 s), ritmo 3–20 s 2 (4 moradores com número: 9, 29/20 anos/3, cachorro, puf puf), curiosidade/emoção 2 (mãe falando com as lâmpadas, segredo, verdades em batida), final 1 (feliz e em loop, mas sem susto grande antes)",
+        "estilo_ok": "sim: regra em 0,0 s sobre plano com lâmpada apagando; exemplos com números; pistas (casa nunca apaga, mãe na varanda, 'a luz dessa casa é comigo') voltam no segredo; virada = a mãe dizia uma verdade por cada mentira; final feliz com abraço e árvore acesa; última frase fecha a regra e devolve a 2ª frase (loop); gírias só na Bia ('lorota', 'papo reto'); nenhuma imagem parada > 2 s",
+        "imagem": "ok (folha do vídeo todo + quadros 0/1,5/3/6/10/15 s); 2 olhos e 1 boca em todos; nada preto ou congelado; 1 plano corrigido depois do render (Bia de costas em 'Agora sim, papo reto' → refeito só esse trecho, 41 quadros)",
+        "personagens": "Téo, mãe, Bia iguais ao registro; Osmar, Célia, Caio, Nestor iguais a Rosto.tsx/Palavra.tsx; nenhum personagem novo",
+        "vozes": "transcrição do áudio final = 409/413 palavras, igual ao roteiro (whisper só erra 'Plim', nomes e números curtos); gancho ElevenLabs só na 1ª frase; mãe e Bia com seus ajustes; 'Plec'→'Puf', 'caô'→'lorota' e 'Plim! N'→'Plim! Agora são N' trocados antes do render por pronúncia",
+        "narracao": "3,3 palavras/s, pausas ≤ 0,25 s, sem silêncio > 1,2 s",
+        "musica": "trilha original do som.py (caixinha + pad, menor → maior na 1ª verdade), -42 LUFS sozinha = 26 dB abaixo da voz",
+        "volume": "-14.8 LUFS",
+        "tecnica": "1080x1920, 30 fps, com áudio AAC",
+        "quadros_piscando_consertados": 4,
+        "problemas": "leves: alguns planos de fachada cortam um pouco as placas largas ('VERDADE = PLIM'); cenas da festa à noite ficam alaranjadas pela luz das lâmpadas; o pedido de 'Agora são três' tem o rosto do Caio um pouco escuro. Não refeito (render completo ~30 min)"
+      },
+      "media_id": "17983887369152930",
+      "publicado_em": "2026-12-06T21:55:00-03:00",
+      "tiktok": {
+        "id": "7716360405290847494",
+        "metricool_id": 457042296,
+        "status": "publicado",
+        "privacidade": "publico",
+        "postado_em": "2026-12-06T21:59:00-03:00",
+        "video": "videos/teo3d/cada-mentira-apaga-uma-luz-tiktok.mp4",
+        "id_metricool_published": "7716359796886292488",
+        "obs_id": "fechamento 6/12: o id que o Metricool devolveu (7716359796886292488) não existe no Windsor; o video_id real do TikTok (criado 21:59) é 7716360405290847494"
+      },
+      "estreou_story_media_id": "17992061535084248"
+    },
+    {
+      "historia": "huss-poder-aleatorio",
+      "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
+      "data": "2026-12-08",
+      "status": "publicado",
+      "aprovado_pelo_dono": true,
+      "video": "videos/teo3d/huss-poder-aleatorio.mp4",
+      "capa": "videos/teo3d/huss-poder-aleatorio-capa.jpg",
+      "legenda": "Nessa cidade, cada HUSS! te dá um poder aleatório. 💥\nO meu nunca dava nada. Até o HUSS número três mil.\n\nManda pra quem treina enquanto todo mundo zoa 💪\n\n#historiacurta #animacao3d #nessacidade",
+      "duracao": 105.7,
+      "producao": "feita na conversa com o dono na noite de 7/12 (prévias v1–v4 + abertura com piano alto); a tarefa de produção de 8/12 não precisa refazer",
+      "qc": {
+        "referencias_ok": "sim: 105,7 s (102,9 s de fala + cartão 2,8 s), ~310 palavras, ~70 planos, plano médio, legenda 1–3 palavras com amarelo, HUSS! grande sincronizado com cada batida",
+        "nota_viral": 9,
+        "estilo_ok": "regra em 0,0 s com 4 moradores fazendo HUSS; bordão sonoro do meme volta 6 vezes; re-gancho aos ~49 s (HUSS guardados); final feliz e cidade toda treinando",
+        "imagem": "folhas de quadros conferidas; ajustes de câmera (cozinha, banheiro, ladeira, bolo)",
+        "personagens": "Téo, Mãe, Bia, Caio, Osmar, Célia + Bolinha (nova)",
+        "vozes": "transcrição conferida; gancho ElevenLabs com o 'RUSS' trocado pelo HUSS do meme",
+        "narracao": "ok",
+        "musica": "piano do dono; abertura alta (+20 dB por 2,5 s, pedido do dono 7/12) e depois ~-40 LUFS",
+        "quadros_piscando_consertados": 28,
+        "problemas": "nenhum pendente; dono aprovou a prévia ('Gostei')"
+      },
+      "media_id": "18151068739605705",
+      "publicado_em": "2026-12-08T21:55:00-03:00"
+    }
+  ],
+  "vozes": {
+    "teo": "Piper pt_BR-faber-medium --length-scale 0.88 (sem efeito)",
+    "narrador_canal": "ElevenLabs voice_id bpHcUMPGcBDm8xy573Qb (João Paulistano), eleven_multilingual_v2, generations_count 1 — só a 1ª frase",
+    "mae": "Piper faber 0.88 + ffmpeg asetrate=22050*1.07,aresample=22050,atempo=0.935",
+    "bia": "Piper faber 0.88 + ffmpeg asetrate=22050*1.13,aresample=22050,atempo=0.885",
+    "tico": "Piper faber 0.88 + ffmpeg asetrate=22050*1.03,aresample=22050,atempo=0.97,flanger=delay=1:depth=3:speed=6,aecho=0.8:0.5:14:0.35",
+    "nestor": "Piper faber 0.88 + ffmpeg asetrate=22050*0.9,aresample=22050,atempo=1.08",
+    "caio": "Piper faber 0.88 + ffmpeg asetrate=22050*1.2,aresample=22050,atempo=0.85",
+    "gato_bolinha": "Piper faber 0.88 + ffmpeg asetrate=22050*1.6,aresample=22050,atempo=0.7 (só \"Miau!\")",
+    "huss": "HUSS! do meme (áudio do dono 7/12): 3d/audio/huss-meme-forte.wav (único) e huss-meme-frase.wav (trios); mixado em ep_huss/som.py"
   },
-  {
-   "slug": "trem-que-nunca-para",
-   "modelo": "2",
-   "ideia_de": "Expresso do Amanhã",
-   "doc": "3d/historias/fila/filmes-modelo2.md"
+  "elenco": {
+    "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",
+    "tico": "Robot em src/Scene.tsx",
+    "mae": "MAE em src/eps/Rosto.tsx: pele #c98a5c, vestido roxo #7a58a8, coque #3a2416, avental laranja #f08a24, cílios",
+    "bia": "BIA em src/eps/Rosto.tsx: pele #8d5a3b, jaqueta verde #3fa34d, tranças #1a1010 com elástico rosa, cílios",
+    "nestor": "NESTOR em src/eps/Palavra.tsx: pele #e8c0a0, careca, bigode branco, camisa cinza #6a6a72, calça #3a3a44; poder NÃO (cinza)",
+    "osmar_celia_caio": "OSMAR, CELIA, CAIO em src/eps/Rosto.tsx (copiados iguais em Palavra.tsx)",
+    "caio": "CAIO em src/eps/Palavra.tsx/Mentira.tsx: pele #a8693f, camiseta laranja #e85d3a, boné verde #1f8f5a",
+    "bolinha": "Cat em src/eps/Huss.tsx: gata cinza gordinha #8a8a96, coleira vermelha #e0242a, olhos pretos (dourados quando brilha)"
   },
-  {
-   "slug": "toque-de-silencio",
-   "modelo": "2",
-   "ideia_de": "Um Lugar Silencioso",
-   "doc": "3d/historias/fila/filmes-modelo2.md"
+  "em_breve": [
+    {
+      "data": "2026-12-01",
+      "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
+      "postado_em": "2026-12-01T08:19:00-03:00",
+      "imagem": "videos/teo3d/voltar-no-tempo-embreve-2026-12-01.jpg",
+      "media_id": "17931664302424775",
+      "horario_do_video": "21:52"
+    },
+    {
+      "data": "2026-12-03",
+      "titulo": "NOVA HISTÓRIA DO TÉO",
+      "postado_em": "2026-12-03T08:19:00-03:00",
+      "imagem": "videos/teo3d/proxima-embreve.jpg",
+      "media_id": "17923790268535711",
+      "horario_do_video": "21:52"
+    },
+    {
+      "data": "2026-12-06",
+      "titulo": "NOVA HISTÓRIA DO TÉO",
+      "postado_em": "2026-12-06T09:18:00-03:00",
+      "imagem": "videos/teo3d/proxima-embreve-2026-12-06.jpg",
+      "media_id": "17917994028489460",
+      "horario_do_video": "21:52"
+    },
+    {
+      "data": "2026-12-08",
+      "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
+      "postado_em": "2026-12-08T07:19:00-03:00",
+      "imagem": "videos/teo3d/huss-poder-aleatorio-embreve.jpg",
+      "horario_do_video": "21:52",
+      "media_id": "18474106384136821"
+    }
+  ],
+  "notas": [],
+  "historia_huss": {
+    "pedido": "dono 7/12/2026: usar o meme HUSS! como motor da história, 'o mais viral e aleatório', sair terça 8/12 21:52",
+    "roteiro": "3d/historias/huss-poder-aleatorio.md"
   },
-  {
-   "slug": "minutos-de-recreio",
-   "modelo": "2",
-   "ideia_de": "O Preço do Amanhã",
-   "doc": "3d/historias/fila/filmes-modelo2.md"
+  "modelos": {
+    "1": "Modelo 1 (HUSS!): Char toon, comédia leve, base ep_huss/Huss.tsx",
+    "2": "Modelo 2: CharR6 de bloco, luz de cinema e sombras, tenso e realista com humor de boa, base CharR6.tsx/TesteLuz.tsx"
   },
-  {
-   "slug": "labirinto-da-cidade",
-   "modelo": "2",
-   "ideia_de": "Maze Runner",
-   "doc": "3d/historias/fila/filmes-modelo2.md"
-  },
-  {
-   "slug": "cidade-das-cameras",
-   "modelo": "2",
-   "ideia_de": "O Show de Truman",
-   "doc": "3d/historias/fila/filmes-modelo2.md"
-  }
- ],
- "historias_publicadas": [
-  {
-   "slug": "voltar-no-tempo",
-   "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
-   "premissa": "Nessa cidade, voltar 10 segundos no tempo apaga o rosto de quem você ama",
-   "data": "2026-12-01"
-  },
-  {
-   "slug": "primeira-palavra",
-   "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
-   "premissa": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder",
-   "data": "2026-12-03"
-  },
-  {
-   "slug": "cada-mentira-apaga-uma-luz",
-   "titulo": "Nessa cidade, cada mentira apaga uma luz",
-   "premissa": "Nessa cidade, cada mentira apaga uma luz da sua casa (final em loop, tom leve)",
-   "data": "2026-12-06"
-  }
- ],
- "episodios": [
-  {
-   "historia": "voltar-no-tempo",
-   "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
-   "data": "2026-12-01",
-   "status": "publicado",
-   "aprovado_pelo_dono": true,
-   "video": "videos/teo3d/voltar-no-tempo.mp4",
-   "capa": "videos/teo3d/voltar-no-tempo-capa.jpg",
-   "legenda": "Nessa cidade, voltar 10 segundos no tempo apaga o rosto de quem você ama. ⏪\nEu voltei uma vez. Pra salvar a minha melhor amiga.\n\nManda pra quem guarda as suas fotos mais bonitas 📸\n\n#historiacurta #animacao3d #nessacidade",
-   "duracao": 102.6,
-   "qc": {
-    "vozes": "ok (transcrição conferida; 'robô' corrigido)",
-    "imagem": "ok",
-    "quadros_piscando_consertados": 270,
-    "musica": "baixinha (-42 LUFS antes do mix)",
-    "volume": "-14.7 LUFS"
-   },
-   "media_id": "17996912292098942",
-   "publicado_em": "2026-12-02T00:55:00-03:00 (exceção do dono: terça 1/12, publicada na execução de 1/12 21:52)",
-   "tiktok": {
-    "id": "7714742507489429524",
-    "privacidade": "so_eu (teste de 2/12; o dono torna público no app)",
-    "postado_em": "2026-12-02T12:22:00-04:00",
-    "video": "videos/teo3d/voltar-no-tempo-tiktok.mp4",
-    "id_windsor": "7714742793805090054"
-   }
-  },
-  {
-   "historia": "primeira-palavra",
-   "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
-   "data": "2026-12-03",
-   "status": "publicado",
-   "video": "videos/teo3d/primeira-palavra.mp4",
-   "capa": "videos/teo3d/primeira-palavra-capa.jpg",
-   "legenda": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder. ✨\nA minha era segredo. Até o dia em que a minha melhor amiga precisou dela.\n\nManda pra quem sempre te diz sim 💛\n\n#historiacurta #animacao3d #nessacidade",
-   "duracao": 126.6,
-   "premissa": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder (história de PODERES, P1–P9)",
-   "qc": {
-    "referencias_ok": "sim: 126,6 s (até 150 nas de poderes), 419 palavras = 3,4 palavras/s, ~68 planos (1 corte a cada ~1,8 s), plano médio, legenda CAIXA ALTA 1–3 palavras com amarelo e nomes de poder grandes na cor do poder, cartão final 2,8 s",
-    "nota_viral": 9,
-    "nota_detalhe": "parada do dedo 1 (Bia flutuando e nuvem de chuva em 0,0 s, mas plano ainda calmo), gancho 2, ritmo 3–20 s 2, curiosidade/emoção 2 (palavra secreta, fita, promessa), final 2",
-    "estilo_ok": "sim: regra em 0,0 s sobre a rua com poderes; 4 moradores com número (40 plantas, ônibus 22, 10 s, 3 andares) e cor própria; Téo sem poder conhecido (P2); pistas fita/frase da mãe/lâmpada voltam (P3); promessa quebrada para salvar a Bia (P4); 'não apaga, sim acende' (P5); batidas Sim dourado/Salto rosa/Turbo laranja/Chuva azul (P6); final feliz com o Nestor dizendo sim e última frase fechando a regra (P7); sem violência (P8)",
-    "imagem": "ok (folha do vídeo todo + quadros 0/1,5/3/6/10/15 s); 2 olhos e 1 boca em todos; nada preto ou congelado",
-    "personagens": "Téo, mãe, Bia iguais ao registro; Osmar/Célia/Caio iguais a Rosto.tsx; Nestor novo registrado",
-    "vozes": "transcrição do áudio final = 419 palavras, igual ao roteiro (whisper só erra nomes: Célia/Osmar/Téo); gancho ElevenLabs só na 1ª frase; mãe, Bia, Nestor com seus ajustes",
-    "narracao": "3,4 palavras/s, sem silêncio > 1,2 s",
-    "musica": "trilha original do som.py (caixinha + pad, menor → maior no SIM dourado), -26 dB abaixo da voz",
-    "volume": "-14.7 LUFS",
-    "tecnica": "1080x1920, 30 fps, com áudio AAC",
-    "quadros_piscando_consertados": 4,
-    "problemas": "leves: luz azul da aura deixa o rosto da dona Célia mais claro; o plano da rede (~8 s) mostra pouco da Célia; não refeito (custaria novo render de 30 min)"
-   },
-   "media_id": "18138165592813027",
-   "publicado_em": "2026-12-03T21:53:00-03:00",
-   "story_estreou_media_id": "18023739650958201",
-   "tiktok": {
-    "id": "7715248764386102549",
-    "metricool_id": 453435548,
-    "status": "publicado",
-    "privacidade": "publico",
-    "postado_em": "2026-12-03T21:00:00-04:00",
-    "video": "videos/teo3d/primeira-palavra-tiktok.mp4"
-   }
-  },
-  {
-   "historia": "cada-mentira-apaga-uma-luz",
-   "titulo": "Nessa cidade, cada mentira apaga uma luz",
-   "data": "2026-12-06",
-   "status": "publicado",
-   "video": "videos/teo3d/cada-mentira-apaga-uma-luz.mp4",
-   "capa": "videos/teo3d/cada-mentira-apaga-uma-luz-capa.jpg",
-   "legenda": "Nessa cidade, cada mentira apaga uma luz da sua casa. 💡\nA minha nunca apagou nenhuma. E eu mentia muito. Até descobrir quem acendia tudo de volta.\n\nManda pra quem te conta uma lorota por dia 😂\n\n#historiacurta #animacao3d #nessacidade",
-   "duracao": 129.3,
-   "premissa": "Nessa cidade, cada mentira apaga uma luz da sua casa (10 lâmpadas na frente; verdade difícil acende de volta). Tom LEVE. Teste: FINAL EM LOOP.",
-   "qc": {
-    "referencias_ok": "sim: 129,3 s (126,4 s de fala + cartão 2,8 s; dentro de 90–130), 413 palavras = 3,3 palavras/s, ~90 planos (1 corte a cada ~1,4 s), plano médio, legenda CAIXA ALTA 1–3 palavras com amarelo; PLIM/PUF e números grandes nas batidas; cartão final 2,8 s",
-    "nota_viral": 8,
-    "nota_detalhe": "parada do dedo 1 (lâmpada do Osmar faz PUF em 0,3 s com ele assustado e o Téo sorrindo, mas o plano é de rua), gancho 2 (regra + 'a minha nunca apagou, e olha que eu minto muito' em 5 s), ritmo 3–20 s 2 (4 moradores com número: 9, 29/20 anos/3, cachorro, puf puf), curiosidade/emoção 2 (mãe falando com as lâmpadas, segredo, verdades em batida), final 1 (feliz e em loop, mas sem susto grande antes)",
-    "estilo_ok": "sim: regra em 0,0 s sobre plano com lâmpada apagando; exemplos com números; pistas (casa nunca apaga, mãe na varanda, 'a luz dessa casa é comigo') voltam no segredo; virada = a mãe dizia uma verdade por cada mentira; final feliz com abraço e árvore acesa; última frase fecha a regra e devolve a 2ª frase (loop); gírias só na Bia ('lorota', 'papo reto'); nenhuma imagem parada > 2 s",
-    "imagem": "ok (folha do vídeo todo + quadros 0/1,5/3/6/10/15 s); 2 olhos e 1 boca em todos; nada preto ou congelado; 1 plano corrigido depois do render (Bia de costas em 'Agora sim, papo reto' → refeito só esse trecho, 41 quadros)",
-    "personagens": "Téo, mãe, Bia iguais ao registro; Osmar, Célia, Caio, Nestor iguais a Rosto.tsx/Palavra.tsx; nenhum personagem novo",
-    "vozes": "transcrição do áudio final = 409/413 palavras, igual ao roteiro (whisper só erra 'Plim', nomes e números curtos); gancho ElevenLabs só na 1ª frase; mãe e Bia com seus ajustes; 'Plec'→'Puf', 'caô'→'lorota' e 'Plim! N'→'Plim! Agora são N' trocados antes do render por pronúncia",
-    "narracao": "3,3 palavras/s, pausas ≤ 0,25 s, sem silêncio > 1,2 s",
-    "musica": "trilha original do som.py (caixinha + pad, menor → maior na 1ª verdade), -42 LUFS sozinha = 26 dB abaixo da voz",
-    "volume": "-14.8 LUFS",
-    "tecnica": "1080x1920, 30 fps, com áudio AAC",
-    "quadros_piscando_consertados": 4,
-    "problemas": "leves: alguns planos de fachada cortam um pouco as placas largas ('VERDADE = PLIM'); cenas da festa à noite ficam alaranjadas pela luz das lâmpadas; o pedido de 'Agora são três' tem o rosto do Caio um pouco escuro. Não refeito (render completo ~30 min)"
-   },
-   "media_id": "17983887369152930",
-   "publicado_em": "2026-12-06T21:55:00-03:00",
-   "tiktok": {
-    "id": "7716360405290847494",
-    "metricool_id": 457042296,
-    "status": "publicado",
-    "privacidade": "publico",
-    "postado_em": "2026-12-06T21:59:00-03:00",
-    "video": "videos/teo3d/cada-mentira-apaga-uma-luz-tiktok.mp4",
-    "id_metricool_published": "7716359796886292488",
-    "obs_id": "fechamento 6/12: o id que o Metricool devolveu (7716359796886292488) não existe no Windsor; o video_id real do TikTok (criado 21:59) é 7716360405290847494"
-   },
-   "estreou_story_media_id": "17992061535084248"
-  },
-  {
-   "historia": "huss-poder-aleatorio",
-   "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
-   "data": "2026-12-08",
-   "status": "aprovado",
-   "aprovado_pelo_dono": true,
-   "video": "videos/teo3d/huss-poder-aleatorio.mp4",
-   "capa": "videos/teo3d/huss-poder-aleatorio-capa.jpg",
-   "legenda": "Nessa cidade, cada HUSS! te dá um poder aleatório. 💥\nO meu nunca dava nada. Até o HUSS número três mil.\n\nManda pra quem treina enquanto todo mundo zoa 💪\n\n#historiacurta #animacao3d #nessacidade",
-   "duracao": 105.7,
-   "producao": "feita na conversa com o dono na noite de 7/12 (prévias v1–v4 + abertura com piano alto); a tarefa de produção de 8/12 não precisa refazer",
-   "qc": {
-    "referencias_ok": "sim: 105,7 s (102,9 s de fala + cartão 2,8 s), ~310 palavras, ~70 planos, plano médio, legenda 1–3 palavras com amarelo, HUSS! grande sincronizado com cada batida",
-    "nota_viral": 9,
-    "estilo_ok": "regra em 0,0 s com 4 moradores fazendo HUSS; bordão sonoro do meme volta 6 vezes; re-gancho aos ~49 s (HUSS guardados); final feliz e cidade toda treinando",
-    "imagem": "folhas de quadros conferidas; ajustes de câmera (cozinha, banheiro, ladeira, bolo)",
-    "personagens": "Téo, Mãe, Bia, Caio, Osmar, Célia + Bolinha (nova)",
-    "vozes": "transcrição conferida; gancho ElevenLabs com o 'RUSS' trocado pelo HUSS do meme",
-    "narracao": "ok",
-    "musica": "piano do dono; abertura alta (+20 dB por 2,5 s, pedido do dono 7/12) e depois ~-40 LUFS",
-    "quadros_piscando_consertados": 28,
-    "problemas": "nenhum pendente; dono aprovou a prévia ('Gostei')"
-   }
-  }
- ],
- "vozes": {
-  "teo": "Piper pt_BR-faber-medium --length-scale 0.88 (sem efeito)",
-  "narrador_canal": "ElevenLabs voice_id bpHcUMPGcBDm8xy573Qb (João Paulistano), eleven_multilingual_v2, generations_count 1 — só a 1ª frase",
-  "mae": "Piper faber 0.88 + ffmpeg asetrate=22050*1.07,aresample=22050,atempo=0.935",
-  "bia": "Piper faber 0.88 + ffmpeg asetrate=22050*1.13,aresample=22050,atempo=0.885",
-  "tico": "Piper faber 0.88 + ffmpeg asetrate=22050*1.03,aresample=22050,atempo=0.97,flanger=delay=1:depth=3:speed=6,aecho=0.8:0.5:14:0.35",
-  "nestor": "Piper faber 0.88 + ffmpeg asetrate=22050*0.9,aresample=22050,atempo=1.08",
-  "caio": "Piper faber 0.88 + ffmpeg asetrate=22050*1.2,aresample=22050,atempo=0.85",
-  "gato_bolinha": "Piper faber 0.88 + ffmpeg asetrate=22050*1.6,aresample=22050,atempo=0.7 (só \"Miau!\")",
-  "huss": "HUSS! do meme (áudio do dono 7/12): 3d/audio/huss-meme-forte.wav (único) e huss-meme-frase.wav (trios); mixado em ep_huss/som.py"
- },
- "elenco": {
-  "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",
-  "tico": "Robot em src/Scene.tsx",
-  "mae": "MAE em src/eps/Rosto.tsx: pele #c98a5c, vestido roxo #7a58a8, coque #3a2416, avental laranja #f08a24, cílios",
-  "bia": "BIA em src/eps/Rosto.tsx: pele #8d5a3b, jaqueta verde #3fa34d, tranças #1a1010 com elástico rosa, cílios",
-  "nestor": "NESTOR em src/eps/Palavra.tsx: pele #e8c0a0, careca, bigode branco, camisa cinza #6a6a72, calça #3a3a44; poder NÃO (cinza)",
-  "osmar_celia_caio": "OSMAR, CELIA, CAIO em src/eps/Rosto.tsx (copiados iguais em Palavra.tsx)",
-  "caio": "CAIO em src/eps/Palavra.tsx/Mentira.tsx: pele #a8693f, camiseta laranja #e85d3a, boné verde #1f8f5a",
-  "bolinha": "Cat em src/eps/Huss.tsx: gata cinza gordinha #8a8a96, coleira vermelha #e0242a, olhos pretos (dourados quando brilha)"
- },
- "em_breve": [
-  {
-   "data": "2026-12-01",
-   "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
-   "postado_em": "2026-12-01T08:19:00-03:00",
-   "imagem": "videos/teo3d/voltar-no-tempo-embreve-2026-12-01.jpg",
-   "media_id": "17931664302424775",
-   "horario_do_video": "21:52"
-  },
-  {
-   "data": "2026-12-03",
-   "titulo": "NOVA HISTÓRIA DO TÉO",
-   "postado_em": "2026-12-03T08:19:00-03:00",
-   "imagem": "videos/teo3d/proxima-embreve.jpg",
-   "media_id": "17923790268535711",
-   "horario_do_video": "21:52"
-  },
-  {
-   "data": "2026-12-06",
-   "titulo": "NOVA HISTÓRIA DO TÉO",
-   "postado_em": "2026-12-06T09:18:00-03:00",
-   "imagem": "videos/teo3d/proxima-embreve-2026-12-06.jpg",
-   "media_id": "17917994028489460",
-   "horario_do_video": "21:52"
-  },
-  {
-   "data": "2026-12-08",
-   "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
-   "postado_em": "2026-12-08T07:19:00-03:00",
-   "imagem": "videos/teo3d/huss-poder-aleatorio-embreve.jpg",
-   "horario_do_video": "21:52",
-   "media_id": "18474106384136821"
-  }
- ],
- "notas": [],
- "historia_huss": {
-  "pedido": "dono 7/12/2026: usar o meme HUSS! como motor da história, 'o mais viral e aleatório', sair terça 8/12 21:52",
-  "roteiro": "3d/historias/huss-poder-aleatorio.md"
- },
- "modelos": {
-  "1": "Modelo 1 (HUSS!): Char toon, comédia leve, base ep_huss/Huss.tsx",
-  "2": "Modelo 2: CharR6 de bloco, luz de cinema e sombras, tenso e realista com humor de boa, base CharR6.tsx/TesteLuz.tsx"
- },
- "modelo_por_data": {},
- "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1).",
- "regra_filmes": "Dono 8/12: histórias do Modelo 2 baseadas em filmes tensos (como O Poço), mudando a história; regras em 3d/historias/fila/filmes-modelo2.md"
+  "modelo_por_data": {},
+  "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1).",
+  "regra_filmes": "Dono 8/12: histórias do Modelo 2 baseadas em filmes tensos (como O Poço), mudando a história; regras em 3d/historias/fila/filmes-modelo2.md"
 }

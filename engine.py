@@ -834,7 +834,7 @@ def end_card(meta, base):
         f = font(ANTON, 210)
         d.text((W / 2, 700), "FIM.", font=f, fill=YELLOW, anchor="mm", stroke_width=14, stroke_fill=(0, 0, 0))
         y = 880
-        for line in ["Tem história nova toda hora", "no perfil"]:
+        for line in (["Mais histórias com final feliz", "no perfil"] if meta.get("unica") else ["Tem história nova toda hora", "no perfil"]):
             d.text((W / 2, y), line, font=fs, fill=(255, 255, 255), anchor="mm")
             y += 70
         y += 40
@@ -1171,12 +1171,14 @@ def make_cover(meta, base, path):
     y += 10
     fp = font(ANTON, 96)
     label = f"PARTE {meta['part']}" + (" · FINAL" if meta.get("final") else "")
-    tw = fp.getlength(label)
-    d.rounded_rectangle([W / 2 - tw / 2 - 44, y - 62, W / 2 + tw / 2 + 44, y + 70], 60, fill=(200, 20, 40), outline=(0, 0, 0), width=6)
-    d.text((W / 2, y + 4), label, font=fp, fill=(255, 255, 255), anchor="mm")
-    y += 150
+    if not meta.get("unica"):  # conto (tipo "unica"): capa só com o título, sem número de parte
+        tw = fp.getlength(label)
+        d.rounded_rectangle([W / 2 - tw / 2 - 44, y - 62, W / 2 + tw / 2 + 44, y + 70], 60, fill=(200, 20, 40), outline=(0, 0, 0), width=6)
+        d.text((W / 2, y + 4), label, font=fp, fill=(255, 255, 255), anchor="mm")
+        y += 150
     fc = font(ANTON, 92)
-    for line in wrap(meta["cover_text"].upper(), fc, W - 140):
+    for line in ([] if meta.get("unica") and meta["cover_text"].strip().lower() == meta["title"].strip().lower()
+                 else wrap(meta["cover_text"].upper(), fc, W - 140)):
         d.text((W / 2, y), line, font=fc, fill=(255, 255, 255), anchor="mm", stroke_width=9, stroke_fill=(0, 0, 0))
         y += 104
     im.convert("RGB").save(path, quality=90)

@@ -1,7 +1,7 @@
 {
  "data": "2026-12-09",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "aprovado",
  "criado_em": "2026-12-05T00:50:00Z",
  "horario": "14:52",
  "historia": "a-carta-da-quarta-serie",
@@ -24,7 +24,9 @@
   "V4": "número no braço que saiu no banho; balde de tinta; tamanco; carta lida 20 vezes; pipoca R$ 0",
   "V5": "não se aplica (sem pedido)",
   "V6": "não se aplica",
-  "V7": "não se aplica"
+  "V7": "não se aplica",
+  "V4_coragem": "momento de coragem/vulnerabilidade: Lu manda \"Ela não veio\" pra mãe e mesmo assim fica mais 5 minutos (etiqueta MAIS 5 MINUTOS) antes do Seu Tonho",
+  "aplicado": "V1 etiquetas fixas em quase toda cena + carta, 2 celulares e carta cumprida; V3 martelos 15:10/15:25/Ela não veio; V4 número no braço, balde de tinta, tamanco, pipoca R$ 0, lida 20 vezes"
  },
  "versoes": {
   "unica": {
@@ -32,21 +34,21 @@
    "banner": {
     "remetente": "CAIXA DA 4ª SÉRIE · 14:20",
     "titulo": "ABRIR EM 9/12",
-    "instrucao": "Hoje. 15h. Banco do coreto. 💌",
+    "instrucao": "Hoje. 15h. Banco do coreto.",
     "cor": [
      40,
      140,
      210
     ]
    },
-   "cenas": 33,
-   "palavras": 236,
+   "cenas": 35,
+   "palavras": 254,
    "cenas_relogio": "banner 14:20; etiquetas 14:20 FALTAM 40 MIN, 14:31 FALTAM 29, 14:48 FALTAM 12, 14:58, 15:00, 15:10, 15:25; celulares 14:40 e 15:26",
    "cena_celular_papel": "carta PROMESSA · 4ª SÉRIE ('9/12/2026 · 15h · banco do coreto'); celular da mãe 14:40; mensagem 15:26 'Ela não veio.'",
    "final": "Virada feliz: Seu Tonho (quem sabe mais) aponta o banco novo; a Júlia está lá com a outra metade da carta; 'Mesmo banco, daqui a vinte anos?' — 'Não. Amanhã.'; 'Manda pra amiga que você não vê faz tempo. Hoje pode ser o dia.'",
    "gatilho_compartilhar": "Manda pra amiga que você não vê faz tempo",
    "legenda": "História curta com final feliz: a carta que eu escrevi aos 9 anos vencia hoje, às 15h 💌\nUma promessa de amizade de 20 anos, um banco que sumiu… e um pipoqueiro que sabia de tudo.\n\nManda pra amiga que você não vê faz tempo 💛\n\nSegue @mundoemhistorias pra mais histórias com final feliz 🔔\n\n#historiadeamizade #finalfeliz #historiacurta",
-   "capa": "A Carta da Quarta Série",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-carta-da-quarta-serie/capa1.jpg",
    "cenarios": [
     "escuro",
     "onibus_dentro",
@@ -65,7 +67,7 @@
     "banner": {
      "remetente": "CAIXA DA 4ª SÉRIE · 14:20",
      "titulo": "ABRIR EM 9/12",
-     "instrucao": "Hoje. 15h. Banco do coreto. 💌",
+     "instrucao": "Hoje. 15h. Banco do coreto.",
      "cor": [
       40,
       140,
@@ -102,7 +104,7 @@
         "!9/12/2026 · 15h · banco do coreto"
        ]
       },
-      "text": "Cinco de dezembro. *Três da tarde*. No banco do coreto."
+      "text": "Nove de dezembro. *Três da tarde*. No banco do coreto."
      },
      {
       "bg": "sotao",
@@ -134,7 +136,7 @@
       "linhas": [
        {
         "voz": "LU",
-        "texto": "Hoje é *cinco de dezembro*."
+        "texto": "Hoje é *nove de dezembro*."
        }
       ]
      },
@@ -183,7 +185,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "NÚMERO DELA · NO MEU BRAÇO · SAIU NO BANHO",
+        "texto": "NÚMERO NO BRAÇO · SAIU NO BANHO",
         "x": 615,
         "y": 720,
         "cor": [
@@ -526,6 +528,35 @@
       "bg": "praca",
       "bg_params": {
        "hora": "tarde",
+       "texto": "CORETO · EM OBRA",
+       "seed": 17
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.5,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "MAIS 5 MINUTOS · SÓ MAIS 5",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "Mesmo assim, eu fiquei. Guardei o celular. *Só mais cinco minutos*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
        "texto": "PIPOCA DO TONHO",
        "seed": 3
       },
@@ -732,7 +763,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "PASSAGEM DE RECIFE · COMPRADA HÁ 1 ANO",
+        "texto": "PASSAGEM RECIFE · HÁ 1 ANO",
         "x": 615,
         "y": 720,
         "cor": [
@@ -933,6 +964,25 @@
        "texto": "BANCO NOVO",
        "seed": 27
       },
+      "cam": "in",
+      "prop": {
+       "type": "carta",
+       "title": "PROMESSA · CUMPRIDA",
+       "lines": [
+        "Lu e Júlia, melhores amigas.",
+        "20 anos depois:",
+        "!9/12/2026 · 15h · CUMPRIDA"
+       ]
+      },
+      "text": "Juntamos as duas metades. *A promessa fechou*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "BANCO NOVO",
+       "seed": 27
+      },
       "cam": "zoom_rosto",
       "foco_em": "JULIA",
       "chars": [
@@ -1014,10 +1064,28 @@
       "final_feliz": true,
       "text": "Manda pra amiga que você *não vê faz tempo*. Hoje pode ser o dia do reencontro."
      }
-    ]
-   }
+    ],
+    "etiquetas_fixas": true
+   },
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-carta-da-quarta-serie/parte1.mp4",
+   "duracao": 96.3,
+   "roteiro": "historias/a-carta-da-quarta-serie/historia.json (partes[0].script) = versoes.unica.script"
   }
  },
- "problemas": [],
- "remarcado": "Remarcado pelo dono em 5/12 17:53: não saiu sáb 5/12 (o vídeo não foi produzido) e passa para qua 9/12 14:52, no lugar do conto novo. Planejamento: NÃO crie outro conto para 9/12; só confira esta ficha (e troque datas/horas do roteiro que digam 'hoje, 5/12' se precisar)."
+ "problemas": [
+  "Roteiro dizia \"cinco de dezembro\" (data antiga); trocado para \"nove de dezembro\" (cenas 2 e 3).",
+  "Render 1 com 89,3 s (<90): +2 cenas (coragem: \"Mesmo assim, eu fiquei... Só mais cinco minutos\" antes da virada; carta \"PROMESSA · CUMPRIDA\") → 35 cenas, 96,3 s.",
+  "render_part.py sozinho não liga banner/etiquetas (sobreposicoes); renderizado com tools/sobreposicoes.py e script.etiquetas_fixas=true.",
+  "Motor punha \"PARTE 1\" na capa e cartão \"PARTE 2 / chega em até 24h\" no fim do conto: corrigido para tipo \"unica\" (render_part meta.unica; engine capa sem parte e FIM. com \"Mais histórias com final feliz\"), séries sem mudança.",
+  "Emoji 💌 do banner saía como quadrado: removido; 2 etiquetas encurtadas por cortar na borda."
+ ],
+ "remarcado": "Remarcado pelo dono em 5/12 17:53: não saiu sáb 5/12 (o vídeo não foi produzido) e passa para qua 9/12 14:52, no lugar do conto novo. Planejamento: NÃO crie outro conto para 9/12; só confira esta ficha (e troque datas/horas do roteiro que digam 'hoje, 5/12' se precisar).",
+ "checado": {
+  "quando": "2026-12-09T12:39Z",
+  "video": "96,3 s, vídeo+áudio (ffprobe); silencedetect -40dB/1,2 s: nenhum silêncio longo",
+  "quadros": "folha de quadros de todas as cenas + rostos: sótão/ônibus/praça caprichados, Lu/Júlia/Seu Tonho com o mesmo físico, 1 boca e 2 olhos, boca só em quem fala, etiquetas e carta/celulares legíveis",
+  "vozes": "Lu kokoro pf_dora 1.02; Júlia mix dora+alex 1.0; Seu Tonho piper faber 0.97 (preparar.py ok)",
+  "coerencia": "leve, sem nada pesado, final feliz (reencontro + pipoca de graça + Amanhã), última frase Manda pra amiga",
+  "capa": "só o título, sem número de parte; cartão final FIM. sem Parte 2"
+ }
 }

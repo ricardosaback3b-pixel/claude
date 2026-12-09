@@ -64,7 +64,7 @@
     "banner": {
      "remetente": "CAIXA DA 4ª SÉRIE · 14:20",
      "titulo": "ABRIR EM 9/12",
-     "instrucao": "Hoje. 15h. Banco do coreto. 💌",
+     "instrucao": "Hoje. 15h. Banco do coreto.",
      "cor": [
       40,
       140,
@@ -101,7 +101,7 @@
         "!9/12/2026 · 15h · banco do coreto"
        ]
       },
-      "text": "Cinco de dezembro. *Três da tarde*. No banco do coreto."
+      "text": "Nove de dezembro. *Três da tarde*. No banco do coreto."
      },
      {
       "bg": "sotao",
@@ -133,7 +133,7 @@
       "linhas": [
        {
         "voz": "LU",
-        "texto": "Hoje é *cinco de dezembro*."
+        "texto": "Hoje é *nove de dezembro*."
        }
       ]
      },
@@ -182,7 +182,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "NÚMERO DELA · NO MEU BRAÇO · SAIU NO BANHO",
+        "texto": "NÚMERO NO BRAÇO · SAIU NO BANHO",
         "x": 615,
         "y": 720,
         "cor": [
@@ -525,6 +525,35 @@
       "bg": "praca",
       "bg_params": {
        "hora": "tarde",
+       "texto": "CORETO · EM OBRA",
+       "seed": 17
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "LU",
+        "x": 0.5,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "MAIS 5 MINUTOS · SÓ MAIS 5",
+        "x": 615,
+        "y": 720,
+        "cor": [
+         40,
+         140,
+         210
+        ]
+       }
+      ],
+      "text": "Mesmo assim, eu fiquei. Guardei o celular. *Só mais cinco minutos*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
        "texto": "PIPOCA DO TONHO",
        "seed": 3
       },
@@ -731,7 +760,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "PASSAGEM DE RECIFE · COMPRADA HÁ 1 ANO",
+        "texto": "PASSAGEM RECIFE · HÁ 1 ANO",
         "x": 615,
         "y": 720,
         "cor": [
@@ -932,6 +961,25 @@
        "texto": "BANCO NOVO",
        "seed": 27
       },
+      "cam": "in",
+      "prop": {
+       "type": "carta",
+       "title": "PROMESSA · CUMPRIDA",
+       "lines": [
+        "Lu e Júlia, melhores amigas.",
+        "20 anos depois:",
+        "!9/12/2026 · 15h · CUMPRIDA"
+       ]
+      },
+      "text": "Juntamos as duas metades. *A promessa fechou*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "BANCO NOVO",
+       "seed": 27
+      },
       "cam": "zoom_rosto",
       "foco_em": "JULIA",
       "chars": [
@@ -1013,7 +1061,8 @@
       "final_feliz": true,
       "text": "Manda pra amiga que você *não vê faz tempo*. Hoje pode ser o dia do reencontro."
      }
-    ]
+    ],
+    "etiquetas_fixas": true
    }
   }
  ]

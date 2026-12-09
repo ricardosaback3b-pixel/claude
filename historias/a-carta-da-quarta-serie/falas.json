@@ -35,12 +35,12 @@
    {
     "cena": 2,
     "personagem": "LU",
-    "texto": "Cinco de dezembro. *Três da tarde*. No banco do coreto."
+    "texto": "Nove de dezembro. *Três da tarde*. No banco do coreto."
    },
    {
     "cena": 3,
     "personagem": "LU",
-    "texto": "Hoje é *cinco de dezembro*."
+    "texto": "Hoje é *nove de dezembro*."
    },
    {
     "cena": 4,
@@ -119,81 +119,91 @@
    },
    {
     "cena": 19,
+    "personagem": "LU",
+    "texto": "Mesmo assim, eu fiquei. Guardei o celular. *Só mais cinco minutos*."
+   },
+   {
+    "cena": 20,
     "personagem": "TONHO",
     "texto": "Tá esperando alguém, moça?"
    },
    {
-    "cena": 20,
+    "cena": 21,
     "personagem": "LU",
     "texto": "Uma amiga. *De vinte anos atrás*."
    },
    {
-    "cena": 21,
+    "cena": 22,
     "personagem": "TONHO",
     "texto": "Tem uma moça de jaleco rodando a praça *desde as duas*."
    },
    {
-    "cena": 22,
+    "cena": 23,
     "personagem": "TONHO",
     "texto": "Esperando no *banco novo*. Do outro lado."
    },
    {
-    "cena": 23,
+    "cena": 24,
     "personagem": "LU",
     "texto": "Oitenta metros. *De tamanco de novo*."
    },
    {
-    "cena": 24,
+    "cena": 25,
     "personagem": "LU",
     "texto": "E lá estava ela. *Com uma carta igualzinha*."
    },
    {
-    "cena": 25,
+    "cena": 26,
     "personagem": "JULIA",
     "texto": "Eu vim de Recife *só pra isso*."
    },
    {
-    "cena": 26,
+    "cena": 27,
     "personagem": "LU",
     "texto": "Você *guardou* a sua?"
    },
    {
-    "cena": 27,
+    "cena": 28,
     "personagem": "JULIA",
     "texto": "Todo ano eu *lia de novo*."
    },
    {
-    "cena": 28,
+    "cena": 29,
     "personagem": "JULIA",
     "texto": "Você virou *enfermeira*!"
    },
    {
-    "cena": 29,
+    "cena": 30,
     "personagem": "LU",
     "texto": "E você, *médica*!"
    },
    {
-    "cena": 29,
+    "cena": 30,
     "personagem": "JULIA",
     "texto": "Saí do plantão *direto pro avião*."
    },
    {
-    "cena": 30,
+    "cena": 31,
     "personagem": "LU",
     "texto": "O Seu Tonho deu pipoca *de graça*. Disse que era *a festa do ano* da praça."
    },
    {
-    "cena": 31,
+    "cena": 32,
+    "personagem": "LU",
+    "texto": "Juntamos as duas metades. *A promessa fechou*."
+   },
+   {
+    "cena": 33,
     "personagem": "JULIA",
     "texto": "Mesmo banco, daqui a *vinte anos*?"
    },
    {
-    "cena": 32,
+    "cena": 34,
     "personagem": "LU",
     "texto": "Não. *Amanhã*. Eu não espero mais vinte."
    },
    {
-    "cena": 33,
+    "cena": 35,
     "personagem": "LU",
     "texto": "Manda pra amiga que você *não vê faz tempo*. Hoje pode ser o dia do reencontro."
    }

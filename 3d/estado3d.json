@@ -1,6 +1,6 @@
 {
   "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
-  "historia_atual": "huss-poder-aleatorio",
+  "historia_atual": "poco-da-luz",
   "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
   "fila_historias": [
     {
@@ -58,6 +58,12 @@
       "titulo": "Nessa cidade, cada mentira apaga uma luz",
       "premissa": "Nessa cidade, cada mentira apaga uma luz da sua casa (final em loop, tom leve)",
       "data": "2026-12-06"
+    },
+    {
+      "slug": "huss-poder-aleatorio",
+      "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
+      "premissa": "Cada HUSS! dá um poder aleatório; o Téo treina até o HUSS 3000",
+      "data": "2026-12-08"
     }
   ],
   "episodios": [
@@ -188,7 +194,17 @@
         "problemas": "nenhum pendente; dono aprovou a prévia ('Gostei')"
       },
       "media_id": "18151068739605705",
-      "publicado_em": "2026-12-08T21:55:00-03:00"
+      "publicado_em": "2026-12-08T21:55:00-03:00",
+      "story_estreou_media_id": "18117964139331796",
+      "tiktok": {
+        "id": "7717102017176553490",
+        "metricool_id": 460158371,
+        "status": "publicado",
+        "privacidade": "publico",
+        "postado_em": "2026-12-08T21:58:00-03:00",
+        "video": "videos/teo3d/huss-poder-aleatorio-tiktok.mp4",
+        "obs_id": "id devolvido pelo Metricool (Published:); conferir no fechamento contra o video_id do Windsor"
+      }
     }
   ],
   "vozes": {

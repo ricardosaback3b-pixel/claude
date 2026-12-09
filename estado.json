@@ -230,6 +230,13 @@
    "slug": "ultimo-onibus",
    "parte": 4,
    "media_id": "18121723417802587"
+  },
+  {
+   "quando": "2026-12-09T17:53:00Z",
+   "slug": "a-carta-da-quarta-serie",
+   "parte": 1,
+   "media_id": "18345766528276688",
+   "tipo": "conto"
   }
  ],
  "ultimo_estilo": "andar",
@@ -268,8 +275,11 @@
    "slug": "a-carta-da-quarta-serie",
    "titulo": "A Carta da Quarta Série",
    "data": "2026-12-09",
-   "resumo": "Enfermeira acha a carta da 4ª série que marca reencontro com a melhor amiga para 5/12 15h no banco do coreto; o banco sumiu na obra, o pipoqueiro aponta o banco novo e a amiga veio de Recife com a outra metade da carta.",
-   "obs": "remarcado de 5/12 (não saiu) pelo dono"
+   "resumo": "Enfermeira acha a carta da 4ª série que marca reencontro com a melhor amiga para 9/12 15h no banco do coreto; o banco sumiu na obra, o pipoqueiro aponta o banco novo e a amiga veio de Recife com a outra metade da carta.",
+   "obs": "remarcado de 5/12 (não saiu) pelo dono",
+   "media_id": "18345766528276688",
+   "publicado_em": "2026-12-09T17:53Z",
+   "story": "17981638937932269"
   }
  ],
  "cronograma_semanal": {

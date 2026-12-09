@@ -56,8 +56,8 @@
  "partes": [
   {
    "n": 1,
-   "status": "planejada",
-   "ficha": "fabrica/2026-12-05/1452.json",
+   "status": "publicada",
+   "ficha": "fabrica/2026-12-09/1452.json",
    "script": {
     "cover_text": "A Carta da Quarta Série",
     "faixa": "CONTO · A Carta da Quarta Série",
@@ -1063,7 +1063,10 @@
      }
     ],
     "etiquetas_fixas": true
-   }
+   },
+   "media_id": "18345766528276688",
+   "publicada_em": "2026-12-09T17:53Z",
+   "story_nova_historia": "17981638937932269"
   }
  ]
 }

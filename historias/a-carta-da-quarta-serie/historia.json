@@ -6,7 +6,7 @@
  "status": "planejada",
  "estilo": "andar",
  "narrador": "LU",
- "biblia": "Conto de uma parte só (regra do dono 30/11), sábado 5/12 14:52. Tema: amizade / reencontro. Leve, com final feliz, sem votação. Lu (29, enfermeira) arruma o sótão da casa da mãe (a casa é entregue amanhã) e acha a carta que escreveu aos 9 anos com a melhor amiga, Júlia: 'daqui a 20 anos, 5/12/2026, 15h, no banco do coreto'. É hoje e faltam 40 minutos. A Júlia mudou pra Recife na 5ª série e o número dela, escrito no braço da Lu, saiu no banho. No desenho da carta: duas meninas de jaleco. Ônibus, trânsito, mãe achando que ela fugiu, seis quarteirões de tamanco; o coreto está em obra e o banco sumiu; ela espera num balde de tinta até 15h25 e manda pra mãe 'ela não veio'. Quem sabe mais: Seu Tonho, o pipoqueiro: uma moça de jaleco roda a praça desde as duas e espera no banco novo, do outro lado. Final feliz: é a Júlia, médica, com a outra metade da carta (lida todo ano), que saiu do plantão direto pro avião; pipoca de graça; 'Mesmo banco daqui a 20 anos?' — 'Não. Amanhã.' Obs.: a data da carta (5/12, 15h) é a data real do post (sáb 5/12 14:52).",
+ "biblia": "Conto de uma parte só (regra do dono 30/11), REMARCADO pelo dono para quarta 9/12 14:52 (era sáb 5/12). Tema: amizade / reencontro. Leve, com final feliz, sem votação. Lu (29, enfermeira) arruma o sótão da casa da mãe (a casa é entregue amanhã) e acha a carta que escreveu aos 9 anos com a melhor amiga, Júlia: 'daqui a 20 anos, 9/12/2026, 15h, no banco do coreto'. É hoje e faltam 40 minutos. A Júlia mudou pra Recife na 5ª série e o número dela, escrito no braço da Lu, saiu no banho. No desenho da carta: duas meninas de jaleco. Ônibus, trânsito, mãe achando que ela fugiu, seis quarteirões de tamanco; o coreto está em obra e o banco sumiu; ela espera num balde de tinta até 15h25 e manda pra mãe 'ela não veio'. Quem sabe mais: Seu Tonho, o pipoqueiro: uma moça de jaleco roda a praça desde as duas e espera no banco novo, do outro lado. Final feliz: é a Júlia, médica, com a outra metade da carta (lida todo ano), que saiu do plantão direto pro avião; pipoca de graça; 'Mesmo banco daqui a 20 anos?' — 'Não. Amanhã.' Obs.: a data da carta (9/12, 15h) é a data real do post (qua 9/12 14:52; remarcado de 5/12).",
  "personagens": {
   "LU": {
    "nome": "Lu",
@@ -63,7 +63,7 @@
     "faixa": "CONTO · A Carta da Quarta Série",
     "banner": {
      "remetente": "CAIXA DA 4ª SÉRIE · 14:20",
-     "titulo": "ABRIR EM 5/12",
+     "titulo": "ABRIR EM 9/12",
      "instrucao": "Hoje. 15h. Banco do coreto. 💌",
      "cor": [
       40,
@@ -98,7 +98,7 @@
        "lines": [
         "Lu e Júlia, melhores amigas.",
         "Daqui a 20 anos:",
-        "!5/12/2026 · 15h · banco do coreto"
+        "!9/12/2026 · 15h · banco do coreto"
        ]
       },
       "text": "Cinco de dezembro. *Três da tarde*. No banco do coreto."

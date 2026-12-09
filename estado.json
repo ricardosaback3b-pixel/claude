@@ -273,7 +273,7 @@
   }
  ],
  "cronograma_semanal": {
-  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12) · 7/12 21:47: plano de ter 8/12 = só Téo 3D 21:52 (sem ficha 2D)",
+  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12) · 7/12 21:47: plano de ter 8/12 = só Téo 3D 21:52 (sem ficha 2D) · 8/12 21:47: plano de qua 9/12 (conto A Carta da Quarta Série conferido; Apagão P2: a voz vai atrás da Cida, regra nº 4)",
   "posts": {
    "seg": [
     "17:52 série 2D"
@@ -316,7 +316,7 @@
   "estreias_futuras": [
    "trancado-no-shopping (11/12)"
   ],
-  "aviso_fila": "A fila de histórias novas acaba em 24/12 (Shopping P6 FINAL): a partir de 10/12, se o dono não liberar história nova, avisar no resumo.",
+  "aviso_fila": "A fila de histórias novas acaba em sáb 26/12 (Shopping P6 FINAL): a partir de 10/12, se o dono não liberar história nova, avisar no resumo (próxima estreia sem história).",
   "calendario": {
    "2026-12-02": {
     "14:52": {
@@ -424,12 +424,14 @@
     "14:52": {
      "historia": "a-carta-da-quarta-serie",
      "parte": 1,
-     "obs": "conto remarcado de 5/12 (dono)",
+     "obs": "conto remarcado de 5/12 (dono); ficha conferida em 8/12 (datas 9/12 ok)",
      "ficha": "fabrica/2026-12-09/1452.json"
     },
     "17:52": {
      "historia": "apagao-as-21h07",
-     "parte": 2
+     "parte": 2,
+     "ficha": "fabrica/2026-12-09/1752.json",
+     "obs": "retomada (a voz vai atrás da Cida; regra nº 4)"
     }
    },
    "2026-12-10": {
@@ -586,6 +588,11 @@
      "historia": "trancado-no-shopping",
      "parte": 6,
      "obs": "FINAL (única série restante)"
+    },
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
     }
    }
   }

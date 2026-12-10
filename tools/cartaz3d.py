@@ -68,18 +68,24 @@ def teo():
 
 
 def titulo(im, texto):
+    """Título + selo EM 3D. Devolve o y de baixo do selo (para o Téo não ficar embaixo dele).
+    10/12: entrelinha maior (antes o acento do É encostava na linha de baixo) e fonte que cabe na largura."""
     d = ImageDraw.Draw(im)
-    linhas = textwrap.wrap(texto.upper(), 16)[:4]
-    size = 118 if len(linhas) <= 3 else 100
+    linhas = textwrap.wrap(texto.upper(), 18)[:4]
+    size = 112 if len(linhas) <= 3 else 96
     f = font(size)
-    y = 150
+    while max(f.getlength(l) for l in linhas) > W - 100:
+        size -= 4
+        f = font(size)
+    y = 140
     for l in linhas:
         d.text((W / 2, y), l, font=f, fill=(255, 255, 255), anchor="mt", stroke_width=10, stroke_fill=(0, 0, 0))
-        y += int(size * 1.12)
+        y += int(size * 1.28)
     # selo EM 3D
     f2 = font(70)
-    d.rounded_rectangle([W / 2 - 150, y + 20, W / 2 + 150, y + 125], 30, fill=(230, 40, 60), outline=(0, 0, 0), width=8)
-    d.text((W / 2, y + 72), "EM 3D", font=f2, fill=(255, 255, 255), anchor="mm")
+    d.rounded_rectangle([W / 2 - 150, y + 10, W / 2 + 150, y + 115], 30, fill=(230, 40, 60), outline=(0, 0, 0), width=8)
+    d.text((W / 2, y + 62), "EM 3D", font=f2, fill=(255, 255, 255), anchor="mm")
+    return y + 115
 
 
 def faixa(im, linhas):
@@ -126,6 +132,12 @@ def main():
     else:
         im = fundo()
         t, m = teo()
+        base = titulo(Image.new("RGB", (W, H)), tit)  # só mede onde o selo termina
+        livre = 1395 - (base + 25)  # Téo em pé no chão (1395), abaixo do selo
+        if t.height > livre:
+            s = livre / t.height
+            t = t.resize((int(t.width * s), livre))
+            m = m.resize(t.size)
         im.paste(t, ((W - t.width) // 2, 1395 - t.height), m)
         titulo(im, tit)
     if modo == "embreve":

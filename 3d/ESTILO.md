@@ -3,6 +3,9 @@
 O dono mandou 3 vídeos de referência (histórias "Nesta cidade..." em 3D de blocos) e pediu: "quero nesse estilo, com a musiquinha de fundo do primeiro, mas histórias que terminam felizes".
 Copiar TUDO o que faz as referências viralizarem (formato, estrutura, ritmo, cortes, closes, legenda, câmera, números na tela, final emocionante, música baixinha). Nunca copiar premissa, falas, nomes, personagens ou cenas delas (a música é sempre o piano do canal, ver Música): isso é do outro criador e o Instagram pode derrubar o vídeo por conteúdo repetido. Tudo é original e quem conta é sempre o Téo.
 
+## Título travado pelo cartaz EM BREVE (regra do dono, 10/12/2026)
+O cartaz EM BREVE da manhã já mostra o título da história do dia. Ele fica em 3d/estado3d.json > titulo_por_data[hoje] = {slug, titulo}. A produção usa EXATAMENTE essa história e esse título (capa, legenda e 1ª frase coerentes com ele); nunca troca de história nem de título depois que o cartaz saiu. Nunca usar só "NOVA HISTÓRIA DO TÉO" sem o título.
+
 ## Formato
 - Cada vídeo 3D é uma HISTÓRIA COMPLETA num vídeo só: 90 a 150 s (alvo 110–130 s, 280–360 palavras faladas). Não existe "Parte N", votação, "anteriormente" nem "continua".
 - Narração em 1ª pessoa pelo Téo, do começo ao fim, em tom ALEGRE de quem conta uma aventura (ver C4), com pausas curtas só antes das viradas. Outros personagens falam pouco: frases curtas de 2 a 8 palavras.

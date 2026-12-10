@@ -1,7 +1,7 @@
 {
  "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
  "historia_atual": "poco-da-luz",
- "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
+ "titulo": "Nessa cidade, o sol é dividido por andar",
  "fila_historias": [
   {
    "slug": "poco-da-luz",
@@ -282,5 +282,13 @@
  },
  "modelo_por_data": {},
  "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1).",
- "regra_filmes": "Dono 8/12: histórias do Modelo 2 baseadas em filmes tensos (como O Poço), mudando a história; regras em 3d/historias/fila/filmes-modelo2.md"
+ "regra_filmes": "Dono 8/12: histórias do Modelo 2 baseadas em filmes tensos (como O Poço), mudando a história; regras em 3d/historias/fila/filmes-modelo2.md",
+ "titulo_por_data": {
+  "2026-12-10": {
+   "slug": "poco-da-luz",
+   "titulo": "Nessa cidade, o sol é dividido por andar",
+   "travado": "cartaz EM BREVE corrigido em 10/12 com este título; não mudar"
+  }
+ },
+ "regra_titulo_travado": "Dono 10/12/2026: o cartaz EM BREVE do Téo 3D NUNCA sai só com 'NOVA HISTÓRIA DO TÉO'; tem que ter o título da história. O título de cada dia fica em titulo_por_data[AAAA-MM-DD] = {slug, titulo}. Quem chegar primeiro (o cartaz EM BREVE de manhã) escolhe a história (historia_atual se ainda não publicada; senão a 1ª de fila_historias, respeitando modelo_por_data) e escreve o título 'Nessa cidade, ...' (até ~45 caracteres, sem nome de filme). Depois disso a história e o título ficam TRAVADOS: a produção das 15:23 usa exatamente esse slug e esse título na capa, na legenda e no vídeo."
 }

@@ -1,0 +1,1557 @@
+{
+ "data": "2026-12-10",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "teste": "contexto antes do pedido 1/12 · V1–V7 · votação por palavra (V7) · alerta+POV 25/11 (banner do convite)",
+ "teste_voto_palavra": true,
+ "criado_em": "2026-12-10T00:50:00Z",
+ "horario": "17:52",
+ "historia": "linda-ate-sabado",
+ "titulo": "Linda Até Sábado",
+ "parte": 4,
+ "votacao": true,
+ "tipo": "meta",
+ "final": false,
+ "estilo": "cartela",
+ "versao_padrao": "A",
+ "palavra_A": "VERDADE",
+ "palavra_B": "FESTA",
+ "palavras_por_versao": {
+  "A": {
+   "palavra_A": "VERDADE",
+   "palavra_B": "FESTA",
+   "obs": "se a P3 deu AZUL (vestido)"
+  },
+  "B": {
+   "palavra_A": "VERDADE",
+   "palavra_B": "FESTA",
+   "obs": "se a P3 deu BATOM (maquiagem)"
+  }
+ },
+ "observacao": "Parte 4 da META (qui 10/12 17:52, calendário do rodízio; P5 dom 13/12 17:52). Na história é QUINTA (FALTAM 2 DIAS). A versão depende do voto da P3 (media 18608377957067792): A = AZUL (vestido) / B = BATOM (maquiagem); valem a palavra, A/B, 🅰️/🅱️, 'vestido'/'maquiagem'. Em 9/12 21:47 a P3 tinha 0 votos (só o comentário fixado da conta) → padrão A (AZUL), sem dizer que ninguém votou (ANTERIORMENTE diz só 'A escolha: o vestido azul'). REGRA SEM DINHEIRO (5/12): o saldo real não paga o vestido (R$ 150) nem a maquiagem (R$ 50) → a Tati paga em BOLO (troca de favor alegre), nunca triste nem culpando o público; se o saldo real cobrir a compra, a fala da Kel/Rose pode virar 'Pago à vista' sem citar o público antes do bloco do pedido. Saldo: NUNCA inventar ({GANHO}/{SALDO}/{SALDO_NUM} via tools/meta.py; {SALDO_NUM} é o número da barra). As partes ficam a 4–5 dias: 'Na última parte vocês me deram' (nunca 'ontem'). Davi ENTRA nesta parte (personagem já travado: garcom, piper:faber 1.0/1.0). ORDEM (dono 1/12): banner do convite em 0,0 s → ANTERIORMENTE (4 cenas sépia ≤5 s) → história → virada do Davi/cardápio → V5 → bloco do pedido → opções → cartão por palavra. Cena 'teatro' = salão da festa (letreiro VANESSA & RUAN, cortina magenta).",
+ "problemas": [
+  "Aprendizado: voto por palavra segue com 0 votos (Ponte P2/P3, Linda P3, Teleférico P3); não depender do voto (padrão A pronto).",
+  "Palavras faladas ~184 (A) / ~181 (B): abaixo de 190, permitido pela R6 (alvo 50–62 s)."
+ ],
+ "contexto_antes_do_pedido": "pedido em ~44 s de ~58 s (cena 19 de 22, ~75%); nada de pedido/saldo antes",
+ "anteriormente": {
+  "ativo": true,
+  "cenas": [
+   "Ela vendeu minha receita.",
+   "Casa sábado. Pede perdão.",
+   "E tá com medo de eu não ir.",
+   "A escolha: o vestido azul. / o batom."
+  ]
+ },
+ "regras_virais": "1 ok ('Faltam dois dias. E o bolo do casamento é o meu.'); 2 ok (Davi entra pelo que faz: vem às seis só pelo bolo); 3 ok; 4 ok (banner + placar 4 valores + espelho 2 DIAS + barra); 5 ok (cardápio do buffet com CRAVO); 6 ok (Davi, quem sabe mais: 'receita de uma amiga'); 7 substituída pela V7; 8 ok ('Manda pra quem já teve uma ideia roubada').",
+ "referencia_25_11": "R1 banner do convite magenta + rosto da Tati em 0,0 s; R2 falas curtas; R3 câmera sempre em movimento; R4 a Tati (receita roubada) e a festa da Vanessa em jogo; R5 etiquetas nas opções (VERDADE · MICROFONE · 1 MINUTO / FESTA · SÓ DANÇAR) + cartão por palavra (V7); R6 22 cenas, ~58 s; R7 não se aplica (série em andamento); R8 ok.",
+ "estilo_v1_v7": {
+  "V1": "ok (objeto/etiqueta em toda cena; nunca 2 cenas seguidas só com personagem parado)",
+  "V2": "ok (placar QUI · 9H → 18H → 18:05 → 18:20 · FALTAM 2 DIAS, formato de historia.json > placar)",
+  "V3": "ok ('Cravo. Só eu ponho cravo.' / 'Amiga. Que amiga?' / fim)",
+  "V4": "ok (pagamento em bolo; cola, fita e fé / laço; o cravo)",
+  "V5": "ok ('Dez anos calada. Sábado eu vou de cabeça erguida.' antes do pedido)",
+  "V6": "ok (P3 com 0 votos: só o fato da escolha, sem %; se chegar a 5+ votos, a Produção pode pôr a % dentro da cena 5)",
+  "V7": "ok (VERDADE x FESTA, cartão dividido, última frase com 'Comenta uma palavra')"
+ },
+ "versoes": {
+  "A": {
+   "resumo": "Escolha A (AZUL): a Kel guardou o vestido azul e aceita pagamento em bolo (1 por semana); a sandália com a tira colada ('cola, fita e fé'); no espelho, pela 1ª vez em anos ela gosta do que vê. Às 18h o Davi (garçom do buffet, vem todo dia só pelo bolo dela) conta que serve o casamento e que o bolo da noiva 'é igualzinho ao seu'; o cardápio diz chocolate, laranja e CRAVO, 'receita de uma amiga'. Cravo só a Tati põe (inventou aos 15, a Vanessa sabia). V5: 'Dez anos calada. Sábado eu vou de cabeça erguida.' Depois (~75%) o bloco do pedido com saldo real e barra; votação por palavra VERDADE x FESTA.",
+   "anteriormente": "cenas 2–5 (sépia, hold -0,35, alvo ≤5 s): Ela vendeu minha receita · Casa sábado. Pede perdão (convite) · E tá com medo de eu não ir (celular 21:11) · A escolha: o vestido azul (P3 teve 0 votos: só o fato, sem % — V6)",
+   "banner": {
+    "remetente": "CONVITE · VANESSA & RUAN",
+    "titulo": "CASAMENTO · SÁBADO 16H",
+    "instrucao": "Faltam 2 dias.",
+    "cor": [
+     170,
+     40,
+     120
+    ]
+   },
+   "placar_v2": {
+    "formato": "DIA · HORA · FALTAM N DIAS",
+    "valores": [
+     "QUI · 9H · FALTAM 2 DIAS",
+     "QUI · 18H · FALTAM 2 DIAS",
+     "QUI · 18:05 · FALTAM 2 DIAS",
+     "QUI · 18:20 · FALTAM 2 DIAS"
+    ],
+    "fora": "cena 1 (banner) e cenas ANTERIORMENTE"
+   },
+   "objetos_v1": "VESTIDO AZUL · GUARDADO · PAGAMENTO: 1 BOLO POR SEMANA · SANDÁLIA TIRA COLADA ✓ · espelho '2 DIAS' + '1ª VEZ EM ANOS ✓' · DAVI 18H · 1 FATIA · GARÇOM DO BUFFET · cardápio BUFFET · BOLO DA NOIVA (chocolate com laranja + CRAVO + \"receita de uma amiga\") · 2014 · O CRAVO DA TATI · \"DE UMA AMIGA\" · etiquetas verdes R$ 1/5/20 · barra {SALDO}/R$ 400 · VERDADE · MICROFONE · 1 MINUTO · FESTA · SÓ DANÇAR · VERDADE x FESTA",
+   "frases_martelo_v3": "'Cravo. Só eu ponho cravo.' · 'Amiga. Que amiga?' · fim 'O bolo é meu. Eu falo ou fico calada?'",
+   "detalhes_v4": "pagamento em bolo (1 por semana / 1 bolo de laranja); 'cola, fita e fé' / laço da Kel; o cravo que só ela põe; 'receita de uma amiga' no cardápio",
+   "momento_zoom_tensao": "cenas 1, 6, 15, 16, 18, 19, 22",
+   "cenas_relogio": "banner 'Faltam 2 dias.'; espelho '2 DIAS'; placar QUI 9H → 18H → 18:05 → 18:20 · FALTAM 2 DIAS; barra",
+   "cena_celular_papel": "celulares do convite e 'tô com medo' (ANTERIORMENTE); cardápio do buffet com o CRAVO (cena 14)",
+   "final": "Virada de quem sabe mais (Davi, garçom do buffet): o bolo do casamento é a receita da Tati, e no cardápio está 'receita de uma amiga' (semente do final feliz: a Vanessa reconhece a Tati na P6). Escolha por palavra VERDADE (vermelho) x FESTA (azul), cartão em tela dividida 'COMENTA UMA PALAVRA'. Última frase: 'O bolo é meu. Eu falo ou fico calada? Comenta uma palavra: verdade ou festa.'",
+   "gatilho_compartilhar": "Manda pra quem já teve uma ideia roubada",
+   "cartao_final": {
+    "a": "VERDADE",
+    "b": "FESTA",
+    "palavra": true
+   },
+   "palavra_A": "VERDADE",
+   "palavra_B": "FESTA",
+   "legenda": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂\nLinda Até Sábado · Parte 4 · vestido azul garantido · faltam 2 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400\n\nEla conta a verdade ou só aproveita? Comenta UMA PALAVRA 👇\n🔴 VERDADE: pega o microfone e conta (pode estragar a festa)\n🔵 FESTA: só dança (ninguém nunca sabe do cravo)\n\nManda pra quem já teve uma ideia roubada 💜\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#amizade #casamento #vocedecide",
+   "capa": "Linda Até Sábado · Parte 4 · O bolo é meu",
+   "cenarios": [
+    "banheiro",
+    "brecho",
+    "cozinha",
+    "escuro",
+    "lanchonete",
+    "teatro"
+   ],
+   "script": {
+    "cover_text": "O bolo é meu",
+    "faixa": "PARTE 4 · O bolo é meu",
+    "opcoes": [
+     "VERDADE: conta no microfone (pode estragar a festa)",
+     "FESTA: só dança (ninguém sabe do cravo)"
+    ],
+    "palavra_A": "VERDADE",
+    "palavra_B": "FESTA",
+    "opcoes_rostos": [
+     {
+      "ref": "TATI",
+      "mouth": "o"
+     },
+     {
+      "ref": "DAVI"
+     }
+    ],
+    "chamada": "Compartilhar vale R$ 20 pra Tati",
+    "cartao_escolha": {
+     "a": "VERDADE",
+     "b": "FESTA",
+     "palavra": true,
+     "pergunta": "COMENTA UMA PALAVRA",
+     "dur": 2.5
+    },
+    "caption": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂\nLinda Até Sábado · Parte 4 · vestido azul garantido · faltam 2 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400\n\nEla conta a verdade ou só aproveita? Comenta UMA PALAVRA 👇\n🔴 VERDADE: pega o microfone e conta (pode estragar a festa)\n🔵 FESTA: só dança (ninguém nunca sabe do cravo)\n\nManda pra quem já teve uma ideia roubada 💜\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#amizade #casamento #vocedecide",
+    "banner": {
+     "remetente": "CONVITE · VANESSA & RUAN",
+     "titulo": "CASAMENTO · SÁBADO 16H",
+     "instrucao": "Faltam 2 dias.",
+     "cor": [
+      170,
+      40,
+      120
+     ]
+    },
+    "placar": {
+     "cor": [
+      170,
+      40,
+      120
+     ]
+    },
+    "sem_total": true,
+    "aviso_fim": "A Parte 5 sai no perfil · segue pra não perder",
+    "etiquetas_fixas": true,
+    "scenes": [
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 1
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "text": "Faltam dois dias. E o bolo do casamento *é o meu*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia"
+      },
+      "cam": "pan_r",
+      "anteriormente": true,
+      "hold": -0.35,
+      "chars": [
+       {
+        "ref": "VANESSA",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "text": "Ela vendeu *minha receita*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "hold": -0.35,
+      "prop": {
+       "type": "celular",
+       "title": "CONVITE",
+       "lines": [
+        "Vanessa & Ruan",
+        "!SÁBADO · 16H",
+        "Me perdoa? — V."
+       ],
+       "y": 640
+      },
+      "text": "Casa sábado. Pede *perdão*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "hold": -0.35,
+      "prop": {
+       "type": "celular",
+       "title": "VANESSA · 21:11",
+       "lines": [
+        "!Tô com medo",
+        "!de você não vir."
+       ],
+       "y": 640
+      },
+      "text": "E tá *com medo* de eu não ir."
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 2
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "hold": -0.35,
+      "etiquetas": [
+       {
+        "texto": "VESTIDO AZUL · R$ 150",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "A escolha: *o vestido azul*."
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "placar": "QUI · 9H · FALTAM 2 DIAS",
+      "chars": [
+       {
+        "ref": "KEL",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VESTIDO AZUL · GUARDADO",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "KEL",
+        "texto": "Ninguém tirou ele da arara. *Era seu*."
+       }
+      ]
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 5
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "KEL",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PAGAMENTO: 1 BOLO POR SEMANA",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "KEL",
+        "texto": "Me paga com bolo. *Um por semana*."
+       },
+       {
+        "voz": "TATI",
+        "texto": "Fechado!"
+       }
+      ]
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 7
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SANDÁLIA · TIRA COLADA ✓",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "E a sandália? *Cola, fita e fé*."
+     },
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "2 DIAS"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "1ª VEZ EM ANOS ✓",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "Me olhei no espelho. E pela primeira vez em anos… *gostei*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "placar": "QUI · 18H · FALTAM 2 DIAS",
+      "chars": [
+       {
+        "ref": "DAVI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "DAVI · 18H · 1 FATIA · GARÇOM DO BUFFET",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "O Davi vem às seis. *Só pelo meu bolo*."
+       },
+       {
+        "voz": "DAVI",
+        "texto": "Sábado eu sirvo um casamento. *Vanessa e Ruan*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 6
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "DAVI",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DAVI",
+        "texto": "Provei o bolo da noiva. *É igualzinho ao seu*."
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "placar": "QUI · 18:05 · FALTAM 2 DIAS",
+      "prop": {
+       "type": "lista",
+       "title": "BUFFET · BOLO DA NOIVA",
+       "lines": [
+        "Chocolate com laranja",
+        "!+ CRAVO",
+        "!\"receita de uma amiga\""
+       ]
+      },
+      "text": "Chocolate, laranja… *e cravo*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 8
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Cravo. *Só eu ponho cravo*."
+       }
+      ]
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 5
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "VANESSA",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "2014 · O CRAVO DA TATI",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "Eu inventei aos quinze. *Ela sabia*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 9
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "DAVI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "\"DE UMA AMIGA\"",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DAVI",
+        "texto": "No cardápio tá: *receita de uma amiga*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 10
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "text": "Amiga. *Que amiga*?"
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 11
+      },
+      "cam": "zoom_rosto",
+      "placar": "QUI · 18:20 · FALTAM 2 DIAS",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Dez anos calada. *Sábado eu vou de cabeça erguida*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 2
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CURTIU · R$ 1",
+        "x": 360,
+        "y": 800,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       },
+       {
+        "texto": "COMENTOU · R$ 5",
+        "x": 870,
+        "y": 800,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       },
+       {
+        "texto": "COMPARTILHOU · R$ 20",
+        "x": 540,
+        "y": 945,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Aqui vocês ajudam: curtida, um real. Comentário, cinco. Compartilhar, *vinte*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 5
+      },
+      "cam": "in",
+      "barra": {
+       "saldo": "{SALDO_NUM}",
+       "meta": 400,
+       "titulo": "META · IR LINDA AO CASAMENTO",
+       "y": 1350,
+       "cor": [
+        20,
+        140,
+        60
+       ]
+      },
+      "text": "Na última parte vocês me deram *{GANHO}*. Tenho *{SALDO}*. *Cada real vira coragem*."
+     },
+     {
+      "bg": "teatro",
+      "bg_params": {
+       "texto": "VANESSA & RUAN",
+       "cor": [
+        170,
+        40,
+        120
+       ]
+      },
+      "cam": "zoom_forte",
+      "etiquetas": [
+       {
+        "texto": "VERDADE · MICROFONE · 1 MINUTO",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "VERDADE: pego o microfone e conto. *E arrisco estragar a festa*."
+     },
+     {
+      "bg": "teatro",
+      "bg_params": {
+       "texto": "VANESSA & RUAN",
+       "cor": [
+        170,
+        40,
+        120
+       ],
+       "seed": 4
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "FESTA · SÓ DANÇAR",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "FESTA: eu só danço. *E ninguém nunca sabe do cravo*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 7
+      },
+      "cam": "zoom_rosto",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VERDADE  x  FESTA",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "O bolo é meu. Eu falo ou *fico calada*? Comenta uma palavra: *verdade ou festa*."
+     }
+    ]
+   }
+  },
+  "B": {
+   "resumo": "Escolha B (BATOM): a Rose faz o teste de maquiagem e aceita pagamento em bolo; o vestido velho ganha um laço da Kel; no espelho, pela 1ª vez em anos ela gosta do que vê. Às 18h o Davi (garçom do buffet, vem todo dia só pelo bolo dela) conta que serve o casamento e que o bolo da noiva 'é igualzinho ao seu'; o cardápio diz chocolate, laranja e CRAVO, 'receita de uma amiga'. Cravo só a Tati põe (inventou aos 15, a Vanessa sabia). V5: 'Dez anos calada. Sábado eu vou de cabeça erguida.' Depois (~75%) o bloco do pedido com saldo real e barra; votação por palavra VERDADE x FESTA.",
+   "anteriormente": "cenas 2–5 (sépia, hold -0,35, alvo ≤5 s): Ela vendeu minha receita · Casa sábado. Pede perdão (convite) · E tá com medo de eu não ir (celular 21:11) · A escolha: o batom (P3 teve 0 votos: só o fato, sem % — V6)",
+   "banner": {
+    "remetente": "CONVITE · VANESSA & RUAN",
+    "titulo": "CASAMENTO · SÁBADO 16H",
+    "instrucao": "Faltam 2 dias.",
+    "cor": [
+     170,
+     40,
+     120
+    ]
+   },
+   "placar_v2": {
+    "formato": "DIA · HORA · FALTAM N DIAS",
+    "valores": [
+     "QUI · 9H · FALTAM 2 DIAS",
+     "QUI · 18H · FALTAM 2 DIAS",
+     "QUI · 18:05 · FALTAM 2 DIAS",
+     "QUI · 18:20 · FALTAM 2 DIAS"
+    ],
+    "fora": "cena 1 (banner) e cenas ANTERIORMENTE"
+   },
+   "objetos_v1": "TESTE DE MAQUIAGEM · PAGAMENTO: 1 BOLO DE LARANJA · VESTIDO VELHO + LAÇO DA KEL ✓ · espelho '2 DIAS' + '1ª VEZ EM ANOS ✓' · DAVI 18H · 1 FATIA · GARÇOM DO BUFFET · cardápio BUFFET · BOLO DA NOIVA (chocolate com laranja + CRAVO + \"receita de uma amiga\") · 2014 · O CRAVO DA TATI · \"DE UMA AMIGA\" · etiquetas verdes R$ 1/5/20 · barra {SALDO}/R$ 400 · VERDADE · MICROFONE · 1 MINUTO · FESTA · SÓ DANÇAR · VERDADE x FESTA",
+   "frases_martelo_v3": "'Cravo. Só eu ponho cravo.' · 'Amiga. Que amiga?' · fim 'O bolo é meu. Eu falo ou fico calada?'",
+   "detalhes_v4": "pagamento em bolo (1 por semana / 1 bolo de laranja); 'cola, fita e fé' / laço da Kel; o cravo que só ela põe; 'receita de uma amiga' no cardápio",
+   "momento_zoom_tensao": "cenas 1, 6, 15, 16, 18, 19, 22",
+   "cenas_relogio": "banner 'Faltam 2 dias.'; espelho '2 DIAS'; placar QUI 9H → 18H → 18:05 → 18:20 · FALTAM 2 DIAS; barra",
+   "cena_celular_papel": "celulares do convite e 'tô com medo' (ANTERIORMENTE); cardápio do buffet com o CRAVO (cena 14)",
+   "final": "Virada de quem sabe mais (Davi, garçom do buffet): o bolo do casamento é a receita da Tati, e no cardápio está 'receita de uma amiga' (semente do final feliz: a Vanessa reconhece a Tati na P6). Escolha por palavra VERDADE (vermelho) x FESTA (azul), cartão em tela dividida 'COMENTA UMA PALAVRA'. Última frase: 'O bolo é meu. Eu falo ou fico calada? Comenta uma palavra: verdade ou festa.'",
+   "gatilho_compartilhar": "Manda pra quem já teve uma ideia roubada",
+   "cartao_final": {
+    "a": "VERDADE",
+    "b": "FESTA",
+    "palavra": true
+   },
+   "palavra_A": "VERDADE",
+   "palavra_B": "FESTA",
+   "legenda": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂\nLinda Até Sábado · Parte 4 · maquiagem com a Rose garantida · faltam 2 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400\n\nEla conta a verdade ou só aproveita? Comenta UMA PALAVRA 👇\n🔴 VERDADE: pega o microfone e conta (pode estragar a festa)\n🔵 FESTA: só dança (ninguém nunca sabe do cravo)\n\nManda pra quem já teve uma ideia roubada 💜\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#amizade #casamento #vocedecide",
+   "capa": "Linda Até Sábado · Parte 4 · O bolo é meu",
+   "cenarios": [
+    "banheiro",
+    "brecho",
+    "cozinha",
+    "escuro",
+    "lanchonete",
+    "sala_estar",
+    "teatro"
+   ],
+   "script": {
+    "cover_text": "O bolo é meu",
+    "faixa": "PARTE 4 · O bolo é meu",
+    "opcoes": [
+     "VERDADE: conta no microfone (pode estragar a festa)",
+     "FESTA: só dança (ninguém sabe do cravo)"
+    ],
+    "palavra_A": "VERDADE",
+    "palavra_B": "FESTA",
+    "opcoes_rostos": [
+     {
+      "ref": "TATI",
+      "mouth": "o"
+     },
+     {
+      "ref": "DAVI"
+     }
+    ],
+    "chamada": "Compartilhar vale R$ 20 pra Tati",
+    "cartao_escolha": {
+     "a": "VERDADE",
+     "b": "FESTA",
+     "palavra": true,
+     "pergunta": "COMENTA UMA PALAVRA",
+     "dur": 2.5
+    },
+    "caption": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂\nLinda Até Sábado · Parte 4 · maquiagem com a Rose garantida · faltam 2 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400\n\nEla conta a verdade ou só aproveita? Comenta UMA PALAVRA 👇\n🔴 VERDADE: pega o microfone e conta (pode estragar a festa)\n🔵 FESTA: só dança (ninguém nunca sabe do cravo)\n\nManda pra quem já teve uma ideia roubada 💜\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#amizade #casamento #vocedecide",
+    "banner": {
+     "remetente": "CONVITE · VANESSA & RUAN",
+     "titulo": "CASAMENTO · SÁBADO 16H",
+     "instrucao": "Faltam 2 dias.",
+     "cor": [
+      170,
+      40,
+      120
+     ]
+    },
+    "placar": {
+     "cor": [
+      170,
+      40,
+      120
+     ]
+    },
+    "sem_total": true,
+    "aviso_fim": "A Parte 5 sai no perfil · segue pra não perder",
+    "etiquetas_fixas": true,
+    "scenes": [
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 1
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "text": "Faltam dois dias. E o bolo do casamento *é o meu*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia"
+      },
+      "cam": "pan_r",
+      "anteriormente": true,
+      "hold": -0.35,
+      "chars": [
+       {
+        "ref": "VANESSA",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "text": "Ela vendeu *minha receita*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "hold": -0.35,
+      "prop": {
+       "type": "celular",
+       "title": "CONVITE",
+       "lines": [
+        "Vanessa & Ruan",
+        "!SÁBADO · 16H",
+        "Me perdoa? — V."
+       ],
+       "y": 640
+      },
+      "text": "Casa sábado. Pede *perdão*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "hold": -0.35,
+      "prop": {
+       "type": "celular",
+       "title": "VANESSA · 21:11",
+       "lines": [
+        "!Tô com medo",
+        "!de você não vir."
+       ],
+       "y": 640
+      },
+      "text": "E tá *com medo* de eu não ir."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 2
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "hold": -0.35,
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "MAQUIAGEM · R$ 50",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "A escolha: *o batom*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "placar": "QUI · 9H · FALTAM 2 DIAS",
+      "chars": [
+       {
+        "ref": "ROSE",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TESTE DE MAQUIAGEM · HOJE",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "ROSE",
+        "texto": "Senta aí. *Teste de maquiagem*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "texto": "SALÃO DA ROSE",
+       "hora": "dia",
+       "seed": 5
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "ROSE",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PAGAMENTO: 1 BOLO DE LARANJA",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "ROSE",
+        "texto": "Me paga com *aquele seu bolo*."
+       },
+       {
+        "voz": "TATI",
+        "texto": "Fechado!"
+       }
+      ]
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "texto": "BRECHÓ DA KEL",
+       "hora": "dia",
+       "seed": 7
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VESTIDO VELHO + LAÇO DA KEL ✓",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "O vestido velho? *Ganhou um laço da Kel*."
+     },
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "2 DIAS"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "1ª VEZ EM ANOS ✓",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "Me olhei no espelho. E pela primeira vez em anos… *gostei*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "placar": "QUI · 18H · FALTAM 2 DIAS",
+      "chars": [
+       {
+        "ref": "DAVI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "DAVI · 18H · 1 FATIA · GARÇOM DO BUFFET",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "O Davi vem às seis. *Só pelo meu bolo*."
+       },
+       {
+        "voz": "DAVI",
+        "texto": "Sábado eu sirvo um casamento. *Vanessa e Ruan*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 6
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "DAVI",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DAVI",
+        "texto": "Provei o bolo da noiva. *É igualzinho ao seu*."
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "placar": "QUI · 18:05 · FALTAM 2 DIAS",
+      "prop": {
+       "type": "lista",
+       "title": "BUFFET · BOLO DA NOIVA",
+       "lines": [
+        "Chocolate com laranja",
+        "!+ CRAVO",
+        "!\"receita de uma amiga\""
+       ]
+      },
+      "text": "Chocolate, laranja… *e cravo*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 8
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Cravo. *Só eu ponho cravo*."
+       }
+      ]
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 5
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "VANESSA",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "2014 · O CRAVO DA TATI",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "Eu inventei aos quinze. *Ela sabia*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 9
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "DAVI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "\"DE UMA AMIGA\"",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DAVI",
+        "texto": "No cardápio tá: *receita de uma amiga*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 10
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "text": "Amiga. *Que amiga*?"
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 11
+      },
+      "cam": "zoom_rosto",
+      "placar": "QUI · 18:20 · FALTAM 2 DIAS",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Dez anos calada. *Sábado eu vou de cabeça erguida*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 2
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CURTIU · R$ 1",
+        "x": 360,
+        "y": 800,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       },
+       {
+        "texto": "COMENTOU · R$ 5",
+        "x": 870,
+        "y": 800,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       },
+       {
+        "texto": "COMPARTILHOU · R$ 20",
+        "x": 540,
+        "y": 945,
+        "cor": [
+         20,
+         140,
+         60
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TATI",
+        "texto": "Aqui vocês ajudam: curtida, um real. Comentário, cinco. Compartilhar, *vinte*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 5
+      },
+      "cam": "in",
+      "barra": {
+       "saldo": "{SALDO_NUM}",
+       "meta": 400,
+       "titulo": "META · IR LINDA AO CASAMENTO",
+       "y": 1350,
+       "cor": [
+        20,
+        140,
+        60
+       ]
+      },
+      "text": "Na última parte vocês me deram *{GANHO}*. Tenho *{SALDO}*. *Cada real vira coragem*."
+     },
+     {
+      "bg": "teatro",
+      "bg_params": {
+       "texto": "VANESSA & RUAN",
+       "cor": [
+        170,
+        40,
+        120
+       ]
+      },
+      "cam": "zoom_forte",
+      "etiquetas": [
+       {
+        "texto": "VERDADE · MICROFONE · 1 MINUTO",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "VERDADE: pego o microfone e conto. *E arrisco estragar a festa*."
+     },
+     {
+      "bg": "teatro",
+      "bg_params": {
+       "texto": "VANESSA & RUAN",
+       "cor": [
+        170,
+        40,
+        120
+       ],
+       "seed": 4
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "FESTA · SÓ DANÇAR",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "FESTA: eu só danço. *E ninguém nunca sabe do cravo*."
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "LANCHES 24H",
+       "cor": [
+        255,
+        80,
+        160
+       ],
+       "seed": 7
+      },
+      "cam": "zoom_rosto",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "TATI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VERDADE  x  FESTA",
+        "x": 615,
+        "y": 820,
+        "cor": [
+         170,
+         40,
+         120
+        ]
+       }
+      ],
+      "text": "O bolo é meu. Eu falo ou *fico calada*? Comenta uma palavra: *verdade ou festa*."
+     }
+    ]
+   }
+  }
+ }
+}

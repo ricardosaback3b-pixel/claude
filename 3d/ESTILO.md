@@ -112,6 +112,13 @@ Medidas da referência (135 s, ~107 cortes = 1 corte a cada ~1,3 s). Só a técn
 - D10. PLANO "PROVA": quando a fala diz que algo é incrível ou absurdo, mostrar o detalhe que prova (piscina com boia de pato, sorvete que não acaba, rato do tamanho de um gato ao lado do gato), com humor visual.
 - Final: diferente da referência (que corta no suspense), o Téo continua com FINAL FELIZ e fechado (regra do dono), mas pode guardar a última revelação para os 5–10 s finais.
 
+## Técnicas de atenção D11–D14 (referência do dono, 10/12/2026; ver V8–V13 no AGENTE.md)
+Só a técnica. Valem para Modelo 1 e Modelo 2, junto com D1–D10, sem mudar a regra de não pedir comentário na fala.
+- D11. NÚMERO EXATO NO GANCHO (V8): se a regra da cidade tem número, ele é quebrado e específico e aparece como contador de HUD girando até parar em até 1 s.
+- D12. "VOCÊ... MAS O TÉO..." (V11): uma vez, entre 20 e 45 s, o espectador no comum e o Téo na exceção.
+- D13. ESCADA + "E ISSO FOI SÓ O COMEÇO." (V12) entre 40 e 45 s, com troca forte de cenário/cor no mesmo corte (re-gancho antes da queda de ~45 s).
+- D14. ESCRITA AO VIVO (V10) e BARRAS DE COMPARAÇÃO (V9) como objetos 3D de cena (placa/quadro/caderno onde a escrita aparece letra por letra; barras como blocos que crescem), no máx. 1 de cada por vídeo.
+
 ## DOIS MODELOS DE VÍDEO 3D (dono, 8/12/2026)
 O dono definiu dois modelos para o Téo 3D. Antes de produzir, veja em 3d/estado3d.json > "modelo_por_data" se o dono escolheu o modelo do dia ("1" ou "2"). Se não escolheu, a fábrica decide pela história: história tensa/mistério → Modelo 2; comédia leve → Modelo 1. Registre no episódio "modelo".
 

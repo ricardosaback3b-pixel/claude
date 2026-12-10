@@ -1,7 +1,7 @@
 {
  "data": "2026-12-10",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "teste": "contexto antes do pedido 1/12 · V1–V7 · votação por palavra (V7) · alerta+POV 25/11 (banner do convite)",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-10T00:50:00Z",
@@ -37,7 +37,7 @@
   "Produção: ✓ não existe na fonte das etiquetas (aparecia quadrado) → removido; cardápio descido para não ficar sob o placar.",
   "Saldo real continua baixo (R$ 11 / R$ 400): segue a regra sem dinheiro (pagamento em bolo)."
  ],
- "contexto_antes_do_pedido": "pedido em ~41,6 s de 64,4 s (cena 17 de 21, ~65%); nada de pedido/saldo antes",
+ "contexto_antes_do_pedido": "ok, pedido em ~40 s de 63,5 s (~63%); nada de pedido/saldo antes; banner de 0,0 s é da história",
  "anteriormente": {
   "ativo": true,
   "duracao": "3,1 s a 8,1 s (~5,0 s)",
@@ -178,7 +178,7 @@
         "mouth": "o"
        }
       ],
-      "text": "Faltam dois dias. E o bolo do casamento *é o meu*."
+      "text": "O bolo do casamento *é o meu*."
      },
      {
       "bg": "cozinha",
@@ -791,7 +791,7 @@
     ]
    },
    "roteiro": [
-    "Faltam dois dias. E o bolo do casamento é o meu.",
+    "O bolo do casamento é o meu.",
     "Ela vendeu minha receita.",
     "Casa sábado. E tem medo de eu não ir.",
     "A escolha: o vestido azul.",
@@ -816,8 +816,18 @@
    "palavras_faladas": 170,
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/parte4A.mp4",
    "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/capa4A.jpg",
-   "duracao": "64.4",
-   "cenas": 21
+   "duracao": "63.5",
+   "cenas": 21,
+   "estilo_v1_v7": {
+    "V1": "ok (objeto/etiqueta em toda cena; nunca 2 cenas seguidas só com personagem parado)",
+    "V2": "ok (placar QUI · 9H → 18H → 18:05 → 18:20 · FALTAM 2 DIAS, formato de historia.json > placar)",
+    "V3": "ok ('Cravo. Só eu ponho cravo.' / 'Amiga. Que amiga?' / fim)",
+    "V4": "ok (pagamento em bolo; cola, fita e fé / laço; o cravo)",
+    "V5": "ok ('Dez anos calada. Sábado eu vou de cabeça erguida.' antes do pedido)",
+    "V6": "ok (P3 com 0 votos: só o fato da escolha, sem %; se chegar a 5+ votos, a Produção pode pôr a % dentro da cena 5)",
+    "V7": "ok (VERDADE x FESTA, cartão dividido, última frase com 'Comenta uma palavra')",
+    "aplicado": "aplicado (V1–V5 e V7 na tela; V6 sem % porque a P3 teve 0 votos)"
+   }
   },
   "B": {
    "resumo": "Escolha B (BATOM): a Rose faz o teste de maquiagem e aceita pagamento em bolo; o vestido velho ganha um laço da Kel; no espelho, pela 1ª vez em anos ela gosta do que vê. Às 18h o Davi (garçom do buffet, vem todo dia só pelo bolo dela) conta que serve o casamento e que o bolo da noiva 'é igualzinho ao seu'; o cardápio diz chocolate, laranja e CRAVO, 'receita de uma amiga'. Cravo só a Tati põe (inventou aos 15, a Vanessa sabia). V5: 'Dez anos calada. Sábado eu vou de cabeça erguida.' Depois (~75%) o bloco do pedido com saldo real e barra; votação por palavra VERDADE x FESTA.",
@@ -938,7 +948,7 @@
         "mouth": "o"
        }
       ],
-      "text": "Faltam dois dias. E o bolo do casamento *é o meu*."
+      "text": "O bolo do casamento *é o meu*."
      },
      {
       "bg": "cozinha",
@@ -1558,7 +1568,7 @@
     ]
    },
    "roteiro": [
-    "Faltam dois dias. E o bolo do casamento é o meu.",
+    "O bolo do casamento é o meu.",
     "Ela vendeu minha receita.",
     "Casa sábado. E tem medo de eu não ir.",
     "A escolha: o batom.",
@@ -1583,8 +1593,18 @@
    "palavras_faladas": 167,
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/parte4B.mp4",
    "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/capa4B.jpg",
-   "duracao": "64.4",
-   "cenas": 21
+   "duracao": "63.4",
+   "cenas": 21,
+   "estilo_v1_v7": {
+    "V1": "ok (objeto/etiqueta em toda cena; nunca 2 cenas seguidas só com personagem parado)",
+    "V2": "ok (placar QUI · 9H → 18H → 18:05 → 18:20 · FALTAM 2 DIAS, formato de historia.json > placar)",
+    "V3": "ok ('Cravo. Só eu ponho cravo.' / 'Amiga. Que amiga?' / fim)",
+    "V4": "ok (pagamento em bolo; cola, fita e fé / laço; o cravo)",
+    "V5": "ok ('Dez anos calada. Sábado eu vou de cabeça erguida.' antes do pedido)",
+    "V6": "ok (P3 com 0 votos: só o fato da escolha, sem %; se chegar a 5+ votos, a Produção pode pôr a % dentro da cena 5)",
+    "V7": "ok (VERDADE x FESTA, cartão dividido, última frase com 'Comenta uma palavra')",
+    "aplicado": "aplicado (V1–V5 e V7 na tela; V6 sem % porque a P3 teve 0 votos)"
+   }
   }
  },
  "em_breve": {
@@ -1605,5 +1625,55 @@
   "saldo": "R$ 11 / R$ 400",
   "fonte": "Windsor media_like_count (media_total_like_count vem 0), 10/12 ~15:00"
  },
- "resultado_cedo": "não se aplica: ganho real da P3 = R$ 3 (quase zero) → bloco 'VOCÊS FIZERAM CHOVER DINHEIRO' pulado"
+ "resultado_cedo": "não se aplica: ganho real da P3 = R$ 3 (quase zero) → bloco 'VOCÊS FIZERAM CHOVER DINHEIRO' pulado",
+ "controle_qualidade": {
+  "feito_em": "2026-12-10T16:40-03:00",
+  "corrigido": "gancho da cena 1 tinha 2 frases e ~3,1 s ('Faltam dois dias. E o bolo do casamento é o meu.'), acima do 1º quadro de ~1,5 s e contra o aprendizado do Apagão P2 (gancho de 3,4 s = pior pulo). Fala trocada para 'O bolo do casamento é o meu.' (o prazo 'Faltam 2 dias.' continua no banner); A e B re-renderizados com tools/sobreposicoes.py: fala até ~1,5 s, cena 1 ~2,2 s, ANTERIORMENTE a partir de ~2,2 s. Sem mudar história, parte, personagens, vozes nem fatos; cena de capa com o mesmo cenário.",
+  "checado": [
+   "ficha x cartaz embreve4.jpg: mesma história, Parte 4, Tati/Kel/Rose/Vanessa/Davi com o mesmo físico",
+   "rodízio: qui 10/12 17:52 Linda P4, P5 dom 13/12; legenda/cartão sem 'amanhã' ou '24h'",
+   "personagens == personagens_travados; vozes da trava (preparar.py ok; checar_catalogos ok)",
+   "ffprobe: A 63,5 s / B 63,4 s, 1080x1920, com áudio; silencedetect sem silêncio > 1,2 s",
+   "folha de quadros A e B: bocas/olhos ok, legendas, banner, placar, etiquetas, barra e cartão legíveis; 2 fundos escuros (celular e cardápio)",
+   "21 cenas, cortes de 2–4 s, câmera em movimento, sem 2 cenas iguais seguidas",
+   "links raw de vídeo e capa (A/B) 200 após push",
+   "coerência: segue a P3 (padrão A AZUL, 0 votos; B BATOM pronta); saldo R$ 11 de tools/meta.py, sem inventar"
+  ],
+  "obs_menor": "o selo 'PARTE 4' cobre o meio do letreiro LANCHES 24H em algumas cenas (cosmético, padrão das partes anteriores; não corrigido)."
+ },
+ "resultado_cedo_ok": "não se aplica: ganho real da P3 = R$ 3; bloco pulado (permitido, não obrigatório)",
+ "anteriormente_ok": "ok: depois do gancho (~2,2 s), 3 cenas sépia com faixa ANTERIORMENTE, ~5 s, fatos certos (receita vendida, convite/medo, a escolha da P3)",
+ "regras_virais_ok": {
+  "1": "corrigido (1 frase curta; prazo no banner)",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (banner, espelho 2 DIAS, placar 4 valores)",
+  "5": "ok (celular do convite, cardápio do buffet)",
+  "6": "ok (Davi sabe mais: 'receita de uma amiga')",
+  "7": "substituída pela V7 (ok)",
+  "8": "ok",
+  "9": "corrigido (1º quadro com rosto + banner, fala em 0,0 s, ~1,5 s de fala)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok",
+  "R5": "ok (etiquetas com número + cartão por palavra V7)",
+  "R6": "ok (63,5 s com ANTERIORMENTE)",
+  "R7": "não se aplica (série em andamento)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "antes": 8,
+  "itens": {
+   "a": 2,
+   "b": 2,
+   "c": 1,
+   "d": 2,
+   "e": 2
+  },
+  "motivo": "Antes: b=1 (gancho de 2 frases, 3,1 s). Depois: banner do convite + rosto da Tati + fala em 0,0 s; gancho de 1 frase pessoal com prazo na tela; 3–15 s com fatos novos mas pouca ameaça (brechó/pagamento em bolo) → c=1; placar V2 + pergunta 'de quem é o bolo?'; virada do Davi + VERDADE x FESTA, as duas arriscadas, 'Manda pra quem já teve uma ideia roubada'."
+ }
 }

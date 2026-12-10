@@ -1,7 +1,7 @@
 {
  "data": "2026-12-10",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "teste": "contexto antes do pedido 1/12 · V1–V7 · votação por palavra (V7) · alerta+POV 25/11 (banner do convite)",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-10T00:50:00Z",
@@ -31,19 +31,23 @@
  "observacao": "Parte 4 da META (qui 10/12 17:52, calendário do rodízio; P5 dom 13/12 17:52). Na história é QUINTA (FALTAM 2 DIAS). A versão depende do voto da P3 (media 18608377957067792): A = AZUL (vestido) / B = BATOM (maquiagem); valem a palavra, A/B, 🅰️/🅱️, 'vestido'/'maquiagem'. Em 9/12 21:47 a P3 tinha 0 votos (só o comentário fixado da conta) → padrão A (AZUL), sem dizer que ninguém votou (ANTERIORMENTE diz só 'A escolha: o vestido azul'). REGRA SEM DINHEIRO (5/12): o saldo real não paga o vestido (R$ 150) nem a maquiagem (R$ 50) → a Tati paga em BOLO (troca de favor alegre), nunca triste nem culpando o público; se o saldo real cobrir a compra, a fala da Kel/Rose pode virar 'Pago à vista' sem citar o público antes do bloco do pedido. Saldo: NUNCA inventar ({GANHO}/{SALDO}/{SALDO_NUM} via tools/meta.py; {SALDO_NUM} é o número da barra). As partes ficam a 4–5 dias: 'Na última parte vocês me deram' (nunca 'ontem'). Davi ENTRA nesta parte (personagem já travado: garcom, piper:faber 1.0/1.0). ORDEM (dono 1/12): banner do convite em 0,0 s → ANTERIORMENTE (4 cenas sépia ≤5 s) → história → virada do Davi/cardápio → V5 → bloco do pedido → opções → cartão por palavra. Cena 'teatro' = salão da festa (letreiro VANESSA & RUAN, cortina magenta).",
  "problemas": [
   "Aprendizado: voto por palavra segue com 0 votos (Ponte P2/P3, Linda P3, Teleférico P3); não depender do voto (padrão A pronto).",
-  "Palavras faladas ~184 (A) / ~181 (B): abaixo de 190, permitido pela R6 (alvo 50–62 s)."
+  "Palavras faladas ~184 (A) / ~181 (B): abaixo de 190, permitido pela R6 (alvo 50–62 s).",
+  "Produção 10/12: 1º render saiu SEM sobreposições (render_part.py não desenha banner/placar/etiquetas/barra/cartão): renderizado com tools/sobreposicoes.py, ok.",
+  "Produção: duração 69 s > 65 → ANTERIORMENTE reduzido de 4 para 3 cenas (convite + 'medo' juntos no mesmo celular, 5,0 s), cena do espelho e do saldo encurtadas ('Na última parte: mais R$ 3. Tenho R$ 11!'), 'O bolo é meu.' saiu da última frase. Final: 64,4 s, 21 cenas (A e B).",
+  "Produção: ✓ não existe na fonte das etiquetas (aparecia quadrado) → removido; cardápio descido para não ficar sob o placar.",
+  "Saldo real continua baixo (R$ 11 / R$ 400): segue a regra sem dinheiro (pagamento em bolo)."
  ],
- "contexto_antes_do_pedido": "pedido em ~44 s de ~58 s (cena 19 de 22, ~75%); nada de pedido/saldo antes",
+ "contexto_antes_do_pedido": "pedido em ~41,6 s de 64,4 s (cena 17 de 21, ~65%); nada de pedido/saldo antes",
  "anteriormente": {
   "ativo": true,
+  "duracao": "3,1 s a 8,1 s (~5,0 s)",
   "cenas": [
    "Ela vendeu minha receita.",
-   "Casa sábado. Pede perdão.",
-   "E tá com medo de eu não ir.",
+   "Casa sábado. E tem medo de eu não ir.",
    "A escolha: o vestido azul. / o batom."
   ]
  },
- "regras_virais": "1 ok ('Faltam dois dias. E o bolo do casamento é o meu.'); 2 ok (Davi entra pelo que faz: vem às seis só pelo bolo); 3 ok; 4 ok (banner + placar 4 valores + espelho 2 DIAS + barra); 5 ok (cardápio do buffet com CRAVO); 6 ok (Davi, quem sabe mais: 'receita de uma amiga'); 7 substituída pela V7; 8 ok ('Manda pra quem já teve uma ideia roubada').",
+ "regras_virais": "1 ok ('Faltam dois dias. E o bolo do casamento é o meu.'); 2 ok (Davi entra pelo que faz: vem às seis só pelo bolo); 3 ok; 4 ok (banner + placar 4 valores + espelho 2 DIAS + barra); 5 ok (cardápio do buffet com CRAVO); 6 ok (Davi, quem sabe mais: 'receita de uma amiga'); 7 substituída pela V7; 8 ok ('Manda pra quem já teve uma ideia roubada'). · Produção: abertura e chamada mantidas; última frase 'Eu falo ou fico calada? Comenta uma palavra: verdade ou festa.'",
  "referencia_25_11": "R1 banner do convite magenta + rosto da Tati em 0,0 s; R2 falas curtas; R3 câmera sempre em movimento; R4 a Tati (receita roubada) e a festa da Vanessa em jogo; R5 etiquetas nas opções (VERDADE · MICROFONE · 1 MINUTO / FESTA · SÓ DANÇAR) + cartão por palavra (V7); R6 22 cenas, ~58 s; R7 não se aplica (série em andamento); R8 ok.",
  "estilo_v1_v7": {
   "V1": "ok (objeto/etiqueta em toda cena; nunca 2 cenas seguidas só com personagem parado)",
@@ -52,7 +56,8 @@
   "V4": "ok (pagamento em bolo; cola, fita e fé / laço; o cravo)",
   "V5": "ok ('Dez anos calada. Sábado eu vou de cabeça erguida.' antes do pedido)",
   "V6": "ok (P3 com 0 votos: só o fato da escolha, sem %; se chegar a 5+ votos, a Produção pode pôr a % dentro da cena 5)",
-  "V7": "ok (VERDADE x FESTA, cartão dividido, última frase com 'Comenta uma palavra')"
+  "V7": "ok (VERDADE x FESTA, cartão dividido, última frase com 'Comenta uma palavra')",
+  "aplicado": "aplicado (V1–V5 e V7 na tela; V6 sem % porque a P3 teve 0 votos)"
  },
  "versoes": {
   "A": {
@@ -93,7 +98,7 @@
    },
    "palavra_A": "VERDADE",
    "palavra_B": "FESTA",
-   "legenda": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂\nLinda Até Sábado · Parte 4 · vestido azul garantido · faltam 2 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400\n\nEla conta a verdade ou só aproveita? Comenta UMA PALAVRA 👇\n🔴 VERDADE: pega o microfone e conta (pode estragar a festa)\n🔵 FESTA: só dança (ninguém nunca sabe do cravo)\n\nManda pra quem já teve uma ideia roubada 💜\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#amizade #casamento #vocedecide",
+   "legenda": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂\nLinda Até Sábado · Parte 4 · vestido azul garantido · faltam 2 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 11 de R$ 400\n\nEla conta a verdade ou só aproveita? Comenta UMA PALAVRA 👇\n🔴 VERDADE: pega o microfone e conta (pode estragar a festa)\n🔵 FESTA: só dança (ninguém nunca sabe do cravo)\n\nManda pra quem já teve uma ideia roubada 💜\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#amizade #casamento #vocedecide",
    "capa": "Linda Até Sábado · Parte 4 · O bolo é meu",
    "cenarios": [
     "banheiro",
@@ -129,7 +134,7 @@
      "pergunta": "COMENTA UMA PALAVRA",
      "dur": 2.5
     },
-    "caption": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂\nLinda Até Sábado · Parte 4 · vestido azul garantido · faltam 2 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400\n\nEla conta a verdade ou só aproveita? Comenta UMA PALAVRA 👇\n🔴 VERDADE: pega o microfone e conta (pode estragar a festa)\n🔵 FESTA: só dança (ninguém nunca sabe do cravo)\n\nManda pra quem já teve uma ideia roubada 💜\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#amizade #casamento #vocedecide",
+    "caption": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂\nLinda Até Sábado · Parte 4 · vestido azul garantido · faltam 2 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 11 de R$ 400\n\nEla conta a verdade ou só aproveita? Comenta UMA PALAVRA 👇\n🔴 VERDADE: pega o microfone e conta (pode estragar a festa)\n🔵 FESTA: só dança (ninguém nunca sabe do cravo)\n\nManda pra quem já teve uma ideia roubada 💜\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#amizade #casamento #vocedecide",
     "banner": {
      "remetente": "CONVITE · VANESSA & RUAN",
      "titulo": "CASAMENTO · SÁBADO 16H",
@@ -203,27 +208,12 @@
        "lines": [
         "Vanessa & Ruan",
         "!SÁBADO · 16H",
-        "Me perdoa? — V."
+        "Me perdoa? — V.",
+        "!Tô com medo de você não vir."
        ],
        "y": 640
       },
-      "text": "Casa sábado. Pede *perdão*."
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "anteriormente": true,
-      "hold": -0.35,
-      "prop": {
-       "type": "celular",
-       "title": "VANESSA · 21:11",
-       "lines": [
-        "!Tô com medo",
-        "!de você não vir."
-       ],
-       "y": 640
-      },
-      "text": "E tá *com medo* de eu não ir."
+      "text": "Casa sábado. E tem *medo de eu não ir*."
      },
      {
       "bg": "brecho",
@@ -344,7 +334,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "SANDÁLIA · TIRA COLADA ✓",
+        "texto": "SANDÁLIA · TIRA COLADA",
         "x": 615,
         "y": 820,
         "cor": [
@@ -371,7 +361,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "1ª VEZ EM ANOS ✓",
+        "texto": "1ª VEZ EM ANOS",
         "x": 615,
         "y": 820,
         "cor": [
@@ -381,7 +371,7 @@
         ]
        }
       ],
-      "text": "Me olhei no espelho. E pela primeira vez em anos… *gostei*."
+      "text": "No espelho, pela primeira vez em anos… *gostei*."
      },
      {
       "bg": "lanchonete",
@@ -469,7 +459,8 @@
         "Chocolate com laranja",
         "!+ CRAVO",
         "!\"receita de uma amiga\""
-       ]
+       ],
+       "y": 720
       },
       "text": "Chocolate, laranja… *e cravo*."
      },
@@ -693,7 +684,7 @@
       },
       "cam": "in",
       "barra": {
-       "saldo": "{SALDO_NUM}",
+       "saldo": 11,
        "meta": 400,
        "titulo": "META · IR LINDA AO CASAMENTO",
        "y": 1350,
@@ -703,7 +694,7 @@
         60
        ]
       },
-      "text": "Na última parte vocês me deram *{GANHO}*. Tenho *{SALDO}*. *Cada real vira coragem*."
+      "text": "Na última parte: *mais R$ 3*. Tenho *R$ 11*!"
      },
      {
       "bg": "teatro",
@@ -795,10 +786,38 @@
         ]
        }
       ],
-      "text": "O bolo é meu. Eu falo ou *fico calada*? Comenta uma palavra: *verdade ou festa*."
+      "text": "Eu falo ou *fico calada*? Comenta uma palavra: *verdade ou festa*."
      }
     ]
-   }
+   },
+   "roteiro": [
+    "Faltam dois dias. E o bolo do casamento é o meu.",
+    "Ela vendeu minha receita.",
+    "Casa sábado. E tem medo de eu não ir.",
+    "A escolha: o vestido azul.",
+    "KEL: Ninguém tirou ele da arara. Era seu.",
+    "KEL: Me paga com bolo. Um por semana. | TATI: Fechado!",
+    "E a sandália? Cola, fita e fé.",
+    "No espelho, pela primeira vez em anos… gostei.",
+    "TATI: O Davi vem às seis. Só pelo meu bolo. | DAVI: Sábado eu sirvo um casamento. Vanessa e Ruan.",
+    "DAVI: Provei o bolo da noiva. É igualzinho ao seu.",
+    "Chocolate, laranja… e cravo.",
+    "TATI: Cravo. Só eu ponho cravo.",
+    "Eu inventei aos quinze. Ela sabia.",
+    "DAVI: No cardápio tá: receita de uma amiga.",
+    "Amiga. Que amiga?",
+    "TATI: Dez anos calada. Sábado eu vou de cabeça erguida.",
+    "TATI: Aqui vocês ajudam: curtida, um real. Comentário, cinco. Compartilhar, vinte.",
+    "Na última parte: mais R$ 3. Tenho R$ 11!",
+    "VERDADE: pego o microfone e conto. E arrisco estragar a festa.",
+    "FESTA: eu só danço. E ninguém nunca sabe do cravo.",
+    "Eu falo ou fico calada? Comenta uma palavra: verdade ou festa."
+   ],
+   "palavras_faladas": 170,
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/parte4A.mp4",
+   "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/capa4A.jpg",
+   "duracao": "64.4",
+   "cenas": 21
   },
   "B": {
    "resumo": "Escolha B (BATOM): a Rose faz o teste de maquiagem e aceita pagamento em bolo; o vestido velho ganha um laço da Kel; no espelho, pela 1ª vez em anos ela gosta do que vê. Às 18h o Davi (garçom do buffet, vem todo dia só pelo bolo dela) conta que serve o casamento e que o bolo da noiva 'é igualzinho ao seu'; o cardápio diz chocolate, laranja e CRAVO, 'receita de uma amiga'. Cravo só a Tati põe (inventou aos 15, a Vanessa sabia). V5: 'Dez anos calada. Sábado eu vou de cabeça erguida.' Depois (~75%) o bloco do pedido com saldo real e barra; votação por palavra VERDADE x FESTA.",
@@ -838,7 +857,7 @@
    },
    "palavra_A": "VERDADE",
    "palavra_B": "FESTA",
-   "legenda": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂\nLinda Até Sábado · Parte 4 · maquiagem com a Rose garantida · faltam 2 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400\n\nEla conta a verdade ou só aproveita? Comenta UMA PALAVRA 👇\n🔴 VERDADE: pega o microfone e conta (pode estragar a festa)\n🔵 FESTA: só dança (ninguém nunca sabe do cravo)\n\nManda pra quem já teve uma ideia roubada 💜\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#amizade #casamento #vocedecide",
+   "legenda": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂\nLinda Até Sábado · Parte 4 · maquiagem com a Rose garantida · faltam 2 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 11 de R$ 400\n\nEla conta a verdade ou só aproveita? Comenta UMA PALAVRA 👇\n🔴 VERDADE: pega o microfone e conta (pode estragar a festa)\n🔵 FESTA: só dança (ninguém nunca sabe do cravo)\n\nManda pra quem já teve uma ideia roubada 💜\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#amizade #casamento #vocedecide",
    "capa": "Linda Até Sábado · Parte 4 · O bolo é meu",
    "cenarios": [
     "banheiro",
@@ -875,7 +894,7 @@
      "pergunta": "COMENTA UMA PALAVRA",
      "dur": 2.5
     },
-    "caption": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂\nLinda Até Sábado · Parte 4 · maquiagem com a Rose garantida · faltam 2 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: {SALDO} de R$ 400\n\nEla conta a verdade ou só aproveita? Comenta UMA PALAVRA 👇\n🔴 VERDADE: pega o microfone e conta (pode estragar a festa)\n🔵 FESTA: só dança (ninguém nunca sabe do cravo)\n\nManda pra quem já teve uma ideia roubada 💜\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#amizade #casamento #vocedecide",
+    "caption": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂\nLinda Até Sábado · Parte 4 · maquiagem com a Rose garantida · faltam 2 dias\n\nAqui VOCÊ ajuda a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉)\nSaldo: R$ 11 de R$ 400\n\nEla conta a verdade ou só aproveita? Comenta UMA PALAVRA 👇\n🔴 VERDADE: pega o microfone e conta (pode estragar a festa)\n🔵 FESTA: só dança (ninguém nunca sabe do cravo)\n\nManda pra quem já teve uma ideia roubada 💜\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#amizade #casamento #vocedecide",
     "banner": {
      "remetente": "CONVITE · VANESSA & RUAN",
      "titulo": "CASAMENTO · SÁBADO 16H",
@@ -949,27 +968,12 @@
        "lines": [
         "Vanessa & Ruan",
         "!SÁBADO · 16H",
-        "Me perdoa? — V."
+        "Me perdoa? — V.",
+        "!Tô com medo de você não vir."
        ],
        "y": 640
       },
-      "text": "Casa sábado. Pede *perdão*."
-     },
-     {
-      "bg": "escuro",
-      "cam": "zoom_forte",
-      "anteriormente": true,
-      "hold": -0.35,
-      "prop": {
-       "type": "celular",
-       "title": "VANESSA · 21:11",
-       "lines": [
-        "!Tô com medo",
-        "!de você não vir."
-       ],
-       "y": 640
-      },
-      "text": "E tá *com medo* de eu não ir."
+      "text": "Casa sábado. E tem *medo de eu não ir*."
      },
      {
       "bg": "sala_estar",
@@ -1097,7 +1101,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "VESTIDO VELHO + LAÇO DA KEL ✓",
+        "texto": "VESTIDO VELHO + LAÇO DA KEL",
         "x": 615,
         "y": 820,
         "cor": [
@@ -1124,7 +1128,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "1ª VEZ EM ANOS ✓",
+        "texto": "1ª VEZ EM ANOS",
         "x": 615,
         "y": 820,
         "cor": [
@@ -1134,7 +1138,7 @@
         ]
        }
       ],
-      "text": "Me olhei no espelho. E pela primeira vez em anos… *gostei*."
+      "text": "No espelho, pela primeira vez em anos… *gostei*."
      },
      {
       "bg": "lanchonete",
@@ -1222,7 +1226,8 @@
         "Chocolate com laranja",
         "!+ CRAVO",
         "!\"receita de uma amiga\""
-       ]
+       ],
+       "y": 720
       },
       "text": "Chocolate, laranja… *e cravo*."
      },
@@ -1446,7 +1451,7 @@
       },
       "cam": "in",
       "barra": {
-       "saldo": "{SALDO_NUM}",
+       "saldo": 11,
        "meta": 400,
        "titulo": "META · IR LINDA AO CASAMENTO",
        "y": 1350,
@@ -1456,7 +1461,7 @@
         60
        ]
       },
-      "text": "Na última parte vocês me deram *{GANHO}*. Tenho *{SALDO}*. *Cada real vira coragem*."
+      "text": "Na última parte: *mais R$ 3*. Tenho *R$ 11*!"
      },
      {
       "bg": "teatro",
@@ -1548,15 +1553,57 @@
         ]
        }
       ],
-      "text": "O bolo é meu. Eu falo ou *fico calada*? Comenta uma palavra: *verdade ou festa*."
+      "text": "Eu falo ou *fico calada*? Comenta uma palavra: *verdade ou festa*."
      }
     ]
-   }
+   },
+   "roteiro": [
+    "Faltam dois dias. E o bolo do casamento é o meu.",
+    "Ela vendeu minha receita.",
+    "Casa sábado. E tem medo de eu não ir.",
+    "A escolha: o batom.",
+    "ROSE: Senta aí. Teste de maquiagem.",
+    "ROSE: Me paga com aquele seu bolo. | TATI: Fechado!",
+    "O vestido velho? Ganhou um laço da Kel.",
+    "No espelho, pela primeira vez em anos… gostei.",
+    "TATI: O Davi vem às seis. Só pelo meu bolo. | DAVI: Sábado eu sirvo um casamento. Vanessa e Ruan.",
+    "DAVI: Provei o bolo da noiva. É igualzinho ao seu.",
+    "Chocolate, laranja… e cravo.",
+    "TATI: Cravo. Só eu ponho cravo.",
+    "Eu inventei aos quinze. Ela sabia.",
+    "DAVI: No cardápio tá: receita de uma amiga.",
+    "Amiga. Que amiga?",
+    "TATI: Dez anos calada. Sábado eu vou de cabeça erguida.",
+    "TATI: Aqui vocês ajudam: curtida, um real. Comentário, cinco. Compartilhar, vinte.",
+    "Na última parte: mais R$ 3. Tenho R$ 11!",
+    "VERDADE: pego o microfone e conto. E arrisco estragar a festa.",
+    "FESTA: eu só danço. E ninguém nunca sabe do cravo.",
+    "Eu falo ou fico calada? Comenta uma palavra: verdade ou festa."
+   ],
+   "palavras_faladas": 167,
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/parte4B.mp4",
+   "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/linda-ate-sabado/capa4B.jpg",
+   "duracao": "64.4",
+   "cenas": 21
   }
  },
  "em_breve": {
   "postado_em": "2026-12-10T07:19:00-03:00",
   "imagem": "videos/linda-ate-sabado/embreve4.jpg",
   "media_id": "17897278647653771"
- }
+ },
+ "produzido_em": "2026-12-10T18:30:00Z",
+ "placar": {
+  "A": 0,
+  "B": 0,
+  "obs": "P2/P3: 0 votos às 15:20 de 10/12 (só o comentário fixado da conta na P3); padrão A (AZUL). Nenhum comentário de público para responder."
+ },
+ "saldo_real": {
+  "P1": "5 curtidas = R$ 5",
+  "P2": "3 curtidas = R$ 3",
+  "P3": "3 curtidas = R$ 3 (comentário único é o fixado da conta, descontado; 0 compart.)",
+  "saldo": "R$ 11 / R$ 400",
+  "fonte": "Windsor media_like_count (media_total_like_count vem 0), 10/12 ~15:00"
+ },
+ "resultado_cedo": "não se aplica: ganho real da P3 = R$ 3 (quase zero) → bloco 'VOCÊS FIZERAM CHOVER DINHEIRO' pulado"
 }

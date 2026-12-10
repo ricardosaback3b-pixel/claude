@@ -357,6 +357,123 @@
     "personagem": "TATI",
     "texto": "Ela tá com medo. E eu, chego *linda*? Comenta uma palavra: *azul ou batom*."
    }
+  ],
+  "4": [
+   {
+    "cena": 1,
+    "personagem": "TATI",
+    "texto": "Faltam dois dias. E o bolo do casamento *é o meu*."
+   },
+   {
+    "cena": 2,
+    "personagem": "TATI",
+    "texto": "Ela vendeu *minha receita*."
+   },
+   {
+    "cena": 3,
+    "personagem": "TATI",
+    "texto": "Casa sábado. E tem *medo de eu não ir*."
+   },
+   {
+    "cena": 4,
+    "personagem": "TATI",
+    "texto": "A escolha: *o batom*."
+   },
+   {
+    "cena": 5,
+    "personagem": "ROSE",
+    "texto": "Senta aí. *Teste de maquiagem*."
+   },
+   {
+    "cena": 6,
+    "personagem": "ROSE",
+    "texto": "Me paga com *aquele seu bolo*."
+   },
+   {
+    "cena": 6,
+    "personagem": "TATI",
+    "texto": "Fechado!"
+   },
+   {
+    "cena": 7,
+    "personagem": "TATI",
+    "texto": "O vestido velho? *Ganhou um laço da Kel*."
+   },
+   {
+    "cena": 8,
+    "personagem": "TATI",
+    "texto": "No espelho, pela primeira vez em anos… *gostei*."
+   },
+   {
+    "cena": 9,
+    "personagem": "TATI",
+    "texto": "O Davi vem às seis. *Só pelo meu bolo*."
+   },
+   {
+    "cena": 9,
+    "personagem": "DAVI",
+    "texto": "Sábado eu sirvo um casamento. *Vanessa e Ruan*."
+   },
+   {
+    "cena": 10,
+    "personagem": "DAVI",
+    "texto": "Provei o bolo da noiva. *É igualzinho ao seu*."
+   },
+   {
+    "cena": 11,
+    "personagem": "TATI",
+    "texto": "Chocolate, laranja… *e cravo*."
+   },
+   {
+    "cena": 12,
+    "personagem": "TATI",
+    "texto": "Cravo. *Só eu ponho cravo*."
+   },
+   {
+    "cena": 13,
+    "personagem": "TATI",
+    "texto": "Eu inventei aos quinze. *Ela sabia*."
+   },
+   {
+    "cena": 14,
+    "personagem": "DAVI",
+    "texto": "No cardápio tá: *receita de uma amiga*."
+   },
+   {
+    "cena": 15,
+    "personagem": "TATI",
+    "texto": "Amiga. *Que amiga*?"
+   },
+   {
+    "cena": 16,
+    "personagem": "TATI",
+    "texto": "Dez anos calada. *Sábado eu vou de cabeça erguida*."
+   },
+   {
+    "cena": 17,
+    "personagem": "TATI",
+    "texto": "Aqui vocês ajudam: curtida, um real. Comentário, cinco. Compartilhar, *vinte*."
+   },
+   {
+    "cena": 18,
+    "personagem": "TATI",
+    "texto": "Na última parte: *mais R$ 3*. Tenho *R$ 11*!"
+   },
+   {
+    "cena": 19,
+    "personagem": "TATI",
+    "texto": "VERDADE: pego o microfone e conto. *E arrisco estragar a festa*."
+   },
+   {
+    "cena": 20,
+    "personagem": "TATI",
+    "texto": "FESTA: eu só danço. *E ninguém nunca sabe do cravo*."
+   },
+   {
+    "cena": 21,
+    "personagem": "TATI",
+    "texto": "Eu falo ou *fico calada*? Comenta uma palavra: *verdade ou festa*."
+   }
   ]
  }
 }

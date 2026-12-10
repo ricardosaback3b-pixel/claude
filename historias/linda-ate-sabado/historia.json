@@ -1909,7 +1909,7 @@
   },
   {
    "n": 4,
-   "status": "produzida",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-10/1752.json",
    "versao_padrao": "A",
    "script": {
@@ -2593,7 +2593,10 @@
       "text": "Eu falo ou *fico calada*? Comenta uma palavra: *verdade ou festa*."
      }
     ]
-   }
+   },
+   "media_id": "17956060872049058",
+   "publicada_em": "2026-12-10T20:56:00Z",
+   "versao_escolhida": "A"
   },
   {
    "n": 5,

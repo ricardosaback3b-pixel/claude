@@ -6,7 +6,7 @@
    "slug": "linda-ate-sabado",
    "tipo": "meta",
    "estilo": "cartela",
-   "proxima": "P4 qui 10/12 17:52",
+   "proxima": "P5 dom 13/12 17:52",
    "termina": "P6 sáb 19/12 11:52"
   },
   {
@@ -243,6 +243,12 @@
    "slug": "apagao-as-21h07",
    "parte": 2,
    "media_id": "18125955181944397"
+  },
+  {
+   "quando": "2026-12-10T20:55:08Z",
+   "slug": "linda-ate-sabado",
+   "parte": 4,
+   "media_id": "17956060872049058"
   }
  ],
  "ultimo_estilo": "andar",
@@ -459,7 +465,9 @@
      "historia": "linda-ate-sabado",
      "parte": 4,
      "ficha": "fabrica/2026-12-10/1752.json",
-     "obs": "Davi entra; bolo do casamento = receita da Tati; votação por palavra VERDADE x FESTA"
+     "obs": "Davi entra; bolo do casamento = receita da Tati; votação por palavra VERDADE x FESTA",
+     "publicado": true,
+     "media_id": "17956060872049058"
     },
     "21:52": {
      "historia": "teo-3d",

@@ -1,7 +1,7 @@
 {
  "data": "2026-12-10",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "teste": "contexto antes do pedido 1/12 · V1–V7 · votação por palavra (V7) · alerta+POV 25/11 (banner do convite)",
  "teste_voto_palavra": true,
  "criado_em": "2026-12-10T00:50:00Z",
@@ -1616,7 +1616,11 @@
  "placar": {
   "A": 0,
   "B": 0,
-  "obs": "P2/P3: 0 votos às 15:20 de 10/12 (só o comentário fixado da conta na P3); padrão A (AZUL). Nenhum comentário de público para responder."
+  "obs": "P2/P3: 0 votos às 15:20 de 10/12 (só o comentário fixado da conta na P3); padrão A (AZUL). Nenhum comentário de público para responder.",
+  "votos_P3": {
+   "A": 0,
+   "B": 0
+  }
  },
  "saldo_real": {
   "P1": "5 curtidas = R$ 5",
@@ -1675,5 +1679,9 @@
    "e": 2
   },
   "motivo": "Antes: b=1 (gancho de 2 frases, 3,1 s). Depois: banner do convite + rosto da Tati + fala em 0,0 s; gancho de 1 frase pessoal com prazo na tela; 3–15 s com fatos novos mas pouca ameaça (brechó/pagamento em bolo) → c=1; placar V2 + pergunta 'de quem é o bolo?'; virada do Davi + VERDADE x FESTA, as duas arriscadas, 'Manda pra quem já teve uma ideia roubada'."
- }
+ },
+ "versao_escolhida": "A",
+ "media_id": "17956060872049058",
+ "publicada_em": "2026-12-10T20:55:08Z",
+ "primeiro_comentario_id": "18048929429831917"
 }

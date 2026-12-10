@@ -61,3 +61,7 @@ Renderize SEMPRE com --concurrency=1 (nunca 2): com 2 o Chrome capturou ~8% dos 
 O render em CPU (swangle) às vezes captura quadros "em faixas" (o topo da imagem repetido 5 vezes, sem legenda) — na tela parece que algo pisca com as cores. Depois do render e do mux, rode SEMPRE:
   python3 3d/limpar_quadros.py <video_com_audio>.mp4 <video_final>.mp4
 Ele detecta esses quadros e troca cada um pelo quadro bom vizinho (invisível a 30 fps), mantendo o áudio. O QC confere de novo (nenhum quadro em faixas, nenhuma piscada de 1 quadro) antes de aprovar.
+
+Efeitos de propósito que piscam (luz em código, flash da virada): passe as janelas para o limpador não apagá-las (10/12/2026, poco-da-luz):
+  python3 3d/limpar_quadros.py <entrada> <saida> --proteger 32.6-34.1,69.0-70.5
+Quadros em faixas continuam sendo consertados em qualquer lugar.

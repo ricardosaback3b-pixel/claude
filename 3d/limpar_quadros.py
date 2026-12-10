@@ -1,8 +1,13 @@
 """Remove quadros "piscando" (quadro com pedaço da imagem repetido em faixas, erro de captura do Chrome/swangle).
 Uso: python3 limpar_quadros.py entrada.mp4 saida.mp4
-Troca cada quadro defeituoso pelo último quadro bom antes dele (invisível a 30 fps) e mantém o áudio."""
+Troca cada quadro defeituoso pelo último quadro bom antes dele (invisível a 30 fps) e mantém o áudio.
+Opcional (10/12/2026): --proteger 32.7-33.6,69.1-70.1  -> nessas janelas (segundos) as piscadas são EFEITO de propósito
+(luz piscando em código, flash da virada) e não são trocadas; quadros "em faixas" continuam sendo consertados em qualquer lugar."""
 import subprocess, sys, numpy as np
 src, dst = sys.argv[1], sys.argv[2]
+PROT = []
+if '--proteger' in sys.argv:
+    PROT = [tuple(map(float, x.split('-'))) for x in sys.argv[sys.argv.index('--proteger') + 1].split(',')]
 W, H = 1080, 1920; w, h = 54, 96
 def sig():
     raw = subprocess.run(['ffmpeg','-v','error','-i',src,'-vf',f'scale={w}:{h}','-f','rawvideo','-pix_fmt','gray','-'],capture_output=True).stdout
@@ -18,6 +23,7 @@ while i < n:
                 bad.update(range(i, j)); i = j; break
     i += 1
 # quadro em faixas (topo repetido em 5 faixas) logo depois de um corte: troca pelo quadro seguinte bom
+bad = {k for k in bad if not any(a <= k / 30 <= b for a, b in PROT)}
 band = {k for k in range(n) if np.abs(f[k, :-19] - f[k, 19:]).mean() < 3 and f[k].std() > 8}
 src_of = {}
 for k in sorted(bad | band):

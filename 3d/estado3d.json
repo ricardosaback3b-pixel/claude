@@ -206,6 +206,34 @@
     "obs_id": "fechamento 8/12: o id do Metricool (7717102017176553490) não é o video_id do Windsor; o real (criado 21:58) é 7717102372912155911",
     "id_metricool_published": "7717102017176553490"
    }
+  },
+  {
+   "historia": "poco-da-luz",
+   "titulo": "Nessa cidade, o sol é dividido por andar",
+   "data": "2026-12-10",
+   "modelo": "2",
+   "status": "aprovado",
+   "video": "videos/teo3d/poco-da-luz.mp4",
+   "capa": "videos/teo3d/poco-da-luz-capa.jpg",
+   "legenda": "Nessa cidade, o sol é dividido por andar. ☀️\nA minha irmã só ganhava um minuto de luz por dia… até eu descobrir quem mandava aquela luzinha.\n\nManda pra quem divide até o último pedaço com você 💛\n\n#historiacurta #animacao3d #nessacidade",
+   "duracao": 121.4,
+   "qc": {
+    "referencias_ok": "sim: 121,4 s (118,6 s de fala + cartão 2,8 s), 361 palavras (~3,1 palavras/s com as pausas e os sinais), ~85 planos (1 corte a cada ~1,4 s), legenda de UMA palavra (amarelo = chave, vermelho = perigo), HUD ANDAR/LUZ com ▲▼ e POF!, mapa do poço aos 5,6 s, flash branco na virada (88,8 s) e no sol chegando no fundo (102 s), cartão final @mundoemhistorias",
+    "nota_viral": 8,
+    "estilo_ok": "Modelo 2: poço vertical com 50 andares em volta do vão reconhecível no 1º plano (F1); motor trocado comida→luz do sol (F2); as 4 coisas (F3): Lili com 1 minuto de luz em 0–4 s, pergunta 'quem manda a luzinha?' até 72 s, lanterna da Lili quebra (pessoal), virada da vovó Zezé que mandava a própria luz; humor de boa (nariz branco, cachorro de óculos, cueca no raio de sol, OI de trás pra frente); nada do filme (nome, cena, fala); sem terror. Testes do dia: pergunta no meio (48,8 s, ~40%) com faixa na tela; som-assinatura em 0,0 s + 5 voltas. Final feliz e última frase fecha a regra.",
+    "imagem": "folha do vídeo todo + abertura conferidas; closes refeitos (cabeça cortada no 1º teste de stills), cenas noturnas clareadas; subida final refeita (andares pulando)",
+    "personagens": "2 olhos e 1 boca em todos; Téo = TEO_R6; barba do Osmar tirada para não cobrir a boca; braços colados; lanternas suaves",
+    "vozes": "transcrição final bate com o roteiro (whisper só confunde 'Zezé' e 'protetor', fala ok); Lili com ajuste novo 1.2 (1.3 saía ininteligível); gancho ElevenLabs leu certo",
+    "narracao": "ok, sem silêncio > 1,2 s",
+    "musica": "piano do dono; abertura média (+14 dB por 2,5 s) e depois -44,6 LUFS sozinha (bem baixinha); final -15,0 LUFS integrado",
+    "quadros_piscando_consertados": 13,
+    "problemas": "algumas cenas noturnas continuam escuras (de propósito, mas no limite); o limpar_quadros apagava as piscadas de propósito do código OI e os flashes: ganhou a opção --proteger (janelas de efeito), quadros em faixas = 0; duração 121 s, acima do alvo 100–115 s dos APRENDIZADOS"
+   },
+   "ideia_de_filme": "poço vertical de níveis (não citar o nome)",
+   "testes": [
+    "pergunta no meio aos 48,8 s",
+    "som-assinatura do código OI em 0,0 s + 5 voltas"
+   ]
   }
  ],
  "vozes": {
@@ -217,7 +245,10 @@
   "nestor": "Piper faber 0.88 + ffmpeg asetrate=22050*0.9,aresample=22050,atempo=1.08",
   "caio": "Piper faber 0.88 + ffmpeg asetrate=22050*1.2,aresample=22050,atempo=0.85",
   "gato_bolinha": "Piper faber 0.88 + ffmpeg asetrate=22050*1.6,aresample=22050,atempo=0.7 (só \"Miau!\")",
-  "huss": "HUSS! do meme (áudio do dono 7/12): 3d/audio/huss-meme-forte.wav (único) e huss-meme-frase.wav (trios); mixado em ep_huss/som.py"
+  "huss": "HUSS! do meme (áudio do dono 7/12): 3d/audio/huss-meme-forte.wav (único) e huss-meme-frase.wav (trios); mixado em ep_huss/som.py",
+  "lili": "Piper faber 0.88 + ffmpeg asetrate=22050*1.2,aresample=22050,atempo=0.85 (1.3 ficou ininteligível; evitar \"sol\"/\"Téo!\" no começo da fala)",
+  "zeze": "Piper faber 0.88 + ffmpeg asetrate=22050*1.1,aresample=22050,atempo=0.86,vibrato=f=5:d=0.1",
+  "sinal_poco": "SOM-ASSINATURA original: 3d/audio/poco-sinal-oi.wav (bipe 1046 Hz, código OI = 3 longas + 2 curtas, eco curto), gerado em ep_poco/som.py"
  },
  "elenco": {
   "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",
@@ -227,7 +258,8 @@
   "nestor": "NESTOR em src/eps/Palavra.tsx: pele #e8c0a0, careca, bigode branco, camisa cinza #6a6a72, calça #3a3a44; poder NÃO (cinza)",
   "osmar_celia_caio": "OSMAR, CELIA, CAIO em src/eps/Rosto.tsx (copiados iguais em Palavra.tsx)",
   "caio": "CAIO em src/eps/Palavra.tsx/Mentira.tsx: pele #a8693f, camiseta laranja #e85d3a, boné verde #1f8f5a",
-  "bolinha": "Cat em src/eps/Huss.tsx: gata cinza gordinha #8a8a96, coleira vermelha #e0242a, olhos pretos (dourados quando brilha)"
+  "bolinha": "Cat em src/eps/Huss.tsx: gata cinza gordinha #8a8a96, coleira vermelha #e0242a, olhos pretos (dourados quando brilha)",
+  "modelo2_poco": "Modelo 2 (CharR6) em src/eps/Poco.tsx: TEO_R6; LILI (irmã do Téo, escala 0,72, pele #b9774f, pijama rosa #e86a9a listrado #f8d0e0, coque); ZEZE (vovó do andar 27, pele #e3b48f, cardigã lilás #8a6ab8, avental #d8c8a8, coque branco); BIA R6 (jaqueta verde #3fa34d com zíper, tranças); OSMAR R6 (camisa azul listrada, boné #22305a, nariz branco de protetor); VIZ1–VIZ4 moradores"
  },
  "em_breve": [
   {

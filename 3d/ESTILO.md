@@ -112,6 +112,11 @@ Medidas da referência (135 s, ~107 cortes = 1 corte a cada ~1,3 s). Só a técn
 - D10. PLANO "PROVA": quando a fala diz que algo é incrível ou absurdo, mostrar o detalhe que prova (piscina com boia de pato, sorvete que não acaba, rato do tamanho de um gato ao lado do gato), com humor visual.
 - Final: diferente da referência (que corta no suspense), o Téo continua com FINAL FELIZ e fechado (regra do dono), mas pode guardar a última revelação para os 5–10 s finais.
 
+## Comentário mais curtido vira o próximo Téo (dono, 10/12/2026; regra completa: V14 no AGENTE.md)
+- Se `comentarios_destaque.json` tiver a chave `<hoje>|2152`, a história de hoje é a ideia desse comentário, já travada pela tarefa da escolha em `titulo_por_data[hoje]` (slug, título "Nessa cidade, ...") e com a linha da história em fila_historias: escreva o roteiro a partir dela, seguindo todo este arquivo (modelo, final feliz, Téo).
+- Balão: depois do vídeo final (depois do limpar_quadros), `python3 tools/comentario_destaque.py inicio <video> <saida> <usuario> "<texto>"` (canto superior esquerdo, 0,0–3,5 s, só @usuario + o comentário, nunca "ganhou"). A legenda termina com `💬 Ideia de @usuario` antes das hashtags.
+- TODO Téo 3D termina com a faixa: `python3 tools/comentario_destaque.py final <video> <saida> 2.5` (fala e cartão continuam iguais; pedido só escrito, nunca falado). Registre no episódio `comentario_destaque` e `faixa_final`.
+
 ## Técnicas de atenção D11–D14 (referência do dono, 10/12/2026; ver V8–V13 no AGENTE.md)
 Só a técnica. Valem para Modelo 1 e Modelo 2, junto com D1–D10, sem mudar a regra de não pedir comentário na fala.
 - D11. NÚMERO EXATO NO GANCHO (V8): se a regra da cidade tem número, ele é quebrado e específico e aparece como contador de HUD girando até parar em até 1 s.

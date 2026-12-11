@@ -381,7 +381,7 @@ Pedido do dono: "Quero que você coloque cada skill na regra de cada tipo de ví
 | Explicativo (2D) | `skills/kurzgesagt` (ciência, espaço, natureza), `skills/stick-figure` (dia a dia, corpo, dinheiro, história), `skills/explainroo` (como funciona: diagramas animados), `skills/minecraft` (CONSTRUÇÃO de coisas quadradas: ver "Construção em blocos") — alterne | abaixo |
 | Especial (domingo 11:52) | `skills/minecraft` (construção bloco por bloco) OU `skills/low-poly` (retrô PS1) — alterne | abaixo |
 | Téo 3D / Téo Explica | motor `3d/` (Remotion + three.js) | 3d/ESTILO.md (não muda) |
-| Análise de referências virais | skill `rea-video` (conta do dono) | quando o dono mandar vídeo de referência |
+| Análise de referências virais | skill `rea-video` (conta do dono; CLI `pip install "rea-video[ocr] @ git+https://github.com/JuneYaooo/rea-video"`) | SEMPRE que o dono mandar vídeo de referência (dono, 11/12: "pode usar essa skill... só não pode copiar"): destrinchar ritmo, efeitos, textos, som; virar regra geral, nunca copiar |
 
 COMO RODAR UM KIT: `KIT=skills/<nome>/kit; [ -d "$KIT/node_modules/three" ] || bash "$KIT/setup.sh"` (precisa de node e ffmpeg; os passos de cada formato estão no SKILL.md da pasta). Sem placa de vídeo: WebGL com `GL=swiftshader` (zach-d-films) ou o Chrome do sistema; o Minecraft levou ~4 min para 4 s de vídeo em 11/12. Copie o engine/template para `videos/<slug>/proj/` (nunca edite o kit para um vídeo). NUNCA versione node_modules, modelos de voz ou quadros (estão no .gitignore).
 
@@ -408,6 +408,7 @@ Pedido do dono, com um vídeo de referência: "usa termos técnicos para explica
 - Estrutura: "Se você [jeito óbvio], [dá errado]" → corrente "Então você [solução em palavras leigas]" → "Esse/Essa é o/a [TERMO]" (cartão amarelo grande) → "Mas [problema novo]" (+ às vezes um refrão de fracasso ORIGINAL, criado para o tema e repetido só dentro daquele vídeo; nunca "e lá se vai..." nem frase de referência; ver E20) + rebobinar → 1–2 "É por isso que [algo que a pessoa já viu na rua]" → fecho em lista → "Parabéns, você construiu ___".
 - No 2D curto (45–75 s): 4–6 termos. O QC confere cada termo e número contra a tabela da ficha; termo errado ou sem fonte = corrigir antes de aprovar.
 - Tema da referência proibido (casa em morro/encosta e suas soluções); só a técnica.
+- Ritmo, efeitos sonoros, textos e mixagem medidos na referência: regras E23–E26 de 3d/ESTILO.md (mundo contínuo com câmera viajante, rajada de cortes nos fracassos, "ding" no termo técnico e "pop" nas etiquetas, ~1 efeito a cada 6–8 s, música ~13 dB e efeitos ~14 dB abaixo da voz). Valem também no 2D, adaptadas ao kit.
 
 ### Construção em blocos com o Minecraft (regra do dono, 11/12/2026 à noite)
 Pedido do dono: "quero que alguns vídeos de construção usem esse formato do Minecraft por causa da animação legal... de coisas mais quadradas; não um avião, porque ficaria muito diferente". (A animação é da própria skill `skills/minecraft`, em three.js, não do Blender.)

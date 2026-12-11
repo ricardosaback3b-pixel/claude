@@ -1,7 +1,7 @@
 {
  "data": "2026-12-11",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12 · V8–V13 10/12",
  "teste_voto_palavra": true,
  "teste_cta_demonstrado": true,
@@ -19,7 +19,7 @@
  "palavra_B": "RIO",
  "versao_depende_de": "votos da P3 (media 18091807280319824): A = AMARRA (amarra/🅰️/A), B = SOBE (sobe/🅱️/B)",
  "observacao": "Votos da P3 lidos em 10/12 ~21:50: 0 AMARRA x 0 SOBE (só o comentário fixado da conta). Padrão A (AMARRA, já registrada como escolha A em historia.json), sem dizer que ninguém votou; a Produção e a Publicação recontam. Elenco travado (Rafa piper:cadu; Célia kokoro:pf_dora 0.88/0.9; Júnior kokoro:pm_alex 1.12/1.06; Marina kokoro:pf_dora 1.02/1.0). Estilo cartela, 1ª pessoa do Rafa. Segue o arco: consequência de AMARRA/SOBE, o deslizamento começa do outro lado (alarme do carro, tremor), Marina e Rafa se acertam. O porquê da Célia (aviso que ninguém ouviu) fica para a P5. CONFIA soma para o Final A, RIO para o Final B; os dois finais são felizes. Gancho de UMA frase curta (≤1,5 s; APRENDIZADOS: o gancho longo do Apagão P2 teve o pior pulo). ANTERIORMENTE com 3 cenas, hold -0.3 (≤4 s). Renderizar com python3 tools/sobreposicoes.py (banner, placar, etiquetas, ANTERIORMENTE, cartão dividido). Sem comentário destaque para 11/12|1152 (comentarios_destaque.json vazio): sem balão; faixa final V14 obrigatória.",
- "contexto_antes_do_pedido": "pedido em ~45 s de ~48 s (só a escolha na última cena + cartão); série sem META",
+ "contexto_antes_do_pedido": "ok, pedido em 45,3 s de 48,2 s (A) / 45,8 s de 48,7 s (B)",
  "anteriormente": {
   "ativo": true,
   "cenas": [
@@ -176,7 +176,7 @@
        {
         "texto": "CORDA · DA PONTE",
         "x": 540,
-        "y": 1150,
+        "y": 1450,
         "cor": [
          200,
          20,
@@ -419,9 +419,11 @@
        "title": "CADERNO · MARINA",
        "lines": [
         "Ponte: laudo VENCIDO",
-        "!~~O guia sabia.~~",
-        "O guia ficou."
-       ]
+        "~O guia sabia.",
+        "+O guia ficou."
+       ],
+       "y": 660,
+       "grande": true
       },
       "v10": "a linha 'O guia sabia.' é riscada em vermelho e 'O guia ficou.' é escrita ao vivo em verde, letra por letra",
       "text": "Ela riscou uma linha do caderno.",
@@ -802,7 +804,7 @@
        {
         "texto": "SUBIDA · 200 m",
         "x": 540,
-        "y": 1150,
+        "y": 1450,
         "cor": [
          200,
          20,
@@ -996,9 +998,11 @@
        "title": "CADERNO · MARINA",
        "lines": [
         "Ponte: laudo VENCIDO",
-        "!~~O guia sabia.~~",
-        "O guia ficou."
-       ]
+        "~O guia sabia.",
+        "+O guia ficou."
+       ],
+       "y": 660,
+       "grande": true
       },
       "v10": "a linha 'O guia sabia.' é riscada em vermelho e 'O guia ficou.' é escrita ao vivo em verde, letra por letra",
       "text": "No caderno, ela riscou uma linha.",
@@ -1318,6 +1322,66 @@
   "obs": "P3 (18091807280319824): só o comentário fixado da conta; nada a responder. Padrão A (AMARRA)."
  },
  "regras_virais": "Roteiro do Planejamento mantido (já cumpre 1–8 e R1–R8: banner 71 mm em 0,0 s, falas curtas, câmera em movimento, placar/relógio em 9+ cenas, celular/caderno, virada da Célia, CONFIA x RIO com custo, Manda pra quem...). Produção: etiquetas da escolha e das mãos amarradas descidas para não ficarem sob o @; V13 demonstrado; faixa V14 nos 2,5 s antes do cartão.",
- "estilo_v1_v7": "aplicado (ver versoes.X.estilo_v1_v7)",
- "folha_conferida": "A e B: bocas/olhos ok, banner, ANTERIORMENTE sépia, placar, etiquetas, caderno V10, celulares e cartão legíveis."
+ "estilo_v1_v7": {
+  "V1": "corrigido (caderno legível/riscado); demais objetos ok",
+  "V2": "ok placar 21:04→21:31 · LANTERNA",
+  "V3": "ok",
+  "V4": "ok",
+  "V5": "ok",
+  "V6": "ok (0 votos: só o fato da escolha)",
+  "V7": "ok CONFIA x RIO, cartão dividido"
+ },
+ "folha_conferida": "A e B: bocas/olhos ok, banner, ANTERIORMENTE sépia, placar, etiquetas, caderno V10, celulares e cartão legíveis.",
+ "qc": {
+  "revisado_em": "2026-12-11T13:50Z",
+  "checado": [
+   "ficha x cartaz embreve4 (nome, parte, Rafa) ok",
+   "calendário: 11/12 11:52 = Ponte P4; P5 seg 14/12, legenda sem \"amanhã/24h\"",
+   "duração A 48,2 s / B 48,7 s, áudio ok, sem silêncio >1,2 s",
+   "vozes = personagens_travados",
+   "folha de quadros A e B",
+   "catálogos ok",
+   "coerência com P3 (AMARRA padrão; Célia cortou a corda; Marina jornalista; caderno \"o guia sabia\")"
+  ],
+  "corrigido": [
+   "caderno da Marina (V10): \"~~O guia sabia.~~\" saía com os tis literais e sem risco; agora riscado em vermelho e \"O guia ficou.\" em verde (engine.prop_layer aceita \"~\"/\"~~\" e \"+\"), papel mais baixo e letra grande para sair de baixo do @",
+   "etiqueta do gancho (CORDA/SUBIDA) cobria o olho do Rafa em 0,0 s: descida para o peito (y 1450)",
+   "re-render A e B + V13 (cta) + faixa V14 antes do cartão"
+  ],
+  "obs": "B: cena \"A lanterna apagou\" ainda mostra a floresta iluminada (luz apagada fraca) e a Marina não aparece nas costas do Rafa; só vale se B for usada (padrão A)."
+ },
+ "anteriormente_ok": "ok: depois do gancho, 3 cenas sépia com faixa (corda cortada, Marina jornalista, escolha), ~3,5 s, fatos certos da P2/P3",
+ "resultado_cedo_ok": "não se aplica (série sem META)",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (placar em 9+ cenas)",
+  "5": "ok (caderno, relógio, celular)",
+  "6": "ok (Célia já viu isso + sinal)",
+  "7": "ok (V7 substitui)",
+  "8": "ok",
+  "9": "corrigido (etiqueta saiu do rosto)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok banner RELÓGIO DA DONA CÉLIA · 71 mm em 0,0 s + rosto",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok",
+  "R5": "ok etiquetas A/B com número + cartão (V7)",
+  "R6": "ok 48 s",
+  "R7": "não se aplica (série em andamento)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a": 2,
+   "b": 1,
+   "c": 2,
+   "d": 2,
+   "e": 2
+  },
+  "motivo": "Banner 71 mm + close do Rafa em 0,0 s; frase 1 \"Amarrei a Dona Célia.\" é conflito pessoal mas o número está só no banner (b=1); ritmo 2–3 s por cena com objeto novo; placar hora/lanterna; final CONFIA x RIO com custo (200 m / rio +1 m) e \"Manda pra quem sempre fica com o pé atrás\"."
+ }
 }

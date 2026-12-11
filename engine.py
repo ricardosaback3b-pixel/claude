@@ -471,17 +471,23 @@ def prop_layer(prop):
             d.text((x0 + pw // 2, y + 30), prop["title"], font=ft, fill=(40, 30, 30), anchor="mm")
             y += 120
         for line in prop.get("lines", []):
-            hl = line.startswith("!")
-            txt = line.lstrip("!")
-            col = (190, 20, 30) if hl else (50, 40, 40)
+            # prefixos: "!" = vermelho (alerta); "~" ou "~~texto~~" = riscado em vermelho (V10);
+            # "+" = linha nova escrita em verde (V10)
+            pref = line[:len(line) - len(line.lstrip("!~+"))]
+            hl = "!" in pref
+            risc = "~" in line
+            novo = "+" in pref
+            txt = line.lstrip("!~+").replace("~~", "").strip("~")
+            col = (30, 140, 60) if novo else (190, 20, 30) if (hl or risc) else (50, 40, 40)
             sz = 64 if prop.get("grande") else 46  # "grande": linhas legíveis em 1 s
             fl = font(MONT, sz, True)
             while sz > 28 and fl.getlength(txt) > pw - 100:  # linha nunca passa da borda do papel
                 sz -= 2
                 fl = font(MONT, sz, True)
             d.text((x0 + 60, y), txt, font=fl, fill=col)
-            if line.startswith("~"):
-                d.line([x0 + 50, y + 30, x0 + pw - 60, y + 30], fill=(40, 30, 30), width=6)
+            if risc:
+                tw = fl.getlength(txt)
+                d.line([x0 + 50, y + sz * 0.6, x0 + 70 + tw, y + sz * 0.55], fill=(200, 20, 30), width=7)
             y += 100 if prop.get("grande") else 78
     elif kind == "celular":
         x0, y0, pw, ph = BW // 2 - 280, int(prop.get("y", 460)), 560, 1040

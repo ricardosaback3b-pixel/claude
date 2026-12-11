@@ -1117,7 +1117,7 @@
        {
         "texto": "CORDA · DA PONTE",
         "x": 540,
-        "y": 1150,
+        "y": 1450,
         "cor": [
          200,
          20,
@@ -1360,9 +1360,11 @@
        "title": "CADERNO · MARINA",
        "lines": [
         "Ponte: laudo VENCIDO",
-        "!~~O guia sabia.~~",
-        "O guia ficou."
-       ]
+        "~O guia sabia.",
+        "+O guia ficou."
+       ],
+       "y": 660,
+       "grande": true
       },
       "v10": "a linha 'O guia sabia.' é riscada em vermelho e 'O guia ficou.' é escrita ao vivo em verde, letra por letra",
       "text": "Ela riscou uma linha do caderno.",

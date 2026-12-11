@@ -1,14 +1,8 @@
 {
  "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
- "historia_atual": "poco-da-luz",
+ "historia_atual": "trem-que-nunca-para",
  "titulo": "Nessa cidade, o sol é dividido por andar",
  "fila_historias": [
-  {
-   "slug": "poco-da-luz",
-   "modelo": "2",
-   "ideia_de": "O Poço",
-   "doc": "3d/historias/fila/filmes-modelo2.md"
-  },
   {
    "slug": "trem-que-nunca-para",
    "modelo": "2",
@@ -64,6 +58,12 @@
    "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
    "premissa": "Cada HUSS! dá um poder aleatório; o Téo treina até o HUSS 3000",
    "data": "2026-12-08"
+  },
+  {
+   "slug": "poco-da-luz",
+   "titulo": "Nessa cidade, o sol é dividido por andar",
+   "premissa": "Nessa cidade, o sol é dividido por andar (Modelo 2)",
+   "data": "2026-12-10"
   }
  ],
  "episodios": [
@@ -235,7 +235,16 @@
     "som-assinatura do código OI em 0,0 s + 5 voltas"
    ],
    "media_id": "18420498565081254",
-   "publicado_em": "2026-12-10T21:53:00-03:00"
+   "publicado_em": "2026-12-10T21:53:00-03:00",
+   "story_estreou_media_id": "18092589767294378",
+   "tiktok": {
+    "id": "7717844530875190536",
+    "metricool_id": 463268873,
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-10T21:58:00-04:00",
+    "video": "videos/teo3d/poco-da-luz-tiktok.mp4"
+   }
   }
  ],
  "vozes": {

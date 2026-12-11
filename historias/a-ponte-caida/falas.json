@@ -247,6 +247,103 @@
     "personagem": "RAFA",
     "texto": "Conto agora, ou espero o sol? Comenta uma palavra: *CONTA ou CALA*."
    }
+  ],
+  "4": [
+   {
+    "cena": 1,
+    "personagem": "RAFA",
+    "texto": "Segui quem *cortou a ponte*."
+   },
+   {
+    "cena": 2,
+    "personagem": "RAFA",
+    "texto": "Ela cortou a corda da ponte."
+   },
+   {
+    "cena": 3,
+    "personagem": "RAFA",
+    "texto": "A Marina é jornalista."
+   },
+   {
+    "cena": 4,
+    "personagem": "RAFA",
+    "texto": "Escolhi: *subir*."
+   },
+   {
+    "cena": 5,
+    "personagem": "CELIA",
+    "texto": "Pisa *onde eu piso*."
+   },
+   {
+    "cena": 6,
+    "personagem": "MARINA",
+    "texto": "Você podia ter me deixado, *Rafa*."
+   },
+   {
+    "cena": 7,
+    "personagem": "RAFA",
+    "texto": "Eu trouxe vocês. *Eu levo de volta*."
+   },
+   {
+    "cena": 8,
+    "personagem": "RAFA",
+    "texto": "No caderno, ela riscou uma linha."
+   },
+   {
+    "cena": 9,
+    "personagem": "JUNIOR",
+    "texto": "Escorreguei! *Segura!*"
+   },
+   {
+    "cena": 10,
+    "personagem": "RAFA",
+    "texto": "Quem segurou foi *a Dona Célia*."
+   },
+   {
+    "cena": 11,
+    "personagem": "RAFA",
+    "texto": "Lá embaixo, o alarme do meu carro *disparou sozinho*."
+   },
+   {
+    "cena": 12,
+    "personagem": "CELIA",
+    "texto": "Não é ladrão. É a *terra andando*."
+   },
+   {
+    "cena": 13,
+    "personagem": "RAFA",
+    "texto": "Você diria que era *vento*."
+   },
+   {
+    "cena": 14,
+    "personagem": "RAFA",
+    "texto": "Mas o chão tremeu *trinta e oito segundos*."
+   },
+   {
+    "cena": 15,
+    "personagem": "RAFA",
+    "texto": "A lanterna *apagou*."
+   },
+   {
+    "cena": 16,
+    "personagem": "RAFA",
+    "texto": "Escuro *total*."
+   },
+   {
+    "cena": 17,
+    "personagem": "CELIA",
+    "texto": "Eu já vi isso uma vez. *Confia em mim*."
+   },
+   {
+    "cena": 18,
+    "personagem": "RAFA",
+    "texto": "O celular do Júnior achou *uma barra de sinal*."
+   },
+   {
+    "cena": 19,
+    "personagem": "RAFA",
+    "texto": "Sigo a Dona Célia no escuro, ou desço sozinho até o rádio do carro? Comenta uma palavra: *CONFIA ou RIO*."
+   }
   ]
  }
 }

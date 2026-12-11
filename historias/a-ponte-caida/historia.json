@@ -1043,7 +1043,553 @@
    "status": "planejada",
    "ficha": "fabrica/2026-12-11/1152.json",
    "versao_padrao": "A",
-   "resumo": "A (AMARRA): Se a P3 ficou AMARRA (padrão): Rafa amarra a Célia com a corda da ponte; o rio sobe +20 cm; Marina e Rafa se acertam (caderno: 'O guia sabia' → 'O guia ficou'); o alarme do carro dispara do outro lado; tremor de 38 s; pedras e água; a Célia pede 'eu já vi isso uma vez'; o celular do Júnior acha 1 barra só no alto (200 m). Votação CONFIA (confiar → Final A) x RIO (separar → Final B). | B (SOBE): Se a P3 ficou SOBE: o grupo sobe atrás da Célia com a Marina nas costas do Rafa; os dois se acertam (caderno riscado); a Célia segura o Júnior na pedra lisa; o alarme do carro dispara lá embaixo; tremor de 38 s; a lanterna morre; a Célia: 'confia em mim'; 1 barra de sinal a 80 m. Votação CONFIA x RIO."
+   "resumo": "A (AMARRA): Se a P3 ficou AMARRA (padrão): Rafa amarra a Célia com a corda da ponte; o rio sobe +20 cm; Marina e Rafa se acertam (caderno: 'O guia sabia' → 'O guia ficou'); o alarme do carro dispara do outro lado; tremor de 38 s; pedras e água; a Célia pede 'eu já vi isso uma vez'; o celular do Júnior acha 1 barra só no alto (200 m). Votação CONFIA (confiar → Final A) x RIO (separar → Final B). | B (SOBE): Se a P3 ficou SOBE: o grupo sobe atrás da Célia com a Marina nas costas do Rafa; os dois se acertam (caderno riscado); a Célia segura o Júnior na pedra lisa; o alarme do carro dispara lá embaixo; tremor de 38 s; a lanterna morre; a Célia: 'confia em mim'; 1 barra de sinal a 80 m. Votação CONFIA x RIO.",
+   "script": {
+    "cover_text": "Amarrei a Dona Célia",
+    "faixa": "PARTE 4 · O chão tremeu",
+    "banner": {
+     "remetente": "RELÓGIO DA DONA CÉLIA · 21:04",
+     "titulo": "CHUVA · 71 mm",
+     "instrucao": "Encosta: deslizando.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "placar": {
+     "cor": [
+      40,
+      140,
+      70
+     ]
+    },
+    "etiquetas_fixas": true,
+    "opcoes": [
+     "CONFIA: soltar/seguir a Dona Célia morro acima até o sinal (confiar em quem cortou a ponte)",
+     "RIO: atravessar o rio sozinho até o rádio do carro (rio +1 m, encosta andando)"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "CELIA",
+      "eyes": "arregalado",
+      "mouth": "o"
+     },
+     {
+      "ref": "RAFA",
+      "brows": "bravo",
+      "mouth": "o"
+     }
+    ],
+    "palavra_A": "CONFIA",
+    "palavra_B": "RIO",
+    "chamada": "Manda pra quem sempre fica com o pé atrás",
+    "aviso_fim": "Ative as notificações pra não perder",
+    "cartao_escolha": {
+     "a": "CONFIA",
+     "b": "RIO",
+     "pergunta": "COMENTA UMA PALAVRA",
+     "palavra": true,
+     "v7": "tela dividida: A vermelho 'CONFIA' / B azul 'RIO' + 'COMENTA UMA PALAVRA'",
+     "v13": "caixa de comentário com 'CONFIA' sendo digitado e o botão Publicar tocado (1–1,5 s); sem números nem perfis falsos"
+    },
+    "caption": "Amarrei quem cortou a ponte. Aí o chão tremeu 38 segundos. 🌧️🌉\nA Ponte Caída · Parte 4 · história de sobrevivência em partes onde VOCÊ decide\n\nO que o Rafa faz agora?\n✍️ CONFIA: solta a Dona Célia e sobe 200 m atrás dela até o sinal, confiando em quem cortou a ponte\n✍️ RIO: o Rafa atravessa sozinho o rio, 1 m acima do normal, até o rádio do carro\nComenta uma palavra: CONFIA ou RIO 👇 A mais comentada decide a Parte 5.\n\nManda pra quem sempre fica com o pé atrás 👀\n\nSegue @mundoemhistorias pra não perder a Parte 5 🔔\n\n#suspense #sobrevivencia #historiaempartes",
+    "scenes": [
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CORDA · DA PONTE",
+        "x": 540,
+        "y": 1150,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Amarrei a *Dona Célia*.",
+      "v8": "71 mm do banner entra como contador que gira até 71 (tic)"
+     },
+     {
+      "bg": "ponte",
+      "bg_params": {
+       "hora": "noite",
+       "quebrada": true,
+       "neblina": true
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CORDA · CORTADA PELA CÉLIA",
+        "x": 540,
+        "y": 1100,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Ela cortou a corda da ponte.",
+      "hold": -0.3
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "pan_r",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "MARINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "look": -1
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CRACHÁ · IMPRENSA",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "A Marina é jornalista.",
+      "hold": -0.3
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado"
+       }
+      ],
+      "text": "Escolhi: *amarrar*.",
+      "hold": -0.3,
+      "v6": "fato da escolha (P3 teve 0 votos, <5: sem % nem contagem)"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "MÃOS · AMARRADAS · COM A CORDA DELA",
+        "x": 540,
+        "y": 860,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CELIA",
+        "texto": "Amarrada, eu *não salvo ninguém*."
+       }
+      ],
+      "placar": "21:04 · LANTERNA 6%"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "JUNIOR",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "RAFA",
+        "x": 0.72,
+        "scale": 0.95,
+        "look": -1
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JUNIOR",
+        "texto": "Ela *cortou a ponte*, Rafa!"
+       }
+      ]
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true,
+       "neblina": true
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "RIO · +90 cm",
+        "x": 540,
+        "y": 1300,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "O rio subiu mais *vinte centímetros*.",
+      "placar": "21:09 · LANTERNA 5%",
+      "sinal_errado": 1
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MARINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "look": -1
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TORNOZELO · ROXO",
+        "x": 540,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MARINA",
+        "texto": "Você podia ter fugido, *Rafa*."
+       }
+      ]
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "RAFA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "RAFA",
+        "texto": "Eu trouxe vocês. *Eu levo de volta*."
+       }
+      ]
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "prop": {
+       "type": "lista",
+       "title": "CADERNO · MARINA",
+       "lines": [
+        "Ponte: laudo VENCIDO",
+        "!~~O guia sabia.~~",
+        "O guia ficou."
+       ]
+      },
+      "v10": "a linha 'O guia sabia.' é riscada em vermelho e 'O guia ficou.' é escrita ao vivo em verde, letra por letra",
+      "text": "Ela riscou uma linha do caderno.",
+      "placar": "21:14 · LANTERNA 5%"
+     },
+     {
+      "bg": "ponte",
+      "bg_params": {
+       "hora": "noite",
+       "quebrada": true,
+       "chuva": true,
+       "alerta": true
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "MEU CARRO · ALARME · DO OUTRO LADO",
+        "x": 540,
+        "y": 1100,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Do outro lado, o alarme do meu carro *disparou sozinho*.",
+      "placar": "21:18 · LANTERNA 4%",
+      "sinal_errado": 2
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CELIA",
+        "texto": "Não é ladrão. É a *terra andando*."
+       }
+      ]
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "JUNIOR",
+        "x": 0.5,
+        "scale": 0.95,
+        "look": -1
+       }
+      ],
+      "text": "Você diria que era *vento*.",
+      "v11": "Você... (comum)"
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "RELÓGIO DA CÉLIA · 21:22",
+       "lines": [
+        "Chuva: 71 mm",
+        "!Tremor: 38 s"
+       ]
+      },
+      "text": "Mas o chão tremeu *trinta e oito segundos*.",
+      "placar": "21:22 · LANTERNA 4%",
+      "sinal_errado": 3,
+      "v11": "Mas... (exceção)"
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "PEDRAS · ROLANDO",
+        "x": 540,
+        "y": 1250,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Pedras.",
+      "martelo": true
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "ÁGUA · NO PÉ DA MARINA",
+        "x": 540,
+        "y": 1250,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Água.",
+      "martelo": true
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "fechado",
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CELIA",
+        "texto": "Eu já vi isso uma vez. *Por favor*."
+       }
+      ],
+      "v5": "vulnerabilidade: a Célia, amarrada, pede baixinho (o porquê fica para a P5)"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "CELULAR DO JÚNIOR · 4%",
+       "lines": [
+        "Sinal: 1 barra",
+        "!Só no alto da pedra · 200 m"
+       ]
+      },
+      "text": "E o celular do Júnior achou *uma barra de sinal*.",
+      "placar": "21:29 · LANTERNA 3%"
+     },
+     {
+      "bg": "floresta_noite",
+      "bg_params": {
+       "hora": "noite",
+       "chuva": true
+      },
+      "cam": "zoom_rosto",
+      "foco_em": "CELIA",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "CELIA",
+        "x": 0.3,
+        "scale": 0.9,
+        "eyes": "arregalado"
+       },
+       {
+        "ref": "RAFA",
+        "x": 0.72,
+        "scale": 0.9,
+        "look": -1,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "A · CONFIA · solta a Célia · 200 m acima",
+        "x": 540,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · RIO · sozinho até o rádio · +1 m",
+        "x": 540,
+        "y": 980,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "placar": "21:31 · LANTERNA 3%",
+      "text": "Solto quem cortou a ponte, ou atravesso o rio sozinho? Comenta uma palavra: *CONFIA ou RIO*."
+     }
+    ]
+   }
   },
   {
    "n": 5,

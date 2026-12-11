@@ -24,6 +24,8 @@ O que dá para pôr no roteiro (tudo opcional; sem esses campos o vídeo sai igu
       -> V2 (regra do dono 1/12): PLACAR FIXO no topo (pílula pequena logo abaixo do título da parte), com o
          prazo/lugar/hora da história. A cena sem "placar" herda o valor da anterior; não aparece na cena 1
          (banner do gancho) nem nas cenas "anteriormente". Mesmo estilo em todas as partes (historia.json > placar).
+  V13 (cartão demonstrado): python3 tools/sobreposicoes.py cta <entrada.mp4> <saida.mp4> <PALAVRA> <inicio_do_cartao>
+      -> caixa de comentário com a palavra digitada letra a letra + "Publicar" tocado, sobre o cartão dividido.
   script.sem_total = true -> selo do topo "PARTE N" sem o "/6".
   cena.cam = "shake" / "zoom_tremido" já fazem o tremor (R3) no motor.
 Funções soltas (banner_img, etiqueta_img, cartao_escolha_img) também servem para cartazes.
@@ -226,6 +228,56 @@ def cartao_palavra_img(a, b, pergunta="COMENTA UMA PALAVRA"):
     return im
 
 
+def cta_digitando_img(palavra, k, tocado=False):
+    """V13 (regra do dono 10/12): caixa de comentário com as k primeiras letras da palavra digitadas e o botão
+    'Publicar' (aceso quando tocado=True, com um toque). Sem números nem perfis. Transparente fora da caixa;
+    feita para o espaço entre a palavra e o "OU" do cartão dividido (y ~1238–1348)."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    x0, y0, x1, y1 = 90, 1238, W - 90, 1348
+    d.rounded_rectangle([x0 + 6, y0 + 8, x1 + 6, y1 + 8], 60, fill=(0, 0, 0, 120))
+    d.rounded_rectangle([x0, y0, x1, y1], 60, fill=(255, 255, 255, 255), outline=(30, 30, 30), width=4)
+    f = _f(engine.MONT, 54, True)
+    txt = palavra.upper()[:k]
+    cy = (y0 + y1) // 2
+    if txt:
+        d.text((x0 + 50, cy), txt, font=f, fill=(20, 20, 20), anchor="lm")
+        cx = x0 + 50 + f.getlength(txt) + 6
+    else:
+        d.text((x0 + 50, cy), "Adicione um comentário...", font=_f(engine.MONT, 40), fill=(150, 150, 150), anchor="lm")
+        cx = x0 + 48
+    if not tocado:
+        d.line([(cx, cy - 30), (cx, cy + 30)], fill=(30, 120, 240), width=5)
+    bx0, bx1 = x1 - 270, x1 - 22
+    cor = (20, 110, 240) if tocado else (120, 170, 240)
+    d.rounded_rectangle([bx0, y0 + 18, bx1, y1 - 18], 40, fill=cor)
+    d.text(((bx0 + bx1) / 2, cy), "Publicar", font=_f(engine.MONT, 44, True), fill=(255, 255, 255), anchor="mm")
+    if tocado:
+        tx, ty = bx1 - 20, cy + 34
+        d.ellipse([tx - 30, ty - 30, tx + 30, ty + 30], fill=(255, 255, 255, 90), outline=(255, 255, 255), width=4)
+    return im
+
+
+def cta_digitando_video(entrada, saida, palavra, inicio, fps=24):
+    """Põe a V13 por cima de um vídeo pronto: a partir de `inicio` (s, quando o cartão começa) a caixa aparece,
+    a palavra é digitada letra por letra (~0,15 s cada) e o 'Publicar' é tocado; fica até o fim."""
+    import subprocess, tempfile
+    tmp = tempfile.mkdtemp()
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                entrada], capture_output=True, text=True).stdout)
+    n = max(1, int((dur - inicio) * fps))
+    t_dig0, por_letra = 0.35, 0.15
+    t_toque = t_dig0 + por_letra * len(palavra) + 0.25
+    for i in range(n):
+        t = i / fps
+        k = 0 if t < t_dig0 else min(len(palavra), int((t - t_dig0) / por_letra) + 1)
+        cta_digitando_img(palavra, k, t >= t_toque).save(os.path.join(tmp, f"{i:04d}.png"))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", entrada, "-framerate", str(fps), "-itsoffset", str(inicio),
+                    "-i", os.path.join(tmp, "%04d.png"), "-filter_complex",
+                    "[0:v][1:v]overlay=0:0:eof_action=pass[v]", "-map", "[v]", "-map", "0:a?", "-c:a", "copy",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", saida], check=True)
+
+
 def placar_img(texto, cor=(170, 40, 120)):
     """V2: placar fixo no topo (camada W x H), entre o título da parte e o terço de cima. Não cobre rosto nem legenda."""
     key = ("placar", texto, tuple(cor))
@@ -413,6 +465,9 @@ def instalar():
 
 
 if __name__ == "__main__":
+    if sys.argv[1] == "cta":  # V13: python3 tools/sobreposicoes.py cta <entrada.mp4> <saida.mp4> <PALAVRA> <inicio_do_cartao_s>
+        cta_digitando_video(sys.argv[2], sys.argv[3], sys.argv[4], float(sys.argv[5]))
+        sys.exit(0)
     instalar()
     import render_part
     render_part.main(sys.argv[1], int(sys.argv[2]))

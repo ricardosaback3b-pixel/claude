@@ -1,7 +1,7 @@
 {
  "data": "2026-12-11",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12 · V8–V13 10/12",
  "teste_voto_palavra": true,
  "teste_cta_demonstrado": true,
@@ -19,7 +19,7 @@
  "palavra_B": "RIO",
  "versao_depende_de": "votos da P3 (media 18091807280319824): A = AMARRA (amarra/🅰️/A), B = SOBE (sobe/🅱️/B)",
  "observacao": "Votos da P3 lidos em 10/12 ~21:50: 0 AMARRA x 0 SOBE (só o comentário fixado da conta). Padrão A (AMARRA, já registrada como escolha A em historia.json), sem dizer que ninguém votou; a Produção e a Publicação recontam. Elenco travado (Rafa piper:cadu; Célia kokoro:pf_dora 0.88/0.9; Júnior kokoro:pm_alex 1.12/1.06; Marina kokoro:pf_dora 1.02/1.0). Estilo cartela, 1ª pessoa do Rafa. Segue o arco: consequência de AMARRA/SOBE, o deslizamento começa do outro lado (alarme do carro, tremor), Marina e Rafa se acertam. O porquê da Célia (aviso que ninguém ouviu) fica para a P5. CONFIA soma para o Final A, RIO para o Final B; os dois finais são felizes. Gancho de UMA frase curta (≤1,5 s; APRENDIZADOS: o gancho longo do Apagão P2 teve o pior pulo). ANTERIORMENTE com 3 cenas, hold -0.3 (≤4 s). Renderizar com python3 tools/sobreposicoes.py (banner, placar, etiquetas, ANTERIORMENTE, cartão dividido). Sem comentário destaque para 11/12|1152 (comentarios_destaque.json vazio): sem balão; faixa final V14 obrigatória.",
- "contexto_antes_do_pedido": "pedido em ~45 s de ~50 s (só a escolha da última cena)",
+ "contexto_antes_do_pedido": "pedido em ~45 s de ~48 s (só a escolha na última cena + cartão); série sem META",
  "anteriormente": {
   "ativo": true,
   "cenas": [
@@ -33,7 +33,10 @@
  "comentario_destaque": null,
  "faixa_final": true,
  "proxima_parte": "P5 seg 14/12 17:52",
- "problemas": [],
+ "problemas": [
+  "Aviso (não erro): 116 palavras faladas, abaixo de 190 (permitido pela R6; duração 48 s).",
+  "Faixa V14 cobre a legenda da última fala por 2,5 s (mesmo padrão da Linda P4, aprovada no CQ)."
+ ],
  "versoes": {
   "A": {
    "resumo": "Se a P3 ficou AMARRA (padrão): Rafa amarra a Célia com a corda da ponte; o rio sobe +20 cm; Marina e Rafa se acertam (caderno: 'O guia sabia' → 'O guia ficou'); o alarme do carro dispara do outro lado; tremor de 38 s; pedras e água; a Célia pede 'eu já vi isso uma vez'; o celular do Júnior acha 1 barra só no alto (200 m). Votação CONFIA (confiar → Final A) x RIO (separar → Final B).",
@@ -278,7 +281,7 @@
        {
         "texto": "MÃOS · AMARRADAS · COM A CORDA DELA",
         "x": 540,
-        "y": 800,
+        "y": 860,
         "cor": [
          200,
          20,
@@ -623,7 +626,7 @@
        {
         "texto": "A · CONFIA · solta a Célia · 200 m acima",
         "x": 540,
-        "y": 720,
+        "y": 820,
         "cor": [
          200,
          20,
@@ -633,7 +636,7 @@
        {
         "texto": "B · RIO · sozinho até o rádio · +1 m",
         "x": 540,
-        "y": 880,
+        "y": 980,
         "cor": [
          30,
          90,
@@ -645,6 +648,21 @@
       "text": "Solto quem cortou a ponte, ou atravesso o rio sozinho? Comenta uma palavra: *CONFIA ou RIO*."
      }
     ]
+   },
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/parte4A.mp4",
+   "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/capa4A.jpg",
+   "duracao": "48.2",
+   "cartao_inicio_s": 45.3,
+   "estilo_v1_v7": {
+    "V1": "ok (etiqueta/objeto em quase toda cena: corda, crachá, rio +90 cm, caderno, alarme, relógio 71 mm/38 s, celular 1 barra)",
+    "V2": "ok (placar HH:MM · LANTERNA N% a partir da cena 5)",
+    "V3": "ok (frases-martelo + 3 sinais de algo errado)",
+    "V4": "ok (caderno riscado; alarme do carro)",
+    "V5": "ok ('Eu já vi isso uma vez.' antes da escolha)",
+    "V6": "ok (P3 com 0 votos: só o fato da escolha, sem %)",
+    "V7": "ok (CONFIA x RIO, cartão dividido, última frase com Comenta uma palavra)",
+    "V13": "ok (CONFIA digitado + Publicar tocado sobre o cartão; nova função cta em tools/sobreposicoes.py)",
+    "aplicado": "aplicado"
    }
   },
   "B": {
@@ -889,7 +907,7 @@
        {
         "texto": "TRILHA · 200 m · SUBINDO",
         "x": 540,
-        "y": 800,
+        "y": 860,
         "cor": [
          200,
          20,
@@ -1247,7 +1265,7 @@
        {
         "texto": "A · CONFIA · 80 m no escuro com ela",
         "x": 540,
-        "y": 720,
+        "y": 820,
         "cor": [
          200,
          20,
@@ -1257,7 +1275,7 @@
        {
         "texto": "B · RIO · desce sozinho até o rádio",
         "x": 540,
-        "y": 880,
+        "y": 980,
         "cor": [
          30,
          90,
@@ -1269,6 +1287,21 @@
       "text": "Sigo a Dona Célia no escuro, ou desço sozinho até o rádio do carro? Comenta uma palavra: *CONFIA ou RIO*."
      }
     ]
+   },
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/parte4B.mp4",
+   "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-ponte-caida/capa4B.jpg",
+   "duracao": "48.7",
+   "cartao_inicio_s": 45.8,
+   "estilo_v1_v7": {
+    "V1": "ok (etiqueta/objeto em quase toda cena: corda, crachá, rio +90 cm, caderno, alarme, relógio 71 mm/38 s, celular 1 barra)",
+    "V2": "ok (placar HH:MM · LANTERNA N% a partir da cena 5)",
+    "V3": "ok (frases-martelo + 3 sinais de algo errado)",
+    "V4": "ok (caderno riscado; alarme do carro)",
+    "V5": "ok ('Eu já vi isso uma vez.' antes da escolha)",
+    "V6": "ok (P3 com 0 votos: só o fato da escolha, sem %)",
+    "V7": "ok (CONFIA x RIO, cartão dividido, última frase com Comenta uma palavra)",
+    "V13": "ok (CONFIA digitado + Publicar tocado sobre o cartão; nova função cta em tools/sobreposicoes.py)",
+    "aplicado": "aplicado"
    }
   }
  },
@@ -1276,5 +1309,15 @@
   "postado_em": "2026-12-11T07:19:00-03:00",
   "imagem": "videos/a-ponte-caida/embreve4.jpg",
   "media_id": "18115607615233610"
- }
+ },
+ "produzido_em": "2026-12-11T12:04:37Z",
+ "votos_parcial": {
+  "A": 0,
+  "B": 0,
+  "lido_em": "2026-12-11T12:00Z",
+  "obs": "P3 (18091807280319824): só o comentário fixado da conta; nada a responder. Padrão A (AMARRA)."
+ },
+ "regras_virais": "Roteiro do Planejamento mantido (já cumpre 1–8 e R1–R8: banner 71 mm em 0,0 s, falas curtas, câmera em movimento, placar/relógio em 9+ cenas, celular/caderno, virada da Célia, CONFIA x RIO com custo, Manda pra quem...). Produção: etiquetas da escolha e das mãos amarradas descidas para não ficarem sob o @; V13 demonstrado; faixa V14 nos 2,5 s antes do cartão.",
+ "estilo_v1_v7": "aplicado (ver versoes.X.estilo_v1_v7)",
+ "folha_conferida": "A e B: bocas/olhos ok, banner, ANTERIORMENTE sépia, placar, etiquetas, caderno V10, celulares e cartão legíveis."
 }

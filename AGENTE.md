@@ -402,6 +402,13 @@ COMO RODAR UM KIT: `KIT=skills/<nome>/kit; [ -d "$KIT/node_modules/three" ] || b
 ### Explicativo (kurzgesagt / stick-figure / explainroo)
 45–75 s, 120–190 palavras. "Por que ___?" ou "Como funciona ___?" — tema do dia a dia ou ciência que NUNCA saiu em estado.json > formatos > explicativo nem em 3d/estado3d.json > explicativos (Téo Explica). Estrutura: fato surpreendente com número em 0,0 s → o problema → passo a passo (3–5 passos, cada um com imagem própria e etiqueta) → "É por isso que…" → recapitulando em 1 frase → "Manda pra quem…". Escolha o kit pelo tema (tabela acima) e alterne entre os três ao longo das semanas.
 
+### Termos técnicos e pesquisa nos explicativos (regra do dono, 11/12/2026 à noite; vale para Explicativo 2D, Construção em blocos e Téo Explica)
+Pedido do dono, com um vídeo de referência: "usa termos técnicos para explicar para as pessoas leigas... quero que você utilize termos técnicos e que pesquise antes... ache tudo certinho para construir o que você quer no vídeo". Siga as regras E18–E22 de 3d/ESTILO.md (seção TÉO EXPLICA) também nos explicativos 2D:
+- PESQUISA OBRIGATÓRIA antes do pré-roteiro (Planejamento) e conferida de novo na Produção: 6–10 buscas em fontes técnicas brasileiras; cada termo com o nome exato usado no Brasil, confirmado em 2 fontes; tabela "termo | o que faz | problema que resolve | número | fonte 1 | fonte 2" gravada na ficha em "pesquisa". Termo sem 2 fontes sai do vídeo.
+- Estrutura: "Se você [jeito óbvio], [dá errado]" → corrente "Então você [solução em palavras leigas]" → "Esse/Essa é o/a [TERMO]" (cartão amarelo grande) → "Mas [problema novo]" + refrão de fracasso igual em todo o vídeo + rebobinar → 1–2 "É por isso que [algo que a pessoa já viu na rua]" → fecho em lista → "Parabéns, você construiu ___".
+- No 2D curto (45–75 s): 4–6 termos. O QC confere cada termo e número contra a tabela da ficha; termo errado ou sem fonte = corrigir antes de aprovar.
+- Tema da referência proibido (casa em morro/encosta e suas soluções); só a técnica.
+
 ### Construção em blocos com o Minecraft (regra do dono, 11/12/2026 à noite)
 Pedido do dono: "quero que alguns vídeos de construção usem esse formato do Minecraft por causa da animação legal... de coisas mais quadradas; não um avião, porque ficaria muito diferente". (A animação é da própria skill `skills/minecraft`, em three.js, não do Blender.)
 - QUANDO USAR: o tema é COMO SE CONSTRÓI ou COMO FUNCIONA uma coisa de formas retas e quadradas, que fica reconhecível em blocos: prédios, arranha-céus, casas, castelos, muralhas, torres, faróis, pontes retas, pirâmides, templos, represas/barragens, estádios, túneis, metrô, portos com contêineres, armazéns, silos, eclusas, fornos, poços, labirintos, cidades vistas de cima.

@@ -309,10 +309,10 @@
     }
   ],
   "cronograma_semanal": {
-    "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12) · 7/12 21:47: plano de ter 8/12 = só Téo 3D 21:52 (sem ficha 2D) · 8/12 21:47: plano de qua 9/12 (conto A Carta da Quarta Série conferido; Apagão P2: a voz vai atrás da Cida, regra nº 4) · 9/12 21:47: plano de qui 10/12 (Linda P4: Davi entra, o bolo do casamento é a receita da Tati; VERDADE x FESTA; P3 0 votos → padrão A) · 10/12 21:47: plano de sex 11/12 (Ponte P4 CONFIA x RIO, P3 0 votos → padrão AMARRA; ESTREIA Trancado no Shopping P1 ESCADA x DUTO, estilo cartela) · 11/12 12h (dono): metade dos horários 2D vira HISTÓRIA DE CIVILIZAÇÃO de uma parte só (entender a civilização ou fugir dela), alternando com as séries a partir de sáb 12/12; nenhuma série nova em partes; séries terminam até 2027-01-08",
+    "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12) · 7/12 21:47: plano de ter 8/12 = só Téo 3D 21:52 (sem ficha 2D) · 8/12 21:47: plano de qua 9/12 (conto A Carta da Quarta Série conferido; Apagão P2: a voz vai atrás da Cida, regra nº 4) · 9/12 21:47: plano de qui 10/12 (Linda P4: Davi entra, o bolo do casamento é a receita da Tati; VERDADE x FESTA; P3 0 votos → padrão A) · 10/12 21:47: plano de sex 11/12 (Ponte P4 CONFIA x RIO, P3 0 votos → padrão AMARRA; ESTREIA Trancado no Shopping P1 ESCADA x DUTO, estilo cartela) · 11/12 12h (dono): metade dos horários 2D vira HISTÓRIA DE CIVILIZAÇÃO de uma parte só (entender a civilização ou fugir dela), alternando com as séries a partir de sáb 12/12; nenhuma série nova em partes; séries terminam até 2027-01-08 · 11/12 12h40 (dono): SEGUNDA 17:52 vira TÉO EXPLICA (vídeo explicativo 3D semanal, fora da fábrica) a partir de 14/12; segunda sem post 2D; calendário refeito",
     "posts": {
       "seg": [
-        "17:52 série 2D"
+        "17:52 TÉO EXPLICA 3D (fora da fábrica) a partir de 14/12; sem post 2D e sem ficha"
       ],
       "ter": [
         "21:52 Téo 3D (fora da fábrica) a partir de 8/12; sem post 2D"
@@ -340,7 +340,7 @@
         "21:52 Téo 3D (fora da fábrica)"
       ]
     },
-    "regra": "Horário de Brasília; nunca 08:52 nem 20:52. Séries 2D em RODÍZIO: nunca a mesma série em 2 posts 2D seguidos nem 2 vezes no mesmo dia. Estreias espalhadas (~1 a cada 6 dias); finais nunca vários no mesmo dia. Parte que falhar vai para o próximo post livre e o rodízio anda (atualizar 'calendario'). ANTERIORMENTE obrigatório nas partes 2+; chamada final 'Segue pra não perder a Parte N+1' (nunca 'em até 24h'/'amanhã' sem o calendário confirmar). Linda termina na P6 (19/12). TERÇA VIRA 3D (dono, 2/12; antecipado pelo dono em 7/12 para valer já): a partir de ter 8/12 nenhuma terça tem post 2D nem ficha (17:52 sai; entra Téo 3D 21:52, feito fora da fábrica pelas tarefas 'Téo 3D · Produzir/Publicar'); Téo sai 3x/semana (ter, qui, dom 21:52); as séries 2D continuam em rodízio nos outros horários; nunca planejar 2D na terça. Téo 3D: sem ficha, sem personagens nem nome 'Téo' no 2D. CIVILIZAÇÃO (dono, 11/12): a partir de 12/12 os horários 2D alternam 1 história de civilização de uma parte só ('historia': 'civilizacao' no calendário) e 1 parte de série; quando as séries acabarem, todo horário 2D vira civilização.",
+    "regra": "Horário de Brasília; nunca 08:52 nem 20:52. Séries 2D em RODÍZIO: nunca a mesma série em 2 posts 2D seguidos nem 2 vezes no mesmo dia. Estreias espalhadas (~1 a cada 6 dias); finais nunca vários no mesmo dia. Parte que falhar vai para o próximo post livre e o rodízio anda (atualizar 'calendario'). ANTERIORMENTE obrigatório nas partes 2+; chamada final 'Segue pra não perder a Parte N+1' (nunca 'em até 24h'/'amanhã' sem o calendário confirmar). Linda termina na P6 (19/12). TERÇA VIRA 3D (dono, 2/12; antecipado pelo dono em 7/12 para valer já): a partir de ter 8/12 nenhuma terça tem post 2D nem ficha (17:52 sai; entra Téo 3D 21:52, feito fora da fábrica pelas tarefas 'Téo 3D · Produzir/Publicar'); Téo sai 3x/semana (ter, qui, dom 21:52); as séries 2D continuam em rodízio nos outros horários; nunca planejar 2D na terça. Téo 3D: sem ficha, sem personagens nem nome 'Téo' no 2D. CIVILIZAÇÃO (dono, 11/12): a partir de 12/12 os horários 2D alternam 1 história de civilização de uma parte só ('historia': 'civilizacao' no calendário) e 1 parte de série; quando as séries acabarem, todo horário 2D vira civilização. SEGUNDA VIRA TÉO EXPLICA (dono, 11/12): a partir de seg 14/12 nenhuma segunda tem post 2D nem ficha; às 17:52 sai o explicativo 3D do Téo (tarefas próprias).",
     "por_que": "Insights até 30/11: Partes 1 rendem 1.4–1.6 mil views e partes 2+ 129–315 → estreias espalhadas; alcance de não seguidores ~0 em dia sem post → todo dia tem post; público quase todo de não seguidores e horário não explicou desempenho → distância entre partes pesa pouco com ANTERIORMENTE; finais sem alcance extra → finais espalhados.",
     "ativas": [
       "linda-ate-sabado",
@@ -538,9 +538,9 @@
       },
       "2026-12-14": {
         "17:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 3 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "teo-explica",
+          "parte": null,
+          "obs": "TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha"
         }
       },
       "2026-12-15": {
@@ -557,15 +557,15 @@
           "obs": "conto (criado na véspera)"
         },
         "17:52": {
-          "historia": "apagao-as-21h07",
-          "parte": 3
+          "historia": "civilizacao",
+          "parte": 1,
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 3 (criada na véspera pelo Planejamento; regra do dono 11/12)"
         }
       },
       "2026-12-17": {
         "17:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 4 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "apagao-as-21h07",
+          "parte": 3
         },
         "21:52": {
           "historia": "teo-3d",
@@ -575,19 +575,20 @@
       },
       "2026-12-18": {
         "11:52": {
-          "historia": "linda-ate-sabado",
-          "parte": 5
-        },
-        "17:52": {
           "historia": "civilizacao",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 5 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 4 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+        },
+        "17:52": {
+          "historia": "linda-ate-sabado",
+          "parte": 5
         }
       },
       "2026-12-19": {
         "11:52": {
-          "historia": "a-ponte-caida",
-          "parte": 5
+          "historia": "civilizacao",
+          "parte": 1,
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 5 (criada na véspera pelo Planejamento; regra do dono 11/12)"
         },
         "14:52": {
           "historia": "conto",
@@ -595,20 +596,19 @@
           "obs": "conto (criado na véspera)"
         },
         "17:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 6 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "a-ponte-caida",
+          "parte": 5
         }
       },
       "2026-12-20": {
         "11:52": {
-          "historia": "trancado-no-shopping",
-          "parte": 2
-        },
-        "17:52": {
           "historia": "civilizacao",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 7 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 6 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+        },
+        "17:52": {
+          "historia": "trancado-no-shopping",
+          "parte": 2
         },
         "21:52": {
           "historia": "teo-3d",
@@ -618,8 +618,9 @@
       },
       "2026-12-21": {
         "17:52": {
-          "historia": "o-teleferico-parou",
-          "parte": 5
+          "historia": "teo-explica",
+          "parte": null,
+          "obs": "TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha"
         }
       },
       "2026-12-22": {
@@ -638,14 +639,13 @@
         "17:52": {
           "historia": "civilizacao",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 8 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 7 (criada na véspera pelo Planejamento; regra do dono 11/12)"
         }
       },
       "2026-12-24": {
         "17:52": {
-          "historia": "ultimo-onibus",
-          "parte": 6,
-          "obs": "FINAL"
+          "historia": "o-teleferico-parou",
+          "parte": 5
         },
         "21:52": {
           "historia": "teo-3d",
@@ -657,18 +657,19 @@
         "11:52": {
           "historia": "civilizacao",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 9 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 8 (criada na véspera pelo Planejamento; regra do dono 11/12)"
         },
         "17:52": {
-          "historia": "apagao-as-21h07",
-          "parte": 4
+          "historia": "ultimo-onibus",
+          "parte": 6,
+          "obs": "FINAL"
         }
       },
       "2026-12-26": {
         "11:52": {
           "historia": "civilizacao",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 10 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 9 (criada na véspera pelo Planejamento; regra do dono 11/12)"
         },
         "14:52": {
           "historia": "conto",
@@ -676,19 +677,18 @@
           "obs": "conto (criado na véspera)"
         },
         "17:52": {
-          "historia": "linda-ate-sabado",
-          "parte": 6,
-          "obs": "FINAL"
+          "historia": "apagao-as-21h07",
+          "parte": 4
         }
       },
       "2026-12-27": {
         "11:52": {
           "historia": "civilizacao",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 11 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 10 (criada na véspera pelo Planejamento; regra do dono 11/12)"
         },
         "17:52": {
-          "historia": "a-ponte-caida",
+          "historia": "linda-ate-sabado",
           "parte": 6,
           "obs": "FINAL"
         },
@@ -700,9 +700,9 @@
       },
       "2026-12-28": {
         "17:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 12 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "teo-explica",
+          "parte": null,
+          "obs": "TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha"
         }
       },
       "2026-12-29": {
@@ -719,15 +719,16 @@
           "obs": "conto (criado na véspera)"
         },
         "17:52": {
-          "historia": "trancado-no-shopping",
-          "parte": 3
+          "historia": "civilizacao",
+          "parte": 1,
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 11 (criada na véspera pelo Planejamento; regra do dono 11/12)"
         }
       },
       "2026-12-31": {
         "17:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 13 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "a-ponte-caida",
+          "parte": 6,
+          "obs": "FINAL"
         },
         "21:52": {
           "historia": "teo-3d",
@@ -737,20 +738,20 @@
       },
       "2027-01-01": {
         "11:52": {
-          "historia": "o-teleferico-parou",
-          "parte": 6,
-          "obs": "FINAL"
-        },
-        "17:52": {
           "historia": "civilizacao",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 14 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 12 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+        },
+        "17:52": {
+          "historia": "trancado-no-shopping",
+          "parte": 3
         }
       },
       "2027-01-02": {
         "11:52": {
-          "historia": "apagao-as-21h07",
-          "parte": 5
+          "historia": "civilizacao",
+          "parte": 1,
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 13 (criada na véspera pelo Planejamento; regra do dono 11/12)"
         },
         "14:52": {
           "historia": "conto",
@@ -758,20 +759,20 @@
           "obs": "conto (criado na véspera)"
         },
         "17:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 15 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "o-teleferico-parou",
+          "parte": 6,
+          "obs": "FINAL"
         }
       },
       "2027-01-03": {
         "11:52": {
-          "historia": "trancado-no-shopping",
-          "parte": 4
-        },
-        "17:52": {
           "historia": "civilizacao",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 16 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 14 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+        },
+        "17:52": {
+          "historia": "apagao-as-21h07",
+          "parte": 5
         },
         "21:52": {
           "historia": "teo-3d",
@@ -781,9 +782,9 @@
       },
       "2027-01-04": {
         "17:52": {
-          "historia": "apagao-as-21h07",
-          "parte": 6,
-          "obs": "FINAL"
+          "historia": "teo-explica",
+          "parte": null,
+          "obs": "TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha"
         }
       },
       "2027-01-05": {
@@ -802,13 +803,13 @@
         "17:52": {
           "historia": "civilizacao",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 17 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 15 (criada na véspera pelo Planejamento; regra do dono 11/12)"
         }
       },
       "2027-01-07": {
         "17:52": {
           "historia": "trancado-no-shopping",
-          "parte": 5
+          "parte": 4
         },
         "21:52": {
           "historia": "teo-3d",
@@ -820,12 +821,52 @@
         "11:52": {
           "historia": "civilizacao",
           "parte": 1,
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 16 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+        },
+        "17:52": {
+          "historia": "apagao-as-21h07",
+          "parte": 6,
+          "obs": "FINAL"
+        }
+      },
+      "2027-01-09": {
+        "11:52": {
+          "historia": "civilizacao",
+          "parte": 1,
+          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 17 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+        },
+        "14:52": {
+          "historia": "conto",
+          "parte": 1,
+          "obs": "conto (criado na véspera)"
+        },
+        "17:52": {
+          "historia": "trancado-no-shopping",
+          "parte": 5
+        }
+      },
+      "2027-01-10": {
+        "11:52": {
+          "historia": "civilizacao",
+          "parte": 1,
           "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 18 (criada na véspera pelo Planejamento; regra do dono 11/12)"
         },
         "17:52": {
           "historia": "trancado-no-shopping",
           "parte": 6,
           "obs": "FINAL"
+        },
+        "21:52": {
+          "historia": "teo-3d",
+          "parte": null,
+          "obs": "Téo 3D (fora da fábrica)"
+        }
+      },
+      "2027-01-11": {
+        "17:52": {
+          "historia": "teo-explica",
+          "parte": null,
+          "obs": "TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha"
         }
       }
     }

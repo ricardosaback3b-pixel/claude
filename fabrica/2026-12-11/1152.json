@@ -1,7 +1,7 @@
 {
  "data": "2026-12-11",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "teste": "alerta+POV 25/11 · ANTERIORMENTE 30/11 · V1–V7 2/12 · V8–V13 10/12",
  "teste_voto_palavra": true,
  "teste_cta_demonstrado": true,
@@ -1383,5 +1383,10 @@
    "e": 2
   },
   "motivo": "Banner 71 mm + close do Rafa em 0,0 s; frase 1 \"Amarrei a Dona Célia.\" é conflito pessoal mas o número está só no banner (b=1); ritmo 2–3 s por cena com objeto novo; placar hora/lanterna; final CONFIA x RIO com custo (200 m / rio +1 m) e \"Manda pra quem sempre fica com o pé atrás\"."
- }
+ },
+ "versao_escolhida": "A",
+ "placar": "0 AMARRA x 0 SOBE (padrão A)",
+ "media_id": "18657162016052208",
+ "publicada_em": "2026-12-11T14:55:12.326329Z",
+ "primeiro_comentario_id": "18112099234971725"
 }

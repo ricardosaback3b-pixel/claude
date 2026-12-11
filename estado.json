@@ -256,6 +256,12 @@
    "slug": "linda-ate-sabado",
    "parte": 4,
    "media_id": "17956060872049058"
+  },
+  {
+   "quando": "2026-12-11T14:55:12.326329Z",
+   "slug": "a-ponte-caida",
+   "parte": 4,
+   "media_id": "18657162016052208"
   }
  ],
  "ultimo_estilo": "cartela",
@@ -487,7 +493,9 @@
      "historia": "a-ponte-caida",
      "parte": 4,
      "ficha": "fabrica/2026-12-11/1152.json",
-     "obs": "votação por palavra CONFIA x RIO (padrão A = AMARRA da P3)"
+     "obs": "votação por palavra CONFIA x RIO (padrão A = AMARRA da P3)",
+     "publicado": true,
+     "media_id": "18657162016052208"
     },
     "17:52": {
      "historia": "trancado-no-shopping",

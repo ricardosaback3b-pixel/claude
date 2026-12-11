@@ -1,7 +1,7 @@
 {
  "data": "2026-12-11",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "teste": "alerta+POV 25/11 · V1–V7 · V8–V13 10/12 · estreia no modelo do Ônibus (algo pessoal/família: terno da mãe + 1ª entrevista)",
  "teste_voto_palavra": true,
  "teste_cta_demonstrado": true,
@@ -756,5 +756,13 @@
    "e": 2
   },
   "motivo": "a) banner PORTAS TRAVADAS + rosto + fala em 0,0 s; b) 'Você acordou no provador.' é concreta mas o que está em jogo (terno da mãe, entrevista) só vem nas frases 2–3; c) 18 cortes de ~2,8 s, objeto novo em toda cena, câmera em movimento; d) placar 23:47→23:59 + 'Ele quem?'; e) ESCADA x DUTO com números, as duas arriscadas, 'Manda pra quem sempre fica até a loja fechar'"
+ },
+ "publicado": {
+  "quando": "2026-12-11T20:55:18.113679Z",
+  "versao": "A",
+  "placar": "sem votos (estreia)",
+  "media_id": "18083338700724999",
+  "primeiro_comentario_id": "18104248526544956",
+  "usou_video_pronto": true
  }
 }

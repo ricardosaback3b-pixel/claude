@@ -58,6 +58,12 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Bia** (BIA): desenho `andar_garota_loira`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
 - **Operador** (TONICO): desenho `andar_idoso`, voz `kokoro:pm_santa` pitch 0.94 speed 0.9
 
+## Trancado no Shopping (`trancado-no-shopping`) — estilo `cartela`, ativa
+- **Você** (VOCE): desenho `homem_barba_gravata`, voz `piper:jeff` pitch 1.02 speed 1.04
+- **Jorge** (JORGE): desenho `seguranca`, voz `kokoro:pm_santa` pitch 0.93 speed 0.92
+- **Nando** (NANDO): desenho `entregador`, voz `kokoro:pm_alex` pitch 1.06 speed 1.06
+- **Mãe** (MAE): desenho `enfermeira`, voz `kokoro:pf_dora` pitch 0.98 speed 0.98
+
 ## O Último Ônibus (`ultimo-onibus`) — estilo `andar`, ativa
 - **Lia** (LIA): desenho `andar_adolescente_menina`, voz `kokoro:pf_dora` pitch 1.0 speed 1.0
 - **Seu Ivo** (IVO): desenho `andar_porteiro`, voz `kokoro:pm_santa` pitch 0.94 speed 0.92

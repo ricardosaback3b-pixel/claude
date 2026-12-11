@@ -1,0 +1,663 @@
+{
+ "data": "2026-12-11",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "teste": "alerta+POV 25/11 · V1–V7 · V8–V13 10/12 · estreia no modelo do Ônibus (algo pessoal/família: terno da mãe + 1ª entrevista)",
+ "teste_voto_palavra": true,
+ "teste_cta_demonstrado": true,
+ "criado_em": "2026-12-11T00:50:00Z",
+ "horario": "17:52",
+ "historia": "trancado-no-shopping",
+ "titulo": "Trancado no Shopping",
+ "parte": 1,
+ "votacao": true,
+ "tipo": "votacao",
+ "final": false,
+ "estilo": "cartela",
+ "versao_padrao": "A",
+ "palavra_A": "ESCADA",
+ "palavra_B": "DUTO",
+ "observacao": "ESTREIA (calendário do rodízio: sex 11/12 17:52; P2 qua 16/12 17:52). COM votação por palavra (V7). POV em 2ª pessoa: o VOCÊ quase não aparece (só no gancho, numa reação e na escolha), narrador VOCE. Personagens novos (cartela) e vozes escolhidas agora; travar na 1ª renderização. historia.json já tem o script da P1 (copiado desta ficha), a bíblia, o arco e o placar. Jorge é SÓ voz no rádio nesta parte (nunca mostrar o rosto dele na P1; o final planejado depende de ele não aparecer nas câmeras). Gancho de UMA frase (4 palavras, ≤1,5 s) com banner de alerta e rosto em 0,0 s. Renderizar com python3 tools/sobreposicoes.py. Sem comentário destaque (estreia): sem balão; faixa final V14 obrigatória. Os cenários de shopping usam brecho (loja de roupas com araras e espelho = Loja 214), corredor_predio apagado (corredores/escada) e elevador; se a Produção achar o corredor pobre, pode trocar por estacao_metro só se ficar melhor.",
+ "contexto_antes_do_pedido": "pedido em ~48 s de ~53 s (só a escolha da última cena)",
+ "anteriormente": {
+  "ativo": false,
+  "motivo": "Parte 1"
+ },
+ "comentario_destaque": null,
+ "faixa_final": true,
+ "proxima_parte": "P2 qua 16/12 17:52",
+ "problemas": [],
+ "versoes": {
+  "A": {
+   "resumo": "23:47: você acorda no provador da Loja 214, de terno (6x da sua mãe), com a 1ª entrevista de emprego às 8h; alerta: portas travadas até 6h; passos na escada rolante parada; o rádio do balcão: o segurança Jorge sussurra 'não deixa ele te ver'; o Nando, entregador, está preso no elevador a 6 m, com 2% de bateria; os passos param do lado dele; a planta: ESCADA (6 andares, passa pelo Nando) x DUTO (12 m no escuro).",
+   "banner": {
+    "remetente": "SHOPPING CENTRAL · SEGURANÇA · 23:47",
+    "titulo": "PORTAS TRAVADAS",
+    "instrucao": "Até 6h. Fique onde está.",
+    "cor": [
+     200,
+     20,
+     40
+    ]
+   },
+   "legenda": "Você acordou trancado no provador. E alguém está andando no shopping escuro. 🔦🛍️\nTrancado no Shopping · Parte 1 · história de suspense em partes onde VOCÊ decide\n\nComo você sai?\n✍️ ESCADA: escada de serviço, 6 andares, passando do lado do Nando… e dos passos\n✍️ DUTO: duto de ar, 12 metros no escuro, longe dele\nComenta uma palavra: ESCADA ou DUTO 👇 A mais comentada decide a Parte 2.\n\nManda pra quem sempre fica até a loja fechar 👀\n\nSegue @mundoemhistorias pra não perder a Parte 2 🔔\n\n#suspense #historiaempartes #misterio",
+   "palavras": 129,
+   "cenas": 18,
+   "roteiro": [
+    "Você acordou no provador.",
+    "Ainda de terno. O terno que a sua mãe pagou em seis vezes.",
+    "Às oito, a sua primeira entrevista de emprego.",
+    "Aí vieram passos. Na escada rolante parada.",
+    "O rádio do balcão chiou.",
+    "JORGE: Você aí no provador. Não deixa ele te ver.",
+    "VOCE: Ele quem?",
+    "JORGE: Abaixa. Ele tá no seu andar.",
+    "NANDO: Socorro! Tem alguém aí?",
+    "O Nando, entregador, preso no elevador. Seis metros de você.",
+    "Os passos pararam.",
+    "Do lado do Nando.",
+    "No celular, a última mensagem da sua mãe.",
+    "VOCE: Eu prometi que chegava. De terno inteiro.",
+    "JORGE: Duas saídas. As duas são ruins.",
+    "A escada passa do lado do Nando. E dos passos.",
+    "O duto sai longe dele. Doze metros no escuro.",
+    "Escada, perto do Nando, ou duto, no escuro? Comenta uma palavra: ESCADA ou DUTO."
+   ],
+   "cenarios": [
+    "brecho",
+    "corredor_predio",
+    "elevador",
+    "escuro"
+   ],
+   "momento_zoom_tensao": "gancho (zoom_tremido), passos na escada (shake), rádio, Nando no elevador, martelos 'Os passos pararam.'/'Do lado do Nando.', duto",
+   "cenas_relogio": "placar HH:MM · PORTAS EM XHYY em 8 cenas + agenda 'Faltam 8h13' + banner 23:47",
+   "cena_celular_papel": "agenda da entrevista, rádio canal 3, mensagem da mãe sem resposta, planta do shopping",
+   "placar_v2": "23:47 · PORTAS EM 6H13 → 23:59 · PORTAS EM 6H01",
+   "objetos_v1": "provador 3, etiqueta do terno R$ 289,90, agenda 08:00, escada rolante parada, rádio canal 3, 'VOCÊ · 2º PISO', Nando 2%, elevador 6 m, mensagem da mãe, planta A/B, etiquetas das saídas",
+   "frases_martelo_v3": "Os passos pararam. / Do lado do Nando.",
+   "sinais_errado_v3": "passos na escada parada → passos param → do lado do Nando",
+   "detalhe_v4": "terno R$ 289,90 em 6x da mãe; 'Dorme cedo, filho. Amanhã é o seu dia ❤' sem resposta; Nando com 2% de bateria",
+   "momento_emocional_v5": "'Eu prometi que chegava. De terno inteiro.' logo antes da escolha",
+   "resultado_v6": "não se aplica (Parte 1)",
+   "v8": "23:47 girando no 1º segundo; R$ 289,90; 6 m; 2%",
+   "v11": "não usado (POV já é em 2ª pessoa; o 'Você… Mas' ficaria repetido)",
+   "v13": "cartão final com 'ESCADA' digitado na caixa de comentário",
+   "final": "virada: o segurança que sabe mais (Jorge, só voz no rádio) e os passos parando do lado do Nando; dilema ESCADA x DUTO com números",
+   "gatilho_compartilhar": "Manda pra quem sempre fica até a loja fechar",
+   "cartao_final": "tela dividida A vermelho ESCADA / B azul DUTO + COMENTA UMA PALAVRA (+V13); faixa V14 nos 2,5 s antes do cartão",
+   "capa": {
+    "titulo": "Trancado no Shopping",
+    "parte": "PARTE 1",
+    "cover_text": "Não deixa ele te ver"
+   },
+   "elenco": {
+    "VOCE": "homem_barba_gravata · piper:jeff 1.02/1.04 (narrador, quase não aparece)",
+    "JORGE": "seguranca · kokoro:pm_santa 0.93/0.92 (só a voz no rádio nesta parte)",
+    "NANDO": "entregador · kokoro:pm_alex 1.06/1.06",
+    "MAE": "enfermeira · kokoro:pf_dora 0.98/0.98 (só a mensagem nesta parte)"
+   },
+   "contexto_antes_do_pedido": "pedido só na última cena: ~48 s de ~53 s",
+   "script": {
+    "cover_text": "Não deixa ele te ver",
+    "faixa": "PARTE 1 · Portas travadas até 6h",
+    "banner": {
+     "remetente": "SHOPPING CENTRAL · SEGURANÇA · 23:47",
+     "titulo": "PORTAS TRAVADAS",
+     "instrucao": "Até 6h. Fique onde está.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "placar": {
+     "cor": [
+      60,
+      110,
+      220
+     ]
+    },
+    "etiquetas_fixas": true,
+    "opcoes": [
+     "ESCADA: escada de serviço, 6 andares, passa do lado do Nando e dos passos",
+     "DUTO: duto de ar, 12 m no escuro, longe dele (e longe do Nando)"
+    ],
+    "opcoes_rostos": [
+     {
+      "ref": "NANDO",
+      "eyes": "arregalado",
+      "mouth": "o"
+     },
+     {
+      "ref": "VOCE",
+      "mouth": "o"
+     }
+    ],
+    "palavra_A": "ESCADA",
+    "palavra_B": "DUTO",
+    "chamada": "Manda pra quem sempre fica até a loja fechar",
+    "aviso_fim": "Ative as notificações pra não perder",
+    "cartao_escolha": {
+     "a": "ESCADA",
+     "b": "DUTO",
+     "pergunta": "COMENTA UMA PALAVRA",
+     "palavra": true,
+     "v7": "tela dividida: A vermelho 'ESCADA' / B azul 'DUTO' + 'COMENTA UMA PALAVRA'",
+     "v13": "caixa de comentário com 'ESCADA' sendo digitado e o botão Publicar tocado (1–1,5 s); sem números nem perfis falsos"
+    },
+    "caption": "Você acordou trancado no provador. E alguém está andando no shopping escuro. 🔦🛍️\nTrancado no Shopping · Parte 1 · história de suspense em partes onde VOCÊ decide\n\nComo você sai?\n✍️ ESCADA: escada de serviço, 6 andares, passando do lado do Nando… e dos passos\n✍️ DUTO: duto de ar, 12 metros no escuro, longe dele\nComenta uma palavra: ESCADA ou DUTO 👇 A mais comentada decide a Parte 2.\n\nManda pra quem sempre fica até a loja fechar 👀\n\nSegue @mundoemhistorias pra não perder a Parte 2 🔔\n\n#suspense #historiaempartes #misterio",
+    "scenes": [
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "texto": "LOJA 214 · MODA",
+       "cor": [
+        200,
+        40,
+        60
+       ]
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "VOCE",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PROVADOR 3",
+        "x": 540,
+        "y": 1150,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Você acordou *no provador*.",
+      "v8": "relógio 23:47 entra como contador girando até parar (tic)"
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "texto": "LOJA 214 · MODA",
+       "cor": [
+        200,
+        40,
+        60
+       ],
+       "seed": 2
+      },
+      "cam": "pan_r",
+      "etiquetas": [
+       {
+        "texto": "TERNO · R$ 289,90 · 6x DA SUA MÃE",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Ainda de terno. O terno que a sua mãe pagou *em seis vezes*.",
+      "placar": "23:47 · PORTAS EM 6H13"
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "texto": "LOJA 214 · MODA",
+       "cor": [
+        200,
+        40,
+        60
+       ],
+       "seed": 3
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "AGENDA · AMANHÃ",
+       "lines": [
+        "08:00 · ENTREVISTA",
+        "1º emprego · Av. Central, 900",
+        "!Faltam 8h13"
+       ]
+      },
+      "text": "Às oito, a sua *primeira entrevista de emprego*."
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "ESCADA ROLANTE · PARADA · 2º PISO",
+        "x": 540,
+        "y": 1100,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Aí vieram passos. Na *escada rolante parada*.",
+      "placar": "23:49 · PORTAS EM 6H11",
+      "sinal_errado": 1
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "texto": "LOJA 214 · MODA",
+       "cor": [
+        200,
+        40,
+        60
+       ],
+       "seed": 4
+      },
+      "cam": "zoom_rosto",
+      "etiquetas": [
+       {
+        "texto": "RÁDIO · NO BALCÃO · CANAL 3",
+        "x": 540,
+        "y": 1150,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "O rádio do balcão *chiou*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "RÁDIO · CANAL 3",
+       "lines": [
+        "JORGE · SEGURANÇA",
+        "!Não deixa ele te ver."
+       ]
+      },
+      "linhas": [
+       {
+        "voz": "JORGE",
+        "texto": "Você aí no provador. *Não deixa ele te ver*."
+       }
+      ]
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "texto": "LOJA 214 · MODA",
+       "cor": [
+        200,
+        40,
+        60
+       ],
+       "seed": 5
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "VOCE",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "VOCE",
+        "texto": "Ele *quem*?"
+       }
+      ]
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 3
+      },
+      "cam": "pan_l",
+      "etiquetas": [
+       {
+        "texto": "VOCÊ · 2º PISO",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       },
+       {
+        "texto": "PASSOS · 2º PISO",
+        "x": 540,
+        "y": 1100,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JORGE",
+        "texto": "Abaixa. Ele tá *no seu andar*."
+       }
+      ],
+      "placar": "23:51 · PORTAS EM 6H09"
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "2"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "NANDO",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "NANDO · PRESO · BATERIA 2%",
+        "x": 540,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "NANDO",
+        "texto": "Socorro! *Tem alguém aí?*"
+       }
+      ]
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 5
+      },
+      "cam": "in",
+      "etiquetas": [
+       {
+        "texto": "ELEVADOR · 6 m DE VOCÊ",
+        "x": 540,
+        "y": 1100,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "O Nando, entregador, preso no elevador. *Seis metros de você*.",
+      "placar": "23:53 · PORTAS EM 6H07"
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 7
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "PASSOS · PARARAM",
+        "x": 540,
+        "y": 1100,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Os passos *pararam*.",
+      "martelo": true,
+      "sinal_errado": 2
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "2"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "NANDO",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "text": "Do lado *do Nando*.",
+      "martelo": true,
+      "sinal_errado": 3
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "texto": "LOJA 214 · MODA",
+       "cor": [
+        200,
+        40,
+        60
+       ],
+       "seed": 6
+      },
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "MÃE · 22:58",
+       "lines": [
+        "Dorme cedo, filho.",
+        "Amanhã é o seu dia ❤",
+        "!Sem resposta"
+       ]
+      },
+      "text": "No celular, a última mensagem da *sua mãe*.",
+      "v4": "mensagem sem resposta"
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "texto": "LOJA 214 · MODA",
+       "cor": [
+        200,
+        40,
+        60
+       ],
+       "seed": 7
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "VOCE",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "VOCE",
+        "texto": "Eu prometi que chegava. *De terno inteiro*."
+       }
+      ],
+      "v5": "vulnerabilidade logo antes da escolha"
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "texto": "LOJA 214 · MODA",
+       "cor": [
+        200,
+        40,
+        60
+       ],
+       "seed": 8
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "lista",
+       "title": "PLANTA · SHOPPING CENTRAL",
+       "lines": [
+        "A · ESCADA DE SERVIÇO · 6 andares",
+        "B · DUTO DE AR · 12 m",
+        "!Portas: só às 6h"
+       ]
+      },
+      "linhas": [
+       {
+        "voz": "JORGE",
+        "texto": "Duas saídas. *As duas são ruins*."
+       }
+      ],
+      "placar": "23:56 · PORTAS EM 6H04"
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 9
+      },
+      "cam": "pan_r",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "ESCADA DE SERVIÇO · 6 ANDARES · PASSA PELO NANDO",
+        "x": 540,
+        "y": 1100,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A escada passa do lado do Nando. *E dos passos*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "DUTO DE AR · 12 m · SEM LUZ",
+        "x": 540,
+        "y": 960,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "O duto sai longe dele. *Doze metros no escuro*.",
+      "placar": "23:58 · PORTAS EM 6H02"
+     },
+     {
+      "bg": "brecho",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "texto": "LOJA 214 · MODA",
+       "cor": [
+        200,
+        40,
+        60
+       ],
+       "seed": 9
+      },
+      "cam": "zoom_rosto",
+      "hook": true,
+      "chars": [
+       {
+        "ref": "VOCE",
+        "x": 0.5,
+        "scale": 0.9,
+        "eyes": "arregalado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "A · ESCADA · 6 andares · perto do Nando",
+        "x": 540,
+        "y": 720,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       },
+       {
+        "texto": "B · DUTO · 12 m no escuro",
+        "x": 540,
+        "y": 880,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "placar": "23:59 · PORTAS EM 6H01",
+      "text": "Escada, perto do Nando, ou duto, no escuro? Comenta uma palavra: *ESCADA ou DUTO*."
+     }
+    ]
+   }
+  }
+ }
+}

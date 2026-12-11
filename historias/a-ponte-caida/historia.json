@@ -1040,7 +1040,10 @@
   },
   {
    "n": 4,
-   "status": "a_escrever"
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-11/1152.json",
+   "versao_padrao": "A",
+   "resumo": "A (AMARRA): Se a P3 ficou AMARRA (padrão): Rafa amarra a Célia com a corda da ponte; o rio sobe +20 cm; Marina e Rafa se acertam (caderno: 'O guia sabia' → 'O guia ficou'); o alarme do carro dispara do outro lado; tremor de 38 s; pedras e água; a Célia pede 'eu já vi isso uma vez'; o celular do Júnior acha 1 barra só no alto (200 m). Votação CONFIA (confiar → Final A) x RIO (separar → Final B). | B (SOBE): Se a P3 ficou SOBE: o grupo sobe atrás da Célia com a Marina nas costas do Rafa; os dois se acertam (caderno riscado); a Célia segura o Júnior na pedra lisa; o alarme do carro dispara lá embaixo; tremor de 38 s; a lanterna morre; a Célia: 'confia em mim'; 1 barra de sinal a 80 m. Votação CONFIA x RIO."
   },
   {
    "n": 5,
@@ -1092,7 +1095,8 @@
   "como": "script.placar + cena.placar (tools/sobreposicoes.py); pílula no topo; fora da cena 1 e do ANTERIORMENTE",
   "desde": "P2 (3/12)",
   "p2": "19:40·31% → 20:34·9%",
-  "p3": "A: 20:36·9% → 20:58·6% · B (calou, noite avançou): 23:04·9% → 23:28·6%"
+  "p3": "A: 20:36·9% → 20:58·6% · B (calou, noite avançou): 23:04·9% → 23:28·6%",
+  "p4": "A: 21:04·6% → 21:31·3% · B (subindo, a lanterna morre): 21:04·6% → 21:31·0%"
  },
  "votacao_por_palavra": {
   "desde": "P2 (3/12)",
@@ -1104,7 +1108,11 @@
   "p3": {
    "A": "AMARRA",
    "B": "SOBE"
+  },
+  "p4": {
+   "A": "CONFIA",
+   "B": "RIO"
   }
  },
- "arco_seguinte": "P4 (qui 10/12): consequência de AMARRA/SOBE; o deslizamento começa do outro lado; Marina e Rafa se acertam. P5: madrugada, a encosta cai (trilha/carro do outro lado) e a Célia conta do aviso que ninguém ouviu anos atrás. P6 FINAL FELIZ: helicóptero ao amanhecer; Célia heroína; Rafa assume o erro da ponte; Marina publica a reportagem com o Rafa ajudando."
+ "arco_seguinte": "P4 (sex 11/12 11:52): consequência de AMARRA/SOBE; deslizamento começa (alarme do carro, tremor 38 s); Marina e Rafa se acertam; CONFIA x RIO. P5 (seg 14/12): madrugada, a encosta cai (trilha/carro do outro lado) e a Célia conta do aviso que ninguém ouviu anos atrás. P6 (sáb 19/12) FINAL FELIZ: helicóptero ao amanhecer; Célia heroína; Rafa assume o erro da ponte; Marina publica a reportagem com o Rafa ajudando."
 }

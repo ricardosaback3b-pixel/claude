@@ -36,6 +36,13 @@
    "estilo": "cartela",
    "proxima": "P2 qua 9/12 17:52",
    "termina": "P6 qui 24/12 17:52"
+  },
+  {
+   "slug": "trancado-no-shopping",
+   "tipo": "votacao",
+   "estilo": "cartela",
+   "proxima": "P1 sex 11/12 17:52 (ESTREIA)",
+   "termina": "P6 sáb 26/12 11:52"
   }
  ],
  "historico": [
@@ -251,7 +258,7 @@
    "media_id": "17956060872049058"
   }
  ],
- "ultimo_estilo": "andar",
+ "ultimo_estilo": "cartela",
  "concluidas": [
   "cidade-sirene",
   "elevador",
@@ -272,7 +279,8 @@
   {
    "slug": "trancado-no-shopping",
    "titulo": "Trancado no Shopping",
-   "estreou": null
+   "estreou": "2026-12-11",
+   "obs": "bíblia/elenco criados em 10/12 21:47; P1 sex 11/12 17:52 (planejada)"
   }
  ],
  "semana_economica": "substituída pelo cronograma_semanal de 30/11 22h",
@@ -295,7 +303,7 @@
   }
  ],
  "cronograma_semanal": {
-  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12) · 7/12 21:47: plano de ter 8/12 = só Téo 3D 21:52 (sem ficha 2D) · 8/12 21:47: plano de qua 9/12 (conto A Carta da Quarta Série conferido; Apagão P2: a voz vai atrás da Cida, regra nº 4) · 9/12 21:47: plano de qui 10/12 (Linda P4: Davi entra, o bolo do casamento é a receita da Tati; VERDADE x FESTA; P3 0 votos → padrão A)",
+  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12) · 7/12 21:47: plano de ter 8/12 = só Téo 3D 21:52 (sem ficha 2D) · 8/12 21:47: plano de qua 9/12 (conto A Carta da Quarta Série conferido; Apagão P2: a voz vai atrás da Cida, regra nº 4) · 9/12 21:47: plano de qui 10/12 (Linda P4: Davi entra, o bolo do casamento é a receita da Tati; VERDADE x FESTA; P3 0 votos → padrão A) · 10/12 21:47: plano de sex 11/12 (Ponte P4 CONFIA x RIO, P3 0 votos → padrão AMARRA; ESTREIA Trancado no Shopping P1 ESCADA x DUTO, estilo cartela)",
   "posts": {
    "seg": [
     "17:52 série 2D"
@@ -333,12 +341,11 @@
    "a-ponte-caida",
    "o-teleferico-parou",
    "ultimo-onibus",
-   "apagao-as-21h07"
+   "apagao-as-21h07",
+   "trancado-no-shopping"
   ],
-  "estreias_futuras": [
-   "trancado-no-shopping (11/12)"
-  ],
-  "aviso_fila": "A fila de histórias novas acaba em sáb 26/12 (Shopping P6 FINAL): a partir de 10/12, se o dono não liberar história nova, avisar no resumo (próxima estreia sem história).",
+  "estreias_futuras": [],
+  "aviso_fila": "A fila de histórias novas acabou: Shopping estreia sex 11/12 e termina sáb 26/12. Próxima estreia (~17/12) SEM história: o dono precisa liberar uma história nova (a fila acaba em 26/12).",
   "calendario": {
    "2026-12-02": {
     "14:52": {
@@ -478,12 +485,15 @@
    "2026-12-11": {
     "11:52": {
      "historia": "a-ponte-caida",
-     "parte": 4
+     "parte": 4,
+     "ficha": "fabrica/2026-12-11/1152.json",
+     "obs": "votação por palavra CONFIA x RIO (padrão A = AMARRA da P3)"
     },
     "17:52": {
      "historia": "trancado-no-shopping",
      "parte": 1,
-     "obs": "ESTREIA"
+     "obs": "ESTREIA · votação por palavra ESCADA x DUTO",
+     "ficha": "fabrica/2026-12-11/1752.json"
     }
    },
    "2026-12-12": {
@@ -632,5 +642,5 @@
    }
   }
  },
- "obs_estilo": "4/12: Apagão às 21h07 (estreia 5/12) usa 'cartela'; o conto A Carta da Quarta Série (5/12) usa 'andar'; a próxima história nova (Trancado no Shopping, 11/12) usa 'cartela'."
+ "obs_estilo": "4/12: Apagão às 21h07 (estreia 5/12) usa 'cartela'; o conto A Carta da Quarta Série (5/12) usa 'andar'; a próxima história nova (Trancado no Shopping, 11/12) usa 'cartela'. · 10/12: Trancado no Shopping criado em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'."
 }

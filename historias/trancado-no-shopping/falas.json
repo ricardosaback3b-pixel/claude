@@ -1,0 +1,130 @@
+{
+ "vozes": {
+  "VOCE": {
+   "nome": "Você",
+   "sprite": "homem_barba_gravata",
+   "escuro": null,
+   "voz": "piper:jeff",
+   "pitch": 1.02,
+   "speed": 1.04
+  },
+  "JORGE": {
+   "nome": "Jorge",
+   "sprite": "seguranca",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.93,
+   "speed": 0.92
+  },
+  "NANDO": {
+   "nome": "Nando",
+   "sprite": "entregador",
+   "escuro": null,
+   "voz": "kokoro:pm_alex",
+   "pitch": 1.06,
+   "speed": 1.06
+  },
+  "MAE": {
+   "nome": "Mãe",
+   "sprite": "enfermeira",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.98,
+   "speed": 0.98
+  }
+ },
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "VOCE",
+    "texto": "Você acordou *no provador*."
+   },
+   {
+    "cena": 2,
+    "personagem": "VOCE",
+    "texto": "Ainda de terno. O terno que a sua mãe pagou *em seis vezes*."
+   },
+   {
+    "cena": 3,
+    "personagem": "VOCE",
+    "texto": "Às oito, a sua *primeira entrevista de emprego*."
+   },
+   {
+    "cena": 4,
+    "personagem": "VOCE",
+    "texto": "Aí vieram passos. Na *escada rolante parada*."
+   },
+   {
+    "cena": 5,
+    "personagem": "VOCE",
+    "texto": "O rádio do balcão *chiou*."
+   },
+   {
+    "cena": 6,
+    "personagem": "JORGE",
+    "texto": "Você aí no provador. *Não deixa ele te ver*."
+   },
+   {
+    "cena": 7,
+    "personagem": "VOCE",
+    "texto": "Ele *quem*?"
+   },
+   {
+    "cena": 8,
+    "personagem": "JORGE",
+    "texto": "Abaixa. Ele tá *no seu andar*."
+   },
+   {
+    "cena": 9,
+    "personagem": "NANDO",
+    "texto": "Socorro! *Tem alguém aí?*"
+   },
+   {
+    "cena": 10,
+    "personagem": "VOCE",
+    "texto": "O Nando, entregador, preso no elevador. *Seis metros de você*."
+   },
+   {
+    "cena": 11,
+    "personagem": "VOCE",
+    "texto": "Os passos *pararam*."
+   },
+   {
+    "cena": 12,
+    "personagem": "VOCE",
+    "texto": "Do lado *do Nando*."
+   },
+   {
+    "cena": 13,
+    "personagem": "VOCE",
+    "texto": "No celular, a última mensagem da *sua mãe*."
+   },
+   {
+    "cena": 14,
+    "personagem": "VOCE",
+    "texto": "Eu prometi que chegava. *De terno inteiro*."
+   },
+   {
+    "cena": 15,
+    "personagem": "JORGE",
+    "texto": "Duas saídas. *As duas são ruins*."
+   },
+   {
+    "cena": 16,
+    "personagem": "VOCE",
+    "texto": "A escada passa do lado do Nando. *E dos passos*."
+   },
+   {
+    "cena": 17,
+    "personagem": "VOCE",
+    "texto": "O duto sai longe dele. *Doze metros no escuro*."
+   },
+   {
+    "cena": 18,
+    "personagem": "VOCE",
+    "texto": "Escada, perto do Nando, ou duto, no escuro? Comenta uma palavra: *ESCADA ou DUTO*."
+   }
+  ]
+ }
+}

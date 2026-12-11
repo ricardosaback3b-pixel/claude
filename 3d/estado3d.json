@@ -212,7 +212,7 @@
    "titulo": "Nessa cidade, o sol é dividido por andar",
    "data": "2026-12-10",
    "modelo": "2",
-   "status": "aprovado",
+   "status": "publicado",
    "video": "videos/teo3d/poco-da-luz.mp4",
    "capa": "videos/teo3d/poco-da-luz-capa.jpg",
    "legenda": "Nessa cidade, o sol é dividido por andar. ☀️\nA minha irmã só ganhava um minuto de luz por dia… até eu descobrir quem mandava aquela luzinha.\n\nManda pra quem divide até o último pedaço com você 💛\n\n#historiacurta #animacao3d #nessacidade",
@@ -233,7 +233,9 @@
    "testes": [
     "pergunta no meio aos 48,8 s",
     "som-assinatura do código OI em 0,0 s + 5 voltas"
-   ]
+   ],
+   "media_id": "18420498565081254",
+   "publicado_em": "2026-12-10T21:53:00-03:00"
   }
  ],
  "vozes": {

@@ -1,3 +1,5 @@
+> Leia também `skills/VIRAL.md` (as partes mais virais de todas as ferramentas, dono 11/12/2026).
+
 # Estilo dos vídeos 3D do Téo (regra do dono, 30/11/2026)
 
 O dono mandou 3 vídeos de referência (histórias "Nesta cidade..." em 3D de blocos) e pediu: "quero nesse estilo, com a musiquinha de fundo do primeiro, mas histórias que terminam felizes".

@@ -2,6 +2,8 @@
 name: explainroo
 description: Make an explainer video (MP4) with a voice-over using explainroo. The voice is made on this computer and no API key is needed. Use when the user asks for an explainer, how-to, walkthrough, launch or tutorial video, an animated diagram with a voice-over, or a short for YouTube, Reels or TikTok.
 ---
+> **Fábrica @mundoemhistorias:** antes de usar este kit, leia `skills/VIRAL.md` (as partes mais virais) e a seção "Formatos novos dos horários 2D" do AGENTE.md. Elas valem por cima deste arquivo.
+
 
 # explainroo for coding agents
 

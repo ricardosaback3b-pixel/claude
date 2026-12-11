@@ -2,6 +2,8 @@
 name: zach-d-films
 description: Makes a 3D cartoon "what if" explainer short (9:16) in the style of Zack D. Films-type videos, entirely in code with three.js. Procedural cartoon people, props and effects, a blue studio sky, slow-motion impacts, a red force-ripple overlay, quick whip cuts and 1 to 3 word captions timed to the voiceover. Use when the user runs /zach-d-films or asks for a 3D cartoon explainer, a "could X stop Y" or "what if" short with characters and props.
 ---
+> **Fábrica @mundoemhistorias:** antes de usar este kit, leia `skills/VIRAL.md` (as partes mais virais) e a seção "Formatos novos dos horários 2D" do AGENTE.md. Elas valem por cima deste arquivo.
+
 
 # /zach-d-films
 

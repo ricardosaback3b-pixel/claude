@@ -371,6 +371,9 @@ Pedido do dono: "Quero que você coloque cada skill na regra de cada tipo de ví
 - Finais: Teleférico P4 (12/12 17:52), Último Ônibus P5 (13/12 17:52), Apagão P3 (17/12 17:52), Linda P5 (18/12 17:52), Ponte P5 (19/12 17:52), Shopping P2 (20/12 17:52). Depois disso, nenhuma série em partes; o Planejamento estende o calendário só com o rodízio acima.
 - NUNCA crie séries novas em partes.
 
+### VIRAL.md (dono, 11/12: "as partes mais virais nas regras das coisas que você usa")
+Todo vídeo, em qualquer kit ou motor, segue `skills/VIRAL.md` (gancho, meio, duração, final, o que não depender, capa/TikTok, o que torna viral cada ferramenta e a nota viral). Planejamento, Produção e Controle de qualidade leem esse arquivo sempre.
+
 ### Mapa: formato → skill (os kits ficam em `skills/` deste repositório; também existem como skills salvas na conta do dono)
 | Formato | Skill / motor | Uso |
 |---|---|---|

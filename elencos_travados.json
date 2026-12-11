@@ -321,6 +321,39 @@
      "speed": 0.95
     }
    }
+  },
+  "trancado-no-shopping": {
+   "titulo": "Trancado no Shopping",
+   "personagens": {
+    "VOCE": {
+     "nome": "Você",
+     "sprite": "homem_barba_gravata",
+     "voz": "piper:jeff",
+     "pitch": 1.02,
+     "speed": 1.04
+    },
+    "JORGE": {
+     "nome": "Jorge",
+     "sprite": "seguranca",
+     "voz": "kokoro:pm_santa",
+     "pitch": 0.93,
+     "speed": 0.92
+    },
+    "NANDO": {
+     "nome": "Nando",
+     "sprite": "entregador",
+     "voz": "kokoro:pm_alex",
+     "pitch": 1.06,
+     "speed": 1.06
+    },
+    "MAE": {
+     "nome": "Mãe",
+     "sprite": "enfermeira",
+     "voz": "kokoro:pf_dora",
+     "pitch": 0.98,
+     "speed": 0.98
+    }
+   }
   }
  }
 }

@@ -474,7 +474,7 @@
        "title": "MÃE · 22:58",
        "lines": [
         "Dorme cedo, filho.",
-        "Amanhã é o seu dia ❤",
+        "Amanhã é o seu dia",
         "!Sem resposta"
        ]
       },
@@ -526,8 +526,8 @@
       },
       "cam": "zoom_forte",
       "prop": {
-       "type": "lista",
-       "title": "PLANTA · SHOPPING CENTRAL",
+       "type": "celular",
+       "title": "PLANTA · SHOPPING",
        "lines": [
         "A · ESCADA DE SERVIÇO · 6 andares",
         "B · DUTO DE AR · 12 m",
@@ -553,7 +553,7 @@
       "tensao": true,
       "etiquetas": [
        {
-        "texto": "ESCADA DE SERVIÇO · 6 ANDARES · PASSA PELO NANDO",
+        "texto": "ESCADA · 6 ANDARES · PASSA PELO NANDO",
         "x": 540,
         "y": 1100,
         "cor": [

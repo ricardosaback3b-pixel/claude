@@ -1,7 +1,7 @@
 {
  "data": "2026-12-11",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "teste": "alerta+POV 25/11 · V1–V7 · V8–V13 10/12 · estreia no modelo do Ônibus (algo pessoal/família: terno da mãe + 1ª entrevista)",
  "teste_voto_palavra": true,
  "teste_cta_demonstrado": true,
@@ -18,7 +18,7 @@
  "palavra_A": "ESCADA",
  "palavra_B": "DUTO",
  "observacao": "ESTREIA (calendário do rodízio: sex 11/12 17:52; P2 qua 16/12 17:52). COM votação por palavra (V7). POV em 2ª pessoa: o VOCÊ quase não aparece (só no gancho, numa reação e na escolha), narrador VOCE. Personagens novos (cartela) e vozes escolhidas agora; travar na 1ª renderização. historia.json já tem o script da P1 (copiado desta ficha), a bíblia, o arco e o placar. Jorge é SÓ voz no rádio nesta parte (nunca mostrar o rosto dele na P1; o final planejado depende de ele não aparecer nas câmeras). Gancho de UMA frase (4 palavras, ≤1,5 s) com banner de alerta e rosto em 0,0 s. Renderizar com python3 tools/sobreposicoes.py. Sem comentário destaque (estreia): sem balão; faixa final V14 obrigatória. Os cenários de shopping usam brecho (loja de roupas com araras e espelho = Loja 214), corredor_predio apagado (corredores/escada) e elevador; se a Produção achar o corredor pobre, pode trocar por estacao_metro só se ficar melhor.",
- "contexto_antes_do_pedido": "pedido em ~48 s de ~53 s (só a escolha da última cena)",
+ "contexto_antes_do_pedido": "pedido em ~46 s de 51,8 s (só a última cena + cartão em 48,8 s)",
  "anteriormente": {
   "ativo": false,
   "motivo": "Parte 1"
@@ -26,7 +26,12 @@
  "comentario_destaque": null,
  "faixa_final": true,
  "proxima_parte": "P2 qua 16/12 17:52",
- "problemas": [],
+ "problemas": [
+  "Aviso (não erro): 129 palavras faladas, abaixo de 190 (permitido pela R6; 51,8 s).",
+  "V8 parcial: sem contador girando no 1º segundo (o 23:47 fica estático no banner).",
+  "Marca d'água @mundoemhistorias encosta no fim da etiqueta A na última cena; faixa V14 cobre a legenda da última fala por 2,5 s (mesmo padrão já aprovado no CQ).",
+  "Elenco travado nesta 1ª renderização (elencos_travados.json: VOCE, JORGE, NANDO, MAE)."
+ ],
  "versoes": {
   "A": {
    "resumo": "23:47: você acorda no provador da Loja 214, de terno (6x da sua mãe), com a 1ª entrevista de emprego às 8h; alerta: portas travadas até 6h; passos na escada rolante parada; o rádio do balcão: o segurança Jorge sussurra 'não deixa ele te ver'; o Nando, entregador, está preso no elevador a 6 m, com 2% de bateria; os passos param do lado dele; a planta: ESCADA (6 andares, passa pelo Nando) x DUTO (12 m no escuro).",
@@ -498,7 +503,7 @@
        "title": "MÃE · 22:58",
        "lines": [
         "Dorme cedo, filho.",
-        "Amanhã é o seu dia ❤",
+        "Amanhã é o seu dia",
         "!Sem resposta"
        ]
       },
@@ -550,8 +555,8 @@
       },
       "cam": "zoom_forte",
       "prop": {
-       "type": "lista",
-       "title": "PLANTA · SHOPPING CENTRAL",
+       "type": "celular",
+       "title": "PLANTA · SHOPPING",
        "lines": [
         "A · ESCADA DE SERVIÇO · 6 andares",
         "B · DUTO DE AR · 12 m",
@@ -577,7 +582,7 @@
       "tensao": true,
       "etiquetas": [
        {
-        "texto": "ESCADA DE SERVIÇO · 6 ANDARES · PASSA PELO NANDO",
+        "texto": "ESCADA · 6 ANDARES · PASSA PELO NANDO",
         "x": 540,
         "y": 1100,
         "cor": [
@@ -657,6 +662,23 @@
       "text": "Escada, perto do Nando, ou duto, no escuro? Comenta uma palavra: *ESCADA ou DUTO*."
      }
     ]
+   },
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/trancado-no-shopping/parte1.mp4",
+   "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/trancado-no-shopping/capa1.jpg",
+   "duracao": 51.8,
+   "cartao_inicio_s": 48.8,
+   "estilo_v1_v7": {
+    "V1": "aplicado (provador 3, terno R$ 289,90, agenda, rádio canal 3, Nando 2%, elevador 6 m, mensagem da mãe, planta, etiquetas das saídas)",
+    "V2": "aplicado (placar HH:MM · PORTAS EM XHYY de 23:47 a 23:59)",
+    "V3": "aplicado (Os passos pararam. / Do lado do Nando.)",
+    "V4": "aplicado (terno 6x, mensagem sem resposta, 2% de bateria)",
+    "V5": "aplicado (Eu prometi que chegava. De terno inteiro.)",
+    "V6": "não se aplica (Parte 1)",
+    "V7": "aplicado (ESCADA x DUTO, cartão dividido, última frase com Comenta uma palavra)",
+    "V8": "parcial: 23:47 aparece no banner e no placar, mas sem contador girando (o motor não tem; não implementado nesta produção)",
+    "V13": "aplicado (ESCADA digitado + Publicar tocado sobre o cartão)",
+    "V14": "faixa final 46,3–48,8 s",
+    "aplicado": "aplicado"
    }
   }
  },
@@ -664,5 +686,9 @@
   "postado_em": "2026-12-11T08:19:00-03:00",
   "imagem": "videos/trancado-no-shopping/embreve1.jpg",
   "media_id": "18019471073974759"
- }
+ },
+ "produzido_em": "2026-12-11T18:05:00Z",
+ "placar_parcial": "não se aplica (Parte 1; a votação ESCADA x DUTO começa com o post)",
+ "regras_virais": "roteiro do Planejamento já cumpria 1–8 e R1–R8 (banner de alerta 0,0 s, falas curtas, câmera sempre em movimento, Nando em perigo com nome, etiquetas com números nas duas saídas, POV 2ª pessoa, Manda pra quem...); Produção só corrigiu visual: ❤ virava quadradinho na mensagem da mãe (removido), planta em papel ficava sob o placar (virou tela de celular), etiqueta da escada cortada na borda (encurtada para \"ESCADA · 6 ANDARES · PASSA PELO NANDO\")",
+ "estilo_v1_v7": "aplicado"
 }

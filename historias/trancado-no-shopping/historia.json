@@ -149,8 +149,8 @@
       "etiquetas": [
        {
         "texto": "PROVADOR 3",
-        "x": 540,
-        "y": 1150,
+        "x": 1231,
+        "y": 1486,
         "cor": [
          200,
          20,
@@ -632,7 +632,8 @@
       "placar": "23:59 · PORTAS EM 6H01",
       "text": "Escada, perto do Nando, ou duto, no escuro? Comenta uma palavra: *ESCADA ou DUTO*."
      }
-    ]
+    ],
+    "sem_total": true
    }
   },
   {

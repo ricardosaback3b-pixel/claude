@@ -1,7 +1,7 @@
 {
  "data": "2026-12-11",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "teste": "alerta+POV 25/11 · V1–V7 · V8–V13 10/12 · estreia no modelo do Ônibus (algo pessoal/família: terno da mãe + 1ª entrevista)",
  "teste_voto_palavra": true,
  "teste_cta_demonstrado": true,
@@ -18,14 +18,14 @@
  "palavra_A": "ESCADA",
  "palavra_B": "DUTO",
  "observacao": "ESTREIA (calendário do rodízio: sex 11/12 17:52; P2 qua 16/12 17:52). COM votação por palavra (V7). POV em 2ª pessoa: o VOCÊ quase não aparece (só no gancho, numa reação e na escolha), narrador VOCE. Personagens novos (cartela) e vozes escolhidas agora; travar na 1ª renderização. historia.json já tem o script da P1 (copiado desta ficha), a bíblia, o arco e o placar. Jorge é SÓ voz no rádio nesta parte (nunca mostrar o rosto dele na P1; o final planejado depende de ele não aparecer nas câmeras). Gancho de UMA frase (4 palavras, ≤1,5 s) com banner de alerta e rosto em 0,0 s. Renderizar com python3 tools/sobreposicoes.py. Sem comentário destaque (estreia): sem balão; faixa final V14 obrigatória. Os cenários de shopping usam brecho (loja de roupas com araras e espelho = Loja 214), corredor_predio apagado (corredores/escada) e elevador; se a Produção achar o corredor pobre, pode trocar por estacao_metro só se ficar melhor.",
- "contexto_antes_do_pedido": "pedido em ~46 s de 51,8 s (só a última cena + cartão em 48,8 s)",
+ "contexto_antes_do_pedido": "ok, pedido em ~46 s de 51,8 s (última cena + cartão em 48,8 s)",
  "anteriormente": {
   "ativo": false,
   "motivo": "Parte 1"
  },
  "comentario_destaque": null,
  "faixa_final": true,
- "proxima_parte": "P2 qua 16/12 17:52",
+ "proxima_parte": "P2 (FINAL) dom 20/12 17:52 (rodízio refeito pelo dono em 11/12)",
  "problemas": [
   "Aviso (não erro): 129 palavras faladas, abaixo de 190 (permitido pela R6; 51,8 s).",
   "V8 parcial: sem contador girando no 1º segundo (o 23:47 fica estático no banner).",
@@ -178,8 +178,8 @@
       "etiquetas": [
        {
         "texto": "PROVADOR 3",
-        "x": 540,
-        "y": 1150,
+        "x": 1231,
+        "y": 1486,
         "cor": [
          200,
          20,
@@ -661,7 +661,8 @@
       "placar": "23:59 · PORTAS EM 6H01",
       "text": "Escada, perto do Nando, ou duto, no escuro? Comenta uma palavra: *ESCADA ou DUTO*."
      }
-    ]
+    ],
+    "sem_total": true
    },
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/trancado-no-shopping/parte1.mp4",
    "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/trancado-no-shopping/capa1.jpg",
@@ -690,5 +691,70 @@
  "produzido_em": "2026-12-11T18:05:00Z",
  "placar_parcial": "não se aplica (Parte 1; a votação ESCADA x DUTO começa com o post)",
  "regras_virais": "roteiro do Planejamento já cumpria 1–8 e R1–R8 (banner de alerta 0,0 s, falas curtas, câmera sempre em movimento, Nando em perigo com nome, etiquetas com números nas duas saídas, POV 2ª pessoa, Manda pra quem...); Produção só corrigiu visual: ❤ virava quadradinho na mensagem da mãe (removido), planta em papel ficava sob o placar (virou tela de celular), etiqueta da escada cortada na borda (encurtada para \"ESCADA · 6 ANDARES · PASSA PELO NANDO\")",
- "estilo_v1_v7": "aplicado"
+ "estilo_v1_v7": {
+  "V1": "ok",
+  "V2": "ok (23:47→23:59 · PORTAS EM 6H13→6H01)",
+  "V3": "ok",
+  "V4": "ok",
+  "V5": "ok",
+  "V6": "não se aplica (P1)",
+  "V7": "ok (ESCADA x DUTO, cartão dividido)"
+ },
+ "controle_qualidade": {
+  "feito_em": "2026-12-11T19:45:00Z",
+  "correcoes": [
+   "Selo do topo dizia 'PARTE 1/6', mas a série agora termina na Parte 2 (dono 11/12): script.sem_total=true -> 'PARTE 1'",
+   "Etiqueta 'PROVADOR 3' tapava o olho/boca do protagonista no 1º quadro (zoom): movida para o lado do ombro (x 1231, y 1486); fundo da capa não mudou",
+   "Re-render com tools/sobreposicoes.py + V13 (cta ESCADA em 48,8 s) + faixa final V14 (2,5 s, fim 48,8 s); estado.json reformatado pelo render foi restaurado",
+   "proxima_parte corrigida para dom 20/12 (calendário)"
+  ],
+  "checado": [
+   "ficha x cartaz embreve1 (nome, parte, personagens)",
+   "elenco travado VOCE/JORGE/NANDO/MAE, vozes do preparar.py (18 falas)",
+   "duração 51,75 s, vídeo+áudio, 0 silêncios >1,2 s",
+   "folha de quadros: 18 cenas, cenários brecho/corredor/elevador/escuro(3), etiquetas e placar legíveis",
+   "links raw 200",
+   "preparar.py ok (aviso 129 palavras)",
+   "checar_catalogos ok",
+   "legenda sem 'amanhã'/'24h'"
+  ],
+  "avisos": [
+   "marca d'água encosta no título dos celulares 'RÁDIO · CANAL 3'/'PLANTA · SHOPPING' e no fim da etiqueta A (legível)",
+   "faixa V14 cobre a legenda da última fala por 2,5 s (padrão já aprovado)"
+  ]
+ },
+ "anteriormente_ok": "não se aplica (Parte 1)",
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (placar em todas as cenas + agenda Faltam 8h13)",
+  "5": "ok",
+  "6": "ok (Jorge sabe mais; passos param do lado do Nando)",
+  "7": "ok (substituída por V7)",
+  "8": "ok",
+  "9": "ok (rosto + banner em 0,0 s; etiqueta corrigida)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok (Nando)",
+  "R5": "ok (V7)",
+  "R6": "ok 51,8 s",
+  "R7": "ok POV 2ª pessoa",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a": 2,
+   "b": 1,
+   "c": 2,
+   "d": 2,
+   "e": 2
+  },
+  "motivo": "a) banner PORTAS TRAVADAS + rosto + fala em 0,0 s; b) 'Você acordou no provador.' é concreta mas o que está em jogo (terno da mãe, entrevista) só vem nas frases 2–3; c) 18 cortes de ~2,8 s, objeto novo em toda cena, câmera em movimento; d) placar 23:47→23:59 + 'Ele quem?'; e) ESCADA x DUTO com números, as duas arriscadas, 'Manda pra quem sempre fica até a loja fechar'"
+ }
 }

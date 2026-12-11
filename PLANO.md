@@ -32,31 +32,62 @@ Sexta não tem conto nem Téo 3D.
 | qui 10/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
 | sex 11/12 | 11:52 | A Ponte Caída | 4 | votação por palavra CONFIA x RIO (padrão A = AMARRA da P3) |
 | sex 11/12 | 17:52 | Trancado no Shopping | 1 | ESTREIA · votação por palavra ESCADA x DUTO |
-| sáb 12/12 | 11:52 | O Teleférico Parou | 4 |  |
-| sáb 12/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
-| sáb 12/12 | 17:52 | O Último Ônibus | 5 |  |
-| dom 13/12 | 11:52 | Apagão às 21h07 | 3 |  |
-| dom 13/12 | 17:52 | Linda Até Sábado | 5 |  |
-| seg 14/12 | 17:52 | A Ponte Caída | 5 |  |
+| sáb 12/12 | 11:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 1 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| sáb 12/12 | 14:52 | Conto novo | 1 (única) | conto (criado na véspera) |
+| sáb 12/12 | 17:52 | O Teleférico Parou | 4 |  |
+| dom 13/12 | 11:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 2 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| dom 13/12 | 17:52 | O Último Ônibus | 5 |  |
+| dom 13/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| seg 14/12 | 17:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 3 (criada na véspera pelo Planejamento; regra do dono 11/12) |
 | ter 15/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
-| qua 16/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
-| qua 16/12 | 17:52 | Trancado no Shopping | 2 |  |
-| qui 17/12 | 17:52 | O Teleférico Parou | 5 |  |
-| sex 18/12 | 11:52 | O Último Ônibus | 6 | FINAL |
-| sex 18/12 | 17:52 | Apagão às 21h07 | 4 |  |
-| sáb 19/12 | 11:52 | Linda Até Sábado | 6 | FINAL |
-| sáb 19/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
-| sáb 19/12 | 17:52 | A Ponte Caída | 6 | FINAL |
-| dom 20/12 | 11:52 | Trancado no Shopping | 3 |  |
-| dom 20/12 | 17:52 | O Teleférico Parou | 6 | FINAL |
-| seg 21/12 | 17:52 | Apagão às 21h07 | 5 |  |
+| qua 16/12 | 14:52 | Conto novo | 1 (única) | conto (criado na véspera) |
+| qua 16/12 | 17:52 | Apagão às 21h07 | 3 |  |
+| qui 17/12 | 17:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 4 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| qui 17/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| sex 18/12 | 11:52 | Linda Até Sábado | 5 |  |
+| sex 18/12 | 17:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 5 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| sáb 19/12 | 11:52 | A Ponte Caída | 5 |  |
+| sáb 19/12 | 14:52 | Conto novo | 1 (única) | conto (criado na véspera) |
+| sáb 19/12 | 17:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 6 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| dom 20/12 | 11:52 | Trancado no Shopping | 2 |  |
+| dom 20/12 | 17:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 7 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| dom 20/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| seg 21/12 | 17:52 | O Teleférico Parou | 5 |  |
 | ter 22/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
-| qua 23/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
-| qua 23/12 | 17:52 | Trancado no Shopping | 4 |  |
-| qui 24/12 | 17:52 | Apagão às 21h07 | 6 | FINAL |
-| sex 25/12 | 17:52 | Trancado no Shopping | 5 | sexta 11:52 sem post (só resta o Shopping) |
-| sáb 26/12 | 11:52 | Trancado no Shopping | 6 | FINAL (única série restante) |
-| sáb 26/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
+| qua 23/12 | 14:52 | Conto novo | 1 (única) | conto (criado na véspera) |
+| qua 23/12 | 17:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 8 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| qui 24/12 | 17:52 | O Último Ônibus | 6 | FINAL |
+| qui 24/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| sex 25/12 | 11:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 9 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| sex 25/12 | 17:52 | Apagão às 21h07 | 4 |  |
+| sáb 26/12 | 11:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 10 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| sáb 26/12 | 14:52 | Conto novo | 1 (única) | conto (criado na véspera) |
+| sáb 26/12 | 17:52 | Linda Até Sábado | 6 | FINAL |
+| dom 27/12 | 11:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 11 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| dom 27/12 | 17:52 | A Ponte Caída | 6 | FINAL |
+| dom 27/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| seg 28/12 | 17:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 12 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| ter 29/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
+| qua 30/12 | 14:52 | Conto novo | 1 (única) | conto (criado na véspera) |
+| qua 30/12 | 17:52 | Trancado no Shopping | 3 |  |
+| qui 31/12 | 17:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 13 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| qui 31/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| sex 1/1 | 11:52 | O Teleférico Parou | 6 | FINAL |
+| sex 1/1 | 17:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 14 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| sáb 2/1 | 11:52 | Apagão às 21h07 | 5 |  |
+| sáb 2/1 | 14:52 | Conto novo | 1 (única) | conto (criado na véspera) |
+| sáb 2/1 | 17:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 15 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| dom 3/1 | 11:52 | Trancado no Shopping | 4 |  |
+| dom 3/1 | 17:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 16 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| dom 3/1 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| seg 4/1 | 17:52 | Apagão às 21h07 | 6 | FINAL |
+| ter 5/1 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
+| qua 6/1 | 14:52 | Conto novo | 1 (única) | conto (criado na véspera) |
+| qua 6/1 | 17:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 17 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| qui 7/1 | 17:52 | Trancado no Shopping | 5 |  |
+| qui 7/1 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| sex 8/1 | 11:52 | História de civilização (nova) | 1 (única) | HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 18 (criada na véspera pelo Planejamento; regra do dono 11/12) |
+| sex 8/1 | 17:52 | Trancado no Shopping | 6 | FINAL |
 
 ## Pré-roteiro — A Ponte Caída · Parte 4 (11:52)
 

@@ -362,3 +362,57 @@ Registre em `comentarios_destaque.json` > `"<AAAA-MM-DD>|<HHMM>"` (data e horár
 **4. No vídeo que usa a ideia (Produção/QC):** depois do vídeo final pronto, rode `python3 tools/comentario_destaque.py inicio <video> <saida> <usuario> "<texto do comentário>"`: balão branco com o ícone de comentário no CANTO SUPERIOR ESQUERDO, de 0,0 s a 3,5 s, só com @usuario e o texto. NADA de "ganhou", "vencedor", curtidas ou narração sobre isso. Confira um quadro em 1 s (Read): balão legível, sem cobrir o rosto nem o gancho.
 **5. No final de TODO vídeo (conto, parte de série, Téo 3D):** rode `python3 tools/comentario_destaque.py final <video> <saida> 2.5 [fim]`: faixa preta e amarela "O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO" nos 2,5 s finais. No 2D com cartão final (palavra/A-B ou tela @mundoemhistorias), `fim` = segundo em que o cartão começa, para a faixa ficar nos 2,5 s antes do cartão e nunca em cima dele. Não muda a fala nem a chamada final. Na última parte de uma série (sem próximo vídeo dela), a faixa vale para a próxima série nova; use mesmo assim.
 **6. Registro:** na ficha (2D/conto) ou no episódio 3D, `"comentario_destaque": {"usuario", "comment_id", "balao": true}` e `"faixa_final": true`; em `comentarios_destaque.json` mude para `"status": "usado"` com o media_id quando publicar. Teste para o Fechamento: comparar comentários por 100 views antes e depois desta regra.
+
+## Formatos novos dos horários 2D (regra do dono, 11/12/2026; vale por cima das regras de séries, do calendário antigo e dos textos das tarefas, só nestes vídeos)
+Pedido do dono: "Quero que você coloque cada skill na regra de cada tipo de vídeo"; "no lugar dessas histórias por parte que estão só pra continuar postando todo dia, eu quero que você inove um pouquinho"; "use os que são normais mesmo: conto, E se, explicando as coisas". Ele escolheu: (1) as 6 séries em andamento terminam com UMA PARTE FINAL RÁPIDA cada; (2) as civilizações de uma parte só continuam no rodízio; (3) entram os formatos "E se…?" em 3D, Explicativo e, às vezes, Minecraft/low-poly.
+
+### Calendário (estado.json > cronograma_semanal > calendario, refeito em 11/12)
+- Os horários 2D (11:52/17:52) a partir de sáb 12/12 trazem `"historia"`: `"civilizacao"`, `"e_se"`, `"explicativo"`, `"especial"` ou a PARTE FINAL de uma série (`"final": true`). Rodízio: civilizacao → e_se → explicativo; domingo 11:52 = especial. Contos (qua/sáb 14:52), Téo 3D e Téo Explica não mudam.
+- Finais: Teleférico P4 (12/12 17:52), Último Ônibus P5 (13/12 17:52), Apagão P3 (17/12 17:52), Linda P5 (18/12 17:52), Ponte P5 (19/12 17:52), Shopping P2 (20/12 17:52). Depois disso, nenhuma série em partes; o Planejamento estende o calendário só com o rodízio acima.
+- NUNCA crie séries novas em partes.
+
+### Mapa: formato → skill (os kits ficam em `skills/` deste repositório; também existem como skills salvas na conta do dono)
+| Formato | Skill / motor | Uso |
+|---|---|---|
+| Civilização (2D) | motor 2D da fábrica (`tools/render_part.py`) | seção "Histórias de civilização" |
+| Conto (qua/sáb) | motor 2D da fábrica | seção "Contos de uma parte só" |
+| Parte final de série | motor 2D da fábrica | abaixo, "Partes finais rápidas" |
+| E se…? (3D cartoon) | `skills/zach-d-films` (three.js, câmera lenta, onda vermelha, legendas 1–3 palavras) | abaixo |
+| Explicativo (2D) | `skills/kurzgesagt` (ciência, espaço, natureza), `skills/stick-figure` (dia a dia, corpo, dinheiro, história), `skills/explainroo` (como funciona: diagramas animados) — alterne os três | abaixo |
+| Especial (domingo 11:52) | `skills/minecraft` (construção bloco por bloco) OU `skills/low-poly` (retrô PS1) — alterne | abaixo |
+| Téo 3D / Téo Explica | motor `3d/` (Remotion + three.js) | 3d/ESTILO.md (não muda) |
+| Análise de referências virais | skill `rea-video` (conta do dono) | quando o dono mandar vídeo de referência |
+
+COMO RODAR UM KIT: `KIT=skills/<nome>/kit; [ -d "$KIT/node_modules/three" ] || bash "$KIT/setup.sh"` (precisa de node e ffmpeg; os passos de cada formato estão no SKILL.md da pasta). Sem placa de vídeo: WebGL com `GL=swiftshader` (zach-d-films) ou o Chrome do sistema; o Minecraft levou ~4 min para 4 s de vídeo em 11/12. Copie o engine/template para `videos/<slug>/proj/` (nunca edite o kit para um vídeo). NUNCA versione node_modules, modelos de voz ou quadros (estão no .gitignore).
+
+### Regras que valem para os 3 formatos novos
+- História/fato ORIGINAL e em português do Brasil; nada copiado de canal de referência (o nome da skill é só o "estilo visual"). Nunca o Téo nem personagens do 3D.
+- FATOS CONFERIDOS: E se e Explicativo exigem 2–4 buscas na web (WebSearch) e cada número/nome técnico conferido; fontes em `"fontes"` na ficha. Nada inventado.
+- VOZES FIXAS (registradas em estado.json > formatos > vozes; nunca mudam): E se = `kokoro:mix:pm_alex*0.6+pm_santa*0.4` (narrador); Explicativo = `kokoro:pf_dora` (no explainroo: language `pt-br`, voz pf_dora; precisa de `apt-get install -y espeak-ng`); Especial = `kokoro:pm_santa`. Gere a voz com `tts.py` da raiz (o mesmo das séries) e entregue o wav ao kit como `audio/vo.wav` (zach-d-films) ou como gravação (explainroo); se o kit tiver Kokoro próprio, use `KOKORO_LANG=pt-br` com a mesma voz. Transcreva com faster-whisper e confira com o roteiro antes do render.
+- PERSONAGENS: os bonecos que o próprio kit desenha em código (zach-d-films `makeHuman`, bonecos de palito do stick-figure, bichos/pessoas low-poly) são permitidos SÓ nestes formatos. Na 1ª vez de cada formato, registre em estado.json > formatos > elenco o visual do narrador/apresentador (roupa, cores, cabelo) e repita sempre igual. Fora isso vale a trava de personagens das séries.
+- MÚSICA: o piano do dono (`assets/musica/piano_fundo.wav`) via `tools/musica_fundo.py`, abertura em volume médio 2,5 s e depois baixinho (~26 dB abaixo da voz), como no 3D.
+- GANCHO: em 0,0 s, texto GRANDE (até 5 palavras) + fala imediata + imagem em movimento; nada de tela vazia. Ritmo: corte ou mudança forte a cada 1,5–2,5 s. Legenda de 1–3 palavras no estilo do kit.
+- 1080x1920, 30 fps (zach-d-films pode sair em 24 fps se a estimativa de render passar de 70 min), áudio -14 LUFS.
+- SEM "Parte N", votação, ANTERIORMENTE ou chamada de próxima parte. Capa = só o título, bonita também no quadradinho do perfil (tudo na faixa central 1080x1440). Legenda: linha 1 = a pergunta/gancho; uma linha "Manda pra quem..."; máx. 3 hashtags.
+- Tudo leve: sem sangue, morte, armas apontadas para pessoas ou terror; impactos só em objetos/bonecos de teste.
+
+### E se…? (zach-d-films)
+30–45 s, 80–115 palavras (~2,5 palavras/s), 8–12 planos. Estrutura: "E se você ___?" (pergunta curiosa e visual do dia a dia, ciência ou história) → "muita gente acha que ___" → "Mas…" (a virada) → 2–3 exemplos que crescem → o porquê em 1 frase → final que responde a pergunta de forma surpreendente + "Manda pra quem…". Use câmera lenta, a onda vermelha e cortes rápidos do kit; adeços novos em `src/props.js` da cópia do projeto. Nota viral (0–2 cada): parada do dedo; pergunta clara; virada "Mas"; escalada; resposta final.
+
+### Explicativo (kurzgesagt / stick-figure / explainroo)
+45–75 s, 120–190 palavras. "Por que ___?" ou "Como funciona ___?" — tema do dia a dia ou ciência que NUNCA saiu em estado.json > formatos > explicativo nem em 3d/estado3d.json > explicativos (Téo Explica). Estrutura: fato surpreendente com número em 0,0 s → o problema → passo a passo (3–5 passos, cada um com imagem própria e etiqueta) → "É por isso que…" → recapitulando em 1 frase → "Manda pra quem…". Escolha o kit pelo tema (tabela acima) e alterne entre os três ao longo das semanas.
+
+### Especial (domingo 11:52: Minecraft ou low-poly, alternando)
+30–45 s. MINECRAFT: uma curiosidade de construção contada em 3–5 construções bloco por bloco (ex.: como se constrói um farol, um castelo, uma ponte), uma por trecho da narração, cada uma com um template próprio copiado de `template.html` (blocos com tempo de queda; ver "Make another build" no SKILL.md) e o "payoff" final com a palavra grande. Texturas sempre desenhadas em código; nada da Mojang. LOW-POLY: micro-história leve e emocionante com final feliz (bicho, viagem, reencontro), 3–5 cenas, legendas amarelas pequenas do kit; nunca reaproveite a cena de exemplo do kit (cachorro na estação) como história.
+
+### Ficha dos formatos novos
+`fabrica/<data>/<HHMM>.json`: status "planejado", historia (slug novo), parte 1, horario, tipo "unica", subtipo "e_se" | "explicativo" | "especial", skill (ex.: "zach-d-films", "kurzgesagt", "minecraft"), votacao false, fontes, `"em_breve": {"pulado": "formato de uma parte só: sem cartaz EM BREVE; o story NOVO! sai na publicação"}`, `"instrucoes_estacoes": "FORMATO NOVO (<subtipo>): Produção, Controle de qualidade e Publicação seguem a seção 'Formatos novos dos horários 2D' do AGENTE.md POR CIMA dos textos das tarefas"`, e o pré-roteiro completo (frases, o que aparece em cada plano, legenda, texto da capa). Crie `historias/<slug>/historia.json` (tipo "unica", subtipo, uma parte) e registre em estado.json > formatos > <subtipo> (slug, título, data, tema). NÃO entra em `ativas`.
+- PRODUÇÃO: segue o SKILL.md do kit + estas regras; vídeo em `videos/<slug>/<slug>.mp4` e capa `videos/<slug>/capa.jpg`; render até 75 min (se estimar mais, encurte ou baixe para 24 fps). "Sempre resolva": se o kit falhar, conserte; em último caso faça o mesmo roteiro no motor 2D da fábrica e anote em "problemas".
+- CONTROLE DE QUALIDADE: folha de quadros + transcrição; confere fatos contra as fontes, voz fixa do formato, piano, legendas legíveis, nada piscando/preto, duração e nota viral do formato (8–10 aprova; 6–7 corrige uma vez; abaixo disso aprove a melhor versão e diga no resumo). As regras de séries (relógio na tela, ANTERIORMENTE, votação, V2/V5–V7) NÃO se aplicam.
+- PUBLICAÇÃO: como civilização/conto: capa + legenda da ficha; story = capa com faixa amarela "NOVO!" (PIL, como a faixa de tools/cartaz.py, sem "PARTE"). Comentários: como nos contos (nunca falar em parte seguinte; convidar a seguir @mundoemhistorias).
+
+### Partes finais rápidas das séries (dono, 11/12/2026: "Encerrar com final rápido")
+- Cada série termina na parte marcada `"final": true` no calendário. Essa parte fecha TUDO: usa o final planejado da série (Teleférico: o operador não é funcionário do parque; Apagão: o aviso foi do porteiro, e ele sabe quem bate; Shopping: Jorge é o único funcionário que não aparece nas câmeras; Ônibus, Ponte e Linda: o final da bíblia em historia.json) e chega ao FINAL FELIZ na mesma parte. Sem votação nova: se a parte anterior teve votação, siga o voto vencedor (ou a versão padrão).
+- Linda P5 é a final: a META fecha com a ajuda de Rose, Kel e Davi (cena "META BATIDA" na barra), como já previsto para a P6.
+- Formato: gancho + ANTERIORMENTE (até 5 s) como sempre; 55–75 s; frases-martelo na virada; última frase = fecho da história + "Fim." + convite a seguir @mundoemhistorias para as histórias novas. Capa "Parte N · FINAL". Legenda com "FINAL" na 1ª linha. Comentários dessa parte: "é o final".
+- Depois de publicada, marque a série como encerrada em historia.json (`"encerrada": true`) e tire-a de estado.json > cronograma_semanal > ativas.

@@ -4,3 +4,8 @@
 3d/out/
 3d/voz/*.onnx
 __pycache__/
+skills/*/kit/node_modules/
+skills/*/kit/vendor/
+skills/*/kit/.venv/
+skills/*/kit/models/
+skills/*/out/

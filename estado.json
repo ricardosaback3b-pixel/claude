@@ -507,8 +507,7 @@
       "2026-12-12": {
         "11:52": {
           "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 1 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "parte": 1
         },
         "14:52": {
           "historia": "conto",
@@ -517,18 +516,22 @@
         },
         "17:52": {
           "historia": "o-teleferico-parou",
-          "parte": 4
+          "parte": 4,
+          "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
+          "final": true
         }
       },
       "2026-12-13": {
         "11:52": {
-          "historia": "civilizacao",
+          "historia": "especial",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 2 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "estilo especial da semana (Minecraft ou low-poly)"
         },
         "17:52": {
           "historia": "ultimo-onibus",
-          "parte": 5
+          "parte": 5,
+          "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
+          "final": true
         },
         "21:52": {
           "historia": "teo-3d",
@@ -557,15 +560,16 @@
           "obs": "conto (criado na véspera)"
         },
         "17:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 3 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "e_se",
+          "parte": 1
         }
       },
       "2026-12-17": {
         "17:52": {
           "historia": "apagao-as-21h07",
-          "parte": 3
+          "parte": 3,
+          "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
+          "final": true
         },
         "21:52": {
           "historia": "teo-3d",
@@ -575,20 +579,20 @@
       },
       "2026-12-18": {
         "11:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 4 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "explicativo",
+          "parte": 1
         },
         "17:52": {
           "historia": "linda-ate-sabado",
-          "parte": 5
+          "parte": 5,
+          "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
+          "final": true
         }
       },
       "2026-12-19": {
         "11:52": {
           "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 5 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "parte": 1
         },
         "14:52": {
           "historia": "conto",
@@ -597,18 +601,22 @@
         },
         "17:52": {
           "historia": "a-ponte-caida",
-          "parte": 5
+          "parte": 5,
+          "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
+          "final": true
         }
       },
       "2026-12-20": {
         "11:52": {
-          "historia": "civilizacao",
+          "historia": "especial",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 6 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "estilo especial da semana (Minecraft ou low-poly)"
         },
         "17:52": {
           "historia": "trancado-no-shopping",
-          "parte": 2
+          "parte": 2,
+          "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
+          "final": true
         },
         "21:52": {
           "historia": "teo-3d",
@@ -637,15 +645,14 @@
           "obs": "conto (criado na véspera)"
         },
         "17:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 7 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "e_se",
+          "parte": 1
         }
       },
       "2026-12-24": {
         "17:52": {
-          "historia": "o-teleferico-parou",
-          "parte": 5
+          "historia": "explicativo",
+          "parte": 1
         },
         "21:52": {
           "historia": "teo-3d",
@@ -656,20 +663,17 @@
       "2026-12-25": {
         "11:52": {
           "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 8 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "parte": 1
         },
         "17:52": {
-          "historia": "ultimo-onibus",
-          "parte": 6,
-          "obs": "FINAL"
+          "historia": "e_se",
+          "parte": 1
         }
       },
       "2026-12-26": {
         "11:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 9 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "explicativo",
+          "parte": 1
         },
         "14:52": {
           "historia": "conto",
@@ -677,20 +681,19 @@
           "obs": "conto (criado na véspera)"
         },
         "17:52": {
-          "historia": "apagao-as-21h07",
-          "parte": 4
+          "historia": "civilizacao",
+          "parte": 1
         }
       },
       "2026-12-27": {
         "11:52": {
-          "historia": "civilizacao",
+          "historia": "especial",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 10 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "estilo especial da semana (Minecraft ou low-poly)"
         },
         "17:52": {
-          "historia": "linda-ate-sabado",
-          "parte": 6,
-          "obs": "FINAL"
+          "historia": "e_se",
+          "parte": 1
         },
         "21:52": {
           "historia": "teo-3d",
@@ -719,16 +722,14 @@
           "obs": "conto (criado na véspera)"
         },
         "17:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 11 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "explicativo",
+          "parte": 1
         }
       },
       "2026-12-31": {
         "17:52": {
-          "historia": "a-ponte-caida",
-          "parte": 6,
-          "obs": "FINAL"
+          "historia": "civilizacao",
+          "parte": 1
         },
         "21:52": {
           "historia": "teo-3d",
@@ -738,20 +739,18 @@
       },
       "2027-01-01": {
         "11:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 12 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "e_se",
+          "parte": 1
         },
         "17:52": {
-          "historia": "trancado-no-shopping",
-          "parte": 3
+          "historia": "explicativo",
+          "parte": 1
         }
       },
       "2027-01-02": {
         "11:52": {
           "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 13 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "parte": 1
         },
         "14:52": {
           "historia": "conto",
@@ -759,20 +758,19 @@
           "obs": "conto (criado na véspera)"
         },
         "17:52": {
-          "historia": "o-teleferico-parou",
-          "parte": 6,
-          "obs": "FINAL"
+          "historia": "e_se",
+          "parte": 1
         }
       },
       "2027-01-03": {
         "11:52": {
-          "historia": "civilizacao",
+          "historia": "especial",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 14 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "estilo especial da semana (Minecraft ou low-poly)"
         },
         "17:52": {
-          "historia": "apagao-as-21h07",
-          "parte": 5
+          "historia": "explicativo",
+          "parte": 1
         },
         "21:52": {
           "historia": "teo-3d",
@@ -802,14 +800,13 @@
         },
         "17:52": {
           "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 15 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "parte": 1
         }
       },
       "2027-01-07": {
         "17:52": {
-          "historia": "trancado-no-shopping",
-          "parte": 4
+          "historia": "e_se",
+          "parte": 1
         },
         "21:52": {
           "historia": "teo-3d",
@@ -819,21 +816,18 @@
       },
       "2027-01-08": {
         "11:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 16 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "explicativo",
+          "parte": 1
         },
         "17:52": {
-          "historia": "apagao-as-21h07",
-          "parte": 6,
-          "obs": "FINAL"
+          "historia": "civilizacao",
+          "parte": 1
         }
       },
       "2027-01-09": {
         "11:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 17 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "historia": "e_se",
+          "parte": 1
         },
         "14:52": {
           "historia": "conto",
@@ -841,20 +835,19 @@
           "obs": "conto (criado na véspera)"
         },
         "17:52": {
-          "historia": "trancado-no-shopping",
-          "parte": 5
+          "historia": "explicativo",
+          "parte": 1
         }
       },
       "2027-01-10": {
         "11:52": {
-          "historia": "civilizacao",
+          "historia": "especial",
           "parte": 1,
-          "obs": "HISTÓRIA DE CIVILIZAÇÃO de uma parte só nº 18 (criada na véspera pelo Planejamento; regra do dono 11/12)"
+          "obs": "estilo especial da semana (Minecraft ou low-poly)"
         },
         "17:52": {
-          "historia": "trancado-no-shopping",
-          "parte": 6,
-          "obs": "FINAL"
+          "historia": "civilizacao",
+          "parte": 1
         },
         "21:52": {
           "historia": "teo-3d",
@@ -869,8 +862,38 @@
           "obs": "TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha"
         }
       }
-    }
+    },
+    "series_encerrando": {
+      "o-teleferico-parou": "2026-12-12 17:52 parte 4 (FINAL)",
+      "ultimo-onibus": "2026-12-13 17:52 parte 5 (FINAL)",
+      "apagao-as-21h07": "2026-12-17 17:52 parte 3 (FINAL)",
+      "linda-ate-sabado": "2026-12-18 17:52 parte 5 (FINAL)",
+      "a-ponte-caida": "2026-12-19 17:52 parte 5 (FINAL)",
+      "trancado-no-shopping": "2026-12-20 17:52 parte 2 (FINAL)"
+    },
+    "formatos_2d": {
+      "definido_em": "2026-12-11",
+      "regra": "AGENTE.md > Formatos novos dos horários 2D",
+      "rodizio": [
+        "civilizacao",
+        "e_se",
+        "explicativo"
+      ],
+      "especial": "domingo 11:52 (Minecraft ou low-poly)"
+    },
+    "ativas_obs": "todas terminam na parte FINAL marcada no calendário (series_encerrando); depois saem de ativas"
   },
   "obs_estilo": "4/12: Apagão às 21h07 (estreia 5/12) usa 'cartela'; o conto A Carta da Quarta Série (5/12) usa 'andar'; a próxima história nova (Trancado no Shopping, 11/12) usa 'cartela'. · 10/12: Trancado no Shopping criado em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'.",
-  "civilizacoes": []
+  "civilizacoes": [],
+  "formatos": {
+    "e_se": [],
+    "explicativo": [],
+    "especial": [],
+    "vozes": {
+      "e_se": "kokoro:mix:pm_alex*0.6+pm_santa*0.4",
+      "explicativo": "kokoro:pf_dora",
+      "especial": "kokoro:pm_santa"
+    },
+    "elenco": {}
+  }
 }

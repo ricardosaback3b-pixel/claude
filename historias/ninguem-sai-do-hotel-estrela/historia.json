@@ -96,7 +96,7 @@
        {
         "texto": "CHECK-OUT · SÓ COM LIGAÇÃO",
         "x": 615,
-        "y": 1250,
+        "y": 1560,
         "cor": [
          200,
          20,
@@ -130,7 +130,8 @@
         240,
         180,
         60
-       ]
+       ],
+       "hora": "dia"
       },
       "cam": "pan_r",
       "chars": [
@@ -233,7 +234,7 @@
        {
         "texto": "PORTA GIRATÓRIA",
         "x": 615,
-        "y": 1300,
+        "y": 1560,
         "cor": [
          200,
          20,
@@ -395,7 +396,8 @@
         180,
         60
        ],
-       "seed": 4
+       "seed": 4,
+       "hora": "dia"
       },
       "cam": "in",
       "chars": [
@@ -434,8 +436,13 @@
       },
       "cam": "zoom_forte",
       "prop": {
-       "type": "placa",
-       "title": "DAQUI NINGUÉM SAI SEM ALGUÉM ESPERANDO"
+       "type": "lista",
+       "title": "PLACA DO FUNDADOR",
+       "lines": [
+        "DAQUI NINGUÉM SAI",
+        "SEM ALGUÉM",
+        "!ESPERANDO"
+       ]
       },
       "text": "Na parede do corredor, a placa do fundador explicava tudo."
      },
@@ -459,7 +466,7 @@
       "cam": "pan_l",
       "prop": {
        "type": "carta",
-       "title": "CARTÃO-POSTAL · HOTEL ESTRELA",
+       "title": "CARTÃO-POSTAL",
        "lines": [
         "Vó, liga pro Hotel Estrela",
         "e pergunta pela Ju, quarto 214.",
@@ -481,7 +488,8 @@
         180,
         60
        ],
-       "seed": 6
+       "seed": 6,
+       "hora": "dia"
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -522,7 +530,8 @@
         180,
         60
        ],
-       "seed": 8
+       "seed": 8,
+       "hora": "dia"
       },
       "cam": "zoom_tremido",
       "tensao": true,
@@ -567,7 +576,8 @@
         180,
         60
        ],
-       "seed": 10
+       "seed": 10,
+       "hora": "dia"
       }
      },
      {
@@ -579,9 +589,21 @@
       "cam": "pan_r",
       "prop": {
        "type": "placa",
-       "title": "09:00 · 44 CARTÕES NO CORREIO"
+       "title": "09:00 · CORREIO"
       },
-      "text": "Nove horas. Todos na caixa."
+      "text": "Nove horas. Todos na caixa.",
+      "etiquetas": [
+       {
+        "texto": "44 CARTÕES NA CAIXA",
+        "x": 615,
+        "y": 1300,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ]
      },
      {
       "bg": "recepcao_hotel",
@@ -828,8 +850,46 @@
       "text": "Manda pra quem *sempre atende quando você liga*.",
       "final_feliz": true
      }
-    ]
+    ],
+    "etiquetas_fixas": true
    }
   }
- ]
+ ],
+ "personagens_travados": {
+  "JU": {
+   "nome": "Ju",
+   "sprite": "andar_leitora",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.02,
+   "speed": 1.03
+  },
+  "DITO": {
+   "nome": "Seu Dito",
+   "sprite": "andar_professor",
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.95,
+   "speed": 0.92
+  },
+  "MATEUS": {
+   "nome": "Mateus",
+   "sprite": "andar_adolescente_fones",
+   "voz": "kokoro:pm_alex",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "GAMER": {
+   "nome": "Hóspede do 312",
+   "sprite": "andar_gamer",
+   "voz": "piper:cadu",
+   "pitch": 1.04,
+   "speed": 1.04
+  },
+  "TEREZA": {
+   "nome": "Vó Tereza",
+   "sprite": "andar_idosa",
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.93,
+   "speed": 0.92
+  }
+ }
 }

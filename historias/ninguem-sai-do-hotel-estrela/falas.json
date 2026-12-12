@@ -41,5 +41,153 @@
    "speed": 0.92
   }
  },
- "partes": {}
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "JU",
+    "texto": "Nesse hotel, *só sai quem recebe ligação*."
+   },
+   {
+    "cena": 2,
+    "personagem": "JU",
+    "texto": "E ninguém sabe que eu tô aqui. *A festa da vó é meio-dia*."
+   },
+   {
+    "cena": 3,
+    "personagem": "JU",
+    "texto": "Seu Dito, do 101, espera essa ligação *há onze anos*."
+   },
+   {
+    "cena": 4,
+    "personagem": "JU",
+    "texto": "O Mateus, da recepção, *nasceu aqui*."
+   },
+   {
+    "cena": 5,
+    "personagem": "JU",
+    "texto": "O do 312 zerou todos os jogos do hotel. *Duas vezes*."
+   },
+   {
+    "cena": 6,
+    "personagem": "JU",
+    "texto": "Por que ninguém *simplesmente sai pela porta*?"
+   },
+   {
+    "cena": 7,
+    "personagem": "JU",
+    "texto": "Eu tentei. A porta gira… *e me devolve pro saguão*."
+   },
+   {
+    "cena": 8,
+    "personagem": "JU",
+    "texto": "Três voltas. *Mesmo saguão*."
+   },
+   {
+    "cena": 9,
+    "personagem": "JU",
+    "texto": "Celular? *Sem sinal nenhum*."
+   },
+   {
+    "cena": 10,
+    "personagem": "MATEUS",
+    "texto": "Esse telefone só recebe. *Nunca liga*."
+   },
+   {
+    "cena": 11,
+    "personagem": "JU",
+    "texto": "Minha vó faz oitenta. *E eu vou perder*."
+   },
+   {
+    "cena": 12,
+    "personagem": "DITO",
+    "texto": "Lá fora, ninguém sabe que *esse hotel existe*."
+   },
+   {
+    "cena": 13,
+    "personagem": "JU",
+    "texto": "No mapa, o hotel *nem aparece*."
+   },
+   {
+    "cena": 14,
+    "personagem": "JU",
+    "texto": "Na parede do corredor, a placa do fundador explicava tudo."
+   },
+   {
+    "cena": 15,
+    "personagem": "JU",
+    "texto": "Mas uma coisa *sai daqui todo dia*."
+   },
+   {
+    "cena": 16,
+    "personagem": "JU",
+    "texto": "Cartão-postal. *Com o telefone do hotel impresso*."
+   },
+   {
+    "cena": 17,
+    "personagem": "DITO",
+    "texto": "Eu mandei cartão pra minha filha. *Ela mudou de endereço*."
+   },
+   {
+    "cena": 18,
+    "personagem": "JU",
+    "texto": "A regra não diz família, Seu Dito. *Diz alguém*."
+   },
+   {
+    "cena": 19,
+    "personagem": "JU",
+    "texto": "Então eu escrevi *quarenta e quatro cartões*. Um por quarto."
+   },
+   {
+    "cena": 20,
+    "personagem": "JU",
+    "texto": "Nove horas. Todos na caixa."
+   },
+   {
+    "cena": 21,
+    "personagem": "JU",
+    "texto": "Onze e quarenta e um. *Nada*."
+   },
+   {
+    "cena": 22,
+    "personagem": "MATEUS",
+    "texto": "Hóspede do 214! *É a sua vó!*"
+   },
+   {
+    "cena": 23,
+    "personagem": "TEREZA",
+    "texto": "Ju? *Que hotel é esse, menina?*"
+   },
+   {
+    "cena": 24,
+    "personagem": "JU",
+    "texto": "A porta girou… *e me soltou na rua*."
+   },
+   {
+    "cena": 25,
+    "personagem": "JU",
+    "texto": "Na festa, a vó pegou os cartões e *ligou pra cada quarto*."
+   },
+   {
+    "cena": 26,
+    "personagem": "DITO",
+    "texto": "Onze anos. E quem ligou foi *uma desconhecida*."
+   },
+   {
+    "cena": 26,
+    "personagem": "TEREZA",
+    "texto": "Desconhecida não. *Convidada*."
+   },
+   {
+    "cena": 27,
+    "personagem": "JU",
+    "texto": "Nesse hotel, só sai quem recebe ligação. *A minha vó ligou pra todo mundo*."
+   },
+   {
+    "cena": 28,
+    "personagem": "JU",
+    "texto": "Manda pra quem *sempre atende quando você liga*."
+   }
+  ]
+ }
 }

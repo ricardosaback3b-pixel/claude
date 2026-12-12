@@ -1,7 +1,7 @@
 {
  "data": "2026-12-12",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-12T01:00:28Z",
  "horario": "14:52",
  "historia": "a-festa-que-todo-mundo-estragou",
@@ -973,5 +973,7 @@
   "vozes": "Nina kokoro pf_dora 1.08; Pai pm_alex 1.0; Neusa pf_dora 0.98; Beto piper faber 0.98 (preparar.py ok, falas iguais ao roteiro)",
   "coerencia": "leve, começo sem nada triste, final feliz (parabéns duas vezes, 5 anos de virar pai), última frase Manda pra quem",
   "capa": "só o título, sem número de parte; cartão final FIM. sem Parte 2; faixa V14 'O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO' de 92,5 a 95 s"
- }
+ },
+ "media_id": "18101806028406759",
+ "publicado_em": "2026-12-12T17:54:30Z"
 }

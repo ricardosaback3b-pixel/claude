@@ -1,7 +1,7 @@
 {
  "data": "2026-12-12",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-12T01:00:28Z",
  "horario": "11:52",
  "historia": "ninguem-sai-do-hotel-estrela",
@@ -32,12 +32,20 @@
   "nao_repete": "Nada do 3D (rosto, primeira palavra, mentira/luz, HUSS, sol por andar, trem, silêncio, recreio, labirinto, câmeras, prédio da comida, escola que muda). Lugar inspirado em filmes de hotel/aeroporto de onde não se sai (só o tipo de lugar; motor da regra próprio)."
  },
  "instrucoes_estacoes": "CIVILIZAÇÃO de uma parte só: Produção, Controle de qualidade e Publicação seguem a seção 'Histórias de civilização de uma parte só' do AGENTE.md POR CIMA dos textos das tarefas (60–90 s; capa só com o título, sem Parte N; sem ANTERIORMENTE, votação ou chamada para a próxima parte; story ESTREOU!/NOVA HISTÓRIA!)",
- "contexto_antes_do_pedido": "sem pedido de interação (civilização); só 'Manda pra quem...' na última frase",
+ "contexto_antes_do_pedido": "ok, sem pedido de interação (civilização); só 'Manda pra quem...' na última frase (~85 s de 87 s)",
  "testes": [
   "gancho de 1 frase (7 palavras) + banner + rosto em 0,0 s na civilização (🧪)",
   "re-gancho 'Mas uma coisa sai daqui todo dia' na cena 15 (~45 s) (🧪)"
  ],
- "estilo_v1_v7": "aplicado (V1, V3, V4); V2, V5–V7 não se aplicam (civilização)",
+ "estilo_v1_v7": {
+  "V1": "ok (objeto/etiqueta legível em quase toda cena: celular, placa, lista, cartão, etiquetas de quarto/hora)",
+  "V2": "não se aplica (civilização)",
+  "V3": "ok ('Três voltas. Mesmo saguão.' / 'Onze e quarenta e um. Nada.' / 'Desconhecida não. Convidada.')",
+  "V4": "ok (47 jogos zerados, 11 anos esperando, 44 cartões, telefone 214-0080)",
+  "V5": "não se aplica",
+  "V6": "não se aplica",
+  "V7": "não se aplica"
+ },
  "elenco": "JU andar_leitora kokoro:pf_dora 1.02/1.03 (narradora); DITO andar_professor kokoro:pm_santa 0.95/0.92; MATEUS andar_adolescente_fones kokoro:pm_alex 1.06/1.04; GAMER andar_gamer piper:cadu 1.04/1.04 (não fala); TEREZA andar_idosa kokoro:pf_dora 0.93/0.92",
  "duracao_alvo": "60–90 s (28 cenas)",
  "versoes": {
@@ -885,5 +893,56 @@
   }
  },
  "produzido_em": "2026-12-12T12:10:00Z",
- "regras_virais": "Pré-roteiro já cumpria 1–5, R1–R4 (banner CHECK-OUT NEGADO em 0,0 s + rosto da Ju), V1, V3, V4; render feito com tools/sobreposicoes.py (banner + etiquetas fixas por cima do quadro). Ajustes só visuais: placa do fundador virou lista legível (texto igual), '09:00 · CORREIO' + etiqueta '44 CARTÕES NA CAIXA', título do cartão encurtado para 'CARTÃO-POSTAL', janela do café de dia (era noite), etiquetas da cena 1 e 6 baixadas para não cobrir os óculos da Ju. 6–7, R5–R7 não se aplicam (civilização)."
+ "regras_virais": "Pré-roteiro já cumpria 1–5, R1–R4 (banner CHECK-OUT NEGADO em 0,0 s + rosto da Ju), V1, V3, V4; render feito com tools/sobreposicoes.py (banner + etiquetas fixas por cima do quadro). Ajustes só visuais: placa do fundador virou lista legível (texto igual), '09:00 · CORREIO' + etiqueta '44 CARTÕES NA CAIXA', título do cartão encurtado para 'CARTÃO-POSTAL', janela do café de dia (era noite), etiquetas da cena 1 e 6 baixadas para não cobrir os óculos da Ju. 6–7, R5–R7 não se aplicam (civilização).",
+ "controle_qualidade": {
+  "revisado_em": "2026-12-12T13:35:00Z",
+  "checado": [
+   "ficha x calendário (sáb 12/12 11:52 civilização) ok",
+   "capa com título, sem Parte N (civilização) ok",
+   "sem cartaz EM BREVE (civilização) ok",
+   "duração 86,96 s (60–90 civilização), 1080x1920, com áudio, sem silêncio >1,2 s",
+   "28 cenas, troca de plano a cada corte, câmera em movimento, sem 3 s parados",
+   "personagens == elenco.json/ELENCOS.md (andar_leitora, andar_professor, andar_adolescente_fones, andar_gamer, andar_idosa), vozes registradas",
+   "preparar.py: tudo certo; checar_catalogos: sem erro",
+   "links raw do vídeo e da capa: 200",
+   "legenda: linha 1 gancho, 'Manda pra quem...', 3 hashtags, sem 'amanhã'/Parte 2",
+   "4 TRAVAS da civilização: ok (furo da porta perguntado ~12 s e respondido com etiquetas VOLTA 1/VOLTA 3; celular SEM SERVIÇO; telefone SÓ RECEBE; virada da placa + cartões; final feliz fechado)",
+   "faixa V14 nos 2,5 s antes do cartão FIM ok; sem balão (sem comentário destaque)"
+  ],
+  "observacoes": "Leves, sem bloquear: a porta giratória não aparece desenhada (não há esse cenário em cenarios.py), as etiquetas VOLTA 1/VOLTA 3 fazem a prova visual; placa 'RUA DAS ACÁCIAS' e o Seu Dito ficam parcialmente cortados na borda em 2 cenas por causa do movimento de câmera; tela de celular com botões de chamada em telas de texto (padrão do prop)."
+ },
+ "resultado_cedo_ok": "não se aplica (civilização, não é META)",
+ "anteriormente_ok": "não se aplica (civilização de uma parte só)",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok (entram pelo que perdem/esperam; exemplos rápidos da regra, permitidos na civilização)",
+  "3": "ok",
+  "4": "ok (07:02, 07:10, 07:15 FALTAM 4h45, 09:00, 11:41, 11:43)",
+  "5": "ok (celular 07:02, SEM SERVIÇO, mapa; cartão-postal)",
+  "6": "ok (virada da placa/cartões; final feliz, regra da civilização)",
+  "7": "não se aplica (civilização)",
+  "8": "ok",
+  "9": "ok (rosto da Ju + banner CHECK-OUT NEGADO em 0,0 s, fala em 0,0 s)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok (Ju, nomeada e visível)",
+  "R5": "não se aplica",
+  "R6": "não se aplica (civilização 60–90 s)",
+  "R7": "não se aplica (civilização)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a": 2,
+   "b": 2,
+   "c": 1,
+   "d": 2,
+   "e": 2
+  },
+  "motivo": "Banner + rosto + fala em 0,0 s; gancho com regra do mundo + festa ao meio-dia; prazo visível avançando; virada explica o mundo e fecha com final feliz e 'Manda pra quem sempre atende'. c) 1 por severidade: cenas 3–5 são apresentações rápidas (com etiquetas) e a porta giratória não aparece desenhada."
+ }
 }

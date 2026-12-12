@@ -69,7 +69,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "planejada",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-11/1752.json",
    "versao_padrao": "A",
    "resumo": "23:47: você acorda no provador da Loja 214, de terno (6x da sua mãe), com a 1ª entrevista de emprego às 8h; alerta: portas travadas até 6h; passos na escada rolante parada; o rádio do balcão: o segurança Jorge sussurra 'não deixa ele te ver'; o Nando, entregador, está preso no elevador a 6 m, com 2% de bateria; os passos param do lado dele; a planta: ESCADA (6 andares, passa pelo Nando) x DUTO (12 m no escuro).",
@@ -634,7 +634,10 @@
      }
     ],
     "sem_total": true
-   }
+   },
+   "media_id": "18083338700724999",
+   "publicada_em": "2026-12-11T20:55:18Z",
+   "escolha": "A"
   },
   {
    "n": 2,

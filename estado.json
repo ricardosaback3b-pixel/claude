@@ -268,6 +268,13 @@
    "slug": "trancado-no-shopping",
    "parte": 1,
    "media_id": "18083338700724999"
+  },
+  {
+   "quando": "2026-12-12T17:55:19Z",
+   "slug": "a-festa-que-todo-mundo-estragou",
+   "parte": 1,
+   "media_id": "18101806028406759",
+   "tipo": "conto"
   }
  ],
  "ultimo_estilo": "cartela",
@@ -317,7 +324,10 @@
    "slug": "a-festa-que-todo-mundo-estragou",
    "titulo": "A Festa Que Todo Mundo Estragou",
    "data": "2026-12-12",
-   "resumo": "Nina descobre a própria festa surpresa 3h antes, ajuda a esconder e surpreende o pai: 5 anos da adoção no mesmo dia."
+   "resumo": "Nina descobre a própria festa surpresa 3h antes, ajuda a esconder e surpreende o pai: 5 anos da adoção no mesmo dia.",
+   "media_id": "18101806028406759",
+   "publicado_em": "2026-12-12T17:55:19Z",
+   "story_media_id": "17907126774372801"
   }
  ],
  "cronograma_semanal": {

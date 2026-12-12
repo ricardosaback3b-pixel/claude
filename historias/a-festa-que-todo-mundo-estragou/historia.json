@@ -40,7 +40,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "pronta",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-12/1452.json",
    "resumo": "Nina descobre a própria festa surpresa, ajuda a esconder e surpreende o pai com os 5 anos da adoção.",
    "script": {
@@ -922,7 +922,9 @@
     ],
     "gancho_tela": "FESTA SURPRESA EM 3h",
     "etiquetas_fixas": true
-   }
+   },
+   "media_id": "18101806028406759",
+   "publicado_em": "2026-12-12T17:55:19Z"
   }
  ],
  "personagens_travados": {

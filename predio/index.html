@@ -141,6 +141,15 @@ function spNow(){
   return {d, min:(+p.hour%24)*60+(+p.minute)};
 }
 const LIVE={trig:null,at:0,ig:null,igAt:0,igState:'wait',state:'wait',last:null,seen:{}};
+function viewsTxt(n){n=+n||0;if(n<100)return 'menos de 100';if(n<1000)return 'em torno de '+(Math.round(n/50)*50);return 'umas '+(Math.round(n/100)/10).toLocaleString('pt-BR')+' mil';}
+function viewsShort(n){n=+n||0;if(n<100)return '<100';if(n<1000)return '~'+(Math.round(n/50)*50);return '~'+(Math.round(n/100)/10).toLocaleString('pt-BR')+' mil';}
+const freshV=r=>r&&r.ts&&Date.now()-Date.parse(r.ts)<24*36e5;
+function tvChat(){const ig=LIVE.ig||[],rec=LIVE.rec||[];const lp=LIVE.lastPub;const newest=ig[0];
+  if(lp&&(!newest||Date.parse(lp.em)>Date.parse(newest.ts)+36e5))return `O "${lp.titulo}" acabou de sair, ainda não tem uma média legal`;
+  const opts=[];if(newest)opts.push(freshV(newest)?'O último vídeo acabou de sair, ainda não tem uma média legal':`O último vídeo tá com ${viewsTxt(newest.views)} views`);
+  if(rec[0])opts.push(`O recorde do mês é "${String(rec[0].cap).slice(0,40)}", com ${viewsTxt(rec[0].views)}`);
+  const tt=(LIVE.tt||[])[0];if(tt)opts.push(freshV(tt)?'No TikTok o último acabou de sair, ainda sem média':`No TikTok o último tá com ${viewsTxt(tt.views)}`);
+  return opts.length?opts[Math.floor(Math.random()*opts.length)]:null;}
 function spFmt(iso){
   if(!iso)return '—';
   const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date(iso)).map(x=>[x.type,x.value]));
@@ -1485,7 +1494,7 @@ function socialTick(t,dt){
       {const l1=lineAbout(cafe[i]);startConv(cafe[i],cafe[j],[[cafe[i],l1],[cafe[j],REPLIES[Math.floor(Math.random()*REPLIES.length)]+' '+lineAbout(cafe[j],l1.slice(0,12))]]);}}
     const sofa=A.filter(a=>a.userData.pose==='sofa'&&!a.userData.conv&&a.parent===canalFg());
     if(sofa.length&&Math.random()<.6){const x=sofa[Math.floor(Math.random()*sofa.length)];
-      const tv=['Olha a TV: '+(tvSlide===3&&LIVE.ig&&LIVE.ig[0]?`${LIVE.ig[0].views.toLocaleString('pt-BR')} views no último vídeo`:tvSlide===1?'já tá passando os próximos turnos':'a TV tá mostrando quem tá trabalhando'),lineAbout(x)];
+      const tv=[((tvSlide>=3&&tvChat())||'Olha a TV: '+(tvSlide===1?'já tá passando os próximos turnos':'a TV tá mostrando quem tá trabalhando')),lineAbout(x)];
       say(x,tv[Math.floor(Math.random()*2)]);}
   }
 }
@@ -1651,18 +1660,18 @@ function drawTV(){
       LIVE.ig.slice(0,7).forEach((r,i)=>{const y=112+i*56;g.fillStyle='#9aa3b2';g.font='500 20px system-ui,sans-serif';g.fillText(r.when,30,y+16);
         g.fillStyle='#fff';g.font='600 22px system-ui,sans-serif';g.fillText(r.cap.slice(0,38),150,y+4);
         g.fillStyle='#2a3346';g.fillRect(150,y+22,640,14);g.fillStyle='#e84393';g.fillRect(150,y+22,640*r.views/mx,14);
-        g.fillStyle='#fff';g.font='700 24px system-ui,sans-serif';g.textAlign='right';g.fillText(r.views.toLocaleString('pt-BR'),990,y+24);g.textAlign='left';});}
+        g.fillStyle=freshV(r)?'#ffd166':'#fff';g.font='700 24px system-ui,sans-serif';g.textAlign='right';g.fillText(freshV(r)?'acabou de sair':viewsShort(r.views),990,y+24);g.textAlign='left';});}
   } else if(tvSlide===4){
     if(!LIVE.rec||!LIVE.rec.length){tvMsg(g,LIVE.igState==='public'?'Views ao vivo: só na versão dentro do Claude.':LIVE.igState==='pending'?'Windsor preparando os números…':'Conectando ao Instagram…');}
     else{const mx=LIVE.rec[0].views||1;LIVE.rec.forEach((r,i)=>{const y=118+i*62;g.fillStyle='#fff';g.font='600 24px system-ui,sans-serif';g.fillText((r.when+' · '+r.cap).slice(0,46),30,y);
       g.fillStyle='#2a3346';g.fillRect(30,y+18,760,16);g.fillStyle='#d8b25a';g.fillRect(30,y+18,760*r.views/mx,16);
-      g.font='700 26px system-ui,sans-serif';g.textAlign='right';g.fillText(r.views.toLocaleString('pt-BR'),990,y+30);g.textAlign='left';});}
+      g.font='700 26px system-ui,sans-serif';g.textAlign='right';g.fillText(viewsShort(r.views),990,y+30);g.textAlign='left';});}
   } else {
     if(!LIVE.tt||!LIVE.tt.length){tvMsg(g,LIVE.ttState==='public'?'Views ao vivo: só na versão dentro do Claude.':LIVE.ttState==='pending'?'Windsor preparando os números do TikTok…':LIVE.ttState==='err'?'Não deu para ler o TikTok agora.':'Conectando ao TikTok…');}
     else{const mx=Math.max(...LIVE.tt.map(r=>r.views),1);LIVE.tt.slice(0,7).forEach((r,i)=>{const y=112+i*56;g.fillStyle='#9aa3b2';g.font='500 20px system-ui,sans-serif';g.fillText(spFmt(r.ts),30,y+16);
       g.fillStyle='#2a3346';g.fillRect(170,y+6,620,16);g.fillStyle='#25f4ee';g.fillRect(170,y+6,620*r.views/mx,16);
       g.fillStyle='#cfd6e2';g.font='500 16px system-ui';if(r.dur)g.fillText(`assistido ${Math.round(100*r.avg/r.dur)}%`,170,y+40);
-      g.fillStyle='#fff';g.font='700 24px system-ui,sans-serif';g.textAlign='right';g.fillText(r.views.toLocaleString('pt-BR'),990,y+24);g.textAlign='left';});}
+      g.fillStyle=freshV(r)?'#ffd166':'#fff';g.font='700 24px system-ui,sans-serif';g.textAlign='right';g.fillText(freshV(r)?'acabou de sair':viewsShort(r.views),990,y+24);g.textAlign='left';});}
   }
   tvTex.needsUpdate=true;
 }
@@ -1753,6 +1762,7 @@ async function startLive(){
             const fut=T.filter(y=>y.name&&y._st>now&&(MATCH[Object.keys(MATCH).find(k=>(MATCH[k]||[]).some(r=>r.test(t.name)))]||[]).some(r=>r.test(y.name))).sort((a,b)=>a._st-b._st)[0];x.next_run_at=fut?fut.start:null;}
           return x;});}
       onTriggers(real||all);LIVE.realTrig=!!real;
+      {const lp=fab.filter(f=>f.publicado&&f.publicado.em).sort((a,b)=>Date.parse(b.publicado.em)-Date.parse(a.publicado.em))[0];LIVE.lastPub=lp?{titulo:lp.titulo,em:lp.publicado.em}:null;}
       const last=fab.filter(f=>f.publicado&&f.publicado.em).sort((a,b)=>Date.parse(b.publicado.em)-Date.parse(a.publicado.em))[0];
       const hhmm=spFmt(new Date().toISOString()).split(' ')[1];
       setLive('on',`Atualizado ${hhmm} · `+(LIVE.realTrig?'tarefas de verdade':'pela agenda do canal')+(last?` · publicado ✔ ${last.titulo} ${spFmt(last.publicado.em)}`:''));
@@ -1762,7 +1772,7 @@ async function startLive(){
   async function pullDados(){
     const D=await get('predio/dados.json');if(!D){LIVE.igState=LIVE.igState==='on'?'on':'public';LIVE.ttState=LIVE.ttState==='on'?'on':'public';return null;}
     const dm=s=>new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit'}).format(new Date(s));
-    if(Array.isArray(D.ig)&&D.ig.length){const all=D.ig.filter(o=>o.ts);const fmt=o=>({views:+o.views||0,cap:o.cap||'(sem legenda)',when:spFmt(o.ts).split(' ')[0]+' '+dm(o.ts)});
+    if(Array.isArray(D.ig)&&D.ig.length){const all=D.ig.filter(o=>o.ts);const fmt=o=>({ts:o.ts,views:+o.views||0,cap:o.cap||'(sem legenda)',when:spFmt(o.ts).split(' ')[0]+' '+dm(o.ts)});
       LIVE.rec=[...all].sort((a,b)=>b.views-a.views).slice(0,6).map(fmt);
       LIVE.ig=all.filter(o=>Date.now()-Date.parse(o.ts)<7*864e5).sort((a,b)=>Date.parse(b.ts)-Date.parse(a.ts)).map(fmt);LIVE.igState='on';LIVE.igAt=Date.parse(D.at)||Date.now();}
     else LIVE.igState='public';

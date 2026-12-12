@@ -68,7 +68,7 @@ def resolve(story, part):
         "cover_text": script["cover_text"],
         "final": n == total or script.get("final", False) or story.get("tipo") == "unica",
         "unica": story.get("tipo") == "unica",
-        "vote": story["tipo"] == "votacao" and n < total,
+        "vote": story["tipo"] == "votacao" and n < total and not script.get("final"),  # parte final rápida: sem votação nova
         "options": script.get("opcoes", []),
         "mood": script.get("mood", "suspense"),
         "narrador": story.get("narrador"),

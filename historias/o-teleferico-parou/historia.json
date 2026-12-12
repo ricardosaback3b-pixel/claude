@@ -1119,11 +1119,623 @@
   },
   {
    "n": 4,
-   "status": "planejada",
+   "status": "produzida",
    "final": true,
    "ficha": "fabrica/2026-12-12/1752.json",
    "versao_padrao": "A",
-   "resumo": "FINAL: o canal 3 não é do parque; a câmera da casa de máquinas mostra o Vô Tonico na manivela; ele desce as cabines e todos chegam ao chão às 17:52 (final feliz)."
+   "resumo": "FINAL: o canal 3 não é do parque; a câmera da casa de máquinas mostra o Vô Tonico na manivela; ele desce as cabines e todos chegam ao chão às 17:52 (final feliz).",
+   "script": {
+    "cover_text": "Ele não é do parque",
+    "faixa": "PARTE 4 · FINAL",
+    "banner": {
+     "remetente": "PARQUE SERRA ALTA · 17:34",
+     "titulo": "CANAL 3 · DESCONHECIDO",
+     "instrucao": "Não sigam o canal 3.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "placar": {
+     "cor": [
+      30,
+      90,
+      200
+     ]
+    },
+    "caption": "FINAL: quem mandou esperar no rádio não era do parque… e a Bia reconheceu o assobio. 🚡\nO Teleférico Parou · Parte 4 · FINAL\n\nQual parte foi a sua favorita? 👇\n\nManda pra quem tem um avô que resolve tudo 💛\n\nSegue @mundoemhistorias: vem aí histórias novas de uma parte só\n\n#suspense #teleferico #finalfeliz",
+    "scenes": [
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Ele *não é do parque*!"
+       }
+      ]
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "caindo",
+       "y_queda": 1250
+      },
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CABINE 7 · CAIU",
+        "x": 640,
+        "y": 820,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A cabine sete *caiu*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 4
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "etiquetas": [
+       {
+        "texto": "CANAL 3 · ESPEREM 40 MIN",
+        "x": 615,
+        "y": 1000,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Uma voz no rádio *mandou esperar*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "80 m"
+      },
+      "cam": "zoom_rosto",
+      "anteriormente": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "APELIDO · PASSARINHO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "Chamou a Bia *de passarinho*.",
+      "hold": -0.25
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "prop": {
+       "type": "celular",
+       "title": "RÁDIO · ÚLTIMA BARRA",
+       "lines": [
+        "!Quem é você?"
+       ]
+      },
+      "text": "Você gastou o rádio *pra perguntar quem ele é*.",
+      "hold": -0.25,
+      "v6": "P3 teve 0 votos (<5): só o fato da escolha, sem % nem contagem"
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 13
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Não sou do parque, não. *Mas tô chegando*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CANAL 3 · NÃO É DO PARQUE",
+        "x": 615,
+        "y": 950,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "placar": "17:34 · ESPERA 26:00"
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "prop": {
+       "type": "celular",
+       "title": "17:35 · RÁDIO CANAL 1",
+       "lines": [
+        "PARQUE: Ninguém da operação",
+        "!falou no canal três."
+       ]
+      },
+      "text": "E o parque confirmou: *não é ninguém deles*.",
+      "sinal_errado": 1
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 5,
+       "moldura": false
+      },
+      "cam": "shake",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "TORRE 3 · TREMENDO",
+        "x": 470,
+        "y": 1050,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Aí a torre três *tremeu*.",
+      "placar": "17:36 · ESPERA 24:00",
+      "sinal_errado": 2
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "79 m"
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "*Tá descendo sozinha!*"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "ALTURA · 79 m",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "sinal_errado": 3
+     },
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "CASA DE MÁQUINAS",
+       "luz": "acesa"
+      },
+      "filtro": "tv",
+      "cam": "zoom_forte",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "TONICO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CAM 2 · CASA DE MÁQUINAS",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A câmera da casa de máquinas acendeu. *Um velhinho na manivela*.",
+      "placar": "17:38 · ESPERA 22:00"
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "79 m"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "É o vô! *É o meu vô Tonico!*"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VÔ TONICO · CONSTRUIU EM 1996",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "CASA DE MÁQUINAS",
+       "luz": "acesa",
+       "seed": 3
+      },
+      "filtro": "tv",
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TONICO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Eu fiz esse cabo, passarinho. *Ninguém conhece ele como eu*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "79 m"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Então por que *mandou a gente esperar*?"
+       }
+      ]
+     },
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "CASA DE MÁQUINAS",
+       "luz": "acesa",
+       "seed": 5
+      },
+      "filtro": "tv",
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "TONICO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "40 MIN DE SUBIDA",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "A torre não aguentava gente. *Eu precisava de quarenta minutos pra subir aqui*."
+       }
+      ],
+      "placar": "17:41 · ELE CHEGOU"
+     },
+     {
+      "bg": "teleferico",
+      "bg_params": {
+       "texto": "TORRE 3",
+       "cabine7": "sem",
+       "seed": 8,
+       "moldura": false
+      },
+      "cam": "pan_r",
+      "martelo": true,
+      "etiquetas": [
+       {
+        "texto": "80 m → 40 m",
+        "x": 520,
+        "y": 1050,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "placar": "17:45 · DESCENDO",
+      "linhas": [
+       {
+        "voz": "TONICO",
+        "texto": "Segura firme, passarinho."
+       },
+       {
+        "voz": "VOCE",
+        "texto": "A manivela *girou*."
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "40 m"
+      },
+      "cam": "zoom_forte",
+      "martelo": true,
+      "text": "*Quarenta metros*.",
+      "placar": "17:47 · DESCENDO"
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "10 m"
+      },
+      "cam": "zoom_rosto",
+      "martelo": true,
+      "text": "*Dez*.",
+      "placar": "17:50 · DESCENDO",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "fechado",
+        "mouth": "o"
+       }
+      ]
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 15
+      },
+      "cam": "out",
+      "martelo": true,
+      "etiquetas": [
+       {
+        "texto": "CABINE 8 · NO CHÃO",
+        "x": 615,
+        "y": 1000,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "text": "*Chão*.",
+      "placar": "17:52 · NO CHÃO"
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 17
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CIRURGIA 19:00 · DÁ TEMPO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAULO",
+        "texto": "Cirurgia às sete. *Dá tempo!*"
+       }
+      ],
+      "placar": "17:53 · NO CHÃO"
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 19
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.21,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "TONICO",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BIA + VÔ TONICO",
+        "x": 615,
+        "y": 780,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Eu sabia que era você, vô."
+       },
+       {
+        "voz": "TONICO",
+        "texto": "Passarinho meu *não fica preso no alto*."
+       }
+      ]
+     },
+     {
+      "bg": "parque_diversoes",
+      "bg_params": {
+       "texto": "TELEFÉRICO",
+       "hora": "tarde",
+       "seed": 21
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "PAULO",
+        "x": 0.21,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "BIA",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "40 MINUTOS · TODO MUNDO NO CHÃO",
+        "x": 615,
+        "y": 780,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "text": "Quarenta minutos de espera. *Valeram cada segundo*. Fim. Segue @mundoemhistorias pras histórias novas.",
+      "final_feliz": true
+     }
+    ],
+    "final": true
+   },
+   "versao": "A"
   }
  ],
  "pov": true,

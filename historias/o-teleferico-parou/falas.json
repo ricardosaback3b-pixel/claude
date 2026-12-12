@@ -319,6 +319,123 @@
     "personagem": "VOCE",
     "texto": "ou pisco a luz pro parque? Comenta uma palavra: *RÁDIO ou LUZ*."
    }
+  ],
+  "4": [
+   {
+    "cena": 1,
+    "personagem": "PAULO",
+    "texto": "Ele *não é do parque*!"
+   },
+   {
+    "cena": 2,
+    "personagem": "VOCE",
+    "texto": "A cabine sete *caiu*."
+   },
+   {
+    "cena": 3,
+    "personagem": "VOCE",
+    "texto": "Uma voz no rádio *mandou esperar*."
+   },
+   {
+    "cena": 4,
+    "personagem": "VOCE",
+    "texto": "Chamou a Bia *de passarinho*."
+   },
+   {
+    "cena": 5,
+    "personagem": "VOCE",
+    "texto": "Você gastou o rádio *pra perguntar quem ele é*."
+   },
+   {
+    "cena": 6,
+    "personagem": "TONICO",
+    "texto": "Não sou do parque, não. *Mas tô chegando*."
+   },
+   {
+    "cena": 7,
+    "personagem": "VOCE",
+    "texto": "E o parque confirmou: *não é ninguém deles*."
+   },
+   {
+    "cena": 8,
+    "personagem": "VOCE",
+    "texto": "Aí a torre três *tremeu*."
+   },
+   {
+    "cena": 9,
+    "personagem": "BIA",
+    "texto": "*Tá descendo sozinha!*"
+   },
+   {
+    "cena": 10,
+    "personagem": "VOCE",
+    "texto": "A câmera da casa de máquinas acendeu. *Um velhinho na manivela*."
+   },
+   {
+    "cena": 11,
+    "personagem": "BIA",
+    "texto": "É o vô! *É o meu vô Tonico!*"
+   },
+   {
+    "cena": 12,
+    "personagem": "TONICO",
+    "texto": "Eu fiz esse cabo, passarinho. *Ninguém conhece ele como eu*."
+   },
+   {
+    "cena": 13,
+    "personagem": "PAULO",
+    "texto": "Então por que *mandou a gente esperar*?"
+   },
+   {
+    "cena": 14,
+    "personagem": "TONICO",
+    "texto": "A torre não aguentava gente. *Eu precisava de quarenta minutos pra subir aqui*."
+   },
+   {
+    "cena": 15,
+    "personagem": "TONICO",
+    "texto": "Segura firme, passarinho."
+   },
+   {
+    "cena": 15,
+    "personagem": "VOCE",
+    "texto": "A manivela *girou*."
+   },
+   {
+    "cena": 16,
+    "personagem": "VOCE",
+    "texto": "*Quarenta metros*."
+   },
+   {
+    "cena": 17,
+    "personagem": "VOCE",
+    "texto": "*Dez*."
+   },
+   {
+    "cena": 18,
+    "personagem": "VOCE",
+    "texto": "*Chão*."
+   },
+   {
+    "cena": 19,
+    "personagem": "PAULO",
+    "texto": "Cirurgia às sete. *Dá tempo!*"
+   },
+   {
+    "cena": 20,
+    "personagem": "BIA",
+    "texto": "Eu sabia que era você, vô."
+   },
+   {
+    "cena": 20,
+    "personagem": "TONICO",
+    "texto": "Passarinho meu *não fica preso no alto*."
+   },
+   {
+    "cena": 21,
+    "personagem": "VOCE",
+    "texto": "Quarenta minutos de espera. *Valeram cada segundo*. Fim. Segue @mundoemhistorias pras histórias novas."
+   }
   ]
  }
 }

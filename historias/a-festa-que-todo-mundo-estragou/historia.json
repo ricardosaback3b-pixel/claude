@@ -40,7 +40,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "planejada",
+   "status": "pronta",
    "ficha": "fabrica/2026-12-12/1452.json",
    "resumo": "Nina descobre a própria festa surpresa, ajuda a esconder e surpreende o pai com os 5 anos da adoção.",
    "script": {
@@ -186,7 +186,7 @@
       "cam": "zoom_forte",
       "prop": {
        "type": "celular",
-       "title": "FESTA SURPRESA DA NINA · 23 pessoas",
+       "title": "FESTA DA NINA · 23",
        "lines": [
         "Tio Rui: levo os salgados",
         "!Pai: NINGUÉM FALA NADA PRA ELA"
@@ -240,7 +240,19 @@
         "scale": 0.95
        }
       ],
-      "text": "Fui no mercadinho comprar pão."
+      "text": "Fui no mercadinho comprar pão.",
+      "etiquetas": [
+       {
+        "texto": "LISTA: 1 PÃO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ]
      },
      {
       "bg": "mercadinho",
@@ -630,7 +642,19 @@
         "mouth": "o"
        }
       ],
-      "text": "Eu fiz a melhor cara de surpresa *da história*."
+      "text": "Eu fiz a melhor cara de surpresa *da história*.",
+      "etiquetas": [
+       {
+        "texto": "CARA DE SURPRESA · NOTA 10",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ]
      },
      {
       "bg": "sala_estar",
@@ -663,6 +687,18 @@
         "voz": "NINA",
         "texto": "*Desde a geladeira*."
        }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SABIA DESDE AS 16:00",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
       ]
      },
      {
@@ -681,7 +717,19 @@
         "mouth": "sorriso"
        }
       ],
-      "text": "Ele riu tanto que *o chapéu de festa caiu no bolo*."
+      "text": "Ele riu tanto que *o chapéu de festa caiu no bolo*.",
+      "etiquetas": [
+       {
+        "texto": "CHAPÉU · CAIU NO BOLO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ]
      },
      {
       "bg": "sala_estar",
@@ -699,7 +747,19 @@
         "mouth": "sorriso"
        }
       ],
-      "text": "Aí foi *a minha vez*."
+      "text": "Aí foi *a minha vez*.",
+      "etiquetas": [
+       {
+        "texto": "MESADA: R$ 12,40 · GASTA",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ]
      },
      {
       "bg": "escuro",
@@ -728,7 +788,7 @@
         "ref": "PAI",
         "x": 0.5,
         "scale": 0.95,
-        "mouth": "triste"
+        "mouth": "o"
        }
       ],
       "etiquetas": [
@@ -859,8 +919,40 @@
       "text": "Manda pra quem é péssimo guardando segredo, *mas ótimo em amar*.",
       "final_feliz": true
      }
-    ]
+    ],
+    "gancho_tela": "FESTA SURPRESA EM 3h",
+    "etiquetas_fixas": true
    }
   }
- ]
+ ],
+ "personagens_travados": {
+  "NINA": {
+   "nome": "Nina",
+   "sprite": "menina_laco_amarelo",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.05
+  },
+  "PAI": {
+   "nome": "Pai",
+   "sprite": "homem_camisa_verde",
+   "voz": "kokoro:pm_alex",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "NEUSA": {
+   "nome": "Dona Neusa",
+   "sprite": "manicure",
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.98,
+   "speed": 1.02
+  },
+  "BETO": {
+   "nome": "Seu Beto",
+   "sprite": "cozinheiro_bigode",
+   "voz": "piper:faber",
+   "pitch": 0.98,
+   "speed": 0.98
+  }
+ }
 }

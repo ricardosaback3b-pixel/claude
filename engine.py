@@ -753,6 +753,8 @@ def overlay_static(meta):
     d = ImageDraw.Draw(lay)
     f = font(ANTON, 52)
     label = f"PARTE {meta['part']}/{meta['total']}" if meta.get("total") else f"PARTE {meta['part']}"
+    if meta.get("unica"):  # conto (tipo "unica"): sem número de parte no selo do topo
+        label = "HISTÓRIA COMPLETA"
     tw = f.getlength(label)
     d.rounded_rectangle([W / 2 - tw / 2 - 30, 110, W / 2 + tw / 2 + 30, 190], 40, fill=(200, 20, 40, 230))
     d.text((W / 2, 150), label, font=f, fill=(255, 255, 255), anchor="mm")

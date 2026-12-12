@@ -33,5 +33,188 @@
    "speed": 0.98
   }
  },
- "partes": {}
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "NINA",
+    "texto": "Faltam três horas pra minha festa surpresa. *E eu não posso saber dela*."
+   },
+   {
+    "cena": 2,
+    "personagem": "NINA",
+    "texto": "Começou com um bilhete *colado na geladeira*."
+   },
+   {
+    "cena": 3,
+    "personagem": "PAI",
+    "texto": "Nina! *Não lê a geladeira!*"
+   },
+   {
+    "cena": 3,
+    "personagem": "NINA",
+    "texto": "Que geladeira?"
+   },
+   {
+    "cena": 4,
+    "personagem": "NINA",
+    "texto": "Meu pai é *o pior escondedor do mundo*."
+   },
+   {
+    "cena": 5,
+    "personagem": "NINA",
+    "texto": "Ele enfiou quarenta balões no carro. *O carro virou um pula-pula*."
+   },
+   {
+    "cena": 6,
+    "personagem": "NINA",
+    "texto": "Aí o grupo da festa *apitou no meu tablet*."
+   },
+   {
+    "cena": 7,
+    "personagem": "NINA",
+    "texto": "Vinte e três pessoas guardando segredo. *No meu tablet*."
+   },
+   {
+    "cena": 8,
+    "personagem": "NINA",
+    "texto": "Fui no mercadinho comprar pão."
+   },
+   {
+    "cena": 9,
+    "personagem": "BETO",
+    "texto": "Nina! O bolo de dez velas *tá pronto!*"
+   },
+   {
+    "cena": 10,
+    "personagem": "BETO",
+    "texto": "Eu disse bolo? Eu disse… *pão de bolo*."
+   },
+   {
+    "cena": 11,
+    "personagem": "NEUSA",
+    "texto": "Nina, *não chega em casa às sete*, tá?"
+   },
+   {
+    "cena": 11,
+    "personagem": "NINA",
+    "texto": "Por quê?"
+   },
+   {
+    "cena": 12,
+    "personagem": "NEUSA",
+    "texto": "Porque… nada! *Não vai ter nada!*"
+   },
+   {
+    "cena": 13,
+    "personagem": "NINA",
+    "texto": "Eu podia contar que já sabia. *Aí eu vi o meu pai*."
+   },
+   {
+    "cena": 14,
+    "personagem": "NINA",
+    "texto": "Ele tava treinando a cara de surpresa *no espelho*."
+   },
+   {
+    "cena": 15,
+    "personagem": "NINA",
+    "texto": "Então eu decidi: *ia ajudar a esconder a minha própria festa*."
+   },
+   {
+    "cena": 16,
+    "personagem": "NINA",
+    "texto": "A Dona Neusa veio lavar uma toalha. *Na máquina do bolo*."
+   },
+   {
+    "cena": 17,
+    "personagem": "NINA",
+    "texto": "Essa máquina tá… *quebrada! Muito quebrada!*"
+   },
+   {
+    "cena": 18,
+    "personagem": "NINA",
+    "texto": "Faltava o item três. *Com a minha mesada inteira*."
+   },
+   {
+    "cena": 19,
+    "personagem": "BETO",
+    "texto": "Vela número cinco? *A festa não é de dez?*"
+   },
+   {
+    "cena": 19,
+    "personagem": "NINA",
+    "texto": "Segredo."
+   },
+   {
+    "cena": 20,
+    "personagem": "NINA",
+    "texto": "Seis e cinquenta e oito. *Meu pai me mandou comprar pão. De novo*."
+   },
+   {
+    "cena": 21,
+    "personagem": "NINA",
+    "texto": "Porta aberta. *Tudo apagado*."
+   },
+   {
+    "cena": 22,
+    "personagem": "PAI",
+    "texto": "*SURPRESA!*"
+   },
+   {
+    "cena": 23,
+    "personagem": "NINA",
+    "texto": "Eu fiz a melhor cara de surpresa *da história*."
+   },
+   {
+    "cena": 24,
+    "personagem": "PAI",
+    "texto": "Você sabia, né?"
+   },
+   {
+    "cena": 24,
+    "personagem": "NINA",
+    "texto": "*Desde a geladeira*."
+   },
+   {
+    "cena": 25,
+    "personagem": "NINA",
+    "texto": "Ele riu tanto que *o chapéu de festa caiu no bolo*."
+   },
+   {
+    "cena": 26,
+    "personagem": "NINA",
+    "texto": "Aí foi *a minha vez*."
+   },
+   {
+    "cena": 27,
+    "personagem": "NINA",
+    "texto": "Um cartão. E *uma vela número cinco*, no bolo de dez."
+   },
+   {
+    "cena": 28,
+    "personagem": "PAI",
+    "texto": "Você lembrou *disso*?"
+   },
+   {
+    "cena": 29,
+    "personagem": "NINA",
+    "texto": "Você esquece de esconder tudo. *Eu não esqueço de nada*."
+   },
+   {
+    "cena": 30,
+    "personagem": "NINA",
+    "texto": "Vinte e três pessoas cantaram parabéns duas vezes. *Uma pra mim. Uma pra ele*."
+   },
+   {
+    "cena": 31,
+    "personagem": "NINA",
+    "texto": "Melhor festa surpresa. *Pros dois*."
+   },
+   {
+    "cena": 32,
+    "personagem": "NINA",
+    "texto": "Manda pra quem é péssimo guardando segredo, *mas ótimo em amar*."
+   }
+  ]
+ }
 }

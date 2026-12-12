@@ -1,7 +1,7 @@
 {
  "data": "2026-12-12",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-12T01:00:28Z",
  "horario": "17:52",
  "historia": "o-teleferico-parou",
@@ -1417,5 +1417,14 @@
   "coerencia": "ok: continua a P3 versão A (rádio), final planejado (Vô Tonico, 40 min de subida), final feliz",
   "tecnica": "preparar.py ok (aviso 134 palavras, aceito na parte final); checar_catalogos ok; faixa V14 reaplicada 52,2–54,7 s",
   "aviso_mantido": "crachá OPERADOR do Tonico (nome travado) — decisão do dono"
- }
+ },
+ "versao_escolhida": "A",
+ "placar_final": {
+  "A": 0,
+  "B": 0
+ },
+ "media_id": "18141848101645635",
+ "story_media_id": "17988293799122969",
+ "primeiro_comentario_id": "17921185485262434",
+ "publicado_em": "2026-12-12T17:55:00-03:00"
 }

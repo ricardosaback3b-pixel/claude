@@ -367,7 +367,6 @@
   "ativas": [
    "linda-ate-sabado",
    "a-ponte-caida",
-   "o-teleferico-parou",
    "ultimo-onibus",
    "apagao-as-21h07",
    "trancado-no-shopping"
@@ -550,7 +549,9 @@
      "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
      "final": true,
      "ficha": "fabrica/2026-12-12/1752.json",
-     "versao_padrao": "A (0 votos na P3)"
+     "versao_padrao": "A (0 votos na P3)",
+     "publicado": true,
+     "media_id": "18141848101645635"
     }
    },
    "2026-12-13": {

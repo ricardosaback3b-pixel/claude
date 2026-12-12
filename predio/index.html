@@ -43,9 +43,12 @@
   #live .dot{flex:none}
   #live span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   #loading{position:fixed;inset:0;display:grid;place-items:center;background:#0d1117;font-size:14px;color:var(--gold)}
+  .bigui>body>*:not(canvas){zoom:var(--uiz,1)}
+  .bigui #live{max-width:calc(100vw / var(--uiz,1) - 24px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 </style>
 </head>
 <body>
+<script>(function(){const f=()=>{const t=('ontouchstart' in window)||navigator.maxTouchPoints>0;const z=t&&screen.width<700&&innerWidth>screen.width*1.3?Math.min(3,innerWidth/screen.width):1;document.documentElement.classList.toggle('bigui',z>1);document.documentElement.style.setProperty('--uiz',z);};f();addEventListener('resize',f);})();</script>
 <div id="loading">Construindo o prédio…</div>
 <div id="top">
   <div id="brand">🏢 <b>Prédio dos Agentes</b> · cada andar, um nicho</div>
@@ -1742,13 +1745,31 @@ async function startLive(){
       const by={};for(const t of T){(by[t.name]=by[t.name]||[]).push(t);}
       const all=Object.entries(by).map(([name,L])=>{L.sort((a,b)=>a._st-b._st);const past=L.filter(x=>x._st<=now);const lr=past[past.length-1];const nx=L.find(x=>x._st>now);
         return {name,enabled:true,next_run_at:nx?nx.start:null,last_run:lr?{fired_at:lr.start,finished_at:lr.run?null:lr.fin,status:'SUCCESS'}:null};});
-      onTriggers(all);
+      const D=await pullDados();let real=null;
+      if(D&&Array.isArray(D.triggers)&&D.triggers.length&&now-Date.parse(D.at)<3*36e5){
+        const durOf=n=>{for(const a of CANAL_AGENTS){if((MATCH[a.nome]||[]).some(r=>r.test(n)))return (a.turnos&&a.turnos[0]&&a.turnos[0].dur)||30;}return 30;};
+        real=D.triggers.filter(t=>t.enabled!==false).map(t=>{const x={name:t.name,enabled:true,next_run_at:t.next_run_at,last_run:t.last_run||null,cron_expression:t.cron_expression};
+          const nx=Date.parse(t.next_run_at);if(nx&&nx<=now){const dur=durOf(t.name)*60000;x.last_run={fired_at:t.next_run_at,finished_at:now-nx>dur?new Date(nx+dur).toISOString():null,status:'SUCCESS'};
+            const fut=T.filter(y=>y.name&&y._st>now&&(MATCH[Object.keys(MATCH).find(k=>(MATCH[k]||[]).some(r=>r.test(t.name)))]||[]).some(r=>r.test(y.name))).sort((a,b)=>a._st-b._st)[0];x.next_run_at=fut?fut.start:null;}
+          return x;});}
+      onTriggers(real||all);LIVE.realTrig=!!real;
       const last=fab.filter(f=>f.publicado&&f.publicado.em).sort((a,b)=>Date.parse(b.publicado.em)-Date.parse(a.publicado.em))[0];
       const hhmm=spFmt(new Date().toISOString()).split(' ')[1];
-      setLive('on',`Atualizado ${hhmm} · pela agenda do canal`+(last?` · publicado ✔ ${last.titulo} ${spFmt(last.publicado.em)}`:''));
+      setLive('on',`Atualizado ${hhmm} · `+(LIVE.realTrig?'tarefas de verdade':'pela agenda do canal')+(last?` · publicado ✔ ${last.titulo} ${spFmt(last.publicado.em)}`:''));
     }catch(e){console.warn(e);if(!LIVE.trig)setLive('err');}
   }
-  LIVE.igState='public';LIVE.ttState='public';
+  LIVE.igState='wait';LIVE.ttState='wait';
+  async function pullDados(){
+    const D=await get('predio/dados.json');if(!D){LIVE.igState=LIVE.igState==='on'?'on':'public';LIVE.ttState=LIVE.ttState==='on'?'on':'public';return null;}
+    const dm=s=>new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit'}).format(new Date(s));
+    if(Array.isArray(D.ig)&&D.ig.length){const all=D.ig.filter(o=>o.ts);const fmt=o=>({views:+o.views||0,cap:o.cap||'(sem legenda)',when:spFmt(o.ts).split(' ')[0]+' '+dm(o.ts)});
+      LIVE.rec=[...all].sort((a,b)=>b.views-a.views).slice(0,6).map(fmt);
+      LIVE.ig=all.filter(o=>Date.now()-Date.parse(o.ts)<7*864e5).sort((a,b)=>Date.parse(b.ts)-Date.parse(a.ts)).map(fmt);LIVE.igState='on';LIVE.igAt=Date.parse(D.at)||Date.now();}
+    else LIVE.igState='public';
+    if(Array.isArray(D.tt)&&D.tt.length){LIVE.tt=D.tt.filter(o=>o.ts&&o.views>0).sort((a,b)=>Date.parse(b.ts)-Date.parse(a.ts));LIVE.ttState='on';}else LIVE.ttState='public';
+    return D;
+  }
+  LIVE.dadosPull=pullDados;
   pull();setInterval(()=>{if(!document.hidden)pull();},120000);
 }
 function occurrences(turnos){const out=[];const now=Date.now();const today=spDate();

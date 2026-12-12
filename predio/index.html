@@ -1850,6 +1850,10 @@ function tick(){
     if(u.tag){const b=u.tag.userData.base||(u.tag.userData.base=[u.tag.scale.x,u.tag.scale.y]);const k=pm?.7:1;u.tag.scale.set(b[0]*k,b[1]*k,1);
       if(pm)u.tag.visible=camera.position.distanceTo(ag.getWorldPosition(_wp))<3.6;else u.tag.visible=mode!=='predio';}}
   if(t-lastSlow>1){lastSlow=t;refreshStatuses();drawTV();if(mode!=='predio'&&Math.floor(t)%2===0)drawMonitors();}
+  if(mode!=='predio'){const cf=floorGroups[cur];const here=o=>o.parent===cf||(o.parent===CAB.g&&CAB.fi===cur);
+    for(const ag of agentMeshes){const u=ag.userData;if(!here(ag)){if(u.tag)u.tag.visible=false;if(u.bubble)u.bubble.visible=false;}}
+    for(const c of CASTM){const u=c.userData;const on=here(c);if(u.ctag)u.ctag.visible=on;if(u.bubble&&!on)u.bubble.visible=false;}
+    if(RECEP&&RECEP.userData.bubble&&RECEP.parent!==cf)RECEP.userData.bubble.visible=false;}
   scene.traverse(o=>{if(o.userData.spin)o.rotation.y=t;});
   renderer.render(scene,camera);requestAnimationFrame(tick);
 }

@@ -1,7 +1,7 @@
 {
  "data": "2026-12-12",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-12T01:00:28Z",
  "horario": "17:52",
  "historia": "o-teleferico-parou",
@@ -44,14 +44,13 @@
   "v6": "P3 com 0 votos: só o fato da escolha",
   "texto_usado": [
    "A cabine sete caiu.",
-   "Uma voz no rádio mandou esperar.",
-   "Chamou a Bia de passarinho.",
-   "Você gastou o rádio pra perguntar quem ele é."
+   "O rádio chamou a Bia de passarinho.",
+   "Você perguntou: quem é você?"
   ]
  },
  "placar_formato": "HH:MM · ESPERA MM:SS → 17:41 · ELE CHEGOU → DESCENDO → 17:52 · NO CHÃO (pílula azul no topo, fora da cena 1 e do ANTERIORMENTE)",
  "estilo_v1_v7": {
-  "V1": "CANAL 3 · NÃO É DO PARQUE, celular canal 1, TORRE 3 · TREMENDO, ALTURA 79 m, CAM 2 · CASA DE MÁQUINAS, VÔ TONICO · CONSTRUIU EM 1996, 40 MIN DE SUBIDA, 80 m → 40 m, CABINE 8 · NO CHÃO, CIRURGIA 19:00",
+  "V1": "CANAL 3 · NÃO É DO PARQUE, celular canal 1, TORRE 3 · TREMENDO, ALTURA 79 m, CAM 03 · CASA DE MÁQUINAS, VÔ TONICO · CONSTRUIU EM 1996, 40 MIN DE SUBIDA, 80 m → 40 m, CABINE 8 · NO CHÃO, CIRURGIA 19:00",
   "V2": "placar 17:34·26:00 → 17:36·24:00 → 17:38·22:00 → 17:41 ELE CHEGOU → 17:45/17:47/17:50 DESCENDO → 17:52 NO CHÃO",
   "V3": "sinais errados empilhados (canal 1 confirma, torre treme, cabine desce sozinha) + martelos 'A manivela girou.' / 'Quarenta metros.' / 'Dez.' / 'Chão.'",
   "V5_V7": "não se aplicam (sem votação nova)",
@@ -73,9 +72,8 @@
    "roteiro": [
     "PAULO: Ele não é do parque!",
     "A cabine sete caiu.",
-    "Uma voz no rádio mandou esperar.",
-    "Chamou a Bia de passarinho.",
-    "Você gastou o rádio pra perguntar quem ele é.",
+    "O rádio chamou a Bia de passarinho.",
+    "Você perguntou: quem é você?",
     "TONICO: Não sou do parque, não. Mas tô chegando.",
     "E o parque confirmou: não é ninguém deles.",
     "Aí a torre três tremeu.",
@@ -365,7 +363,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "CAM 2 · CASA DE MÁQUINAS",
+        "texto": "CAM 03 · CASA DE MÁQUINAS",
         "x": 615,
         "y": 640,
         "cor": [
@@ -1015,7 +1013,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "CAM 2 · CASA DE MÁQUINAS",
+        "texto": "CAM 03 · CASA DE MÁQUINAS",
         "x": 615,
         "y": 640,
         "cor": [
@@ -1364,5 +1362,60 @@
   "A": 0,
   "B": 0,
   "obs": "Windsor 12/12 ~18:00: só o comentário fixado da conta na P3 (17966563632252605); nenhum voto, nada para responder → versão A (RÁDIO). B não renderizada (parte final: uma versão só)."
+ },
+ "anteriormente_ok": "corrigido: estava com 4 cenas e ~8 s (1,7→9,7 s) e etiquetas sob a faixa; agora 3 cenas, 1,67→6,5 s (4,8 s), sépia + faixa, fatos certos (cabine 7 caiu; canal 3 mandou esperar 40 min e chamou a Bia de passarinho; P3 perguntaram quem é ele)",
+ "revisao": {
+  "revisado_em": "2026-12-12T16:50:00-03:00",
+  "contexto_antes_do_pedido": "ok, sem pedido (parte final); só convite a seguir na última frase e cartão FIM. em 54,7 s de 57,7 s",
+  "rodizio": "ok: parte final, sem 'amanhã'/'24h'/próxima parte",
+  "resultado_cedo_ok": "não se aplica (não é META)",
+  "estilo_v1_v7": {
+   "V1": "ok (etiquetas e celulares em quase toda cena; corrigido CAM 2→CAM 03 para bater com o HUD da câmera; etiqueta VÔ TONICO não corta mais)",
+   "V2": "ok (placar 17:34→17:53 NO CHÃO)",
+   "V3": "ok (Quarenta metros. / Dez. / Chão.)",
+   "V4": "ok (79 m, cirurgia 19:00, construiu em 1996)",
+   "V5": "não se aplica",
+   "V6": "ok (P3 com 0 votos: só o fato da escolha)",
+   "V7": "não se aplica"
+  },
+  "regras_virais_ok": {
+   "1": "ok",
+   "2": "ok",
+   "3": "ok",
+   "4": "ok (placar em todas as cenas novas)",
+   "5": "ok (celular RÁDIO CANAL 1)",
+   "6": "ok (avô construtor → final feliz)",
+   "7": "ok (parte final: Fim + seguir)",
+   "8": "ok",
+   "9": "ok (banner + rosto do Paulo em 0,0 s)"
+  },
+  "referencia_25_11_ok": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "não se aplica (sem votação; prazo como etiqueta)",
+   "R6": "ok 57,7 s",
+   "R7": "não se aplica (série)",
+   "R8": "ok"
+  },
+  "nota_viral": {
+   "nota": 8,
+   "itens": {
+    "a": 2,
+    "b": 1,
+    "c": 1,
+    "d": 2,
+    "e": 2
+   },
+   "motivo": "Banner CANAL 3 + fala em 0,0 s + rosto; gancho forte mas depende das partes anteriores; ritmo bom com falas longas do Tonico (13 palavras); placar e pergunta 'quem é ele'; virada do avô + 'Manda pra quem tem um avô que resolve tudo'."
+  },
+  "cenarios": "ok: elevador/cabine, teleférico, parque, casa de máquinas com filtro de câmera, escuro só nos 2 celulares",
+  "ritmo": "21 cenas → 20 cenas (recap 3), cortes 1,3–3 s",
+  "imagem": "personagens travados (Paulo, Bia, Tonico/Operador), mesmo físico do cartaz embreve4; boca mexendo; capa 'Ele não é do parque' Parte 4 · FINAL",
+  "audio": "57,7 s, AAC, sem silêncios >1,2 s; vozes registradas; falas = roteiro",
+  "coerencia": "ok: continua a P3 versão A (rádio), final planejado (Vô Tonico, 40 min de subida), final feliz",
+  "tecnica": "preparar.py ok (aviso 134 palavras, aceito na parte final); checar_catalogos ok; faixa V14 reaplicada 52,2–54,7 s",
+  "aviso_mantido": "crachá OPERADOR do Tonico (nome travado) — decisão do dono"
  }
 }

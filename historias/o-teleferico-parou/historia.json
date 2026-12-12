@@ -1178,13 +1178,13 @@
        "cabine7": "caindo",
        "y_queda": 1250
       },
-      "cam": "zoom_forte",
+      "cam": "in",
       "anteriormente": true,
       "etiquetas": [
        {
         "texto": "CABINE 7 · CAIU",
         "x": 640,
-        "y": 820,
+        "y": 1000,
         "cor": [
          200,
          20,
@@ -1192,8 +1192,8 @@
         ]
        }
       ],
-      "text": "A cabine sete *caiu*.",
-      "hold": -0.25
+      "text": "Cabine sete *caiu*.",
+      "hold": -0.4
      },
      {
       "bg": "parque_diversoes",
@@ -1214,33 +1214,11 @@
          20,
          40
         ]
-       }
-      ],
-      "text": "Uma voz no rádio *mandou esperar*.",
-      "hold": -0.25
-     },
-     {
-      "bg": "elevador",
-      "bg_params": {
-       "floor": "80 m"
-      },
-      "cam": "zoom_rosto",
-      "anteriormente": true,
-      "chars": [
-       {
-        "ref": "BIA",
-        "x": 0.5,
-        "scale": 0.9,
-        "enquadramento": "busto",
-        "brows": "surpreso",
-        "mouth": "o"
-       }
-      ],
-      "etiquetas": [
+       },
        {
         "texto": "APELIDO · PASSARINHO",
         "x": 615,
-        "y": 640,
+        "y": 1250,
         "cor": [
          30,
          90,
@@ -1248,8 +1226,8 @@
         ]
        }
       ],
-      "text": "Chamou a Bia *de passarinho*.",
-      "hold": -0.25
+      "text": "O rádio chamou a Bia *de passarinho*.",
+      "hold": -0.4
      },
      {
       "bg": "escuro",
@@ -1262,8 +1240,8 @@
         "!Quem é você?"
        ]
       },
-      "text": "Você gastou o rádio *pra perguntar quem ele é*.",
-      "hold": -0.25,
+      "text": "Você perguntou: *quem é você?*",
+      "hold": -0.4,
       "v6": "P3 teve 0 votos (<5): só o fato da escolha, sem % nem contagem"
      },
      {
@@ -1394,7 +1372,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "CAM 2 · CASA DE MÁQUINAS",
+        "texto": "CAM 03 · CASA DE MÁQUINAS",
         "x": 615,
         "y": 640,
         "cor": [
@@ -1412,7 +1390,7 @@
       "bg_params": {
        "floor": "79 m"
       },
-      "cam": "zoom_rosto",
+      "cam": "in",
       "chars": [
        {
         "ref": "BIA",
@@ -1434,7 +1412,7 @@
        {
         "texto": "VÔ TONICO · CONSTRUIU EM 1996",
         "x": 615,
-        "y": 640,
+        "y": 700,
         "cor": [
          30,
          90,

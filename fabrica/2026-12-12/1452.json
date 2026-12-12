@@ -1,0 +1,899 @@
+{
+ "data": "2026-12-12",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "criado_em": "2026-12-12T01:00:28Z",
+ "horario": "14:52",
+ "historia": "a-festa-que-todo-mundo-estragou",
+ "titulo": "A Festa Que Todo Mundo Estragou",
+ "parte": 1,
+ "votacao": false,
+ "problemas": [],
+ "comentario_destaque": null,
+ "faixa_final": true,
+ "v14": "V14: faixa 'O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO' nos 2,5 s finais (tools/comentario_destaque.py final); sem balão no começo (comentarios_destaque.json sem chave para esta data/horário)",
+ "tipo": "unica",
+ "final": true,
+ "estilo": "cartela",
+ "versao_padrao": "unica",
+ "em_breve": {
+  "pulado": "conto: sem cartaz EM BREVE; a tarefa Conto 2 posta o story NOVA HISTÓRIA ao publicar"
+ },
+ "contexto_antes_do_pedido": "sem pedido de interação (conto); só 'Manda pra quem...' na última frase",
+ "testes": [
+  "conto: confirmar ~3x a mediana 2D; gancho de 1 frase com prazo em 0,0 s (APRENDIZADOS)"
+ ],
+ "estilo_v1_v7": {
+  "V1": "bilhete da geladeira, 40 BALÕES · R$ 37,50, grupo de 23 pessoas no tablet, BOLO · 10 VELAS, espelho 'SURPRESA! (TREINO 14)', máquina de lavar com bolo, PLANO DA NINA, VELA Nº 5 · R$ 12,40, 18:58, cartão 'Feliz dia de virar meu pai'",
+  "V3": "martelos: 'Porta aberta. Tudo apagado.' / 'Melhor festa surpresa. Pros dois.'",
+  "V4": "mesada de R$ 12,40; pai treinando a cara de surpresa pela 14ª vez; chapéu de festa caindo no bolo; vela 5 no bolo de 10",
+  "regra4_relogio": "FALTAM 3h (16:00) → 18:58",
+  "regra5_celular_papel": "bilhete, tablet, lista, cartão"
+ },
+ "elenco": "NINA menina_laco_amarelo kokoro:pf_dora 1.08/1.05 (narradora); PAI homem_camisa_verde kokoro:pm_alex 1.0/1.0; NEUSA manicure kokoro:pf_dora 0.98/1.02; BETO cozinheiro_bigode piper:faber 0.98/0.98",
+ "duracao_alvo": "1,5–2 min (32 cenas)",
+ "versoes": {
+  "unica": {
+   "resumo": "Nina descobre a própria festa surpresa, ajuda a esconder e surpreende o pai com os 5 anos da adoção.",
+   "legenda": "História curta com final feliz: a festa surpresa que todo mundo estragou 🎈\nUma menina descobre a própria festa surpresa três horas antes… e resolve ajudar a esconder.\n\nManda pra quem é péssimo guardando segredo 🤫💛\n\nSegue @mundoemhistorias pra mais histórias\n\n#historiacurta #finalfeliz #pai",
+   "palavras": 273,
+   "cenas": 32,
+   "roteiro": [
+    "NINA: Faltam três horas pra minha festa surpresa. E eu não posso saber dela.",
+    "Começou com um bilhete colado na geladeira.",
+    "PAI: Nina! Não lê a geladeira!",
+    "NINA: Que geladeira?",
+    "Meu pai é o pior escondedor do mundo.",
+    "Ele enfiou quarenta balões no carro. O carro virou um pula-pula.",
+    "Aí o grupo da festa apitou no meu tablet.",
+    "NINA: Vinte e três pessoas guardando segredo. No meu tablet.",
+    "Fui no mercadinho comprar pão.",
+    "BETO: Nina! O bolo de dez velas tá pronto!",
+    "BETO: Eu disse bolo? Eu disse… pão de bolo.",
+    "NEUSA: Nina, não chega em casa às sete, tá?",
+    "NINA: Por quê?",
+    "NEUSA: Porque… nada! Não vai ter nada!",
+    "Eu podia contar que já sabia. Aí eu vi o meu pai.",
+    "Ele tava treinando a cara de surpresa no espelho.",
+    "Então eu decidi: ia ajudar a esconder a minha própria festa.",
+    "A Dona Neusa veio lavar uma toalha. Na máquina do bolo.",
+    "NINA: Essa máquina tá… quebrada! Muito quebrada!",
+    "Faltava o item três. Com a minha mesada inteira.",
+    "BETO: Vela número cinco? A festa não é de dez?",
+    "NINA: Segredo.",
+    "Seis e cinquenta e oito. Meu pai me mandou comprar pão. De novo.",
+    "Porta aberta. Tudo apagado.",
+    "PAI: SURPRESA!",
+    "Eu fiz a melhor cara de surpresa da história.",
+    "PAI: Você sabia, né?",
+    "NINA: Desde a geladeira.",
+    "Ele riu tanto que o chapéu de festa caiu no bolo.",
+    "Aí foi a minha vez.",
+    "Um cartão. E uma vela número cinco, no bolo de dez.",
+    "PAI: Você lembrou disso?",
+    "NINA: Você esquece de esconder tudo. Eu não esqueço de nada.",
+    "Vinte e três pessoas cantaram parabéns duas vezes. Uma pra mim. Uma pra ele.",
+    "Melhor festa surpresa. Pros dois.",
+    "Manda pra quem é péssimo guardando segredo, mas ótimo em amar."
+   ],
+   "script": {
+    "cover_text": "A Festa Que Todo Mundo Estragou",
+    "faixa": "A FESTA QUE TODO MUNDO ESTRAGOU",
+    "caption": "História curta com final feliz: a festa surpresa que todo mundo estragou 🎈\nUma menina descobre a própria festa surpresa três horas antes… e resolve ajudar a esconder.\n\nManda pra quem é péssimo guardando segredo 🤫💛\n\nSegue @mundoemhistorias pra mais histórias\n\n#historiacurta #finalfeliz #pai",
+    "scenes": [
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "tarde"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "FESTA SURPRESA · 19:00 · FALTAM 3h",
+        "x": 615,
+        "y": 1250,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "NINA",
+        "texto": "Faltam três horas pra minha festa surpresa. *E eu não posso saber dela*."
+       }
+      ]
+     },
+     {
+      "bg": "cozinha",
+      "cam": "in",
+      "prop": {
+       "type": "bilhete",
+       "lines": [
+        "NÃO CONTA PRA NINA!!!",
+        "Bolo: na máquina de lavar",
+        "Balões: no carro"
+       ]
+      },
+      "text": "Começou com um bilhete *colado na geladeira*.",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 9
+      }
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 3
+      },
+      "cam": "shake",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "NINA",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAI",
+        "texto": "Nina! *Não lê a geladeira!*"
+       },
+       {
+        "voz": "NINA",
+        "texto": "Que geladeira?"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "tarde"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PAI · ESCONDEDOR NÍVEL 0",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Meu pai é *o pior escondedor do mundo*."
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "texto": "12",
+       "hora": "tarde"
+      },
+      "cam": "pan_r",
+      "etiquetas": [
+       {
+        "texto": "40 BALÕES · R$ 37,50",
+        "x": 615,
+        "y": 900,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "Ele enfiou quarenta balões no carro. *O carro virou um pula-pula*."
+     },
+     {
+      "bg": "quarto_noite",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "FESTA SURPRESA DA NINA · 23 pessoas",
+       "lines": [
+        "Tio Rui: levo os salgados",
+        "!Pai: NINGUÉM FALA NADA PRA ELA"
+       ]
+      },
+      "text": "Aí o grupo da festa *apitou no meu tablet*.",
+      "bg_params": {
+       "seed": 5
+      }
+     },
+     {
+      "bg": "quarto_noite",
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "23 PESSOAS · 1 TABLET ERRADO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "NINA",
+        "texto": "Vinte e três pessoas guardando segredo. *No meu tablet*."
+       }
+      ]
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "MERCADINHO DO BETO"
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "text": "Fui no mercadinho comprar pão."
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "MERCADINHO DO BETO",
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "BETO",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BOLO · 10 VELAS",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BETO",
+        "texto": "Nina! O bolo de dez velas *tá pronto!*"
+       }
+      ]
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "MERCADINHO DO BETO",
+       "seed": 5
+      },
+      "cam": "zoom_forte",
+      "chars": [
+       {
+        "ref": "BETO",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BETO",
+        "texto": "Eu disse bolo? Eu disse… *pão de bolo*."
+       }
+      ]
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "texto": "14",
+       "hora": "tarde",
+       "cor": [
+        240,
+        200,
+        210
+       ]
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "NEUSA",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "NINA",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "NEUSA",
+        "texto": "Nina, *não chega em casa às sete*, tá?"
+       },
+       {
+        "voz": "NINA",
+        "texto": "Por quê?"
+       }
+      ]
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "texto": "14",
+       "hora": "tarde",
+       "cor": [
+        240,
+        200,
+        210
+       ],
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "NEUSA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "NEUSA",
+        "texto": "Porque… nada! *Não vai ter nada!*"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 3
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "text": "Eu podia contar que já sabia. *Aí eu vi o meu pai*."
+     },
+     {
+      "bg": "banheiro",
+      "bg_params": {
+       "texto": "SURPRESA! (TREINO 14)"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "text": "Ele tava treinando a cara de surpresa *no espelho*."
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "seed": 3
+      },
+      "cam": "zoom_forte",
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "MISSÃO · NÃO SABER DE NADA",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "text": "Então eu decidi: *ia ajudar a esconder a minha própria festa*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 5
+      },
+      "cam": "shake",
+      "chars": [
+       {
+        "ref": "NEUSA",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "NINA",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "MÁQUINA DE LAVAR · COM BOLO DENTRO",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A Dona Neusa veio lavar uma toalha. *Na máquina do bolo*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 7
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "NINA",
+        "texto": "Essa máquina tá… *quebrada! Muito quebrada!*"
+       }
+      ]
+     },
+     {
+      "bg": "quarto_noite",
+      "cam": "in",
+      "prop": {
+       "type": "lista",
+       "title": "PLANO DA NINA",
+       "lines": [
+        "1. Não ver os balões  OK",
+        "2. Salvar o bolo  OK",
+        "3. Comprar um presente",
+        "!Mesada: R$ 12,40"
+       ]
+      },
+      "text": "Faltava o item três. *Com a minha mesada inteira*.",
+      "bg_params": {
+       "seed": 7
+      }
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "MERCADINHO DO BETO",
+       "seed": 7
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "BETO",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "NINA",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VELA Nº 5 + CARTÃO · R$ 12,40",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BETO",
+        "texto": "Vela número cinco? *A festa não é de dez?*"
+       },
+       {
+        "voz": "NINA",
+        "texto": "Segredo."
+       }
+      ]
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "texto": "12",
+       "hora": "noite",
+       "luz": "apagada"
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "18:58",
+        "x": 615,
+        "y": 900,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Seis e cinquenta e oito. *Meu pai me mandou comprar pão. De novo*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada"
+      },
+      "cam": "zoom_forte",
+      "martelo": true,
+      "text": "Porta aberta. *Tudo apagado*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "PARABÉNS NINA"
+      },
+      "cam": "shake",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "o"
+       },
+       {
+        "ref": "NEUSA",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "23 PESSOAS · 40 BALÕES",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAI",
+        "texto": "*SURPRESA!*"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "PARABÉNS NINA",
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "text": "Eu fiz a melhor cara de surpresa *da história*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "PARABÉNS NINA",
+       "seed": 5
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "NINA",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAI",
+        "texto": "Você sabia, né?"
+       },
+       {
+        "voz": "NINA",
+        "texto": "*Desde a geladeira*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "PARABÉNS NINA",
+       "seed": 7
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "text": "Ele riu tanto que *o chapéu de festa caiu no bolo*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "PARABÉNS NINA",
+       "seed": 9
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "text": "Aí foi *a minha vez*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "in",
+      "prop": {
+       "type": "carta",
+       "title": "PRO MEU PAI",
+       "lines": [
+        "Hoje faz 5 anos",
+        "que você me buscou no abrigo.",
+        "!Feliz dia de virar meu pai."
+       ]
+      },
+      "text": "Um cartão. E *uma vela número cinco*, no bolo de dez."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "PARABÉNS NINA",
+       "seed": 11
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "5 ANOS · 12/12",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAI",
+        "texto": "Você lembrou *disso*?"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "PARABÉNS NINA",
+       "seed": 13
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "NINA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "NINA",
+        "texto": "Você esquece de esconder tudo. *Eu não esqueço de nada*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "PARABÉNS NINA",
+       "seed": 15
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "NINA",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PARABÉNS · 2 VEZES",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "text": "Vinte e três pessoas cantaram parabéns duas vezes. *Uma pra mim. Uma pra ele*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "PARABÉNS NINA",
+       "seed": 17
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "NEUSA",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "BETO",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "martelo": true,
+      "text": "Melhor festa surpresa. *Pros dois*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "PARABÉNS NINA",
+       "seed": 19
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "NINA",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "text": "Manda pra quem é péssimo guardando segredo, *mas ótimo em amar*.",
+      "final_feliz": true
+     }
+    ]
+   }
+  }
+ }
+}

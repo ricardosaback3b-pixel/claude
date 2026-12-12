@@ -1,0 +1,45 @@
+{
+ "vozes": {
+  "JU": {
+   "nome": "Ju",
+   "sprite": "andar_leitora",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.02,
+   "speed": 1.03
+  },
+  "DITO": {
+   "nome": "Seu Dito",
+   "sprite": "andar_professor",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.95,
+   "speed": 0.92
+  },
+  "MATEUS": {
+   "nome": "Mateus",
+   "sprite": "andar_adolescente_fones",
+   "escuro": null,
+   "voz": "kokoro:pm_alex",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "GAMER": {
+   "nome": "Hóspede do 312",
+   "sprite": "andar_gamer",
+   "escuro": null,
+   "voz": "piper:cadu",
+   "pitch": 1.04,
+   "speed": 1.04
+  },
+  "TEREZA": {
+   "nome": "Vó Tereza",
+   "sprite": "andar_idosa",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.93,
+   "speed": 0.92
+  }
+ },
+ "partes": {}
+}

@@ -1,0 +1,835 @@
+{
+ "slug": "ninguem-sai-do-hotel-estrela",
+ "titulo": "Ninguém Sai do Hotel Estrela",
+ "tipo": "unica",
+ "subtipo": "civilizacao",
+ "genero": "civilização de uma parte só (entender/fugir), mistério leve com final feliz",
+ "status": "planejada",
+ "estilo": "andar",
+ "narrador": "JU",
+ "biblia": "Civilização de uma parte só (regra do dono 11/12). REGRA: nesse hotel só sai quem recebe uma ligação de alguém de fora perguntando por você; a porta giratória devolve quem não foi chamado, não há sinal de celular e o telefone da recepção só recebe. Moradores: Seu Dito (101, 11 anos, cuida do café), Mateus (recepcionista, nasceu no saguão), o hóspede do 312 (47 jogos zerados). Ju chegou de surpresa para os 80 anos da Vó Tereza (hoje 12h, a 3 quadras) e ninguém sabe que ela está lá. Tenta a porta (3 voltas) e o celular, falha. Pistas: o hotel não aparece no mapa; placa do fundador 'DAQUI NINGUÉM SAI SEM ALGUÉM ESPERANDO'; o correio sai às 9h. Virada: a regra não exige família, só alguém de fora; Ju manda cartão-postal à vó com o telefone do hotel e escreve 44 cartões (um por quarto). 11:43 a vó liga; Ju sai; na festa a vó liga para os 44 quartos e todos saem. Final: 'Nesse hotel, só sai quem recebe ligação. A minha vó ligou pra todo mundo.'",
+ "personagens": {
+  "JU": {
+   "nome": "Ju",
+   "sprite": "andar_leitora",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.02,
+   "speed": 1.03
+  },
+  "DITO": {
+   "nome": "Seu Dito",
+   "sprite": "andar_professor",
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.95,
+   "speed": 0.92
+  },
+  "MATEUS": {
+   "nome": "Mateus",
+   "sprite": "andar_adolescente_fones",
+   "voz": "kokoro:pm_alex",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "GAMER": {
+   "nome": "Hóspede do 312",
+   "sprite": "andar_gamer",
+   "voz": "piper:cadu",
+   "pitch": 1.04,
+   "speed": 1.04
+  },
+  "TEREZA": {
+   "nome": "Vó Tereza",
+   "sprite": "andar_idosa",
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.93,
+   "speed": 0.92
+  }
+ },
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-12/1152.json",
+   "resumo": "Ju fica presa no hotel onde só sai quem recebe ligação e liberta todos os hóspedes com cartões-postais para a avó.",
+   "script": {
+    "cover_text": "Ninguém Sai do Hotel Estrela",
+    "faixa": "NINGUÉM SAI DO HOTEL ESTRELA",
+    "banner": {
+     "remetente": "HOTEL ESTRELA · 07:02",
+     "titulo": "CHECK-OUT NEGADO",
+     "instrucao": "Aguarde uma ligação.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "caption": "Nesse hotel, só sai quem recebe uma ligação. E ninguém sabia que eu estava lá. 🏨📞\nUma história completa: a porta giratória, o telefone que só recebe e 44 cartões-postais.\n\nManda pra quem sempre atende quando você liga 💛\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #misterio",
+    "scenes": [
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "HOTEL ESTRELA",
+       "hora": "dia"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "JU",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JU",
+        "texto": "Nesse hotel, *só sai quem recebe ligação*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CHECK-OUT · SÓ COM LIGAÇÃO",
+        "x": 615,
+        "y": 1250,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "quarto_noite",
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "07:02 · VÓ TEREZA FAZ 80",
+       "lines": [
+        "Festa: hoje, 12h",
+        "3 quadras daqui",
+        "!Surpresa: ninguém sabe que eu vim"
+       ]
+      },
+      "text": "E ninguém sabe que eu tô aqui. *A festa da vó é meio-dia*.",
+      "bg_params": {
+       "hora": "amanhecer"
+      }
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "CAFÉ DO SAGUÃO",
+       "cor": [
+        240,
+        180,
+        60
+       ]
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "DITO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "QUARTO 101 · 11 ANOS ESPERANDO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Seu Dito, do 101, espera essa ligação *há onze anos*."
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "HOTEL ESTRELA",
+       "seed": 3
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "MATEUS",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "RECEPCIONISTA · NASCEU NO SAGUÃO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "O Mateus, da recepção, *nasceu aqui*."
+     },
+     {
+      "bg": "corredor_predio",
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "GAMER",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "312 · 47 JOGOS ZERADOS",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "O do 312 zerou todos os jogos do hotel. *Duas vezes*."
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "HOTEL ESTRELA",
+       "seed": 5
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "JU",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PORTA GIRATÓRIA",
+        "x": 615,
+        "y": 1300,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JU",
+        "texto": "Por que ninguém *simplesmente sai pela porta*?"
+       }
+      ]
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "HOTEL ESTRELA",
+       "seed": 7
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "JU",
+        "x": 0.5,
+        "enquadramento": "corpo",
+        "scale": 1.1,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VOLTA 1 · DE VOLTA AO SAGUÃO",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Eu tentei. A porta gira… *e me devolve pro saguão*."
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "HOTEL ESTRELA",
+       "seed": 9
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "VOLTA 3 · MESMO SAGUÃO",
+        "x": 615,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "martelo": true,
+      "text": "Três voltas. *Mesmo saguão*."
+     },
+     {
+      "bg": "corredor_predio",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "07:10",
+       "lines": [
+        "!SEM SERVIÇO",
+        "Wi-Fi: nenhuma rede"
+       ]
+      },
+      "text": "Celular? *Sem sinal nenhum*.",
+      "bg_params": {
+       "seed": 3
+      }
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "HOTEL ESTRELA",
+       "seed": 11
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MATEUS",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TELEFONE · SÓ RECEBE",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MATEUS",
+        "texto": "Esse telefone só recebe. *Nunca liga*."
+       }
+      ]
+     },
+     {
+      "bg": "corredor_predio",
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "JU",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "07:15 · FALTAM 4h45",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JU",
+        "texto": "Minha vó faz oitenta. *E eu vou perder*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "CAFÉ DO SAGUÃO",
+       "cor": [
+        240,
+        180,
+        60
+       ],
+       "seed": 4
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "DITO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DITO",
+        "texto": "Lá fora, ninguém sabe que *esse hotel existe*."
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "MAPA · RUA DAS ACÁCIAS, 40",
+       "lines": [
+        "Padaria · Farmácia · Praça",
+        "!Hotel Estrela: não encontrado"
+       ]
+      },
+      "text": "No mapa, o hotel *nem aparece*."
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "seed": 5
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "placa",
+       "title": "DAQUI NINGUÉM SAI SEM ALGUÉM ESPERANDO"
+      },
+      "text": "Na parede do corredor, a placa do fundador explicava tudo."
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "HOTEL ESTRELA",
+       "seed": 15
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "regancho": true,
+      "prop": {
+       "type": "placa",
+       "title": "CORREIO · SAI ÀS 9H"
+      },
+      "text": "Mas uma coisa *sai daqui todo dia*."
+     },
+     {
+      "bg": "recepcao_hotel",
+      "cam": "pan_l",
+      "prop": {
+       "type": "carta",
+       "title": "CARTÃO-POSTAL · HOTEL ESTRELA",
+       "lines": [
+        "Vó, liga pro Hotel Estrela",
+        "e pergunta pela Ju, quarto 214.",
+        "!Telefone do hotel: 214-0080"
+       ]
+      },
+      "text": "Cartão-postal. *Com o telefone do hotel impresso*.",
+      "bg_params": {
+       "texto": "HOTEL ESTRELA",
+       "seed": 23
+      }
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "CAFÉ DO SAGUÃO",
+       "cor": [
+        240,
+        180,
+        60
+       ],
+       "seed": 6
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "DITO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CARTÕES PRA FILHA · 11 ANOS",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DITO",
+        "texto": "Eu mandei cartão pra minha filha. *Ela mudou de endereço*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "bg_params": {
+       "texto": "CAFÉ DO SAGUÃO",
+       "cor": [
+        240,
+        180,
+        60
+       ],
+       "seed": 8
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "JU",
+        "x": 0.21,
+        "brows": "surpreso",
+        "mouth": "o"
+       },
+       {
+        "ref": "DITO",
+        "x": 0.67,
+        "eyes": "arregalado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "JU",
+        "texto": "A regra não diz família, Seu Dito. *Diz alguém*."
+       }
+      ]
+     },
+     {
+      "bg": "lanchonete",
+      "cam": "in",
+      "prop": {
+       "type": "lista",
+       "title": "CARTÕES PRA VÓ TEREZA",
+       "lines": [
+        "101 · Seu Dito",
+        "214 · Ju",
+        "312 · o gamer",
+        "!e mais 41 quartos"
+       ]
+      },
+      "text": "Então eu escrevi *quarenta e quatro cartões*. Um por quarto.",
+      "bg_params": {
+       "texto": "CAFÉ DO SAGUÃO",
+       "cor": [
+        240,
+        180,
+        60
+       ],
+       "seed": 10
+      }
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "HOTEL ESTRELA",
+       "seed": 17
+      },
+      "cam": "pan_r",
+      "prop": {
+       "type": "placa",
+       "title": "09:00 · 44 CARTÕES NO CORREIO"
+      },
+      "text": "Nove horas. Todos na caixa."
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "HOTEL ESTRELA",
+       "seed": 19
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "11:41 · TELEFONE MUDO",
+        "x": 615,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "martelo": true,
+      "text": "Onze e quarenta e um. *Nada*."
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "HOTEL ESTRELA",
+       "seed": 21
+      },
+      "cam": "shake",
+      "chars": [
+       {
+        "ref": "MATEUS",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TRIM · 11:43",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MATEUS",
+        "texto": "Hóspede do 214! *É a sua vó!*"
+       }
+      ]
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "texto": "80",
+       "hora": "dia"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "TEREZA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VÓ TEREZA · NO TELEFONE",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TEREZA",
+        "texto": "Ju? *Que hotel é esse, menina?*"
+       }
+      ]
+     },
+     {
+      "bg": "rua_amanhecer",
+      "bg_params": {
+       "sign": "RUA DAS ACÁCIAS"
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "JU",
+        "x": 0.5,
+        "enquadramento": "corpo",
+        "scale": 1.1,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "214 · CHECK-OUT LIBERADO",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "text": "A porta girou… *e me soltou na rua*."
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "texto": "80",
+       "hora": "dia",
+       "seed": 3
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TEREZA",
+        "x": 0.21,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "JU",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "LIGAÇÃO 1 DE 44",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "text": "Na festa, a vó pegou os cartões e *ligou pra cada quarto*."
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "texto": "80",
+       "hora": "tarde",
+       "seed": 5
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "DITO",
+        "x": 0.21,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "TEREZA",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DITO",
+        "texto": "Onze anos. E quem ligou foi *uma desconhecida*."
+       },
+       {
+        "voz": "TEREZA",
+        "texto": "Desconhecida não. *Convidada*."
+       }
+      ]
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "texto": "80",
+       "hora": "tarde",
+       "seed": 7
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "JU",
+        "x": 0.21,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "MATEUS",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "44 QUARTOS · 0 HÓSPEDES",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "text": "Nesse hotel, só sai quem recebe ligação. *A minha vó ligou pra todo mundo*."
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "texto": "80",
+       "hora": "tarde",
+       "seed": 9
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "TEREZA",
+        "x": 0.21,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "GAMER",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "text": "Manda pra quem *sempre atende quando você liga*.",
+      "final_feliz": true
+     }
+    ]
+   }
+  }
+ ]
+}

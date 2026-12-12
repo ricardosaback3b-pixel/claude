@@ -312,6 +312,12 @@
    "media_id": "18345766528276688",
    "publicado_em": "2026-12-09T17:53Z",
    "story": "17981638937932269"
+  },
+  {
+   "slug": "a-festa-que-todo-mundo-estragou",
+   "titulo": "A Festa Que Todo Mundo Estragou",
+   "data": "2026-12-12",
+   "resumo": "Nina descobre a própria festa surpresa 3h antes, ajuda a esconder e surpreende o pai: 5 anos da adoção no mesmo dia."
   }
  ],
  "cronograma_semanal": {
@@ -514,19 +520,25 @@
    },
    "2026-12-12": {
     "11:52": {
-     "historia": "civilizacao",
-     "parte": 1
+     "historia": "ninguem-sai-do-hotel-estrela",
+     "parte": 1,
+     "obs": "CIVILIZAÇÃO (criada na véspera): hotel onde só sai quem recebe ligação",
+     "ficha": "fabrica/2026-12-12/1152.json",
+     "subtipo": "civilizacao"
     },
     "14:52": {
-     "historia": "conto",
+     "historia": "a-festa-que-todo-mundo-estragou",
      "parte": 1,
-     "obs": "conto (criado na véspera)"
+     "obs": "conto (criado na véspera)",
+     "ficha": "fabrica/2026-12-12/1452.json"
     },
     "17:52": {
      "historia": "o-teleferico-parou",
      "parte": 4,
      "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
-     "final": true
+     "final": true,
+     "ficha": "fabrica/2026-12-12/1752.json",
+     "versao_padrao": "A (0 votos na P3)"
     }
    },
    "2026-12-13": {
@@ -892,7 +904,16 @@
   "ativas_obs": "todas terminam na parte FINAL marcada no calendário (series_encerrando); depois saem de ativas"
  },
  "obs_estilo": "4/12: Apagão às 21h07 (estreia 5/12) usa 'cartela'; o conto A Carta da Quarta Série (5/12) usa 'andar'; a próxima história nova (Trancado no Shopping, 11/12) usa 'cartela'. · 10/12: Trancado no Shopping criado em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'.",
- "civilizacoes": [],
+ "civilizacoes": [
+  {
+   "slug": "ninguem-sai-do-hotel-estrela",
+   "titulo": "Ninguém Sai do Hotel Estrela",
+   "data": "2026-12-12",
+   "horario": "11:52",
+   "estilo": "andar",
+   "regra": "Nesse hotel, só sai quem recebe uma ligação de alguém de fora perguntando por você."
+  }
+ ],
  "formatos": {
   "e_se": [],
   "explicativo": [],

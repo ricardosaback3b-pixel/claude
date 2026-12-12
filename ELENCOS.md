@@ -7,6 +7,12 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Júlia** (JULIA): desenho `andar_medica`, voz `kokoro:mix:pf_dora*0.85+pm_alex*0.15` pitch 1.0 speed 1.0
 - **Seu Tonho** (TONHO): desenho `andar_pai`, voz `piper:faber` pitch 0.97 speed 0.95
 
+## A Festa Que Todo Mundo Estragou (`a-festa-que-todo-mundo-estragou`) — estilo `cartela`, planejada
+- **Nina** (NINA): desenho `menina_laco_amarelo`, voz `kokoro:pf_dora` pitch 1.08 speed 1.05
+- **Pai** (PAI): desenho `homem_camisa_verde`, voz `kokoro:pm_alex` pitch 1.0 speed 1.0
+- **Dona Neusa** (NEUSA): desenho `manicure`, voz `kokoro:pf_dora` pitch 0.98 speed 1.02
+- **Seu Beto** (BETO): desenho `cozinheiro_bigode`, voz `piper:faber` pitch 0.98 speed 0.98
+
 ## A Ponte Caída (`a-ponte-caida`) — estilo `cartela`, ativa
 - **Rafa** (RAFA): desenho `fotografo`, voz `piper:cadu` pitch 1.0 speed 1.0
 - **Dona Célia** (CELIA): desenho `vovozinha`, voz `kokoro:pf_dora` pitch 0.88 speed 0.9
@@ -36,6 +42,13 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Dona Rose** (ROSE): desenho `cabeleireira`, voz `kokoro:pf_dora` pitch 0.92 speed 0.94
 - **Kel** (KEL): desenho `vendedora`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
 - **Davi** (DAVI): desenho `garcom`, voz `piper:faber` pitch 1.0 speed 1.0
+
+## Ninguém Sai do Hotel Estrela (`ninguem-sai-do-hotel-estrela`) — estilo `andar`, planejada
+- **Ju** (JU): desenho `andar_leitora`, voz `kokoro:pf_dora` pitch 1.02 speed 1.03
+- **Seu Dito** (DITO): desenho `andar_professor`, voz `kokoro:pm_santa` pitch 0.95 speed 0.92
+- **Mateus** (MATEUS): desenho `andar_adolescente_fones`, voz `kokoro:pm_alex` pitch 1.06 speed 1.04
+- **Hóspede do 312** (GAMER): desenho `andar_gamer`, voz `piper:cadu` pitch 1.04 speed 1.04
+- **Vó Tereza** (TEREZA): desenho `andar_idosa`, voz `kokoro:pf_dora` pitch 0.93 speed 0.92
 
 ## O Bolo da Vó Nena (`o-bolo-da-vo-nena`) — estilo `andar`, planejada
 - **Duda** (DUDA): desenho `andar_artista`, voz `kokoro:pf_dora` pitch 1.05 speed 1.04

@@ -179,7 +179,8 @@ def preparar(slug, n, salvar=True):
         avisos.append(f"{palavras} palavras faladas (o ideal é 190 a 240)")
     if len(falantes) < 1 or sum(1 for f in falas if f["personagem"] != narr) < 2:
         avisos.append("menos de 2 falas de personagens além da narração")
-    if story["tipo"] == "votacao" and n < 6 and len(script.get("opcoes", [])) != 2:
+    eh_final = bool(script.get("final") or part.get("final"))  # parte final rápida (dono 11/12): sem votação nova
+    if story["tipo"] == "votacao" and n < 6 and not eh_final and len(script.get("opcoes", [])) != 2:
         erros.append("história com votação: a parte precisa de 2 opções em script.opcoes")
     if story["tipo"] == "votacao" and n > 1:
         ant = next((p for p in story["partes"] if p["n"] == n - 1), {})

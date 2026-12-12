@@ -524,7 +524,9 @@
      "parte": 1,
      "obs": "CIVILIZAÇÃO (criada na véspera): hotel onde só sai quem recebe ligação",
      "ficha": "fabrica/2026-12-12/1152.json",
-     "subtipo": "civilizacao"
+     "subtipo": "civilizacao",
+     "publicado": true,
+     "media_id": "18132003997892157"
     },
     "14:52": {
      "historia": "a-festa-que-todo-mundo-estragou",
@@ -911,7 +913,8 @@
    "data": "2026-12-12",
    "horario": "11:52",
    "estilo": "andar",
-   "regra": "Nesse hotel, só sai quem recebe uma ligação de alguém de fora perguntando por você."
+   "regra": "Nesse hotel, só sai quem recebe uma ligação de alguém de fora perguntando por você.",
+   "media_id": "18132003997892157"
   }
  ],
  "formatos": {

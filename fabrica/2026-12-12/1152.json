@@ -1,7 +1,7 @@
 {
  "data": "2026-12-12",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-12T01:00:28Z",
  "horario": "11:52",
  "historia": "ninguem-sai-do-hotel-estrela",
@@ -944,5 +944,13 @@
    "e": 2
   },
   "motivo": "Banner + rosto + fala em 0,0 s; gancho com regra do mundo + festa ao meio-dia; prazo visível avançando; virada explica o mundo e fecha com final feliz e 'Manda pra quem sempre atende'. c) 1 por severidade: cenas 3–5 são apresentações rápidas (com etiquetas) e a porta giratória não aparece desenhada."
+ },
+ "publicado": {
+  "em": "2026-12-12T11:55:00-03:00",
+  "versao": "unica",
+  "media_id": "18132003997892157",
+  "story_id": "17915876469567027",
+  "comentario_id": "18129912953012254",
+  "placar": null
  }
 }

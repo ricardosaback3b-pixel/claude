@@ -5,18 +5,19 @@ Vale para todos os kits de `skills/` (zach-d-films, minecraft, low-poly, kurzges
 ## 0. O QUE FUNCIONA EM CADA CATEGORIA (dono, 11/12: "tem coisas que funcionam em categorias, em outras não; veja qual funciona e qual não")
 Legenda: ✅ funcionou NA CONTA nesta categoria · ❌ não funcionou nesta categoria · ⚖️ neutro ou misto · 🧪 sem dado ainda nesta categoria (vem de referência ou de outra categoria: usar como TESTE e medir) · — não se aplica.
 Regra de uso: aplique os ✅ da categoria; nunca use os ❌ dela; no máximo 2 itens 🧪 por vídeo, registrados na ficha em "testes" para a análise da noite medir. Um ✅ de uma categoria NÃO vale automaticamente para outra: lá ele é 🧪 até ter dado.
-Dados até 11/12/2026 (APRENDIZADOS.md). A análise da noite atualiza esta tabela por categoria.
+Dados até 11/12/2026, 23:23 (APRENDIZADOS.md). A análise da noite atualiza esta tabela por categoria.
 
 | Técnica | Téo 3D (história) | Séries 2D (partes) | Conto | Civilização 2D | E se / Explicativo 2D / Especial | Téo Explica |
 |---|---|---|---|---|---|---|
 | Regra do mundo/"Nessa cidade" + protagonista nos 3 s | ✅ (4 de 4 acima de 1.400 views) | 🧪 | — | 🧪 | — | — |
-| Gancho de 1 frase em até 1,5 s + texto/banner grande + rosto em 0,0 s | 🧪 (não medido isolado) | ✅ (Linda P4: menor pulo de um 2D, 21,9%) | 🧪 (teste em 12/12) | 🧪 | 🧪 | 🧪 |
+| Gancho de 1 frase em até 1,5 s + texto/banner grande + rosto em 0,0 s | 🧪 (não medido isolado) | ✅ só no pulo (Linda P4 24h: pulo 21,3%, o menor de um 2D, n=1; alcance igual: 119 views; Shopping P1 parcial 48,5%, rever) | 🧪 (teste em 12/12) | 🧪 | 🧪 | 🧪 |
 | Gancho de 2 frases / 3 s+ | 🧪 | ❌ (Apagão P2: pulo 63%, o pior) | 🧪 | 🧪 | 🧪 | 🧪 |
-| Bordão/som-assinatura em 0,0 s | ⚖️ (HUSS!: menor pulo, 20,8%, mas tempo médio caiu para 42 s; Poço: sem ganho) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
+| Bordão/som-assinatura em 0,0 s | ⚖️ (HUSS!: menor pulo, 20,8%, mas tempo médio 42 s; Poço 24h: pulo 27,7%, 316 views, sem ganho) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
 | Tema leve x poderes | ⚖️ (rendem igual; a premissa + Téo é o que segura) | — | ✅ leve | — | — | — |
 | Duração acima de ~105 s | ❌ (não aumenta o tempo assistido; teto ~60 s) | — | ⚖️ (conto de ~96 s foi bem) | 🧪 | — | 🧪 |
+| Modelo 2 (filme tenso, luz de cinema, CharR6) | 🧪 (1º vídeo: Poço 316 views x mediana 3D ~1.500, n=1; ❌ só com o 2º) | — | — | — | — | — |
 | Mundo que não faz sentido / furo óbvio sem resposta | ❌ (Poço da Luz flopou) | 🧪 | — | ❌ (regra criada por isso) | — | — |
-| Pergunta no meio do vídeo | ⚖️ (Poço: sem ganho claro, n=1) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
+| Pergunta no meio do vídeo | ⚖️ (Poço 24h: pulo 27,7%, 0 comentários, n=1) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
 | Re-gancho aos 40–45 s | 🧪 (teste em 13/12) | — | 🧪 | 🧪 | 🧪 | 🧪 |
 | Final em loop | ⚖️ (neutro) | — | 🧪 | 🧪 | 🧪 | 🧪 |
 | Mistério pessoal/família | 🧪 | ✅ (Último Ônibus: menor pulo das séries) | ✅ (A Carta) | 🧪 | — | — |

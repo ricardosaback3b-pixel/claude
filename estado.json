@@ -24,13 +24,6 @@
    "termina": "P6 dom 20/12 17:52"
   },
   {
-   "slug": "ultimo-onibus",
-   "tipo": "continua",
-   "estilo": "andar",
-   "proxima": "P5 sáb 12/12 11:52",
-   "termina": "P6 sex 18/12 11:52"
-  },
-  {
    "slug": "apagao-as-21h07",
    "tipo": "continua",
    "estilo": "cartela",
@@ -303,7 +296,8 @@
  "concluidas": [
   "cidade-sirene",
   "elevador",
-  "o-sombra-da-sala-12"
+  "o-sombra-da-sala-12",
+  "ultimo-onibus"
  ],
  "fila_novas": [
   {
@@ -390,7 +384,6 @@
   "ativas": [
    "linda-ate-sabado",
    "a-ponte-caida",
-   "ultimo-onibus",
    "apagao-as-21h07",
    "trancado-no-shopping"
   ],
@@ -593,7 +586,9 @@
      "parte": 5,
      "obs": "PARTE FINAL RÁPIDA (dono 11/12): menina = Lia aos 8; a verdade antes da última parada; final feliz da bíblia",
      "final": true,
-     "ficha": "fabrica/2026-12-13/1752.json"
+     "ficha": "fabrica/2026-12-13/1752.json",
+     "publicado": true,
+     "media_id": "18204273196390495"
     },
     "21:52": {
      "historia": "teo-3d",

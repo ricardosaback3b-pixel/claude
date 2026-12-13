@@ -1,11 +1,11 @@
 {
- "at": "2026-12-13T00:48:03Z",
+ "at": "2026-12-13T15:48:11Z",
  "triggers": [
   {
    "name": "Pesquisa de sábado (usar créditos que sobram) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 47 0,2,4 * * 0",
-   "next_run_at": "2026-12-13T03:47:28.542286Z"
+   "next_run_at": "2026-12-20T03:47:09.173717Z"
   },
   {
    "name": "Téo Explica · Publicar (segunda) @mundoemhistorias",
@@ -45,10 +45,10 @@
    "name": "Fechamento da noite (fiscalizar + comentários + insights) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 23 23 * * *",
-   "next_run_at": "2026-12-13T02:23:00Z",
+   "next_run_at": "2026-12-14T02:23:00Z",
    "last_run": {
-    "fired_at": "2026-12-12T02:23:38.868944Z",
-    "finished_at": "2026-12-12T02:28:12.412945Z",
+    "fired_at": "2026-12-13T02:23:20.304393Z",
+    "finished_at": "2026-12-13T02:28:58.121570Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -95,10 +95,10 @@
    "name": "Fábrica 4 · Publicar histórias @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 11,17 * * 0,2-6",
-   "next_run_at": "2026-12-13T14:52:00Z",
+   "next_run_at": "2026-12-13T20:52:00Z",
    "last_run": {
-    "fired_at": "2026-12-12T20:52:37.748803Z",
-    "finished_at": "2026-12-12T20:57:03.976009Z",
+    "fired_at": "2026-12-13T14:52:24.059891Z",
+    "finished_at": "2026-12-13T14:55:06.730710Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -106,10 +106,10 @@
    "name": "Fábrica 3 · Controle de qualidade @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 22 10,16 * * 0,2-6",
-   "next_run_at": "2026-12-13T13:22:00Z",
+   "next_run_at": "2026-12-13T19:22:00Z",
    "last_run": {
-    "fired_at": "2026-12-12T19:22:14.423505Z",
-    "finished_at": "2026-12-12T19:42:20.823045Z",
+    "fired_at": "2026-12-13T13:22:37.990327Z",
+    "finished_at": "2026-12-13T13:24:46.923470Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -117,10 +117,10 @@
    "name": "Fábrica 2 · Produzir vídeos @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 8,14 * * 0,2-6",
-   "next_run_at": "2026-12-13T11:52:00Z",
+   "next_run_at": "2026-12-13T17:52:00Z",
    "last_run": {
-    "fired_at": "2026-12-12T17:52:27.796521Z",
-    "finished_at": "2026-12-12T18:07:38.268255Z",
+    "fired_at": "2026-12-13T11:52:31.608798Z",
+    "finished_at": "2026-12-13T12:10:19.543307Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -128,10 +128,10 @@
    "name": "Fábrica 1 · Planejar cronograma @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 47 21 * * *",
-   "next_run_at": "2026-12-13T00:50:38.616172Z",
+   "next_run_at": "2026-12-14T00:50:38.616172Z",
    "last_run": {
-    "fired_at": "2026-12-12T00:50:48.844965Z",
-    "finished_at": "2026-12-12T01:02:19.073321Z",
+    "fired_at": "2026-12-13T00:50:49.676087Z",
+    "finished_at": "2026-12-13T00:56:29.857700Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -139,10 +139,10 @@
    "name": "Fábrica 1b · Em breve (stories) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 17 7,8,9 * * *",
-   "next_run_at": "2026-12-13T10:17:00Z",
+   "next_run_at": "2026-12-14T10:17:00Z",
    "last_run": {
-    "fired_at": "2026-12-12T12:17:50.762961Z",
-    "finished_at": "2026-12-12T12:18:20.334406Z",
+    "fired_at": "2026-12-13T12:17:50.601637Z",
+    "finished_at": "2026-12-13T12:18:25.783950Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   }
@@ -360,18 +360,23 @@
   },
   {
    "ts": "2026-12-12T14:54:20+00:00",
-   "views": 148,
+   "views": 650,
    "cap": "Nesse hotel, só sai quem recebe uma ligação. E ninguém sabia que eu estava lá. 🏨📞"
   },
   {
    "ts": "2026-12-12T17:54:17+00:00",
-   "views": 319,
+   "views": 600,
    "cap": "História curta com final feliz: a festa surpresa que todo mundo estragou 🎈"
   },
   {
    "ts": "2026-12-12T20:55:56+00:00",
-   "views": 41,
+   "views": 123,
    "cap": "FINAL: quem mandou esperar no rádio não era do parque… e a Bia reconheceu o assobio. 🚡"
+  },
+  {
+   "ts": "2026-12-13T14:54:08+00:00",
+   "views": 118,
+   "cap": "A Grande Muralha foi colada com… arroz? 🍚🧱"
   }
  ],
  "tt": [
@@ -385,7 +390,7 @@
    "ts": "2026-12-04T01:05:35Z",
    "views": 457,
    "dur": 126.72,
-   "avg": 29.7
+   "avg": 21.9
   },
   {
    "ts": "2026-12-07T00:59:17Z",
@@ -395,15 +400,15 @@
   },
   {
    "ts": "2026-12-09T00:58:33Z",
-   "views": 431,
+   "views": 432,
    "dur": 105.667,
-   "avg": 19.25
+   "avg": 19.23
   },
   {
    "ts": "2026-12-11T00:58:23Z",
-   "views": 106,
+   "views": 107,
    "dur": 121.515,
-   "avg": 20.92
+   "avg": 20.79
   }
  ]
 }

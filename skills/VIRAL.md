@@ -5,12 +5,12 @@ Vale para todos os kits de `skills/` (zach-d-films, minecraft, low-poly, kurzges
 ## 0. O QUE FUNCIONA EM CADA CATEGORIA (dono, 11/12: "tem coisas que funcionam em categorias, em outras não; veja qual funciona e qual não")
 Legenda: ✅ funcionou NA CONTA nesta categoria · ❌ não funcionou nesta categoria · ⚖️ neutro ou misto · 🧪 sem dado ainda nesta categoria (vem de referência ou de outra categoria: usar como TESTE e medir) · — não se aplica.
 Regra de uso: aplique os ✅ da categoria; nunca use os ❌ dela; no máximo 2 itens 🧪 por vídeo, registrados na ficha em "testes" para a análise da noite medir. Um ✅ de uma categoria NÃO vale automaticamente para outra: lá ele é 🧪 até ter dado.
-Dados até 11/12/2026, 23:23 (APRENDIZADOS.md). A análise da noite atualiza esta tabela por categoria.
+Dados até 12/12/2026, 23:23 (APRENDIZADOS.md). A análise da noite atualiza esta tabela por categoria.
 
 | Técnica | Téo 3D (história) | Séries 2D (partes) | Conto | Civilização 2D | E se / Explicativo 2D / Especial | Téo Explica |
 |---|---|---|---|---|---|---|
 | Regra do mundo/"Nessa cidade" + protagonista nos 3 s | ✅ (4 de 4 acima de 1.400 views) | 🧪 | — | 🧪 | — | — |
-| Gancho de 1 frase em até 1,5 s + texto/banner grande + rosto em 0,0 s | 🧪 (não medido isolado) | ✅ só no pulo (Linda P4 24h: pulo 21,3%, o menor de um 2D, n=1; alcance igual: 119 views; Shopping P1 parcial 48,5%, rever) | 🧪 (teste em 12/12) | 🧪 | 🧪 | 🧪 |
+| Gancho de 1 frase em até 1,5 s + texto/banner grande + rosto em 0,0 s | 🧪 (não medido isolado) | ⚖️ (Linda P4 pulo 21,3% x Shopping P1 24h pulo 49%; os dois ~119 views, sem ganho de alcance) | 🧪 (A Festa 12/12 parcial: 325 views, pulo 36,4%; fechar com 24h) | 🧪 (Hotel Estrela parcial ~12h: pulo 23,7%, 154 views; fechar com 24h) | 🧪 | 🧪 |
 | Gancho de 2 frases / 3 s+ | 🧪 | ❌ (Apagão P2: pulo 63%, o pior) | 🧪 | 🧪 | 🧪 | 🧪 |
 | Bordão/som-assinatura em 0,0 s | ⚖️ (HUSS!: menor pulo, 20,8%, mas tempo médio 42 s; Poço 24h: pulo 27,7%, 316 views, sem ganho) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
 | Tema leve x poderes | ⚖️ (rendem igual; a premissa + Téo é o que segura) | — | ✅ leve | — | — | — |
@@ -18,7 +18,7 @@ Dados até 11/12/2026, 23:23 (APRENDIZADOS.md). A análise da noite atualiza est
 | Modelo 2 (filme tenso, luz de cinema, CharR6) | 🧪 (1º vídeo: Poço 316 views x mediana 3D ~1.500, n=1; ❌ só com o 2º) | — | — | — | — | — |
 | Mundo que não faz sentido / furo óbvio sem resposta | ❌ (Poço da Luz flopou) | 🧪 | — | ❌ (regra criada por isso) | — | — |
 | Pergunta no meio do vídeo | ⚖️ (Poço 24h: pulo 27,7%, 0 comentários, n=1) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
-| Re-gancho aos 40–45 s | 🧪 (teste em 13/12) | — | 🧪 | 🧪 | 🧪 | 🧪 |
+| Re-gancho aos 40–45 s | 🧪 (teste em 13/12) | — | 🧪 | 🧪 (Hotel Estrela ~45 s, parcial 26,8 s médio de 87 s) | 🧪 | 🧪 |
 | Final em loop | ⚖️ (neutro) | — | 🧪 | 🧪 | 🧪 | 🧪 |
 | Mistério pessoal/família | 🧪 | ✅ (Último Ônibus: menor pulo das séries) | ✅ (A Carta) | 🧪 | — | — |
 | Votação A/B ou por palavra | — | ❌ (0–4 votos) | — | — | — | — |
@@ -26,7 +26,7 @@ Dados até 11/12/2026, 23:23 (APRENDIZADOS.md). A análise da noite atualiza est
 | Pedido de curtida/saldo no começo | — | ❌ (Linda P1: 117 views) | — | — | — | — |
 | Abrir com cenário parado | 🧪 | ❌ (Teleférico: pulo 41–53%) | 🧪 | 🧪 | 🧪 | 🧪 |
 | Partes 2+ de série | — | ❌ (84–316 views; finais sem bump) | — | — | — | — |
-| História completa numa parte só | ✅ | — | ✅ (~3x a mediana 2D, n=1) | 🧪 | ✅ (formato) | 🧪 |
+| História completa numa parte só | ✅ | — | ✅ (A Carta 469; A Festa parcial 325 em ~9h; mediana 2D ~130) | 🧪 (Hotel parcial 154 em ~12h, acima da mediana 2D) | ✅ (formato) | 🧪 |
 | "Manda pra quem…"/pedido de envio | ❌ (quase 0 envios) | ❌ | ❌ | 🧪 | 🧪 | 🧪 |
 | Hashtags/palavras de busca na legenda | 🧪 | ⚖️ (sem ganho, n=1) | 🧪 | 🧪 | 🧪 | 🧪 |
 | Explicação leiga → termo técnico → "Mas…" + rebobinar | — | — | — | — | 🧪 (referências do dono) | 🧪 (referências do dono) |

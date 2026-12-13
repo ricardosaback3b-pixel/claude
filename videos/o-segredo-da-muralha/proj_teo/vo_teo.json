@@ -1,0 +1,98 @@
+[
+ {
+  "txt": "Essa é a Muralha da China!",
+  "t0": 0.12,
+  "t1": 1.341,
+  "old": null
+ },
+ {
+  "txt": "E sabia que ela foi colada com comida?",
+  "t0": 1.541,
+  "t1": 3.175,
+  "old": null
+ },
+ {
+  "txt": "Ela tem vinte e um mil, cento e noventa e seis quilômetros!",
+  "t0": 3.375,
+  "t1": 6.349,
+  "old": null
+ },
+ {
+  "txt": "Bora construir do zero!",
+  "t0": 6.549,
+  "t1": 7.636,
+  "old": "rew"
+ },
+ {
+  "txt": "Primeiro, terra socada. Camada por camada, batida até endurecer.",
+  "t0": 7.886,
+  "t1": 11.647,
+  "old": 2
+ },
+ {
+  "txt": "Mas terra pura, com chuva... esfarela!",
+  "t0": 11.897,
+  "t1": 13.538,
+  "old": 3
+ },
+ {
+  "txt": "Então vieram tijolo e pedra, na dinastia Ming.",
+  "t0": 13.788,
+  "t1": 16.055,
+  "old": 4
+ },
+ {
+  "txt": "Mas o que gruda um tijolo no outro?",
+  "t0": 16.305,
+  "t1": 17.758,
+  "old": 5
+ },
+ {
+  "txt": "Argamassa de cal... com sopa de arroz grudento!",
+  "t0": 18.008,
+  "t1": 20.117,
+  "old": 6
+ },
+ {
+  "txt": "O arroz tem amilopectina. Ela deixa a cal mais compacta, dura e resistente à água.",
+  "t0": 20.367,
+  "t1": 24.937,
+  "old": 7
+ },
+ {
+  "txt": "Essa receita tem uns mil e quinhentos anos!",
+  "t0": 25.187,
+  "t1": 27.223,
+  "old": 8
+ },
+ {
+  "txt": "Em cima, construíram torres de vigia, pra avisar de longe.",
+  "t0": 27.473,
+  "t1": 30.159,
+  "old": 9
+ },
+ {
+  "txt": "Por isso tem trecho em pé até hoje!",
+  "t0": 30.409,
+  "t1": 32.028,
+  "old": 10
+ },
+ {
+  "txt": "O segredo da Muralha da China?",
+  "t0": 32.328,
+  "t1": 33.684,
+  "old": 11
+ },
+ {
+  "txt": "É o arroz!",
+  "t0": 33.984,
+  "t1": 34.587,
+  "old": 12
+ },
+ {
+  "txt": "Segue o perfil: todo domingo, uma construção nova.",
+  "t0": 35.037,
+  "t1": 37.511,
+  "old": 13
+ }
+]

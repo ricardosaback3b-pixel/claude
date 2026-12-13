@@ -208,5 +208,12 @@
  },
  "versao_escolhida": "unica",
  "media_id": "17885734734631315",
- "publicado_em": "2026-12-13T14:54:39Z"
+ "publicado_em": "2026-12-13T14:54:39Z",
+ "refeito_com_teo": {
+  "data": "2026-12-13",
+  "motivo": "dono: 'no começo não dá para entender nada. Não parecia o Téo' (escolheu o Téo dentro do vídeo)",
+  "video": "videos/o-segredo-da-muralha/o-segredo-da-muralha-teo.mp4",
+  "mudancas": "Téo em blocos narra com a voz dele (Piper faber 0.88); 1ª frase 'Essa é a Muralha da China!' com o plano abrindo do Téo até a muralha no horizonte; legendas e etiquetas em Poppins Bold no estilo do Téo; 39,1 s",
+  "publicado": false
+ }
 }

@@ -32,6 +32,24 @@
    "modelo": "2",
    "ideia_de": "O Show de Truman",
    "doc": "3d/historias/fila/filmes-modelo2.md"
+  },
+  {
+   "slug": "vila-da-cerca",
+   "modelo": "2",
+   "ideia_de": "A Vila",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
+  },
+  {
+   "slug": "cubo-das-salas",
+   "modelo": "2",
+   "ideia_de": "Cubo",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
+  },
+  {
+   "slug": "cidade-sem-cor",
+   "modelo": "2",
+   "ideia_de": "O Doador de Memórias",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
   }
  ],
  "historias_publicadas": [
@@ -245,6 +263,30 @@
     "postado_em": "2026-12-10T21:58:00-04:00",
     "video": "videos/teo3d/poco-da-luz-tiktok.mp4"
    }
+  },
+  {
+   "historia": "trem-que-nunca-para",
+   "titulo": "Nessa cidade, a nota decide o seu vagão",
+   "data": "2026-12-13",
+   "modelo": "2",
+   "status": "aprovado",
+   "video": "videos/teo3d/trem-que-nunca-para.mp4",
+   "capa": "videos/teo3d/trem-que-nunca-para-capa.jpg",
+   "legenda": "Nessa cidade, a nota decide o seu vagão. 🚆\nA minha melhor amiga caiu pro último vagão por meio ponto… até eu descobrir quem dirige esse trem.\n\nManda pra quem tem a letra mais feia que você conhece ✍️\n\n#historiacurta #animacao3d #nessacidade",
+   "duracao": "120,3 s",
+   "gancho": "Nessa cidade, a nota decide o seu vagão. (voz do Téo: créditos ElevenLabs acabaram — 59 caracteres sobrando)",
+   "qc": {
+    "referencias_ok": true,
+    "nota_viral": 8,
+    "estilo_ok": true,
+    "imagem": "81 planos (1 corte a cada ~1,48 s), legenda de 1 palavra (amarelo/vermelho), HUD VAGÃO/NOTA/VELOCIDADE/AURA com seta e POF!, flash branco na virada, cartão final; 2 planos refeitos antes do QC final (close do Vicente que ficava preto e a locomotiva em silhueta)",
+    "personagens": "TEO_R6, Bia R6, Vicente e Senhora novos (registrados); 2 olhos e 1 boca em todos; boca mexe só em quem fala",
+    "vozes": "transcrição final bate com o roteiro (Whisper só confunde 'Nota dez vai'/'só abre' de leve); Téo Piper 0.88; Bia, Vicente, Senhora com ajustes próprios",
+    "narracao": "392 palavras em 117,6 s = 3,3 palavras/s; sem silêncio > 1,2 s",
+    "musica": "piano do dono, abertura média 2,5 s e depois ~-44 LUFS sozinha; final -15 LUFS integrado",
+    "quadros_piscando_consertados": "16 no 1º render + 13 após emendar os 2 planos; 2ª passada 0",
+    "problemas": "re-gancho 'E isso foi só o começo.' caiu aos ~54 s (teste pedia 40–45 s); 120 s (acima dos 100–115 s do teste); gancho sem ElevenLabs (créditos acabaram)"
+   }
   }
  ],
  "vozes": {
@@ -259,7 +301,10 @@
   "huss": "HUSS! do meme (áudio do dono 7/12): 3d/audio/huss-meme-forte.wav (único) e huss-meme-frase.wav (trios); mixado em ep_huss/som.py",
   "lili": "Piper faber 0.88 + ffmpeg asetrate=22050*1.2,aresample=22050,atempo=0.85 (1.3 ficou ininteligível; evitar \"sol\"/\"Téo!\" no começo da fala)",
   "zeze": "Piper faber 0.88 + ffmpeg asetrate=22050*1.1,aresample=22050,atempo=0.86,vibrato=f=5:d=0.1",
-  "sinal_poco": "SOM-ASSINATURA original: 3d/audio/poco-sinal-oi.wav (bipe 1046 Hz, código OI = 3 longas + 2 curtas, eco curto), gerado em ep_poco/som.py"
+  "sinal_poco": "SOM-ASSINATURA original: 3d/audio/poco-sinal-oi.wav (bipe 1046 Hz, código OI = 3 longas + 2 curtas, eco curto), gerado em ep_poco/som.py",
+  "vicente": "Piper faber 0.88 + ffmpeg asetrate=22050*0.92,aresample=22050,atempo=1.06,vibrato=f=4:d=0.06",
+  "dona_vagao4": "Piper faber 0.88 + ffmpeg asetrate=22050*1.09,aresample=22050,atempo=0.92",
+  "apito_trem": "SOM-ASSINATURA original: 3d/audio/trem-apito.wav (acorde lá-dó#-mi com sopro, 2 toques), gerado em ep_trem/som.py"
  },
  "elenco": {
   "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",
@@ -270,7 +315,10 @@
   "osmar_celia_caio": "OSMAR, CELIA, CAIO em src/eps/Rosto.tsx (copiados iguais em Palavra.tsx)",
   "caio": "CAIO em src/eps/Palavra.tsx/Mentira.tsx: pele #a8693f, camiseta laranja #e85d3a, boné verde #1f8f5a",
   "bolinha": "Cat em src/eps/Huss.tsx: gata cinza gordinha #8a8a96, coleira vermelha #e0242a, olhos pretos (dourados quando brilha)",
-  "modelo2_poco": "Modelo 2 (CharR6) em src/eps/Poco.tsx: TEO_R6; LILI (irmã do Téo, escala 0,72, pele #b9774f, pijama rosa #e86a9a listrado #f8d0e0, coque); ZEZE (vovó do andar 27, pele #e3b48f, cardigã lilás #8a6ab8, avental #d8c8a8, coque branco); BIA R6 (jaqueta verde #3fa34d com zíper, tranças); OSMAR R6 (camisa azul listrada, boné #22305a, nariz branco de protetor); VIZ1–VIZ4 moradores"
+  "modelo2_poco": "Modelo 2 (CharR6) em src/eps/Poco.tsx: TEO_R6; LILI (irmã do Téo, escala 0,72, pele #b9774f, pijama rosa #e86a9a listrado #f8d0e0, coque); ZEZE (vovó do andar 27, pele #e3b48f, cardigã lilás #8a6ab8, avental #d8c8a8, coque branco); BIA R6 (jaqueta verde #3fa34d com zíper, tranças); OSMAR R6 (camisa azul listrada, boné #22305a, nariz branco de protetor); VIZ1–VIZ4 moradores",
+  "vicente": "VICENTE (Modelo 2) em src/eps/trem_parts.tsx: R6, pele #e0b090, macacão azul #3a5a8a com alças #22324f, quepe #22324f, cabelo branco, crachá MAQ (maquinista do trem-que-nunca-para)",
+  "dona_vagao4": "DONA (Modelo 2) em src/eps/trem_parts.tsx: R6, pele #d9a07a, casaco verde-água #2f8a7a, cabelo grisalho chanel #a8a8b0",
+  "bia_r6": "BIA (Modelo 2) em src/eps/Poco.tsx e trem_parts.tsx: R6, jaqueta verde #3fa34d, tranças"
  },
  "em_breve": [
   {

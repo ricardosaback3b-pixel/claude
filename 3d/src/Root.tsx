@@ -7,6 +7,7 @@ import { Palavra, PALAVRA_FRAMES } from "./eps/Palavra";
 import { Mentira, MENTIRA_FRAMES } from "./eps/Mentira";
 import { Huss, HUSS_FRAMES } from "./eps/Huss";
 import { Poco, POCO_FRAMES, PocoCapa } from "./eps/Poco";
+import { Trem, TREM_FRAMES, TremCapa } from "./eps/Trem";
 import { TesteV2 } from "./eps/TesteV2";
 import { TesteR6 } from "./eps/TesteR6";
 import { TesteR6Anim } from "./eps/TesteR6Anim";
@@ -28,5 +29,7 @@ export const Root: React.FC = () => (
   <Composition id="Poco" component={Poco} durationInFrames={POCO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="PredioCapa" component={PredioCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Predio" component={Predio} durationInFrames={PREDIO_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="Trem" component={Trem} durationInFrames={TREM_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="TremCapa" component={TremCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   </>
 );

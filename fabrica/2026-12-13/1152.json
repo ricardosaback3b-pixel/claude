@@ -1,7 +1,7 @@
 {
  "data": "2026-12-13",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-13T00:55:48Z",
  "horario": "11:52",
  "historia": "o-segredo-da-muralha",
@@ -205,5 +205,8 @@
    "final_e_seguir": 1
   },
   "motivo": "'COLADA COM COMIDA?' grande em 0,0 s com fala imediata e muralha em movimento; número exato no 2º plano; 'Mas…' duas vezes e a pergunta 'o que gruda um tijolo no outro?' segura até a revelação; payoff 'arroz.' fecha a promessa, mas o convite 'todo domingo' é falado rápido e o último quadro fica parecido com o anterior (1 ponto a menos)."
- }
+ },
+ "versao_escolhida": "unica",
+ "media_id": "17885734734631315",
+ "publicado_em": "2026-12-13T14:54:39Z"
 }

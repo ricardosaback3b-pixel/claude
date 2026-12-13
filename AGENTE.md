@@ -1,5 +1,7 @@
 # Manual do agente: @mundoemhistorias
 
+> SKILLS (dono, 13/12/2026): antes de começar, leia `skills/MAPA-SKILLS.md` e use as skills da seção da sua tarefa e do tipo de vídeo. Ele manda por cima de listas de skills mais antigas.
+
 Este repositório produz e publica sozinho histórias em partes no Instagram **@mundoemhistorias**.
 A cada horário agendado (9h, 12h, 15h, 18h e 21h, America/Campo_Grande) você publica **um** vídeo novo.
 O dono da conta autorizou a publicação sem aprovação prévia.
@@ -375,6 +377,7 @@ Pedido do dono: "Quero que você coloque cada skill na regra de cada tipo de ví
 Todo vídeo, em qualquer kit ou motor, segue `skills/VIRAL.md` (gancho, meio, duração, final, o que não depender, capa/TikTok, o que torna viral cada ferramenta e a nota viral). Planejamento, Produção e Controle de qualidade leem esse arquivo sempre.
 
 ### Mapa: formato → skill (os kits ficam em `skills/` deste repositório; também existem como skills salvas na conta do dono)
+Mapa COMPLETO (todas as skills, por tarefa e por tipo de vídeo, com as novas opções de kit e o Virality Predictor): `skills/MAPA-SKILLS.md` (13/12/2026); ele vale por cima desta tabela.
 | Formato | Skill / motor | Uso |
 |---|---|---|
 | Civilização (2D) | motor 2D da fábrica (`tools/render_part.py`) | seção "Histórias de civilização" |

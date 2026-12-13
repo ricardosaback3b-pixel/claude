@@ -1,3 +1,5 @@
+> SKILLS (dono, 13/12/2026): antes de começar, leia `skills/MAPA-SKILLS.md` e use as skills da seção da sua tarefa e do tipo de vídeo. Ele manda por cima de listas de skills mais antigas.
+
 > Leia também `skills/VIRAL.md` (as partes mais virais de todas as ferramentas, dono 11/12/2026).
 
 # Estilo dos vídeos 3D do Téo (regra do dono, 30/11/2026)

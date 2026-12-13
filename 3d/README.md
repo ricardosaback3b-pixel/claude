@@ -1,3 +1,5 @@
+> SKILLS (dono, 13/12/2026): antes de começar, leia `skills/MAPA-SKILLS.md` e use as skills da seção da sua tarefa e do tipo de vídeo. Ele manda por cima de listas de skills mais antigas.
+
 # Motor 3D do @mundoemhistorias (Remotion + three.js)
 
 Vídeos verticais 1080x1920 com personagens de blocos, legenda palavra por palavra, telas de "robô" e som sintetizado. Primeiro teste: "Quem parou o relógio da praça?" Parte 1 (ROTEIRO.md).

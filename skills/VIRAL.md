@@ -1,3 +1,5 @@
+> SKILLS (dono, 13/12/2026): antes de começar, leia `skills/MAPA-SKILLS.md` e use as skills da seção da sua tarefa e do tipo de vídeo. Ele manda por cima de listas de skills mais antigas.
+
 # VIRAL.md — as partes mais virais, para TODA ferramenta de vídeo da fábrica
 Pedido do dono (11/12/2026): "quero as partes mais virais nas regras das coisas que você usa para fazer os vídeos".
 Vale para todos os kits de `skills/` (zach-d-films, minecraft, low-poly, kurzgesagt, stick-figure, explainroo), para o motor 2D (`tools/render_part.py`) e para o motor 3D (`3d/`). Leia ANTES do roteiro e confira de novo no Controle de qualidade. A seção 0 (tabela por categoria) manda por cima das seções 1–8: as seções 1–8 são o padrão geral, e onde a tabela marca ❌ para a categoria do vídeo, aquele item NÃO se usa. Fontes: insights da conta (APRENDIZADOS.md), referências virais do dono (regras gerais, nunca copiar tema, fala, nome ou cena) e as medidas tiradas com a skill rea-video. Quando APRENDIZADOS.md mudar, atualize esta página.

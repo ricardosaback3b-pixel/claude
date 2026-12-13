@@ -270,11 +270,26 @@
    "media_id": "18083338700724999"
   },
   {
+   "quando": "2026-12-12T14:54:56Z",
+   "slug": "ninguem-sai-do-hotel-estrela",
+   "parte": 1,
+   "media_id": "18132003997892157",
+   "tipo": "civilizacao",
+   "obs": "registrado pelo Fechamento"
+  },
+  {
    "quando": "2026-12-12T17:55:19Z",
    "slug": "a-festa-que-todo-mundo-estragou",
    "parte": 1,
    "media_id": "18101806028406759",
    "tipo": "conto"
+  },
+  {
+   "quando": "2026-12-12T20:55:00Z",
+   "slug": "o-teleferico-parou",
+   "parte": 4,
+   "media_id": "18141848101645635",
+   "obs": "final; registrado pelo Fechamento"
   }
  ],
  "ultimo_estilo": "cartela",

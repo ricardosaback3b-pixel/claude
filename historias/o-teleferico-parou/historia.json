@@ -1119,7 +1119,7 @@
   },
   {
    "n": 4,
-   "status": "produzida",
+   "status": "publicada",
    "final": true,
    "ficha": "fabrica/2026-12-12/1752.json",
    "versao_padrao": "A",
@@ -1713,7 +1713,9 @@
     ],
     "final": true
    },
-   "versao": "A"
+   "versao": "A",
+   "media_id": "18141848101645635",
+   "publicado_em": "2026-12-12T17:55:00-03:00"
   }
  ],
  "pov": true,

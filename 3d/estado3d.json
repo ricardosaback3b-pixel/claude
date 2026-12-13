@@ -1,7 +1,7 @@
 {
   "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
   "historia_atual": "trem-que-nunca-para",
-  "titulo": "Nessa cidade, o sol é dividido por andar",
+  "titulo": "Nessa cidade, a nota decide o seu vagão",
   "fila_historias": [
     {
       "slug": "trem-que-nunca-para",
@@ -336,6 +336,11 @@
   "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1).",
   "regra_filmes": "Dono 8/12: histórias do Modelo 2 baseadas em filmes tensos (como O Poço), mudando a história; regras em 3d/historias/fila/filmes-modelo2.md",
   "titulo_por_data": {
+    "2026-12-13": {
+      "slug": "trem-que-nunca-para",
+      "titulo": "Nessa cidade, a nota decide o seu vagão",
+      "travado": "escolhido e travado no cartaz EM BREVE de 13/12 (7h17); história da fila (Expresso do Amanhã); não mudar"
+    },
     "2026-12-10": {
       "slug": "poco-da-luz",
       "titulo": "Nessa cidade, o sol é dividido por andar",

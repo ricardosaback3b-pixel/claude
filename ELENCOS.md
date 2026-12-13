@@ -79,7 +79,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Nando** (NANDO): desenho `entregador`, voz `kokoro:pm_alex` pitch 1.06 speed 1.06
 - **Mãe** (MAE): desenho `enfermeira`, voz `kokoro:pf_dora` pitch 0.98 speed 0.98
 
-## O Último Ônibus (`ultimo-onibus`) — estilo `andar`, ativa
+## O Último Ônibus (`ultimo-onibus`) — estilo `andar`, ENCERRADA (P5 final publicada 13/12)
 - **Lia** (LIA): desenho `andar_adolescente_menina`, voz `kokoro:pf_dora` pitch 1.0 speed 1.0
 - **Seu Ivo** (IVO): desenho `andar_porteiro`, voz `kokoro:pm_santa` pitch 0.94 speed 0.92
 - **Motorista** (MOTORISTA): desenho `andar_motorista` (escurecido), voz `piper:jeff` pitch 0.93 speed 0.86

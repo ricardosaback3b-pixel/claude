@@ -583,7 +583,9 @@
      "obs": "ESPECIAL Minecraft (criado na véspera): o segredo da Grande Muralha (cal + arroz)",
      "subtipo": "especial",
      "skill": "minecraft",
-     "ficha": "fabrica/2026-12-13/1152.json"
+     "ficha": "fabrica/2026-12-13/1152.json",
+     "publicado": true,
+     "media_id": "17885734734631315"
     },
     "17:52": {
      "historia": "ultimo-onibus",

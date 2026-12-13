@@ -427,17 +427,17 @@
    {
     "cena": 2,
     "personagem": "LIA",
-    "texto": "Minha irmã entrou *sem memória*."
+    "texto": "Minha irmã: *sem memória*."
    },
    {
     "cena": 3,
     "personagem": "LIA",
-    "texto": "Eu escondi um envelope *no chão*."
+    "texto": "Escondi um envelope *no chão*."
    },
    {
     "cena": 4,
     "personagem": "LIA",
-    "texto": "O motorista era *eu*, mais velha."
+    "texto": "O motorista? *Eu*, mais velha."
    },
    {
     "cena": 5,

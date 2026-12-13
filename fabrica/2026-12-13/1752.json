@@ -1,7 +1,7 @@
 {
   "data": "2026-12-13",
   "fuso": "America/Sao_Paulo",
-  "status": "produzido",
+  "status": "aprovado",
   "criado_em": "2026-12-13T00:54:42Z",
   "horario": "17:52",
   "historia": "ultimo-onibus",
@@ -21,13 +21,13 @@
     "media_id": "18649742533052599"
   },
   "observacao": "PARTE FINAL RÁPIDA (dono 11/12). Série contínua (sem votação). P4 publicada em 7/12 17:55 (media 18121723417802587). Elenco travado, sem personagem novo: LIA kokoro:pf_dora 1.0/1.0 (narradora); IVO kokoro:pm_santa 0.94/0.92; MOTORISTA piper:jeff (não aparece mais escuro: agora é a LIA_VELHA); LIA_VELHA mix pf_dora*0.8+pm_santa*0.2 0.95/0.88; MENINA kokoro:pf_dora 1.08/1.08; BIA mix pf_dora*0.85+pm_alex*0.15 1.05/1.0. Partes 6 apagadas de historia.json (parte_final 5). Use SEMPRE python3 tools/sobreposicoes.py ultimo-onibus 5 (banner, placar, etiquetas, ANTERIORMENTE).",
-  "contexto_antes_do_pedido": "sem pedido (parte final, sem votação); só o convite a seguir na última frase (~57 s de 59 s)",
+  "contexto_antes_do_pedido": "ok, sem pedido (parte final sem votação); só o convite a seguir em ~53 s de 58,4 s; rodízio ok (calendário 13/12 17:52 = ultimo-onibus P5 final; nada de \"amanhã\"/\"24h\")",
   "anteriormente": {
     "ativo": true,
     "cenas": [
-      "Minha irmã entrou sem memória.",
-      "Eu escondi um envelope no chão.",
-      "O motorista era eu, mais velha."
+      "Minha irmã: sem memória.",
+      "Escondi um envelope no chão.",
+      "O motorista? Eu, mais velha."
     ],
     "filtro": "sépia + faixa ANTERIORMENTE",
     "duracao": "máx. 5 s (hold -0,42)",
@@ -35,12 +35,13 @@
   },
   "placar_formato": "HH:MM · PARADA N (pílula roxa no topo, fora da cena 1 e do ANTERIORMENTE)",
   "estilo_v1_v7": {
-    "V1": "objeto/etiqueta em todas as cenas novas",
-    "V2": "placar 00:51·PARADA 5 → 00:00·Nº 9",
-    "V3": "martelos Era o meu / E lembrou / Última parada / Fim",
-    "V4": "laço rosa, 40 anos sem a Bia, 1º toque",
-    "V5_V7": "não se aplicam (sem votação)",
-    "status": "aplicado (V1–V4); V5–V7 não se aplicam"
+    "V1": "corrigido (carta PRA BIA estava com o título coberto pelo placar nas cenas 10 e 19; carta descida para y=640, legível)",
+    "V2": "ok (00:51·PARADA 5 → 00:54·PARADA 6 → 00:59·ÚLTIMA PARADA → 06:12·RUA 9 → 07:03·CASA ANTIGA → 00:00·Nº 9)",
+    "V3": "ok (Era o meu / E lembrou / Última parada / Fim)",
+    "V4": "ok (laço rosa, 40 anos sem a Bia, 1º toque)",
+    "V5": "não se aplica",
+    "V6": "não se aplica",
+    "V7": "não se aplica"
   },
   "regras_virais": {
     "1": "gancho de 1 frase em 0,0 s com banner ÚLTIMA PARADA + rosto da Lia",
@@ -54,9 +55,7 @@
   "faixa_final": true,
   "v14": "comentarios_destaque.json sem chave 2026-12-13|1752 → sem balão; faixa final antes do cartão FIM",
   "duracao_alvo": "55–75 s (22 cenas, 151 palavras)",
-  "problemas": [
-    "leve: na cena \"A carta ainda estava lá\" (07:03 · CASA ANTIGA) a pílula do placar encosta no título \"PRA BIA\" da carta; legível, mas o QC pode conferir."
-  ],
+  "problemas": [],
   "versoes": {
     "A": {
       "resumo": "PARTE FINAL: a menina do bilhete é a Lia aos 8 anos (o medo que escondeu a carta); a Lia mais velha conta que fugiu e passou 40 anos sem a Bia; na penúltima parada a Lia conta em voz alta que escondeu a carta do pai pra Bia; a Bia lembra; na última parada a Lia mais velha sorri ('agora eu também posso descer'); a Lia acorda no ponto da Rua 9 ao amanhecer, a Bia atende no 1º toque, a carta ainda está sob o piso da casa antiga, e na noite seguinte o ônibus volta com número e o Seu Ivo acena. Fim.",
@@ -113,9 +112,9 @@
       "palavras": 151,
       "roteiro": [
         "Duas paradas pro fim. E eu ainda *não contei*.",
-        "Minha irmã entrou *sem memória*.",
-        "Eu escondi um envelope *no chão*.",
-        "O motorista era *eu*, mais velha.",
+        "Minha irmã: *sem memória*.",
+        "Escondi um envelope *no chão*.",
+        "O motorista? *Eu*, mais velha.",
         "A menina do bilhete tirou o laço. *Era o meu*.",
         "MENINA: Eu escondi a carta. *Tava com medo*.",
         "LIA_VELHA: Eu fugi. *Quarenta anos* sem a Bia.",
@@ -203,7 +202,7 @@
                 ]
               }
             ],
-            "text": "Minha irmã entrou *sem memória*."
+            "text": "Minha irmã: *sem memória*."
           },
           {
             "bg": "quarto_noite",
@@ -222,7 +221,7 @@
                 ]
               }
             ],
-            "text": "Eu escondi um envelope *no chão*."
+            "text": "Escondi um envelope *no chão*."
           },
           {
             "bg": "onibus_dentro",
@@ -249,7 +248,7 @@
                 ]
               }
             ],
-            "text": "O motorista era *eu*, mais velha."
+            "text": "O motorista? *Eu*, mais velha."
           },
           {
             "bg": "onibus_dentro",
@@ -401,7 +400,8 @@
                 "Filha, eu te amo.",
                 "Isso nunca vai mudar.",
                 "— Pai"
-              ]
+              ],
+              "y": 640
             },
             "linhas": [
               {
@@ -637,7 +637,8 @@
                 "Filha, eu te amo.",
                 "Isso nunca vai mudar.",
                 "— Pai"
-              ]
+              ],
+              "y": 640
             },
             "etiquetas": [
               {
@@ -658,14 +659,14 @@
             "bg_params": {
               "number": "Nº 9"
             },
-            "cam": "zoom_forte",
+            "cam": "pan_l",
             "placar": "00:00 · Nº 9",
             "chars": [
               {
                 "ref": "IVO",
                 "x": 0.7,
-                "scale": 0.45,
-                "y": 0.78,
+                "scale": 0.5,
+                "y": 0.62,
                 "mouth": "sorriso"
               }
             ],
@@ -736,11 +737,65 @@
       },
       "video": "videos/ultimo-onibus/parte5.mp4",
       "capa": "videos/ultimo-onibus/capa5.jpg",
-      "duracao": 59.1,
+      "duracao": 58.4,
       "raw_video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/ultimo-onibus/parte5.mp4",
       "raw_capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/ultimo-onibus/capa5.jpg"
     }
   },
   "produzido_em": "2026-12-13T14:58:00-03:00",
-  "placar_parcial": "não se aplica (parte final sem votação)"
+  "placar_parcial": "não se aplica (parte final sem votação)",
+  "aprovado_em": "2026-12-13T16:55:00-03:00",
+  "anteriormente_ok": "corrigido: bloco tinha ~5,6 s (3,0→8,4 s); frases encurtadas sem mudar fatos (\"Minha irmã: sem memória.\" / \"Escondi um envelope no chão.\" / \"O motorista? Eu, mais velha.\") → ~4,6 s (3,0→7,6 s), depois do gancho, sépia + faixa, fatos certos das P3–P4",
+  "resultado_cedo_ok": "não se aplica (não é META)",
+  "regras_virais_ok": {
+    "1": "ok",
+    "2": "ok",
+    "3": "ok",
+    "4": "ok (placar + banner + 06:31)",
+    "5": "ok (carta + celular)",
+    "6": "ok (final feliz da bíblia)",
+    "7": "ok (parte final: Fim + seguir, sem PARTE 6)",
+    "8": "ok",
+    "9": "ok (banner + close da Lia em 0,0 s)"
+  },
+  "referencia_25_11_ok": {
+    "R1": "ok",
+    "R2": "ok",
+    "R3": "ok",
+    "R4": "ok",
+    "R5": "não se aplica (sem votação; parte final)",
+    "R6": "ok (58,4 s)",
+    "R7": "não se aplica (série em andamento)",
+    "R8": "ok"
+  },
+  "v14_qc": "corrigido: faixa final \"O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO\" não estava no vídeo; aplicada 52,9→55,4 s, antes do cartão FIM",
+  "nota_viral": {
+    "nota": 9,
+    "itens": {
+      "a": 2,
+      "b": 1,
+      "c": 2,
+      "d": 2,
+      "e": 2
+    },
+    "motivo": "banner ÚLTIMA PARADA + close da Lia em 0,0 s; gancho com detalhe concreto ('duas paradas') mas depende um pouco das partes anteriores; cortes de ~2 s com objeto/etiqueta e câmera em movimento; placar e pergunta (ela conta?) até a virada; final feliz com reencontro e 'Manda pra quem tem uma verdade guardada há anos'."
+  },
+  "qc": {
+    "checado": [
+      "ficha x cartaz embreve5 (nome, parte, Lia/Bia) ok",
+      "calendário/rodízio ok",
+      "elenco = personagens_travados, vozes iguais (preparar.py ok, catálogos ok)",
+      "cenários: ônibus dentro/fora, quarto, rua amanhecer, casa antiga; escuro 3 (máx.)",
+      "22 cenas, ~2–3 s cada, sem cenas iguais seguidas",
+      "áudio: 58,4 s, sem silêncio >1,2 s",
+      "links raw 200"
+    ],
+    "correcoes": [
+      "carta descida (placar cobria PRA BIA)",
+      "Seu Ivo cortado na borda (só a cabeça/quepe): cam pan_l, scale 0.5, y 0.62 → aparece inteiro do lado do ônibus",
+      "ANTERIORMENTE encurtado para ≤5 s",
+      "faixa V14 aplicada"
+    ],
+    "pendente_leve": "placar 00:00·Nº 9 continua nas 2 últimas cenas (amanhecer); herdado, sem prejuízo"
+  }
 }

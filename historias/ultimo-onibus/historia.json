@@ -1673,7 +1673,7 @@
         ]
        }
       ],
-      "text": "Minha irmã entrou *sem memória*."
+      "text": "Minha irmã: *sem memória*."
      },
      {
       "bg": "quarto_noite",
@@ -1692,7 +1692,7 @@
         ]
        }
       ],
-      "text": "Eu escondi um envelope *no chão*."
+      "text": "Escondi um envelope *no chão*."
      },
      {
       "bg": "onibus_dentro",
@@ -1719,7 +1719,7 @@
         ]
        }
       ],
-      "text": "O motorista era *eu*, mais velha."
+      "text": "O motorista? *Eu*, mais velha."
      },
      {
       "bg": "onibus_dentro",
@@ -1871,7 +1871,8 @@
         "Filha, eu te amo.",
         "Isso nunca vai mudar.",
         "— Pai"
-       ]
+       ],
+       "y": 640
       },
       "linhas": [
        {
@@ -2107,7 +2108,8 @@
         "Filha, eu te amo.",
         "Isso nunca vai mudar.",
         "— Pai"
-       ]
+       ],
+       "y": 640
       },
       "etiquetas": [
        {
@@ -2128,14 +2130,14 @@
       "bg_params": {
        "number": "Nº 9"
       },
-      "cam": "zoom_forte",
+      "cam": "pan_l",
       "placar": "00:00 · Nº 9",
       "chars": [
        {
         "ref": "IVO",
         "x": 0.7,
-        "scale": 0.45,
-        "y": 0.78,
+        "scale": 0.5,
+        "y": 0.62,
         "mouth": "sorriso"
        }
       ],

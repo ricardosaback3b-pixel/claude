@@ -289,7 +289,7 @@ CONTO REMARCADO (dono, 5/12): se `fabrica/<amanhã>/1452.json` JÁ EXISTIR (cont
 
 ## Cronograma semanal (regras do dono, 1/12; vale por cima de horários antigos deste manual)
 Horários de Brasília. Posts por dia (contando contos e Téo 3D):
-- Segunda: 1 (**17:52 TÉO EXPLICA 3D a partir de 14/12**, sem post 2D e sem ficha; feito fora da fábrica pelas tarefas "Téo Explica · Produzir" e "Téo Explica · Publicar").
+- Segunda: 2 (**12:52 VLOG DO PRÉDIO** a partir de 14/12, tarefa "Vlog do Prédio · Produzir e publicar"; **17:52 TÉO EXPLICA 3D a partir de 14/12**, sem post 2D e sem ficha; feito fora da fábrica pelas tarefas "Téo Explica · Produzir" e "Téo Explica · Publicar").
 - Terça: 1 (**21:52 Téo 3D a partir de 8/12**, sem post 2D; feito fora da fábrica pelas tarefas "Téo 3D · Produzir história" e "Téo 3D · Publicar história").
 - Quarta: 2 (14:52 conto + 17:52 série 2D).
 - Quinta: 2 (17:52 série 2D + 21:52 Téo 3D, feito fora da fábrica).

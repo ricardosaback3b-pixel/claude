@@ -11,6 +11,7 @@ import { TesteV2 } from "./eps/TesteV2";
 import { TesteR6 } from "./eps/TesteR6";
 import { TesteR6Anim } from "./eps/TesteR6Anim";
 import { TesteLuz } from "./eps/TesteLuz";
+import { Predio, PREDIO_FRAMES, PredioCapa } from "./eps/Predio";
 export const Root: React.FC = () => (
   <>
   <Composition id="Mascote" component={Mascote} durationInFrames={1} fps={30} width={1920} height={1080} />
@@ -25,5 +26,7 @@ export const Root: React.FC = () => (
   <Composition id="Huss" component={Huss} durationInFrames={HUSS_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="PocoCapa" component={PocoCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Poco" component={Poco} durationInFrames={POCO_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="PredioCapa" component={PredioCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
+  <Composition id="Predio" component={Predio} durationInFrames={PREDIO_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );

@@ -109,8 +109,8 @@ Segue @mundoemhistorias: tem história nova toda semana 🔔
 | qua 16/12 | 17:52 | E se…? (zach-d-films) | 1 |  |
 | qui 17/12 | 17:52 | apagao-as-21h07 | 3 | FINAL · PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz) |
 | qui 17/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
-| sex 18/12 | 11:52 | Explicativo 2D | 1 |  |
-| sex 18/12 | 17:52 | linda-ate-sabado | 5 | FINAL · PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz) |
+| sex 18/12 | 11:52 | linda-ate-sabado | 5 | FINAL · PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz) · movida de 17:52 para 11:52 (dono 13/12: sexta 17:52 vira Téo Explica) |
+| sex 18/12 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
 | sáb 19/12 | 11:52 | Civilização (nova, uma parte) | 1 |  |
 | sáb 19/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
 | sáb 19/12 | 17:52 | a-ponte-caida | 5 | FINAL · PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz) |
@@ -124,7 +124,7 @@ Segue @mundoemhistorias: tem história nova toda semana 🔔
 | qui 24/12 | 17:52 | Explicativo 2D | 1 |  |
 | qui 24/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
 | sex 25/12 | 11:52 | Civilização (nova, uma parte) | 1 |  |
-| sex 25/12 | 17:52 | E se…? (zach-d-films) | 1 |  |
+| sex 25/12 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
 | sáb 26/12 | 11:52 | Explicativo 2D | 1 |  |
 | sáb 26/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
 | sáb 26/12 | 17:52 | Civilização (nova, uma parte) | 1 |  |
@@ -138,7 +138,7 @@ Segue @mundoemhistorias: tem história nova toda semana 🔔
 | qui 31/12 | 17:52 | Civilização (nova, uma parte) | 1 |  |
 | qui 31/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
 | sex 01/01 | 11:52 | E se…? (zach-d-films) | 1 |  |
-| sex 01/01 | 17:52 | Explicativo 2D | 1 |  |
+| sex 01/01 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
 | sáb 02/01 | 11:52 | Civilização (nova, uma parte) | 1 |  |
 | sáb 02/01 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
 | sáb 02/01 | 17:52 | E se…? (zach-d-films) | 1 |  |
@@ -152,7 +152,7 @@ Segue @mundoemhistorias: tem história nova toda semana 🔔
 | qui 07/01 | 17:52 | E se…? (zach-d-films) | 1 |  |
 | qui 07/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
 | sex 08/01 | 11:52 | Explicativo 2D | 1 |  |
-| sex 08/01 | 17:52 | Civilização (nova, uma parte) | 1 |  |
+| sex 08/01 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
 | sáb 09/01 | 11:52 | E se…? (zach-d-films) | 1 |  |
 | sáb 09/01 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
 | sáb 09/01 | 17:52 | Explicativo 2D | 1 |  |

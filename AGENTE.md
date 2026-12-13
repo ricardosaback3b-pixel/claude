@@ -293,7 +293,7 @@ Horários de Brasília. Posts por dia (contando contos e Téo 3D):
 - Terça: 1 (**21:52 Téo 3D a partir de 8/12**, sem post 2D; feito fora da fábrica pelas tarefas "Téo 3D · Produzir história" e "Téo 3D · Publicar história").
 - Quarta: 2 (14:52 conto + 17:52 série 2D).
 - Quinta: 2 (17:52 série 2D + 21:52 Téo 3D, feito fora da fábrica).
-- Sexta: 2 (11:52 + 17:52 séries 2D).
+- Sexta: 2 (11:52 série 2D + **17:52 TÉO EXPLICA 3D a partir de 18/12** (dono 13/12: "mais um Téo Explica na semana"), sem ficha 1752 na sexta; feito fora da fábrica pelas mesmas tarefas "Téo Explica · Produzir" e "Téo Explica · Publicar", que agora rodam segunda e sexta).
 - Sábado: 3 (11:52 série 2D + 14:52 conto + 17:52 série 2D).
 - Domingo: 3 (11:52 série 2D + 17:52 série 2D + 21:52 Téo 3D, fora da fábrica).
 Nunca há post às 08:52 nem às 20:52. Se uma tarefa rodar num dia/horário sem post previsto e sem ficha, ela para na hora, sem criar nada.
@@ -304,7 +304,7 @@ Nunca há post às 08:52 nem às 20:52. Se uma tarefa rodar num dia/horário sem
 - Linda Até Sábado termina na P6 (19/12; dia do casamento na história) com o final feliz, mesmo que o saldo real não bata a meta (quem sabe mais completa o que falta; barra "META BATIDA").
 - Retomadas continuam exatamente de onde pararam (mesmo elenco e vozes); estreias seguem a fila de histórias novas. Quando a fila acabar, avisar o dono no resumo para liberar história nova.
 - **Terça vira Téo 3D (pedido do dono em 2/12, antecipado por ele em 7/12 para valer já):** a partir de ter 8/12 nenhuma terça tem post 2D: nunca crie ficha 2D para terça nem planeje série 2D na terça. O Téo sai 3 vezes por semana (terça, quinta e domingo, 21:52). As séries 2D continuam em rodízio nos outros horários; o calendário foi refeito em 7/12 sem as terças (a última parte, Shopping P6, ficou para sáb 26/12). Ao encaixar histórias novas, nunca 2D na terça.
-- Fichas: só para os horários 2D de amanhã (seg, qua e qui 1752, nunca terça; sex/sáb/dom 1152 + 1752) e, quando amanhã for quarta ou sábado, 1452 (conto). Téo 3D: sem ficha, sem personagens nem o nome "Téo" nas histórias 2D.
+- Fichas: só para os horários 2D de amanhã (qua e qui 1752, nunca segunda nem terça; sex só 1152; sáb/dom 1152 + 1752) e, quando amanhã for quarta ou sábado, 1452 (conto). Téo 3D: sem ficha, sem personagens nem o nome "Téo" nas histórias 2D.
 Nenhuma série é abandonada: cada uma termina com final feliz.
 - **SEGUNDA VIRA TÉO EXPLICA (dono, 11/12):** a partir de seg 14/12 nenhuma segunda tem post 2D nem ficha (as tarefas da fábrica 2D nem rodam na segunda); às 17:52 sai o vídeo explicativo 3D do Téo (3d/ESTILO.md > "TÉO EXPLICA").
 - **CIVILIZAÇÃO (dono, 11/12; vale por cima das datas acima):** a partir de sáb 12/12 os horários 2D alternam 1 história de civilização de uma parte só e 1 parte de série; o calendário foi refeito (séries terminam até 10/1) e NÃO há mais séries novas em partes. Veja a seção "Histórias de civilização de uma parte só".

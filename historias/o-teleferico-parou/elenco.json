@@ -3,7 +3,7 @@
  "titulo": "O Teleférico Parou",
  "estilo": "andar",
  "narrador": "VOCE",
- "status": "ativa",
+ "status": "encerrada",
  "personagens": {
   "VOCE": {
    "nome": "Você",

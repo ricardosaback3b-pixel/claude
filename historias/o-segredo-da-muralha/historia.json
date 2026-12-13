@@ -1,0 +1,91 @@
+{
+ "slug": "o-segredo-da-muralha",
+ "titulo": "O Segredo da Muralha",
+ "tipo": "unica",
+ "subtipo": "especial",
+ "skill": "minecraft",
+ "status": "planejada",
+ "estilo": "minecraft (blocos em código)",
+ "tema": "curiosidade de construção: a argamassa de cal com arroz grudento da Grande Muralha",
+ "personagens": {},
+ "narrador": "NARRADOR (fora de cena)",
+ "voz": "kokoro:pm_santa",
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-13/1152.json",
+   "planos": [
+    {
+     "t": "0,0–2,5 s",
+     "fala": "Essa muralha foi colada com comida.",
+     "imagem": "GANCHO: muralha de blocos já pronta sobre morros verdes, câmera girando rápido; texto GRANDE em pixel 'COLADA COM COMIDA?' em 0,0 s + 'pop'; em 2,3 s efeito REBOBINAR (blocos sobem de volta, o terreno fica vazio)"
+    },
+    {
+     "t": "2,5–6 s",
+     "fala": "São 21.196 quilômetros, somando todos os trechos.",
+     "imagem": "contador odômetro girando até 21.196 KM (tic); etiqueta pequena 'LEVANTAMENTO DE 2012'; câmera alta sobre o morro vazio"
+    },
+    {
+     "t": "6–10 s",
+     "fala": "Primeiro, terra socada. Camada por camada, batida até endurecer.",
+     "imagem": "BUILD 1: camadas de blocos marrons (terra) caindo uma por vez com bounce, cada camada com 'tum'; etiqueta amarela 'TERRA SOCADA' + seta"
+    },
+    {
+     "t": "10–13 s",
+     "fala": "Mas terra pura, com chuva, esfarela.",
+     "imagem": "'Mas…': chuva de blocos azuis de pixel; blocos de terra da beirada caem e se desfazem em partículas (tremida curta); rajada de 3 cortes rápidos; depois rebobinar"
+    },
+    {
+     "t": "13–18 s",
+     "fala": "Então vieram tijolo e pedra. Na dinastia Ming, de 1368 a 1644.",
+     "imagem": "BUILD 2: blocos cinza (pedra) na base e tijolos cinza-escuros por cima, caindo no ritmo da fala; etiqueta 'DINASTIA MING · 1368–1644'"
+    },
+    {
+     "t": "18–20 s",
+     "fala": "Mas o que gruda um tijolo no outro?",
+     "imagem": "close lateral em 2 tijolos com uma fresta brilhando entre eles; ponto de interrogação em pixel"
+    },
+    {
+     "t": "20–24 s",
+     "fala": "Argamassa de cal… com sopa de arroz grudento.",
+     "imagem": "panela feita de blocos com 'sopa' branca borbulhando ao lado da obra; blocos brancos (cal) + blocos creme (arroz) se misturam; cartão amarelo 'CAL + ARROZ' com 'ding'"
+    },
+    {
+     "t": "24–30 s",
+     "fala": "O arroz tem amilopectina. Ela deixa a cal mais compacta, dura e resistente à água.",
+     "imagem": "VISÃO EM CORTE da muralha (metade dos blocos some): entre os tijolos, faixa creme brilhando; cartão amarelo grande 'AMILOPECTINA' com 'ding'; gotas de chuva batendo e escorrendo sem estragar"
+    },
+    {
+     "t": "30–33 s",
+     "fala": "Essa receita tem uns 1.500 anos.",
+     "imagem": "etiqueta '≈ 1.500 ANOS' com 'pop'; ampulheta de blocos virando"
+    },
+    {
+     "t": "33–37 s",
+     "fala": "Por cima, torres de vigia, pra avisar de longe.",
+     "imagem": "BUILD 3: torre quadrada de pedra cai bloco por bloco no alto do morro; o último bloco bate com poeira; fumaça cinza sobe do topo; etiqueta 'TORRE DE VIGIA'"
+    },
+    {
+     "t": "37–41 s",
+     "fala": "Por isso tem trecho em pé até hoje.",
+     "imagem": "câmera gira devagar em volta da muralha pronta, serpenteando pelos morros; janelas da torre acendem ao entardecer"
+    },
+    {
+     "t": "41–45 s",
+     "fala": "O segredo da muralha? Arroz. Segue o perfil: todo domingo, uma construção nova.",
+     "imagem": "PAYOFF: palavra grande em pixel 'arroz.' cai com a última pedra (tremida + poeira); a obra pronta girando; texto pequeno '@mundoemhistorias · todo domingo'"
+    }
+   ],
+   "spec": {
+    "lines": [
+     "bloco por bloco",
+     "arroz."
+    ],
+    "obs": "Copiar skills/minecraft/template.html para videos/o-segredo-da-muralha/proj/muralha.html e trocar a lista de blocos: BUILD 1 terra (marrom, camadas), BUILD 2 pedra/tijolo (cinza), cal+arroz (branco/creme), BUILD 3 torre de vigia; posição/escala só em função do tempo; câmera girando devagar; visão em corte no plano 8. Texturas desenhadas em código, nada da Mojang."
+   },
+   "caption": "A Grande Muralha foi colada com… arroz? 🍚🧱\nO Segredo da Muralha\n\nArgamassa de cal + sopa de arroz grudento: a amilopectina deixa a cal mais compacta e resistente à água. Uma receita de uns 1.500 anos.\n\nManda pra quem acha que arroz só serve pra comer 🍚\n\nTodo domingo uma construção nova: segue @mundoemhistorias 🔔\n\n#curiosidades #grandemuralha #estiloblocos",
+   "cover_text": "O Segredo da Muralha"
+  }
+ ]
+}

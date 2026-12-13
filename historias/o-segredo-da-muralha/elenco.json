@@ -1,0 +1,15 @@
+{
+ "slug": "o-segredo-da-muralha",
+ "titulo": "O Segredo da Muralha",
+ "estilo": "minecraft",
+ "status": "planejada",
+ "personagens": {
+  "NARRADOR": {
+   "nome": "Narrador (fora de cena)",
+   "sprite": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 1.0,
+   "speed": 1.0
+  }
+ }
+}

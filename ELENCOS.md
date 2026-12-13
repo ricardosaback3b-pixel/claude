@@ -65,7 +65,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Prof. Rui** (RUI): desenho `andar_professor`, voz `piper:jeff` pitch 0.98 speed 1.0
 - **Diretora Marta** (MARTA): desenho `andar_jornalista`, voz `kokoro:pf_dora` pitch 0.92 speed 0.95
 
-## O Teleférico Parou (`o-teleferico-parou`) — estilo `andar`, ativa
+## O Teleférico Parou (`o-teleferico-parou`) — estilo `andar`, encerrada
 - **Você** (VOCE): desenho `andar_esportista`, voz `piper:cadu` pitch 1.02 speed 1.02
 - **Dr. Paulo** (PAULO): desenho `andar_cientista`, voz `kokoro:pm_alex` pitch 0.98 speed 1.0
 - **Bia** (BIA): desenho `andar_garota_loira`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
@@ -84,3 +84,6 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Lia mais velha** (LIA_VELHA): desenho `andar_mae`, voz `kokoro:mix:pf_dora*0.8+pm_santa*0.2` pitch 0.95 speed 0.88
 - **Menina** (MENINA): desenho `andar_menina`, voz `kokoro:pf_dora` pitch 1.08 speed 1.08
 - **Bia** (BIA): desenho `andar_estudante_ana`, voz `kokoro:mix:pf_dora*0.85+pm_alex*0.15` pitch 1.05 speed 1.0
+
+## O Segredo da Muralha (`o-segredo-da-muralha`) — ESPECIAL (skill minecraft), dom 13/12 11:52
+- **Narrador** (fora de cena, sem boneco): voz `kokoro:pm_santa` (voz fixa do Especial) pitch 1.0 speed 1.0

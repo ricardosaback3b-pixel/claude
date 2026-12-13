@@ -1600,82 +1600,285 @@
   },
   {
    "n": 5,
-   "status": "pronta",
+   "status": "planejada",
+   "final": true,
+   "ficha": "fabrica/2026-12-13/1752.json",
+   "versao_padrao": "A",
+   "resumo": "PARTE FINAL: a menina do bilhete é a Lia aos 8 anos (o medo que escondeu a carta); a Lia mais velha conta que fugiu e passou 40 anos sem a Bia; na penúltima parada a Lia conta em voz alta que escondeu a carta do pai pra Bia; a Bia lembra; na última parada a Lia mais velha sorri ('agora eu também posso descer'); a Lia acorda no ponto da Rua 9 ao amanhecer, a Bia atende no 1º toque, a carta ainda está sob o piso da casa antiga, e na noite seguinte o ônibus volta com número e o Seu Ivo acena. Fim.",
    "script": {
-    "cover_text": "Alguém precisa dizer a verdade",
+    "cover_text": "A última parada",
+    "faixa": "PARTE 5 · FINAL",
+    "final": true,
+    "banner": {
+     "remetente": "ÔNIBUS SEM NÚMERO · 00:51",
+     "titulo": "ÚLTIMA PARADA",
+     "instrucao": "Diga a verdade antes.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "placar": {
+     "cor": [
+      120,
+      40,
+      170
+     ]
+    },
+    "etiquetas_fixas": true,
+    "aviso_fim": "Fim. Segue pra mais histórias",
+    "caption": "FINAL: eu contei a verdade antes da última parada. 🚌💌\nO Último Ônibus · Parte 5 · FINAL — A última parada\n\nQual parte te prendeu mais? Comenta aqui 👇\n\nManda pra quem tem uma verdade guardada há anos 💌\n\nSegue @mundoemhistorias: tem história nova toda semana 🔔\n\n#historiasempartes #suspense #misterio",
     "scenes": [
      {
       "bg": "onibus_dentro",
-      "cam": "zoom_forte",
+      "cam": "zoom_tremido",
       "hook": true,
-      "cover": true,
+      "chars": [
+       {
+        "ref": "LIA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "eyes": "arregalado",
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "text": "Duas paradas pro fim. E eu ainda *não contei*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_forte",
+      "anteriormente": true,
+      "hold": -0.42,
+      "chars": [
+       {
+        "ref": "BIA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BIA · MEMÓRIA VAZIA",
+        "x": 540,
+        "y": 1150,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Minha irmã entrou *sem memória*."
+     },
+     {
+      "bg": "quarto_noite",
+      "cam": "pan_r",
+      "anteriormente": true,
+      "hold": -0.42,
+      "etiquetas": [
+       {
+        "texto": "ENVELOPE · SOB O PISO",
+        "x": 540,
+        "y": 1150,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "Eu escondi um envelope *no chão*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "in",
+      "anteriormente": true,
+      "hold": -0.42,
       "chars": [
        {
         "ref": "LIA_VELHA",
+        "enquadramento": "busto",
         "x": 0.5,
-        "scale": 1.05,
-        "y": 0.9
+        "scale": 0.9
        }
       ],
-      "text": "Ela disse: *eu sou você*, se continuar fugindo do que escondeu.",
+      "etiquetas": [
+       {
+        "texto": "LIA · 40 ANOS DEPOIS",
+        "x": 540,
+        "y": 1450,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "O motorista era *eu*, mais velha."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_rosto",
+      "placar": "00:51 · PARADA 5",
+      "chars": [
+       {
+        "ref": "MENINA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "LAÇO ROSA · IGUAL AO MEU",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "A menina do bilhete tirou o laço. *Era o meu*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "MENINA",
+        "x": 0.28,
+        "brows": "preocupado",
+        "mouth": "triste"
+       },
+       {
+        "ref": "LIA",
+        "x": 0.7,
+        "eyes": "arregalado",
+        "mouth": "o",
+        "look": -1
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "LIA · 8 ANOS",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
       "linhas": [
        {
-        "voz": "LIA_VELHA",
-        "texto": "*Eu sou você*. Se continuar fugindo do que escondeu."
+        "voz": "MENINA",
+        "texto": "Eu escondi a carta. *Tava com medo*."
        }
       ]
      },
      {
       "bg": "onibus_dentro",
-      "cam": "pan_r",
+      "cam": "zoom_rosto",
       "chars": [
        {
         "ref": "LIA_VELHA",
-        "x": 0.3,
-        "scale": 0.85,
-        "y": 0.84
-       },
-       {
-        "ref": "LIA",
-        "x": 0.74,
-        "scale": 0.85,
-        "look": -1
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "brows": "preocupado"
        }
       ],
-      "text": "Esse ônibus é feito de *coisas não ditas*. Cada passageiro guardou um segredo até o fim.",
+      "etiquetas": [
+       {
+        "texto": "40 ANOS · SEM A BIA",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
       "linhas": [
        {
         "voz": "LIA_VELHA",
-        "texto": "Esse ônibus é feito de *coisas não ditas*. Cada passageiro guardou um segredo até o fim."
+        "texto": "Eu fugi. *Quarenta anos* sem a Bia."
+       }
+      ]
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "shake",
+      "tensao": true,
+      "placar": "00:54 · PARADA 6",
+      "prop": {
+       "type": "placa",
+       "title": "PENÚLTIMA PARADA"
+      },
+      "text": "O letreiro mudou. *Penúltima parada*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.27
+       },
+       {
+        "ref": "LIA",
+        "x": 0.7,
+        "brows": "preocupado",
+        "look": -1
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CORAGEM · AGORA",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LIA",
+        "texto": "Bia. *Preciso te contar*."
        }
       ]
      },
      {
       "bg": "escuro",
       "cam": "zoom_forte",
-      "hook": true,
-      "text": "Pra sair, alguém tem que dizer a verdade *em voz alta*. Antes da última parada.",
-      "linhas": [
-       {
-        "voz": "LIA_VELHA",
-        "texto": "Pra sair, alguém tem que dizer a verdade *em voz alta*. Antes da última parada."
-       }
-      ]
-     },
-     {
-      "bg": "escuro",
-      "cam": "in",
       "prop": {
        "type": "carta",
        "title": "PRA BIA",
        "lines": [
-        "Filha, eu volto.",
-        "Me espera no",
-        "ponto da Rua 9.",
+        "Filha, eu te amo.",
+        "Isso nunca vai mudar.",
         "— Pai"
        ]
       },
-      "text": "Então eu contei. O envelope do chão era uma *carta do nosso pai*. Pra Bia. E eu escondi."
+      "linhas": [
+       {
+        "voz": "LIA",
+        "texto": "Era uma carta do pai *pra você*. E eu *escondi*."
+       }
+      ]
      },
      {
       "bg": "onibus_dentro",
@@ -1683,44 +1886,110 @@
       "chars": [
        {
         "ref": "BIA",
+        "enquadramento": "busto",
         "x": 0.5,
-        "scale": 1.0,
+        "scale": 0.9,
         "eyes": "fechado",
         "mouth": "triste"
        }
       ],
-      "text": "A Bia fechou os olhos. E uma lágrima caiu. Ela *lembrou*."
+      "etiquetas": [
+       {
+        "texto": "MEMÓRIA · VOLTANDO",
+        "x": 540,
+        "y": 1450,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "A Bia fechou os olhos. *E lembrou*."
      },
      {
-      "bg": "escuro",
+      "bg": "onibus_dentro",
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "BIA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BIA · LEMBROU",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Lia. *Minha irmã*."
+       }
+      ]
+     },
+     {
+      "bg": "onibus_dentro",
       "cam": "shake",
-      "hook": true,
+      "tensao": true,
       "tint": [
        200,
-       0,
-       20
+       20,
+       40
       ],
+      "placar": "00:59 · ÚLTIMA PARADA",
       "prop": {
        "type": "placa",
        "title": "ÚLTIMA PARADA"
       },
-      "text": "Aí o letreiro ficou *vermelho*. E as luzes *apagaram*."
-     }
-    ],
-    "caption": "O Último Ônibus · Parte 5 — Alguém precisa dizer a verdade 💌\n\nVocê teria contado? 👇\n\nA Parte 6 fica no perfil @mundoemhistorias (sai em até 24h). Segue pra não perder 🔔\n\n#historia #misterio #suspense #terror #historiasempartes #contos"
-   }
-  },
-  {
-   "n": 6,
-   "status": "pronta",
-   "script": {
-    "cover_text": "A última parada",
-    "scenes": [
+      "text": "*Última parada*."
+     },
+     {
+      "bg": "onibus_dentro",
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "LIA_VELHA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VERDADE · DITA",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LIA_VELHA",
+        "texto": "Agora *eu* também posso descer."
+       }
+      ]
+     },
      {
       "bg": "rua_amanhecer",
       "cam": "zoom_forte",
       "hook": true,
-      "cover": true,
+      "placar": "06:12 · RUA 9",
       "chars": [
        {
         "ref": "LIA",
@@ -1729,7 +1998,19 @@
         "eyes": "arregalado"
        }
       ],
-      "text": "Eu acordei no ponto da Rua 9. O céu estava *clareando*."
+      "etiquetas": [
+       {
+        "texto": "PONTO · RUA 9",
+        "x": 540,
+        "y": 1450,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "Acordei no ponto da Rua 9. *Amanhecendo*."
      },
      {
       "bg": "escuro",
@@ -1738,10 +2019,11 @@
        "type": "celular",
        "title": "BIA",
        "lines": [
-        "Chamando..."
+        "Chamando...",
+        "!Atendeu no 1º toque"
        ]
       },
-      "text": "Liguei pra Bia. Ela atendeu no *primeiro toque*. Chorando."
+      "text": "Liguei. A Bia atendeu no *primeiro toque*."
      },
      {
       "bg": "rua_amanhecer",
@@ -1762,18 +2044,84 @@
         "look": -1
        }
       ],
-      "text": "Ela disse: *eu sonhei com você*. Num ônibus. E você me contou da carta.",
+      "etiquetas": [
+       {
+        "texto": "06:31 · RUA 9",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
       "linhas": [
        {
         "voz": "BIA",
-        "texto": "*Eu sonhei com você*. Num ônibus. E você me contou da carta."
+        "texto": "Sonhei com você. *Num ônibus*."
        }
       ]
      },
      {
-      "bg": "casa_noite",
-      "cam": "in",
-      "text": "Fomos na casa antiga. Tiramos a tábua. A carta *ainda estava lá*."
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "amanhecer"
+      },
+      "cam": "pan_r",
+      "placar": "07:03 · CASA ANTIGA",
+      "chars": [
+       {
+        "ref": "LIA",
+        "x": 0.3,
+        "scale": 0.85
+       },
+       {
+        "ref": "BIA",
+        "x": 0.72,
+        "scale": 0.85,
+        "look": -1
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TÁBUA SOLTA · SOB O PISO",
+        "x": 540,
+        "y": 1450,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "Na casa antiga, tiramos a tábua *do chão*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "carta",
+       "title": "PRA BIA",
+       "lines": [
+        "Filha, eu te amo.",
+        "Isso nunca vai mudar.",
+        "— Pai"
+       ]
+      },
+      "etiquetas": [
+       {
+        "texto": "AINDA ESTAVA LÁ",
+        "x": 540,
+        "y": 1500,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "A carta *ainda estava lá*."
      },
      {
       "bg": "onibus_fora",
@@ -1781,7 +2129,7 @@
        "number": "Nº 9"
       },
       "cam": "zoom_forte",
-      "hook": true,
+      "placar": "00:00 · Nº 9",
       "chars": [
        {
         "ref": "IVO",
@@ -1791,15 +2139,70 @@
         "mouth": "sorriso"
        }
       ],
-      "text": "Na noite seguinte, o ônibus passou de novo. Agora *com número*. E Seu Ivo *acenou* da janela."
+      "etiquetas": [
+       {
+        "texto": "ÔNIBUS · COM NÚMERO",
+        "x": 540,
+        "y": 520,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "Na noite seguinte, o ônibus voltou. *Com número*. E Seu Ivo acenou."
      },
      {
-      "bg": "escuro",
+      "bg": "rua_amanhecer",
       "cam": "in",
-      "text": "Se um ônibus sem número parar pra você... diga a verdade *antes da última parada*."
+      "cover": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.36,
+        "scale": 0.9,
+        "mouth": "sorriso",
+        "look": 1
+       },
+       {
+        "ref": "LIA",
+        "x": 0.66,
+        "scale": 0.9,
+        "mouth": "sorriso",
+        "look": -1
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "IRMÃS · DE NOVO",
+        "x": 540,
+        "y": 1450,
+        "cor": [
+         120,
+         40,
+         170
+        ]
+       }
+      ],
+      "text": "Se um ônibus sem número parar pra você, diga a verdade *antes da última parada*."
+     },
+     {
+      "bg": "rua_amanhecer",
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "LIA",
+        "enquadramento": "busto",
+        "x": 0.5,
+        "scale": 0.9,
+        "mouth": "sorriso"
+       }
+      ],
+      "text": "*Fim*. Segue @mundoemhistorias pra mais histórias.",
+      "final_feliz": true
      }
-    ],
-    "caption": "O Último Ônibus · Parte 6 (FINAL) — A última parada 🚌\n\nGostou do final? Comenta qual parte te prendeu mais 👇\n\nComeça da Parte 1 no perfil. Nova história em breve. Segue @mundoemhistorias 🔔\n\n#historia #misterio #suspense #terror #historiasempartes #contos"
+    ]
    }
   }
  ],
@@ -1864,10 +2267,11 @@
   "como": "script.placar + cena.placar (tools/sobreposicoes.py); pílula no topo; fora da cena 1 e do ANTERIORMENTE",
   "desde": "P3 (4/12)",
   "p3": "00:31·PARADA 2 → 00:39·PARADA 3",
-  "p4": "00:41·PARADA 3 → 00:47·PARADA 4 → 00:49·PARADA 4 → 00:50·PARADA 5"
+  "p4": "00:41·PARADA 3 → 00:47·PARADA 4 → 00:49·PARADA 4 → 00:50·PARADA 5",
+  "p5": "00:51·PARADA 5 → 00:54·PARADA 6 → 00:59·ÚLTIMA PARADA → 06:12·RUA 9 → 07:03·CASA ANTIGA → 00:00·Nº 9"
  },
  "arco_seguinte": {
-  "P5 (sáb 12/12 11:52)": "a menina do bilhete se revela (é o medo da Lia de contar / a Lia de 8 anos que escondeu o envelope); a Lia tenta contar a verdade pra Bia e a Lia mais velha conta o que perdeu por fugir",
-  "P6 FINAL (qua 16/12)": "final feliz da bíblia: a Lia conta a verdade (a carta do pai sob o piso) antes da última parada, acorda no ponto ao amanhecer, a Bia atende, a carta está lá, o ônibus volta com número e o Seu Ivo acena"
- }
+  "P5 FINAL (dom 13/12 17:52)": "menina = Lia aos 8 anos; Lia mais velha conta o que perdeu; a Lia conta a verdade antes da última parada; final feliz da bíblia (acorda no ponto ao amanhecer, Bia atende, carta no piso, ônibus com número, Seu Ivo acena)"
+ },
+ "parte_final": 5
 }

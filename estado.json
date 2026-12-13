@@ -556,15 +556,19 @@
    },
    "2026-12-13": {
     "11:52": {
-     "historia": "especial",
+     "historia": "o-segredo-da-muralha",
      "parte": 1,
-     "obs": "estilo especial da semana (Minecraft ou low-poly)"
+     "obs": "ESPECIAL Minecraft (criado na véspera): o segredo da Grande Muralha (cal + arroz)",
+     "subtipo": "especial",
+     "skill": "minecraft",
+     "ficha": "fabrica/2026-12-13/1152.json"
     },
     "17:52": {
      "historia": "ultimo-onibus",
      "parte": 5,
-     "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
-     "final": true
+     "obs": "PARTE FINAL RÁPIDA (dono 11/12): menina = Lia aos 8; a verdade antes da última parada; final feliz da bíblia",
+     "final": true,
+     "ficha": "fabrica/2026-12-13/1752.json"
     },
     "21:52": {
      "historia": "teo-3d",
@@ -643,7 +647,7 @@
     "11:52": {
      "historia": "especial",
      "parte": 1,
-     "obs": "estilo especial da semana (Minecraft ou low-poly)"
+     "obs": "estilo especial da semana: LOW-POLY (alternância; 13/12 foi Minecraft)"
     },
     "17:52": {
      "historia": "trancado-no-shopping",
@@ -931,12 +935,24 @@
  "formatos": {
   "e_se": [],
   "explicativo": [],
-  "especial": [],
+  "especial": [
+   {
+    "slug": "o-segredo-da-muralha",
+    "titulo": "O Segredo da Muralha",
+    "data": "2026-12-13",
+    "horario": "11:52",
+    "skill": "minecraft",
+    "tema": "argamassa de cal com arroz grudento da Grande Muralha"
+   }
+  ],
   "vozes": {
    "e_se": "kokoro:mix:pm_alex*0.6+pm_santa*0.4",
    "explicativo": "kokoro:pf_dora",
    "especial": "kokoro:pm_santa"
   },
-  "elenco": {}
+  "elenco": {
+   "especial": "Minecraft: sem apresentador na tela (só a construção em blocos e o narrador fora de cena, kokoro:pm_santa). Low-poly: definir na 1ª vez."
+  },
+  "proximo_especial": "low-poly (20/12)"
  }
 }

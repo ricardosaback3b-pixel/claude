@@ -1,0 +1,157 @@
+{
+ "data": "2026-12-13",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "criado_em": "2026-12-13T00:55:48Z",
+ "horario": "11:52",
+ "historia": "o-segredo-da-muralha",
+ "titulo": "O Segredo da Muralha",
+ "parte": 1,
+ "votacao": false,
+ "tipo": "unica",
+ "subtipo": "especial",
+ "skill": "minecraft",
+ "final": true,
+ "versao_padrao": "unica",
+ "em_breve": {
+  "pulado": "formato de uma parte só: sem cartaz EM BREVE; o story NOVO! sai na publicação"
+ },
+ "instrucoes_estacoes": "FORMATO NOVO (especial): Produção, Controle de qualidade e Publicação seguem a seção 'Formatos novos dos horários 2D' do AGENTE.md POR CIMA dos textos das tarefas",
+ "observacao": "1º ESPECIAL de domingo (alternância começa por Minecraft; o de 20/12 será low-poly). Construção em blocos com skills/minecraft (Make another build: template próprio copiado de template.html). 3 construções (terra socada → pedra/tijolo + argamassa cal+arroz → torre de vigia) + payoff 'arroz.'. Voz fixa do Especial: kokoro:pm_santa (tts.py da raiz), transcrever com faster-whisper e conferir. Piano do dono via tools/musica_fundo.py (abertura média 2,5 s, depois ~26 dB abaixo). Render até 75 min (o kit levou ~4 min por 4 s em 11/12: ~45 s ≈ 45 min; se passar, baixar para 24 fps). Legenda pixel de 1–3 palavras. Na legenda: 'estilo blocos', nunca 'Minecraft'.",
+ "duracao_alvo": "40–45 s (30–45 s do Especial), 12 planos, 107 palavras",
+ "fontes": [
+  {
+   "fato": "21.196 km somando todos os trechos (levantamento oficial chinês divulgado em 2012)",
+   "url": "https://livescience.com/20840-great-wall-china-long-thought.html"
+  },
+  {
+   "fato": "21.196 km (2012)",
+   "url": "https://www.bloomberg.com/news/2012-06-05/china-s-great-wall-found-to-measure-more-than-20-000-kilometers.html"
+  },
+  {
+   "fato": "argamassa de cal com arroz glutinoso; amilopectina; receita de ~1.500 anos; usada em obras Ming, inclusive trechos da muralha (estudo de Zhang Bingjian, Univ. de Zhejiang, 2010)",
+   "url": "https://www.nationalgeographic.com/history/article/100608-sticky-rice-mortar-china-science"
+  },
+  {
+   "fato": "amilopectina controla o crescimento do carbonato de cálcio e deixa a argamassa compacta, mais forte e resistente à água",
+   "url": "https://sciencedaily.com/releases/2010/05/100530093704.htm"
+  },
+  {
+   "fato": "argamassa de arroz glutinoso (visão geral)",
+   "url": "https://en.wikipedia.org/wiki/Sticky_rice_mortar"
+  },
+  {
+   "fato": "trechos antigos em terra socada; obra Ming 1368–1644; torres de vigia com sinais de fumaça",
+   "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+  }
+ ],
+ "pesquisa": [
+  {
+   "termo": "terra socada",
+   "o_que_faz": "camadas de terra batida que formam a base dos trechos antigos",
+   "fonte": "wikipedia Great Wall"
+  },
+  {
+   "termo": "argamassa de cal",
+   "o_que_faz": "liga os tijolos",
+   "fonte": "National Geographic 2010; ScienceDaily 2010"
+  },
+  {
+   "termo": "amilopectina",
+   "o_que_faz": "carboidrato do arroz grudento que deixa a cal compacta e resistente à água",
+   "fonte": "National Geographic 2010; ScienceDaily 2010"
+  },
+  {
+   "termo": "torre de vigia",
+   "o_que_faz": "avisar de longe (sinais de fumaça)",
+   "fonte": "wikipedia Great Wall"
+  }
+ ],
+ "estrutura_viral": "pergunta-choque em 0,0 s ('colada com comida?') + número exato 21.196 (V8, contador) → construção 1 → 'Mas…' fracasso (chuva) + rebobinar → construção 2 → 'Mas…' pergunta → revelação com cartão amarelo + ding (CAL + ARROZ, AMILOPECTINA) → construção 3 → 'Por isso…' → payoff 'arroz.' + motivo para seguir (todo domingo)",
+ "testes": [
+  "construção bloco por bloco (Minecraft) no Especial (🧪)",
+  "gancho-pergunta em 0,0 s com número exato no 2º plano (🧪)"
+ ],
+ "comentario_destaque": null,
+ "faixa_final": false,
+ "v14": "formato novo: V14 não listada para Especial; sem balão",
+ "contexto_antes_do_pedido": "sem pedido (formato novo); só o convite a seguir na última frase",
+ "pre_roteiro": {
+  "planos": [
+   {
+    "t": "0,0–2,5 s",
+    "fala": "Essa muralha foi colada com comida.",
+    "imagem": "GANCHO: muralha de blocos já pronta sobre morros verdes, câmera girando rápido; texto GRANDE em pixel 'COLADA COM COMIDA?' em 0,0 s + 'pop'; em 2,3 s efeito REBOBINAR (blocos sobem de volta, o terreno fica vazio)"
+   },
+   {
+    "t": "2,5–6 s",
+    "fala": "São 21.196 quilômetros, somando todos os trechos.",
+    "imagem": "contador odômetro girando até 21.196 KM (tic); etiqueta pequena 'LEVANTAMENTO DE 2012'; câmera alta sobre o morro vazio"
+   },
+   {
+    "t": "6–10 s",
+    "fala": "Primeiro, terra socada. Camada por camada, batida até endurecer.",
+    "imagem": "BUILD 1: camadas de blocos marrons (terra) caindo uma por vez com bounce, cada camada com 'tum'; etiqueta amarela 'TERRA SOCADA' + seta"
+   },
+   {
+    "t": "10–13 s",
+    "fala": "Mas terra pura, com chuva, esfarela.",
+    "imagem": "'Mas…': chuva de blocos azuis de pixel; blocos de terra da beirada caem e se desfazem em partículas (tremida curta); rajada de 3 cortes rápidos; depois rebobinar"
+   },
+   {
+    "t": "13–18 s",
+    "fala": "Então vieram tijolo e pedra. Na dinastia Ming, de 1368 a 1644.",
+    "imagem": "BUILD 2: blocos cinza (pedra) na base e tijolos cinza-escuros por cima, caindo no ritmo da fala; etiqueta 'DINASTIA MING · 1368–1644'"
+   },
+   {
+    "t": "18–20 s",
+    "fala": "Mas o que gruda um tijolo no outro?",
+    "imagem": "close lateral em 2 tijolos com uma fresta brilhando entre eles; ponto de interrogação em pixel"
+   },
+   {
+    "t": "20–24 s",
+    "fala": "Argamassa de cal… com sopa de arroz grudento.",
+    "imagem": "panela feita de blocos com 'sopa' branca borbulhando ao lado da obra; blocos brancos (cal) + blocos creme (arroz) se misturam; cartão amarelo 'CAL + ARROZ' com 'ding'"
+   },
+   {
+    "t": "24–30 s",
+    "fala": "O arroz tem amilopectina. Ela deixa a cal mais compacta, dura e resistente à água.",
+    "imagem": "VISÃO EM CORTE da muralha (metade dos blocos some): entre os tijolos, faixa creme brilhando; cartão amarelo grande 'AMILOPECTINA' com 'ding'; gotas de chuva batendo e escorrendo sem estragar"
+   },
+   {
+    "t": "30–33 s",
+    "fala": "Essa receita tem uns 1.500 anos.",
+    "imagem": "etiqueta '≈ 1.500 ANOS' com 'pop'; ampulheta de blocos virando"
+   },
+   {
+    "t": "33–37 s",
+    "fala": "Por cima, torres de vigia, pra avisar de longe.",
+    "imagem": "BUILD 3: torre quadrada de pedra cai bloco por bloco no alto do morro; o último bloco bate com poeira; fumaça cinza sobe do topo; etiqueta 'TORRE DE VIGIA'"
+   },
+   {
+    "t": "37–41 s",
+    "fala": "Por isso tem trecho em pé até hoje.",
+    "imagem": "câmera gira devagar em volta da muralha pronta, serpenteando pelos morros; janelas da torre acendem ao entardecer"
+   },
+   {
+    "t": "41–45 s",
+    "fala": "O segredo da muralha? Arroz. Segue o perfil: todo domingo, uma construção nova.",
+    "imagem": "PAYOFF: palavra grande em pixel 'arroz.' cai com a última pedra (tremida + poeira); a obra pronta girando; texto pequeno '@mundoemhistorias · todo domingo'"
+   }
+  ],
+  "spec_minecraft": {
+   "lines": [
+    "bloco por bloco",
+    "arroz."
+   ],
+   "obs": "Copiar skills/minecraft/template.html para videos/o-segredo-da-muralha/proj/muralha.html e trocar a lista de blocos: BUILD 1 terra (marrom, camadas), BUILD 2 pedra/tijolo (cinza), cal+arroz (branco/creme), BUILD 3 torre de vigia; posição/escala só em função do tempo; câmera girando devagar; visão em corte no plano 8. Texturas desenhadas em código, nada da Mojang."
+  },
+  "legenda": "A Grande Muralha foi colada com… arroz? 🍚🧱\nO Segredo da Muralha\n\nArgamassa de cal + sopa de arroz grudento: a amilopectina deixa a cal mais compacta e resistente à água. Uma receita de uns 1.500 anos.\n\nManda pra quem acha que arroz só serve pra comer 🍚\n\nTodo domingo uma construção nova: segue @mundoemhistorias 🔔\n\n#curiosidades #grandemuralha #estiloblocos",
+  "capa": {
+   "texto": "O Segredo da Muralha",
+   "imagem": "muralha pronta + torre de vigia no pico, palavra 'arroz.' pequena; tudo na faixa central 1080x1440"
+  },
+  "palavras": 107
+ },
+ "problemas": []
+}

@@ -417,6 +417,118 @@
     "personagem": "LIA",
     "texto": "E a menina do bilhete? Comenta PARTE CINCO pra saber *quem ela é*."
    }
+  ],
+  "5": [
+   {
+    "cena": 1,
+    "personagem": "LIA",
+    "texto": "Duas paradas pro fim. E eu ainda *não contei*."
+   },
+   {
+    "cena": 2,
+    "personagem": "LIA",
+    "texto": "Minha irmã entrou *sem memória*."
+   },
+   {
+    "cena": 3,
+    "personagem": "LIA",
+    "texto": "Eu escondi um envelope *no chão*."
+   },
+   {
+    "cena": 4,
+    "personagem": "LIA",
+    "texto": "O motorista era *eu*, mais velha."
+   },
+   {
+    "cena": 5,
+    "personagem": "LIA",
+    "texto": "A menina do bilhete tirou o laço. *Era o meu*."
+   },
+   {
+    "cena": 6,
+    "personagem": "MENINA",
+    "texto": "Eu escondi a carta. *Tava com medo*."
+   },
+   {
+    "cena": 7,
+    "personagem": "LIA_VELHA",
+    "texto": "Eu fugi. *Quarenta anos* sem a Bia."
+   },
+   {
+    "cena": 8,
+    "personagem": "LIA",
+    "texto": "O letreiro mudou. *Penúltima parada*."
+   },
+   {
+    "cena": 9,
+    "personagem": "LIA",
+    "texto": "Bia. *Preciso te contar*."
+   },
+   {
+    "cena": 10,
+    "personagem": "LIA",
+    "texto": "Era uma carta do pai *pra você*. E eu *escondi*."
+   },
+   {
+    "cena": 11,
+    "personagem": "LIA",
+    "texto": "A Bia fechou os olhos. *E lembrou*."
+   },
+   {
+    "cena": 12,
+    "personagem": "BIA",
+    "texto": "Lia. *Minha irmã*."
+   },
+   {
+    "cena": 13,
+    "personagem": "LIA",
+    "texto": "*Última parada*."
+   },
+   {
+    "cena": 14,
+    "personagem": "LIA_VELHA",
+    "texto": "Agora *eu* também posso descer."
+   },
+   {
+    "cena": 15,
+    "personagem": "LIA",
+    "texto": "Acordei no ponto da Rua 9. *Amanhecendo*."
+   },
+   {
+    "cena": 16,
+    "personagem": "LIA",
+    "texto": "Liguei. A Bia atendeu no *primeiro toque*."
+   },
+   {
+    "cena": 17,
+    "personagem": "BIA",
+    "texto": "Sonhei com você. *Num ônibus*."
+   },
+   {
+    "cena": 18,
+    "personagem": "LIA",
+    "texto": "Na casa antiga, tiramos a tábua *do chão*."
+   },
+   {
+    "cena": 19,
+    "personagem": "LIA",
+    "texto": "A carta *ainda estava lá*."
+   },
+   {
+    "cena": 20,
+    "personagem": "LIA",
+    "texto": "Na noite seguinte, o ônibus voltou. *Com número*. E Seu Ivo acenou."
+   },
+   {
+    "cena": 21,
+    "personagem": "LIA",
+    "texto": "Se um ônibus sem número parar pra você, diga a verdade *antes da última parada*."
+   },
+   {
+    "cena": 22,
+    "personagem": "LIA",
+    "texto": "*Fim*. Segue @mundoemhistorias pra mais histórias."
+   }
   ]
  }
 }

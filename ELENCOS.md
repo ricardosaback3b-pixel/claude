@@ -57,6 +57,8 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Marcos** (MARCOS): desenho `andar_cozinheiro`, voz `piper:cadu` pitch 1.0 speed 1.0
 - **Seu Juca** (JUCA): desenho `andar_vizinho`, voz `kokoro:pm_santa` pitch 0.95 speed 0.92
 
+## O Segredo da Muralha (`o-segredo-da-muralha`) — estilo `minecraft (blocos em código)`, publicada
+
 ## O Sombra da Sala 12 (`o-sombra-da-sala-12`) — estilo `andar`, concluida
 - **Teo** (TEO): desenho `andar_menino`, voz `kokoro:pm_alex` pitch 1.12 speed 1.04
 - **Nina** (NINA): desenho `andar_leitora`, voz `kokoro:pf_dora` pitch 1.14 speed 1.05
@@ -84,6 +86,3 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Lia mais velha** (LIA_VELHA): desenho `andar_mae`, voz `kokoro:mix:pf_dora*0.8+pm_santa*0.2` pitch 0.95 speed 0.88
 - **Menina** (MENINA): desenho `andar_menina`, voz `kokoro:pf_dora` pitch 1.08 speed 1.08
 - **Bia** (BIA): desenho `andar_estudante_ana`, voz `kokoro:mix:pf_dora*0.85+pm_alex*0.15` pitch 1.05 speed 1.0
-
-## O Segredo da Muralha (`o-segredo-da-muralha`) — ESPECIAL (skill minecraft), dom 13/12 11:52
-- **Narrador** (fora de cena, sem boneco): voz `kokoro:pm_santa` (voz fixa do Especial) pitch 1.0 speed 1.0

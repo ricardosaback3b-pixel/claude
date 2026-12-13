@@ -1,7 +1,7 @@
 {
   "data": "2026-12-13",
   "fuso": "America/Sao_Paulo",
-  "status": "planejado",
+  "status": "produzido",
   "criado_em": "2026-12-13T00:54:42Z",
   "horario": "17:52",
   "historia": "ultimo-onibus",
@@ -21,7 +21,7 @@
     "media_id": "18649742533052599"
   },
   "observacao": "PARTE FINAL RÁPIDA (dono 11/12). Série contínua (sem votação). P4 publicada em 7/12 17:55 (media 18121723417802587). Elenco travado, sem personagem novo: LIA kokoro:pf_dora 1.0/1.0 (narradora); IVO kokoro:pm_santa 0.94/0.92; MOTORISTA piper:jeff (não aparece mais escuro: agora é a LIA_VELHA); LIA_VELHA mix pf_dora*0.8+pm_santa*0.2 0.95/0.88; MENINA kokoro:pf_dora 1.08/1.08; BIA mix pf_dora*0.85+pm_alex*0.15 1.05/1.0. Partes 6 apagadas de historia.json (parte_final 5). Use SEMPRE python3 tools/sobreposicoes.py ultimo-onibus 5 (banner, placar, etiquetas, ANTERIORMENTE).",
-  "contexto_antes_do_pedido": "sem pedido (parte final, sem votação); só o convite a seguir na última frase (~63 s de ~65 s)",
+  "contexto_antes_do_pedido": "sem pedido (parte final, sem votação); só o convite a seguir na última frase (~57 s de 59 s)",
   "anteriormente": {
     "ativo": true,
     "cenas": [
@@ -30,7 +30,8 @@
       "O motorista era eu, mais velha."
     ],
     "filtro": "sépia + faixa ANTERIORMENTE",
-    "duracao": "máx. 5 s (hold -0,42)"
+    "duracao": "máx. 5 s (hold -0,42)",
+    "aplicado": true
   },
   "placar_formato": "HH:MM · PARADA N (pílula roxa no topo, fora da cena 1 e do ANTERIORMENTE)",
   "estilo_v1_v7": {
@@ -38,20 +39,24 @@
     "V2": "placar 00:51·PARADA 5 → 00:00·Nº 9",
     "V3": "martelos Era o meu / E lembrou / Última parada / Fim",
     "V4": "laço rosa, 40 anos sem a Bia, 1º toque",
-    "V5_V7": "não se aplicam (sem votação)"
+    "V5_V7": "não se aplicam (sem votação)",
+    "status": "aplicado (V1–V4); V5–V7 não se aplicam"
   },
   "regras_virais": {
     "1": "gancho de 1 frase em 0,0 s com banner ÚLTIMA PARADA + rosto da Lia",
     "4": "placar + banner + celular",
     "5": "carta e celular",
     "6_final_feliz": "virada (menina = Lia aos 8; a verdade liberta a Lia mais velha) leva ao final feliz",
-    "7": "sem Comenta PARTE 6: fecho + Fim + seguir"
+    "7": "sem Comenta PARTE 6: fecho + Fim + seguir",
+    "producao": "roteiro do Planejamento já cumpria as regras; renderizado sem mudanças (22 cenas, 151 palavras, 59 s) via tools/sobreposicoes.py"
   },
   "comentario_destaque": null,
   "faixa_final": true,
   "v14": "comentarios_destaque.json sem chave 2026-12-13|1752 → sem balão; faixa final antes do cartão FIM",
   "duracao_alvo": "55–75 s (22 cenas, 151 palavras)",
-  "problemas": [],
+  "problemas": [
+    "leve: na cena \"A carta ainda estava lá\" (07:03 · CASA ANTIGA) a pílula do placar encosta no título \"PRA BIA\" da carta; legível, mas o QC pode conferir."
+  ],
   "versoes": {
     "A": {
       "resumo": "PARTE FINAL: a menina do bilhete é a Lia aos 8 anos (o medo que escondeu a carta); a Lia mais velha conta que fugiu e passou 40 anos sem a Bia; na penúltima parada a Lia conta em voz alta que escondeu a carta do pai pra Bia; a Bia lembra; na última parada a Lia mais velha sorri ('agora eu também posso descer'); a Lia acorda no ponto da Rua 9 ao amanhecer, a Bia atende no 1º toque, a carta ainda está sob o piso da casa antiga, e na noite seguinte o ônibus volta com número e o Seu Ivo acena. Fim.",
@@ -728,7 +733,14 @@
             "final_feliz": true
           }
         ]
-      }
+      },
+      "video": "videos/ultimo-onibus/parte5.mp4",
+      "capa": "videos/ultimo-onibus/capa5.jpg",
+      "duracao": 59.1,
+      "raw_video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/ultimo-onibus/parte5.mp4",
+      "raw_capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/ultimo-onibus/capa5.jpg"
     }
-  }
+  },
+  "produzido_em": "2026-12-13T14:58:00-03:00",
+  "placar_parcial": "não se aplica (parte final sem votação)"
 }

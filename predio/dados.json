@@ -1,6 +1,12 @@
 {
- "at": "2026-12-13T15:48:11Z",
+ "at": "2026-12-14T00:48:01Z",
  "triggers": [
+  {
+   "name": "Vlog do Prédio · Produzir e publicar (segunda 12:52) @mundoemhistorias",
+   "enabled": true,
+   "cron_expression": "CRON_TZ=America/Sao_Paulo 23 10 * * 1",
+   "next_run_at": "2026-12-14T13:23:00Z"
+  },
   {
    "name": "Pesquisa de sábado (usar créditos que sobram) @mundoemhistorias",
    "enabled": true,
@@ -8,15 +14,15 @@
    "next_run_at": "2026-12-20T03:47:09.173717Z"
   },
   {
-   "name": "Téo Explica · Publicar (segunda) @mundoemhistorias",
+   "name": "Téo Explica · Publicar (segunda e sexta) @mundoemhistorias",
    "enabled": true,
-   "cron_expression": "CRON_TZ=America/Sao_Paulo 52 17 * * 1",
+   "cron_expression": "CRON_TZ=America/Sao_Paulo 52 17 * * 1,5",
    "next_run_at": "2026-12-14T20:52:00Z"
   },
   {
    "name": "Téo Explica · Produzir (segunda) @mundoemhistorias",
    "enabled": true,
-   "cron_expression": "CRON_TZ=America/Sao_Paulo 23 9 * * 1",
+   "cron_expression": "CRON_TZ=America/Sao_Paulo 23 9 * * 1,5",
    "next_run_at": "2026-12-14T12:23:00Z"
   },
   {
@@ -53,7 +59,7 @@
    }
   },
   {
-   "name": "Téo 3D · Publicar história (Instagram + TikTok) @mundoemhistorias",
+   "name": "Téo 3D · Publicar história (Instagram + TikTok + YouTube) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 21 * * 2,4,0",
    "next_run_at": "2026-12-14T00:52:00Z",
@@ -67,10 +73,10 @@
    "name": "Téo 3D · Produzir história @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 23 15 * * 2,4,0",
-   "next_run_at": "2026-12-13T18:23:00Z",
+   "next_run_at": "2026-12-15T18:23:00Z",
    "last_run": {
-    "fired_at": "2026-12-10T18:23:15.966687Z",
-    "finished_at": "2026-12-10T19:50:29.193830Z",
+    "fired_at": "2026-12-13T18:23:35.347877Z",
+    "finished_at": "2026-12-13T20:04:47.768618Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -84,10 +90,10 @@
    "name": "Responder comentários @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 35 13,19 * * *",
-   "next_run_at": "2026-12-13T16:35:00Z",
+   "next_run_at": "2026-12-14T16:35:00Z",
    "last_run": {
-    "fired_at": "2026-12-12T22:35:32.306536Z",
-    "finished_at": "2026-12-12T22:36:37.715878Z",
+    "fired_at": "2026-12-13T22:35:21.274199Z",
+    "finished_at": "2026-12-13T22:38:17.731686Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -95,10 +101,10 @@
    "name": "Fábrica 4 · Publicar histórias @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 11,17 * * 0,2-6",
-   "next_run_at": "2026-12-13T20:52:00Z",
+   "next_run_at": "2026-12-15T14:52:00Z",
    "last_run": {
-    "fired_at": "2026-12-13T14:52:24.059891Z",
-    "finished_at": "2026-12-13T14:55:06.730710Z",
+    "fired_at": "2026-12-13T20:52:37.049603Z",
+    "finished_at": "2026-12-13T20:57:02.829190Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -106,10 +112,10 @@
    "name": "Fábrica 3 · Controle de qualidade @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 22 10,16 * * 0,2-6",
-   "next_run_at": "2026-12-13T19:22:00Z",
+   "next_run_at": "2026-12-15T13:22:00Z",
    "last_run": {
-    "fired_at": "2026-12-13T13:22:37.990327Z",
-    "finished_at": "2026-12-13T13:24:46.923470Z",
+    "fired_at": "2026-12-13T19:22:33.149807Z",
+    "finished_at": "2026-12-13T19:32:50.306423Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -117,10 +123,10 @@
    "name": "Fábrica 2 · Produzir vídeos @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 8,14 * * 0,2-6",
-   "next_run_at": "2026-12-13T17:52:00Z",
+   "next_run_at": "2026-12-15T11:52:00Z",
    "last_run": {
-    "fired_at": "2026-12-13T11:52:31.608798Z",
-    "finished_at": "2026-12-13T12:10:19.543307Z",
+    "fired_at": "2026-12-13T17:52:40.532872Z",
+    "finished_at": "2026-12-13T18:00:08.597518Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -340,12 +346,12 @@
   },
   {
    "ts": "2026-12-10T20:54:49+00:00",
-   "views": 119,
+   "views": 122,
    "cap": "O bolo do casamento da minha ex-melhor amiga… é a MINHA receita. 🎂"
   },
   {
    "ts": "2026-12-11T00:54:22+00:00",
-   "views": 317,
+   "views": 322,
    "cap": "Nessa cidade, o sol é dividido por andar. ☀️"
   },
   {
@@ -360,23 +366,38 @@
   },
   {
    "ts": "2026-12-12T14:54:20+00:00",
-   "views": 650,
+   "views": 661,
    "cap": "Nesse hotel, só sai quem recebe uma ligação. E ninguém sabia que eu estava lá. 🏨📞"
   },
   {
    "ts": "2026-12-12T17:54:17+00:00",
-   "views": 600,
+   "views": 660,
    "cap": "História curta com final feliz: a festa surpresa que todo mundo estragou 🎈"
   },
   {
    "ts": "2026-12-12T20:55:56+00:00",
-   "views": 123,
+   "views": 127,
    "cap": "FINAL: quem mandou esperar no rádio não era do parque… e a Bia reconheceu o assobio. 🚡"
   },
   {
    "ts": "2026-12-13T14:54:08+00:00",
-   "views": 118,
+   "views": 240,
    "cap": "A Grande Muralha foi colada com… arroz? 🍚🧱"
+  },
+  {
+   "ts": "2026-12-13T16:59:16+00:00",
+   "views": 125,
+   "cap": "Bastidores: o prédio onde nascem as histórias do canal 🏢"
+  },
+  {
+   "ts": "2026-12-13T18:09:52+00:00",
+   "views": 1320,
+   "cap": "A Muralha da China foi colada com… arroz? 🍚🧱"
+  },
+  {
+   "ts": "2026-12-13T20:55:23+00:00",
+   "views": 123,
+   "cap": "FINAL: eu contei a verdade antes da última parada. 🚌💌"
   }
  ],
  "tt": [
@@ -388,7 +409,7 @@
   },
   {
    "ts": "2026-12-04T01:05:35Z",
-   "views": 457,
+   "views": 458,
    "dur": 126.72,
    "avg": 21.9
   },

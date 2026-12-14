@@ -13,6 +13,7 @@ import { TesteR6 } from "./eps/TesteR6";
 import { TesteR6Anim } from "./eps/TesteR6Anim";
 import { TesteLuz } from "./eps/TesteLuz";
 import { Predio, PREDIO_FRAMES, PredioCapa } from "./eps/Predio";
+import { Elevador, ELEVADOR_FRAMES, ElevadorCapa } from "./eps/Elevador";
 export const Root: React.FC = () => (
   <>
   <Composition id="Mascote" component={Mascote} durationInFrames={1} fps={30} width={1920} height={1080} />
@@ -31,5 +32,7 @@ export const Root: React.FC = () => (
   <Composition id="Predio" component={Predio} durationInFrames={PREDIO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Trem" component={Trem} durationInFrames={TREM_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="TremCapa" component={TremCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
+  <Composition id="Elevador" component={Elevador} durationInFrames={ELEVADOR_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="ElevadorCapa" component={ElevadorCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   </>
 );

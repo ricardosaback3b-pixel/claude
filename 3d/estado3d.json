@@ -424,7 +424,50 @@
   }
  },
  "regra_titulo_travado": "Dono 10/12/2026: o cartaz EM BREVE do Téo 3D NUNCA sai só com 'NOVA HISTÓRIA DO TÉO'; tem que ter o título da história. O título de cada dia fica em titulo_por_data[AAAA-MM-DD] = {slug, titulo}. Quem chegar primeiro (o cartaz EM BREVE de manhã) escolhe a história (historia_atual se ainda não publicada; senão a 1ª de fila_historias, respeitando modelo_por_data) e escreve o título 'Nessa cidade, ...' (até ~45 caracteres, sem nome de filme). Depois disso a história e o título ficam TRAVADOS: a produção das 15:23 usa exatamente esse slug e esse título na capa, na legenda e no vídeo.",
- "explicativos": [],
+ "explicativos": [
+  {
+   "slug": "elevador",
+   "titulo": "Como funciona o elevador",
+   "data": "2026-12-14",
+   "tema": "Como o elevador sobe, desce e não cai: máquina de tração, contrapeso, guias, cabos de suspensão, limitador de velocidade, freio de segurança (Otis, 1854) e para-choque",
+   "status": "aprovado",
+   "video": "videos/teo3d/explica-elevador.mp4",
+   "capa": "videos/teo3d/explica-elevador-capa.jpg",
+   "legenda": "Como um elevador consegue não cair nem quando o cabo arrebenta? 🛗\nO Téo monta um elevador peça por peça: motor, contrapeso, guias, cabos, limitador, freio de segurança e para-choque.\n\nManda pra quem tem medo de elevador 😅\n\n#comofunciona #curiosidades #animacao3d",
+   "duracao": "143,9 s",
+   "roteiro": "3d/explica/elevador.md",
+   "composicao": "src/eps/Elevador.tsx",
+   "refrao": "Térreo expresso!",
+   "fontes": [
+    "https://bdm.unb.br/bitstream/10483/13095/1/2015_FelipedeOliveiraFerreira.pdf",
+    "https://elevatorworld.com/?p=113820",
+    "https://elevatorworld.com/?p=66857",
+    "https://revistas.icesp.br/index.php/TEC-USU/article/download/1311/1065",
+    "https://www.dir.ca.gov/Title8/3036.html",
+    "https://revistapesquisa.fapesp.br/rumo-aos-ceus-das-cidades/",
+    "https://www.guinnessworldrecords.com/world-records/72451-first-safety-elevator-lift"
+   ],
+   "qc": {
+    "nota": 9,
+    "parada_do_dedo": 2,
+    "clareza": 2,
+    "corrente": 2,
+    "e_por_isso_e_comparacoes": 1,
+    "final": 2,
+    "detalhes": "corda arrebenta em 0,55 s (X + queda + POF da melancia em 2,4 s); 7 elos, cada um com fracasso → solução → cartão amarelo do termo + etiqueta ①–⑦ + KIT ELEVADOR n/7; 6 rebobinares com VHS; 3 'é por isso que'; comparações 30 m = 10 andares, gangorra, 12×, 115%; RECAPITULANDO com lista 7/7, PARABÉNS, chamada TÉCNICO/PASSAGEIRO e cartão final SEGUNDA E SEXTA: TÉO EXPLICA",
+    "numeros_conferidos": "40–50% (UnB + Elevator World), 12× com 3+ cabos (NBR 16042/EN 81-20), 115% (NM 207 + Cal. Code §3036), 1854 Nova York (FAPESP + Guinness)",
+    "narracao": "482 palavras em ~141 s (3,4 palavras/s); voz do Téo no Piper, falas conferidas com faster-whisper (corrigidos: 'Térreo' → 'Térrio', 'Nova Iórque', 'Elisha Ótis', 'lá em cima um motor', 'precisa puxar')",
+    "imagem": "1080x1920, 30 fps, 143,9 s; 3 trechos re-renderizados (1854, porta/musiquinha, 4 coisas) e emendados; quadros piscando consertados: 35 (flashes) e 2ª passada 0",
+    "musica": "explicativo.mp3 (MC808) abertura média 2,5 s e depois baixinha; final -14,8 LUFS; sem silêncio > 1,2 s",
+    "problemas": "comparações do dia a dia só em parte (12× e 115% sem comparação concreta); ritmo no limite (3,4 palavras/s)"
+   },
+   "musica": "do dono (explicativo.mp3, MC808 escolhida a pedido do dono em 11/12)",
+   "skills": [
+    "video-making (stills antes do render, trechos re-renderizados)",
+    "remotion-best-practices (não consultada; motor já conhecido)"
+   ]
+  }
+ ],
  "explicativo_regra": "TÉO EXPLICA (dono 11/12): segunda 17:52, regras E1–E10 de 3d/ESTILO.md; música do dono em assets/musica/explicativo.* (até chegar, piano). Registre cada um aqui: {slug, titulo, data, tema, status, video, capa, legenda, media_id, tiktok}.",
  "especiais": [
   {

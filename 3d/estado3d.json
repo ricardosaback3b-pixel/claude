@@ -296,13 +296,14 @@
     "postado_em": "2026-12-13T21:57:00-03:00"
    },
    "tiktok": {
-    "id": "7718957668291037185",
+    "id": "7718958115403681044",
     "metricool_id": 466924064,
     "status": "publicado",
     "privacidade": "publico",
     "postado_em": "2026-12-13T21:59:00-03:00",
     "video": "videos/teo3d/trem-que-nunca-para-tiktok.mp4",
-    "obs_id": "id vindo do Metricool (Published:); pode diferir do video_id do Windsor, conferir no fechamento"
+    "obs_id": "fechamento 13/12: o id do Metricool (7718957668291037185) não é o video_id do Windsor; o real (criado 21:59) é 7718958115403681044",
+    "id_metricool_published": "7718957668291037185"
    },
    "story_estreou_media_id": "18101899847434216"
   }

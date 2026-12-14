@@ -1,11 +1,15 @@
 {
- "at": "2026-12-14T00:48:01Z",
+ "at": "2026-12-14T15:47:59Z",
  "triggers": [
   {
    "name": "Vlog do Prédio · Produzir e publicar (segunda 12:52) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 23 10 * * 1",
-   "next_run_at": "2026-12-14T13:23:00Z"
+   "next_run_at": "2026-12-21T13:23:00Z",
+   "last_run": {
+    "fired_at": "2026-12-14T13:23:44.572921Z",
+    "status": "ROUTINE_RUN_STATUS_PENDING"
+   }
   },
   {
    "name": "Pesquisa de sábado (usar créditos que sobram) @mundoemhistorias",
@@ -23,7 +27,12 @@
    "name": "Téo Explica · Produzir (segunda) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 23 9 * * 1,5",
-   "next_run_at": "2026-12-14T12:23:00Z"
+   "next_run_at": "2026-12-18T12:23:00Z",
+   "last_run": {
+    "fired_at": "2026-12-14T12:23:47.303972Z",
+    "finished_at": "2026-12-14T13:34:07.727969Z",
+    "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+   }
   },
   {
    "name": "Conto · Publicar (v2) @mundoemhistorias",
@@ -51,10 +60,10 @@
    "name": "Fechamento da noite (fiscalizar + comentários + insights) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 23 23 * * *",
-   "next_run_at": "2026-12-14T02:23:00Z",
+   "next_run_at": "2026-12-15T02:23:00Z",
    "last_run": {
-    "fired_at": "2026-12-13T02:23:20.304393Z",
-    "finished_at": "2026-12-13T02:28:58.121570Z",
+    "fired_at": "2026-12-14T02:23:31.116875Z",
+    "finished_at": "2026-12-14T02:28:47.676083Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -62,10 +71,10 @@
    "name": "Téo 3D · Publicar história (Instagram + TikTok + YouTube) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 21 * * 2,4,0",
-   "next_run_at": "2026-12-14T00:52:00Z",
+   "next_run_at": "2026-12-16T00:52:00Z",
    "last_run": {
-    "fired_at": "2026-12-11T00:52:28.516907Z",
-    "finished_at": "2026-12-11T01:00:17.462094Z",
+    "fired_at": "2026-12-14T00:52:28.630704Z",
+    "finished_at": "2026-12-14T01:00:00.381351Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -134,10 +143,10 @@
    "name": "Fábrica 1 · Planejar cronograma @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 47 21 * * *",
-   "next_run_at": "2026-12-14T00:50:38.616172Z",
+   "next_run_at": "2026-12-15T00:50:38.616172Z",
    "last_run": {
-    "fired_at": "2026-12-13T00:50:49.676087Z",
-    "finished_at": "2026-12-13T00:56:29.857700Z",
+    "fired_at": "2026-12-14T00:50:51.220290Z",
+    "finished_at": "2026-12-14T00:52:26.345430Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -145,10 +154,10 @@
    "name": "Fábrica 1b · Em breve (stories) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 17 7,8,9 * * *",
-   "next_run_at": "2026-12-14T10:17:00Z",
+   "next_run_at": "2026-12-15T10:17:00Z",
    "last_run": {
-    "fired_at": "2026-12-13T12:17:50.601637Z",
-    "finished_at": "2026-12-13T12:18:25.783950Z",
+    "fired_at": "2026-12-14T12:17:26.983987Z",
+    "finished_at": "2026-12-14T12:48:43.697239Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   }
@@ -271,7 +280,7 @@
   },
   {
    "ts": "2026-12-02T00:53:55+00:00",
-   "views": 1477,
+   "views": 1478,
    "cap": "Nessa cidade, voltar 10 segundos no tempo apaga o rosto de quem você ama. ⏪"
   },
   {
@@ -356,7 +365,7 @@
   },
   {
    "ts": "2026-12-11T14:54:45+00:00",
-   "views": 128,
+   "views": 130,
    "cap": "Amarrei quem cortou a ponte. Aí o chão tremeu 38 segundos. 🌧️🌉"
   },
   {
@@ -366,38 +375,43 @@
   },
   {
    "ts": "2026-12-12T14:54:20+00:00",
-   "views": 661,
+   "views": 664,
    "cap": "Nesse hotel, só sai quem recebe uma ligação. E ninguém sabia que eu estava lá. 🏨📞"
   },
   {
    "ts": "2026-12-12T17:54:17+00:00",
-   "views": 660,
+   "views": 663,
    "cap": "História curta com final feliz: a festa surpresa que todo mundo estragou 🎈"
   },
   {
    "ts": "2026-12-12T20:55:56+00:00",
-   "views": 127,
+   "views": 128,
    "cap": "FINAL: quem mandou esperar no rádio não era do parque… e a Bia reconheceu o assobio. 🚡"
   },
   {
    "ts": "2026-12-13T14:54:08+00:00",
-   "views": 240,
+   "views": 1189,
    "cap": "A Grande Muralha foi colada com… arroz? 🍚🧱"
   },
   {
    "ts": "2026-12-13T16:59:16+00:00",
-   "views": 125,
+   "views": 150,
    "cap": "Bastidores: o prédio onde nascem as histórias do canal 🏢"
   },
   {
    "ts": "2026-12-13T18:09:52+00:00",
-   "views": 1320,
+   "views": 1327,
    "cap": "A Muralha da China foi colada com… arroz? 🍚🧱"
   },
   {
    "ts": "2026-12-13T20:55:23+00:00",
-   "views": 123,
+   "views": 156,
    "cap": "FINAL: eu contei a verdade antes da última parada. 🚌💌"
+  },
+  {
+   "ts": "2026-12-14T00:54:58+00:00",
+   "views": 1504,
+   "cap": "Nessa cidade, a nota decide o seu vagão. 🚆"
   }
  ],
  "tt": [
@@ -421,15 +435,21 @@
   },
   {
    "ts": "2026-12-09T00:58:33Z",
-   "views": 432,
+   "views": 433,
    "dur": 105.667,
-   "avg": 19.23
+   "avg": 19.36
   },
   {
    "ts": "2026-12-11T00:58:23Z",
    "views": 107,
    "dur": 121.515,
    "avg": 20.79
+  },
+  {
+   "ts": "2026-12-14T00:59:43Z",
+   "views": 5,
+   "dur": 120.537,
+   "avg": 5.08
   }
  ]
 }

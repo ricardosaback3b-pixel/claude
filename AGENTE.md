@@ -1,3 +1,5 @@
+> REGRA EXPLICADA ANTES (dono, 14/12/2026, todo vídeo 2D, conto, civilização, E se, especial): antes do problema, as 2 primeiras frases dizem O QUE é a coisa da regra com a palavra completa ("nota da prova", nunca só "nota"), QUANDO ela age e se MUDA ("toda semana tem prova"), e, se a história depende de alguém que a regra separou, mostram que antes eles estavam juntos. Teste: lidas sozinhas, as 3 primeiras frases não podem deixar perguntar "de quê?", "isso muda?" ou "como eles se conhecem?". Regra completa (R1–R4) em 3d/ESTILO.md > REGRA EXPLICADA ANTES.
+
 # Manual do agente: @mundoemhistorias
 
 > SKILLS (dono, 13/12/2026): antes de começar, leia `skills/MAPA-SKILLS.md` e use as skills da seção da sua tarefa e do tipo de vídeo. Ele manda por cima de listas de skills mais antigas.

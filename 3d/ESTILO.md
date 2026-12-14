@@ -15,8 +15,18 @@ O cartaz EM BREVE da manhã já mostra o título da história do dia. Ele fica e
 - Narração em 1ª pessoa pelo Téo, do começo ao fim, em tom ALEGRE de quem conta uma aventura (ver C4), com pausas curtas só antes das viradas. Outros personagens falam pouco: frases curtas de 2 a 8 palavras.
 - Final SEMPRE FELIZ e emocionante (regra do dono). Pode ter susto ou perigo no meio, mas a virada final resolve com afeto, coragem ou amizade.
 
+## REGRA EXPLICADA ANTES (dono, 14/12/2026 — obrigatória em TODO vídeo: Téo 3D, 2D, contos, civilizações, E se, Minecraft)
+O dono, sobre o Trem ("a nota decide o seu vagão"): "ficou difícil de entender no começo. Cada nota, será que era nota musical? Nota de dinheiro? [...] No começo dava a entender que nunca mudava, então como é que ele era melhor amigo de uma pessoa que nunca conseguiu ver na vida? Sempre dá uma explicada antes."
+Antes do problema (antes do "caiu", "perdeu", "sumiu"), as 2 primeiras frases têm que deixar claro, sem o espectador adivinhar:
+- R1 O QUE é a coisa da regra, com a palavra completa: nunca uma palavra que tem vários sentidos sozinha ("nota" → "a nota da PROVA"; "ponto" → "ponto da prova"; "luz", "conta", "carga" idem).
+- R2 QUANDO e COMO a regra age e se ela MUDA: "toda semana tem prova, e a nota que você tira decide o seu vagão até a próxima". Se a regra muda com o tempo, dizer de quanto em quanto tempo; se nunca muda, dizer isso.
+- R3 Se a história depende de uma relação que a regra separou (amiga, avó, irmão), mostrar que ANTES eles estavam juntos: "até semana passada a gente sentava lado a lado no vagão 3". Ninguém pode ser "melhor amigo" de quem o espectador acha que ele nunca viu.
+- R4 Teste do QC: leia só as 3 primeiras frases para alguém que não sabe nada da história. Se der para perguntar "nota de quê?", "isso muda?" ou "como eles se conhecem?", reescreva antes de gravar a voz. Vale também para a capa, a legenda e o 1º quadro do TikTok.
+- Exemplo certo (Trem): "Nessa cidade, toda semana tem prova. E a nota que você tira decide o seu vagão no trem. Até semana passada, eu e a Bia, minha melhor amiga, éramos vizinhos de poltrona. Aí ela caiu pro último vagão... por meio ponto."
+Isto vale por cima do limite "regra em 1 ou 2 frases" e dos 6 s do item 1 da Estrutura: pode usar até ~9 s se precisar para ficar claro. Gancho rápido, mas nunca confuso.
+
 ## Estrutura (o que faz esse estilo prender)
-1. 0–6 s, a REGRA DA CIDADE em 1 ou 2 frases: "Nessa cidade, [regra simples e visual]." + a consequência/preço. Primeiro quadro já mostra a regra acontecendo.
+1. 0–6 s (até ~9 s se precisar, ver REGRA EXPLICADA ANTES), a REGRA DA CIDADE em 1 ou 2 frases: "Nessa cidade, [regra simples e visual]." + a consequência/preço. Primeiro quadro já mostra a regra acontecendo.
 2. 6–25 s, 3 ou 4 EXEMPLOS RÁPIDOS e engraçados de moradores com nome ("O Seu Fulano fez X. Agora Y."), 1 frase cada, cada um com um número/detalhe concreto. Mostram como a cidade vive com a regra.
 3. 25–40 s, O TÉO E O QUE ELE TEM A PERDER: uma pessoa ou bicho que ele ama, com um detalhe carinhoso e concreto (bolo de domingo, macarrão com almôndega, uma mania).
 4. 40–90 s, O PROBLEMA E A ESCALADA: algo dá errado por causa da regra; 3 ou 4 passos, cada um pior; uma frase de outro personagem que volta depois (bordão da história).

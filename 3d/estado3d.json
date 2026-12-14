@@ -1,14 +1,8 @@
 {
  "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
- "historia_atual": "trem-que-nunca-para",
+ "historia_atual": "toque-de-silencio",
  "titulo": "Nessa cidade, a nota decide o seu vagão",
  "fila_historias": [
-  {
-   "slug": "trem-que-nunca-para",
-   "modelo": "2",
-   "ideia_de": "Expresso do Amanhã",
-   "doc": "3d/historias/fila/filmes-modelo2.md"
-  },
   {
    "slug": "toque-de-silencio",
    "modelo": "2",
@@ -82,6 +76,12 @@
    "titulo": "Nessa cidade, o sol é dividido por andar",
    "premissa": "Nessa cidade, o sol é dividido por andar (Modelo 2)",
    "data": "2026-12-10"
+  },
+  {
+   "slug": "trem-que-nunca-para",
+   "titulo": "Nessa cidade, a nota decide o seu vagão",
+   "premissa": "Nessa cidade, a nota decide o seu vagão (Modelo 2)",
+   "data": "2026-12-13"
   }
  ],
  "episodios": [
@@ -296,13 +296,15 @@
     "postado_em": "2026-12-13T21:57:00-03:00"
    },
    "tiktok": {
-    "id": null,
+    "id": "7718957668291037185",
     "metricool_id": 466924064,
-    "status": "agendado",
+    "status": "publicado",
     "privacidade": "publico",
     "postado_em": "2026-12-13T21:59:00-03:00",
-    "video": "videos/teo3d/trem-que-nunca-para-tiktok.mp4"
-   }
+    "video": "videos/teo3d/trem-que-nunca-para-tiktok.mp4",
+    "obs_id": "id vindo do Metricool (Published:); pode diferir do video_id do Windsor, conferir no fechamento"
+   },
+   "story_estreou_media_id": "18101899847434216"
   }
  ],
  "vozes": {

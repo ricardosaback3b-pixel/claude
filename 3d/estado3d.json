@@ -467,7 +467,21 @@
     "remotion-best-practices (não consultada; motor já conhecido)"
    ],
    "media_id": "17960915910269512",
-   "publicado_em": "2026-12-14T17:55-03:00"
+   "publicado_em": "2026-12-14T17:55-03:00",
+   "hora": "17:55",
+   "story": {
+    "media_id": "17876837460643985",
+    "imagem": "videos/teo3d/explica-elevador-story.jpg"
+   },
+   "tiktok": {
+    "id": "7719267206126701832",
+    "metricool_id": 468425391,
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-14T17:59-03:00",
+    "video": "videos/teo3d/explica-elevador-tiktok.mp4",
+    "url": "https://www.tiktok.com/@mundo.em.historias1/video/7719267206126701832"
+   }
   }
  ],
  "explicativo_regra": "TÉO EXPLICA (dono 11/12): segunda 17:52, regras E1–E10 de 3d/ESTILO.md; música do dono em assets/musica/explicativo.* (até chegar, piano). Registre cada um aqui: {slug, titulo, data, tema, status, video, capa, legenda, media_id, tiktok}.",

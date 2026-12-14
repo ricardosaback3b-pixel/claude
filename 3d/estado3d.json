@@ -288,7 +288,21 @@
     "problemas": "re-gancho 'E isso foi só o começo.' caiu aos ~54 s (teste pedia 40–45 s); 120 s (acima dos 100–115 s do teste); gancho sem ElevenLabs (créditos acabaram)"
    },
    "media_id": "18092888150283331",
-   "publicado_em": "2026-12-13T21:55:00-03:00"
+   "publicado_em": "2026-12-13T21:55:00-03:00",
+   "youtube": {
+    "id": "J16ozCaBVy0",
+    "url": "https://www.youtube.com/watch?v=J16ozCaBVy0",
+    "status": "publicado",
+    "postado_em": "2026-12-13T21:57:00-03:00"
+   },
+   "tiktok": {
+    "id": null,
+    "metricool_id": 466924064,
+    "status": "agendado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-13T21:59:00-03:00",
+    "video": "videos/teo3d/trem-que-nunca-para-tiktok.mp4"
+   }
   }
  ],
  "vozes": {

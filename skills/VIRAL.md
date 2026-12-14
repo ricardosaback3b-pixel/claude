@@ -7,20 +7,20 @@ Vale para todos os kits de `skills/` (zach-d-films, minecraft, low-poly, kurzges
 ## 0. O QUE FUNCIONA EM CADA CATEGORIA (dono, 11/12: "tem coisas que funcionam em categorias, em outras não; veja qual funciona e qual não")
 Legenda: ✅ funcionou NA CONTA nesta categoria · ❌ não funcionou nesta categoria · ⚖️ neutro ou misto · 🧪 sem dado ainda nesta categoria (vem de referência ou de outra categoria: usar como TESTE e medir) · — não se aplica.
 Regra de uso: aplique os ✅ da categoria; nunca use os ❌ dela; no máximo 2 itens 🧪 por vídeo, registrados na ficha em "testes" para a análise da noite medir. Um ✅ de uma categoria NÃO vale automaticamente para outra: lá ele é 🧪 até ter dado.
-Dados até 12/12/2026, 23:23 (APRENDIZADOS.md). A análise da noite atualiza esta tabela por categoria.
+Dados até 13/12/2026, 23:23 (APRENDIZADOS.md). A análise da noite atualiza esta tabela por categoria.
 
 | Técnica | Téo 3D (história) | Séries 2D (partes) | Conto | Civilização 2D | E se / Explicativo 2D / Especial | Téo Explica |
 |---|---|---|---|---|---|---|
 | Regra do mundo/"Nessa cidade" + protagonista nos 3 s | ✅ (4 de 4 acima de 1.400 views) | 🧪 | — | 🧪 | — | — |
-| Gancho de 1 frase em até 1,5 s + texto/banner grande + rosto em 0,0 s | 🧪 (não medido isolado) | ⚖️ (Linda P4 pulo 21,3% x Shopping P1 24h pulo 49%; os dois ~119 views, sem ganho de alcance) | 🧪 (A Festa 12/12 parcial: 325 views, pulo 36,4%; fechar com 24h) | 🧪 (Hotel Estrela parcial ~12h: pulo 23,7%, 154 views; fechar com 24h) | 🧪 | 🧪 |
+| Gancho de 1 frase em até 1,5 s + texto/banner grande + rosto em 0,0 s | 🧪 (não medido isolado) | ⚖️ (Linda P4 pulo 21,3% x Shopping P1 24h pulo 49%; os dois ~119 views, sem ganho de alcance) | ⚖️ (A Festa 24h: 660 views mas pulo 34,5%, perto da conta) | ✅ n=1 (Hotel Estrela 24h: pulo 26,0% x ~40% da mediana 2D; 661 views) | 🧪 (Muralha 13/12 parcial: pulo 21,7%) | 🧪 |
 | Gancho de 2 frases / 3 s+ | 🧪 | ❌ (Apagão P2: pulo 63%, o pior) | 🧪 | 🧪 | 🧪 | 🧪 |
 | Bordão/som-assinatura em 0,0 s | ⚖️ (HUSS!: menor pulo, 20,8%, mas tempo médio 42 s; Poço 24h: pulo 27,7%, 316 views, sem ganho) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
 | Tema leve x poderes | ⚖️ (rendem igual; a premissa + Téo é o que segura) | — | ✅ leve | — | — | — |
 | Duração acima de ~105 s | ❌ (não aumenta o tempo assistido; teto ~60 s) | — | ⚖️ (conto de ~96 s foi bem) | 🧪 | — | 🧪 |
-| Modelo 2 (filme tenso, luz de cinema, CharR6) | 🧪 (1º vídeo: Poço 316 views x mediana 3D ~1.500, n=1; ❌ só com o 2º) | — | — | — | — | — |
+| Modelo 2 (filme tenso, luz de cinema, CharR6) | ⚖️ (Poço 322 x Trem parcial ~1h30: 617 views, pulo 13,4%, o menor da conta; fechar com 24h) | — | — | — | — | — |
 | Mundo que não faz sentido / furo óbvio sem resposta | ❌ (Poço da Luz flopou) | 🧪 | — | ❌ (regra criada por isso) | — | — |
 | Pergunta no meio do vídeo | ⚖️ (Poço 24h: pulo 27,7%, 0 comentários, n=1) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
-| Re-gancho aos 40–45 s | 🧪 (teste em 13/12) | — | 🧪 | 🧪 (Hotel Estrela ~45 s, parcial 26,8 s médio de 87 s) | 🧪 | 🧪 |
+| Re-gancho aos 40–45 s | 🧪 (Trem 13/12 parcial ~1h30: 44,7 s médio; fechar com 24h) | — | 🧪 | ⚖️ (Hotel Estrela 24h: 29,8 s de 87 s = 34%, n=1) | 🧪 | 🧪 |
 | Final em loop | ⚖️ (neutro) | — | 🧪 | 🧪 | 🧪 | 🧪 |
 | Mistério pessoal/família | 🧪 | ✅ (Último Ônibus: menor pulo das séries) | ✅ (A Carta) | 🧪 | — | — |
 | Votação A/B ou por palavra | — | ❌ (0–4 votos) | — | — | — | — |
@@ -28,11 +28,12 @@ Dados até 12/12/2026, 23:23 (APRENDIZADOS.md). A análise da noite atualiza est
 | Pedido de curtida/saldo no começo | — | ❌ (Linda P1: 117 views) | — | — | — | — |
 | Abrir com cenário parado | 🧪 | ❌ (Teleférico: pulo 41–53%) | 🧪 | 🧪 | 🧪 | 🧪 |
 | Partes 2+ de série | — | ❌ (84–316 views; finais sem bump) | — | — | — | — |
-| História completa numa parte só | ✅ | — | ✅ (A Carta 469; A Festa parcial 325 em ~9h; mediana 2D ~130) | 🧪 (Hotel parcial 154 em ~12h, acima da mediana 2D) | ✅ (formato) | 🧪 |
+| História completa numa parte só | ✅ | — | ✅ (A Carta 469; A Festa 660; mediana 2D ~130) | ✅ n=1 (Hotel Estrela 661, ~5x a mediana 2D, 3 salvos) | ✅ (formato) | 🧪 |
 | "Manda pra quem…"/pedido de envio | ❌ (quase 0 envios) | ❌ | ❌ | 🧪 | 🧪 | 🧪 |
 | Hashtags/palavras de busca na legenda | 🧪 | ⚖️ (sem ganho, n=1) | 🧪 | 🧪 | 🧪 | 🧪 |
 | Explicação leiga → termo técnico → "Mas…" + rebobinar | — | — | — | — | 🧪 (referências do dono) | 🧪 (referências do dono) |
 | Construção bloco por bloco (Minecraft) | — | — | — | — | 🧪 | — |
+| Téo narrando/aparecendo em vídeo de outro formato | ✅ | 🧪 | 🧪 | 🧪 | 🧪 (Muralha COM o Téo 1.323 em ~8h x SEM o Téo 247; parcial, fechar com 24h) | ✅ (formato) |
 | TikTok: 1º quadro com regra escrita + movimento | 🧪 (perde ~50% até 3 s; mudança em teste) | — | — | — | — | 🧪 |
 
 ## 1. Os 3 primeiros segundos (onde a conta mais perde gente)

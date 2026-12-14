@@ -269,7 +269,7 @@
    "titulo": "Nessa cidade, a nota decide o seu vagão",
    "data": "2026-12-13",
    "modelo": "2",
-   "status": "aprovado",
+   "status": "publicado",
    "video": "videos/teo3d/trem-que-nunca-para.mp4",
    "capa": "videos/teo3d/trem-que-nunca-para-capa.jpg",
    "legenda": "Nessa cidade, a nota decide o seu vagão. 🚆\nA minha melhor amiga caiu pro último vagão por meio ponto… até eu descobrir quem dirige esse trem.\n\nManda pra quem tem a letra mais feia que você conhece ✍️\n\n#historiacurta #animacao3d #nessacidade",
@@ -286,7 +286,9 @@
     "musica": "piano do dono, abertura média 2,5 s e depois ~-44 LUFS sozinha; final -15 LUFS integrado",
     "quadros_piscando_consertados": "16 no 1º render + 13 após emendar os 2 planos; 2ª passada 0",
     "problemas": "re-gancho 'E isso foi só o começo.' caiu aos ~54 s (teste pedia 40–45 s); 120 s (acima dos 100–115 s do teste); gancho sem ElevenLabs (créditos acabaram)"
-   }
+   },
+   "media_id": "18092888150283331",
+   "publicado_em": "2026-12-13T21:55:00-03:00"
   }
  ],
  "vozes": {

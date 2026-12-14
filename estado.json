@@ -290,6 +290,13 @@
       "parte": 1,
       "media_id": "17885734734631315",
       "tipo": "especial"
+    },
+    {
+      "quando": "2026-12-13T20:55:00Z",
+      "slug": "ultimo-onibus",
+      "parte": 5,
+      "media_id": "18204273196390495",
+      "obs": "final; registrado pelo Fechamento"
     }
   ],
   "ultimo_estilo": "cartela",

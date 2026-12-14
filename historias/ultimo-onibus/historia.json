@@ -1600,7 +1600,7 @@
   },
   {
    "n": 5,
-   "status": "planejada",
+   "status": "publicada",
    "final": true,
    "ficha": "fabrica/2026-12-13/1752.json",
    "versao_padrao": "A",
@@ -2205,7 +2205,10 @@
       "final_feliz": true
      }
     ]
-   }
+   },
+   "media_id": "18204273196390495",
+   "versao": "A",
+   "publicado_em": "2026-12-13T17:55:00-03:00"
   }
  ],
  "genero": "suspense sobrenatural",

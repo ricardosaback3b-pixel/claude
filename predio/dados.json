@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T15:47:59Z",
+ "at": "2026-12-15T00:48:21Z",
  "triggers": [
   {
    "name": "Vlog do Prédio · Produzir e publicar (segunda 12:52) @mundoemhistorias",
@@ -8,7 +8,8 @@
    "next_run_at": "2026-12-21T13:23:00Z",
    "last_run": {
     "fired_at": "2026-12-14T13:23:44.572921Z",
-    "status": "ROUTINE_RUN_STATUS_PENDING"
+    "finished_at": "2026-12-14T15:59:04.457993Z",
+    "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
   {
@@ -21,7 +22,12 @@
    "name": "Téo Explica · Publicar (segunda e sexta) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 17 * * 1,5",
-   "next_run_at": "2026-12-14T20:52:00Z"
+   "next_run_at": "2026-12-18T20:52:00Z",
+   "last_run": {
+    "fired_at": "2026-12-14T20:52:18.177875Z",
+    "finished_at": "2026-12-14T21:05:03.415283Z",
+    "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
+   }
   },
   {
    "name": "Téo Explica · Produzir (segunda) @mundoemhistorias",
@@ -99,10 +105,10 @@
    "name": "Responder comentários @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 35 13,19 * * *",
-   "next_run_at": "2026-12-14T16:35:00Z",
+   "next_run_at": "2026-12-15T16:35:00Z",
    "last_run": {
-    "fired_at": "2026-12-13T22:35:21.274199Z",
-    "finished_at": "2026-12-13T22:38:17.731686Z",
+    "fired_at": "2026-12-14T22:35:23.532871Z",
+    "finished_at": "2026-12-14T22:39:14.356881Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -340,7 +346,7 @@
   },
   {
    "ts": "2026-12-09T00:54:09+00:00",
-   "views": 1494,
+   "views": 1498,
    "cap": "Nessa cidade, cada HUSS! te dá um poder aleatório. 💥"
   },
   {
@@ -380,7 +386,7 @@
   },
   {
    "ts": "2026-12-12T17:54:17+00:00",
-   "views": 663,
+   "views": 665,
    "cap": "História curta com final feliz: a festa surpresa que todo mundo estragou 🎈"
   },
   {
@@ -390,66 +396,88 @@
   },
   {
    "ts": "2026-12-13T14:54:08+00:00",
-   "views": 1189,
+   "views": 1191,
    "cap": "A Grande Muralha foi colada com… arroz? 🍚🧱"
   },
   {
    "ts": "2026-12-13T16:59:16+00:00",
-   "views": 150,
+   "views": 176,
    "cap": "Bastidores: o prédio onde nascem as histórias do canal 🏢"
   },
   {
    "ts": "2026-12-13T18:09:52+00:00",
-   "views": 1327,
+   "views": 1329,
    "cap": "A Muralha da China foi colada com… arroz? 🍚🧱"
   },
   {
    "ts": "2026-12-13T20:55:23+00:00",
-   "views": 156,
+   "views": 185,
    "cap": "FINAL: eu contei a verdade antes da última parada. 🚌💌"
   },
   {
    "ts": "2026-12-14T00:54:58+00:00",
-   "views": 1504,
+   "views": 1505,
    "cap": "Nessa cidade, a nota decide o seu vagão. 🚆"
+  },
+  {
+   "ts": "2026-12-14T15:53:06+00:00",
+   "views": 122,
+   "cap": "Fiz um tour no prédio onde 16 agentes de IA trabalham pra mim 🏢🤖"
+  },
+  {
+   "ts": "2026-12-14T20:54:30+00:00",
+   "views": 114,
+   "cap": "Como um elevador consegue não cair nem quando o cabo arrebenta? 🛗"
   }
  ],
  "tt": [
   {
    "ts": "2026-12-02T16:22:18Z",
-   "views": 1,
+   "views": 2,
    "dur": 102.71,
    "avg": 0.8
   },
   {
    "ts": "2026-12-04T01:05:35Z",
-   "views": 458,
+   "views": 460,
    "dur": 126.72,
    "avg": 21.9
   },
   {
    "ts": "2026-12-07T00:59:17Z",
-   "views": 192,
+   "views": 193,
    "dur": 129.366,
    "avg": 22.31
   },
   {
    "ts": "2026-12-09T00:58:33Z",
-   "views": 433,
+   "views": 434,
    "dur": 105.667,
-   "avg": 19.36
+   "avg": 19.33
   },
   {
    "ts": "2026-12-11T00:58:23Z",
-   "views": 107,
+   "views": 109,
    "dur": 121.515,
-   "avg": 20.79
+   "avg": 20.54
   },
   {
    "ts": "2026-12-14T00:59:43Z",
-   "views": 5,
+   "views": 6,
    "dur": 120.537,
-   "avg": 5.08
+   "avg": 4.78
+  },
+  {
+   "ts": "2026-12-14T15:56:18Z",
+   "views": 78,
+   "dur": 98.507,
+   "avg": 8.59
+  },
+  {
+   "ts": "2026-12-14T20:59:21Z",
+   "views": 40,
+   "dur": 143.971,
+   "avg": 18.81
   }
  ]
 }

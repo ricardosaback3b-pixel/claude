@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T00:48:21Z",
+ "at": "2026-12-15T15:48:30Z",
  "triggers": [
   {
    "name": "Vlog do Prédio · Produzir e publicar (segunda 12:52) @mundoemhistorias",
@@ -66,10 +66,10 @@
    "name": "Fechamento da noite (fiscalizar + comentários + insights) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 23 23 * * *",
-   "next_run_at": "2026-12-15T02:23:00Z",
+   "next_run_at": "2026-12-16T02:23:00Z",
    "last_run": {
-    "fired_at": "2026-12-14T02:23:31.116875Z",
-    "finished_at": "2026-12-14T02:28:47.676083Z",
+    "fired_at": "2026-12-15T02:23:27.460915Z",
+    "finished_at": "2026-12-15T02:29:01.864976Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -116,10 +116,10 @@
    "name": "Fábrica 4 · Publicar histórias @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 11,17 * * 0,2-6",
-   "next_run_at": "2026-12-15T14:52:00Z",
+   "next_run_at": "2026-12-15T20:52:00Z",
    "last_run": {
-    "fired_at": "2026-12-13T20:52:37.049603Z",
-    "finished_at": "2026-12-13T20:57:02.829190Z",
+    "fired_at": "2026-12-15T14:52:30.559332Z",
+    "finished_at": "2026-12-15T14:52:55.621766Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -127,10 +127,10 @@
    "name": "Fábrica 3 · Controle de qualidade @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 22 10,16 * * 0,2-6",
-   "next_run_at": "2026-12-15T13:22:00Z",
+   "next_run_at": "2026-12-15T19:22:00Z",
    "last_run": {
-    "fired_at": "2026-12-13T19:22:33.149807Z",
-    "finished_at": "2026-12-13T19:32:50.306423Z",
+    "fired_at": "2026-12-15T13:22:29.757562Z",
+    "finished_at": "2026-12-15T13:22:54.138803Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -138,10 +138,10 @@
    "name": "Fábrica 2 · Produzir vídeos @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 8,14 * * 0,2-6",
-   "next_run_at": "2026-12-15T11:52:00Z",
+   "next_run_at": "2026-12-15T17:52:00Z",
    "last_run": {
-    "fired_at": "2026-12-13T17:52:40.532872Z",
-    "finished_at": "2026-12-13T18:00:08.597518Z",
+    "fired_at": "2026-12-15T11:52:20.243059Z",
+    "finished_at": "2026-12-15T11:52:42.492492Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -149,10 +149,10 @@
    "name": "Fábrica 1 · Planejar cronograma @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 47 21 * * *",
-   "next_run_at": "2026-12-15T00:50:38.616172Z",
+   "next_run_at": "2026-12-16T00:50:38.616172Z",
    "last_run": {
-    "fired_at": "2026-12-14T00:50:51.220290Z",
-    "finished_at": "2026-12-14T00:52:26.345430Z",
+    "fired_at": "2026-12-15T00:51:01.256876Z",
+    "finished_at": "2026-12-15T00:52:38.389426Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   },
@@ -160,10 +160,10 @@
    "name": "Fábrica 1b · Em breve (stories) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 17 7,8,9 * * *",
-   "next_run_at": "2026-12-15T10:17:00Z",
+   "next_run_at": "2026-12-16T10:17:00Z",
    "last_run": {
-    "fired_at": "2026-12-14T12:17:26.983987Z",
-    "finished_at": "2026-12-14T12:48:43.697239Z",
+    "fired_at": "2026-12-15T12:17:23.836614Z",
+    "finished_at": "2026-12-15T12:18:21.799623Z",
     "status": "ROUTINE_RUN_STATUS_SUCCEEDED"
    }
   }
@@ -401,32 +401,32 @@
   },
   {
    "ts": "2026-12-13T16:59:16+00:00",
-   "views": 176,
+   "views": 184,
    "cap": "Bastidores: o prédio onde nascem as histórias do canal 🏢"
   },
   {
    "ts": "2026-12-13T18:09:52+00:00",
-   "views": 1329,
+   "views": 1330,
    "cap": "A Muralha da China foi colada com… arroz? 🍚🧱"
   },
   {
    "ts": "2026-12-13T20:55:23+00:00",
-   "views": 185,
+   "views": 186,
    "cap": "FINAL: eu contei a verdade antes da última parada. 🚌💌"
   },
   {
    "ts": "2026-12-14T00:54:58+00:00",
-   "views": 1505,
+   "views": 1507,
    "cap": "Nessa cidade, a nota decide o seu vagão. 🚆"
   },
   {
    "ts": "2026-12-14T15:53:06+00:00",
-   "views": 122,
+   "views": 130,
    "cap": "Fiz um tour no prédio onde 16 agentes de IA trabalham pra mim 🏢🤖"
   },
   {
    "ts": "2026-12-14T20:54:30+00:00",
-   "views": 114,
+   "views": 122,
    "cap": "Como um elevador consegue não cair nem quando o cabo arrebenta? 🛗"
   }
  ],
@@ -441,7 +441,7 @@
    "ts": "2026-12-04T01:05:35Z",
    "views": 460,
    "dur": 126.72,
-   "avg": 21.9
+   "avg": 21.87
   },
   {
    "ts": "2026-12-07T00:59:17Z",
@@ -469,15 +469,15 @@
   },
   {
    "ts": "2026-12-14T15:56:18Z",
-   "views": 78,
+   "views": 97,
    "dur": 98.507,
-   "avg": 8.59
+   "avg": 8.28
   },
   {
    "ts": "2026-12-14T20:59:21Z",
-   "views": 40,
+   "views": 157,
    "dur": 143.971,
-   "avg": 18.81
+   "avg": 16.95
   }
  ]
 }

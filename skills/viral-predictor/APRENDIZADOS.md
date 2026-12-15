@@ -1,0 +1,27 @@
+# Aprendizados do Viral Predictor
+
+Regra do dono (15/12/2026): "a cada nota baixa, vá aprendendo com o que tiver a melhor nota; se tiver muita nota baixa, aprenda o que deu errado com a skill e refaça; vá aprendendo para ter cada vez menos notas baixas."
+
+COMO USAR ESTE ARQUIVO (toda tarefa que produz ou revisa vídeo):
+1. ANTES de escrever o roteiro/abertura: leia "Erros que já deram nota baixa" e "O que deu nota alta" e evite/aplique de cara. Assim a nota baixa não se repete.
+2. Depois do Viral Predictor: acrescente 1 linha em "Registro" (data · tipo de vídeo · título · nota · fator mais fraco · o que foi mudado na refação · nota depois).
+3. Se a nota foi baixa (< 60) e a refação subiu: escreva a lição em "Erros que já deram nota baixa" (o erro + o que resolveu). Se o mesmo erro aparecer 2+ vezes, escreva em MAIÚSCULAS e marque "(n=N)".
+4. Nota alta (>= 75): anote em "O que deu nota alta" o que o vídeo tinha de diferente.
+5. O Fechamento da noite compara a nota com as views reais (24h+) e corrige a calibração em "Calibração" quando a nota errar (nota alta que flopou ou nota baixa que foi bem).
+Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por seção.
+
+## Erros que já deram nota baixa
+- Abertura de aula ou pergunta ("Como um ___ consegue ___?") em vez do fato chocante/problema pessoal (Téo Explica elevador, 114 views).
+- Vídeo explicativo longo (144 s) sem história (elevador).
+- Bastidores/tour sem algo em jogo (vlog 14/12 122 views; tour 13/12 172).
+- Palavra ambígua na regra ("a nota decide o seu vagão": nota de quê? muda?) — explicar o que é e quando muda nas 2 primeiras frases.
+
+## O que deu nota alta
+- Problema pessoal na 1ª frase + Téo em 0,0 s + regra simples (Trem 1.505, HUSS! 1.498, primeira-palavra 1.685).
+- Fato chocante curto com o Téo, 39 s (Muralha 1.329).
+
+## Calibração (nota x views reais)
+- (vazio: o Fechamento preenche)
+
+## Registro
+- (vazio)

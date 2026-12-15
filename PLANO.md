@@ -1,29 +1,28 @@
-# PLANO — 14/12/2026 (segunda-feira)
+# PLANO — 15/12/2026 (terça-feira)
 
-Estação 1 (Planejamento), feito em 13/12 ~21:50 (Brasília).
+Estação 1 (Planejamento), feito em 14/12 ~21:50 (Brasília).
 
 ## Cronograma do dia
 
 | Horário | História / formato | Parte | Ficha | 1ª frase do gancho |
 |---|---|---|---|---|
-| 12:52 | Vlog do Prédio (Téo, fora da fábrica) | — | — | — |
-| 17:52 | TÉO EXPLICA 3D (fora da fábrica, tarefas "Téo Explica · Produzir/Publicar") | — | — | — |
+| 21:52 | Téo 3D (fora da fábrica, tarefas "Téo 3D · Produzir/Publicar história") | — | — | — |
 
-**Segunda: sem post 2D e sem ficha** (regra do dono de 11/12, gravada no calendário). Nenhuma ficha em `fabrica/2026-12-14/`.
+**Terça: só Téo 3D às 21:52** (sem post 2D e sem ficha). Nenhuma ficha em `fabrica/2026-12-15/`.
 
 ## O que mudou nesta noite
 
-- Nenhuma ficha criada (segunda = Téo Explica 3D + Vlog do Prédio, ambos fora da fábrica).
-- Último Ônibus terminou na P5 (13/12, publicada); Teleférico terminou na P4 (12/12, publicada).
-- Calendário vai até seg 11/1 (28 dias planejados): não precisou estender.
-- Ficha de 6/12 apagada (mais de 7 dias). Catálogos conferidos: OK.
-- Próximos posts 2D: qua 16/12 17:52 E se…? · qui 17/12 17:52 Apagão P3 FINAL · sex 18/12 11:52 Linda P5 FINAL · sáb 19/12 11:52 Civilização (+ conto qua 16/12 14:52, criado amanhã à noite).
+- Nenhuma ficha criada (terça = só Téo 3D, fora da fábrica).
+- Séries que restam (todas em PARTE FINAL RÁPIDA): Apagão P3 qui 17/12, Linda P5 sex 18/12, Ponte P5 sáb 19/12, Shopping P2 dom 20/12. `estado.json > ativas` atualizado pelo calendário (Teleférico, encerrado na P4 em 12/12, foi para concluídas).
+- Calendário vai até seg 11/1 (27 dias planejados): não precisou estender.
+- Ficha de 7/12 apagada (mais de 7 dias). Catálogos conferidos: OK.
+- Atenção para amanhã à noite (fichas de qua 16/12: conto 14:52 + E se…? 17:52): vale a regra nova do dono de 14/12 "REGRA EXPLICADA ANTES" (topo do AGENTE.md; R1–R4 em 3d/ESTILO.md).
+- Próximos posts 2D: qua 16/12 17:52 E se…? · qui 17/12 17:52 Apagão P3 FINAL · sex 18/12 11:52 Linda P5 FINAL · sáb 19/12 11:52 Civilização (+ contos qua 16/12 e sáb 19/12 14:52).
 
 ## Calendário (estado.json > cronograma_semanal > calendario)
 
 | Dia | Horário | História / formato | Parte | Obs. |
 |---|---|---|---|---|
-| seg 14/12 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
 | ter 15/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
 | qua 16/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
 | qua 16/12 | 17:52 | E se…? (zach-d-films) | 1 |  |

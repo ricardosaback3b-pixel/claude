@@ -11,6 +11,7 @@ COMO USAR ESTE ARQUIVO (toda tarefa que produz ou revisa vídeo):
 Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por seção.
 
 ## Erros que já deram nota baixa
+- 1º quadro sem a regra visível (cidade de longe, linha ainda não pintada): abrir com o objeto da regra em close já acontecendo (Cidade dividida P1, 45 → 52).
 - Abertura de aula ou pergunta ("Como um ___ consegue ___?") em vez do fato chocante/problema pessoal (Téo Explica elevador, 114 views).
 - Vídeo explicativo longo (144 s) sem história (elevador).
 - Bastidores/tour sem algo em jogo (vlog 14/12 122 views; tour 13/12 172).
@@ -24,4 +25,4 @@ Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por se
 - (vazio: o Fechamento preenche)
 
 ## Registro
-- (vazio)
+- 15/12 · Téo 3D série especial · Cidade dividida P1/3 · 52 · timing_factor (parte de série) · abertura refeita: cidade de longe sem a linha → rolo pintando a linha amarela em close em 0,0 s · 45 → 52

@@ -8,6 +8,7 @@ import { Mentira, MENTIRA_FRAMES } from "./eps/Mentira";
 import { Huss, HUSS_FRAMES } from "./eps/Huss";
 import { Poco, POCO_FRAMES, PocoCapa } from "./eps/Poco";
 import { Trem, TREM_FRAMES, TremCapa } from "./eps/Trem";
+import { Divida, DIVIDA_FRAMES, DividaCapa } from "./eps/Divida";
 import { TesteV2 } from "./eps/TesteV2";
 import { TesteR6 } from "./eps/TesteR6";
 import { TesteR6Anim } from "./eps/TesteR6Anim";
@@ -32,6 +33,8 @@ export const Root: React.FC = () => (
   <Composition id="Predio" component={Predio} durationInFrames={PREDIO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Trem" component={Trem} durationInFrames={TREM_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="TremCapa" component={TremCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
+  <Composition id="Divida" component={Divida} durationInFrames={DIVIDA_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="DividaCapa" component={DividaCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Elevador" component={Elevador} durationInFrames={ELEVADOR_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="ElevadorCapa" component={ElevadorCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   </>

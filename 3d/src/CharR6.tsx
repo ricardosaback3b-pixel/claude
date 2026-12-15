@@ -27,6 +27,10 @@ export type R6Look = {
   lash?: boolean;
   boots?: string;
   tag?: string;
+  glasses?: string;       // óculos escuros (Cidade dividida, 15/12)
+  mustache?: boolean;     // bigode desenhado no rosto
+  plaid?: string;         // camisa xadrez
+  tie?: string;           // gravata (terno)
 };
 const U = 0.72; // unidade: tronco 2U, braço/perna 1U de largura
 const geo = new Map<string, THREE.BufferGeometry>();
@@ -95,6 +99,7 @@ const torsoTex = (L: R6Look) =>
   tex("t" + JSON.stringify(L), 512, 512, (g) => {
     g.fillStyle = L.top; g.fillRect(0, 0, 512, 512);
     if (L.stripes) { g.fillStyle = L.stripes; for (let y = 150; y < 480; y += 90) g.fillRect(0, y, 512, 34); }
+    if (L.plaid) { g.globalAlpha = 0.45; g.fillStyle = L.plaid; for (let k = 0; k < 512; k += 80) { g.fillRect(k, 0, 26, 512); g.fillRect(0, k, 512, 26); } g.globalAlpha = 1; }
     // gola em V
     g.fillStyle = dk(L.top, 0.7); g.beginPath(); g.moveTo(170, 0); g.lineTo(256, 95); g.lineTo(342, 0); g.closePath(); g.fill();
     g.fillStyle = L.skin; g.beginPath(); g.moveTo(195, 0); g.lineTo(256, 70); g.lineTo(317, 0); g.closePath(); g.fill();
@@ -103,6 +108,7 @@ const torsoTex = (L: R6Look) =>
     if (L.tag) { g.fillStyle = "#f4f0e6"; g.fillRect(320, 250, 140, 50); g.fillStyle = "#222"; g.font = "bold 34px Montserrat, sans-serif"; g.textAlign = "center"; g.fillText(L.tag, 390, 288); }
     if (L.apron) { g.fillStyle = L.apron; g.fillRect(120, 200, 272, 312); g.fillStyle = dk(L.apron, 0.8); g.fillRect(190, 330, 132, 80); }
     if (L.straps) { g.fillStyle = L.straps; g.fillRect(105, 0, 40, 450); g.fillRect(367, 0, 40, 450); g.fillStyle = "#d8b04a"; g.fillRect(100, 400, 50, 30); g.fillRect(362, 400, 50, 30); }
+    if (L.tie) { g.fillStyle = "#f4f0e6"; g.beginPath(); g.moveTo(200, 0); g.lineTo(256, 90); g.lineTo(312, 0); g.closePath(); g.fill(); g.fillStyle = L.tie; g.beginPath(); g.moveTo(240, 20); g.lineTo(272, 20); g.lineTo(282, 300); g.lineTo(256, 340); g.lineTo(230, 300); g.closePath(); g.fill(); g.fillStyle = dk(L.top, 0.75); g.fillRect(150, 0, 30, 512); g.fillRect(332, 0, 30, 512); }
     if (L.belt) { g.fillStyle = L.belt; g.fillRect(0, 440, 512, 48); g.fillStyle = "#e8c24a"; g.fillRect(226, 436, 60, 56); g.fillStyle = L.belt; g.fillRect(240, 450, 32, 28); }
     wrinkle(g, 150, 405, 70, 0.15); wrinkle(g, 360, 405, 70, -0.15); wrinkle(g, 256, 300, 40, 1.4);
     stitch(g, 0, 8, 512, 8, "rgba(0,0,0,0.25)");
@@ -228,7 +234,7 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
   const sway = walk === null ? 0 : Math.sin(walk) * 0.035;
   const H = 1.25 * U;
   const q = (v: number) => Math.round(v * 4) / 4;
-  const face = faceTex((L.kind ?? "npc") + (L.lash ? "L" : ""), expr, { lash: L.lash, mouthOpen: q(mouth) });
+  const face = faceTex((L.kind ?? "npc") + (L.lash ? "L" : ""), expr, { lash: L.lash, mouthOpen: q(mouth), ...(L.mustache ? { mustache: true } : {}) });
   const tt = torsoTex(L);
   const root = useRef<THREE.Group>(null);
   useLayoutEffect(() => { root.current?.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh && !(m.material as THREE.Material).transparent) { m.castShadow = true; m.receiveShadow = true; } }); });
@@ -273,6 +279,8 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
         <mesh geometry={rb(H, H, H, 0.26)} material={plast(L.skin, 0.45)} />
         <mesh position={[0, -0.02, H / 2 + 0.004]}><planeGeometry args={[H * 0.9, H * 0.9]} /><meshBasicMaterial map={face} transparent toneMapped={false} /></mesh>
         {L.beard && <mesh geometry={rb(H * 0.7, H * 0.32, 0.12, 0.05)} material={plast(L.beard, 0.8)} position={[0, -H * 0.3, H / 2 + 0.03]} />}
+        {L.glasses && [-1, 1].map((sd) => <mesh key={sd} geometry={rb(H * 0.27, H * 0.17, 0.06, 0.03)} material={plast(L.glasses!, 0.15)} position={[sd * H * 0.15, H * 0.034, H / 2 + 0.035]} />)}
+        {L.glasses && <mesh geometry={rb(H * 0.1, 0.03, 0.04, 0.01)} material={plast(L.glasses, 0.15)} position={[0, H * 0.06, H / 2 + 0.035]} />}
         {!L.helmet && !L.cap && <Hair L={L} />}
         {(L.helmet || L.cap) && L.hair && L.hairStyle !== "none" && <Hair L={L} under />}
         {L.helmet && (

@@ -306,6 +306,58 @@
         "id_metricool_published": "7718957668291037185"
       },
       "story_estreou_media_id": "18101899847434216"
+    },
+    {
+      "historia": "cidade-dividida-p1",
+      "titulo": "Nessa cidade, um muro separa dois sistemas",
+      "data": "2026-12-15",
+      "modelo": "2",
+      "serie_especial": "cidade-dividida",
+      "parte": "1/3",
+      "status": "aprovado",
+      "video": "videos/teo3d/cidade-dividida-p1.mp4",
+      "capa": "videos/teo3d/cidade-dividida-p1-capa.jpg",
+      "embreve_titulo_novo": "videos/teo3d/cidade-dividida-p1-embreve-2026-12-15.jpg (NÃO postado por esta tarefa: o prompt dela proíbe publicar)",
+      "legenda": "Capitalismo x comunismo: o que cada lado prometeu 🧱 (Parte 1/3)\nManda pra quem vive discutindo isso\n#historiacurta #animacao3d #nessacidade",
+      "titulo_tiktok": "Nessa cidade, um muro separa dois sistemas (Parte 1/3)",
+      "duracao": "65,3 s",
+      "composicao": "src/eps/Divida.tsx + divida_parts.tsx",
+      "producao": "3d/ep_divida",
+      "comentario_destaque": null,
+      "faixa_final": "não aplicada: numa parte de série a faixa 'o comentário mais curtido vira o próximo vídeo' contradiz o cartão 'PARTE 2 · AMANHÃ 21:52'",
+      "viral_predictor": {
+        "viral_probability": 52,
+        "fatores": {
+          "instagram": {
+            "hook_strength": 62,
+            "novelty_score": 70,
+            "emotional_resonance": 55,
+            "visual_appeal": 68,
+            "timing_factor": 45
+          },
+          "tiktok": {
+            "first_3_seconds": 58,
+            "comment_potential": 80,
+            "shareability": 62,
+            "completion_rate_estimate": 60,
+            "music_trend_fit": 40
+          }
+        },
+        "fator_mais_fraco": "timing_factor (parte de série: partes 1/N da conta ficam em ~120–300 views)",
+        "refeito": "abertura refeita: 1ª versão abria com a cidade de longe e a linha ainda invisível em 0,0 s (nota ~45); refação abre no rolo de tinta pintando a linha amarela em close e recua até a cidade (52)"
+      },
+      "qc": {
+        "referencias_ok": "65,3 s (abaixo dos 90 s porque o roteiro do dono para a P1 tem ~220 palavras; falas mantidas, só trocas de pronúncia do Piper); 3,6 palavras/s; 45 planos em 62,6 s de fala = 1 corte a cada 1,39 s; legenda de uma palavra; HUD ANO 0→5 com ▲▼ e POF!; mapa da cidade dividida em 1,6 s; cartão final PARTE 1/3 + PARTE 2 AMANHÃ 21:52 + @mundoemhistorias",
+        "nota_viral": 7,
+        "estilo_ok": "gancho em 0,0 s com a linha sendo pintada; regra explicada nas 2 primeiras frases + mapa; cada frase com cenário próprio (banca, 3 bancas, preço R$5→R$4, pastel de brigadeiro, fila, posto de saúde, escola, oficina FECHADO, mega oficina, guichê com carimbo NEGADO, padaria nº 3, palanque, placa SÓ COM PERMISSÃO); justo com os dois lados (acertos e problemas de cada um); sem políticos, partidos, países ou símbolos; SEM final feliz e terminando em gancho por exceção do dono; flash na virada (58,9 s)",
+        "imagem": "Modelo 2 (CharR6, sol com sombras, ano 5 em luz fria de fim de tarde); 2 olhos e 1 boca em todos; Chefe com óculos escuros; legendas legíveis",
+        "personagens": "TEO_R6 e BIA iguais ao registro; novos: PAI, JORGE, ROSA, CHEFE, GUARDA, FUNC, IG1-3",
+        "vozes": "Piper: Téo, Bia, Jorge (novo). Gancho com a voz do Téo: créditos ElevenLabs acabaram (59 caracteres livres)",
+        "narracao": "transcrição do áudio final confere com o roteiro",
+        "musica": "piano do dono, abertura média 2,5 s e baixinho depois (~-44 LUFS sozinho)",
+        "quadros_piscando_consertados": 4,
+        "problemas": "duração curta (65 s) para o formato; nota do viral predictor 52 (<60) por ser parte de série"
+      }
     }
   ],
   "vozes": {
@@ -323,7 +375,8 @@
     "sinal_poco": "SOM-ASSINATURA original: 3d/audio/poco-sinal-oi.wav (bipe 1046 Hz, código OI = 3 longas + 2 curtas, eco curto), gerado em ep_poco/som.py",
     "vicente": "Piper faber 0.88 + ffmpeg asetrate=22050*0.92,aresample=22050,atempo=1.06,vibrato=f=4:d=0.06",
     "dona_vagao4": "Piper faber 0.88 + ffmpeg asetrate=22050*1.09,aresample=22050,atempo=0.92",
-    "apito_trem": "SOM-ASSINATURA original: 3d/audio/trem-apito.wav (acorde lá-dó#-mi com sopro, 2 toques), gerado em ep_trem/som.py"
+    "apito_trem": "SOM-ASSINATURA original: 3d/audio/trem-apito.wav (acorde lá-dó#-mi com sopro, 2 toques), gerado em ep_trem/som.py",
+    "jorge": "Piper faber 0.88 + ffmpeg asetrate=22050*0.86,aresample=22050,atempo=1.12 (Seu Jorge, Cidade dividida)"
   },
   "elenco": {
     "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",
@@ -337,7 +390,8 @@
     "modelo2_poco": "Modelo 2 (CharR6) em src/eps/Poco.tsx: TEO_R6; LILI (irmã do Téo, escala 0,72, pele #b9774f, pijama rosa #e86a9a listrado #f8d0e0, coque); ZEZE (vovó do andar 27, pele #e3b48f, cardigã lilás #8a6ab8, avental #d8c8a8, coque branco); BIA R6 (jaqueta verde #3fa34d com zíper, tranças); OSMAR R6 (camisa azul listrada, boné #22305a, nariz branco de protetor); VIZ1–VIZ4 moradores",
     "vicente": "VICENTE (Modelo 2) em src/eps/trem_parts.tsx: R6, pele #e0b090, macacão azul #3a5a8a com alças #22324f, quepe #22324f, cabelo branco, crachá MAQ (maquinista do trem-que-nunca-para)",
     "dona_vagao4": "DONA (Modelo 2) em src/eps/trem_parts.tsx: R6, pele #d9a07a, casaco verde-água #2f8a7a, cabelo grisalho chanel #a8a8b0",
-    "bia_r6": "BIA (Modelo 2) em src/eps/Poco.tsx e trem_parts.tsx: R6, jaqueta verde #3fa34d, tranças"
+    "bia_r6": "BIA (Modelo 2) em src/eps/Poco.tsx e trem_parts.tsx: R6, jaqueta verde #3fa34d, tranças",
+    "cidade_dividida": "Modelo 2 em src/eps/divida_parts.tsx: PAI do Téo (pele #9a5f3a, camisa branca, avental #e85d3a, bigode); JORGE (pele #e3b48f, camisa xadrez vermelha #b8282a/#1f2a5a, careca); ROSA mãe da Bia (pele #7a4a2e, jaleco branco, crachá DRA, coque); CHEFE do Conselho (terno cinza #6a6a72, gravata #7a1a1a, óculos escuros, cabelo grisalho); GUARDA (verde-oliva #3a4a3a, quepe); FUNC do guichê (azul #5a6a8a, crachá CONS); IG1–IG3 moradores do Lado Igual (roupa bege #b8ad94); BIA e TEO_R6 iguais"
   },
   "em_breve": [
     {

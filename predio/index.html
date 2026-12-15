@@ -620,6 +620,15 @@ const BOARD={atualizado:'2026-12-12',producoes:[
  {tipo:'3d',data:'2026-12-13',post:'21:52',titulo:'Nessa cidade, o seu vagão é decidido pela nota',cenario:'trem',
   elenco:[TEO_LOOK,{nome:'Bia',shirt:'#3fa34d',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['trancas']},{nome:'Maquinista',shirt:'#34495e',pants:'#2c3e50',hair:'#dddddd',skin:'#e3b48f',acc:['cap','bigode'],capColor:'#22305a'},{nome:'Colega',shirt:'#e74c3c',pants:'#2c3e50',hair:'#2b1a0e',skin:'#c68a5a'}],
   falas:[['Téo','Nessa cidade… nada é normal.'],['Téo','A porta apitou vermelho.'],['Bia','Caí pro último vagão por meio ponto!'],['Maquinista','Eu nunca aprendi a frear…']]},
+ {tipo:'3d',data:'2026-12-15',post:'21:52',titulo:'Nessa cidade, um muro separa dois sistemas · Parte 1/3',cenario:'cidade',
+  elenco:[TEO_LOOK,{nome:'Bia',shirt:'#3fa34d',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['trancas']},{nome:'Pai do Téo',shirt:'#f4f1ea',pants:'#2c3e50',hair:'#2b1a0e',skin:'#d9a47a',acc:['chef','bigode']},{nome:'Seu Jorge',shirt:'#b03a2e',pants:'#34495e',hair:'#d9a47a',skin:'#d9a47a'}],
+  falas:[['Téo','Nessa cidade, uma linha amarela dividiu tudo ao meio.'],['Téo','E a minha melhor amiga ficou do outro lado.'],['Bia','Aqui ninguém paga médico, Téo!'],['Seu Jorge','E agora? Quem me ajuda?'],['Bia','Negado. Porque já existe a Padaria Número Três.']]},
+ {tipo:'3d',data:'2026-12-16',post:'21:52',titulo:'Nessa cidade, a promessa virou outra coisa · Parte 2/3',cenario:'cidade',
+  elenco:[TEO_LOOK,{nome:'Bia',shirt:'#3fa34d',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['trancas']},{nome:'Pai do Téo',shirt:'#f4f1ea',pants:'#2c3e50',hair:'#2b1a0e',skin:'#d9a47a',acc:['chef','bigode']},{nome:'Chefe do Conselho',shirt:'#7f8c8d',pants:'#4d5656',hair:'#111111',skin:'#e0b08a',acc:['oculos']}],
+  falas:[['Téo','Vinte anos depois, os dois lados viraram o contrário do que prometeram.'],['Téo','O pastel do meu pai virou trinta lojas.'],['Bia','Sapato tem dois modelos: o marrom e o marrom.'],['Téo','Começaram a construir um muro.']]},
+ {tipo:'3d',data:'2026-12-17',post:'21:52',titulo:'Nessa cidade, o muro só tinha um lado · Parte 3/3',cenario:'cidade',
+  elenco:[TEO_LOOK,{nome:'Bia',shirt:'#3fa34d',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['trancas']},{nome:'Dona Rosa',shirt:'#ffffff',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['jaleco']},{nome:'Chefe do Conselho',shirt:'#7f8c8d',pants:'#4d5656',hair:'#111111',skin:'#e0b08a',acc:['oculos']}],
+  falas:[['Téo','Nessa cidade, o muro tinha guarda de um lado só.'],['Téo','Mas a gente podia reclamar.'],['Bia','Téo, aqui a gente ganhou igualdade.'],['Téo','E você? Morava em qual lado?']]},
  {tipo:'exp',data:'2026-12-14',post:'17:52',titulo:'Téo Explica · tema da semana',cenario:'greenscreen',elenco:[TEO_LOOK],falas:[['Téo','Como isso funciona? Eu te explico!']]},
 ]};
 const SUBT={civilizacao:'Civilização',e_se:'E se…?',explicativo:'Explicativo 2D',especial:'Especial',unica:'Conto'};
@@ -1693,9 +1702,11 @@ function setLive(state,msg){
   liveTxt.textContent=msg||(state==='on'?'Ao vivo':state==='err'?'Sem conexão agora · usando horários fixos':'Ao vivo indisponível aqui · usando horários fixos');
 }
 function agentOf(t){return CANAL_AGENTS.find(a=>(a.trigs||[]).includes(t));}
+const ONEOFF3D=t=>('cron_expression' in t)&&!t.cron_expression&&/Produzir|Publicar/i.test(t.name||'')&&!/Explica|Conto|Fábrica|2D|Vlog/i.test(t.name||'');
+function fitsAgent(a,t){if(ONEOFF3D(t))return a.nome===(/Publicar/i.test(t.name)?'Publicador Téo 3D':'Produtor Téo 3D');return (MATCH[a.nome]||[]).some(r=>r.test(t.name||''));}
 function onTriggers(all){
-  LIVE.trig=all;LIVE.at=Date.now();
-  for(const a of CANAL_AGENTS){const rx=MATCH[a.nome]||[];a.trigs=all.filter(t=>t.enabled&&rx.some(r=>r.test(t.name)));a._steps=undefined;}
+  all=all.filter(t=>!('cron_expression' in t)||/@mundoemhistorias|Quadro do set/i.test(t.name||''));LIVE.trig=all;LIVE.at=Date.now();
+  for(const a of CANAL_AGENTS){a.trigs=all.filter(t=>t.enabled&&fitsAgent(a,t));a._steps=undefined;}
   // evento mais recente para o letreiro
   let ev=[];
   for(const t of all){const r=t.last_run;if(!r||!r.fired_at)continue;const who=(agentOf(t)||{}).nome||short(t.name);
@@ -1735,7 +1746,11 @@ async function startLive(){
         if(!elenco.length&&typeof d.elenco==='string')elenco=d.elenco.split(';').map(x=>x.trim().split(/\s+/)[0]).filter(Boolean).slice(0,4).map(n=>lookFor(n[0]+n.slice(1).toLowerCase()));
         prods.push({tipo:isConto(d)?'conto':'2d',subtipo:isConto(d)?null:(d.subtipo||null),data:d._day,post:d.horario,titulo:d.titulo+(d.parte&&d.tipo!=='unica'?' · Parte '+d.parte:''),cenario:cen((d.historia||'')+' '+d.titulo),elenco,falas,_d:d});}
       const e3=await get('3d/estado3d.json');const old3=BOARD.producoes.find(e=>e.tipo==='3d');const oldx=BOARD.producoes.find(e=>e.tipo==='exp');
-      if(old3){const n=nextStart(byName('Publicador Téo 3D').userData.agent.turnos);prods.push(Object.assign({},old3,{titulo:(e3&&e3.titulo)||old3.titulo,data:n?spDate(new Date(n)):old3.data,falas:old3.falas}));}
+      if(old3){const B3=BOARD.producoes.filter(e=>e.tipo==='3d');const tpd=(e3&&e3.titulo_por_data)||{};const SE=(e3&&e3.serie_especial&&e3.serie_especial.partes)||{};const tot=Object.keys(SE).length;
+        const n=nextStart(byName('Publicador Téo 3D').userData.agent.turnos);const days=new Set(Object.keys(SE).filter(d=>d>=today));if(n)days.add(spDate(new Date(n)));
+        for(const day of [...days].sort()){const tp=tpd[day];const fromB=B3.find(e=>e.data===day);const base=fromB||B3.find(e=>!/Parte \d/.test(e.titulo))||old3;const m=tp&&/-p(\d+)$/.exec(tp.slug||'');
+          const tit=tp&&tp.titulo?tp.titulo+(m&&SE[day]?' · Parte '+m[1]+(tot?'/'+tot:''):''):(fromB?fromB.titulo:(e3&&e3.titulo)||base.titulo);
+          prods.push(Object.assign({},base,{titulo:tit,data:day}));}}
       if(oldx)prods.push(oldx);
       if(prods.length){BOARD.producoes=prods;BOARD.atualizado=today;LIVE.boardLive=true;}
       // turnos pela agenda + arquivos (nomes no formato das tarefas)
@@ -1761,6 +1776,9 @@ async function startLive(){
           const nx=Date.parse(t.next_run_at);if(nx&&nx<=now){const dur=durOf(t.name)*60000;x.last_run={fired_at:t.next_run_at,finished_at:now-nx>dur?new Date(nx+dur).toISOString():null,status:'SUCCESS'};
             const fut=T.filter(y=>y.name&&y._st>now&&(MATCH[Object.keys(MATCH).find(k=>(MATCH[k]||[]).some(r=>r.test(t.name)))]||[]).some(r=>r.test(y.name))).sort((a,b)=>a._st-b._st)[0];x.next_run_at=fut?fut.start:null;}
           return x;});}
+      if(!real&&D&&Array.isArray(D.triggers)){for(const t of D.triggers){if(t.enabled===false)continue;
+          if(!t.cron_expression&&t.next_run_at&&Date.parse(t.next_run_at)>now)all.push({name:t.name,enabled:true,next_run_at:t.next_run_at,last_run:null,cron_expression:''});
+          const r=t.last_run;if(r&&r.fired_at&&!r.finished_at&&now-Date.parse(r.fired_at)<4*36e5){const x=all.find(y=>Object.values(MATCH).some(L=>L.some(rx=>rx.test(t.name)&&rx.test(y.name))));if(x)x.last_run=r;else all.push({name:t.name,enabled:true,next_run_at:null,last_run:r,cron_expression:t.cron_expression||''});}}}
       onTriggers(real||all);LIVE.realTrig=!!real;
       {const lp=fab.filter(f=>f.publicado&&f.publicado.em).sort((a,b)=>Date.parse(b.publicado.em)-Date.parse(a.publicado.em))[0];LIVE.lastPub=lp?{titulo:lp.titulo,em:lp.publicado.em}:null;}
       const last=fab.filter(f=>f.publicado&&f.publicado.em).sort((a,b)=>Date.parse(b.publicado.em)-Date.parse(a.publicado.em))[0];

@@ -172,6 +172,14 @@ O dono definiu dois modelos para o Téo 3D. Antes de produzir, veja em 3d/estado
 - F6. A fila e os novos filmes ficam em 3d/historias/fila/filmes-modelo2.md; quando a fila baixar de 3, a produção busca filmes novos e só acrescenta os que passam em F1–F5.
 
 ## TÉO EXPLICA — vídeo explicativo semanal (dono, 11/12/2026; segunda 17:52)
+> E0 — FORMATO MURALHA (dono, 14/12/2026, depois do 1º Téo Explica "elevador" ter 114 views, pulo 34%, tempo médio 12,6 s de 144 s, contra 1.329 do Especial da Muralha com o Téo, 39 s, pulo 25%). VALE POR CIMA de E2, E7, E8, E10, E14, E17 e E22:
+> - DURAÇÃO 40–60 s (110–170 palavras), nunca mais. Só os 3–4 elos mais surpreendentes da corrente; o resto fica de fora.
+> - ABERTURA = O FATO CHOCANTE em 0,0 s, dito pelo Téo e escrito grande, com a imagem acontecendo: "O cabo do elevador arrebentou… e ele não caiu." / "A Muralha foi colada com… arroz?". Nada de pergunta de aula ("Como um ___ consegue ___?") nem "se você fizesse o jeito óbvio" na 1ª frase.
+> - Depois: "Sabe por quê?" e a corrente curta (explicação leiga → termo técnico no cartão amarelo), plano novo a cada 1–2 s.
+> - RECAP de UMA frase (3–5 s) que volta ao fato da abertura, sem montagem longa e sem "PARABÉNS". Chamada final curta: "Segue que sexta tem outra." (sem as duas palavras para comentar).
+> - Capa e 1ª linha da legenda = o fato chocante com "…?" (ex.: "O cabo arrebentou… e o elevador não caiu? 🛗"), não "Como funciona".
+> - Continua valendo: pesquisa e números conferidos (E18), termo depois da explicação (E19), Téo aparecendo e narrando, música MC808, REGRA EXPLICADA ANTES e E15 (medir o recap).
+
 Pedido do dono: "um horário por semana faça vídeos explicativos assim detalhados e com uma música bem legal" (2 referências: um porta-aviões e uma casa sendo construída, em 3D, explicados passo a passo). Ele escolheu: SEGUNDA 17:52 (no lugar do 2D), 3D COM O TÉO EXPLICANDO, e a MÚSICA ELE MANDA. Como sempre, das referências só sai a técnica: NUNCA fazer porta-aviões nem construção de casa, nem copiar frases, números ou cenas delas.
 - E1. TEMA: "como funciona" algo real que todo mundo vê e ninguém sabe explicar (elevador, avião decolando, hidrelétrica, metrô, submarino, prédio no vento, descarga, geladeira, semáforo, freio do carro, ponte estaiada, foguete...). FATOS REAIS: confira na web (WebSearch) cada número e cada nome técnico antes de escrever; nada inventado. Registre as fontes em 3d/explica/<slug>.md. Nunca repita tema (3d/estado3d.json > explicativos).
 - E2. ABERTURA (0,0 s): "Se você [fizesse o jeito óbvio], [dá errado de um jeito concreto, com número]." Ex. de forma: "Se você ___, ia precisar de ___ metros." Mostrado na tela com o fracasso acontecendo (cai, tomba, afunda, de um jeito leve e engraçado).
@@ -208,6 +216,12 @@ Pedido do dono: "um horário por semana faça vídeos explicativos assim detalha
 - Capa: o Téo + o objeto grande + "COMO FUNCIONA" pequeno e o nome do objeto GRANDE (ex.: "O ELEVADOR"), tudo dentro da faixa central 1080x1440. Legenda: linha 1 = a pergunta ("Como um ___ consegue ___?"), uma linha "Manda pra quem...", #comofunciona #curiosidades #animacao3d.
 
 ## VLOG DO PRÉDIO — toda segunda 12:52 (dono, 13/12/2026)
+> V0 — O VLOG VIRA HISTÓRIA (dono, 14/12/2026, depois de 3 vídeos de bastidores fracos: tour 13/12 172 views, pulo 46%; vlog 14/12 122 views, pulo 42%, 11,8 s). VALE POR CIMA de "Formato", "Conteúdo da semana" e "CONVERSAR" abaixo:
+> - Toda segunda é uma HISTÓRIA CURTA do Téo (60–90 s, Modelo 1, mesmo nível dos Téo 3D) que SE PASSA dentro do prédio, com os agentes como personagens: um problema com algo em jogo na 1ª frase ("O agente das respostas sumiu… e o vídeo de hoje sai em 10 minutos."), escalada, virada e final feliz. Segue a Estrutura e a REGRA EXPLICADA ANTES (quem são os agentes e o que é o prédio, em meia frase).
+> - Não é tour, não é bastidor narrado, não é selfie de vlog, não fala de views nem de "IA que trabalha pra mim" no começo.
+> - "Link na bio" só no FINAL, natural, ligado à história ("quer ver ele trabalhando agora? Link na bio") + letreiro "LINK NA BIO" nos últimos 2 s.
+> - Reaproveita os cenários do prédio (Predio.tsx) e as vozes dos agentes; tema escolhido na segunda, nunca repetido.
+
 Pedido do dono: "uma vez por semana tenha um vlog: o Téo passa, anda e coloca sempre link na bio", para atrair gente para o link (hoje o Prédio Claude; depois o curso de como fazer vídeos com IA). O 1º vlog é o "Tour no Prédio Claude" (videos/especiais/predio-claude.mp4, aprovado pelo dono em 13/12).
 - Base de código: src/eps/Predio.tsx (cenários prontos: fachada, recepção, elevador, 6º andar com as 6 salas, TV ao vivo, sala de descanso, set) e 3d/ep_predio/ (falas.py, voz.py, tempos.py, som.py). Copie para src/eps/Vlog<AAAAMMDD>.tsx e 3d/ep_vlog_<AAAAMMDD>/ e troque só falas, rota e planos. NUNCA construa cenários do zero.
 - Formato: Téo de blocos (TEO_R6) filmando em selfie com o celular (braço aparecendo, tremidinho de mão, viradas de câmera com "whip"), interface REC + etiqueta de andar, legenda de UMA palavra. 60–90 s. Voz do Téo no Piper (sem ElevenLabs). Piano do canal.

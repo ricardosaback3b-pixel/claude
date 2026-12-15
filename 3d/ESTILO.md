@@ -1,3 +1,5 @@
+> VIRAL PREDICTOR OBRIGATÓRIO (dono, 15/12/2026; vale para TODO vídeo, em QUALQUER tarefa que produz ou revisa vídeo: Téo 3D, Téo Explica, vlog, contos, civilizações, especiais, séries 2D): antes de marcar um vídeo "aprovado", rode a skill `skills/viral-predictor/` do jeito descrito em skills/MAPA-SKILLS.md > "Higgsfield" > "VIRAL PREDICTOR INDEPENDENTE" (nota 0–100 por fator, calibrada com os números reais da conta; abaixo de 60 refaz a abertura e dá a nota de novo, no máximo 1 refação). Registre "viral_predictor" no item/ficha e cite a nota no resumo. Isto é ALÉM da nota de viralidade própria de cada tarefa, não no lugar dela. Se a Higgsfield estiver conectada, rode também o Virality Predictor dela.
+
 > SKILLS (dono, 13/12/2026): antes de começar, leia `skills/MAPA-SKILLS.md` e use as skills da seção da sua tarefa e do tipo de vídeo. Ele manda por cima de listas de skills mais antigas.
 
 > Leia também `skills/VIRAL.md` (as partes mais virais de todas as ferramentas, dono 11/12/2026).

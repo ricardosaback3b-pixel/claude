@@ -56,6 +56,7 @@
     <button class="btn on" data-mode="predio">▦ Prédio</button>
     <button class="btn" data-mode="corte">◈ Corte 3D</button>
     <button class="btn" data-mode="passeio">↗ Passeio</button>
+    <button class="btn" id="mudBtn">📋</button>
     <button class="btn" id="menuBtn">≡</button>
   </div>
   <div id="floorTag"></div>
@@ -1285,6 +1286,12 @@ function buildMenu(){
   menu.querySelectorAll('.f').forEach(el=>el.onclick=()=>{menu.style.display='none';setFloor(+el.dataset.i);});
 }
 document.getElementById('menuBtn').onclick=()=>{menu.style.display=menu.style.display==='block'?'none':'block';};
+/* mural de mudanças (predio/mudancas.json) */
+document.getElementById('mudBtn').onclick=async()=>{
+  let L=null;for(const u of ['https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/predio/mudancas.json?t='+Date.now(),'mudancas.json']){try{const r=await fetch(u,{cache:'no-store'});if(r.ok){L=await r.json();break;}}catch(e){}}
+  const it=(L&&L.mudancas)||[];
+  body.innerHTML='<h3>📋 Mural de mudanças</h3><div class="role">Cronograma, horários e regras da fábrica</div><div style="max-height:55vh;overflow:auto">'+(it.length?it.map(m=>`<div class="row"><span>${esc(m.data)}${m.tipo?' · '+esc(m.tipo):''}</span><br>${esc(m.texto)}</div>`).join(''):'<div class="row">Nenhuma mudança registrada ainda.</div>')+'</div>';
+  sheet.classList.add('show');};
 
 /* ficha do agente */
 const sheet=document.getElementById('sheet'),body=document.getElementById('sheetBody');

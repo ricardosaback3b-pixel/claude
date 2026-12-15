@@ -7,7 +7,7 @@ Vale para todos os kits de `skills/` (zach-d-films, minecraft, low-poly, kurzges
 ## 0. O QUE FUNCIONA EM CADA CATEGORIA (dono, 11/12: "tem coisas que funcionam em categorias, em outras não; veja qual funciona e qual não")
 Legenda: ✅ funcionou NA CONTA nesta categoria · ❌ não funcionou nesta categoria · ⚖️ neutro ou misto · 🧪 sem dado ainda nesta categoria (vem de referência ou de outra categoria: usar como TESTE e medir) · — não se aplica.
 Regra de uso: aplique os ✅ da categoria; nunca use os ❌ dela; no máximo 2 itens 🧪 por vídeo, registrados na ficha em "testes" para a análise da noite medir. Um ✅ de uma categoria NÃO vale automaticamente para outra: lá ele é 🧪 até ter dado.
-Dados até 13/12/2026, 23:23 (APRENDIZADOS.md). A análise da noite atualiza esta tabela por categoria.
+Dados até 14/12/2026, 23:23 (APRENDIZADOS.md). A análise da noite atualiza esta tabela por categoria.
 
 | Técnica | Téo 3D (história) | Séries 2D (partes) | Conto | Civilização 2D | E se / Explicativo 2D / Especial | Téo Explica |
 |---|---|---|---|---|---|---|
@@ -17,10 +17,10 @@ Dados até 13/12/2026, 23:23 (APRENDIZADOS.md). A análise da noite atualiza est
 | Bordão/som-assinatura em 0,0 s | ⚖️ (HUSS!: menor pulo, 20,8%, mas tempo médio 42 s; Poço 24h: pulo 27,7%, 316 views, sem ganho) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
 | Tema leve x poderes | ⚖️ (rendem igual; a premissa + Téo é o que segura) | — | ✅ leve | — | — | — |
 | Duração acima de ~105 s | ❌ (não aumenta o tempo assistido; teto ~60 s) | — | ⚖️ (conto de ~96 s foi bem) | 🧪 | — | 🧪 |
-| Modelo 2 (filme tenso, luz de cinema, CharR6) | ⚖️ (Poço 322 x Trem parcial ~1h30: 617 views, pulo 13,4%, o menor da conta; fechar com 24h) | — | — | — | — | — |
-| Mundo que não faz sentido / furo óbvio sem resposta | ❌ (Poço da Luz flopou) | 🧪 | — | ❌ (regra criada por isso) | — | — |
+| Modelo 2 (filme tenso, luz de cinema, CharR6) | ⚖️ (Trem 24h: 1.505, pulo 21,5%, 3 salvos = na mediana do 3D; Poço 322 → depende da história, n=2) | — | — | — | — | — |
+| Mundo que não faz sentido / furo óbvio sem resposta | ❌ (Poço da Luz 322 x Trem 1.505 no mesmo Modelo 2) | 🧪 | — | ❌ (regra criada por isso) | — | — |
 | Pergunta no meio do vídeo | ⚖️ (Poço 24h: pulo 27,7%, 0 comentários, n=1) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
-| Re-gancho aos 40–45 s | 🧪 (Trem 13/12 parcial ~1h30: 44,7 s médio; fechar com 24h) | — | 🧪 | ⚖️ (Hotel Estrela 24h: 29,8 s de 87 s = 34%, n=1) | 🧪 | 🧪 |
+| Re-gancho aos 40–45 s | ⚖️ (Trem 24h: 53,5 s de 120 s = 45%, não passou do teto de ~58 s; n=1) | — | 🧪 | ⚖️ (Hotel Estrela 24h: 29,8 s de 87 s = 34%, n=1) | 🧪 | 🧪 |
 | Final em loop | ⚖️ (neutro) | — | 🧪 | 🧪 | 🧪 | 🧪 |
 | Mistério pessoal/família | 🧪 | ✅ (Último Ônibus: menor pulo das séries) | ✅ (A Carta) | 🧪 | — | — |
 | Votação A/B ou por palavra | — | ❌ (0–4 votos) | — | — | — | — |
@@ -32,8 +32,9 @@ Dados até 13/12/2026, 23:23 (APRENDIZADOS.md). A análise da noite atualiza est
 | "Manda pra quem…"/pedido de envio | ❌ (quase 0 envios) | ❌ | ❌ | 🧪 | 🧪 | 🧪 |
 | Hashtags/palavras de busca na legenda | 🧪 | ⚖️ (sem ganho, n=1) | 🧪 | 🧪 | 🧪 | 🧪 |
 | Explicação leiga → termo técnico → "Mas…" + rebobinar | — | — | — | — | 🧪 (referências do dono) | 🧪 (referências do dono) |
-| Construção bloco por bloco (Minecraft) | — | — | — | — | 🧪 | — |
-| Téo narrando/aparecendo em vídeo de outro formato | ✅ | 🧪 | 🧪 | 🧪 | 🧪 (Muralha COM o Téo 1.323 em ~8h x SEM o Téo 247; parcial, fechar com 24h) | ✅ (formato) |
+| Construção bloco por bloco (Minecraft) | — | — | — | — | ✅ n=1 (Muralha 1.191–1.329 views, ~9x a mediana 2D; pulo 18,9–25,3%) | — |
+| Bastidores / tour / vlog do Prédio | — | — | — | — | 🧪 (tour 13/12: 179, pulo 44,8%; vlog 14/12 parcial ~7h: 122, pulo 42%) | — |
+| Téo narrando/aparecendo em vídeo de outro formato | ✅ | 🧪 | 🧪 | 🧪 | ⚖️ (Muralha 24h+: COM o Téo 1.329, pulo 25,3% x SEM o Téo 1.191, pulo 18,9%; ~1,1x) | ✅ (formato) |
 | TikTok: 1º quadro com regra escrita + movimento | 🧪 (perde ~50% até 3 s; mudança em teste) | — | — | — | — | 🧪 |
 
 ## 1. Os 3 primeiros segundos (onde a conta mais perde gente)

@@ -359,7 +359,21 @@
     "problemas": "duração curta (65 s) para o formato; nota do viral predictor 52 (<60) por ser parte de série"
    },
    "media_id": "18085380170379646",
-   "publicado_em": "2026-12-15T21:55:00-03:00"
+   "publicado_em": "2026-12-15T21:55:00-03:00",
+   "youtube": {
+    "id": "U2PPZZtw-II",
+    "url": "https://www.youtube.com/watch?v=U2PPZZtw-II",
+    "status": "publicado",
+    "postado_em": "2026-12-15T21:02:00-03:00"
+   },
+   "tiktok": {
+    "id": null,
+    "metricool_id": 470420244,
+    "status": "agendado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-15T22:01:00-03:00",
+    "video": "videos/teo3d/cidade-dividida-p1-tiktok.mp4"
+   }
   }
  ],
  "vozes": {

@@ -999,13 +999,13 @@
    }
   ],
   "vozes": {
-   "e_se": "kokoro:mix:pm_alex*0.6+pm_santa*0.4",
+   "e_se": "voz do Téo: piper faber --length-scale 0.88 (desde 16/12/2026)",
    "explicativo": "kokoro:pf_dora",
    "especial": "kokoro:pm_santa"
   },
   "elenco": {
    "especial": "Minecraft: sem apresentador na tela (só a construção em blocos e o narrador fora de cena, kokoro:pm_santa). Low-poly: definir na 1ª vez.",
-   "e_se": "sem apresentador na tela; narrador fora de cena (kokoro:mix:pm_alex*0.6+pm_santa*0.4); boneco de teste do kit zach-d-films (makeHuman) com macacão laranja e capacete branco, sem nome, sempre igual; quando precisa de um cientista: o mesmo boneco do kit com jaleco branco, calça azul, botas pretas, cabelo castanho com topete (sem nome, sempre igual)"
+   "e_se": "desde 16/12/2026 (dono): o TÉO (visual original, Modelo 1 do motor 3d/) é protagonista e apresentador; outras pessoas só do elenco do Modelo 1; PROIBIDO o boneco de teste makeHuman do zach-d-films (macacão laranja/capacete branco). Ver AGENTE.md > \"E se…? com o Téo\"."
   },
   "proximo_especial": "low-poly (20/12)"
  }

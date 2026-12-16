@@ -68,7 +68,7 @@ Este arquivo MANDA por cima de qualquer lista de skills/kits mais antiga (AGENTE
 | Tipo | Skill | Quando |
 |---|---|---|
 | Civilização 2D, Conto, Parte final de série | motor 2D da fábrica + `kokoro-tts` | sempre |
-| E se…? | `zach-d-films` (padrão) | alterne com `historias-3d-curtas` (cabeças brancas inexpressivas, cenários 3D iluminados) a cada 3º E se, para variar |
+| E se…? | motor `3d/` (Modelo 1) com o Téo + `remotion-best-practices`; do `zach-d-films` só as ideias de efeito | sempre (dono, 16/12/2026). Nunca `makeHuman` nem as cabeças brancas do `historias-3d-curtas` |
 | Explicativo 2D | `kurzgesagt` (ciência, espaço, natureza) · `stick-figure` (dia a dia, corpo, dinheiro, história) · `explainroo` (como funciona, diagramas) · `minecraft` (construção de coisas quadradas) | alterne como já está no AGENTE.md |
 | Explicativo com números, gráficos, física ou passo a passo de cálculo | `manim-video` | quando o tema for mais de conta/gráfico do que de objeto |
 | Explicativo "por dentro de um objeto" | `lemo-opuscar`, estilo Exploded Teardown | quando o tema for desmontar um aparelho/objeto peça por peça |

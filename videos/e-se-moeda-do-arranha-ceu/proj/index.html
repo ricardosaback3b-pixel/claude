@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>zach-d-films</title>
+<style>
+  @font-face { font-family: 'Cap'; src: url('node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2') format('woff2'); font-weight: 700; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 720px; height: 1280px; }
+  canvas { display: block; }
+  #cap {
+    position: absolute; left: 0; right: 0; top: 968px; text-align: center;
+    font: 700 46px/1.1 'Cap', sans-serif; color: #fff; letter-spacing: -0.3px;
+    text-shadow: 0 0 2px rgba(0,0,0,.55), 0 3px 10px rgba(0,0,0,.55), 0 0 22px rgba(0,0,0,.25);
+    -webkit-text-stroke: 0.6px rgba(0,0,0,.25);
+  }
+  #ov { position: absolute; inset: 0; pointer-events: none; font-family: 'Cap', sans-serif; font-weight: 700; }
+  #ov .o { position: absolute; transform-origin: center; text-align: center; }
+  .big { white-space: nowrap; color: #fff; font-size: 62px; line-height: 1.02; letter-spacing: -1px; -webkit-text-stroke: 3px #111; paint-order: stroke fill; text-shadow: 0 6px 0 #111, 0 10px 24px rgba(0,0,0,.45); }
+  .big b { color: #ffd21f; }
+  .tag { background: #fff; color: #111; border: 5px solid #111; border-radius: 18px; padding: 10px 22px; font-size: 38px; box-shadow: 0 8px 0 #111; white-space: nowrap; }
+  .tag.red { background: #e5262e; color: #fff; }
+  .tag.blue { background: #2563eb; color: #fff; }
+  .card { white-space: nowrap; background: #ffd21f; color: #111; border: 6px solid #111; border-radius: 20px; padding: 16px 26px; font-size: 60px; line-height: 1.0; box-shadow: 0 10px 0 #111; }
+  .hand { color: #ffd21f; font-size: 44px; -webkit-text-stroke: 2px #111; paint-order: stroke fill; transform: rotate(-6deg); }
+  #fade { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; }
+  #hud { position: fixed; left: 730px; top: 10px; color: #aaa; font: 13px monospace; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "./node_modules/three/build/three.module.js",
+  "three/addons/": "./node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="stage"><div id="ov"></div><div id="fade"></div><div id="cap"></div></div>
+<div id="hud"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

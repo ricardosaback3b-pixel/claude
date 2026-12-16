@@ -1,0 +1,5 @@
+node_modules
+silent*.mp4
+seg*.mp4
+audio/*.wav
+stills/

@@ -4,7 +4,7 @@
  "tipo": "unica",
  "subtipo": "e_se",
  "skill": "zach-d-films",
- "status": "planejada",
+ "status": "produzida",
  "estilo": "zach-d-films (3D cartoon em código)",
  "tema": "velocidade terminal: moeda solta do alto de um arranha-céu",
  "personagens": {},
@@ -14,7 +14,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "planejada",
+   "status": "produzida",
    "ficha": "fabrica/2026-12-16/1752.json",
    "planos": [
     {

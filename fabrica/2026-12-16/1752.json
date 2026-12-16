@@ -1,7 +1,7 @@
 {
  "data": "2026-12-16",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "criado_em": "2026-12-16T00:55:00Z",
  "horario": "17:52",
  "historia": "e-se-moeda-do-arranha-ceu",
@@ -72,14 +72,14 @@
  "comentario_destaque": null,
  "faixa_final": false,
  "v14": "formato novo: V14 não listada para E se; sem balão",
- "contexto_antes_do_pedido": "sem pedido de interação; só 'Manda pra quem...' na última frase (~35 s de ~37 s)",
+ "contexto_antes_do_pedido": "sem pedido de interação; só \"Manda pra quem...\" em ~35 s de 38,4 s",
  "skills": [
   "zach-d-films",
   "gsap-core (textos/velocímetro)",
   "kokoro-tts",
   "video-making"
  ],
- "viral_predictor": "pendente (Produção/QC rodam skills/viral-predictor antes de aprovar)",
+ "viral_predictor": "pendente (QC)",
  "pre_roteiro": {
   "planos": [
    {
@@ -164,7 +164,26 @@
    "resumo": "E se você soltasse uma moeda do alto de um arranha-céu? O ar trava a moeda em ~40 km/h: ela chega como um peteleco.",
    "legenda": "E se você soltasse uma moeda do alto de um arranha-céu? 🪙\nO ar faz uma coisa que quase ninguém sabe…\n\nManda pra quem jurava que a moeda furava a cabeça 😅\n\nSegue @mundoemhistorias: E se…? novo toda semana\n\n#ese #curiosidades #fisica",
    "palavras": 126,
-   "planos": 12
+   "planos": 13,
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/e-se-moeda-do-arranha-ceu/e-se-moeda-do-arranha-ceu.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/e-se-moeda-do-arranha-ceu/capa.jpg",
+   "duracao": 38.4,
+   "roteiro": "E se você soltasse uma moeda do alto de um arranha-céu? Muita gente acha que ela chega lá embaixo como uma bala. Mas o ar não deixa. Depois de uns quinze metros caindo, ela para de acelerar. Isso tem nome: velocidade terminal. Uma gota de chuva grande trava em uns trinta e seis quilômetros por hora. Uma moeda pequena, em uns quarenta. Um paraquedista de barriga pra baixo, em uns duzentos e dezesseis. A moeda é leve e chata. Ela gira feito folha, e o ar freia. Um físico americano testou: a moeda quicou no rosto dele. E nem doeu. Resposta: parece um peteleco na testa. Mas, por via das dúvidas, não jogue nada da janela. Manda pra quem jurava que a moeda furava a cabeça.",
+   "skill": "zach-d-films"
   }
- }
+ },
+ "produzido_em": "2026-12-16T15:35:00-03:00",
+ "anteriormente": false,
+ "regras_virais": "formato E se (regras de séries não se aplicam): pergunta + texto GRANDE \"MOEDA DO 100º ANDAR?\" e moeda já caindo em 0,0 s; \"Mas\" com dip to black; escalada 36→40→216 km/h com velocímetro e barras; resposta (peteleco) + aviso de segurança; \"Manda pra quem…\" no fim; legendas de 1–3 palavras com números em algarismos",
+ "estilo_v1_v7": "não se aplica (formato E se); V1 usado: cada número vira objeto na tela (régua 15 m, velocímetros, cartão VELOCIDADE TERMINAL, barras 36/40/216, placa NÃO JOGUE NADA DA JANELA)",
+ "producao": {
+  "skill": "zach-d-films (cópia do engine em videos/e-se-moeda-do-arranha-ceu/proj; kit intacto)",
+  "voz": "kokoro:mix:pm_alex*0.6+pm_santa*0.4 via tts.py (speed 1.12), 37,9 s",
+  "transcricao_conferida": "faster-whisper small: texto bate com o roteiro (whisper ouviu \"que colocou\" em \"quicou\" e \"doel\" em \"doeu\", erros comuns do modelo small; pronúncia ok nas demais)",
+  "musica": "piano do dono (tools/musica_fundo.py, abertura 2,5 s +12 dB, depois -40 LUFS ≈ 26 dB abaixo da voz); efeitos (whoosh nos cortes, pop nas etiquetas, ding no termo, tique no TRAVOU, toc na moeda) ~15 dB abaixo",
+  "loudness": "-14,2 LUFS",
+  "render": "GL=swiftshader, 30 fps, ~0,5 s/quadro (~10 min); plano do paraquedista re-renderizado e emendado (o boneco tinha ficado fora do quadro)",
+  "adereços_novos": "src/coinprops.js (moeda dourada com estrela em relevo, arranha-céu com janelas, cidade, gota, régua 15 m, linhas de vento, anéis de ar, setas PESO/AR); boneco de teste laranja com capacete branco e físico de jaleco branco (outfits dummy/jaleco em src/human.js da cópia); textos/velocímetros em HTML (OVERLAY em src/shots.js)"
+ },
+ "problemas": []
 }

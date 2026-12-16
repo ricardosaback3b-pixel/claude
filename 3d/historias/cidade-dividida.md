@@ -92,13 +92,15 @@ Legenda: "Capitalismo x comunismo: o que virou na prática 🧱 (Parte 2/3)" / "
 ---
 
 ## PARTE 3/3 (FINAL) — "Nessa cidade, o muro só tinha um lado" (qui 17/12, ~100–110 s, ~300 palavras)
+AJUSTES DO DONO PARA A P3 (16/12/2026, liberados por ele na conversa; base: retenção da P1): (1) abertura DE PERTO e JÁ EM MOVIMENTO, nada de plano parado de longe no 1º segundo; (2) ANTERIORMENTE mais curto (~3 s); (3) virada visual em ~44 s ("Eu olhei o muro"), onde a P1 perdeu mais gente no meio. Falas, história, elenco e equilíbrio entre os lados NÃO mudam (só a fala do ANTERIORMENTE foi encurtada, com o mesmo sentido).
+
 Capa: "PRA QUE LADO O POVO FUGIA?" + "PARTE 3/3 · FINAL" + o muro alto com a Bia em cima de uma escada.
 Legenda: "Capitalismo x comunismo: quem construiu o muro? 🧱 (Parte 3/3, final)" / "Manda pra quem discute isso no almoço de família" / "#historiacurta #animacao3d #nessacidade"
 
 | Fala | Cenário e objetos (D1) |
 |---|---|
-| Téo: "Nessa cidade, o muro tinha guarda de um lado só." | 0,0 s: muro alto de concreto com arame; câmera desliza: do Lado Livre ninguém vigia; do Lado Igual, torre de guarda com holofote; HUD "ANO 30" |
-| "Anteriormente: o Lado Igual prometeu igualdade, criou fila, uma elite, e levantou um muro." | ANTERIORMENTE (máx. 4 s): flashes da fila do pão, da loja "SÓ CONSELHO" e dos blocos subindo |
+| Téo: "Nessa cidade, o muro tinha guarda de um lado só." | 0,0 s: começa DE PERTO e já em movimento (como o rolo de tinta da P1): close do holofote da torre girando e varrendo o arame, com o som do motor; em ~1 s a câmera recua e desliza ao longo do muro alto de concreto: do Lado Livre ninguém vigia; do Lado Igual, a torre de guarda com o holofote; HUD "ANO 30" |
+| "Anteriormente: o Lado Igual criou fila, elite e um muro." | ANTERIORMENTE (máx. 4 s): flashes da fila do pão, da loja "SÓ CONSELHO" e dos blocos subindo |
 | "Ninguém pulava pra entrar no Lado Igual. Todo mundo tentava sair." | Do alto: escadas improvisadas, um balão caseiro, um túnel com terra saindo — todos do Lado Igual pro Livre; HUD "TENTATIVAS ▲" |
 | "Um muro que serve pra não deixar o próprio povo sair." | Close dos holofotes virados PRA DENTRO do Lado Igual |
 | "Do meu lado, também não era o paraíso." | Câmera vira pro Lado Livre |
@@ -114,7 +116,7 @@ Legenda: "Capitalismo x comunismo: quem construiu o muro? 🧱 (Parte 3/3, final
 | Bia: "Todo mundo igual na fila. Menos quem manda." | A fila do pão; o carro preto do Chefe passando ao lado |
 | Bia: "E ninguém pode dizer isso em voz alta." | Bia olhando pela janela pro holofote |
 | Bia: "Não conta pra ninguém que fui eu que escrevi." | Close da última linha da carta, sem assinatura |
-| "Eu olhei o muro." | Téo de costas, o muro enorme na frente, iluminado pelos holofotes do outro lado |
+| "Eu olhei o muro." | VIRADA VISUAL (~44 s): flash branco no corte e POF!; a câmera sobe rápido do papel na mão do Téo até o muro inteiro; Téo de costas, o muro enorme na frente, iluminado pelos holofotes do outro lado; HUD "TENTATIVAS DE SAIR ▲" girando até parar |
 | "Os dois lados prometeram um paraíso. Nenhum dos dois entregou." | Plano do alto: metade colorida com problemas, metade cinza; a linha amarela ainda aparecendo embaixo do muro |
 | "Mas de um lado, dava pra reclamar, votar e tentar de novo." | Lado Livre: urna, cartaz, gente discutindo |
 | "Do outro, quem reclamava sumia. E pra sair, só pulando um muro." | Lado Igual: a cadeira vazia; a escada encostada no muro |

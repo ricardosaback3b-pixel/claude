@@ -1,7 +1,7 @@
 {
  "data": "2026-12-16",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-16T00:55:00Z",
  "horario": "17:52",
  "historia": "e-se-moeda-do-arranha-ceu",
@@ -218,5 +218,8 @@
    "resposta_final": 2
   },
   "motivo": "pergunta + texto grande + moeda caindo em 0,0 s; mito com X; 'Mas o ar não deixa'; escalada 36→40→216 com velocímetros e barras; prova do físico; payoff 'peteleco' + aviso + 'Manda pra quem jurava que a moeda furava a cabeça'"
- }
+ },
+ "versao_escolhida": "unica",
+ "media_id": "18131116930915149",
+ "publicado_em": "2026-12-16T17:56:00-03:00"
 }

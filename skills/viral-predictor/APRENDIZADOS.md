@@ -22,7 +22,7 @@ Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por se
 - Fato chocante curto com o Téo, 39 s (Muralha 1.329).
 
 ## Calibração (nota x views reais)
-- (vazio: o Fechamento preenche)
+- 15/12 (PARCIAL, ~1,5h): Cidade dividida P1 nota 52 → 1.305 views, pulo 11,1% (o menor da conta), 57% assistido. A nota baixou o timing_factor por ser "parte de série", mas a série curta do Téo com tema de debate e 65 s foi muito bem. Se confirmar com 24h (qua 16/12), não punir parte 1/3 do Téo nem vídeo de ~65 s; dar peso a tema de debate (comment_potential). Fechar com 24h.
 
 ## Registro
-- 15/12 · Téo 3D série especial · Cidade dividida P1/3 · 52 · timing_factor (parte de série) · abertura refeita: cidade de longe sem a linha → rolo pintando a linha amarela em close em 0,0 s · 45 → 52
+- 15/12 · Téo 3D série especial · Cidade dividida P1/3 · 52 · timing_factor (parte de série) · abertura refeita: cidade de longe sem a linha → rolo pintando a linha amarela em close em 0,0 s · 45 → 52 · parcial ~1,5h: 1.305 views

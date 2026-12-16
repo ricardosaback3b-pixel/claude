@@ -1,14 +1,16 @@
 {
  "data": "2026-12-16",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "aprovado",
  "criado_em": "2026-12-16T00:55:00Z",
  "horario": "14:52",
  "historia": "o-piano-das-22h07",
  "titulo": "O Piano das 22h07",
  "parte": 1,
  "votacao": false,
- "problemas": [],
+ "problemas": [
+  "Revisão 1: símbolo ✗ das etiquetas 701/702/703 e o emoji 🙈 do celular saíam como quadradinho (fonte sem o glifo): trocados por '701 · NINGUÉM', '702 · BRIGA PELO CONTROLE', '703 · BEBÊ DORMINDO' e '605: eu canto junto (mal)'. Re-renderizado (rodada 2), tudo legível."
+ ],
  "comentario_destaque": null,
  "faixa_final": true,
  "v14": "V14: faixa 'O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO' nos 2,5 s finais (tools/comentario_destaque.py final); sem balão no começo (comentarios_destaque.json sem chave 2026-12-16|1452)",
@@ -32,7 +34,8 @@
   "V10": "PLACAR com '~PROIBIR: 18' riscado e '+TOCA, DONA CELESTE: 27' em verde; NOVA LISTA em verde",
   "regra4_relogio": "FALTAM 21h (cena 1) → FALTAM 18h (cena 15) → FALTAM 3h (cena 19) → 19:00 VOTAÇÃO → 22:07",
   "regra5_celular_papel": "abaixo-assinado no elevador, celular do grupo (2 cenas), nova lista, placar",
-  "momento_emocional": "Celeste: 'Achei que o prédio inteiro me odiava' → Mel: 'A gente dorme com a senhora' (antes da virada)"
+  "momento_emocional": "Celeste: 'Achei que o prédio inteiro me odiava' → Mel: 'A gente dorme com a senhora' (antes da virada)",
+  "aplicado": "V1 etiqueta/objeto em todas as cenas com fato (nunca 2 cenas seguidas só personagem parado); V4 tapete de teclas, 605 canta junto, nota 12, assinatura nº 1 riscada; coragem/vulnerabilidade: 'Achei que o prédio inteiro me odiava' antes da virada; V10 placar riscado"
  },
  "elenco": "MEL andar_estudante_ana kokoro:pf_dora 1.06/1.04 (narradora); CELESTE andar_idosa kokoro:pf_dora 0.95/0.90; ZECA andar_zelador piper:faber 0.98/0.98; VALTER andar_empresario kokoro:pm_santa 0.99/1.00 (vozes novas registradas em elenco.json/ELENCOS.md)",
  "cenarios": "corredor_predio (placas 4º ANDAR, 1º ANDAR, 701–704), quarto_noite (luz acesa/apagada), elevador (andar 4 e 7), porao MANUTENÇÃO (zelador), sala_estar da Celeste 'AULA Nº 214' e da reunião 'REUNIÃO DO PRÉDIO 19:00', teatro 'HALL DO PRÉDIO · 22:07' (cortina vinho) no final",
@@ -42,14 +45,26 @@
   "kokoro-tts",
   "video-making"
  ],
- "viral_predictor": "pendente (Produção/QC rodam skills/viral-predictor antes de aprovar)",
+ "viral_predictor": {
+  "nota": 64,
+  "fatores": {
+   "gancho": 70,
+   "retencao_duracao": 52,
+   "emocao": 74,
+   "compartilhamento": 72,
+   "comentario": 58,
+   "capa": 62
+  },
+  "mais_fraco": "duração 110 s (vídeos de 100–130 s seguram 13–18%)",
+  "refacao": "não (>= 60)"
+ },
  "versoes": {
   "unica": {
    "resumo": "Mel descobre que a pianista das 22h07 é Dona Celeste, que assinou contra si mesma, e o prédio vota pra ela continuar tocando.",
    "legenda": "História curta com final feliz: o piano do vizinho que o prédio queria calar 🎹\nTodo dia, às 22h07, alguém toca piano no 7º andar… e erra sempre a mesma nota.\n\nManda pra quem tem um vizinho que merece um obrigado 💛\n\nSegue @mundoemhistorias pra mais histórias\n\n#historiacurta #finalfeliz #vizinhos",
    "palavras": 293,
    "cenas": 34,
-   "capa": "O Piano das 22h07 (cena 1: Mel em close no corredor do 4º andar, etiqueta FALTAM 21h)",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-piano-das-22h07/capa1.jpg",
    "roteiro": [
     "MEL: Amanhã às sete da noite, meu prédio vota pra calar o piano do sétimo andar.",
     "Todo dia, às dez e sete da noite, alguém toca piano lá em cima.",
@@ -329,7 +344,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "701 · ✗",
+        "texto": "701 · NINGUÉM",
         "x": 615,
         "y": 600,
         "cor": [
@@ -358,7 +373,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "702 · ✗ BRIGA PELO CONTROLE",
+        "texto": "702 · BRIGA PELO CONTROLE",
         "x": 615,
         "y": 640,
         "cor": [
@@ -387,7 +402,7 @@
       ],
       "etiquetas": [
        {
-        "texto": "703 · ✗ BEBÊ DORMINDO",
+        "texto": "703 · BEBÊ DORMINDO",
         "x": 615,
         "y": 640,
         "cor": [
@@ -552,7 +567,7 @@
        "lines": [
         "203: minha bebê só dorme com ele",
         "508: achei que era rádio",
-        "605: eu canto junto 🙈"
+        "605: eu canto junto (mal)"
        ]
       },
       "text": "Em dez minutos, *vinte e três respostas*."
@@ -1093,7 +1108,17 @@
       "text": "Manda pra quem tem um vizinho que *merece um obrigado*."
      }
     ]
-   }
+   },
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-piano-das-22h07/parte1.mp4",
+   "duracao": 110.4
   }
+ },
+ "checado": {
+  "quando": "2026-12-16T12:50Z",
+  "video": "110,4 s, vídeo+áudio (ffprobe); silencedetect -40dB/1,2 s: nenhum silêncio longo",
+  "quadros": "folha de quadros de todas as cenas + rostos (conferir_video.py): corredor 4º/1º/7º andar, quarto noite/dia, elevador 4/7, porão MANUTENÇÃO, sala AULA Nº 214 e REUNIÃO 19:00, hall com cortina vinho caprichados; Mel/Celeste/Zeca/Valter com o mesmo físico do começo ao fim, 1 boca e 2 olhos (Celeste com óculos: 2 olhos nas 2 lentes), boca só em quem fala; etiquetas, abaixo-assinado, celular do grupo, nova lista e placar riscado legíveis",
+  "vozes": "Mel pf_dora 1.06; Celeste pf_dora 0.95 (lenta 0.90); Zeca piper faber 0.98; Valter pm_santa 0.99 — falas.json igual ao roteiro (36/36)",
+  "coerencia": "começo sem nada triste (votação do prédio), mistério leve da pianista, momento de vulnerabilidade da Celeste antes da virada, final feliz (27x18, toca até 22:30, prédio canta a nota errada junto); última frase 'Manda pra quem...'",
+  "capa": "só o título 'O PIANO DAS 22H07' sobre a Mel em close, sem número de parte; cartão FIM. 'Segue pra não perder' a partir de 107,5 s; faixa V14 'O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO' de 105 a 107,5 s (antes do cartão)"
  }
 }

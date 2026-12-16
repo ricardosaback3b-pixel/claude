@@ -26,3 +26,4 @@ Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por se
 
 ## Registro
 - 15/12 · Téo 3D série especial · Cidade dividida P1/3 · 52 · timing_factor (parte de série) · abertura refeita: cidade de longe sem a linha → rolo pintando a linha amarela em close em 0,0 s · 45 → 52 · parcial ~1,5h: 1.305 views
+- 16/12 · conto 2D · O Piano das 22h07 · 64 · duração 110 s (retenção) · sem refação (gancho pessoal com prazo 'FALTAM 21h' e rosto em 0,0 s seguraram a nota) · —

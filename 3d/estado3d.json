@@ -477,6 +477,15 @@
       "media_id": "17959280394284021",
       "horario_do_video": "21:52",
       "obs": "cartaz 3D postado às 8h18 (o das 7h17 não chegou a sair); título travado"
+    },
+    {
+      "data": "2026-12-16",
+      "titulo": "Nessa cidade, a promessa virou outra coisa",
+      "postado_em": "2026-12-16T07:18:00-03:00",
+      "imagem": "videos/teo3d/cidade-dividida-p2-embreve-2026-12-16.jpg",
+      "media_id": "18065787098640560",
+      "horario_do_video": "21:52",
+      "obs": "série especial Cidade dividida P2 (post extra); título travado em titulo_por_data"
     }
   ],
   "notas": [],

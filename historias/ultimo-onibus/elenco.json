@@ -3,7 +3,7 @@
  "titulo": "O Último Ônibus",
  "estilo": "andar",
  "narrador": "LIA",
- "status": "ativa",
+ "status": "encerrada",
  "personagens": {
   "LIA": {
    "nome": "Lia",

@@ -1,0 +1,1084 @@
+{
+ "slug": "o-piano-das-22h07",
+ "titulo": "O Piano das 22h07",
+ "tipo": "unica",
+ "genero": "conto leve de vizinhos / gentileza que volta (final feliz)",
+ "status": "planejada",
+ "estilo": "andar",
+ "narrador": "MEL",
+ "biblia": "Conto de uma parte só (regra do dono 30/11), quarta 16/12 14:52. Tema: vizinhos / gentileza que volta (diferente do Bolo da Vó Nena, da Carta e da Festa). Mel (402) dorme há 8 meses com o piano que alguém toca todo dia às 22h07 no 7º andar, sempre errando a 12ª nota. Um abaixo-assinado no elevador (18 assinaturas) pede a proibição depois das 22h; votação na reunião de quinta 19h. Ela procura o pianista porta por porta (701 ninguém, 702 casal brigando pelo controle, 703 bebê, 704 não abre mas tem tapete de teclado). O zelador Seu Zeca conta: Dona Celeste da 704 assinou primeiro — contra ela mesma. Mel pergunta no grupo do prédio (31 aptos): 23 respostas em 10 min (203 bebê só dorme com ele, 508 achava que era rádio, 605 canta junto desafinado); nova lista 'TOCA, DONA CELESTE!' com 27 assinaturas. Dona Celeste aprendeu piano aos 79 (aula 214) e achou que o prédio a odiava; Mel diz que a nota errada é a parte que ela mais gosta. Na reunião: 18 x 27, e o nome nº 1 riscado pela própria Celeste. O síndico Seu Valter (sem ser humilhado) propõe: toca até 22h30. Aprovado. Final feliz: às 22h07 ela toca no hall de porta aberta, 31 apartamentos na escada, erra a nota 12 de propósito e o prédio canta junto.",
+ "personagens": {
+  "MEL": {
+   "nome": "Mel",
+   "sprite": "andar_estudante_ana",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "CELESTE": {
+   "nome": "Dona Celeste",
+   "sprite": "andar_idosa",
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.95,
+   "speed": 0.9
+  },
+  "ZECA": {
+   "nome": "Seu Zeca",
+   "sprite": "andar_zelador",
+   "voz": "piper:faber",
+   "pitch": 0.98,
+   "speed": 0.98
+  },
+  "VALTER": {
+   "nome": "Seu Valter",
+   "sprite": "andar_empresario",
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.99,
+   "speed": 1.0
+  }
+ },
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-16/1452.json",
+   "resumo": "Mel descobre que a pianista das 22h07 é Dona Celeste, que assinou contra si mesma, e o prédio vota pra ela continuar tocando.",
+   "script": {
+    "cover_text": "O Piano das 22h07",
+    "faixa": "O PIANO DAS 22H07",
+    "caption": "História curta com final feliz: o piano do vizinho que o prédio queria calar 🎹\nTodo dia, às 22h07, alguém toca piano no 7º andar… e erra sempre a mesma nota.\n\nManda pra quem tem um vizinho que merece um obrigado 💛\n\nSegue @mundoemhistorias pra mais histórias\n\n#historiacurta #finalfeliz #vizinhos",
+    "gancho_tela": "VÃO CALAR O PIANO",
+    "etiquetas_fixas": true,
+    "scenes": [
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "4º ANDAR"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "REUNIÃO AMANHÃ 19:00 · FALTAM 21h",
+        "x": 615,
+        "y": 1250,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MEL",
+        "texto": "Amanhã às sete da noite, meu prédio vota pra *calar o piano do sétimo andar*."
+       }
+      ]
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "seed": 4
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.21,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "22:07 · TODO DIA",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         80,
+         170
+        ]
+       }
+      ],
+      "text": "Todo dia, às *dez e sete da noite*, alguém toca piano lá em cima."
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "seed": 7
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "NOTA ERRADA · SEMPRE A 12ª",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "E erra sempre a mesma nota. *No mesmo lugar.*"
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "seed": 11,
+       "luz": "apagada"
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "8 MESES DORMINDO COM ELA",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "text": "Faz oito meses que eu *durmo com essa música*."
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "4"
+      },
+      "cam": "in",
+      "prop": {
+       "type": "lista",
+       "title": "ABAIXO-ASSINADO",
+       "lines": [
+        "PROIBIR PIANO APÓS 22H",
+        "!18 ASSINATURAS",
+        "Votação: qui · 19h"
+       ]
+      },
+      "text": "Hoje apareceu isso no elevador. *Dezoito assinaturas.*"
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "dia",
+       "texto": "1º ANDAR"
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "VALTER",
+        "x": 0.21,
+        "mouth": "o"
+       },
+       {
+        "ref": "MEL",
+        "x": 0.67
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SÍNDICO · APTO 101",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         80,
+         170
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "VALTER",
+        "texto": "Regra é regra. *Depois das dez, silêncio.*"
+       }
+      ]
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "dia",
+       "texto": "1º ANDAR",
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "foco_em": "VALTER",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.21,
+        "mouth": "o"
+       },
+       {
+        "ref": "VALTER",
+        "x": 0.67
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "7º ANDAR · 4 PORTAS",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MEL",
+        "texto": "Quem toca?"
+       },
+       {
+        "voz": "VALTER",
+        "texto": "Ninguém sabe. *O sétimo tem quatro portas.*"
+       }
+      ]
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "701"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.21,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "701 · ✗",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Bati na setecentos e um. *Ninguém.*"
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "702",
+       "seed": 5
+      },
+      "cam": "shake",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "702 · ✗ BRIGA PELO CONTROLE",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Na setecentos e dois, um casal brigando *pelo controle remoto*."
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "703",
+       "seed": 8
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.21,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "703 · ✗ BEBÊ DORMINDO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Na setecentos e três, um bebê dormindo. *Pianista não era.*"
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "704",
+       "seed": 12
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "704 · TAPETE DE TECLAS",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "A setecentos e quatro não abriu. Mas o tapete da porta *era um teclado*."
+     },
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "MANUTENÇÃO"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "ZECA",
+        "x": 0.21,
+        "mouth": "o"
+       },
+       {
+        "ref": "MEL",
+        "x": 0.67
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "ASSINATURA Nº 1 · APTO 704",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "ZECA",
+        "texto": "Dona Celeste, da setecentos e quatro? *Ela assinou primeiro.*"
+       }
+      ]
+     },
+     {
+      "bg": "porao",
+      "bg_params": {
+       "texto": "MANUTENÇÃO",
+       "seed": 6
+      },
+      "cam": "shake",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "o"
+       }
+      ],
+      "martelo": true,
+      "linhas": [
+       {
+        "voz": "MEL",
+        "texto": "Contra ela mesma?"
+       }
+      ]
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "7"
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "lista",
+       "title": "ABAIXO-ASSINADO",
+       "lines": [
+        "1. Celeste — 704 (letra tremida)",
+        "2. Valter — 101",
+        "3. ...",
+        "!18 nomes"
+       ]
+      },
+      "text": "Primeiro nome da lista. *Letra tremida.*"
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 2
+      },
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "GRUPO DO PRÉDIO · 31 APTOS",
+       "lines": [
+        "Mel (402):",
+        "quem mais escuta",
+        "o piano das 22h07?"
+       ]
+      },
+      "etiquetas": [
+       {
+        "texto": "FALTAM 18h",
+        "x": 615,
+        "y": 1250,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Então eu perguntei *no grupo do prédio*."
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 9
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "23 RESPOSTAS · 10 MIN",
+       "lines": [
+        "203: minha bebê só dorme com ele",
+        "508: achei que era rádio",
+        "605: eu canto junto 🙈"
+       ]
+      },
+      "text": "Em dez minutos, *vinte e três respostas*."
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 13
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "605 · CANTA JUNTO (MAL)",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "text": "O vizinho do seiscentos e cinco confessou que canta junto. *Desafinado.*"
+     },
+     {
+      "bg": "elevador",
+      "bg_params": {
+       "floor": "4",
+       "seed": 3
+      },
+      "cam": "in",
+      "prop": {
+       "type": "lista",
+       "title": "NOVA LISTA",
+       "lines": [
+        "+TOCA, DONA CELESTE!",
+        "+27 ASSINATURAS",
+        "Até o almoço"
+       ]
+      },
+      "text": "Fiz outra lista. *Vinte e sete assinaturas* até o almoço."
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "704",
+       "seed": 15
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.67,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "FALTAM 3h · 704",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Faltava uma assinatura. *A dela.*"
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "AULA Nº 214"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "CELESTE",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PIANO AOS 79 ANOS · AULA 214",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         80,
+         170
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CELESTE",
+        "texto": "Eu aprendi piano com *setenta e nove anos*, menina."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "AULA Nº 214",
+       "seed": 4
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "CELESTE",
+        "x": 0.21,
+        "mouth": "triste"
+       },
+       {
+        "ref": "MEL",
+        "x": 0.67
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CELESTE",
+        "texto": "Achei que o prédio inteiro *me odiava*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "AULA Nº 214",
+       "seed": 8
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "8 MESES · TODA NOITE",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MEL",
+        "texto": "A gente dorme *com a senhora*, Dona Celeste."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "AULA Nº 214",
+       "seed": 10
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "CELESTE",
+        "x": 0.21,
+        "mouth": "o"
+       },
+       {
+        "ref": "MEL",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CELESTE",
+        "texto": "E a nota errada?"
+       },
+       {
+        "voz": "MEL",
+        "texto": "É a parte que eu *mais gosto*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "REUNIÃO DO PRÉDIO 19:00",
+       "seed": 20
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "VALTER",
+        "x": 0.21,
+        "mouth": "o"
+       },
+       {
+        "ref": "CELESTE",
+        "x": 0.67
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "19:00 · VOTAÇÃO",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "VALTER",
+        "texto": "Votação: *proibir o piano* depois das dez."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "REUNIÃO DO PRÉDIO 19:00",
+       "seed": 21
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "lista",
+       "title": "PLACAR",
+       "lines": [
+        "~PROIBIR: 18",
+        "+TOCA, DONA CELESTE: 27"
+       ]
+      },
+      "text": "Dezoito contra vinte e sete. *E um nome riscado.*"
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "REUNIÃO DO PRÉDIO 19:00",
+       "seed": 22
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "CELESTE",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "Nº 1 · RISCADO POR ELA",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "text": "Ela tinha riscado *o próprio nome*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "REUNIÃO DO PRÉDIO 19:00",
+       "seed": 23
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "VALTER",
+        "x": 0.21,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "ZECA",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "NOVA REGRA · ATÉ 22:30",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "VALTER",
+        "texto": "Então... *toca até as dez e meia?*"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "REUNIÃO DO PRÉDIO 19:00",
+       "seed": 24
+      },
+      "cam": "shake",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "martelo": true,
+      "text": "*Aprovado.*"
+     },
+     {
+      "bg": "teatro",
+      "bg_params": {
+       "texto": "HALL DO PRÉDIO · 22:07",
+       "cor": [
+        150,
+        30,
+        50
+       ]
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "CELESTE",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "22:07 · PORTA ABERTA",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         80,
+         170
+        ]
+       }
+      ],
+      "text": "Às dez e sete, ela tocou no hall. *Com a porta aberta.*"
+     },
+     {
+      "bg": "teatro",
+      "bg_params": {
+       "texto": "HALL DO PRÉDIO · 22:07",
+       "cor": [
+        150,
+        30,
+        50
+       ],
+       "seed": 3
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "ZECA",
+        "x": 0.21,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "VALTER",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "31 APTOS · 0 RECLAMAÇÕES",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         30,
+         140,
+         70
+        ]
+       }
+      ],
+      "text": "Trinta e um apartamentos na escada. *Ninguém reclamou.*"
+     },
+     {
+      "bg": "teatro",
+      "bg_params": {
+       "texto": "HALL DO PRÉDIO · 22:07",
+       "cor": [
+        150,
+        30,
+        50
+       ],
+       "seed": 5
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "CELESTE",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "martelo": true,
+      "etiquetas": [
+       {
+        "texto": "NOTA 12 · DE PROPÓSITO",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Na nota doze, ela errou. *De propósito.*"
+     },
+     {
+      "bg": "teatro",
+      "bg_params": {
+       "texto": "HALL DO PRÉDIO · 22:07",
+       "cor": [
+        150,
+        30,
+        50
+       ],
+       "seed": 7
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "CELESTE",
+        "x": 0.21,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "MEL",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "text": "E o prédio inteiro *cantou a nota errada junto*."
+     },
+     {
+      "bg": "teatro",
+      "bg_params": {
+       "texto": "HALL DO PRÉDIO · 22:07",
+       "cor": [
+        150,
+        30,
+        50
+       ],
+       "seed": 9
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "MEL",
+        "x": 0.21,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "CELESTE",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "text": "No meu prédio, alguém toca piano às dez e sete. *Agora todo mundo escuta.*"
+     },
+     {
+      "bg": "teatro",
+      "bg_params": {
+       "texto": "HALL DO PRÉDIO · 22:07",
+       "cor": [
+        150,
+        30,
+        50
+       ],
+       "seed": 11
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "CELESTE",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "final_feliz": true,
+      "text": "Manda pra quem tem um vizinho que *merece um obrigado*."
+     }
+    ]
+   }
+  }
+ ],
+ "personagens_travados": {
+  "MEL": {
+   "nome": "Mel",
+   "sprite": "andar_estudante_ana",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "CELESTE": {
+   "nome": "Dona Celeste",
+   "sprite": "andar_idosa",
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.95,
+   "speed": 0.9
+  },
+  "ZECA": {
+   "nome": "Seu Zeca",
+   "sprite": "andar_zelador",
+   "voz": "piper:faber",
+   "pitch": 0.98,
+   "speed": 0.98
+  },
+  "VALTER": {
+   "nome": "Seu Valter",
+   "sprite": "andar_empresario",
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.99,
+   "speed": 1.0
+  }
+ }
+}

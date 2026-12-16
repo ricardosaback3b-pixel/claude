@@ -1,0 +1,41 @@
+{
+ "slug": "o-piano-das-22h07",
+ "titulo": "O Piano das 22h07",
+ "estilo": "andar",
+ "narrador": "MEL",
+ "status": "planejada",
+ "personagens": {
+  "MEL": {
+   "nome": "Mel",
+   "sprite": "andar_estudante_ana",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "CELESTE": {
+   "nome": "Dona Celeste",
+   "sprite": "andar_idosa",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.95,
+   "speed": 0.9
+  },
+  "ZECA": {
+   "nome": "Seu Zeca",
+   "sprite": "andar_zelador",
+   "escuro": null,
+   "voz": "piper:faber",
+   "pitch": 0.98,
+   "speed": 0.98
+  },
+  "VALTER": {
+   "nome": "Seu Valter",
+   "sprite": "andar_empresario",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.99,
+   "speed": 1.0
+  }
+ }
+}

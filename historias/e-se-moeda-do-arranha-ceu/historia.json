@@ -1,0 +1,97 @@
+{
+ "slug": "e-se-moeda-do-arranha-ceu",
+ "titulo": "E Se Você Soltasse uma Moeda do Arranha-Céu?",
+ "tipo": "unica",
+ "subtipo": "e_se",
+ "skill": "zach-d-films",
+ "status": "planejada",
+ "estilo": "zach-d-films (3D cartoon em código)",
+ "tema": "velocidade terminal: moeda solta do alto de um arranha-céu",
+ "personagens": {},
+ "narrador": "NARRADOR (fora de cena)",
+ "voz": "kokoro:mix:pm_alex*0.6+pm_santa*0.4",
+ "elenco_kit": "boneco de teste do kit (makeHuman): macacão laranja, capacete branco, sem nome; repetir igual em todo E se",
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-16/1752.json",
+   "planos": [
+    {
+     "t": "0,0–2,8 s",
+     "fala": "E se você soltasse uma moeda do alto de um arranha-céu?",
+     "imagem": "GANCHO: em 0,0 s mão de boneco solta uma moeda dourada na beira de um terraço altíssimo, câmera vertical olhando pra baixo (rua minúscula); texto GRANDE 'MOEDA DO 100º ANDAR?' + 'pop'; moeda já caindo e girando",
+     "legenda": "E SE… / MOEDA?"
+    },
+    {
+     "t": "2,8–5,5 s",
+     "fala": "Muita gente acha que ela chega lá embaixo como uma bala.",
+     "imagem": "boneco de teste (macacão laranja, capacete branco) na calçada olhando pra cima, assustado; etiqueta 'MITO: FURA A CABEÇA' com X vermelho",
+     "legenda": "COMO UMA / BALA"
+    },
+    {
+     "t": "5,5–7,5 s",
+     "fala": "Mas o ar não deixa.",
+     "imagem": "dip to black curto (FADE do kit) e volta com câmera atrás da moeda caindo; linhas de vento brancas batendo nela de baixo pra cima",
+     "legenda": "MAS… / O AR"
+    },
+    {
+     "t": "7,5–11 s",
+     "fala": "Depois de uns quinze metros caindo, ela para de acelerar.",
+     "imagem": "régua vertical no prédio com marca '15 m'; velocímetro ao lado da moeda que sobe e TRAVA (tic) em '40 km/h'",
+     "legenda": "15 METROS"
+    },
+    {
+     "t": "11–13,5 s",
+     "fala": "Isso tem nome: velocidade terminal.",
+     "imagem": "cartão amarelo grande 'VELOCIDADE TERMINAL' + 'ding'; seta empurrando pra baixo (PESO) e seta empurrando pra cima (AR) do mesmo tamanho",
+     "legenda": "VELOCIDADE / TERMINAL"
+    },
+    {
+     "t": "13,5–16,5 s",
+     "fala": "Uma gota de chuva grande trava em uns trinta e seis quilômetros por hora.",
+     "imagem": "ESCALADA 1: gota azul gigante caindo em câmera lenta ao lado do velocímetro '36 km/h'",
+     "legenda": "GOTA: 36"
+    },
+    {
+     "t": "16,5–19 s",
+     "fala": "Uma moeda pequena, em uns quarenta.",
+     "imagem": "ESCALADA 2: a moeda girando como folha ao lado do velocímetro '40 km/h'",
+     "legenda": "MOEDA: 40"
+    },
+    {
+     "t": "19–22,5 s",
+     "fala": "Um paraquedista de barriga pra baixo, em uns duzentos e dezesseis.",
+     "imagem": "ESCALADA 3: boneco de teste de braços abertos (paraquedas fechado nas costas) caindo, velocímetro dispara até '216 km/h' com tremida; contraste: as três barras lado a lado (36 / 40 / 216) com anotação à mão 'de longe!' (V9)",
+     "legenda": "216!"
+    },
+    {
+     "t": "22,5–26 s",
+     "fala": "A moeda é leve e chata. Ela gira feito folha, e o ar freia.",
+     "imagem": "close em câmera lenta da moeda capotando; anéis de ar (onda vermelha do kit no pico) mostrando o freio",
+     "legenda": "GIRA / FEITO FOLHA"
+    },
+    {
+     "t": "26–30 s",
+     "fala": "Um físico americano testou: a moeda quicou no rosto dele. E nem doeu.",
+     "imagem": "RE-GANCHO/prova: boneco de teste de jaleco num túnel de vento; a moeda bate na testa em câmera lenta e quica (sparks pequenos), ele sorri; etiqueta 'TESTE: NEM DOEU'",
+     "legenda": "NEM / DOEU"
+    },
+    {
+     "t": "30–34 s",
+     "fala": "Resposta: parece um peteleco na testa. Mas, por via das dúvidas, não jogue nada da janela.",
+     "imagem": "PAYOFF: o boneco na calçada recebe a moeda na testa, 'peteleco!' em balão, faz careta e ri; placa amarela 'NÃO JOGUE NADA DA JANELA'",
+     "legenda": "PETELECO"
+    },
+    {
+     "t": "34–37 s",
+     "fala": "Manda pra quem jurava que a moeda furava a cabeça.",
+     "imagem": "plano final aberto do arranha-céu com a moeda brilhando na calçada; texto 'E SE…? NOVO TODA SEMANA' + @mundoemhistorias",
+     "legenda": "MANDA / PRA ELE"
+    }
+   ],
+   "legenda": "E se você soltasse uma moeda do alto de um arranha-céu? 🪙\nO ar faz uma coisa que quase ninguém sabe…\n\nManda pra quem jurava que a moeda furava a cabeça 😅\n\nSegue @mundoemhistorias: E se…? novo toda semana\n\n#ese #curiosidades #fisica",
+   "cover_text": "MOEDA DO 100º ANDAR?"
+  }
+ ]
+}

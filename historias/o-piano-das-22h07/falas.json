@@ -1,0 +1,220 @@
+{
+ "vozes": {
+  "MEL": {
+   "nome": "Mel",
+   "sprite": "andar_estudante_ana",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "CELESTE": {
+   "nome": "Dona Celeste",
+   "sprite": "andar_idosa",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.95,
+   "speed": 0.9
+  },
+  "ZECA": {
+   "nome": "Seu Zeca",
+   "sprite": "andar_zelador",
+   "escuro": null,
+   "voz": "piper:faber",
+   "pitch": 0.98,
+   "speed": 0.98
+  },
+  "VALTER": {
+   "nome": "Seu Valter",
+   "sprite": "andar_empresario",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.99,
+   "speed": 1.0
+  }
+ },
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "MEL",
+    "texto": "Amanhã às sete da noite, meu prédio vota pra *calar o piano do sétimo andar*."
+   },
+   {
+    "cena": 2,
+    "personagem": "MEL",
+    "texto": "Todo dia, às *dez e sete da noite*, alguém toca piano lá em cima."
+   },
+   {
+    "cena": 3,
+    "personagem": "MEL",
+    "texto": "E erra sempre a mesma nota. *No mesmo lugar.*"
+   },
+   {
+    "cena": 4,
+    "personagem": "MEL",
+    "texto": "Faz oito meses que eu *durmo com essa música*."
+   },
+   {
+    "cena": 5,
+    "personagem": "MEL",
+    "texto": "Hoje apareceu isso no elevador. *Dezoito assinaturas.*"
+   },
+   {
+    "cena": 6,
+    "personagem": "VALTER",
+    "texto": "Regra é regra. *Depois das dez, silêncio.*"
+   },
+   {
+    "cena": 7,
+    "personagem": "MEL",
+    "texto": "Quem toca?"
+   },
+   {
+    "cena": 7,
+    "personagem": "VALTER",
+    "texto": "Ninguém sabe. *O sétimo tem quatro portas.*"
+   },
+   {
+    "cena": 8,
+    "personagem": "MEL",
+    "texto": "Bati na setecentos e um. *Ninguém.*"
+   },
+   {
+    "cena": 9,
+    "personagem": "MEL",
+    "texto": "Na setecentos e dois, um casal brigando *pelo controle remoto*."
+   },
+   {
+    "cena": 10,
+    "personagem": "MEL",
+    "texto": "Na setecentos e três, um bebê dormindo. *Pianista não era.*"
+   },
+   {
+    "cena": 11,
+    "personagem": "MEL",
+    "texto": "A setecentos e quatro não abriu. Mas o tapete da porta *era um teclado*."
+   },
+   {
+    "cena": 12,
+    "personagem": "ZECA",
+    "texto": "Dona Celeste, da setecentos e quatro? *Ela assinou primeiro.*"
+   },
+   {
+    "cena": 13,
+    "personagem": "MEL",
+    "texto": "Contra ela mesma?"
+   },
+   {
+    "cena": 14,
+    "personagem": "MEL",
+    "texto": "Primeiro nome da lista. *Letra tremida.*"
+   },
+   {
+    "cena": 15,
+    "personagem": "MEL",
+    "texto": "Então eu perguntei *no grupo do prédio*."
+   },
+   {
+    "cena": 16,
+    "personagem": "MEL",
+    "texto": "Em dez minutos, *vinte e três respostas*."
+   },
+   {
+    "cena": 17,
+    "personagem": "MEL",
+    "texto": "O vizinho do seiscentos e cinco confessou que canta junto. *Desafinado.*"
+   },
+   {
+    "cena": 18,
+    "personagem": "MEL",
+    "texto": "Fiz outra lista. *Vinte e sete assinaturas* até o almoço."
+   },
+   {
+    "cena": 19,
+    "personagem": "MEL",
+    "texto": "Faltava uma assinatura. *A dela.*"
+   },
+   {
+    "cena": 20,
+    "personagem": "CELESTE",
+    "texto": "Eu aprendi piano com *setenta e nove anos*, menina."
+   },
+   {
+    "cena": 21,
+    "personagem": "CELESTE",
+    "texto": "Achei que o prédio inteiro *me odiava*."
+   },
+   {
+    "cena": 22,
+    "personagem": "MEL",
+    "texto": "A gente dorme *com a senhora*, Dona Celeste."
+   },
+   {
+    "cena": 23,
+    "personagem": "CELESTE",
+    "texto": "E a nota errada?"
+   },
+   {
+    "cena": 23,
+    "personagem": "MEL",
+    "texto": "É a parte que eu *mais gosto*."
+   },
+   {
+    "cena": 24,
+    "personagem": "VALTER",
+    "texto": "Votação: *proibir o piano* depois das dez."
+   },
+   {
+    "cena": 25,
+    "personagem": "MEL",
+    "texto": "Dezoito contra vinte e sete. *E um nome riscado.*"
+   },
+   {
+    "cena": 26,
+    "personagem": "MEL",
+    "texto": "Ela tinha riscado *o próprio nome*."
+   },
+   {
+    "cena": 27,
+    "personagem": "VALTER",
+    "texto": "Então... *toca até as dez e meia?*"
+   },
+   {
+    "cena": 28,
+    "personagem": "MEL",
+    "texto": "*Aprovado.*"
+   },
+   {
+    "cena": 29,
+    "personagem": "MEL",
+    "texto": "Às dez e sete, ela tocou no hall. *Com a porta aberta.*"
+   },
+   {
+    "cena": 30,
+    "personagem": "MEL",
+    "texto": "Trinta e um apartamentos na escada. *Ninguém reclamou.*"
+   },
+   {
+    "cena": 31,
+    "personagem": "MEL",
+    "texto": "Na nota doze, ela errou. *De propósito.*"
+   },
+   {
+    "cena": 32,
+    "personagem": "MEL",
+    "texto": "E o prédio inteiro *cantou a nota errada junto*."
+   },
+   {
+    "cena": 33,
+    "personagem": "MEL",
+    "texto": "No meu prédio, alguém toca piano às dez e sete. *Agora todo mundo escuta.*"
+   },
+   {
+    "cena": 34,
+    "personagem": "MEL",
+    "texto": "Manda pra quem tem um vizinho que *merece um obrigado*."
+   }
+  ]
+ }
+}

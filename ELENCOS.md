@@ -31,6 +31,8 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Prefeito** (PREFEITO): desenho `prefeito`, voz `kokoro:pm_santa` pitch 0.92 speed 0.9
 - **Policial** (POLICIAL): desenho `policial`, voz `piper:jeff` pitch 0.97 speed 1.0
 
+## E Se Você Soltasse uma Moeda do Arranha-Céu? (`e-se-moeda-do-arranha-ceu`) — estilo `zach-d-films (3D cartoon em código)`, planejada
+
 ## O Andar que Não Existe (`elevador`) — estilo `andar`, concluida
 - **Você** (PROTAGONISTA): desenho `andar_voce`, voz `kokoro:pm_alex` pitch 1.04 speed 1.0
 - **Médico** (MEDICO): desenho `andar_medico`, voz `piper:faber` pitch 0.95 speed 0.95
@@ -57,6 +59,12 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Marcos** (MARCOS): desenho `andar_cozinheiro`, voz `piper:cadu` pitch 1.0 speed 1.0
 - **Seu Juca** (JUCA): desenho `andar_vizinho`, voz `kokoro:pm_santa` pitch 0.95 speed 0.92
 
+## O Piano das 22h07 (`o-piano-das-22h07`) — estilo `andar`, planejada
+- **Mel** (MEL): desenho `andar_estudante_ana`, voz `kokoro:pf_dora` pitch 1.06 speed 1.04
+- **Dona Celeste** (CELESTE): desenho `andar_idosa`, voz `kokoro:pf_dora` pitch 0.95 speed 0.9
+- **Seu Zeca** (ZECA): desenho `andar_zelador`, voz `piper:faber` pitch 0.98 speed 0.98
+- **Seu Valter** (VALTER): desenho `andar_empresario`, voz `kokoro:pm_santa` pitch 0.99 speed 1.0
+
 ## O Segredo da Muralha (`o-segredo-da-muralha`) — estilo `minecraft (blocos em código)`, publicada
 
 ## O Sombra da Sala 12 (`o-sombra-da-sala-12`) — estilo `andar`, concluida
@@ -79,7 +87,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Nando** (NANDO): desenho `entregador`, voz `kokoro:pm_alex` pitch 1.06 speed 1.06
 - **Mãe** (MAE): desenho `enfermeira`, voz `kokoro:pf_dora` pitch 0.98 speed 0.98
 
-## O Último Ônibus (`ultimo-onibus`) — estilo `andar`, ENCERRADA (P5 final publicada 13/12)
+## O Último Ônibus (`ultimo-onibus`) — estilo `andar`, encerrada
 - **Lia** (LIA): desenho `andar_adolescente_menina`, voz `kokoro:pf_dora` pitch 1.0 speed 1.0
 - **Seu Ivo** (IVO): desenho `andar_porteiro`, voz `kokoro:pm_santa` pitch 0.94 speed 0.92
 - **Motorista** (MOTORISTA): desenho `andar_motorista` (escurecido), voz `piper:jeff` pitch 0.93 speed 0.86

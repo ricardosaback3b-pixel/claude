@@ -1,0 +1,170 @@
+{
+ "data": "2026-12-16",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "criado_em": "2026-12-16T00:55:00Z",
+ "horario": "17:52",
+ "historia": "e-se-moeda-do-arranha-ceu",
+ "titulo": "E Se Você Soltasse uma Moeda do Arranha-Céu?",
+ "parte": 1,
+ "votacao": false,
+ "tipo": "unica",
+ "subtipo": "e_se",
+ "skill": "zach-d-films",
+ "final": true,
+ "versao_padrao": "unica",
+ "em_breve": {
+  "pulado": "formato de uma parte só: sem cartaz EM BREVE; o story NOVO! sai na publicação"
+ },
+ "instrucoes_estacoes": "FORMATO NOVO (e_se): Produção, Controle de qualidade e Publicação seguem a seção 'Formatos novos dos horários 2D' do AGENTE.md POR CIMA dos textos das tarefas",
+ "observacao": "1º E SE…? da fábrica (zach-d-films; o 3º E se alterna com historias-3d-curtas, MAPA-SKILLS). Copiar skills/zach-d-films/engine para videos/e-se-moeda-do-arranha-ceu/proj/ e ligar node_modules do kit; adereços novos em src/props.js da cópia: moeda dourada (disco com relevo), terraço/arranha-céu em caixas, velocímetro (sprite de canvas), gota azul, régua de 15 m, placa amarela. NADA de pistola/bala do exemplo do kit (só a palavra 'bala' na fala). Impactos só no boneco de teste, leves e engraçados. Voz fixa do E se (kokoro:mix:pm_alex*0.6+pm_santa*0.4) com tts.py da raiz → audio/vo.wav; words.py + captions.py; faster-whisper para conferir. Piano do dono via tools/musica_fundo.py (abertura média 2,5 s, depois ~26 dB abaixo). Sem placa de vídeo: GL=swiftshader; se a estimativa passar de 70 min, 24 fps.",
+ "duracao_alvo": "35–38 s (E se 30–45 s), 12 planos, 126 palavras",
+ "regra_explicada_antes": "R1–R4 ok: a 1ª frase já diz o objeto (moeda) e o lugar (alto de um arranha-céu); 'velocidade terminal' só aparece depois da explicação leiga ('para de acelerar'). Sem palavra ambígua.",
+ "fontes": [
+  {
+   "fato": "moeda (centavo americano) solta de arranha-céu atinge ~25 mph (40 km/h); para de acelerar após ~50 pés (~15 m); quicou no rosto de Louis Bloomfield (Univ. da Virgínia) sem doer; sensação de peteleco",
+   "url": "https://www.scientificamerican.com/article/could-a-penny-dropped-off/"
+  },
+  {
+   "fato": "mesmo teste de Bloomfield (túnel de vento): moeda não é perigosa",
+   "url": "https://livescience.com/18832-penny-dropped-skyscraper.html"
+  },
+  {
+   "fato": "gotas de chuva maiores: velocidade terminal ~10 m/s (~36 km/h)",
+   "url": "https://gpm.nasa.gov/resources/faq/how-fast-do-raindrops-fall"
+  },
+  {
+   "fato": "paraquedista (75 kg, 0,7 m²): velocidade terminal ~60 m/s (~216 km/h)",
+   "url": "https://hyperphysics.gsu.edu/hbase/airfri2.html"
+  },
+  {
+   "fato": "moeda brasileira de R$ 1: 7 g e 27 mm (NÃO usada no roteiro: o teste mediu a moeda americana de 1 centavo, por isso o texto diz 'uma moeda pequena')",
+   "url": "https://www.bcb.gov.br/dinheirobrasileiro/segunda-familia-moedas.html"
+  }
+ ],
+ "pesquisa": [
+  {
+   "termo": "velocidade terminal",
+   "o_que_faz": "velocidade máxima de queda, quando o freio do ar fica igual ao peso",
+   "numero": "moeda ~40 km/h; gota ~36 km/h; paraquedista ~216 km/h",
+   "fonte_1": "Scientific American (Bloomfield)",
+   "fonte_2": "NASA GPM / HyperPhysics"
+  },
+  {
+   "termo": "resistência do ar",
+   "o_que_faz": "empurra contra o movimento; quanto mais chata e leve, mais freia",
+   "fonte_1": "HyperPhysics",
+   "fonte_2": "Live Science"
+  }
+ ],
+ "estrutura_viral": "pergunta 'E se…?' em 0,0 s com texto grande e moeda já caindo → 'muita gente acha' (bala) → 'Mas o ar não deixa' (dip to black) → explicação leiga → termo VELOCIDADE TERMINAL (cartão amarelo + ding) → escalada 36 → 40 → 216 km/h (V9 barras) → porquê (gira feito folha) → prova do físico (re-gancho) → resposta surpreendente (peteleco) + aviso de segurança → Manda pra quem… + motivo para seguir (E se…? toda semana)",
+ "nota_viral_plano": {
+  "parada_do_dedo": 2,
+  "pergunta_clara": 2,
+  "virada_mas": 2,
+  "escalada": 2,
+  "resposta_final": 2
+ },
+ "testes": [
+  "1º E se…? (formato inteiro 🧪)",
+  "REGRA EXPLICADA ANTES no E se (🧪, medir pulo)"
+ ],
+ "comentario_destaque": null,
+ "faixa_final": false,
+ "v14": "formato novo: V14 não listada para E se; sem balão",
+ "contexto_antes_do_pedido": "sem pedido de interação; só 'Manda pra quem...' na última frase (~35 s de ~37 s)",
+ "skills": [
+  "zach-d-films",
+  "gsap-core (textos/velocímetro)",
+  "kokoro-tts",
+  "video-making"
+ ],
+ "viral_predictor": "pendente (Produção/QC rodam skills/viral-predictor antes de aprovar)",
+ "pre_roteiro": {
+  "planos": [
+   {
+    "t": "0,0–2,8 s",
+    "fala": "E se você soltasse uma moeda do alto de um arranha-céu?",
+    "imagem": "GANCHO: em 0,0 s mão de boneco solta uma moeda dourada na beira de um terraço altíssimo, câmera vertical olhando pra baixo (rua minúscula); texto GRANDE 'MOEDA DO 100º ANDAR?' + 'pop'; moeda já caindo e girando",
+    "legenda": "E SE… / MOEDA?"
+   },
+   {
+    "t": "2,8–5,5 s",
+    "fala": "Muita gente acha que ela chega lá embaixo como uma bala.",
+    "imagem": "boneco de teste (macacão laranja, capacete branco) na calçada olhando pra cima, assustado; etiqueta 'MITO: FURA A CABEÇA' com X vermelho",
+    "legenda": "COMO UMA / BALA"
+   },
+   {
+    "t": "5,5–7,5 s",
+    "fala": "Mas o ar não deixa.",
+    "imagem": "dip to black curto (FADE do kit) e volta com câmera atrás da moeda caindo; linhas de vento brancas batendo nela de baixo pra cima",
+    "legenda": "MAS… / O AR"
+   },
+   {
+    "t": "7,5–11 s",
+    "fala": "Depois de uns quinze metros caindo, ela para de acelerar.",
+    "imagem": "régua vertical no prédio com marca '15 m'; velocímetro ao lado da moeda que sobe e TRAVA (tic) em '40 km/h'",
+    "legenda": "15 METROS"
+   },
+   {
+    "t": "11–13,5 s",
+    "fala": "Isso tem nome: velocidade terminal.",
+    "imagem": "cartão amarelo grande 'VELOCIDADE TERMINAL' + 'ding'; seta empurrando pra baixo (PESO) e seta empurrando pra cima (AR) do mesmo tamanho",
+    "legenda": "VELOCIDADE / TERMINAL"
+   },
+   {
+    "t": "13,5–16,5 s",
+    "fala": "Uma gota de chuva grande trava em uns trinta e seis quilômetros por hora.",
+    "imagem": "ESCALADA 1: gota azul gigante caindo em câmera lenta ao lado do velocímetro '36 km/h'",
+    "legenda": "GOTA: 36"
+   },
+   {
+    "t": "16,5–19 s",
+    "fala": "Uma moeda pequena, em uns quarenta.",
+    "imagem": "ESCALADA 2: a moeda girando como folha ao lado do velocímetro '40 km/h'",
+    "legenda": "MOEDA: 40"
+   },
+   {
+    "t": "19–22,5 s",
+    "fala": "Um paraquedista de barriga pra baixo, em uns duzentos e dezesseis.",
+    "imagem": "ESCALADA 3: boneco de teste de braços abertos (paraquedas fechado nas costas) caindo, velocímetro dispara até '216 km/h' com tremida; contraste: as três barras lado a lado (36 / 40 / 216) com anotação à mão 'de longe!' (V9)",
+    "legenda": "216!"
+   },
+   {
+    "t": "22,5–26 s",
+    "fala": "A moeda é leve e chata. Ela gira feito folha, e o ar freia.",
+    "imagem": "close em câmera lenta da moeda capotando; anéis de ar (onda vermelha do kit no pico) mostrando o freio",
+    "legenda": "GIRA / FEITO FOLHA"
+   },
+   {
+    "t": "26–30 s",
+    "fala": "Um físico americano testou: a moeda quicou no rosto dele. E nem doeu.",
+    "imagem": "RE-GANCHO/prova: boneco de teste de jaleco num túnel de vento; a moeda bate na testa em câmera lenta e quica (sparks pequenos), ele sorri; etiqueta 'TESTE: NEM DOEU'",
+    "legenda": "NEM / DOEU"
+   },
+   {
+    "t": "30–34 s",
+    "fala": "Resposta: parece um peteleco na testa. Mas, por via das dúvidas, não jogue nada da janela.",
+    "imagem": "PAYOFF: o boneco na calçada recebe a moeda na testa, 'peteleco!' em balão, faz careta e ri; placa amarela 'NÃO JOGUE NADA DA JANELA'",
+    "legenda": "PETELECO"
+   },
+   {
+    "t": "34–37 s",
+    "fala": "Manda pra quem jurava que a moeda furava a cabeça.",
+    "imagem": "plano final aberto do arranha-céu com a moeda brilhando na calçada; texto 'E SE…? NOVO TODA SEMANA' + @mundoemhistorias",
+    "legenda": "MANDA / PRA ELE"
+   }
+  ],
+  "texto_falado": "E se você soltasse uma moeda do alto de um arranha-céu? Muita gente acha que ela chega lá embaixo como uma bala. Mas o ar não deixa. Depois de uns quinze metros caindo, ela para de acelerar. Isso tem nome: velocidade terminal. Uma gota de chuva grande trava em uns trinta e seis quilômetros por hora. Uma moeda pequena, em uns quarenta. Um paraquedista de barriga pra baixo, em uns duzentos e dezesseis. A moeda é leve e chata. Ela gira feito folha, e o ar freia. Um físico americano testou: a moeda quicou no rosto dele. E nem doeu. Resposta: parece um peteleco na testa. Mas, por via das dúvidas, não jogue nada da janela. Manda pra quem jurava que a moeda furava a cabeça.",
+  "legenda": "E se você soltasse uma moeda do alto de um arranha-céu? 🪙\nO ar faz uma coisa que quase ninguém sabe…\n\nManda pra quem jurava que a moeda furava a cabeça 😅\n\nSegue @mundoemhistorias: E se…? novo toda semana\n\n#ese #curiosidades #fisica",
+  "capa": "MOEDA DO 100º ANDAR? (moeda dourada grande caindo, rua lá embaixo; tudo na faixa central 1080x1440)"
+ },
+ "versoes": {
+  "unica": {
+   "resumo": "E se você soltasse uma moeda do alto de um arranha-céu? O ar trava a moeda em ~40 km/h: ela chega como um peteleco.",
+   "legenda": "E se você soltasse uma moeda do alto de um arranha-céu? 🪙\nO ar faz uma coisa que quase ninguém sabe…\n\nManda pra quem jurava que a moeda furava a cabeça 😅\n\nSegue @mundoemhistorias: E se…? novo toda semana\n\n#ese #curiosidades #fisica",
+   "palavras": 126,
+   "planos": 12
+  }
+ }
+}

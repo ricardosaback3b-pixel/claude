@@ -11,7 +11,7 @@ COMO USAR ESTE ARQUIVO (toda tarefa que produz ou revisa vídeo):
 Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por seção.
 
 ## Erros que já deram nota baixa
-- 1º quadro sem a regra visível (cidade de longe, linha ainda não pintada): abrir com o objeto da regra em close já acontecendo (Cidade dividida P1, 45 → 52).
+- 1º QUADRO SEM A REGRA VISÍVEL (plano aéreo/cidade de longe): abrir com o objeto da regra em close já acontecendo (Cidade dividida P1, 45 → 52; P2 abria no aéreo de novo, ~54 → 62 com as duas promessas carimbadas em close). Plano aéreo/de mundo só DEPOIS do 1º segundo e meio. (n=2)
 - Abertura de aula ou pergunta ("Como um ___ consegue ___?") em vez do fato chocante/problema pessoal (Téo Explica elevador, 114 views).
 - Vídeo explicativo longo (144 s) sem história (elevador).
 - Bastidores/tour sem algo em jogo (vlog 14/12 122 views; tour 13/12 172).
@@ -27,3 +27,4 @@ Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por se
 ## Registro
 - 15/12 · Téo 3D série especial · Cidade dividida P1/3 · 52 · timing_factor (parte de série) · abertura refeita: cidade de longe sem a linha → rolo pintando a linha amarela em close em 0,0 s · 45 → 52 · parcial ~1,5h: 1.305 views
 - 16/12 · conto 2D · O Piano das 22h07 · 64 · duração 110 s (retenção) · sem refação (gancho pessoal com prazo 'FALTAM 21h' e rosto em 0,0 s seguraram a nota) · —
+- 16/12 · Téo 3D série especial · Cidade dividida P2/3 · 62 · timing_factor (parte 2, post extra) · abertura refeita: plano aéreo → outdoor 'QUEM TRABALHA, SOBE' carimbado 'NÃO PRA TODOS' em close em 0,0 s + faixa 'NINGUÉM PASSA NECESSIDADE' carimbada 'NÃO VIROU' · ~54 → 62 · —

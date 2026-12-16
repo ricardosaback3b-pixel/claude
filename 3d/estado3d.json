@@ -376,6 +376,60 @@
         "obs_id": "fechamento 15/12: confirmado no Windsor (criado 22:01 Brasília, público, 17 views na 1ª hora)"
       },
       "story_estreou_media_id": "18242870290320277"
+    },
+    {
+      "historia": "cidade-dividida-p2",
+      "titulo": "Nessa cidade, a promessa virou outra coisa",
+      "data": "2026-12-16",
+      "modelo": "2",
+      "serie_especial": "cidade-dividida",
+      "parte": "2/3",
+      "status": "aprovado",
+      "video": "videos/teo3d/cidade-dividida-p2.mp4",
+      "capa": "videos/teo3d/cidade-dividida-p2-capa.jpg",
+      "legenda": "Capitalismo x comunismo: o que virou na prática 🧱 (Parte 2/3)\nManda pra quem precisa ver isso\n#historiacurta #animacao3d #nessacidade",
+      "titulo_tiktok": "Nessa cidade, a promessa virou outra coisa (Parte 2/3)",
+      "duracao": "65,6 s",
+      "gancho": "Vinte anos depois, os dois lados viraram o contrário do que prometeram. (voz do Téo: créditos ElevenLabs acabaram — 59 caracteres sobrando)",
+      "composicao": "src/eps/Divida2.tsx + divida2_parts.tsx (reaproveita City/elenco de divida_parts.tsx da P1)",
+      "producao": "3d/ep_divida2",
+      "comentario_destaque": null,
+      "faixa_final": "não aplicada (como na P1: numa parte de série a faixa contradiz o cartão 'PARTE 3 (FINAL) · AMANHÃ 21:52')",
+      "viral_predictor": {
+        "viral_probability": 62,
+        "fatores": {
+          "instagram": {
+            "hook_strength": 68,
+            "novelty_score": 65,
+            "emotional_resonance": 62,
+            "visual_appeal": 70,
+            "timing_factor": 55
+          },
+          "tiktok": {
+            "first_3_seconds": 64,
+            "comment_potential": 85,
+            "shareability": 66,
+            "completion_rate_estimate": 62,
+            "music_trend_fit": 40
+          }
+        },
+        "motivos": "gancho = as duas promessas carimbadas em close em 0,0–1,6 s ('NÃO PRA TODOS' no outdoor do Lado Livre, 'NÃO VIROU' na faixa do Lado Igual) com a fala 'Vinte anos depois, os dois lados viraram o contrário do que prometeram'; tema de debate (comentários); timing mais fraco porque é a Parte 2 (depende de quem viu a P1) e sai no mesmo dia do conto",
+        "fator_mais_fraco": "timing_factor (parte 2 de série, post extra de quarta)",
+        "refeito": "1ª versão abria num plano aéreo da cidade (~54, o mesmo erro da P1); refação só dos 3,5 s iniciais: outdoor 'QUEM TRABALHA, SOBE' carimbado em close em 0,0 s → faixa 'NINGUÉM PASSA NECESSIDADE' carimbada → cidade inteira (62)"
+      },
+      "virality_predictor_higgsfield": "indisponível (Higgsfield não conectada)",
+      "qc": {
+        "referencias_ok": "65,6 s (62,8 s de fala + cartão 2,8 s; roteiro do dono para a P2 tem ~230 palavras, mantido); 3,7 palavras/s; 42 planos em 62,8 s = 1 corte a cada ~1,5 s; legenda de uma palavra (amarelo/vermelho); HUD ANO 20→5 (anteriormente)→12→20 com ▲▼ e POF!; ANTERIORMENTE de 1 frase (3,5–8,2 s, ~4,7 s: a frase do roteiro tem 17 palavras) com faixa e tom sépia; flash nos carimbos, no banco e no muro; cartão PARTE 3 (FINAL) · AMANHÃ 21:52 + @mundoemhistorias",
+        "nota_viral": 8,
+        "estilo_ok": "falas do roteiro do dono (trocas só de pronúncia: 'Tinha pão pra todo mundo. Mas só de um tipo. E tinha fila.', 'foi reclamar', 'Todas para o mesmo lado', 'em um mês'); cada frase com cenário próprio (robôs de entrega, PASTEL DO PAI 30 LOJAS, estudo às 23:40, OFICINA JÚNIOR, escadas NASCEU EM CIMA/EMBAIXO, BANCO FALIU, fila com caixas, maleta, jornal PREFEITO E A MALETA, urna, fila da Padaria Nº 3, sapatos MODELO 1/MODELO 2, carros do ANO 0, carro preto, loja SÓ CONSELHO, palanque, caixote na praça, fábrica com a cadeira vazia, jornal TUDO ÓTIMO, travessia com seta LIVRE, Chefe tirando os óculos, betoneira e blocos do muro); justo com os dois lados (Livre: invenção, subida possível mas desigual, crise do banco, tentativa de corrupção barrada por jornal e voto; Igual: pão e casa pra todos, mas fila, nada novo, elite, quem reclama some fora da tela, jornal único, fuga e muro); sem políticos, partidos, países ou símbolos reais; sem violência (a pessoa some fora da tela: cadeira vazia); sem final feliz e terminando em gancho por exceção do dono",
+        "imagem": "Modelo 2 (CharR6, sol com sombras; fim em luz fria como o ANO 5 da P1); 2 olhos e 1 boca em todos; folha de stills revisada 4 vezes antes do render (câmeras coladas, estudo escuro, degrau, maleta, sapatos, fábrica e X preto corrigidos) e 4 trechos re-renderizados depois (abertura, fila de demitidos, maleta)",
+        "personagens": "TEO_R6, BIA, CHEFE, GUARDA, IG1–3, FUNC iguais à P1; PAI e JORGE da P1 envelhecidos (PAI20 de terno com o avental, JORGE20 com barba branca); novos: FILHO do Jorge, MOCA da escada, RICO de cartola, PREF (prefeito), VIZIG (vizinho da Bia de boné)",
+        "vozes": "Piper: Téo 0.88 e Bia (ajuste travado), iguais à P1; ninguém novo fala; gancho com a voz do Téo (ElevenLabs sem créditos)",
+        "narracao": "transcrição do áudio final confere com o roteiro (Whisper só troca 'Bia'→'via' e 'sapato'→'sapatro' por causa da mixagem; nas falas isoladas saiu certo)",
+        "musica": "piano do dono, abertura média 2,5 s e depois baixinho (música sozinha após 4,5 s: -44,6 LUFS); final -14,8 LUFS integrado; sem silêncio > 1,2 s",
+        "quadros_piscando_consertados": 0,
+        "problemas": "duração 65,6 s (abaixo dos 90 s do formato, igual à P1, porque o roteiro do dono é curto); ANTERIORMENTE com ~4,7 s (frase do roteiro mantida); créditos ElevenLabs acabaram"
+      }
     }
   ],
   "vozes": {
@@ -409,7 +463,8 @@
     "vicente": "VICENTE (Modelo 2) em src/eps/trem_parts.tsx: R6, pele #e0b090, macacão azul #3a5a8a com alças #22324f, quepe #22324f, cabelo branco, crachá MAQ (maquinista do trem-que-nunca-para)",
     "dona_vagao4": "DONA (Modelo 2) em src/eps/trem_parts.tsx: R6, pele #d9a07a, casaco verde-água #2f8a7a, cabelo grisalho chanel #a8a8b0",
     "bia_r6": "BIA (Modelo 2) em src/eps/Poco.tsx e trem_parts.tsx: R6, jaqueta verde #3fa34d, tranças",
-    "cidade_dividida": "Modelo 2 em src/eps/divida_parts.tsx: PAI do Téo (pele #9a5f3a, camisa branca, avental #e85d3a, bigode); JORGE (pele #e3b48f, camisa xadrez vermelha #b8282a/#1f2a5a, careca); ROSA mãe da Bia (pele #7a4a2e, jaleco branco, crachá DRA, coque); CHEFE do Conselho (terno cinza #6a6a72, gravata #7a1a1a, óculos escuros, cabelo grisalho); GUARDA (verde-oliva #3a4a3a, quepe); FUNC do guichê (azul #5a6a8a, crachá CONS); IG1–IG3 moradores do Lado Igual (roupa bege #b8ad94); BIA e TEO_R6 iguais"
+    "cidade_dividida": "Modelo 2 em src/eps/divida_parts.tsx: PAI do Téo (pele #9a5f3a, camisa branca, avental #e85d3a, bigode); JORGE (pele #e3b48f, camisa xadrez vermelha #b8282a/#1f2a5a, careca); ROSA mãe da Bia (pele #7a4a2e, jaleco branco, crachá DRA, coque); CHEFE do Conselho (terno cinza #6a6a72, gravata #7a1a1a, óculos escuros, cabelo grisalho); GUARDA (verde-oliva #3a4a3a, quepe); FUNC do guichê (azul #5a6a8a, crachá CONS); IG1–IG3 moradores do Lado Igual (roupa bege #b8ad94); BIA e TEO_R6 iguais",
+    "cidade_dividida_p2": "Modelo 2 em src/eps/divida2_parts.tsx (P2, ANO 20): PAI20 = PAI de terno azul-escuro #2a2f45 com gravata laranja e o avental, cabelo grisalho; JORGE20 = JORGE com barba branca; FILHO do Jorge (macacão azul #2f6db3 com alças, cabelo espetado, crachá JR); MOCA da escada (blusa verde-água #3fa0a0, avental branco, coque); RICO (terno preto, gravata dourada, bigode, cartola); PREF prefeito (paletó #3a4a6a, gravata azul); CHEFE_SEM = CHEFE sem os óculos; VIZIG vizinho da Bia (roupa bege do Lado Igual + boné #5a5446)"
   },
   "em_breve": [
     {

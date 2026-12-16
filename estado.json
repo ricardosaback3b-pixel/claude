@@ -290,6 +290,14 @@
    "parte": 5,
    "media_id": "18204273196390495",
    "obs": "final; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-16T17:55:15Z",
+   "slug": "o-piano-das-22h07",
+   "parte": 1,
+   "media_id": "18222135067345507",
+   "tipo": "conto",
+   "story_media_id": "18381483556214123"
   }
  ],
  "ultimo_estilo": "andar",
@@ -350,7 +358,9 @@
    "slug": "o-piano-das-22h07",
    "titulo": "O Piano das 22h07",
    "data": "2026-12-16",
-   "resumo": "Mel procura quem toca piano às 22h07 antes da votação que vai proibir; é Dona Celeste (aprendeu aos 79), que assinou contra si mesma; o prédio vota 27 x 18 e ela toca no hall."
+   "resumo": "Mel procura quem toca piano às 22h07 antes da votação que vai proibir; é Dona Celeste (aprendeu aos 79), que assinou contra si mesma; o prédio vota 27 x 18 e ela toca no hall.",
+   "media_id": "18222135067345507",
+   "publicado": "2026-12-16T17:55:15Z"
   }
  ],
  "cronograma_semanal": {

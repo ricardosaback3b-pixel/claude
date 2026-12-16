@@ -3,7 +3,7 @@
  "titulo": "O Piano das 22h07",
  "tipo": "unica",
  "genero": "conto leve de vizinhos / gentileza que volta (final feliz)",
- "status": "pronta",
+ "status": "publicada",
  "estilo": "andar",
  "narrador": "MEL",
  "biblia": "Conto de uma parte só (regra do dono 30/11), quarta 16/12 14:52. Tema: vizinhos / gentileza que volta (diferente do Bolo da Vó Nena, da Carta e da Festa). Mel (402) dorme há 8 meses com o piano que alguém toca todo dia às 22h07 no 7º andar, sempre errando a 12ª nota. Um abaixo-assinado no elevador (18 assinaturas) pede a proibição depois das 22h; votação na reunião de quinta 19h. Ela procura o pianista porta por porta (701 ninguém, 702 casal brigando pelo controle, 703 bebê, 704 não abre mas tem tapete de teclado). O zelador Seu Zeca conta: Dona Celeste da 704 assinou primeiro — contra ela mesma. Mel pergunta no grupo do prédio (31 aptos): 23 respostas em 10 min (203 bebê só dorme com ele, 508 achava que era rádio, 605 canta junto desafinado); nova lista 'TOCA, DONA CELESTE!' com 27 assinaturas. Dona Celeste aprendeu piano aos 79 (aula 214) e achou que o prédio a odiava; Mel diz que a nota errada é a parte que ela mais gosta. Na reunião: 18 x 27, e o nome nº 1 riscado pela própria Celeste. O síndico Seu Valter (sem ser humilhado) propõe: toca até 22h30. Aprovado. Final feliz: às 22h07 ela toca no hall de porta aberta, 31 apartamentos na escada, erra a nota 12 de propósito e o prédio canta junto.",
@@ -40,7 +40,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "pronta",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-16/1452.json",
    "resumo": "Mel descobre que a pianista das 22h07 é Dona Celeste, que assinou contra si mesma, e o prédio vota pra ela continuar tocando.",
    "script": {
@@ -1048,7 +1048,8 @@
       "text": "Manda pra quem tem um vizinho que *merece um obrigado*."
      }
     ]
-   }
+   },
+   "media_id": "18222135067345507"
   }
  ],
  "personagens_travados": {

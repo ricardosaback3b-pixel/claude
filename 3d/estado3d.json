@@ -450,6 +450,35 @@
     "obs": "fechamento 16/12: confirmado no Windsor (criado 21:58 Brasília, 27 views na 1ª hora)",
     "url": "https://www.tiktok.com/@mundo.em.historias1/video/7720070920458472710"
    }
+  },
+  {
+   "historia": "cidade-dividida-p3",
+   "titulo": "Nessa cidade, o muro só tinha um lado",
+   "data": "2026-12-17",
+   "modelo": "2",
+   "serie_especial": "cidade-dividida",
+   "parte": "3/3",
+   "status": "aprovado",
+   "video": "videos/teo3d/cidade-dividida-p3.mp4",
+   "capa": "videos/teo3d/cidade-dividida-p3-capa.jpg",
+   "legenda": "Cidade Dividida · Parte 3 (final) 🧱\nManda pra quem discute isso no almoço de família\n#historiacurta #animacao3d #nessacidade",
+   "titulo_tiktok": "Cidade Dividida (Parte 3/3)",
+   "duracao": "58,2 s",
+   "gancho": "Nessa cidade, o muro tinha guarda de um lado só. (voz do Téo: créditos ElevenLabs acabaram — 59 caracteres sobrando)",
+   "composicao": "src/eps/Divida3.tsx (reaproveita City/Muro/Fabrica/Urna das P1/P2; novos: torre com holofote, arame, escadas, balão, túnel, alto-falante, buraco, quarto da Bia à luz de vela, carta)",
+   "producao": "3d/ep_divida3",
+   "qc": {
+    "referencias_ok": "58,2 s (55,5 s de fala + cartão 2,8 s; roteiro do dono para a P3 tem ~190 palavras, mantido); 3,4 palavras/s; ~38 planos = 1 corte a cada ~1,5 s; legenda de uma palavra (amarelo/vermelho); HUD ANO 30→20 (anteriormente)→30 com ▲▼ e POF!; ANTERIORMENTE ~3,1 s (ajuste do dono); abertura de perto e em movimento (holofote girando, depois recua ao longo do muro); virada visual em 41,9 s com flash, boom e contador TENTATIVAS DE SAIR girando; cartão CIDADE DIVIDIDA · FIM + @mundoemhistorias",
+    "nota_viral": 8,
+    "estilo_ok": "falas do roteiro do dono (trocas só de pronúncia no Piper: vírgulas em 4 falas; carta abre com 'Querido Téo,' porque 'Téo' no começo saía 'Então/até'); cada frase com cenário próprio (torre e holofote, faixas NINGUÉM VIGIA x GUARDA 24 H, escadas/balão/túnel, holofotes pra dentro, homem no banco sob outdoor SUPER CARRO, LIQUIDAÇÃO FECHANDO, protesto MAIS AJUDA! x MENOS IMPOSTO!, urna AJUDA DESEMPREGO, É DEMAIS!, briga e aperto de mão, operários tapando buraco, alto-falante TUDO ÓTIMO, BURACO DO ANO 0, papel por cima do muro, Bia à luz de vela, fila + carro preto, Bia na janela, carta sem assinatura, muro, promessas carimbadas NÃO ENTREGOU, cadeira vazia, escada no muro, close do Téo); justo com os dois lados; sem palavras proibidas, políticos, países ou símbolos reais; sem violência (quem some, some fora da tela); sem final feliz por exceção do dono",
+    "imagem": "Modelo 2 (CharR6, sombras; noite clareada após a 1ª folha); folha de stills revisada 3 vezes antes do render (câmeras atrás de cabeças, câmera do outro lado do muro, close escuro, quarto da Bia, carta cortada, buraco sob a torre corrigidos)",
+    "personagens": "TEO_R6, BIA, CHEFE, GUARDA, IG1–3, VIZ1–4 iguais às P1/P2; novos sem fala: SEMTETO (homem no banco), OPER/OPER2 (operários)",
+    "vozes": "Piper: Téo 0.88 e Bia (ajuste travado); gancho com a voz do Téo (ElevenLabs sem créditos)",
+    "narracao": "transcrição do áudio final confere com o roteiro (Whisper troca 'Brigaram'→'Pregaram', 'pulando'→'colando', 'Téo'→'Téu' por causa da mixagem; 'elite e um' sai rápido)",
+    "musica": "piano do dono, abertura média 2,5 s e depois baixinho; final -15,0 LUFS integrado; sem silêncio > 1,2 s",
+    "quadros_piscando_consertados": 6,
+    "problemas": "duração 58,2 s (abaixo dos 90 s do formato, como P1/P2, porque o roteiro do dono é curto); créditos ElevenLabs acabaram; virada em 41,9 s (pedido ~44 s)"
+   }
   }
  ],
  "vozes": {

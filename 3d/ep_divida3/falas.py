@@ -1,0 +1,38 @@
+# (quem, texto, pausa_depois_s) — SÉRIE ESPECIAL "Cidade dividida" PARTE 3/3 (FINAL) (dono 15/12/2026; roteiro 3d/historias/cidade-dividida.md). MODELO 2.
+FALAS = [
+ ("gancho", "Nessa cidade, o muro tinha guarda de um lado só.", 0.15),
+ ("teo", "Anteriormente: o Lado Igual criou fila, elite e um muro.", 0.2),
+ ("teo", "Ninguém pulava pra entrar no Lado Igual.", 0.05),
+ ("teo", "Todo mundo tentava sair.", 0.2),
+ ("teo", "Um muro que serve pra não deixar o próprio povo sair.", 0.3),
+ ("teo", "Do meu lado, também não era o paraíso.", 0.15),
+ ("teo", "Ainda tinha gente dormindo na rua.", 0.05),
+ ("teo", "Ainda tinha crise.", 0.2),
+ ("teo", "Mas a gente podia reclamar.", 0.2),
+ ("teo", "Votaram uma ajuda pra quem perdia o emprego.", 0.1),
+ ("teo", "Outros acharam que era demais.", 0.1),
+ ("teo", "Brigaram. E votaram de novo.", 0.2),
+ ("teo", "Lá era bagunçado. Mas dava pra consertar.", 0.25),
+ ("teo", "Do lado da Bia, ninguém podia dizer que estava ruim.", 0.1),
+ ("teo", "Então nada era consertado.", 0.3),
+ ("teo", "Uma noite, um papel dobrado passou por cima do muro.", 0.15),
+ ("teo", "Era da Bia.", 0.25),
+ ("bia", "Querido Téo, aqui a gente ganhou igualdade.", 0.15),
+ ("bia", "Todo mundo igual na fila. Menos quem manda.", 0.15),
+ ("bia", "E ninguém pode dizer isso em voz alta.", 0.15),
+ ("bia", "Não conta pra ninguém que fui eu que escrevi.", 0.35),
+ ("teo", "Eu olhei o muro.", 0.35),
+ ("teo", "Os dois lados prometeram um paraíso.", 0.05),
+ ("teo", "Nenhum dos dois entregou.", 0.25),
+ ("teo", "Mas de um lado, dava pra reclamar, votar e tentar de novo.", 0.2),
+ ("teo", "Do outro, quem reclamava sumia.", 0.1),
+ ("teo", "E pra sair, só pulando um muro.", 0.35),
+ ("teo", "E você? Morava em qual lado?", 1.0),
+]
+_P = {
+ "Nessa cidade, o muro tinha guarda de um lado só.": "Nessa cidade, o muro, tinha guarda de um lado só.",
+ "Ninguém pulava pra entrar no Lado Igual.": "Ninguém, pulava pra entrar no Lado Igual.",
+ "E ninguém pode dizer isso em voz alta.": "E ninguém, pode dizer isso em voz alta.",
+ "Não conta pra ninguém que fui eu que escrevi.": "Não conta pra ninguém, que fui eu que escrevi.",
+}
+PIPER = lambda t: _P.get(t, t)

@@ -1,3 +1,5 @@
+> NOMES PROIBIDOS (dono, 16/12/2026 21h10: "a gente combinou que não ia usar esse nome, comunismo e capitalismo, era só de 2 ideologias"): as palavras "capitalismo", "comunismo", "capitalista", "comunista" NÃO aparecem em NADA desta série: falas, telas, cartão final, capa, legenda, título do TikTok/YouTube, cartazes e respostas a comentários. Fale em "duas ideias", "dois lados", "Lado Livre" e "Lado Igual".
+
 # Nessa cidade, um muro separa dois sistemas — SÉRIE ESPECIAL EM 3 PARTES
 
 EXCEÇÃO DO DONO (15/12/2026, na conversa): esta é a ÚNICA série 3D em partes. Valem por cima do 3d/ESTILO.md SÓ para estes 3 vídeos:
@@ -29,7 +31,7 @@ Vozes novas registradas em estado3d.json > vozes.
 
 ## PARTE 1/3 — "Nessa cidade, um muro separa dois sistemas" (ter 15/12, ~100–110 s, ~300 palavras)
 Capa: "NESSA CIDADE, A CIDADE FOI DIVIDIDA AO MEIO" + "PARTE 1/3" + Téo de um lado da linha e Bia do outro.
-Legenda: "Capitalismo x comunismo: o que cada lado prometeu 🧱 (Parte 1/3)" / "Manda pra quem vive discutindo isso" / "#historiacurta #animacao3d #nessacidade"
+Legenda: "Duas ideias, uma cidade: o que cada lado prometeu 🧱 (Parte 1/3)" / "Manda pra quem vive discutindo isso" / "#historiacurta #animacao3d #nessacidade"
 
 | Fala | Cenário e objetos (D1) |
 |---|---|
@@ -61,7 +63,7 @@ Legenda: "Capitalismo x comunismo: o que cada lado prometeu 🧱 (Parte 1/3)" / 
 
 ## PARTE 2/3 — "Nessa cidade, a promessa virou outra coisa" (qua 16/12, ~105–115 s, ~320 palavras)
 Capa: "O QUE PROMETERAM x O QUE VIROU" + "PARTE 2/3" + Téo com sacola cheia de um lado, Bia na fila vazia do outro.
-Legenda: "Capitalismo x comunismo: o que virou na prática 🧱 (Parte 2/3)" / "Manda pra quem precisa ver isso" / "#historiacurta #animacao3d #nessacidade"
+Legenda: "Duas ideias, uma cidade: o que virou na prática 🧱 (Parte 2/3)" / "Manda pra quem precisa ver isso" / "#historiacurta #animacao3d #nessacidade"
 
 | Fala | Cenário e objetos (D1) |
 |---|---|
@@ -95,7 +97,7 @@ Legenda: "Capitalismo x comunismo: o que virou na prática 🧱 (Parte 2/3)" / "
 AJUSTES DO DONO PARA A P3 (16/12/2026, liberados por ele na conversa; base: retenção da P1): (1) abertura DE PERTO e JÁ EM MOVIMENTO, nada de plano parado de longe no 1º segundo; (2) ANTERIORMENTE mais curto (~3 s); (3) virada visual em ~44 s ("Eu olhei o muro"), onde a P1 perdeu mais gente no meio. Falas, história, elenco e equilíbrio entre os lados NÃO mudam (só a fala do ANTERIORMENTE foi encurtada, com o mesmo sentido).
 
 Capa: "PRA QUE LADO O POVO FUGIA?" + "PARTE 3/3 · FINAL" + o muro alto com a Bia em cima de uma escada.
-Legenda: "Capitalismo x comunismo: quem construiu o muro? 🧱 (Parte 3/3, final)" / "Manda pra quem discute isso no almoço de família" / "#historiacurta #animacao3d #nessacidade"
+Legenda: "Duas ideias, uma cidade: quem construiu o muro? 🧱 (Parte 3/3, final)" / "Manda pra quem discute isso no almoço de família" / "#historiacurta #animacao3d #nessacidade"
 
 | Fala | Cenário e objetos (D1) |
 |---|---|
@@ -121,4 +123,4 @@ Legenda: "Capitalismo x comunismo: quem construiu o muro? 🧱 (Parte 3/3, final
 | "Mas de um lado, dava pra reclamar, votar e tentar de novo." | Lado Livre: urna, cartaz, gente discutindo |
 | "Do outro, quem reclamava sumia. E pra sair, só pulando um muro." | Lado Igual: a cadeira vazia; a escada encostada no muro |
 | "E você? Morava em qual lado?" | Close do Téo olhando pra câmera; corte seco pro muro; silêncio de 1 s (só o piano) |
-| (cartão final) | "CAPITALISMO x COMUNISMO — FIM" (2 s) + @mundoemhistorias |
+| (cartão final) | "CIDADE DIVIDIDA — FIM" (2 s) + @mundoemhistorias |

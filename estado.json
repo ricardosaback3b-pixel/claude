@@ -1005,7 +1005,7 @@
   },
   "elenco": {
    "especial": "Minecraft: sem apresentador na tela (só a construção em blocos e o narrador fora de cena, kokoro:pm_santa). Low-poly: definir na 1ª vez.",
-   "e_se": "desde 16/12/2026 (dono): o TÉO (visual original, Modelo 1 do motor 3d/) é protagonista e apresentador; outras pessoas só do elenco do Modelo 1; PROIBIDO o boneco de teste makeHuman do zach-d-films (macacão laranja/capacete branco). Ver AGENTE.md > \"E se…? com o Téo\"."
+   "e_se": "desde 16/12/2026 (dono: \"Quero o do minecraft do téo\"): o TÉO EM BLOCOS (fabrica/kits/teo_blocos.js, skill minecraft) é protagonista e narrador; outras pessoas = bonecos em blocos do mesmo kit; PROIBIDO o makeHuman do zach-d-films. Ver AGENTE.md > \"E se…? com o Téo EM BLOCOS\"."
   },
   "proximo_especial": "low-poly (20/12)"
  }

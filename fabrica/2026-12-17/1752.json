@@ -1,0 +1,819 @@
+{
+ "data": "2026-12-17",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "criado_em": "2026-12-17T00:55:00Z",
+ "horario": "17:52",
+ "historia": "apagao-as-21h07",
+ "titulo": "Apagão às 21h07",
+ "parte": 3,
+ "votacao": false,
+ "tipo": "continua",
+ "final": true,
+ "estilo": "cartela",
+ "pov": true,
+ "versao_padrao": "A",
+ "problemas": [],
+ "comentario_destaque": null,
+ "faixa_final": true,
+ "v14": "sem balão no começo (comentarios_destaque.json sem chave 2026-12-17|1752); faixa 'O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO' nos 2,5 s antes do cartão FIM. (tools/comentario_destaque.py final <video> <saida> 2.5 <fim>)",
+ "em_breve": {
+  "cartaz": true,
+  "obs": "parte de série: cartaz EM BREVE normal com 'PARTE 3 · FINAL'"
+ },
+ "instrucoes_estacoes": "PARTE FINAL RÁPIDA: Produção, Controle de qualidade e Publicação seguem a seção 'Partes finais rápidas das séries' do AGENTE.md POR CIMA dos textos das tarefas (sem votação nova; NADA de 'Comenta PARTE N+1' nem próxima parte; última frase = fecho + Fim. + convite a seguir; capa Parte N · FINAL)",
+ "observacao": "PARTE FINAL RÁPIDA (dono 11/12): a série termina na P3 (as P4–P6 da bíblia foram condensadas aqui e apagadas de historia.json; parte_final = 3). Série contínua (sem votação), então não há voto a seguir. Final planejado mantido: o aviso foi mandado pelo porteiro (Seu Lauro), e ele sabe quem bate (o Eco do Solar). FINAL FELIZ da bíblia: lanternas em todas as janelas, gerador volta, Cida sai do elevador e abraça o Pedrinho, Lauro sorri, amanhecer no pátio. Coerência com a P2: a Cida ficou sem bateria (1% → 0%) e o Eco falou com ela com a voz do Pedrinho; aqui o Eco usa de novo a voz do Pedrinho na escada (rótulo da fala = Pedrinho, de propósito; etiqueta 'NÃO É ELE'). Nada de personagem novo; elenco travado (VOCE piper:cadu 1.0; PEDRO kokoro:pm_alex 1.08; CIDA kokoro:pf_dora 0.94; LAURO kokoro:pm_santa 0.95). Pela regra 4 (P2), quem está na luz é gente: é assim que vocês confiam no Seu Lauro sem abrir porta nenhuma.",
+ "contexto_antes_do_pedido": "sem pedido (parte final, série contínua sem votação); só o convite a seguir na última frase",
+ "anteriormente": {
+  "ativo": true,
+  "cenas": [
+   "Bateram com a voz da Cida.",
+   "A Cida, presa no elevador.",
+   "Regra quatro: ela não entra na luz."
+  ],
+  "filtro": "sépia + faixa ANTERIORMENTE",
+  "duracao": "máx. 5 s (3 cenas, hold -0.5)",
+  "v6": "não se aplica (série sem votação)"
+ },
+ "placar_formato": "HH:MM · SOL EM XHYY (pílula laranja, igual P1/P2): 22:31 · SOL EM 7H17 → 22:36 → 22:38 → 22:41 → 22:43 → 23:06 · SOL EM 6H42 → 23:07 · SOL EM 6H41 → 23:08 → 05:48 · SOL NASCEU. Fora da cena 1 e do ANTERIORMENTE.",
+ "estilo_v1_v7": {
+  "V1": "CIDA · BATERIA 0%, LANTERNA 100%, PORTA DE SERVIÇO, NÃO É ELE, +1 DEGRAU · A VOZ RECUOU, FRESTA, CHAVE DE EMERGÊNCIA · FICA NA PORTARIA, SEU LAURO · CHAVE NA MÃO, celular do Lauro (ENVIADAS 21:07/21:09/21:48), ECO DO SOLAR · SÓ COPIA VOZES, SÓ ENTRA POR PORTA ABERTA · SOME COM LUZ, mensagem 23:06, JANELAS 1 → 12 → 24 DE 24, GERADOR VOLTOU, 05:48",
+  "V2": "placar 22:31 · SOL EM 7H17 → 05:48 · SOL NASCEU",
+  "V3": "sinais errados empilhados (voz do Pedrinho no escuro, 'Não fui eu!', a voz recua) + martelos 'Uma janela.' / 'Doze.' / 'O prédio inteiro.'",
+  "V4": "bateria 0%, chave que fica na portaria, 'Nem um pedacinho!'",
+  "V5_V6_V7": "não se aplicam (sem votação nem META)"
+ },
+ "regras_virais": {
+  "1": "gancho de 1 frase com fato novo (Cida sem resposta + voz do irmão lá em cima) + banner LEVEM LUZ AGORA + rosto do Pedrinho em 0,0 s",
+  "4": "placar em todas as cenas novas com hora",
+  "5": "3 telas: lista das regras, celular do Lauro (enviadas), mensagem 23:06",
+  "6_final_feliz": "virada = quem sabe mais (Seu Lauro mandou o aviso e conhece o Eco) leva ao final feliz; última cena amanhecer no pátio, todos juntos",
+  "7": "sem 'Comenta PARTE 4': fecho + 'Fim.' + seguir @mundoemhistorias",
+  "R2": "falas de 2–6 palavras",
+  "R4": "perigo em quem tem nome (Pedrinho, Cida)"
+ },
+ "aprendizados_aplicados": "gancho de 1 frase + banner + rosto em 0,0 s; ANTERIORMENTE curto (3 cenas, ≤5 s) por causa do pulo alto logo depois do recap; parte final curta (~60–65 s); nada de pedido.",
+ "versoes": {
+  "A": {
+   "resumo": "PARTE FINAL: você e o Pedrinho sobem pela escada de serviço com a lanterna; o Eco imita o Pedrinho no escuro e recua da luz; a Cida está viva no elevador, mas a chave fica na portaria; o Seu Lauro sobe com luz e a chave ('Quem tá na luz é gente'), mostra no celular que o aviso e as regras foram dele e conta que quem bate é o Eco do Solar (só copia vozes, só entra por porta aberta, some com luz), que o pai dele enfrentava sozinho; às 23h07 o prédio inteiro acende as lanternas nas janelas, o gerador volta, a Cida sai e abraça o Pedrinho ('Você não disse o seu nome, né?'), o Seu Lauro sorri pela 1ª vez e às 05:48 todos veem o sol no pátio.",
+   "legenda": "FINAL: quem mandou o aviso do prédio era o porteiro… e ele sabia quem estava batendo. 🔦\nApagão às 21h07 · Parte 3 · FINAL\n\nQual foi a sua parte favorita? 👇\n\nManda pra quem sempre lê os avisos do condomínio 💛\n\nSegue @mundoemhistorias: vem aí histórias novas de uma parte só\n\n#suspense #apagao #finalfeliz",
+   "palavras": 185,
+   "cenas": 25,
+   "duracao_alvo": "60–68 s",
+   "roteiro": [
+    "A Cida parou de responder. E a voz do seu irmão tá lá em cima.",
+    "Bateram com a voz da Cida.",
+    "A Cida, presa no elevador.",
+    "Regra quatro: ela não entra na luz.",
+    "PEDRO: Eu vou buscar ela.",
+    "Porta de serviço. Lanterna na frente.",
+    "PEDRO: Desliga a lanterna. Vem no escuro.",
+    "PEDRO: Não fui eu!",
+    "A luz subiu um degrau. A voz recuou um.",
+    "CIDA: Tô aqui! Mostra a luz!",
+    "A porta só abre com a chave. E a chave fica lá embaixo.",
+    "Passos subindo. Com uma luz.",
+    "LAURO: Calma. Quem tá na luz é gente.",
+    "No celular dele, as mensagens enviadas. O aviso era dele.",
+    "LAURO: Eu sei quem bate. É o Eco do Solar.",
+    "LAURO: Meu pai enfrentava sozinho. Hoje não.",
+    "Mensagem pra todos. Do mesmo número.",
+    "Uma janela.",
+    "Doze.",
+    "O prédio inteiro.",
+    "O gerador voltou. E a porta do elevador abriu.",
+    "CIDA: Você não disse o seu nome, né?",
+    "PEDRO: Nem um pedacinho!",
+    "E o Seu Lauro sorriu. Pela primeira vez.",
+    "Às cinco e quarenta e oito, o Solar inteiro viu o sol junto.",
+    "Leia sempre o aviso do prédio. Pode ser de quem cuida de você. Fim. Segue @mundoemhistorias pras histórias novas."
+   ],
+   "script": {
+    "cover_text": "Quem tá na luz é gente",
+    "faixa": "PARTE 3 · FINAL",
+    "final": true,
+    "banner": {
+     "remetente": "PRÉDIO SOLAR · AVISO · 22:30",
+     "titulo": "LEVEM LUZ AGORA",
+     "instrucao": "Regra 4: ela não entra na luz.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "placar": {
+     "cor": [
+      230,
+      150,
+      20
+     ]
+    },
+    "sem_total": true,
+    "caption": "FINAL: quem mandou o aviso do prédio era o porteiro… e ele sabia quem estava batendo. 🔦\nApagão às 21h07 · Parte 3 · FINAL\n\nQual foi a sua parte favorita? 👇\n\nManda pra quem sempre lê os avisos do condomínio 💛\n\nSegue @mundoemhistorias: vem aí histórias novas de uma parte só\n\n#suspense #apagao #finalfeliz",
+    "etiquetas_fixas": true,
+    "scenes": [
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 12
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "PEDRO",
+        "x": 0.5,
+        "scale": 0.9,
+        "mouth": "o",
+        "enquadramento": "busto"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CIDA · BATERIA 0%",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A Cida parou de responder. *E a voz do seu irmão tá lá em cima*."
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 2
+      },
+      "cam": "shake",
+      "anteriormente": true,
+      "hold": -0.5,
+      "etiquetas": [
+       {
+        "texto": "APTO 203 · TOC TOC · 21:07",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Bateram com a *voz da Cida*."
+     },
+     {
+      "bg": "elevador_dentro",
+      "bg_params": {
+       "luz": "apagada"
+      },
+      "cam": "in",
+      "anteriormente": true,
+      "hold": -0.5,
+      "chars": [
+       {
+        "ref": "CIDA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "ELEVADOR · ENTRE 2º E 3º",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A Cida, *presa no elevador*."
+     },
+     {
+      "bg": "escuro",
+      "cam": "in",
+      "anteriormente": true,
+      "hold": -0.5,
+      "prop": {
+       "type": "lista",
+       "title": "AS REGRAS · PRÉDIO SOLAR",
+       "lines": [
+        "1. Não abra a porta.",
+        "2. Não diga o seu nome.",
+        "!4. Ela não entra na luz."
+       ],
+       "y": 700,
+       "grande": true
+      },
+      "text": "Regra quatro: *ela não entra na luz*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 13
+      },
+      "cam": "zoom_rosto",
+      "placar": "22:31 · SOL EM 7H17",
+      "chars": [
+       {
+        "ref": "PEDRO",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "aberta"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "LANTERNA · 100%",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         230,
+         150,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PEDRO",
+        "texto": "*Eu vou buscar ela.*"
+       }
+      ]
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 14
+      },
+      "cam": "pan_r",
+      "etiquetas": [
+       {
+        "texto": "PORTA DE SERVIÇO · ESCADA · 2º → 3º",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         230,
+         150,
+         20
+        ]
+       }
+      ],
+      "text": "Porta de serviço. *Lanterna na frente*."
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 15
+      },
+      "cam": "shake",
+      "tensao": true,
+      "placar": "22:36 · SOL EM 7H12",
+      "etiquetas": [
+       {
+        "texto": "ESCADA · NO ESCURO · NÃO É ELE",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PEDRO",
+        "texto": "Desliga a lanterna. *Vem no escuro*."
+       }
+      ]
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 16
+      },
+      "cam": "zoom_tremido",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PEDRO",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PEDRINHO · AQUI · NA LUZ",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         230,
+         150,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PEDRO",
+        "texto": "*Não fui eu!*"
+       }
+      ]
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 17
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "LUZ · +1 DEGRAU · A VOZ RECUOU",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         230,
+         150,
+         20
+        ]
+       }
+      ],
+      "text": "A luz subiu um degrau. *A voz recuou um*."
+     },
+     {
+      "bg": "elevador_dentro",
+      "bg_params": {
+       "luz": "apagada",
+       "seed": 6
+      },
+      "cam": "zoom_rosto",
+      "placar": "22:38 · SOL EM 7H10",
+      "chars": [
+       {
+        "ref": "CIDA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "aberta"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "FRESTA · LUZ DA LANTERNA",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         230,
+         150,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CIDA",
+        "texto": "Tô aqui! *Mostra a luz!*"
+       }
+      ]
+     },
+     {
+      "bg": "elevador_dentro",
+      "bg_params": {
+       "luz": "apagada",
+       "seed": 7
+      },
+      "cam": "in",
+      "etiquetas": [
+       {
+        "texto": "CHAVE DE EMERGÊNCIA · FICA NA PORTARIA",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "A porta só abre com a chave. *E a chave fica lá embaixo*."
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 18
+      },
+      "cam": "shake",
+      "tensao": true,
+      "placar": "22:41 · SOL EM 7H07",
+      "etiquetas": [
+       {
+        "texto": "ESCADA · PASSOS SUBINDO · COM LUZ",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         230,
+         150,
+         20
+        ]
+       }
+      ],
+      "text": "Passos subindo. *Com uma luz*."
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 19
+      },
+      "cam": "zoom_rosto",
+      "tensao": true,
+      "foco_em": "LAURO",
+      "chars": [
+       {
+        "ref": "LAURO",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "aberta"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SEU LAURO · CHAVE NA MÃO",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         230,
+         150,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LAURO",
+        "texto": "Calma. *Quem tá na luz é gente*."
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "placar": "22:43 · SOL EM 7H05",
+      "prop": {
+       "type": "celular",
+       "title": "CELULAR DO SEU LAURO · ENVIADAS",
+       "lines": [
+        "21:07 · PARA TODOS: NÃO ABRA A PORTA",
+        "!21:09 e 21:48 · AS REGRAS"
+       ],
+       "y": 640
+      },
+      "text": "No celular dele, as mensagens enviadas. *O aviso era dele*."
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 20
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "LAURO",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "aberta"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "ECO DO SOLAR · SÓ COPIA VOZES",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LAURO",
+        "texto": "Eu sei quem bate. *É o Eco do Solar*."
+       }
+      ]
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 21
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "LAURO",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "aberta"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SÓ ENTRA POR PORTA ABERTA · SOME COM LUZ",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         230,
+         150,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LAURO",
+        "texto": "Meu pai enfrentava sozinho. *Hoje não*."
+       }
+      ]
+     },
+     {
+      "bg": "escuro",
+      "cam": "zoom_forte",
+      "placar": "23:06 · SOL EM 6H42",
+      "prop": {
+       "type": "celular",
+       "title": "PRÉDIO SOLAR · TODOS · 23:06",
+       "lines": [
+        "Lanterna na janela.",
+        "!Às 23h07. Todo mundo junto."
+       ],
+       "y": 640
+      },
+      "text": "Mensagem pra todos. *Do mesmo número*."
+     },
+     {
+      "bg": "rua_noite",
+      "cam": "out",
+      "placar": "23:07 · SOL EM 6H41",
+      "etiquetas": [
+       {
+        "texto": "JANELA 1 · ACESA",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         230,
+         150,
+         20
+        ]
+       }
+      ],
+      "text": "*Uma janela.*"
+     },
+     {
+      "bg": "rua_noite",
+      "bg_params": {
+       "seed": 3
+      },
+      "cam": "in",
+      "etiquetas": [
+       {
+        "texto": "JANELAS · 12 DE 24",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         230,
+         150,
+         20
+        ]
+       }
+      ],
+      "text": "*Doze.*"
+     },
+     {
+      "bg": "rua_noite",
+      "bg_params": {
+       "seed": 5
+      },
+      "cam": "zoom_forte",
+      "etiquetas": [
+       {
+        "texto": "PRÉDIO SOLAR · 24 DE 24",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         230,
+         150,
+         20
+        ]
+       }
+      ],
+      "text": "*O prédio inteiro.*"
+     },
+     {
+      "bg": "elevador_dentro",
+      "bg_params": {
+       "luz": "acesa",
+       "seed": 8
+      },
+      "cam": "zoom_rosto",
+      "placar": "23:08 · SOL EM 6H40",
+      "chars": [
+       {
+        "ref": "CIDA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "GERADOR · VOLTOU · PORTA ABERTA",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         40,
+         160,
+         70
+        ]
+       }
+      ],
+      "text": "O gerador voltou. *E a porta do elevador abriu*."
+     },
+     {
+      "bg": "corredor_predio",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "acesa",
+       "seed": 22
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "CIDA",
+        "x": 0.33,
+        "scale": 0.9,
+        "mouth": "aberta"
+       },
+       {
+        "ref": "PEDRO",
+        "x": 0.68,
+        "scale": 0.85,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "ABRAÇO · 3º ANDAR",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         40,
+         160,
+         70
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "CIDA",
+        "texto": "Você não disse o seu nome, né?"
+       },
+       {
+        "voz": "PEDRO",
+        "texto": "*Nem um pedacinho!*"
+       }
+      ]
+     },
+     {
+      "bg": "recepcao_hotel",
+      "bg_params": {
+       "texto": "PORTARIA · SOLAR",
+       "luz": "acesa",
+       "seed": 4
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "LAURO",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SEU LAURO · PRIMEIRO SORRISO",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         40,
+         160,
+         70
+        ]
+       }
+      ],
+      "text": "E o Seu Lauro sorriu. *Pela primeira vez*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "amanhecer",
+       "texto": "PÁTIO · SOLAR"
+      },
+      "cam": "out",
+      "placar": "05:48 · SOL NASCEU",
+      "chars": [
+       {
+        "ref": "CIDA",
+        "x": 0.33,
+        "scale": 0.85,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "PEDRO",
+        "x": 0.68,
+        "scale": 0.8,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "05:48 · O PRÉDIO INTEIRO NO PÁTIO",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         40,
+         160,
+         70
+        ]
+       }
+      ],
+      "text": "Às cinco e quarenta e oito, *o Solar inteiro viu o sol junto*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "hora": "amanhecer",
+       "texto": "PÁTIO · SOLAR",
+       "seed": 2
+      },
+      "cam": "in",
+      "placar": "05:48 · SOL NASCEU",
+      "chars": [
+       {
+        "ref": "LAURO",
+        "x": 0.5,
+        "scale": 0.9,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "AVISO DO PRÉDIO · LEIA SEMPRE",
+        "x": 540,
+        "y": 800,
+        "cor": [
+         40,
+         160,
+         70
+        ]
+       }
+      ],
+      "final_feliz": true,
+      "text": "Leia sempre o aviso do prédio. *Pode ser de quem cuida de você.* Fim. Segue @mundoemhistorias pras histórias novas."
+     }
+    ]
+   }
+  }
+ }
+}

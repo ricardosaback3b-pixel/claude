@@ -247,6 +247,138 @@
     "personagem": "VOCE",
     "texto": "A Cida vai responder? Comenta *PARTE 3* pra saber quem bate."
    }
+  ],
+  "3": [
+   {
+    "cena": 1,
+    "personagem": "VOCE",
+    "texto": "A Cida parou de responder. *E a voz do seu irmão tá lá em cima*."
+   },
+   {
+    "cena": 2,
+    "personagem": "VOCE",
+    "texto": "Bateram com a *voz da Cida*."
+   },
+   {
+    "cena": 3,
+    "personagem": "VOCE",
+    "texto": "A Cida, *presa no elevador*."
+   },
+   {
+    "cena": 4,
+    "personagem": "VOCE",
+    "texto": "Regra quatro: *ela não entra na luz*."
+   },
+   {
+    "cena": 5,
+    "personagem": "PEDRO",
+    "texto": "*Eu vou buscar ela.*"
+   },
+   {
+    "cena": 6,
+    "personagem": "VOCE",
+    "texto": "Porta de serviço. *Lanterna na frente*."
+   },
+   {
+    "cena": 7,
+    "personagem": "PEDRO",
+    "texto": "Desliga a lanterna. *Vem no escuro*."
+   },
+   {
+    "cena": 8,
+    "personagem": "PEDRO",
+    "texto": "*Não fui eu!*"
+   },
+   {
+    "cena": 9,
+    "personagem": "VOCE",
+    "texto": "A luz subiu um degrau. *A voz recuou um*."
+   },
+   {
+    "cena": 10,
+    "personagem": "CIDA",
+    "texto": "Tô aqui! *Mostra a luz!*"
+   },
+   {
+    "cena": 11,
+    "personagem": "VOCE",
+    "texto": "A porta só abre com a chave. *E a chave fica lá embaixo*."
+   },
+   {
+    "cena": 12,
+    "personagem": "VOCE",
+    "texto": "Passos subindo. *Com uma luz*."
+   },
+   {
+    "cena": 13,
+    "personagem": "LAURO",
+    "texto": "Calma. *Quem tá na luz é gente*."
+   },
+   {
+    "cena": 14,
+    "personagem": "VOCE",
+    "texto": "No celular dele, as mensagens enviadas. *O aviso era dele*."
+   },
+   {
+    "cena": 15,
+    "personagem": "LAURO",
+    "texto": "Eu sei quem bate. *É o Eco do Solar*."
+   },
+   {
+    "cena": 16,
+    "personagem": "LAURO",
+    "texto": "Meu pai enfrentava sozinho. *Hoje não*."
+   },
+   {
+    "cena": 17,
+    "personagem": "VOCE",
+    "texto": "Mensagem pra todos. *Do mesmo número*."
+   },
+   {
+    "cena": 18,
+    "personagem": "VOCE",
+    "texto": "*Uma janela.*"
+   },
+   {
+    "cena": 19,
+    "personagem": "VOCE",
+    "texto": "*Doze.*"
+   },
+   {
+    "cena": 20,
+    "personagem": "VOCE",
+    "texto": "*O prédio inteiro.*"
+   },
+   {
+    "cena": 21,
+    "personagem": "VOCE",
+    "texto": "O gerador voltou. *E a porta do elevador abriu*."
+   },
+   {
+    "cena": 22,
+    "personagem": "CIDA",
+    "texto": "Você não disse o seu nome, né?"
+   },
+   {
+    "cena": 22,
+    "personagem": "PEDRO",
+    "texto": "*Nem um pedacinho!*"
+   },
+   {
+    "cena": 23,
+    "personagem": "VOCE",
+    "texto": "E o Seu Lauro sorriu. *Pela primeira vez*."
+   },
+   {
+    "cena": 24,
+    "personagem": "VOCE",
+    "texto": "Às cinco e quarenta e oito, *o Solar inteiro viu o sol junto*."
+   },
+   {
+    "cena": 25,
+    "personagem": "VOCE",
+    "texto": "Leia sempre o aviso do prédio. *Pode ser de quem cuida de você.* Fim. Segue @mundoemhistorias pras histórias novas."
+   }
   ]
  }
 }

@@ -31,7 +31,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Prefeito** (PREFEITO): desenho `prefeito`, voz `kokoro:pm_santa` pitch 0.92 speed 0.9
 - **Policial** (POLICIAL): desenho `policial`, voz `piper:jeff` pitch 0.97 speed 1.0
 
-## E Se Você Soltasse uma Moeda do Arranha-Céu? (`e-se-moeda-do-arranha-ceu`) — estilo `zach-d-films (3D cartoon em código)`, planejada
+## E Se Você Soltasse uma Moeda do Arranha-Céu? (`e-se-moeda-do-arranha-ceu`) — estilo `zach-d-films (3D cartoon em código)`, produzida
 
 ## O Andar que Não Existe (`elevador`) — estilo `andar`, concluida
 - **Você** (PROTAGONISTA): desenho `andar_voce`, voz `kokoro:pm_alex` pitch 1.04 speed 1.0
@@ -59,7 +59,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Marcos** (MARCOS): desenho `andar_cozinheiro`, voz `piper:cadu` pitch 1.0 speed 1.0
 - **Seu Juca** (JUCA): desenho `andar_vizinho`, voz `kokoro:pm_santa` pitch 0.95 speed 0.92
 
-## O Piano das 22h07 (`o-piano-das-22h07`) — estilo `andar`, planejada
+## O Piano das 22h07 (`o-piano-das-22h07`) — estilo `andar`, publicada
 - **Mel** (MEL): desenho `andar_estudante_ana`, voz `kokoro:pf_dora` pitch 1.06 speed 1.04
 - **Dona Celeste** (CELESTE): desenho `andar_idosa`, voz `kokoro:pf_dora` pitch 0.95 speed 0.9
 - **Seu Zeca** (ZECA): desenho `andar_zelador`, voz `piper:faber` pitch 0.98 speed 0.98

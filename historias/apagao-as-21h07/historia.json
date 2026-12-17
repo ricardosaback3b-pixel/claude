@@ -1718,7 +1718,7 @@
       "text": "Mensagem pra todos. *Do mesmo número*."
      },
      {
-      "bg": "rua_noite",
+      "bg": "fachada_predio",
       "cam": "out",
       "placar": "23:07 · SOL EM 6H41",
       "etiquetas": [
@@ -1733,12 +1733,19 @@
         ]
        }
       ],
-      "text": "*Uma janela.*"
+      "text": "*Uma janela.*",
+      "bg_params": {
+       "hora": "noite",
+       "acesas": 1,
+       "texto": "PRÉDIO SOLAR"
+      }
      },
      {
-      "bg": "rua_noite",
+      "bg": "fachada_predio",
       "bg_params": {
-       "seed": 3
+       "hora": "noite",
+       "acesas": 12,
+       "texto": "PRÉDIO SOLAR"
       },
       "cam": "in",
       "etiquetas": [
@@ -1756,9 +1763,11 @@
       "text": "*Doze.*"
      },
      {
-      "bg": "rua_noite",
+      "bg": "fachada_predio",
       "bg_params": {
-       "seed": 5
+       "hora": "noite",
+       "acesas": 24,
+       "texto": "PRÉDIO SOLAR"
       },
       "cam": "zoom_forte",
       "etiquetas": [

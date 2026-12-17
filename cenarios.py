@@ -1435,6 +1435,50 @@ def brecho(p):
     return img
 
 
+def fachada_predio(p):
+    """Fachada do prédio à noite no apagão: 6 andares x 4 janelas; acesas = quantas têm lanterna."""
+    img = ceu(p)
+    d = ImageDraw.Draw(img)
+    rng = random.Random(p.get("seed", 7))
+    # cidade apagada ao fundo (sem janelas acesas)
+    x = -20
+    while x < E.BW:
+        bw, bh = rng.randint(140, 240), rng.randint(300, 700)
+        d.rectangle([x, 1250 - bh, x + bw, 1250], fill=rng.choice([(14, 14, 28), (18, 17, 36), (10, 12, 24)]))
+        x += bw + rng.randint(-10, 12)
+    cor = _p(p, "cor", (92, 70, 64))
+    x0, x1, y0, y1 = 200, E.BW - 200, 600, 1700
+    d.rectangle([x0 - 20, y0 - 50, x1 + 20, y0], fill=sh(cor, 0.6))
+    d.rectangle([x0, y0, x1, y1], fill=cor)
+    txt(d, (E.BW // 2, y0 - 25), p.get("texto", "PRÉDIO SOLAR"), x1 - x0 - 80, 40, (230, 220, 200))
+    cols, rows = 4, 6
+    cw, rh = (x1 - x0) / cols, (y1 - 120 - y0) / rows
+    ordem = list(range(cols * rows)); random.Random(11).shuffle(ordem)
+    acesas = set(ordem[:int(p.get("acesas", 0))])
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    dl = ImageDraw.Draw(lay)
+    for r in range(rows):
+        for c in range(cols):
+            k = r * cols + c
+            wx0, wy0 = int(x0 + c * cw + 38), int(y0 + 30 + r * rh)
+            wx1, wy1 = int(wx0 + cw - 76), int(wy0 + rh - 50)
+            if k in acesas:
+                dl.ellipse([wx0 - 50, wy0 - 50, wx1 + 50, wy1 + 50], fill=(255, 220, 140, 70))
+                d.rectangle([wx0, wy0, wx1, wy1], fill=(255, 226, 150))
+                cx, cy = (wx0 + wx1) // 2, (wy0 + wy1) // 2
+                d.ellipse([cx - 16, cy - 16, cx + 16, cy + 16], fill=(255, 255, 235))
+            else:
+                d.rectangle([wx0, wy0, wx1, wy1], fill=(14, 16, 30))
+            d.rectangle([wx0, wy0, wx1, wy1], outline=sh(cor, 0.5), width=8)
+            d.line([wx0 - 10, wy1 + 6, wx1 + 10, wy1 + 6], fill=sh(cor, 0.45), width=10)
+    img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(25)))
+    d = ImageDraw.Draw(img)
+    # porta da portaria e pátio
+    d.rectangle([E.BW // 2 - 90, y1 - 110, E.BW // 2 + 90, y1], fill=(30, 24, 22))
+    d.rectangle([0, y1, E.BW, E.BH], fill=(34, 34, 44))
+    return img
+
+
 FUNCOES = {
     "cozinha": cozinha, "sala_estar": sala_estar, "banheiro": banheiro, "porao": porao, "sotao": sotao,
     "hospital_quarto": hospital, "delegacia": delegacia, "escritorio": escritorio, "biblioteca": biblioteca,
@@ -1445,7 +1489,7 @@ FUNCOES = {
     "beco": beco, "telhado": telhado, "fazenda": fazenda, "casa": casa,
     "corredor_escola": corredor_escola, "sala_escola": sala_escola,
     "elevador_dentro": elevador_dentro, "painel_elevador": painel_elevador,
-    "torre_dentro": torre_dentro, "teleferico": teleferico, "brecho": brecho,
+    "torre_dentro": torre_dentro, "teleferico": teleferico, "brecho": brecho, "fachada_predio": fachada_predio,
 }
 
 CENARIOS = {
@@ -1486,6 +1530,7 @@ CENARIOS = {
     "torre_dentro": {"o_que": "dentro da torre do relógio: mostrador gigante por dentro com luz atravessando, engrenagens, vigas e escada", "extras": "relogio_hora \"17:59\" (ponteiro vermelho); hora noite = luz fria"},
     "teleferico": {"o_que": "teleférico sobre o vale, visto pela janela da cabine 8: torre de treliça com escada amarela, cabos, cabines numeradas (6 azul, 7 vermelha), rio e árvores lá embaixo", "extras": "texto = placa da torre (ex.: TORRE 3); cabine7 = normal | caindo | sem; y_queda = altura da cabine caindo; x7/x6/torre_x = posições; moldura = false tira a janela da cabine (POV); hora padrão tarde"},
     "brecho": {"o_que": "brechó / loja de roupas: araras com vestidos e camisas com etiqueta de preço, espelho de corpo inteiro, bandeirolas e letreiro", "extras": "texto = letreiro (padrão BRECHÓ); cor = cor do letreiro"},
+    "fachada_predio": {"o_que": "fachada do prédio à noite no apagão (6 andares x 4 janelas) com a cidade apagada atrás", "extras": "acesas = quantas janelas têm lanterna (0–24); texto = letreiro (padrão PRÉDIO SOLAR); cor = parede"},
     "casa": {"o_que": "casa de rua com telhado, varanda, janelas com cortina, cerca, árvore e poste", "extras": "texto = número da casa; cor = parede; porta = cor da porta; luz apagada = janela da direita apagada"},
 }
 

@@ -441,13 +441,14 @@
       },
       "story_media_id": "17946730755400118",
       "tiktok": {
-        "id": null,
+        "id": "7720070920458472710",
         "metricool_id": 472099296,
-        "status": "agendado",
+        "status": "publicado",
         "privacidade": "publico",
         "postado_em": "2026-12-16T21:58:00-03:00",
         "video": "videos/teo3d/cidade-dividida-p2-tiktok.mp4",
-        "obs": "Metricool ainda 'Pending' 1 min após o horário; conferir no fechamento"
+        "obs": "fechamento 16/12: confirmado no Windsor (criado 21:58 Brasília, 27 views na 1ª hora)",
+        "url": "https://www.tiktok.com/@mundo.em.historias1/video/7720070920458472710"
       }
     }
   ],

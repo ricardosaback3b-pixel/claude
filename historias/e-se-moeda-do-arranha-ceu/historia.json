@@ -4,7 +4,7 @@
  "tipo": "unica",
  "subtipo": "e_se",
  "skill": "zach-d-films",
- "status": "produzida",
+ "status": "publicada",
  "estilo": "zach-d-films (3D cartoon em código)",
  "tema": "velocidade terminal: moeda solta do alto de um arranha-céu",
  "personagens": {},
@@ -14,7 +14,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "produzida",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-16/1752.json",
    "planos": [
     {
@@ -91,7 +91,8 @@
     }
    ],
    "legenda": "E se você soltasse uma moeda do alto de um arranha-céu? 🪙\nO ar faz uma coisa que quase ninguém sabe…\n\nManda pra quem jurava que a moeda furava a cabeça 😅\n\nSegue @mundoemhistorias: E se…? novo toda semana\n\n#ese #curiosidades #fisica",
-   "cover_text": "MOEDA DO 100º ANDAR?"
+   "cover_text": "MOEDA DO 100º ANDAR?",
+   "media_id": "18131116930915149"
   }
  ]
 }

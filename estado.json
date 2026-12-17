@@ -298,6 +298,14 @@
    "media_id": "18222135067345507",
    "tipo": "conto",
    "story_media_id": "18381483556214123"
+  },
+  {
+   "quando": "2026-12-16T20:55:00Z",
+   "slug": "e-se-moeda-do-arranha-ceu",
+   "parte": 1,
+   "media_id": "18131116930915149",
+   "tipo": "e_se",
+   "obs": "registrado pelo Fechamento"
   }
  ],
  "ultimo_estilo": "andar",
@@ -632,7 +640,9 @@
     "14:52": {
      "historia": "conto",
      "parte": 1,
-     "obs": "conto (criado na véspera)"
+     "obs": "conto (criado na véspera)",
+     "publicado": true,
+     "media_id": "18222135067345507"
     },
     "17:52": {
      "historia": "e_se",

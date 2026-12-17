@@ -565,10 +565,11 @@
   {
    "data": "2026-12-17",
    "titulo": "Nessa cidade, o muro só tinha um lado",
-   "postado_em": null,
+   "postado_em": "2026-12-17T08:20:12-03:00",
    "imagem": "videos/teo3d/cidade-dividida-p3-embreve-2026-12-17.jpg",
    "horario_do_video": "21:52",
-   "obs": "série especial Cidade dividida P3 (final); título travado em titulo_por_data"
+   "obs": "série especial Cidade dividida P3 (final); título travado em titulo_por_data",
+   "media_id": "18049896656836424"
   }
  ],
  "notas": [],

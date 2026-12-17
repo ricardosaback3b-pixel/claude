@@ -68,7 +68,7 @@ Este arquivo MANDA por cima de qualquer lista de skills/kits mais antiga (AGENTE
 | Tipo | Skill | Quando |
 |---|---|---|
 | Civilização 2D, Conto, Parte final de série | motor 2D da fábrica + `kokoro-tts` | sempre |
-| E se…? | `minecraft` com o Téo em blocos (`fabrica/kits/teo_blocos.js`) | sempre (dono, 16/12/2026). Nunca `makeHuman` nem as cabeças brancas do `historias-3d-curtas` |
+| E se…? | motor `3d/` MODELO 2 (TEO_R6, como a Cidade Dividida) + `remotion-best-practices` | sempre (dono, 16/12/2026). Nunca `makeHuman` nem as cabeças brancas do `historias-3d-curtas` |
 | Explicativo 2D | `kurzgesagt` (ciência, espaço, natureza) · `stick-figure` (dia a dia, corpo, dinheiro, história) · `explainroo` (como funciona, diagramas) · `minecraft` (construção de coisas quadradas) | alterne como já está no AGENTE.md |
 | Explicativo com números, gráficos, física ou passo a passo de cálculo | `manim-video` | quando o tema for mais de conta/gráfico do que de objeto |
 | Explicativo "por dentro de um objeto" | `lemo-opuscar`, estilo Exploded Teardown | quando o tema for desmontar um aparelho/objeto peça por peça |

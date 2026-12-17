@@ -1005,7 +1005,7 @@
   },
   "elenco": {
    "especial": "Minecraft: sem apresentador na tela (só a construção em blocos e o narrador fora de cena, kokoro:pm_santa). Low-poly: definir na 1ª vez.",
-   "e_se": "desde 16/12/2026 (dono: \"Quero o do minecraft do téo\"): o TÉO EM BLOCOS (fabrica/kits/teo_blocos.js, skill minecraft) é protagonista e narrador; outras pessoas = bonecos em blocos do mesmo kit; PROIBIDO o makeHuman do zach-d-films. Ver AGENTE.md > \"E se…? com o Téo EM BLOCOS\"."
+   "e_se": "desde 16/12/2026 (dono, print da Cidade Dividida: \"Quero nesse estilo\"): motor 3d/ MODELO 2, TEO_R6 protagonista e narrador; outras pessoas = elenco CharR6; PROIBIDO o makeHuman do zach-d-films. Ver AGENTE.md > \"E se…? com o Téo no MODELO 2\"."
   },
   "proximo_especial": "low-poly (20/12)"
  }

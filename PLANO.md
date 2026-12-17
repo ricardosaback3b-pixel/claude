@@ -83,7 +83,7 @@ Capa: "MOEDA DO 100º ANDAR?". Voz fixa do E se: `kokoro:mix:pm_alex*0.6+pm_sant
 - Dona Celeste — `andar_idosa`, kokoro:pf_dora 0.95/0.90
 - Seu Zeca — `andar_zelador`, piper:faber 0.98/0.98
 - Seu Valter (síndico) — `andar_empresario`, kokoro:pm_santa 0.99/1.00
-- E se…: a partir de 23/12, o TÉO EM BLOCOS (skill minecraft) apresenta e vive a cena, voz do Téo; boneco de teste do kit PROIBIDO (dono, 16/12)
+- E se…: a partir de 23/12, o TÉO no Modelo 2 (estilo da Cidade Dividida) apresenta e vive a cena, voz do Téo; boneco de teste do kit PROIBIDO (dono, 16/12)
 
 ## Calendário (estado.json > cronograma_semanal > calendario)
 

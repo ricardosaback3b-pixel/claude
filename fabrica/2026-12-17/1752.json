@@ -1,7 +1,7 @@
 {
  "data": "2026-12-17",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-17T00:55:00Z",
  "horario": "17:52",
  "historia": "apagao-as-21h07",
@@ -889,5 +889,12 @@
    "e": 1
   },
   "motivo": "a) banner LEVEM LUZ AGORA + rosto do Pedrinho + fala em 0,0 s. b) conflito pessoal forte, mas a 1ª frase não tem número e o gancho dura ~4 s (2 frases). c) V1 cumprido após a correção, cortes de ~2,7 s, câmera sempre em movimento, recap no formato. d) placar V2 em contagem até o sol + mistério 'quem mandou o aviso'. e) virada boa e final feliz, mas o momento 'cara de alguém que eu conheço' é fraco."
+ },
+ "publicado": {
+  "versao": "A",
+  "placar": null,
+  "media_id": "18114681125264268",
+  "publicado_em": "2026-12-17T17:55:00-03:00",
+  "obs": "vídeo pronto da fábrica"
  }
 }

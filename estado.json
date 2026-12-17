@@ -409,7 +409,6 @@
   "ativas": [
    "linda-ate-sabado",
    "a-ponte-caida",
-   "apagao-as-21h07",
    "trancado-no-shopping"
   ],
   "estreias_futuras": [],
@@ -657,7 +656,9 @@
      "parte": 3,
      "obs": "PARTE FINAL RÁPIDA (dono 11/12): P3 FINAL com final feliz; P4–P6 condensadas (planejada 16/12)",
      "final": true,
-     "ficha": "fabrica/2026-12-17/1752.json"
+     "ficha": "fabrica/2026-12-17/1752.json",
+     "publicado": true,
+     "media_id": "18114681125264268"
     },
     "21:52": {
      "historia": "teo-3d",

@@ -3,7 +3,7 @@
  "titulo": "Apagão às 21h07",
  "tipo": "continua",
  "genero": "suspense sobrenatural leve em prédio (POV 2ª pessoa)",
- "status": "ativa",
+ "status": "encerrada",
  "estilo": "cartela",
  "narrador": "VOCE",
  "pov": true,
@@ -1220,7 +1220,7 @@
   },
   {
    "n": 3,
-   "status": "produzida",
+   "status": "publicada",
    "final": true,
    "ficha": "fabrica/2026-12-17/1752.json",
    "resumo": "PARTE FINAL: você e o Pedrinho sobem pela escada de serviço com a lanterna; o Eco imita o Pedrinho no escuro e recua da luz; a Cida está viva no elevador, mas a chave fica na portaria; o Seu Lauro sobe com luz e a chave ('Quem tá na luz é gente'), mostra no celular que o aviso e as regras foram dele e conta que quem bate é o Eco do Solar (só copia vozes, só entra por porta aberta, some com luz), que o pai dele enfrentava sozinho; às 23h07 o prédio inteiro acende as lanternas nas janelas, o gerador volta, a Cida sai e abraça o Pedrinho ('Você não disse o seu nome, né?'), o Seu Lauro sorri pela 1ª vez e às 05:48 todos veem o sol no pátio.",
@@ -1958,8 +1958,10 @@
       "text": "Leia sempre o aviso do prédio. *Pode ser de quem cuida de você.* Fim. Segue @mundoemhistorias pras histórias novas."
      }
     ]
-   }
+   },
+   "media_id": "18114681125264268"
   }
  ],
- "parte_final": 3
+ "parte_final": 3,
+ "encerrada": true
 }

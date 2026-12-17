@@ -19,6 +19,9 @@
  "v14": "sem balão no começo (comentarios_destaque.json sem chave 2026-12-17|1752); faixa 'O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO' nos 2,5 s antes do cartão FIM. (tools/comentario_destaque.py final <video> <saida> 2.5 <fim>)",
  "em_breve": {
   "cartaz": true,
+  "postado_em": "2026-12-17T07:19:00-03:00",
+  "imagem": "videos/apagao-as-21h07/embreve3.jpg",
+  "media_id": "18400474876164243",
   "obs": "parte de série: cartaz EM BREVE normal com 'PARTE 3 · FINAL'"
  },
  "instrucoes_estacoes": "PARTE FINAL RÁPIDA: Produção, Controle de qualidade e Publicação seguem a seção 'Partes finais rápidas das séries' do AGENTE.md POR CIMA dos textos das tarefas (sem votação nova; NADA de 'Comenta PARTE N+1' nem próxima parte; última frase = fecho + Fim. + convite a seguir; capa Parte N · FINAL)",

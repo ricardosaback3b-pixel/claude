@@ -436,7 +436,18 @@
         "id": "cmJxsTGYMF4",
         "url": "https://www.youtube.com/watch?v=cmJxsTGYMF4",
         "status": "publicado",
-        "postado_em": "2026-12-16T21:57:00-03:00"
+        "postado_em": "2026-12-16T21:57:00-03:00",
+        "capa": "sem_permissao"
+      },
+      "story_media_id": "17946730755400118",
+      "tiktok": {
+        "id": null,
+        "metricool_id": 472099296,
+        "status": "agendado",
+        "privacidade": "publico",
+        "postado_em": "2026-12-16T21:58:00-03:00",
+        "video": "videos/teo3d/cidade-dividida-p2-tiktok.mp4",
+        "obs": "Metricool ainda 'Pending' 1 min após o horário; conferir no fechamento"
       }
     }
   ],

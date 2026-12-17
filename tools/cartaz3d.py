@@ -5,7 +5,7 @@ Uso (dentro do repositório):
   python3 tools/cartaz3d.py estreou <saida.jpg> "<TÍTULO>" [capa.jpg]
   Parte de série: acrescente no fim  --serie "CIDADE DIVIDIDA" --parte "2/3"
   (embreve: nome da série + PARTE grande em cima e o título da parte como subtítulo;
-   estreou: faixa "CIDADE DIVIDIDA / PARTE 2/3 SAIU!"). Dono, 16/12/2026: "senão eu não sei que é a mesma história".
+   estreou: faixa só "PARTE 2 SAIU!", sem repetir a série; sem "/3": dono 16/12 "deixa normal, parte 2, parte 3"). Dono, 16/12/2026: "senão eu não sei que é a mesma história".
 
 embreve: Téo da ficha (3d/teo_mascote.png) sobre a cidade à noite + título + selo "EM 3D" + faixa amarela
          "EM BREVE / data · horário". Não precisa do vídeo pronto.
@@ -74,7 +74,7 @@ def serie_topo(im, serie, parte, sub):
     """Parte de série: nome da série + PARTE N/T grandes, título da parte menor embaixo, selo EM 3D."""
     d = ImageDraw.Draw(im)
     y = 140
-    for l, cor, size in [(serie.upper(), (255, 255, 255), 120), ("PARTE " + parte, YELLOW, 120)]:
+    for l, cor, size in [(serie.upper(), (255, 255, 255), 120), ("PARTE " + parte.split("/")[0], YELLOW, 120)]:
         f = font(size)
         while f.getlength(l) > W - 100:
             size -= 4
@@ -175,7 +175,7 @@ def main():
     if modo == "embreve":
         faixa(im, ["EM BREVE", sys.argv[4].upper()])
     elif modo == "estreou":
-        faixa(im, [serie.upper(), "PARTE " + parte + " SAIU!"] if serie and parte else ["ESTREOU EM 3D!"])
+        faixa(im, ["PARTE " + parte.split("/")[0] + " SAIU!"] if serie and parte else ["ESTREOU EM 3D!"])
     else:
         sys.exit("modo deve ser embreve ou estreou")
     im.save(out, quality=90)

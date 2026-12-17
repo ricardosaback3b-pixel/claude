@@ -22,9 +22,9 @@ Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por se
 - Fato chocante curto com o Téo, 39 s (Muralha 1.329).
 
 ## Calibração (nota x views reais)
-- 15/12 (PARCIAL, ~1,5h): Cidade dividida P1 nota 52 → 1.305 views, pulo 11,1% (o menor da conta), 57% assistido. A nota baixou o timing_factor por ser "parte de série", mas a série curta do Téo com tema de debate e 65 s foi muito bem. Se confirmar com 24h (qua 16/12), não punir parte 1/3 do Téo nem vídeo de ~65 s; dar peso a tema de debate (comment_potential). Fechar com 24h.
+- 16/12 (24h, CONFIRMADO): Cidade dividida P1 nota 52 → 1.538 views (acima da mediana do Téo 3D ~1.500), pulo 17,2%, 49,7 s de 65,6 s = 76% assistido (o maior % da conta). A nota ERROU para baixo: não punir parte 1/3 do Téo nem vídeo de ~65 s no timing_factor; tema de debate + vídeo curto pesam a favor. P2 (nota 62) com ~0,5h já tem 1.071 views e pulo 12,4%.
 
 ## Registro
-- 15/12 · Téo 3D série especial · Cidade dividida P1/3 · 52 · timing_factor (parte de série) · abertura refeita: cidade de longe sem a linha → rolo pintando a linha amarela em close em 0,0 s · 45 → 52 · parcial ~1,5h: 1.305 views
-- 16/12 · conto 2D · O Piano das 22h07 · 64 · duração 110 s (retenção) · sem refação (gancho pessoal com prazo 'FALTAM 21h' e rosto em 0,0 s seguraram a nota) · —
-- 16/12 · Téo 3D série especial · Cidade dividida P2/3 · 62 · timing_factor (parte 2, post extra) · abertura refeita: plano aéreo → outdoor 'QUEM TRABALHA, SOBE' carimbado 'NÃO PRA TODOS' em close em 0,0 s + faixa 'NINGUÉM PASSA NECESSIDADE' carimbada 'NÃO VIROU' · ~54 → 62 · —
+- 15/12 · Téo 3D série especial · Cidade dividida P1/3 · 52 · timing_factor (parte de série) · abertura refeita: cidade de longe sem a linha → rolo pintando a linha amarela em close em 0,0 s · 45 → 52 · 24h: 1.538 views, pulo 17,2%, 76% assistido
+- 16/12 · conto 2D · O Piano das 22h07 · 64 · duração 110 s (retenção) · sem refação (gancho pessoal com prazo 'FALTAM 21h' e rosto em 0,0 s seguraram a nota) · parcial ~6h: 172 views, pulo 25,7%, 28,1 s de 110 s
+- 16/12 · Téo 3D série especial · Cidade dividida P2/3 · 62 · timing_factor (parte 2, post extra) · abertura refeita: plano aéreo → outdoor 'QUEM TRABALHA, SOBE' carimbado 'NÃO PRA TODOS' em close em 0,0 s + faixa 'NINGUÉM PASSA NECESSIDADE' carimbada 'NÃO VIROU' · ~54 → 62 · parcial ~0,5h: 1.071 views, pulo 12,4%

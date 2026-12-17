@@ -3,6 +3,9 @@
 Uso (dentro do repositório):
   python3 tools/cartaz3d.py embreve <saida.jpg> "<TÍTULO>" "03/12 · 21h52"
   python3 tools/cartaz3d.py estreou <saida.jpg> "<TÍTULO>" [capa.jpg]
+  Parte de série: acrescente no fim  --serie "CIDADE DIVIDIDA" --parte "2/3"
+  (embreve: nome da série + PARTE grande em cima e o título da parte como subtítulo;
+   estreou: faixa "CIDADE DIVIDIDA / PARTE 2/3 SAIU!"). Dono, 16/12/2026: "senão eu não sei que é a mesma história".
 
 embreve: Téo da ficha (3d/teo_mascote.png) sobre a cidade à noite + título + selo "EM 3D" + faixa amarela
          "EM BREVE / data · horário". Não precisa do vídeo pronto.
@@ -67,6 +70,28 @@ def teo():
     return crop.resize((int(crop.width * s), int(crop.height * s))), mask.resize((int(crop.width * s), int(crop.height * s)))
 
 
+def serie_topo(im, serie, parte, sub):
+    """Parte de série: nome da série + PARTE N/T grandes, título da parte menor embaixo, selo EM 3D."""
+    d = ImageDraw.Draw(im)
+    y = 140
+    for l, cor, size in [(serie.upper(), (255, 255, 255), 120), ("PARTE " + parte, YELLOW, 120)]:
+        f = font(size)
+        while f.getlength(l) > W - 100:
+            size -= 4
+            f = font(size)
+        d.text((W / 2, y), l, font=f, fill=cor, anchor="mt", stroke_width=10, stroke_fill=(0, 0, 0))
+        y += int(size * 1.22)
+    linhas = textwrap.wrap(sub.upper(), 26)[:2]
+    f = font(64)
+    for l in linhas:
+        d.text((W / 2, y + 6), l, font=f, fill=(255, 255, 255), anchor="mt", stroke_width=6, stroke_fill=(0, 0, 0))
+        y += 80
+    f2 = font(70)
+    d.rounded_rectangle([W / 2 - 150, y + 10, W / 2 + 150, y + 115], 30, fill=(230, 40, 60), outline=(0, 0, 0), width=8)
+    d.text((W / 2, y + 62), "EM 3D", font=f2, fill=(255, 255, 255), anchor="mm")
+    return y + 115
+
+
 def titulo(im, texto):
     """Título + selo EM 3D. Devolve o y de baixo do selo (para o Téo não ficar embaixo dele).
     10/12: entrelinha maior (antes o acento do É encostava na linha de baixo) e fonte que cabe na largura."""
@@ -126,24 +151,31 @@ def capa_reduzida(caminho):
 
 
 def main():
-    modo, out, tit = sys.argv[1], sys.argv[2], sys.argv[3]
+    serie = parte = None
+    a = sys.argv
+    if "--serie" in a:
+        i = a.index("--serie"); serie = a[i + 1]; del a[i:i + 2]
+    if "--parte" in a:
+        i = a.index("--parte"); parte = a[i + 1]; del a[i:i + 2]
+    modo, out, tit = a[1], a[2], a[3]
+    top = (lambda img: serie_topo(img, serie, parte, tit)) if serie and parte else (lambda img: titulo(img, tit))
     if modo == "estreou" and len(sys.argv) > 4 and os.path.exists(sys.argv[4]):
         im = capa_reduzida(sys.argv[4])
     else:
         im = fundo()
         t, m = teo()
-        base = titulo(Image.new("RGB", (W, H)), tit)  # só mede onde o selo termina
+        base = top(Image.new("RGB", (W, H)))  # só mede onde o selo termina
         livre = 1395 - (base + 25)  # Téo em pé no chão (1395), abaixo do selo
         if t.height > livre:
             s = livre / t.height
             t = t.resize((int(t.width * s), livre))
             m = m.resize(t.size)
         im.paste(t, ((W - t.width) // 2, 1395 - t.height), m)
-        titulo(im, tit)
+        top(im)
     if modo == "embreve":
         faixa(im, ["EM BREVE", sys.argv[4].upper()])
     elif modo == "estreou":
-        faixa(im, ["ESTREOU EM 3D!"])
+        faixa(im, [serie.upper(), "PARTE " + parte + " SAIU!"] if serie and parte else ["ESTREOU EM 3D!"])
     else:
         sys.exit("modo deve ser embreve ou estreou")
     im.save(out, quality=90)

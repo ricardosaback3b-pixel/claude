@@ -81,7 +81,7 @@ def serie_topo(im, serie, parte, sub):
             f = font(size)
         d.text((W / 2, y), l, font=f, fill=cor, anchor="mt", stroke_width=10, stroke_fill=(0, 0, 0))
         y += int(size * 1.22)
-    linhas = textwrap.wrap(sub.upper(), 26)[:2]
+    linhas = []  # sem subtítulo: dono 16/12 "a parte 2 é a cidade dividida, não tem outro nome"
     f = font(64)
     for l in linhas:
         d.text((W / 2, y + 6), l, font=f, fill=(255, 255, 255), anchor="mt", stroke_width=6, stroke_fill=(0, 0, 0))

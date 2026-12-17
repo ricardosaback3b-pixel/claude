@@ -461,3 +461,6 @@ Vale para TODO vídeo feito com `skills/minecraft` (Especial de domingo e Constr
 - A ficha da parte final leva `"final": true` e `"instrucoes_estacoes": "PARTE FINAL RÁPIDA: Produção, Controle de qualidade e Publicação seguem a seção 'Partes finais rápidas das séries' do AGENTE.md POR CIMA dos textos das tarefas (sem votação nova; NADA de 'Comenta PARTE N+1' nem próxima parte; última frase = fecho + Fim. + convite a seguir; capa Parte N · FINAL)"`.
 - Ao planejar a parte final, o Planejamento APAGA de historia.json > partes as partes com número maior que a final (elas não vão existir) e grava `"parte_final": N`, para todas as tarefas (inclusive Responder comentários) saberem que é a última.
 - Depois de publicada, marque a série como encerrada em historia.json (`"encerrada": true`) e tire-a de estado.json > cronograma_semanal > ativas.
+
+### Rótulo de IA (dono, 16/12/2026)
+"Não deixa com ele não, porque é só para os vídeos ultra realistas." Em TODA publicação: Instagram create_video_post/create_image_post/create_carousel_post SEM `is_ai_generated` (nunca true); TikTok `isAigc: false`; YouTube sem marcar conteúdo alterado/sintético. Exceção: só se um vídeo for ULTRA-REALISTA (parecendo filmagem real de pessoas/lugares), e mesmo assim perguntar ao dono antes. Animação 3D/2D/blocos do canal nunca leva rótulo.

@@ -82,6 +82,12 @@
    "titulo": "Nessa cidade, a nota decide o seu vagão",
    "premissa": "Nessa cidade, a nota decide o seu vagão (Modelo 2)",
    "data": "2026-12-13"
+  },
+  {
+   "slug": "cidade-dividida-p3",
+   "titulo": "Nessa cidade, o muro só tinha um lado",
+   "premissa": "Cidade Dividida, parte 3/3 (final)",
+   "data": "2026-12-17"
   }
  ],
  "episodios": [
@@ -485,14 +491,15 @@
     "id": "QLGiUSRD1Xk",
     "url": "https://www.youtube.com/watch?v=QLGiUSRD1Xk",
     "status": "publicado",
-    "postado_em": "2026-12-17T21:56:00-03:00"
+    "postado_em": "2026-12-17T21:56:00-03:00",
+    "capa": "sem_permissao"
    },
    "tiktok": {
-    "id": null,
+    "id": "7720443158764489992",
     "metricool_id": "473768431",
-    "status": "agendado",
+    "status": "publicado",
     "privacidade": "publico",
-    "postado_em": "2026-12-17T22:00:00-03:00 (21:00 America/Campo_Grande)",
+    "postado_em": "2026-12-17T22:00:00-03:00",
     "video": "videos/teo3d/cidade-dividida-p3-tiktok.mp4"
    }
   }

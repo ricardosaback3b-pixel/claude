@@ -813,7 +813,17 @@
         "viral-predictor (nota própria, Higgsfield não conectada)"
       ],
       "media_id": "17922309072542225",
-      "publicado_em": "2026-12-18T17:55-03:00"
+      "publicado_em": "2026-12-18T17:55-03:00",
+      "story_id": "18393970165230998",
+      "tiktok": {
+        "id": "7720752469197770004",
+        "metricool_id": 475121553,
+        "status": "publicado",
+        "privacidade": "publico",
+        "postado_em": "2026-12-18T18:01-03:00",
+        "video": "videos/teo3d/explica-aviao-sem-motor-tiktok.mp4",
+        "url": "https://www.tiktok.com/@mundo.em.historias1/video/7720752469197770004"
+      }
     }
   ],
   "explicativo_regra": "TÉO EXPLICA (dono 11/12): segunda 17:52, regras E1–E10 de 3d/ESTILO.md; música do dono em assets/musica/explicativo.* (até chegar, piano). Registre cada um aqui: {slug, titulo, data, tema, status, video, capa, legenda, media_id, tiktok}.",

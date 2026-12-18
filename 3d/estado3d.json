@@ -731,6 +731,74 @@
     "video": "videos/teo3d/explica-elevador-tiktok.mp4",
     "url": "https://www.tiktok.com/@mundo.em.historias1/video/7719267206126701832"
    }
+  },
+  {
+   "slug": "aviao-sem-motor",
+   "titulo": "Os 2 motores apagaram… e o avião não caiu?",
+   "data": "2026-12-18",
+   "tema": "Por que um avião com os dois motores apagados não cai: sustentação da asa, voo planado (razão de planeio ~11–12:1), turbina de ar de impacto (RAT) e o caso real Air Transat 236 (2001, Açores, ~120 km planando, 306 vivos)",
+   "status": "aprovado",
+   "video": "videos/teo3d/explica-aviao-sem-motor.mp4",
+   "capa": "videos/teo3d/explica-aviao-sem-motor-capa.jpg",
+   "legenda": "Os 2 motores apagaram a 10 km de altura… e o avião não caiu? ✈️\nO Téo explica a asa, o voo planado e a hélice escondida na barriga do avião.\n\nManda pra quem tem medo de avião 😅\n\n#curiosidades #comofunciona #animacao3d",
+   "duracao": "51,3 s",
+   "duracao_s": 51.3,
+   "recap_inicio_s": 43.17,
+   "formato": "muralha",
+   "roteiro": "3d/explica/aviao-sem-motor.md",
+   "composicao": "src/eps/ExplicaAviao.tsx",
+   "primeira_frase": "Os dois motores desse avião apagaram a dez quilômetros de altura… e o avião voou mais cento e vinte quilômetros.",
+   "fontes": [
+    "https://faa.gov/lessons_learned/transport_airplane/accidents/C-GITS",
+    "https://en.wikipedia.org/wiki/Air_Transat_Flight_236",
+    "https://skybrary.aero/articles/glide-performance",
+    "https://www.smithsonianmag.com/history-of-flight/deadstick-landings-9024499/",
+    "https://www2.anac.gov.br/anacpedia/ing-por/tr6496.htm",
+    "https://www.gov.br/anac/pt-br/centrais-de-conteudo/biblioteca/asas-do-conhecimento/05-cartilha-asas-do-conhecimento-aerodinamica-do-voo.pdf",
+    "https://olhardigital.com.br/2023/02/23/carros-e-tecnologia/por-que-o-aviao-voa-e-nao-cai-entenda-como-funciona-uma-aeronave/"
+   ],
+   "qc": {
+    "nota": 9,
+    "fato_chocante_0s": 2,
+    "clareza": 2,
+    "corrente": 2,
+    "e_por_isso_e_comparacoes": 2,
+    "duracao_40_60": 2,
+    "detalhes": "fato chocante falado e escrito gigante em 0,0 s (OS 2 MOTORES APAGARAM / …E NÃO CAIU?) com os motores em chama/fumaça e o Téo espantado na nuvem; 3 elos (sustentação, voo planado, turbina de ar de impacto), cada um com problema → solução → cartão amarelo + etiqueta ①②③; 2 fracassos com X + rebobinar; 'é por isso que' = caso real dos Açores; comparações: bicicleta na descida sem pedalar, desce 1 km → anda +10 km; piada do empurrão; recap de 1 frase que volta ao fato; 'Me segue, que segunda tem outra.' (hoje é sexta, o próximo sai segunda); cartão final SEGUNDA E SEXTA: TÉO EXPLICA",
+    "numeros_conferidos": "2º motor apagou a ~34.500 pés ≈ 10,5 km (FAA + SKYbrary); ~65 NM ≈ 120 km até Lajes (Wikipedia + SKYbrary); 306 a bordo, 0 mortes (Wikipedia + FAA: só feridos na evacuação); razão de planeio 767 = 12 (Smithsonian) e A330 ~11:1 (SKYbrary) ⇒ 'mais de dez'; RAT abriu automaticamente (Wikipedia) e definição ANACpédia",
+    "narracao": "171 palavras, 48,7 s de fala (3,5 palavras/s); Piper faber 0.88; falas conferidas com faster-whisper (corrigidos: 'e ele voou'→'e o avião voou', 'Ninguém morreu'→'E todo mundo sobreviveu', 'derruba'→'faz o avião cair', 'Segue'→'Me segue')",
+    "imagem": "1080x1920, 30 fps, 51,3 s; um render só; folha de stills antes (Téo aproximado na abertura, câmera da asa e do empurrão ajustadas); quadros piscando consertados 19+1 e 3ª passada 0",
+    "musica": "explicativo.mp3 (MC808) abertura média 2,5 s e depois baixinha (música sozinha -49,9 LUFS antes do loudnorm); final -14,7 LUFS; sem silêncio > 1,2 s (só o cartão final)",
+    "problemas": "etiqueta '① SUSTENTAÇÃO' sai um pouco cortada à esquerda no plano da asa (o cartão amarelo grande aparece inteiro); Virality Predictor da Higgsfield indisponível"
+   },
+   "viral_predictor": {
+    "viral_probability": 72,
+    "fatores": {
+     "hook_strength": 80,
+     "novelty_score": 70,
+     "emotional_resonance": 65,
+     "visual_appeal": 75,
+     "timing_factor": 75,
+     "first_3_seconds": 80,
+     "comment_potential": 55,
+     "shareability": 70,
+     "completion_rate_estimate": 65,
+     "music_trend_fit": 50
+    },
+    "fator_mais_fraco": "comment_potential (sem pergunta polêmica; chamada só para seguir)",
+    "refeito": false
+   },
+   "virality_predictor": "indisponivel",
+   "teste_3s": {
+    "resultado": "passou",
+    "quadros": "0,0 s: texto gigante 'OS 2 MOTORES APAGARAM' + motores com chama laranja e fumaça preta + Téo espantado na nuvem + HUD ALTURA 10 km / MOTORES 0/2; 1,0 s: etiquetas MOTOR 1 ✕ / MOTOR 2 ✕; 2,5 s: régua vermelha '10 km' até o oceano + cartão '10 km DE ALTURA'"
+   },
+   "musica": "do dono (explicativo.mp3, MC808 escolhida a pedido do dono em 11/12)",
+   "skills": [
+    "video-making (stills antes do render)",
+    "remotion-best-practices (motor já conhecido, não consultada)",
+    "viral-predictor (nota própria, Higgsfield não conectada)"
+   ]
   }
  ],
  "explicativo_regra": "TÉO EXPLICA (dono 11/12): segunda 17:52, regras E1–E10 de 3d/ESTILO.md; música do dono em assets/musica/explicativo.* (até chegar, piano). Registre cada um aqui: {slug, titulo, data, tema, status, video, capa, legenda, media_id, tiktok}.",

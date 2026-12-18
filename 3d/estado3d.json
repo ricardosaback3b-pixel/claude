@@ -458,7 +458,7 @@
    "modelo": "2",
    "serie_especial": "cidade-dividida",
    "parte": "3/3",
-   "status": "aprovado",
+   "status": "publicado",
    "video": "videos/teo3d/cidade-dividida-p3.mp4",
    "capa": "videos/teo3d/cidade-dividida-p3-capa.jpg",
    "legenda": "Cidade Dividida · Parte 3 (final) 🧱\nManda pra quem discute isso no almoço de família\n#historiacurta #animacao3d #nessacidade",
@@ -478,7 +478,9 @@
     "musica": "piano do dono, abertura média 2,5 s e depois baixinho; final -15,0 LUFS integrado; sem silêncio > 1,2 s",
     "quadros_piscando_consertados": 6,
     "problemas": "duração 58,2 s (abaixo dos 90 s do formato, como P1/P2, porque o roteiro do dono é curto); créditos ElevenLabs acabaram; virada em 41,9 s (pedido ~44 s)"
-   }
+   },
+   "media_id": "18428742376159931",
+   "publicado_em": "2026-12-17T21:55:00-03:00"
   }
  ],
  "vozes": {

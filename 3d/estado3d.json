@@ -743,6 +743,16 @@
         "postado_em": "2026-12-14T17:59-03:00",
         "video": "videos/teo3d/explica-elevador-tiktok.mp4",
         "url": "https://www.tiktok.com/@mundo.em.historias1/video/7719267206126701832"
+      },
+      "recap_inicio_s": 115.7,
+      "duracao_s": 143.9,
+      "recap_check": {
+        "data": "2026-12-18",
+        "recap_inicio_s": 115.7,
+        "ig_tempo_medio_s": 13.4,
+        "tt_retencao_no_recap_pct": 4,
+        "tt_retencao_fim_pct": 1,
+        "conclusao": "Quase ninguém chega no recap: TikTok 4% no segundo 116 e 1% no fim (143 s); Instagram tempo médio 13,4 s (127 views, skip 35%). O vídeo tem 144 s: o recap fica depois de 80% do tempo. Sugestão: vídeo mais curto/recap mais cedo e gancho antes dele."
       }
     },
     {

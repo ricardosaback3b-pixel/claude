@@ -3091,13 +3091,14 @@
       "bg": "escuro",
       "cam": "zoom_forte",
       "prop": {
-       "type": "papel",
+       "type": "carta",
        "title": "CONFEITARIA T&V",
        "lines": [
         "!SÓCIAS",
         "Tati & Vanessa"
        ],
-       "y": 720
+       "y": 720,
+       "grande": true
       },
       "linhas": [
        {

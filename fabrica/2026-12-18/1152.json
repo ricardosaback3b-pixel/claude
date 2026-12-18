@@ -1,7 +1,7 @@
 {
  "data": "2026-12-18",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-18T00:55:00Z",
  "horario": "11:52",
  "historia": "linda-ate-sabado",
@@ -29,7 +29,7 @@
  },
  "instrucoes_estacoes": "PARTE FINAL RÁPIDA: Produção, Controle de qualidade e Publicação seguem a seção 'Partes finais rápidas das séries' do AGENTE.md POR CIMA dos textos das tarefas (sem votação nova; NADA de 'Comenta PARTE N+1' nem próxima parte; última frase = fecho + Fim. + convite a seguir; capa Parte N · FINAL)",
  "observacao": "PARTE FINAL RÁPIDA (dono 11/12): Linda termina na P5 (P6 apagada; parte_final = 5). Na história: sexta (FALTA 1 DIA) e o casamento no sábado 16h. Voto da P4 (VERDADE x FESTA): 0 votos → padrão A VERDADE (ANTERIORMENTE diz só 'A escolha: a verdade', sem %; V6). Saldo REAL (tools/meta.py / Windsor): R$ 14 (ganho da P4: R$ 3). Produção: se o saldo mudar até 11:52, refaça com tools/meta.py e troque o texto da cena 20 e a barra; nunca invente. Regra sem dinheiro (5/12): táxi vira carona do Davi, cabelo é presente da Rose, batom da mãe; nada de falta nem culpa do público. Final feliz da bíblia: a Vanessa assume no microfone que a receita é da Tati e convida para sócia; Rose, Kel e Davi completam o que falta (barra META BATIDA); dança com o Davi. Elenco travado (TATI pf_dora 1.0; VANESSA mix 1.06; ROSE pf_dora 0.92/0.94; KEL pf_dora 1.08/1.06; DAVI piper:faber); nenhum personagem novo. Cena 'teatro' = salão da festa.",
- "contexto_antes_do_pedido": "pedido em ~44 s de 69 s (~64%); banner de 0,0 s = convite do casamento, sem saldo antes",
+ "contexto_antes_do_pedido": "ok, pedido em ~44 s de 69 s (64%); banner de 0,0 s = convite do casamento; rodízio ok (Linda P5 FINAL no calendário de 18/12 11:52; sem 'amanhã'/'24h')",
  "anteriormente": {
   "ativo": true,
   "cenas": [
@@ -43,12 +43,12 @@
  },
  "placar_formato": "DIA · HORA · ... (pílula magenta, igual P2–P4): SEX · 19H · FALTA 1 DIA → SÁB · 13H · É HOJE → SÁB · 16H · É HOJE → SÁB · 16:40 · É HOJE → SÁB · 21H · META BATIDA. Fora da cena 1 e do ANTERIORMENTE.",
  "estilo_v1_v7": {
-  "V1": "AMANHÃ · MICROFONE, TÁXI R$ 60 → CARONA DO DAVI, CABELO · PRESENTE DA ROSE, BATOM DA MÃE · 2009, VESTIDO AZUL · SANDÁLIA COLADA, MESA 1 · TATI, lista MESA DO BOLO (CRAVO), RECEITA DA TATI · DESDE OS 15, papel CONFEITARIA T&V · SÓCIAS, etiquetas verdes dos valores, barra saldo real → META BATIDA",
-  "V2": "placar SEX · 19H · FALTA 1 DIA → SÁB · 21H · META BATIDA",
-  "V3": "martelos 'Me dá o microfone.' / 'Silêncio.' / 'Meta batida!'",
-  "V4": "batom da mãe de 2009, sandália colada, 'eu derrubo uma bandeja'",
-  "V5": "cena 18: 'Dez anos calada. E ela falou primeiro.' logo antes do pedido",
-  "V6": "só o fato da escolha (P4 sem votos)",
+  "V1": "corrigido (papel CONFEITARIA T&V aparecia vazio)",
+  "V2": "ok",
+  "V3": "ok",
+  "V4": "ok",
+  "V5": "ok",
+  "V6": "ok (P4 com 0 votos: só o fato)",
   "V7": "não se aplica (final sem votação)"
  },
  "regras_virais": {
@@ -578,13 +578,14 @@
       "bg": "escuro",
       "cam": "zoom_forte",
       "prop": {
-       "type": "papel",
+       "type": "carta",
        "title": "CONFEITARIA T&V",
        "lines": [
         "!SÓCIAS",
         "Tati & Vanessa"
        ],
-       "y": 720
+       "y": 720,
+       "grande": true
       },
       "linhas": [
        {
@@ -839,5 +840,58 @@
   "palavras": 172,
   "estilo_v1_v7": "aplicado (V1–V6; V7 não se aplica)",
   "faixa_final_v14": true
- }
+ },
+ "controle_qualidade": {
+  "revisado_em": "2026-12-18T10:50:00-03:00",
+  "correcoes": [
+   "Cena 17 (VANESSA: 'A confeitaria tem duas letras') saía como tela escura vazia: prop type 'papel' não existe no engine.py. Trocado para 'carta' (grande) em historia.json e na ficha; papel CONFEITARIA T&V · SÓCIAS · Tati & Vanessa agora aparece. Re-renderizado (tools/sobreposicoes.py) + faixa V14 refeita.",
+   "Faixa V14 testada nos 2,5 s antes do cartão FIM. (66,3 s): cobria a legenda falada '@MUNDOEMHISTORIAS PRAS HISTÓRIAS' (faixa fixa em y=1380). Mantida nos 2,5 s finais, na faixa vazia de baixo do cartão, sem cobrir 'FIM.' nem 'SEGUE PRA NÃO PERDER'."
+  ],
+  "checado": [
+   "ficha x calendário (18/12 11:52 Linda P5 FINAL) e cartaz embreve5.jpg: mesma história/parte/personagens",
+   "personagens == travados (checar_catalogos ok), 4 vozes do elenco (preparar.py ok, 24 falas)",
+   "duração 69,25 s, áudio presente, sem silêncio >1,2 s",
+   "folha de quadros: banner do convite + rosto em 0,0 s, ANTERIORMENTE 3 cenas sépia ~3–7 s, placar SEX 19H → SÁB 21H META BATIDA, etiquetas legíveis, 3 fundos escuros (2 listas + carta)",
+   "final feliz e fechado, sem 'Parte 6', capa PARTE 5 · FINAL",
+   "links raw: vídeo 200 (capa deu 429 = limite de taxa do GitHub, não erro de arquivo)"
+  ],
+  "obs": [
+   "Placa 'LANCHES 24H' fica parcialmente atrás do selo PARTE 5 nas cenas da lanchonete (já assim nas partes anteriores; mantido)."
+  ]
+ },
+ "resultado_cedo_ok": "não usado (exceção permitida, não obrigatória); saldo real R$ 14 (+R$ 3 da P4) só no bloco do pedido, igual a tools/meta.py/Windsor",
+ "anteriormente_ok": "ok: depois do gancho, 3 cenas sépia com faixa ANTERIORMENTE, ≤5 s, fatos certos (receita vendida, cravo no bolo, escolha VERDADE sem %)",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (placar)",
+  "5": "ok (listas + carta)",
+  "6": "ok (final feliz: Vanessa fala primeiro)",
+  "7": "ok (regra de parte final: Fim. + favorita + segue)",
+  "8": "ok",
+  "9": "ok"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok (banner do convite)",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok",
+  "R5": "não se aplica",
+  "R6": "ok (69 s, parte final até 75 s)",
+  "R7": "não se aplica (série)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a": 2,
+   "b": 2,
+   "c": 2,
+   "d": 2,
+   "e": 1
+  },
+  "motivo": "banner + rosto + fala em 0,0 s; gancho pessoal com prazo; placar e objetos a cada 2–3 cenas (V1 corrigido); virada forte com final feliz; envio só pela legenda 'Manda pra quem precisa de um final feliz' (e=1)"
+ },
+ "qc_rodadas": 1
 }

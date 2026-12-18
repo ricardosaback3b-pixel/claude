@@ -299,6 +299,13 @@
    "media_id": "18131116930915149",
    "tipo": "e_se",
    "obs": "registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-17T20:54:34Z",
+   "slug": "apagao-as-21h07",
+   "parte": 3,
+   "media_id": "18114681125264268",
+   "obs": "final; registrado pelo Fechamento"
   }
  ],
  "ultimo_estilo": "andar",

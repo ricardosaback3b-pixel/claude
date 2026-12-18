@@ -636,7 +636,10 @@
  "modelo_por_data": {
   "2026-12-15": "2",
   "2026-12-16": "2",
-  "2026-12-17": "2"
+  "2026-12-17": "2",
+  "2026-12-20": "2",
+  "2026-12-22": "2",
+  "2026-12-24": "2"
  },
  "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1).",
  "regra_filmes": "Dono 8/12: histórias do Modelo 2 baseadas em filmes tensos (como O Poço), mudando a história; regras em 3d/historias/fila/filmes-modelo2.md",
@@ -669,7 +672,17 @@
   "2026-12-20": {
    "slug": "toque-de-silencio",
    "titulo": "Nessa cidade, quem faz barulho é levado",
-   "travado": "título anunciado no cartaz EM BREVE de 15/12; adiado pelo dono para dom 20/12 por causa da série Cidade dividida; não mudar"
+   "travado": "título anunciado no cartaz EM BREVE de 15/12; adiado pelo dono para dom 20/12 por causa da série Cidade dividida; não mudar; vira a PARTE 1/3 da série Toque de Silêncio (dono 18/12/2026 19h06: \"Pode fazer outra série\"), mesmo slug e mesmo título; roteiro em 3d/historias/toque-de-silencio.md. Cartaz EM BREVE desta parte: python3 tools/cartaz3d.py embreve videos/teo3d/<slug>-embreve-<AAAA-MM-DD>.jpg \"\" \"<DD/MM> · 21h52\" --serie \"Toque de Silêncio\" --parte \"1/3\" (série: só nome + PARTE N, sem subtítulo)."
+  },
+  "2026-12-22": {
+   "slug": "toque-de-silencio-p2",
+   "titulo": "Nessa cidade, quem é levado volta sorrindo",
+   "travado": "SÉRIE Toque de Silêncio (dono 18/12/2026 19h06, na conversa: \"Pode fazer outra série. Deixe tudo certo para publicar, fazer, planejar tudo nas tarefas\"); roteiro em 3d/historias/toque-de-silencio.md; não mudar. Cartaz EM BREVE desta parte: python3 tools/cartaz3d.py embreve videos/teo3d/<slug>-embreve-<AAAA-MM-DD>.jpg \"\" \"<DD/MM> · 21h52\" --serie \"Toque de Silêncio\" --parte \"2/3\" (série: só nome + PARTE N, sem subtítulo)."
+  },
+  "2026-12-24": {
+   "slug": "toque-de-silencio-p3",
+   "titulo": "Nessa cidade, o silêncio tinha um segredo",
+   "travado": "SÉRIE Toque de Silêncio (dono 18/12/2026 19h06, na conversa: \"Pode fazer outra série. Deixe tudo certo para publicar, fazer, planejar tudo nas tarefas\"); roteiro em 3d/historias/toque-de-silencio.md; não mudar. Cartaz EM BREVE desta parte: python3 tools/cartaz3d.py embreve videos/teo3d/<slug>-embreve-<AAAA-MM-DD>.jpg \"\" \"<DD/MM> · 21h52\" --serie \"Toque de Silêncio\" --parte \"3/3\" (série: só nome + PARTE N, sem subtítulo)."
   }
  },
  "regra_titulo_travado": "Dono 10/12/2026: o cartaz EM BREVE do Téo 3D NUNCA sai só com 'NOVA HISTÓRIA DO TÉO'; tem que ter o título da história. O título de cada dia fica em titulo_por_data[AAAA-MM-DD] = {slug, titulo}. Quem chegar primeiro (o cartaz EM BREVE de manhã) escolhe a história (historia_atual se ainda não publicada; senão a 1ª de fila_historias, respeitando modelo_por_data) e escreve o título 'Nessa cidade, ...' (até ~45 caracteres, sem nome de filme). Depois disso a história e o título ficam TRAVADOS: a produção das 15:23 usa exatamente esse slug e esse título na capa, na legenda e no vídeo.",
@@ -833,13 +846,26 @@
   }
  ],
  "serie_especial": {
-  "slug": "cidade-dividida",
-  "doc": "3d/historias/cidade-dividida.md",
+  "slug": "toque-de-silencio",
+  "nome": "Toque de Silêncio",
+  "doc": "3d/historias/toque-de-silencio.md",
   "partes": {
-   "2026-12-15": "cidade-dividida-p1",
-   "2026-12-16": "cidade-dividida-p2",
-   "2026-12-17": "cidade-dividida-p3"
+   "2026-12-20": "toque-de-silencio",
+   "2026-12-22": "toque-de-silencio-p2",
+   "2026-12-24": "toque-de-silencio-p3"
   },
-  "regra": "SÉRIE ESPECIAL do dono (15/12/2026 12h48, na conversa): \"Cidade dividida\" em 3 partes, roteiro em 3d/historias/cidade-dividida.md; exceção às regras de história completa e final feliz SÓ para estes 3 vídeos. Cada parte é produzida a partir da sua tabela no doc; PARTE N/3 na capa; ANTERIORMENTE de 1 frase nas partes 2 e 3; sem final feliz; justo com os dois lados; nada de políticos, partidos, países ou símbolos reais. historia_atual continua toque-de-silencio (sai dom 20/12)."
- }
+  "regra": "Série pedida pelo dono em 18/12/2026 19h06 (\"Pode fazer outra série. Deixe tudo certo para publicar, fazer, planejar tudo nas tarefas\"). 3 partes de 60–70 s nos horários normais do Téo 3D (produção 15:23, publicação 21:52). Regras no bloco SÉRIE \"TOQUE DE SILÊNCIO\" no topo de 3d/ESTILO.md e roteiro em 3d/historias/toque-de-silencio.md."
+ },
+ "series_anteriores": [
+  {
+   "slug": "cidade-dividida",
+   "doc": "3d/historias/cidade-dividida.md",
+   "partes": {
+    "2026-12-15": "cidade-dividida-p1",
+    "2026-12-16": "cidade-dividida-p2",
+    "2026-12-17": "cidade-dividida-p3"
+   },
+   "regra": "SÉRIE ESPECIAL do dono (15/12/2026 12h48, na conversa): \"Cidade dividida\" em 3 partes, roteiro em 3d/historias/cidade-dividida.md; exceção às regras de história completa e final feliz SÓ para estes 3 vídeos. Cada parte é produzida a partir da sua tabela no doc; PARTE N/3 na capa; ANTERIORMENTE de 1 frase nas partes 2 e 3; sem final feliz; justo com os dois lados; nada de políticos, partidos, países ou símbolos reais. historia_atual continua toque-de-silencio (sai dom 20/12)."
+  }
+ ]
 }

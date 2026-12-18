@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T00:48:06Z",
+ "at": "2026-12-18T15:48:12Z",
  "triggers": [
   {
    "name": "Morning brief",
@@ -451,12 +451,12 @@
   },
   {
    "ts": "2026-12-16T20:54:18+00:00",
-   "views": 280,
+   "views": 281,
    "cap": "E se você soltasse uma moeda do alto de um arranha-céu? 🪙"
   },
   {
    "ts": "2026-12-16T17:54:18+00:00",
-   "views": 187,
+   "views": 188,
    "cap": "História curta com final feliz: o piano do vizinho que o prédio queria calar 🎹"
   },
   {
@@ -466,13 +466,23 @@
   },
   {
    "ts": "2026-12-17T20:54:34+00:00",
-   "views": 83,
+   "views": 91,
    "cap": "FINAL: quem mandou o aviso do prédio era o porteiro… e ele sabia quem estava batendo. 🔦"
   },
   {
    "ts": "2026-12-17T00:54:20+00:00",
-   "views": 1367,
+   "views": 1370,
    "cap": "Cidade Dividida · Parte 2 🧱"
+  },
+  {
+   "ts": "2026-12-18T14:55:26+00:00",
+   "views": 84,
+   "cap": "FINAL: no casamento da minha ex-melhor amiga, eu ia pegar o microfone… e ela falou primeiro. 🎂"
+  },
+  {
+   "ts": "2026-12-18T00:53:59+00:00",
+   "views": 862,
+   "cap": "Cidade Dividida · Parte 3 (final) 🧱"
   }
  ],
  "tt": [
@@ -486,7 +496,7 @@
    "ts": "2026-12-04T01:05:35Z",
    "views": 462,
    "dur": 126.72,
-   "avg": 21.8
+   "avg": 21.77
   },
   {
    "ts": "2026-12-07T00:59:17Z",
@@ -498,7 +508,7 @@
    "ts": "2026-12-09T00:58:33Z",
    "views": 434,
    "dur": 105.667,
-   "avg": 19.33
+   "avg": 13.81
   },
   {
    "ts": "2026-12-11T00:58:23Z",
@@ -526,15 +536,21 @@
   },
   {
    "ts": "2026-12-16T01:01:44Z",
-   "views": 409,
+   "views": 413,
    "dur": 65.367,
-   "avg": 24.6
+   "avg": 24.58
   },
   {
    "ts": "2026-12-17T00:58:17Z",
-   "views": 157,
+   "views": 415,
    "dur": 65.707,
-   "avg": 12.36
+   "avg": 14.02
+  },
+  {
+   "ts": "2026-12-18T01:02:40Z",
+   "views": 85,
+   "dur": 58.339,
+   "avg": 13.01
   }
  ]
 }

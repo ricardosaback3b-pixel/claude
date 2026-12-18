@@ -480,7 +480,21 @@
     "problemas": "duração 58,2 s (abaixo dos 90 s do formato, como P1/P2, porque o roteiro do dono é curto); créditos ElevenLabs acabaram; virada em 41,9 s (pedido ~44 s)"
    },
    "media_id": "18428742376159931",
-   "publicado_em": "2026-12-17T21:55:00-03:00"
+   "publicado_em": "2026-12-17T21:55:00-03:00",
+   "youtube": {
+    "id": "QLGiUSRD1Xk",
+    "url": "https://www.youtube.com/watch?v=QLGiUSRD1Xk",
+    "status": "publicado",
+    "postado_em": "2026-12-17T21:56:00-03:00"
+   },
+   "tiktok": {
+    "id": null,
+    "metricool_id": "473768431",
+    "status": "agendado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-17T22:00:00-03:00 (21:00 America/Campo_Grande)",
+    "video": "videos/teo3d/cidade-dividida-p3-tiktok.mp4"
+   }
   }
  ],
  "vozes": {

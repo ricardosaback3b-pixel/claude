@@ -474,6 +474,128 @@
     "personagem": "TATI",
     "texto": "Eu falo ou *fico calada*? Comenta uma palavra: *verdade ou festa*."
    }
+  ],
+  "5": [
+   {
+    "cena": 1,
+    "personagem": "TATI",
+    "texto": "Amanhã eu pego o microfone. *No casamento dela*."
+   },
+   {
+    "cena": 2,
+    "personagem": "TATI",
+    "texto": "Ela vendeu *minha receita*."
+   },
+   {
+    "cena": 3,
+    "personagem": "TATI",
+    "texto": "O bolo da noiva *tem o meu cravo*."
+   },
+   {
+    "cena": 4,
+    "personagem": "TATI",
+    "texto": "A escolha: *a verdade*."
+   },
+   {
+    "cena": 5,
+    "personagem": "DAVI",
+    "texto": "Amanhã eu te levo. *Táxi não precisa*."
+   },
+   {
+    "cena": 6,
+    "personagem": "TATI",
+    "texto": "E se eu travar no microfone?"
+   },
+   {
+    "cena": 6,
+    "personagem": "DAVI",
+    "texto": "Eu derrubo *uma bandeja*."
+   },
+   {
+    "cena": 7,
+    "personagem": "ROSE",
+    "texto": "Cabelo é presente. *E levanta esse queixo*."
+   },
+   {
+    "cena": 8,
+    "personagem": "TATI",
+    "texto": "Batom da minha mãe. *Ainda cheiroso*."
+   },
+   {
+    "cena": 9,
+    "personagem": "TATI",
+    "texto": "Vestido azul. Sandália colada. *Cabeça erguida*."
+   },
+   {
+    "cena": 10,
+    "personagem": "TATI",
+    "texto": "Quatro da tarde. *Mesa um, do lado da noiva*."
+   },
+   {
+    "cena": 11,
+    "personagem": "TATI",
+    "texto": "A Vanessa me viu. *E parou no meio do salão*."
+   },
+   {
+    "cena": 12,
+    "personagem": "TATI",
+    "texto": "Aí chegou o bolo. *Com o meu cravo*."
+   },
+   {
+    "cena": 13,
+    "personagem": "TATI",
+    "texto": "Me dá o microfone."
+   },
+   {
+    "cena": 14,
+    "personagem": "TATI",
+    "texto": "*Silêncio*."
+   },
+   {
+    "cena": 15,
+    "personagem": "VANESSA",
+    "texto": "Espera. *Deixa eu falar primeiro*."
+   },
+   {
+    "cena": 16,
+    "personagem": "VANESSA",
+    "texto": "Esse bolo é da Tati. *Eu vendi a receita dela*."
+   },
+   {
+    "cena": 17,
+    "personagem": "VANESSA",
+    "texto": "A confeitaria tem duas letras. *Volta pra ela?*"
+   },
+   {
+    "cena": 18,
+    "personagem": "TATI",
+    "texto": "Dez anos calada. *E ela falou primeiro*."
+   },
+   {
+    "cena": 19,
+    "personagem": "TATI",
+    "texto": "E vocês vieram comigo: curtida, um real. Comentário, cinco. Compartilhar, *vinte*."
+   },
+   {
+    "cena": 20,
+    "personagem": "TATI",
+    "texto": "Na última parte: *mais R$ 3*. Tenho *R$ 14*!"
+   },
+   {
+    "cena": 21,
+    "personagem": "KEL",
+    "texto": "O resto é da gente. *Meta batida*!"
+   },
+   {
+    "cena": 22,
+    "personagem": "DAVI",
+    "texto": "Me concede *essa dança*?"
+   },
+   {
+    "cena": 23,
+    "personagem": "TATI",
+    "texto": "Fui linda até sábado. *E sócia pra sempre*. Fim. Comenta sua parte favorita e segue @mundoemhistorias pras histórias novas."
+   }
   ]
  }
 }

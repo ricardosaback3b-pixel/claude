@@ -1,86 +1,74 @@
-# PLANO — 17/12/2026 (quinta-feira)
+# PLANO — 18/12/2026 (sexta-feira)
 
-Estação 1 (Planejamento), feito em 16/12 ~21:55 (Brasília).
+Estação 1 (Planejamento), feito em 17/12 ~21:55 (Brasília).
 
 ## Cronograma do dia
 
 | Horário | História / formato | Parte | Ficha | 1ª frase do gancho |
 |---|---|---|---|---|
-| 17:52 | Série **Apagão às 21h07** (estilo cartela, POV) | **3 · FINAL** | `fabrica/2026-12-17/1752.json` | "A Cida parou de responder. E a voz do seu irmão tá lá em cima." |
-| 21:52 | Téo 3D (fora da fábrica) | — | — | — |
+| 11:52 | Série **Linda Até Sábado** (META, estilo cartela) | **5 · FINAL** | `fabrica/2026-12-18/1152.json` | "Amanhã eu pego o microfone. No casamento dela." |
+| 17:52 | TÉO EXPLICA 3D (fora da fábrica) | — | — | — |
 
 ## O que mudou nesta noite
 
-- Apagão às 21h07 termina na P3 (parte final rápida, dono 11/12): as P4–P6 da bíblia foram condensadas na P3 e apagadas de historia.json; `parte_final: 3`. Final planejado mantido (o aviso foi do Seu Lauro, e ele sabe quem bate: o Eco do Solar) + final feliz (lanternas em todas as janelas, gerador volta, abraço Cida–Pedrinho, amanhecer no pátio).
-- Série contínua, sem votação: nada de voto a seguir. Elenco travado, sem personagem novo nem voz nova.
-- Sem comentário destacado para 17/12 (comentarios_destaque.json sem chave): sem balão; faixa V14 antes do cartão FIM.
-- `tools/preparar.py apagao-as-21h07 3`: OK (25 cenas, 187 palavras, ~60–68 s). Catálogos: OK.
-- Calendário vai até seg 11/1 (25 dias): não precisou estender. Apagada a pasta `fabrica/2026-12-09` (mais de 7 dias).
-- Próximos posts 2D: sex 18/12 11:52 Linda P5 FINAL · sáb 19/12 11:52 Civilização · sáb 19/12 17:52 Ponte P5 FINAL · dom 20/12 11:52 Especial low-poly (+ conto sáb 19/12 14:52).
+- Linda Até Sábado termina na P5 (parte final rápida, dono 11/12): a P6 foi apagada de historia.json; `parte_final: 5`; `meta.termina_na_parte: 5`. A P5 cobre a sexta (falta 1 dia) e o casamento no sábado.
+- Voto da P4 (VERDADE x FESTA): 0 votos (o único comentário é o fixado da conta) → padrão A VERDADE. Final feliz da bíblia: a Vanessa pega o microfone antes da Tati, assume que a receita é dela e convida para sócia da Confeitaria T&V; Rose, Kel e Davi completam a meta (barra META BATIDA); o Davi tira a Tati pra dançar.
+- Saldo real (tools/meta.py, Windsor media_like_count; os campos media_total_* vieram vazios): P4 +R$ 3 → **R$ 14 / R$ 400**. Regra sem dinheiro: táxi vira carona do Davi, cabelo é presente da Rose, batom da mãe.
+- Elenco travado, nenhum personagem nem voz novos. Sem comentário destacado para 18/12: sem balão; faixa V14 no fim.
+- `tools/preparar.py linda-ate-sabado 5`: OK (23 cenas, 172 palavras). Catálogos: OK.
+- Apagão às 21h07 saiu de estado.json > ativas (encerrada em 17/12). Apagada a pasta `fabrica/2026-12-10`.
+- Calendário vai até seg 11/1 (24 dias): não precisou estender.
+- Próximos posts 2D: sáb 19/12 11:52 Civilização · sáb 19/12 17:52 Ponte P5 FINAL · dom 20/12 11:52 Especial low-poly · dom 20/12 17:52 Shopping P2 FINAL (+ conto sáb 19/12 14:52).
 
-## Pré-roteiro 17:52 — Apagão às 21h07 · Parte 3 · FINAL (25 cenas, 185 palavras)
+## Pré-roteiro 11:52 — Linda Até Sábado · Parte 5 · FINAL (23 cenas, 173 palavras)
 
-PARTE FINAL: você e o Pedrinho sobem pela escada de serviço com a lanterna; o Eco imita o Pedrinho no escuro e recua da luz; a Cida está viva no elevador, mas a chave fica na portaria; o Seu Lauro sobe com luz e a chave ('Quem tá na luz é gente'), mostra no celular que o aviso e as regras foram dele e conta que quem bate é o Eco do Solar (só copia vozes, só entra por porta aberta, some com luz), que o pai dele enfrentava sozinho; às 23h07 o prédio inteiro acende as lanternas nas janelas, o gerador volta, a Cida sai e abraça o Pedrinho ('Você não disse o seu nome, né?'), o Seu Lauro sorri pela 1ª vez e às 05:48 todos veem o sol no pátio.
+PARTE FINAL (sexta → sábado na história): P4 sem votos → padrão A (VERDADE). Sexta, o Davi oferece carona no lugar do táxi e promete derrubar uma bandeja se ela travar; sábado a Rose faz o cabelo de presente, batom da mãe, vestido azul e sandália colada; na festa, mesa 1 ao lado da noiva; chega o bolo com o cravo; a Tati pede o microfone, mas a VANESSA fala primeiro: o bolo é da Tati, ela vendeu a receita e convida a Tati para ser SÓCIA da Confeitaria T&V; V5 'Dez anos calada. E ela falou primeiro.'; bloco do pedido com o saldo real e a barra; Rose, Kel e Davi completam o resto (META BATIDA); o Davi tira a Tati pra dançar. Fim.
 
-Banner 0,0 s: PRÉDIO SOLAR · AVISO · 22:30 / **LEVEM LUZ AGORA** / "Regra 4: ela não entra na luz." · Capa: "Quem tá na luz é gente" + faixa PARTE 3 · FINAL.
-ANTERIORMENTE (sépia, ≤5 s): cenas 2–4. Placar: HH:MM · SOL EM XHYY (pílula laranja, igual P1/P2): 22:31 · SOL EM 7H17 → 22:36 → 22:38 → 22:41 → 22:43 → 23:06 · SOL EM 6H42 → 23:07 · SOL EM 6H41 → 23:08 → 05:48 · SOL NASCEU. Fora da cena 1 e do ANTERIORMENTE.
-Telas/papel: lista AS REGRAS, celular do Seu Lauro (ENVIADAS), mensagem PRÉDIO SOLAR · TODOS 23:06. Martelos: "Uma janela." / "Doze." / "O prédio inteiro."
-Cenários: sala_estar e corredor_predio apagados, elevador_dentro (apagado → aceso), rua_noite (janelas acendendo), recepcao_hotel acesa (Lauro sorri), praca amanhecer "PÁTIO · SOLAR".
+Banner 0,0 s: CONVITE · VANESSA & RUAN / **CASAMENTO · SÁBADO 16H** / "Falta 1 dia." · Capa: "Ela falou primeiro" + faixa PARTE 5 · FINAL.
+ANTERIORMENTE (sépia, ≤5 s): cenas 2–4 (V6: só o fato da escolha). Placar: DIA · HORA · ... (pílula magenta, igual P2–P4): SEX · 19H · FALTA 1 DIA → SÁB · 13H · É HOJE → SÁB · 16H · É HOJE → SÁB · 16:40 · É HOJE → SÁB · 21H · META BATIDA. Fora da cena 1 e do ANTERIORMENTE.
+Telas/papel: lista MESA DO BOLO (CRAVO), papel CONFEITARIA T&V · SÓCIAS. Martelos: "Me dá o microfone." / "Silêncio." / "Meta batida!"
+V5: cena 18 "Dez anos calada. E ela falou primeiro." · Pedido: cenas 19–20 (~77% do vídeo), barra R$ 14 / R$ 400 → META BATIDA (cena 21).
+Cenários: lanchonete LANCHES 24H, cozinha (lembrança), sala_estar SALÃO DA ROSE, banheiro (espelho), teatro VANESSA & RUAN (salão da festa).
 
-1. A Cida parou de responder. E a voz do seu irmão tá lá em cima.
-2. Bateram com a voz da Cida.
-3. A Cida, presa no elevador.
-4. Regra quatro: ela não entra na luz.
-5. PEDRO: Eu vou buscar ela.
-6. Porta de serviço. Lanterna na frente.
-7. PEDRO: Desliga a lanterna. Vem no escuro.
-8. PEDRO: Não fui eu!
-9. A luz subiu um degrau. A voz recuou um.
-10. CIDA: Tô aqui! Mostra a luz!
-11. A porta só abre com a chave. E a chave fica lá embaixo.
-12. Passos subindo. Com uma luz.
-13. LAURO: Calma. Quem tá na luz é gente.
-14. No celular dele, as mensagens enviadas. O aviso era dele.
-15. LAURO: Eu sei quem bate. É o Eco do Solar.
-16. LAURO: Meu pai enfrentava sozinho. Hoje não.
-17. Mensagem pra todos. Do mesmo número.
-18. Uma janela.
-19. Doze.
-20. O prédio inteiro.
-21. O gerador voltou. E a porta do elevador abriu.
-22. CIDA: Você não disse o seu nome, né?
-23. PEDRO: Nem um pedacinho!
-24. E o Seu Lauro sorriu. Pela primeira vez.
-25. Às cinco e quarenta e oito, o Solar inteiro viu o sol junto.
-26. Leia sempre o aviso do prédio. Pode ser de quem cuida de você. Fim. Segue @mundoemhistorias pras histórias novas.
+1. Amanhã eu pego o microfone. No casamento dela.
+2. Ela vendeu minha receita.
+3. O bolo da noiva tem o meu cravo.
+4. A escolha: a verdade.
+5. DAVI: Amanhã eu te levo. Táxi não precisa.
+6. TATI: E se eu travar no microfone? DAVI: Eu derrubo uma bandeja.
+7. ROSE: Cabelo é presente. E levanta esse queixo.
+8. Batom da minha mãe. Ainda cheiroso.
+9. Vestido azul. Sandália colada. Cabeça erguida.
+10. Quatro da tarde. Mesa um, do lado da noiva.
+11. A Vanessa me viu. E parou no meio do salão.
+12. Aí chegou o bolo. Com o meu cravo.
+13. TATI: Me dá o microfone.
+14. Silêncio.
+15. VANESSA: Espera. Deixa eu falar primeiro.
+16. VANESSA: Esse bolo é da Tati. Eu vendi a receita dela.
+17. VANESSA: A confeitaria tem duas letras. Volta pra ela?
+18. TATI: Dez anos calada. E ela falou primeiro.
+19. TATI: E vocês vieram comigo: curtida, um real. Comentário, cinco. Compartilhar, vinte.
+20. Na última parte: mais R$ 3. Tenho R$ 14!
+21. KEL: O resto é da gente. Meta batida!
+22. DAVI: Me concede essa dança?
+23. Fui linda até sábado. E sócia pra sempre. Fim. Comenta sua parte favorita e segue @mundoemhistorias pras histórias novas.
 
 Legenda:
 ```
-FINAL: quem mandou o aviso do prédio era o porteiro… e ele sabia quem estava batendo. 🔦
-Apagão às 21h07 · Parte 3 · FINAL
+FINAL: no casamento da minha ex-melhor amiga, eu ia pegar o microfone… e ela falou primeiro. 🎂
+Linda Até Sábado · Parte 5 · FINAL
+
+Aqui VOCÊ ajudou a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉) · R$ 14 de vocês + Rose, Kel e Davi = META BATIDA 💜
 
 Qual foi a sua parte favorita? 👇
 
-Manda pra quem sempre lê os avisos do condomínio 💛
+Manda pra quem precisa de um final feliz hoje 💛
 
 Segue @mundoemhistorias: vem aí histórias novas de uma parte só
 
-#suspense #apagao #finalfeliz
+#amizade #casamento #finalfeliz
 ```
 
 ## Elenco e vozes (travados)
-
-VOCÊ (narrador, não aparece) piper:cadu 1.0 · Pedrinho kokoro:pm_alex 1.08 · Dona Cida kokoro:pf_dora 0.94 · Seu Lauro kokoro:pm_santa 0.95.
-
-## Calendário 2D (próximos dias)
-
-| Data | 11:52 | 14:52 | 17:52 |
-|---|---|---|---|
-| sex 18/12 | Linda P5 FINAL | — | Téo Explica (fora) |
-| sáb 19/12 | Civilização | Conto | Ponte P5 FINAL |
-| dom 20/12 | Especial (low-poly) | — | Shopping P2 FINAL |
-| qua 23/12 | — | Conto | E se…? |
-| qui 24/12 | — | — | Explicativo |
-| sex 25/12 | Civilização | — | Téo Explica (fora) |
-| sáb 26/12 | Explicativo | Conto | Civilização |
-| dom 27/12 | Especial | — | E se…? |
+TATI mulher_lenco_avental kokoro:pf_dora 1.0/1.0 · VANESSA mulher_vestido_roxo kokoro:mix pf_dora*0.85+pm_alex*0.15 1.06 · ROSE cabeleireira pf_dora 0.92/0.94 · KEL vendedora pf_dora 1.08/1.06 · DAVI garcom piper:faber 1.0/1.0

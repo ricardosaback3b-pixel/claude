@@ -19,7 +19,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Júnior** (JUNIOR): desenho `garoto_gorro_preto`, voz `kokoro:pm_alex` pitch 1.12 speed 1.06
 - **Marina** (MARINA): desenho `moca_loira`, voz `kokoro:pf_dora` pitch 1.02 speed 1.0
 
-## Apagão às 21h07 (`apagao-as-21h07`) — estilo `cartela`, ativa
+## Apagão às 21h07 (`apagao-as-21h07`) — estilo `cartela`, encerrada
 - **Você** (VOCE): desenho `homem_camiseta_amarela`, voz `piper:cadu` pitch 1.0 speed 1.02
 - **Pedrinho** (PEDRO): desenho `menino_camiseta_amarela`, voz `kokoro:pm_alex` pitch 1.08 speed 1.06
 - **Dona Cida** (CIDA): desenho `vovo`, voz `kokoro:pf_dora` pitch 0.94 speed 0.9

@@ -22,8 +22,9 @@
   "em_breve": {
     "cartaz": true,
     "obs": "parte de série: cartaz EM BREVE normal com 'PARTE 5 · FINAL'",
-    "postado_em": "pendente",
-    "imagem": "videos/linda-ate-sabado/embreve5.jpg"
+    "postado_em": "2026-12-18T07:20:00-03:00",
+    "imagem": "videos/linda-ate-sabado/embreve5.jpg",
+    "media_id": "17922712191516399"
   },
   "instrucoes_estacoes": "PARTE FINAL RÁPIDA: Produção, Controle de qualidade e Publicação seguem a seção 'Partes finais rápidas das séries' do AGENTE.md POR CIMA dos textos das tarefas (sem votação nova; NADA de 'Comenta PARTE N+1' nem próxima parte; última frase = fecho + Fim. + convite a seguir; capa Parte N · FINAL)",
   "observacao": "PARTE FINAL RÁPIDA (dono 11/12): Linda termina na P5 (P6 apagada; parte_final = 5). Na história: sexta (FALTA 1 DIA) e o casamento no sábado 16h. Voto da P4 (VERDADE x FESTA): 0 votos → padrão A VERDADE (ANTERIORMENTE diz só 'A escolha: a verdade', sem %; V6). Saldo REAL (tools/meta.py / Windsor): R$ 14 (ganho da P4: R$ 3). Produção: se o saldo mudar até 11:52, refaça com tools/meta.py e troque o texto da cena 20 e a barra; nunca invente. Regra sem dinheiro (5/12): táxi vira carona do Davi, cabelo é presente da Rose, batom da mãe; nada de falta nem culpa do público. Final feliz da bíblia: a Vanessa assume no microfone que a receita é da Tati e convida para sócia; Rose, Kel e Davi completam o que falta (barra META BATIDA); dança com o Davi. Elenco travado (TATI pf_dora 1.0; VANESSA mix 1.06; ROSE pf_dora 0.92/0.94; KEL pf_dora 1.08/1.06; DAVI piper:faber); nenhum personagem novo. Cena 'teatro' = salão da festa.",

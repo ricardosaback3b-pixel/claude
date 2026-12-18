@@ -1,7 +1,7 @@
 {
  "data": "2026-12-18",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-18T00:55:00Z",
  "horario": "11:52",
  "historia": "linda-ate-sabado",
@@ -893,5 +893,13 @@
   },
   "motivo": "banner + rosto + fala em 0,0 s; gancho pessoal com prazo; placar e objetos a cada 2–3 cenas (V1 corrigido); virada forte com final feliz; envio só pela legenda 'Manda pra quem precisa de um final feliz' (e=1)"
  },
- "qc_rodadas": 1
+ "qc_rodadas": 1,
+ "publicado": {
+  "versao": "A",
+  "placar": "sem votação (parte final; P4 0 votos → padrão A VERDADE)",
+  "media_id": "18161823223597268",
+  "primeiro_comentario_id": "17889202530564219",
+  "em": "2026-12-18T11:56:00-03:00",
+  "usou_video_da_fabrica": true
+ }
 }

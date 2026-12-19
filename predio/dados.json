@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T15:48:12Z",
+ "at": "2026-12-19T00:50:12Z",
  "triggers": [
   {
    "name": "Morning brief",
@@ -416,22 +416,22 @@
   },
   {
    "ts": "2026-12-13T20:55:23+00:00",
-   "views": 188,
+   "views": 189,
    "cap": "FINAL: eu contei a verdade antes da última parada. 🚌💌"
   },
   {
    "ts": "2026-12-13T18:09:52+00:00",
-   "views": 1335,
+   "views": 1337,
    "cap": "A Muralha da China foi colada com… arroz? 🍚🧱"
   },
   {
    "ts": "2026-12-13T16:59:16+00:00",
-   "views": 199,
+   "views": 205,
    "cap": "Bastidores: o prédio onde nascem as histórias do canal 🏢"
   },
   {
    "ts": "2026-12-13T14:54:08+00:00",
-   "views": 1193,
+   "views": 1194,
    "cap": "A Grande Muralha foi colada com… arroz? 🍚🧱"
   },
   {
@@ -475,8 +475,13 @@
    "cap": "Cidade Dividida · Parte 2 🧱"
   },
   {
+   "ts": "2026-12-18T20:54:11+00:00",
+   "views": 157,
+   "cap": "Os 2 motores apagaram a 10 km de altura… e o avião não caiu? ✈️"
+  },
+  {
    "ts": "2026-12-18T14:55:26+00:00",
-   "views": 84,
+   "views": 115,
    "cap": "FINAL: no casamento da minha ex-melhor amiga, eu ia pegar o microfone… e ela falou primeiro. 🎂"
   },
   {
@@ -542,15 +547,21 @@
   },
   {
    "ts": "2026-12-17T00:58:17Z",
-   "views": 415,
+   "views": 574,
    "dur": 65.707,
-   "avg": 14.02
+   "avg": 18.2
+  },
+  {
+   "ts": "2026-12-18T21:03:03Z",
+   "views": 86,
+   "dur": 51.414,
+   "avg": 10.71
   },
   {
    "ts": "2026-12-18T01:02:40Z",
-   "views": 85,
+   "views": 154,
    "dur": 58.339,
-   "avg": 13.01
+   "avg": 10.64
   }
  ]
 }

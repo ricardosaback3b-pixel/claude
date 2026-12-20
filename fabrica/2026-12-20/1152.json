@@ -1,7 +1,7 @@
 {
  "data": "2026-12-20",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-20T12:05:24Z",
  "criado_por": "Produção 20/12 8:52 (ficha não existia: o Planejamento de 19/12 não gravou; criada pelo calendário: dom 11:52 = especial low-poly)",
  "horario": "11:52",
@@ -108,5 +108,12 @@
    "final_e_envio": 2
   },
   "motivo": "Abre com a tartaruga adulta + 'ELA VOLTOU 25 ANOS DEPOIS' e fala em 0,0 s; erro concreto (luz x lua) com etiquetas; virada da Nina apagando a luz; final emocional com frases-martelo e 'Manda pra quem nunca esquece quem ajudou'. Ritmo 1: trecho 16–20 s de mar com cartão fica mais parado."
+ },
+ "publicado": {
+  "versao": "unica",
+  "media_id": "18034153892692429",
+  "primeiro_comentario_id": "18223674304359928",
+  "quando": "2026-12-20 11:5x (Brasília)",
+  "placar": null
  }
 }

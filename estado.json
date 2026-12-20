@@ -705,7 +705,9 @@
      "obs": "estilo especial da semana: LOW-POLY (alternância; 13/12 foi Minecraft)",
      "ficha": "fabrica/2026-12-20/1152.json",
      "subtipo": "especial",
-     "skill": "low-poly"
+     "skill": "low-poly",
+     "publicado": true,
+     "media_id": "18034153892692429"
     },
     "17:52": {
      "historia": "trancado-no-shopping",

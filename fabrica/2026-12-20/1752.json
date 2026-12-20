@@ -1,7 +1,7 @@
 {
  "data": "2026-12-20",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-20T18:00:00Z",
  "criado_por": "Produção 20/12 14:52 (ficha não existia: o Planejamento de 19/12 não gravou; criada pelo calendário: dom 17:52 = Trancado no Shopping P2 FINAL)",
  "horario": "17:52",
@@ -122,5 +122,9 @@
   },
   "motivo": "a) banner + rosto em close + fala em 0,0 s; b) número concreto e mistério, mas pouco pessoal e depende um pouco da P1; c) objeto novo a cada cena, cortes 2–4 s; d) pergunta 'de onde o Jorge fala?' + placar; e) virada do Jorge, final feliz e 'Manda pra quem tem entrevista de emprego essa semana'"
  },
- "viral_predictor": "nota própria 9/10 (Higgsfield indisponível)"
+ "viral_predictor": "nota própria 9/10 (Higgsfield indisponível)",
+ "versao_escolhida": "unica",
+ "placar": "sem votação (parte final)",
+ "media_id": "18124432607096435",
+ "primeiro_comentario_id": "17919786243591096"
 }

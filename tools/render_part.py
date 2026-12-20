@@ -93,6 +93,8 @@ def checar_catalogos(story):
     import sprites
     estilos = set()
     for ref, spec in story.get("personagens", {}).items():
+        if not isinstance(spec, dict):
+            continue  # especiais (low-poly/Minecraft) descrevem personagens em texto, sem sprite 2D
         nome = spec.get("sprite")
         if not nome:
             sys.exit(f"ERRO: o personagem {ref} não usa um desenho dos catálogos do dono (falta 'sprite'). "

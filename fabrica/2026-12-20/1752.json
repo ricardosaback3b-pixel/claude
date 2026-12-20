@@ -1,7 +1,7 @@
 {
  "data": "2026-12-20",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-20T18:00:00Z",
  "criado_por": "Produção 20/12 14:52 (ficha não existia: o Planejamento de 19/12 não gravou; criada pelo calendário: dom 17:52 = Trancado no Shopping P2 FINAL)",
  "horario": "17:52",
@@ -28,7 +28,7 @@
   "duracao": "~3 s (3 cenas, hold -0.5), logo depois do gancho",
   "v6": "menos de 5 votos: só o fato da escolha, sem %"
  },
- "contexto_antes_do_pedido": "ok, sem pedido (parte final); só o convite a seguir na última frase (~59 s de 65,2 s)",
+ "contexto_antes_do_pedido": "ok, sem pedido (parte final); só convite a seguir em ~59 s de 65,2 s",
  "regras_virais": {
   "1": "gancho de 1 frase com fato novo ('Doze câmeras no shopping. E o Jorge não aparece em nenhuma.') + banner JORGE: 0 CÂMERAS + rosto em close em 0,0 s",
   "2": "ninguém apresentado com currículo",
@@ -41,11 +41,13 @@
   "R4": "perigo no Nando (bateria 1%)"
  },
  "estilo_v1_v7": {
-  "V1": "etiquetas/objetos: 12 CÂMERAS · JORGE EM 0, BATERIA 1%, CHAVE VERMELHA, NANDO FORA DO ELEVADOR, LANTERNA 3º PISO, CAM 07 JOALHERIA, REC, SALINHA SEM CÂMERA, FUNCIONÁRIO DO MÊS 2011, RÁDIO ANTIGO, POLÍCIA ESPERANDO, SEU VÍDEO, carta ENTREVISTA 08:00, TERNO INTEIRO, MÃE RESPONDEU 08:31, FUNCIONÁRIO DO MÊS 2026",
-  "V2": "placar azul igual à P1, 00:03 → 06:00 PORTAS ABERTAS → 08:00 ENTREVISTA",
-  "V3": "martelos 'Seis horas.' / 'Polícia na porta.'",
-  "V4": "terno inteiro, mensagem da mãe respondida, crachá de volta",
-  "V5_V6_V7": "não se aplicam (parte final sem votação nova; V6 só o fato da escolha)"
+  "V1": "ok (objeto/etiqueta em todas as cenas)",
+  "V2": "ok (placar 00:03·PORTAS EM 5H57 → 06:00·PORTAS ABERTAS → 08:00·ENTREVISTA)",
+  "V3": "ok ('Seis horas.' / 'Polícia na porta.')",
+  "V4": "ok (terno inteiro, mãe respondeu 08:31, crachá de volta)",
+  "V5": "não se aplica (sem votação/META)",
+  "V6": "ok (só o fato da escolha, <5 votos)",
+  "V7": "não se aplica (sem votação nova)"
  },
  "v14": "faixa O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO de 59,8 a 62,3 s, antes do cartão FIM (sem balão no começo)",
  "faixa_final": true,
@@ -68,5 +70,57 @@
   "Viral Predictor ainda não rodado (fica com o Controle de qualidade antes de aprovar).",
   "Aprendizados: o recap logo depois do gancho é suspeito de derrubar a retenção; mantido curto (~3 s) porque é regra do dono."
  ],
- "produzido_em": "2026-12-20T15:20:00-03:00"
+ "produzido_em": "2026-12-20T15:20:00-03:00",
+ "controle_qualidade": {
+  "revisado_em": "2026-12-20T16:40:00-03:00",
+  "checado": [
+   "ficha x calendário (dom 20/12 17:52 = Trancado no Shopping P2 FINAL) ok",
+   "sem cartaz embreve2 (não saiu); capa2 'TRANCADO NO SHOPPING · PARTE 2 · FINAL' ok",
+   "personagens == personagens_travados == elencos_travados (VOCE homem_barba_gravata piper:jeff, JORGE seguranca kokoro:pm_santa, NANDO entregador kokoro:pm_alex, MAE enfermeira kokoro:pf_dora)",
+   "coerência com P1 e bíblia: padrão A ESCADA (0 votos), final planejado do Jorge, final feliz",
+   "ffprobe 1080x1920, 65,2 s, com áudio; silencedetect sem silêncio >1,2 s",
+   "23 cenas, cortes a cada 1,3–4,5 s (último plano 54,7–62,2 s com zoom), câmera em movimento",
+   "folha de quadros: cenários do shopping (provador, elevador, escada de serviço, central de câmeras, subsolo, rua em frente ao amanhecer, administração, hospital da mãe), etiquetas/placar legíveis",
+   "preparar.py ok (aviso 163 palavras, aceitável na parte final)",
+   "checar_catalogos ok (corrigido para ignorar personagens em texto dos especiais low-poly/Minecraft)",
+   "links raw do vídeo e da capa 200",
+   "legenda: FINAL na linha 1, Manda pra quem..., sem 'amanhã'/24h, sem dizer que ninguém votou"
+  ],
+  "observacoes": "Gancho de 0,0 a 3,8 s (frase de 2 partes) antes do ANTERIORMENTE: um pouco acima do ~1,5 s ideal, aceito por ser a 1ª frase com banner e rosto. Etiqueta FUNCIONÁRIO DO MÊS 2011 encosta na marca @mundoemhistorias (~34 s), legível."
+ },
+ "anteriormente_ok": "ok: 3,8–7,0 s, 3 cenas sépia com faixa ANTERIORMENTE (provador, Nando no elevador, escada), fatos certos da P1; V6 só o fato da escolha (0 votos)",
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (placar fixo)",
+  "5": "ok (CAM 07, seu vídeo, carta da entrevista)",
+  "6": "ok (virada do Jorge → final feliz)",
+  "7": "ok (parte final: Fim + seguir, sem Parte 3)",
+  "8": "ok",
+  "9": "ok (rosto em close + banner + fala em 0,0 s; ANTERIORMENTE depois)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok (banner CENTRAL DE CÂMERAS · JORGE: 0 CÂMERAS)",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok (Nando, bateria 1%)",
+  "R5": "não se aplica (parte final sem votação)",
+  "R6": "ok (65,2 s com ANTERIORMENTE)",
+  "R7": "não se aplica (série em andamento, já POV)",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a": 2,
+   "b": 1,
+   "c": 2,
+   "d": 2,
+   "e": 2
+  },
+  "motivo": "a) banner + rosto em close + fala em 0,0 s; b) número concreto e mistério, mas pouco pessoal e depende um pouco da P1; c) objeto novo a cada cena, cortes 2–4 s; d) pergunta 'de onde o Jorge fala?' + placar; e) virada do Jorge, final feliz e 'Manda pra quem tem entrevista de emprego essa semana'"
+ },
+ "viral_predictor": "nota própria 9/10 (Higgsfield indisponível)"
 }

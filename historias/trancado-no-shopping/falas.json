@@ -125,6 +125,123 @@
     "personagem": "VOCE",
     "texto": "Escada, perto do Nando, ou duto, no escuro? Comenta uma palavra: *ESCADA ou DUTO*."
    }
+  ],
+  "2": [
+   {
+    "cena": 1,
+    "personagem": "VOCE",
+    "texto": "Doze câmeras no shopping. *E o Jorge não aparece em nenhuma*."
+   },
+   {
+    "cena": 2,
+    "personagem": "VOCE",
+    "texto": "Você acordou *trancado no provador*."
+   },
+   {
+    "cena": 3,
+    "personagem": "VOCE",
+    "texto": "O Nando, *preso no elevador*."
+   },
+   {
+    "cena": 4,
+    "personagem": "VOCE",
+    "texto": "Vocês escolheram *a escada*."
+   },
+   {
+    "cena": 5,
+    "personagem": "VOCE",
+    "texto": "Você desceu no escuro. *Até a porta do elevador*."
+   },
+   {
+    "cena": 6,
+    "personagem": "NANDO",
+    "texto": "Tem alguém aí? *Me tira daqui!*"
+   },
+   {
+    "cena": 7,
+    "personagem": "JORGE",
+    "texto": "Chave vermelha. *Gira pra esquerda*."
+   },
+   {
+    "cena": 8,
+    "personagem": "NANDO",
+    "texto": "Valeu, cara. *Valeu mesmo*."
+   },
+   {
+    "cena": 9,
+    "personagem": "VOCE",
+    "texto": "Aí uma lanterna *virou pro lado de vocês*."
+   },
+   {
+    "cena": 10,
+    "personagem": "VOCE",
+    "texto": "Na central, o homem de capuz. *Esvaziando a joalheria*."
+   },
+   {
+    "cena": 11,
+    "personagem": "VOCE",
+    "texto": "Você *apertou gravar*."
+   },
+   {
+    "cena": 12,
+    "personagem": "NANDO",
+    "texto": "Se ele não tá nas câmeras… *de onde ele fala?*"
+   },
+   {
+    "cena": 13,
+    "personagem": "JORGE",
+    "texto": "Do subsolo. *Desce que eu explico*."
+   },
+   {
+    "cena": 14,
+    "personagem": "JORGE",
+    "texto": "Aposentei faz três anos. *Nunca devolvi o rádio*."
+   },
+   {
+    "cena": 15,
+    "personagem": "JORGE",
+    "texto": "Moro aqui na frente. *A polícia já sabe*."
+   },
+   {
+    "cena": 16,
+    "personagem": "VOCE",
+    "texto": "*Seis horas.*"
+   },
+   {
+    "cena": 17,
+    "personagem": "VOCE",
+    "texto": "*Polícia na porta.*"
+   },
+   {
+    "cena": 18,
+    "personagem": "VOCE",
+    "texto": "E o seu vídeo *mostrava o rosto dele*."
+   },
+   {
+    "cena": 19,
+    "personagem": "VOCE",
+    "texto": "Vocês três saíram juntos. *Pela porta da frente*."
+   },
+   {
+    "cena": 20,
+    "personagem": "VOCE",
+    "texto": "Às oito, a entrevista era *na administração do próprio shopping*."
+   },
+   {
+    "cena": 21,
+    "personagem": "VOCE",
+    "texto": "A gerente só disse: *você já começou*."
+   },
+   {
+    "cena": 22,
+    "personagem": "MAE",
+    "texto": "Eu sabia, filho. *Eu sabia*."
+   },
+   {
+    "cena": 23,
+    "personagem": "VOCE",
+    "texto": "E o Jorge ganhou o crachá de volta. *Funcionário do mês, de novo.* Fim. Segue @mundoemhistorias pras histórias novas."
+   }
   ]
  }
 }

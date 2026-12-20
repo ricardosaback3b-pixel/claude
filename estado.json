@@ -713,7 +713,9 @@
      "historia": "trancado-no-shopping",
      "parte": 2,
      "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
-     "final": true
+     "final": true,
+     "ficha": "fabrica/2026-12-20/1752.json",
+     "produzido": true
     },
     "21:52": {
      "historia": "teo-3d",

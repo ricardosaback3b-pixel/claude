@@ -207,7 +207,7 @@ def salvar_elencos():
         el = {"slug": h["slug"], "titulo": h["titulo"], "estilo": h.get("estilo"), "narrador": h.get("narrador"),
               "status": h.get("status"),
               "personagens": {r: {k: v.get(k) for k in ("nome", "sprite", "escuro", "voz", "pitch", "speed")}
-                              for r, v in pers.items()}}
+                              for r, v in pers.items() if isinstance(v, dict)}}
         d = os.path.dirname(f)
         _save(os.path.join(d, "elenco.json"), el)
         fp = os.path.join(d, "falas.json")

@@ -1,0 +1,72 @@
+{
+ "data": "2026-12-20",
+ "fuso": "America/Sao_Paulo",
+ "status": "produzido",
+ "criado_em": "2026-12-20T18:00:00Z",
+ "criado_por": "Produção 20/12 14:52 (ficha não existia: o Planejamento de 19/12 não gravou; criada pelo calendário: dom 17:52 = Trancado no Shopping P2 FINAL)",
+ "horario": "17:52",
+ "historia": "trancado-no-shopping",
+ "titulo": "Trancado no Shopping",
+ "parte": 2,
+ "votacao": false,
+ "tipo": "votacao",
+ "final": true,
+ "estilo": "cartela",
+ "pov": true,
+ "versao_padrao": "unica",
+ "instrucoes_estacoes": "PARTE FINAL RÁPIDA: Produção, Controle de qualidade e Publicação seguem a seção 'Partes finais rápidas das séries' do AGENTE.md POR CIMA dos textos das tarefas (sem votação nova; NADA de 'Comenta PARTE N+1' nem próxima parte; última frase = fecho + Fim. + convite a seguir; capa Parte N · FINAL)",
+ "observacao": "PARTE FINAL RÁPIDA (calendário 20/12; dono 11/12). P1 publicada 11/12 (media 18083338700724999) → esta é a parte seguinte. P1 teve 0 votos → padrão A (ESCADA) → Final A da bíblia: vocês três saem pela porta da frente às 6h. Final planejado mantido: Jorge é o único funcionário que não aparece nas câmeras (segurança aposentado há 3 anos, mora em frente, nunca devolveu o rádio, vigia da salinha antiga do subsolo, funcionário do mês 2011). P3–P6 apagadas de historia.json; parte_final = 2. Elenco travado: VOCE piper:jeff 1.02, JORGE kokoro:pm_santa 0.93, NANDO kokoro:pm_alex 1.06, MAE kokoro:pf_dora 0.98; nenhum personagem novo (gerente e homem de capuz só por objeto/narração).",
+ "placar_parcial": "P1: 0 votos (só o comentário fixado da própria conta); padrão A = ESCADA. Nada para responder.",
+ "anteriormente": {
+  "ativo": true,
+  "cenas": [
+   "Você acordou trancado no provador.",
+   "O Nando, preso no elevador.",
+   "Vocês escolheram a escada."
+  ],
+  "filtro": "sépia + faixa ANTERIORMENTE",
+  "duracao": "~3 s (3 cenas, hold -0.5), logo depois do gancho",
+  "v6": "menos de 5 votos: só o fato da escolha, sem %"
+ },
+ "contexto_antes_do_pedido": "ok, sem pedido (parte final); só o convite a seguir na última frase (~59 s de 65,2 s)",
+ "regras_virais": {
+  "1": "gancho de 1 frase com fato novo ('Doze câmeras no shopping. E o Jorge não aparece em nenhuma.') + banner JORGE: 0 CÂMERAS + rosto em close em 0,0 s",
+  "2": "ninguém apresentado com currículo",
+  "4": "placar 00:03 · PORTAS EM 5H57 → 06:00 · PORTAS ABERTAS → 08:00 · ENTREVISTA",
+  "5": "celulares: CAM 07 joalheria, seu vídeo entregue à polícia; carta da entrevista",
+  "6_final_feliz": "virada = quem sabe mais (Jorge, aposentado, vigia do subsolo e já avisou a polícia) → final feliz",
+  "7": "sem Comenta PARTE 3: fecho + Fim. + seguir @mundoemhistorias",
+  "R2": "falas de 2–6 palavras",
+  "R3": "câmera sempre em movimento",
+  "R4": "perigo no Nando (bateria 1%)"
+ },
+ "estilo_v1_v7": {
+  "V1": "etiquetas/objetos: 12 CÂMERAS · JORGE EM 0, BATERIA 1%, CHAVE VERMELHA, NANDO FORA DO ELEVADOR, LANTERNA 3º PISO, CAM 07 JOALHERIA, REC, SALINHA SEM CÂMERA, FUNCIONÁRIO DO MÊS 2011, RÁDIO ANTIGO, POLÍCIA ESPERANDO, SEU VÍDEO, carta ENTREVISTA 08:00, TERNO INTEIRO, MÃE RESPONDEU 08:31, FUNCIONÁRIO DO MÊS 2026",
+  "V2": "placar azul igual à P1, 00:03 → 06:00 PORTAS ABERTAS → 08:00 ENTREVISTA",
+  "V3": "martelos 'Seis horas.' / 'Polícia na porta.'",
+  "V4": "terno inteiro, mensagem da mãe respondida, crachá de volta",
+  "V5_V6_V7": "não se aplicam (parte final sem votação nova; V6 só o fato da escolha)"
+ },
+ "v14": "faixa O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO de 59,8 a 62,3 s, antes do cartão FIM (sem balão no começo)",
+ "faixa_final": true,
+ "comentario_destaque": null,
+ "versoes": {
+  "unica": {
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/trancado-no-shopping/parte2.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/trancado-no-shopping/capa2.jpg",
+   "legenda": "FINAL: o segurança que guiou você a noite toda não aparecia em nenhuma câmera… e tinha um motivo. 🔦\nTrancado no Shopping · Parte 2 · FINAL\n\nVocês escolheram a ESCADA, e o Nando saiu inteiro.\n\nQual foi o momento que mais te prendeu? 👇\n\nManda pra quem tem entrevista de emprego essa semana 💛\n\nSegue @mundoemhistorias: vem aí histórias novas de uma parte só\n\n#suspense #historiacurta #finalfeliz",
+   "duracao": 65.2,
+   "cenas": 23,
+   "palavras": 163,
+   "roteiro": "Doze câmeras no shopping. E o Jorge não aparece em nenhuma.\nVocê acordou trancado no provador.\nO Nando, preso no elevador.\nVocês escolheram a escada.\nVocê desceu no escuro. Até a porta do elevador.\nNANDO: Tem alguém aí? Me tira daqui!\nJORGE: Chave vermelha. Gira pra esquerda.\nNANDO: Valeu, cara. Valeu mesmo.\nAí uma lanterna virou pro lado de vocês.\nNa central, o homem de capuz. Esvaziando a joalheria.\nVocê apertou gravar.\nNANDO: Se ele não tá nas câmeras… de onde ele fala?\nJORGE: Do subsolo. Desce que eu explico.\nJORGE: Aposentei faz três anos. Nunca devolvi o rádio.\nJORGE: Moro aqui na frente. A polícia já sabe.\nSeis horas.\nPolícia na porta.\nE o seu vídeo mostrava o rosto dele.\nVocês três saíram juntos. Pela porta da frente.\nÀs oito, a entrevista era na administração do próprio shopping.\nA gerente só disse: você já começou.\nMAE: Eu sabia, filho. Eu sabia.\nE o Jorge ganhou o crachá de volta. Funcionário do mês, de novo. Fim. Segue @mundoemhistorias pras histórias novas."
+  }
+ },
+ "problemas": [
+  "Ficha criada pela Produção: o Planejamento de 19/12 não gravou a ficha (nem cartaz EM BREVE registrado). Calendário de 19/12 (civilização, conto, Ponte P5 FINAL) também está sem fichas: confira se a Ponte P5 saiu.",
+  "163 palavras (abaixo de 190), 23 cenas, 65,2 s: dentro dos 55–75 s da parte final.",
+  "tools/preparar.py quebrava por personagens em texto da A Luz do Quiosque (especial); corrigido para ignorar entradas que não são dicionário.",
+  "Viral Predictor ainda não rodado (fica com o Controle de qualidade antes de aprovar).",
+  "Aprendizados: o recap logo depois do gancho é suspeito de derrubar a retenção; mantido curto (~3 s) porque é regra do dono."
+ ],
+ "produzido_em": "2026-12-20T15:20:00-03:00"
+}

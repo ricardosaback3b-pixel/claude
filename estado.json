@@ -700,9 +700,12 @@
    },
    "2026-12-20": {
     "11:52": {
-     "historia": "especial",
+     "historia": "a-luz-do-quiosque",
      "parte": 1,
-     "obs": "estilo especial da semana: LOW-POLY (alternância; 13/12 foi Minecraft)"
+     "obs": "estilo especial da semana: LOW-POLY (alternância; 13/12 foi Minecraft)",
+     "ficha": "fabrica/2026-12-20/1152.json",
+     "subtipo": "especial",
+     "skill": "low-poly"
     },
     "17:52": {
      "historia": "trancado-no-shopping",
@@ -1010,6 +1013,14 @@
     "horario": "11:52",
     "skill": "minecraft",
     "tema": "argamassa de cal com arroz grudento da Grande Muralha"
+   },
+   {
+    "slug": "a-luz-do-quiosque",
+    "titulo": "A Luz do Quiosque",
+    "data": "2026-12-20",
+    "horario": "11:52",
+    "skill": "low-poly",
+    "tema": "filhote de tartaruga desorientado pela luz do quiosque; 25 anos depois volta à mesma praia"
    }
   ],
   "vozes": {
@@ -1018,9 +1029,9 @@
    "especial": "kokoro:pm_santa"
   },
   "elenco": {
-   "especial": "Minecraft: sem apresentador na tela (só a construção em blocos e o narrador fora de cena, kokoro:pm_santa). Low-poly: definir na 1ª vez.",
+   "especial": "Minecraft: o Téo em blocos narra (fabrica/kits/teo_blocos.js). Low-poly (desde 20/12/2026, 'A Luz do Quiosque'): SEM apresentador na tela; narrador fora de cena kokoro:pm_santa; personagens próprios de cada história em caixas low-poly do kit; legendas amarelas Inter Bold com contorno preto em 2–3 palavras minúsculas, texto do gancho/cartões em Inter Bold branco+amarelo; praia/cenário noturno com lua. Repetir esse padrão em todo low-poly.",
    "e_se": "desde 16/12/2026 (dono, print da Cidade Dividida: \"Quero nesse estilo\"): motor 3d/ MODELO 2, TEO_R6 protagonista e narrador; outras pessoas = elenco CharR6; PROIBIDO o makeHuman do zach-d-films. Ver AGENTE.md > \"E se…? com o Téo no MODELO 2\"."
   },
-  "proximo_especial": "low-poly (20/12)"
+  "proximo_especial": "minecraft (27/12)"
  }
 }

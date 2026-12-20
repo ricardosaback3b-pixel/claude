@@ -1,0 +1,21 @@
+{
+ "slug": "a-luz-do-quiosque",
+ "titulo": "A Luz do Quiosque",
+ "tipo": "unica",
+ "subtipo": "especial",
+ "skill": "low-poly",
+ "partes": [
+  {
+   "parte": 1,
+   "data": "2026-12-20",
+   "horario": "11:52",
+   "ficha": "fabrica/2026-12-20/1152.json"
+  }
+ ],
+ "personagens": {
+  "Nina": "menina de 8 anos (low-poly): camiseta amarela, short azul, chinelo vermelho, cabelo preto em rabo com elástico vermelho, pele morena; adulta = mesma roupa e cabelo, 1,45x maior",
+  "tartaruguinha": "filhote escuro",
+  "tartaruga": "tartaruga marinha adulta, casco marrom com placas, pele verde-acinzentada"
+ },
+ "voz": "narrador kokoro:pm_santa"
+}

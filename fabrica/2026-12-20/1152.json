@@ -1,0 +1,79 @@
+{
+ "data": "2026-12-20",
+ "fuso": "America/Sao_Paulo",
+ "status": "produzido",
+ "criado_em": "2026-12-20T12:05:24Z",
+ "criado_por": "Produção 20/12 8:52 (ficha não existia: o Planejamento de 19/12 não gravou; criada pelo calendário: dom 11:52 = especial low-poly)",
+ "horario": "11:52",
+ "historia": "a-luz-do-quiosque",
+ "titulo": "A Luz do Quiosque",
+ "parte": 1,
+ "votacao": false,
+ "tipo": "unica",
+ "subtipo": "especial",
+ "skill": "low-poly",
+ "final": true,
+ "versao_padrao": "unica",
+ "em_breve": {
+  "pulado": "formato de uma parte só: sem cartaz EM BREVE; o story NOVO! sai na publicação"
+ },
+ "instrucoes_estacoes": "FORMATO NOVO (especial): Produção, Controle de qualidade e Publicação seguem a seção 'Formatos novos dos horários 2D' do AGENTE.md POR CIMA dos textos das tarefas",
+ "observacao": "1º ESPECIAL LOW-POLY (alternância: 13/12 Minecraft → 20/12 low-poly). Micro-história original e leve com final feliz: filhote de tartaruga vai atrás da luz do quiosque; a Nina (8) desliga a luz; no escuro a filhote vira e vai sozinha ao mar; 25 anos depois o quiosque é da Nina, a luz fica apagada nas noites de desova e uma tartaruga enorme sobe bem na frente dela. Cena própria (praia à noite) em videos/a-luz-do-quiosque/proj/cena.html, nada da cena de exemplo do kit.",
+ "fontes": [
+  {
+   "fato": "filhotes usam a luz/o horizonte para achar o mar e a iluminação artificial pode desviar a rota",
+   "url": "https://catracalivre.com.br/noticias/tartarugas-marinhas-recem-nascidas-usam-sinais-de-luz-e-do-horizonte-para-encontrar-o-mar-e-iluminacao-artificial-pode-desviar-a-rota/"
+  },
+  {
+   "fato": "influência da iluminação artificial sobre filhotes (Projeto TAMAR, 1992)",
+   "url": "https://www.tamar.org.br/publicacoes_html/pdf/1992/1992_Influencia_da_Iluminacao_Artificial.pdf"
+  },
+  {
+   "fato": "fiscalização da iluminação da orla por prejudicar tartarugas (INEMA/ICMBio 2023)",
+   "url": "https://www.ba.gov.br/inema/2023/04/inema-e-icmbio-fiscalizam-iluminacao-da-orla-de-salvador-que-estaria-prejudicando-a-vida-das-tartarugas"
+  },
+  {
+   "fato": "fêmeas voltam para desovar perto da praia onde nasceram, depois de décadas até a maturidade",
+   "url": "https://oceanservice.noaa.gov/news/june15/sea-turtles.html"
+  },
+  {
+   "fato": "maturidade e retorno à praia natal (20–30+ anos conforme a espécie)",
+   "url": "https://www.seeturtles.org/adult-sea-turtles"
+  }
+ ],
+ "nota_fatos": "'25 anos' é da história (ficção); fica dentro da faixa de maturidade citada nas fontes. 'Talvez fosse a mesma' deixa claro que não se afirma que é a mesma tartaruga. A Nina NÃO carrega o filhote (o certo é deixar ir sozinho), só apaga a luz.",
+ "voz": "kokoro:pm_santa (voz fixa do Especial) via tts.py, speed 1.06; transcrição faster-whisper conferida (bate com o roteiro; 'vinte e cinco' lido certo)",
+ "musica": "piano do dono via tools/musica_fundo.py (abertura 2,5 s, depois baixinho) + mar sintetizado bem baixo, clique no interruptor (12,1 s e 23,5 s) e 'ding' no cartão 25 ANOS DEPOIS",
+ "estrutura_viral": "0,0 s: tartaruga grande saindo do mar + texto GRANDE 'ELA VOLTOU 25 ANOS DEPOIS' + fala de 1 frase (2,4 s) → erro concreto (vai atrás da luz) com etiquetas 'LUZ DO QUIOSQUE' / 'LUA NO MAR' → Nina apaga a luz (clique) → a filhote vira sozinha → cartão '25 ANOS DEPOIS' + ding → quiosque 'DA NINA', etiqueta 'NOITE DE DESOVA: LUZ APAGADA' → tartaruga enorme bem na frente dela → 'Talvez fosse a mesma. A Nina tem certeza que sim.'",
+ "testes": [
+  "especial low-poly com micro-história de bicho e salto de tempo (🧪)",
+  "abrir com a imagem do final (a tartaruga adulta) + texto do salto de tempo em 0,0 s (🧪)"
+ ],
+ "comentario_destaque": null,
+ "faixa_final": false,
+ "v14": "formato novo: V14 não listada para Especial; sem balão",
+ "contexto_antes_do_pedido": "ok, sem pedido no vídeo (só a história); convite a seguir só na legenda",
+ "regras_virais": "formato novo: regras de séries (relógio, ANTERIORMENTE, votação, R5–R7) não se aplicam; aplicado gancho de 1 frase em 0,0 s com texto grande e movimento, corte a cada ~1,5–2,5 s (15 planos), etiquetas com fato na imagem, câmera sempre em movimento",
+ "estilo_v1_v7": "V1 aplicado (luz do quiosque, lua no mar, placa 'DA NINA', interruptor, etiqueta da desova como objetos); V3 aplicado no fim ('Bem na frente dela.' / 'Talvez fosse a mesma.'); V4 aplicado (placa do quiosque trocando de dono, interruptor); V2, V5, V6, V7 não se aplicam (uma parte só, sem votação nem META)",
+ "anteriormente": "não se aplica (uma parte só)",
+ "duracao_alvo": "30–45 s (Especial)",
+ "versoes": {
+  "unica": {
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-luz-do-quiosque/a-luz-do-quiosque.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-luz-do-quiosque/capa.jpg",
+   "legenda": "Ela voltou pra praia onde nasceu. 25 anos depois. 🐢🌙\n\nNa noite em que nasceu, a tartaruguinha foi atrás da luz do quiosque, e não da lua no mar. A Nina, de 8 anos, desligou a luz.\n\nFilhotes de tartaruga marinha se guiam pelo horizonte mais claro, que é o mar; luz artificial na praia confunde o caminho. E as fêmeas voltam pra desovar perto de onde nasceram.\n\nManda pra quem nunca esquece quem ajudou 💛\nSegue @mundoemhistorias pra mais histórias assim.\n\n#tartarugamarinha #historias #lowpoly",
+   "duracao": 34.8,
+   "roteiro": "Ela voltou vinte e cinco anos depois. Na noite em que nasceu, essa tartaruguinha foi pro lado errado. Atrás da luz do quiosque. Não da lua no mar. A Nina, de oito anos, viu tudo. Correu e desligou a luz do pai. No escuro, a filhote virou. E foi sozinha até o mar. Tartaruga marinha volta pra desovar perto da praia onde nasceu. Hoje, o quiosque é da Nina. E nas noites de desova, a luz fica apagada. Nessa noite, uma tartaruga enorme saiu do mar. Bem na frente dela. Talvez fosse a mesma. A Nina tem certeza que sim.",
+   "skill": "low-poly",
+   "palavras": 100,
+   "planos": 15,
+   "resolucao": "1080x1920 30 fps, -14 LUFS"
+  }
+ },
+ "capa_texto": "A LUZ DO QUIOSQUE / ela voltou 25 anos depois",
+ "elenco_registrado": "estado.json > formatos > elenco > especial (low-poly)",
+ "problemas": [
+  "O Planejamento não criou as fichas de 19/12 nem de 20/12 (a pasta fabrica/2026-12-19 e 2026-12-20 não existiam às 8:52). Esta ficha foi criada pela Produção a partir do calendário (dom 11:52 = especial low-poly). Conferir também a ficha das 17:52 (Shopping P2 FINAL), que ainda não existe.",
+  "Ponto pequeno: no 1º segundo a lua fica atrás do fim da palavra 'DEPOIS' do texto do gancho (legível)."
+ ]
+}

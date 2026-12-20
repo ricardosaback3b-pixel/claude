@@ -1,7 +1,7 @@
 {
  "data": "2026-12-20",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-20T12:05:24Z",
  "criado_por": "Produção 20/12 8:52 (ficha não existia: o Planejamento de 19/12 não gravou; criada pelo calendário: dom 11:52 = especial low-poly)",
  "horario": "11:52",
@@ -54,7 +54,15 @@
  "v14": "formato novo: V14 não listada para Especial; sem balão",
  "contexto_antes_do_pedido": "ok, sem pedido no vídeo (só a história); convite a seguir só na legenda",
  "regras_virais": "formato novo: regras de séries (relógio, ANTERIORMENTE, votação, R5–R7) não se aplicam; aplicado gancho de 1 frase em 0,0 s com texto grande e movimento, corte a cada ~1,5–2,5 s (15 planos), etiquetas com fato na imagem, câmera sempre em movimento",
- "estilo_v1_v7": "V1 aplicado (luz do quiosque, lua no mar, placa 'DA NINA', interruptor, etiqueta da desova como objetos); V3 aplicado no fim ('Bem na frente dela.' / 'Talvez fosse a mesma.'); V4 aplicado (placa do quiosque trocando de dono, interruptor); V2, V5, V6, V7 não se aplicam (uma parte só, sem votação nem META)",
+ "estilo_v1_v7": {
+  "V1": "ok",
+  "V2": "não se aplica",
+  "V3": "ok",
+  "V4": "ok",
+  "V5": "não se aplica",
+  "V6": "não se aplica",
+  "V7": "não se aplica"
+ },
  "anteriormente": "não se aplica (uma parte só)",
  "duracao_alvo": "30–45 s (Especial)",
  "versoes": {
@@ -75,5 +83,30 @@
  "problemas": [
   "O Planejamento não criou as fichas de 19/12 nem de 20/12 (a pasta fabrica/2026-12-19 e 2026-12-20 não existiam às 8:52). Esta ficha foi criada pela Produção a partir do calendário (dom 11:52 = especial low-poly). Conferir também a ficha das 17:52 (Shopping P2 FINAL), que ainda não existe.",
   "Ponto pequeno: no 1º segundo a lua fica atrás do fim da palavra 'DEPOIS' do texto do gancho (legível)."
- ]
+ ],
+ "controle_qualidade": {
+  "quando": "2026-12-20 10:22 (Brasília)",
+  "formato": "Especial low-poly: conferido pela seção 'Formatos novos dos horários 2D' do AGENTE.md (regras de séries não se aplicam)",
+  "calendario": "ok: dom 20/12 11:52 = especial low-poly (estado.json)",
+  "tecnica": "1080x1920 30 fps, 34,8 s (alvo 30–45 s), áudio -14,8 LUFS, sem silêncio >0,7 s; links raw do vídeo e da capa = 200",
+  "voz_e_falas": "kokoro pm_santa (voz fixa do Especial); transcrição faster-whisper small bate frase a frase com o roteiro",
+  "fatos": "conferidos com as fontes da ficha (luz artificial desvia filhotes; fêmeas voltam à praia natal; 25 anos dentro da faixa de maturidade; 'talvez fosse a mesma' sem afirmar)",
+  "imagem": "folha de quadros a cada 1 s: sem preto/piscar, cena própria (praia à noite, quiosque, lua, mar), nada da cena de exemplo do kit; texto do gancho grande em 0–1,5 s (entra com pop), etiquetas 'LUZ DO QUIOSQUE', 'LUA NO MAR', placa 'DA NINA', 'NOITE DE DESOVA: LUZ APAGADA' legíveis; legendas amarelas do kit legíveis",
+  "observacoes_menores": "(1) no gancho, o 'S' de DEPOIS fica em cima da lua, mas continua legível; (2) a Nina adulta tem o mesmo visual/tamanho da Nina criança (estilização low-poly; a placa 'DA NINA' e o cartão '25 ANOS DEPOIS' deixam claro); (3) trecho 16–20 s só mar com o fato da desova, um pouco parado. Nada disso reprova."
+ },
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "anteriormente_ok": "não se aplica (uma parte só)",
+ "regras_virais_ok": "formato novo (Especial): regras de séries não se aplicam; gancho em 0,0 s com texto grande + fala + movimento ok; corte a cada ~1,5–2,5 s ok; legenda com 'Manda pra quem...' ok; capa só com o título",
+ "referencia_25_11_ok": "não se aplica (formato Especial)",
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "parada_do_dedo": 2,
+   "gancho": 2,
+   "virada": 2,
+   "ritmo_escalada": 1,
+   "final_e_envio": 2
+  },
+  "motivo": "Abre com a tartaruga adulta + 'ELA VOLTOU 25 ANOS DEPOIS' e fala em 0,0 s; erro concreto (luz x lua) com etiquetas; virada da Nina apagando a luz; final emocional com frases-martelo e 'Manda pra quem nunca esquece quem ajudou'. Ritmo 1: trecho 16–20 s de mar com cartão fica mais parado."
+ }
 }

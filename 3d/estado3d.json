@@ -502,6 +502,60 @@
         "postado_em": "2026-12-17T22:00:00-03:00",
         "video": "videos/teo3d/cidade-dividida-p3-tiktok.mp4"
       }
+    },
+    {
+      "historia": "toque-de-silencio",
+      "titulo": "Nessa cidade, quem faz barulho é levado",
+      "data": "2026-12-20",
+      "modelo": "2",
+      "serie_especial": "toque-de-silencio",
+      "parte": "1/3",
+      "status": "aprovado",
+      "video": "videos/teo3d/toque-de-silencio.mp4",
+      "capa": "videos/teo3d/toque-de-silencio-capa.jpg",
+      "legenda": "Toque de Silêncio · Parte 1 🎧\nChuta aí: pra onde o caminhão leva? 👀\n#historiacurta #animacao3d #nessacidade",
+      "titulo_tiktok": "Toque de Silêncio (Parte 1/3)",
+      "duracao": "57,7 s",
+      "gancho": "Nessa cidade, quem faz barulho depois das dez da noite é levado por um caminhão. (voz do Téo: créditos ElevenLabs acabaram — 59 caracteres sobrando)",
+      "composicao": "src/eps/Toque.tsx + src/eps/toque_parts.tsx (cidade de noite com tapete na rua, casas, postes, placas TOQUE DE SILÊNCIO 22h–6h, torre do relógio, quadro LEVADOS 37, portão da estrada com corrente, caminhão preto com antena de prato que gira, quarto do Téo com relógio digital, sofá e armário)",
+      "producao": "3d/ep_toque",
+      "bordao_sonoro": "3d/audio/toque-hic.wav (soluço original sintetizado, 4 batidas + eco às 22:00)",
+      "comentario_destaque": null,
+      "faixa_final": "tools/comentario_destaque.py final 2.5 s",
+      "skills": "video-making e remotion-best-practices não carregadas (economia); técnica seguida: folhas de stills antes do render, re-render só de trechos. Viral Predictor pela cópia do repositório (Higgsfield não conectada)",
+      "viral_predictor": {
+        "viral_probability": 64,
+        "fatores": {
+          "instagram_reels": {
+            "hook_strength": 68,
+            "novelty_score": 72,
+            "emotional_resonance": 62,
+            "visual_appeal": 66,
+            "timing_factor": 70
+          },
+          "tiktok": {
+            "first_3_seconds": 60,
+            "music_trend_fit": 40,
+            "comment_potential": 72,
+            "shareability": 50,
+            "completion_rate_estimate": 70
+          }
+        },
+        "fator_mais_fraco": "first_3_seconds (o 1º quadro é a antena em close já girando, mas o problema pessoal — soluço — só entra aos 5,3 s)",
+        "refeito": "antes do render final: as 2 frases extras ('ninguém viu quem dirige', 'pantufa/tapete') tinham empurrado o soluço para 10 s; voltaram para depois do 'faltam dez minutos' e o soluço voltou aos 5,3 s como no roteiro (~58 → 64)"
+      },
+      "qc": {
+        "referencias_ok": "57,7 s (54,9 s de fala + cartão 2,8 s; abaixo dos 60–70 s da série porque o roteiro do dono tem ~150 palavras — completei com 6 frases curtas do próprio doc: pantufa/tapete, LEVADOS 37, quem dirige, 'a gente fazia tudo junto', confete, faróis); 188 palavras = 3,4 palavras/s; ~44 planos = 1 corte a cada ~1,3 s; legenda de uma palavra (amarelo/vermelho); HUD relógio 21:50→22:00 (vermelho a partir de 21:59) + SOLUÇOS 1→4 ▲, LEVADOS 37 ▲, SAÍDA FECHADA ▼ com POF!; mapa da regra aos 3,8 s; virada visual em 32,2 s (56%) com flash, boom e câmera subindo até o portão; flash no HIC! das 22:00; cartão PARTE 1/3 · PARTE 2 TERÇA 21:52 + @mundoemhistorias",
+        "nota_viral": 9,
+        "estilo_ok": "Modelo 2; série Toque de Silêncio P1 (falas do roteiro, só 'Me escondi'→'Então me escondi', 'A antena virou'→'Aí, a antena virou', 'Faltam'→'E faltam', 'água'… por pronúncia; frases extras curtas tiradas do Visual fixo/pistas do doc); abertura DE PERTO e em movimento (antena girando) com a regra em 0,0 s; F1 cidade silenciosa reconhecível; F2 motor = caminhão do silêncio; F3: soluço + 10 min (5,3 s), pergunta 'pra onde leva?', Bia calada, virada fica para a P3; F8 portão fechado e antena que ouve espirro a 3 ruas mostrados; F9 respiração, água de cabeça pra baixo, armário; pistas: confete no cabelo da Bia, LEVADOS 37; humor leve (pantufas, molhou a cara, ATCHIM!); termina no gancho 'Segue pra ver a Parte 2' (exceção da série); nada do filme (nome, criatura, cena)",
+        "imagem": "folhas de stills revisadas 4 vezes antes do render (antena fora do quadro, câmeras dentro do armário maciço, travesseiro cobrindo os olhos, portão escuro, Bia fora do quadro, luz estourando a pele do Téo corrigidos); 2 olhos e 1 boca em todos; nada preto",
+        "personagens": "TEO_R6 e BIA (iguais ao registro); novos sem fala: PANT1–PANT4 (vizinhos de pantufa), caminhão do silêncio",
+        "vozes": "Piper faber 0.88 (Téo); gancho com a voz do Téo (ElevenLabs sem créditos: 59 caracteres); HIC! é som original",
+        "narracao": "transcrição do áudio final confere com o roteiro (Whisper escreve 'Saí da cidade' sem a interrogação, 'espio' por 'espirro', 'guieto', 'faroes' — leitura do Piper ok)",
+        "musica": "piano do dono via musica_fundo (abertura média 2,5 s, depois baixinho; música sozinha -44,6 LUFS); final -15,1 LUFS integrado; sem silêncio > 1,2 s",
+        "quadros_piscando_consertados": 2,
+        "problemas": "duração 57,7 s (pouco abaixo dos 60–70 s da série); créditos ElevenLabs acabaram; a cena de cabeça pra baixo é a menos legível"
+      }
     }
   ],
   "vozes": {
@@ -520,7 +574,8 @@
     "vicente": "Piper faber 0.88 + ffmpeg asetrate=22050*0.92,aresample=22050,atempo=1.06,vibrato=f=4:d=0.06",
     "dona_vagao4": "Piper faber 0.88 + ffmpeg asetrate=22050*1.09,aresample=22050,atempo=0.92",
     "apito_trem": "SOM-ASSINATURA original: 3d/audio/trem-apito.wav (acorde lá-dó#-mi com sopro, 2 toques), gerado em ep_trem/som.py",
-    "jorge": "Piper faber 0.88 + ffmpeg asetrate=22050*0.86,aresample=22050,atempo=1.12 (Seu Jorge, Cidade dividida)"
+    "jorge": "Piper faber 0.88 + ffmpeg asetrate=22050*0.86,aresample=22050,atempo=1.12 (Seu Jorge, Cidade dividida)",
+    "hic_toque": "SOM-ASSINATURA original: 3d/audio/toque-hic.wav (soluço sintetizado), gerado em ep_toque/som.py"
   },
   "elenco": {
     "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",
@@ -536,7 +591,8 @@
     "dona_vagao4": "DONA (Modelo 2) em src/eps/trem_parts.tsx: R6, pele #d9a07a, casaco verde-água #2f8a7a, cabelo grisalho chanel #a8a8b0",
     "bia_r6": "BIA (Modelo 2) em src/eps/Poco.tsx e trem_parts.tsx: R6, jaqueta verde #3fa34d, tranças",
     "cidade_dividida": "Modelo 2 em src/eps/divida_parts.tsx: PAI do Téo (pele #9a5f3a, camisa branca, avental #e85d3a, bigode); JORGE (pele #e3b48f, camisa xadrez vermelha #b8282a/#1f2a5a, careca); ROSA mãe da Bia (pele #7a4a2e, jaleco branco, crachá DRA, coque); CHEFE do Conselho (terno cinza #6a6a72, gravata #7a1a1a, óculos escuros, cabelo grisalho); GUARDA (verde-oliva #3a4a3a, quepe); FUNC do guichê (azul #5a6a8a, crachá CONS); IG1–IG3 moradores do Lado Igual (roupa bege #b8ad94); BIA e TEO_R6 iguais",
-    "cidade_dividida_p2": "Modelo 2 em src/eps/divida2_parts.tsx (P2, ANO 20): PAI20 = PAI de terno azul-escuro #2a2f45 com gravata laranja e o avental, cabelo grisalho; JORGE20 = JORGE com barba branca; FILHO do Jorge (macacão azul #2f6db3 com alças, cabelo espetado, crachá JR); MOCA da escada (blusa verde-água #3fa0a0, avental branco, coque); RICO (terno preto, gravata dourada, bigode, cartola); PREF prefeito (paletó #3a4a6a, gravata azul); CHEFE_SEM = CHEFE sem os óculos; VIZIG vizinho da Bia (roupa bege do Lado Igual + boné #5a5446)"
+    "cidade_dividida_p2": "Modelo 2 em src/eps/divida2_parts.tsx (P2, ANO 20): PAI20 = PAI de terno azul-escuro #2a2f45 com gravata laranja e o avental, cabelo grisalho; JORGE20 = JORGE com barba branca; FILHO do Jorge (macacão azul #2f6db3 com alças, cabelo espetado, crachá JR); MOCA da escada (blusa verde-água #3fa0a0, avental branco, coque); RICO (terno preto, gravata dourada, bigode, cartola); PREF prefeito (paletó #3a4a6a, gravata azul); CHEFE_SEM = CHEFE sem os óculos; VIZIG vizinho da Bia (roupa bege do Lado Igual + boné #5a5446)",
+    "toque_de_silencio": "Modelo 2 em src/eps/toque_parts.tsx: PANT1–PANT4 vizinhos de pantufa (bota felpuda rosa/azul/amarela; PANT4 com barba grisalha); Truck = caminhão do silêncio preto com antena de prato; TEO_R6 e BIA iguais"
   },
   "em_breve": [
     {

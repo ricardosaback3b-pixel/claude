@@ -9,6 +9,7 @@ import { Huss, HUSS_FRAMES } from "./eps/Huss";
 import { Poco, POCO_FRAMES, PocoCapa } from "./eps/Poco";
 import { Trem, TREM_FRAMES, TremCapa } from "./eps/Trem";
 import { Divida, DIVIDA_FRAMES, DividaCapa } from "./eps/Divida";
+import { Toque, TOQUE_FRAMES, ToqueCapa } from "./eps/Toque";
 import { Divida2, DIVIDA2_FRAMES, DividaCapa2 } from "./eps/Divida2";
 import { Divida3, DIVIDA3_FRAMES, DividaCapa3 } from "./eps/Divida3";
 import { TesteV2 } from "./eps/TesteV2";
@@ -36,6 +37,8 @@ export const Root: React.FC = () => (
   <Composition id="Predio" component={Predio} durationInFrames={PREDIO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Trem" component={Trem} durationInFrames={TREM_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="TremCapa" component={TremCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
+  <Composition id="Toque" component={Toque} durationInFrames={TOQUE_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="ToqueCapa" component={ToqueCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Divida" component={Divida} durationInFrames={DIVIDA_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="DividaCapa" component={DividaCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Divida2" component={Divida2} durationInFrames={DIVIDA2_FRAMES} fps={30} width={1080} height={1920} />

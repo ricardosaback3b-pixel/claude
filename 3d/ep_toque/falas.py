@@ -1,0 +1,37 @@
+# (quem, texto, pausa_depois_s) — SÉRIE "Toque de Silêncio" PARTE 1/3 (dono 18/12/2026; roteiro 3d/historias/toque-de-silencio.md). MODELO 2.
+# 'hic' = o SOLUÇO (bordão sonoro, sempre o mesmo arquivo 3d/audio/toque-hic.wav, mixado no som.py)
+# Falas do roteiro + frases curtas tiradas do "Visual fixo"/pistas do próprio doc (pantufas e tapetes, LEVADOS 37, confete, faróis), para chegar perto dos 60 s.
+FALAS = [
+ ("gancho", "Nessa cidade, quem faz barulho depois das dez da noite é levado por um caminhão.", 0.2),
+ ("teo", "Toda noite, das dez às seis.", 0.1),
+ ("teo", "E hoje eu tô com soluço.", 0.05),
+ ("hic", "HIC!", 0.1),
+ ("teo", "E faltam dez minutos.", 0.4),
+ ("teo", "Todo mundo anda de pantufa. E tem tapete na rua.", 0.2),
+ ("teo", "E ninguém nunca viu quem dirige.", 0.2),
+ ("teo", "Quem é levado volta no outro dia... calado e sorrindo.", 0.15),
+ ("teo", "Já foram trinta e sete.", 0.2),
+ ("teo", "E ninguém conta pra onde foi.", 0.05),
+ ("teo", "Nem a Bia, a minha melhor amiga.", 0.1),
+ ("teo", "A gente fazia tudo junto.", 0.1),
+ ("teo", "Desde sexta, ela não fala comigo.", 0.15),
+ ("teo", "E voltou com confete no cabelo.", 0.35),
+ ("teo", "Eu tentei de tudo.", 0.15),
+ ("teo", "Primeiro eu prendi a respiração.", 0.05),
+ ("hic", "HIC!", 0.15),
+ ("teo", "Depois, água de cabeça pra baixo.", 0.05),
+ ("hic", "HIC!", 0.1),
+ ("teo", "E só molhei a cara inteira.", 0.35),
+ ("teo", "Sair da cidade? O portão da estrada fecha às dez.", 0.2),
+ ("teo", "E aquela antena escuta até um espirro a três ruas.", 0.3),
+ ("teo", "Então me escondi no armário, com o travesseiro na boca.", 0.2),
+ ("teo", "Fiquei bem quieto. Sem respirar.", 0.4),
+ ("teo", "E o relógio não parava.", 0.3),
+ ("teo", "Vinte e uma e cinquenta e nove.", 0.5),
+ ("hic2", "HIC!", 0.3),
+ ("teo", "Aí, a antena virou pra minha casa.", 0.2),
+ ("teo", "Os faróis acenderam na minha janela.", 0.25),
+ ("teo", "E o caminhão parou na minha porta.", 0.5),
+ ("teo", "Segue pra ver a Parte 2.", 0.5),
+]
+PIPER = lambda t: t

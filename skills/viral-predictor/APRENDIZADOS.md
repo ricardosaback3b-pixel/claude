@@ -15,6 +15,7 @@ Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por se
 - Abertura de aula ou pergunta ("Como um ___ consegue ___?") em vez do fato chocante/problema pessoal (Téo Explica elevador, 114 views).
 - Vídeo explicativo longo (144 s) sem história (elevador).
 - Bastidores/tour sem algo em jogo (vlog 14/12 122 views; tour 13/12 172).
+- FRASES DE ENCHIMENTO ANTES DO PROBLEMA PESSOAL: para alongar o vídeo, colocar explicação (pantufa, quem dirige) entre a regra e o problema empurrou o soluço do Téo de 5 s para 10 s (~58). Enchimento vai DEPOIS do problema/prazo, nunca antes (Toque de Silêncio P1, 20/12 → 64).
 - Palavra ambígua na regra ("a nota decide o seu vagão": nota de quê? muda?) — explicar o que é e quando muda nas 2 primeiras frases.
 
 ## O que deu nota alta
@@ -31,3 +32,4 @@ Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por se
 - 16/12 · conto 2D · O Piano das 22h07 · 64 · duração 110 s (retenção) · sem refação (gancho pessoal com prazo 'FALTAM 21h' e rosto em 0,0 s seguraram a nota) · 24h: 187 views (abaixo da mediana dos contos, 469), pulo 27,0%, 28,8 s de 110 s = 26%
 - 16/12 · Téo 3D série especial · Cidade dividida P2/3 · 62 · timing_factor (parte 2, post extra) · abertura refeita: plano aéreo → outdoor 'QUEM TRABALHA, SOBE' carimbado 'NÃO PRA TODOS' em close em 0,0 s + faixa 'NINGUÉM PASSA NECESSIDADE' carimbada 'NÃO VIROU' · ~54 → 62 · 24h: 1.367 views (perto da mediana do Téo 3D), pulo 30,3%, 43,6 s = 66%
 - 18/12 · Téo Explica (Muralha) · Os 2 motores apagaram… e o avião não caiu? · 72 · comment_potential (só 'me segue', sem pergunta) · sem refação (Téo afastado na abertura foi aproximado ANTES do render, na folha de stills) · 24h: a medir
+- 20/12 · Téo 3D série · Toque de Silêncio P1/3 · 64 · first_3_seconds (problema pessoal só aos 5,3 s) · antes do render: frases extras tiradas da frente do soluço (10 s → 5,3 s); 1º quadro = antena em close girando · ~58 → 64 · 24h: a medir

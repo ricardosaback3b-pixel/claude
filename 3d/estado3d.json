@@ -510,7 +510,7 @@
       "modelo": "2",
       "serie_especial": "toque-de-silencio",
       "parte": "1/3",
-      "status": "aprovado",
+      "status": "publicado",
       "video": "videos/teo3d/toque-de-silencio.mp4",
       "capa": "videos/teo3d/toque-de-silencio-capa.jpg",
       "legenda": "Toque de Silêncio · Parte 1 🎧\nChuta aí: pra onde o caminhão leva? 👀\n#historiacurta #animacao3d #nessacidade",
@@ -555,7 +555,9 @@
         "musica": "piano do dono via musica_fundo (abertura média 2,5 s, depois baixinho; música sozinha -44,6 LUFS); final -15,1 LUFS integrado; sem silêncio > 1,2 s",
         "quadros_piscando_consertados": 2,
         "problemas": "duração 57,7 s (pouco abaixo dos 60–70 s da série); créditos ElevenLabs acabaram; a cena de cabeça pra baixo é a menos legível"
-      }
+      },
+      "media_id": "17926638747461554",
+      "publicado_em": "2026-12-20T21:55:00-03:00"
     }
   ],
   "vozes": {

@@ -1,74 +1,69 @@
-# PLANO — 18/12/2026 (sexta-feira)
+# PLANO — 21/12/2026 (segunda-feira)
 
-Estação 1 (Planejamento), feito em 17/12 ~21:55 (Brasília).
+Estação 1 (Planejamento), feito em 20/12 ~21:55 (Brasília).
 
 ## Cronograma do dia
 
 | Horário | História / formato | Parte | Ficha | 1ª frase do gancho |
 |---|---|---|---|---|
-| 11:52 | Série **Linda Até Sábado** (META, estilo cartela) | **5 · FINAL** | `fabrica/2026-12-18/1152.json` | "Amanhã eu pego o microfone. No casamento dela." |
-| 17:52 | TÉO EXPLICA 3D (fora da fábrica) | — | — | — |
+| 12:52 | Vlog do Prédio (Téo, fora da fábrica) | — | — | — |
+| 17:52 | TÉO EXPLICA 3D (fora da fábrica, tarefas "Téo Explica · Produzir/Publicar") | — | — | — |
+
+**Segunda: sem post 2D e sem ficha.** Nenhuma ficha em `fabrica/2026-12-21/`.
 
 ## O que mudou nesta noite
 
-- Linda Até Sábado termina na P5 (parte final rápida, dono 11/12): a P6 foi apagada de historia.json; `parte_final: 5`; `meta.termina_na_parte: 5`. A P5 cobre a sexta (falta 1 dia) e o casamento no sábado.
-- Voto da P4 (VERDADE x FESTA): 0 votos (o único comentário é o fixado da conta) → padrão A VERDADE. Final feliz da bíblia: a Vanessa pega o microfone antes da Tati, assume que a receita é dela e convida para sócia da Confeitaria T&V; Rose, Kel e Davi completam a meta (barra META BATIDA); o Davi tira a Tati pra dançar.
-- Saldo real (tools/meta.py, Windsor media_like_count; os campos media_total_* vieram vazios): P4 +R$ 3 → **R$ 14 / R$ 400**. Regra sem dinheiro: táxi vira carona do Davi, cabelo é presente da Rose, batom da mãe.
-- Elenco travado, nenhum personagem nem voz novos. Sem comentário destacado para 18/12: sem balão; faixa V14 no fim.
-- `tools/preparar.py linda-ate-sabado 5`: OK (23 cenas, 172 palavras). Catálogos: OK.
-- Apagão às 21h07 saiu de estado.json > ativas (encerrada em 17/12). Apagada a pasta `fabrica/2026-12-10`.
-- Calendário vai até seg 11/1 (24 dias): não precisou estender.
-- Próximos posts 2D: sáb 19/12 11:52 Civilização · sáb 19/12 17:52 Ponte P5 FINAL · dom 20/12 11:52 Especial low-poly · dom 20/12 17:52 Shopping P2 FINAL (+ conto sáb 19/12 14:52).
+- **Sáb 19/12 não saiu**: o planejamento de 18/12 à noite não rodou (não há `fabrica/2026-12-19/` nem commit "plano 2026-12-19"), então a civilização 11:52, o conto 14:52 e a **Ponte P5 FINAL 17:52** ficaram sem ficha. No calendário, 19/12 está marcado `nao_publicado`.
+- Pela regra "parte que falhar vai para o próximo post livre e o resto anda": **A Ponte Caída P5 FINAL → qua 23/12 17:52**; o rodízio civilizacao → e_se → explicativo andou 1 horário (o especial de domingo 11:52 ficou fixo). A última civilização (dom 10/1 17:52) saiu do fim e volta quando o calendário for estendido.
+- Encerradas: Linda Até Sábado (P5, 18/12) e Trancado no Shopping (P2, 20/12) → `concluidas` (junto com Apagão). Em `ativas` fica só A Ponte Caída.
+- Fichas de 11, 12 e 13/12 apagadas (mais de 7 dias). Catálogos conferidos: OK. Nenhum personagem nem voz novos.
+- Calendário vai até seg 11/1 (21 dias): não precisou estender.
+- Próximos posts 2D: qua 23/12 17:52 Ponte P5 FINAL · qui 24/12 17:52 E se…? · sex 25/12 11:52 Explicativo · sáb 26/12 11:52 Civilização (+ conto qua 23/12 14:52; o plano de terça à noite cria as fichas de quarta).
 
-## Pré-roteiro 11:52 — Linda Até Sábado · Parte 5 · FINAL (23 cenas, 173 palavras)
+## Calendário (estado.json > cronograma_semanal > calendario)
 
-PARTE FINAL (sexta → sábado na história): P4 sem votos → padrão A (VERDADE). Sexta, o Davi oferece carona no lugar do táxi e promete derrubar uma bandeja se ela travar; sábado a Rose faz o cabelo de presente, batom da mãe, vestido azul e sandália colada; na festa, mesa 1 ao lado da noiva; chega o bolo com o cravo; a Tati pede o microfone, mas a VANESSA fala primeiro: o bolo é da Tati, ela vendeu a receita e convida a Tati para ser SÓCIA da Confeitaria T&V; V5 'Dez anos calada. E ela falou primeiro.'; bloco do pedido com o saldo real e a barra; Rose, Kel e Davi completam o resto (META BATIDA); o Davi tira a Tati pra dançar. Fim.
-
-Banner 0,0 s: CONVITE · VANESSA & RUAN / **CASAMENTO · SÁBADO 16H** / "Falta 1 dia." · Capa: "Ela falou primeiro" + faixa PARTE 5 · FINAL.
-ANTERIORMENTE (sépia, ≤5 s): cenas 2–4 (V6: só o fato da escolha). Placar: DIA · HORA · ... (pílula magenta, igual P2–P4): SEX · 19H · FALTA 1 DIA → SÁB · 13H · É HOJE → SÁB · 16H · É HOJE → SÁB · 16:40 · É HOJE → SÁB · 21H · META BATIDA. Fora da cena 1 e do ANTERIORMENTE.
-Telas/papel: lista MESA DO BOLO (CRAVO), papel CONFEITARIA T&V · SÓCIAS. Martelos: "Me dá o microfone." / "Silêncio." / "Meta batida!"
-V5: cena 18 "Dez anos calada. E ela falou primeiro." · Pedido: cenas 19–20 (~77% do vídeo), barra R$ 14 / R$ 400 → META BATIDA (cena 21).
-Cenários: lanchonete LANCHES 24H, cozinha (lembrança), sala_estar SALÃO DA ROSE, banheiro (espelho), teatro VANESSA & RUAN (salão da festa).
-
-1. Amanhã eu pego o microfone. No casamento dela.
-2. Ela vendeu minha receita.
-3. O bolo da noiva tem o meu cravo.
-4. A escolha: a verdade.
-5. DAVI: Amanhã eu te levo. Táxi não precisa.
-6. TATI: E se eu travar no microfone? DAVI: Eu derrubo uma bandeja.
-7. ROSE: Cabelo é presente. E levanta esse queixo.
-8. Batom da minha mãe. Ainda cheiroso.
-9. Vestido azul. Sandália colada. Cabeça erguida.
-10. Quatro da tarde. Mesa um, do lado da noiva.
-11. A Vanessa me viu. E parou no meio do salão.
-12. Aí chegou o bolo. Com o meu cravo.
-13. TATI: Me dá o microfone.
-14. Silêncio.
-15. VANESSA: Espera. Deixa eu falar primeiro.
-16. VANESSA: Esse bolo é da Tati. Eu vendi a receita dela.
-17. VANESSA: A confeitaria tem duas letras. Volta pra ela?
-18. TATI: Dez anos calada. E ela falou primeiro.
-19. TATI: E vocês vieram comigo: curtida, um real. Comentário, cinco. Compartilhar, vinte.
-20. Na última parte: mais R$ 3. Tenho R$ 14!
-21. KEL: O resto é da gente. Meta batida!
-22. DAVI: Me concede essa dança?
-23. Fui linda até sábado. E sócia pra sempre. Fim. Comenta sua parte favorita e segue @mundoemhistorias pras histórias novas.
-
-Legenda:
-```
-FINAL: no casamento da minha ex-melhor amiga, eu ia pegar o microfone… e ela falou primeiro. 🎂
-Linda Até Sábado · Parte 5 · FINAL
-
-Aqui VOCÊ ajudou a Tati: curtiu = R$ 1 · comentou = R$ 5 · compartilhou = R$ 20 (dinheiro da história, é só um jogo 😉) · R$ 14 de vocês + Rose, Kel e Davi = META BATIDA 💜
-
-Qual foi a sua parte favorita? 👇
-
-Manda pra quem precisa de um final feliz hoje 💛
-
-Segue @mundoemhistorias: vem aí histórias novas de uma parte só
-
-#amizade #casamento #finalfeliz
-```
-
-## Elenco e vozes (travados)
-TATI mulher_lenco_avental kokoro:pf_dora 1.0/1.0 · VANESSA mulher_vestido_roxo kokoro:mix pf_dora*0.85+pm_alex*0.15 1.06 · ROSE cabeleireira pf_dora 0.92/0.94 · KEL vendedora pf_dora 1.08/1.06 · DAVI garcom piper:faber 1.0/1.0
+| Dia | Horário | História / formato | Parte | Obs. |
+|---|---|---|---|---|
+| seg 21/12 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
+| ter 22/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
+| qua 23/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
+| qua 23/12 | 17:52 | A Ponte Caída | 5 · FINAL | PARTE FINAL RÁPIDA remarcada (não saiu em sáb 19/12 17:52: sem ficha); vai para o próximo horário 2D livre e o rodízio anda (plano de 20/12 21:47) |
+| qui 24/12 | 17:52 | E se…? | 1 |  |
+| qui 24/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| sex 25/12 | 11:52 | Explicativo | 1 |  |
+| sex 25/12 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
+| sáb 26/12 | 11:52 | Civilização (nova, 1 parte) | 1 |  |
+| sáb 26/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
+| sáb 26/12 | 17:52 | Explicativo | 1 |  |
+| dom 27/12 | 11:52 | Especial (Minecraft/low-poly) | 1 | estilo especial da semana (Minecraft ou low-poly) |
+| dom 27/12 | 17:52 | Civilização (nova, 1 parte) | 1 |  |
+| dom 27/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| seg 28/12 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
+| ter 29/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
+| qua 30/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
+| qua 30/12 | 17:52 | E se…? | 1 |  |
+| qui 31/12 | 17:52 | Explicativo | 1 |  |
+| qui 31/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| sex 01/01 | 11:52 | Civilização (nova, 1 parte) | 1 |  |
+| sex 01/01 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
+| sáb 02/01 | 11:52 | E se…? | 1 |  |
+| sáb 02/01 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
+| sáb 02/01 | 17:52 | Civilização (nova, 1 parte) | 1 |  |
+| dom 03/01 | 11:52 | Especial (Minecraft/low-poly) | 1 | estilo especial da semana (Minecraft ou low-poly) |
+| dom 03/01 | 17:52 | E se…? | 1 |  |
+| dom 03/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| seg 04/01 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
+| ter 05/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
+| qua 06/01 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
+| qua 06/01 | 17:52 | Explicativo | 1 |  |
+| qui 07/01 | 17:52 | Civilização (nova, 1 parte) | 1 |  |
+| qui 07/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| sex 08/01 | 11:52 | E se…? | 1 |  |
+| sex 08/01 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
+| sáb 09/01 | 11:52 | Explicativo | 1 |  |
+| sáb 09/01 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
+| sáb 09/01 | 17:52 | E se…? | 1 |  |
+| dom 10/01 | 11:52 | Especial (Minecraft/low-poly) | 1 | estilo especial da semana (Minecraft ou low-poly) |
+| dom 10/01 | 17:52 | Explicativo | 1 |  |
+| dom 10/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
+| seg 11/01 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |

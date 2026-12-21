@@ -3,25 +3,11 @@
  "vez": 0,
  "ativas": [
   {
-   "slug": "linda-ate-sabado",
-   "tipo": "meta",
-   "estilo": "cartela",
-   "proxima": "P5 FINAL sex 18/12 11:52",
-   "termina": "P5 sex 18/12 11:52 (parte final rápida)"
-  },
-  {
    "slug": "a-ponte-caida",
    "tipo": "votacao",
    "estilo": "cartela",
-   "proxima": "P5 FINAL sáb 19/12 17:52",
-   "termina": "P5 sáb 19/12 17:52 (parte final rápida)"
-  },
-  {
-   "slug": "trancado-no-shopping",
-   "tipo": "votacao",
-   "estilo": "cartela",
-   "proxima": "P2 FINAL dom 20/12 17:52",
-   "termina": "P2 dom 20/12 17:52 (parte final rápida)"
+   "proxima": "P5 FINAL qua 23/12 17:52 (remarcada: não saiu em 19/12)",
+   "termina": "P5 qua 23/12 17:52 (parte final rápida)"
   }
  ],
  "historico": [
@@ -314,7 +300,10 @@
   "elevador",
   "o-sombra-da-sala-12",
   "ultimo-onibus",
-  "o-teleferico-parou"
+  "o-teleferico-parou",
+  "apagao-as-21h07",
+  "linda-ate-sabado",
+  "trancado-no-shopping"
  ],
  "fila_novas": [
   {
@@ -372,7 +361,7 @@
   }
  ],
  "cronograma_semanal": {
-  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12) · 7/12 21:47: plano de ter 8/12 = só Téo 3D 21:52 (sem ficha 2D) · 8/12 21:47: plano de qua 9/12 (conto A Carta da Quarta Série conferido; Apagão P2: a voz vai atrás da Cida, regra nº 4) · 9/12 21:47: plano de qui 10/12 (Linda P4: Davi entra, o bolo do casamento é a receita da Tati; VERDADE x FESTA; P3 0 votos → padrão A) · 10/12 21:47: plano de sex 11/12 (Ponte P4 CONFIA x RIO, P3 0 votos → padrão AMARRA; ESTREIA Trancado no Shopping P1 ESCADA x DUTO, estilo cartela) · 11/12 12h (dono): metade dos horários 2D vira HISTÓRIA DE CIVILIZAÇÃO de uma parte só (entender a civilização ou fugir dela), alternando com as séries a partir de sáb 12/12; nenhuma série nova em partes; séries terminam até 2027-01-08 · 11/12 12h40 (dono): SEGUNDA 17:52 vira TÉO EXPLICA (vídeo explicativo 3D semanal, fora da fábrica) a partir de 14/12; segunda sem post 2D; calendário refeito · 13/12 21:47: plano de seg 14/12 = só TÉO EXPLICA 3D 17:52 (fora da fábrica; sem post 2D e sem ficha); calendário vai até 11/1 (não precisou estender) · 14/12 21:47: plano de ter 15/12 = só Téo 3D 21:52 (fora da fábrica; sem post 2D e sem ficha); calendário vai até seg 11/1 (não precisou estender); 'ativas' atualizado pelo calendário (Teleférico → concluídas) · 15/12 21:47: plano de qua 16/12 = conto 14:52 'O Piano das 22h07' (andar) + 1º E se…? 17:52 'moeda do arranha-céu' (zach-d-films); calendário vai até seg 11/1 (não precisou estender) · 16/12 21:50: plano de qui 17/12 (Apagão P3 FINAL: Seu Lauro mandou o aviso e conhece o Eco do Solar; lanternas às 23h07; amanhecer no pátio; P4–P6 apagadas) · 17/12 21:50: plano de sex 18/12 (Linda P5 FINAL 11:52: P4 sem votos → VERDADE; a Vanessa fala primeiro no microfone, convite para sócia da Confeitaria T&V, META BATIDA com Rose/Kel/Davi; P6 apagada; saldo real R$ 14); 17:52 = Téo Explica (fora da fábrica); calendário vai até seg 11/1 (não precisou estender)",
+  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12) · 7/12 21:47: plano de ter 8/12 = só Téo 3D 21:52 (sem ficha 2D) · 8/12 21:47: plano de qua 9/12 (conto A Carta da Quarta Série conferido; Apagão P2: a voz vai atrás da Cida, regra nº 4) · 9/12 21:47: plano de qui 10/12 (Linda P4: Davi entra, o bolo do casamento é a receita da Tati; VERDADE x FESTA; P3 0 votos → padrão A) · 10/12 21:47: plano de sex 11/12 (Ponte P4 CONFIA x RIO, P3 0 votos → padrão AMARRA; ESTREIA Trancado no Shopping P1 ESCADA x DUTO, estilo cartela) · 11/12 12h (dono): metade dos horários 2D vira HISTÓRIA DE CIVILIZAÇÃO de uma parte só (entender a civilização ou fugir dela), alternando com as séries a partir de sáb 12/12; nenhuma série nova em partes; séries terminam até 2027-01-08 · 11/12 12h40 (dono): SEGUNDA 17:52 vira TÉO EXPLICA (vídeo explicativo 3D semanal, fora da fábrica) a partir de 14/12; segunda sem post 2D; calendário refeito · 13/12 21:47: plano de seg 14/12 = só TÉO EXPLICA 3D 17:52 (fora da fábrica; sem post 2D e sem ficha); calendário vai até 11/1 (não precisou estender) · 14/12 21:47: plano de ter 15/12 = só Téo 3D 21:52 (fora da fábrica; sem post 2D e sem ficha); calendário vai até seg 11/1 (não precisou estender); 'ativas' atualizado pelo calendário (Teleférico → concluídas) · 15/12 21:47: plano de qua 16/12 = conto 14:52 'O Piano das 22h07' (andar) + 1º E se…? 17:52 'moeda do arranha-céu' (zach-d-films); calendário vai até seg 11/1 (não precisou estender) · 16/12 21:50: plano de qui 17/12 (Apagão P3 FINAL: Seu Lauro mandou o aviso e conhece o Eco do Solar; lanternas às 23h07; amanhecer no pátio; P4–P6 apagadas) · 17/12 21:50: plano de sex 18/12 (Linda P5 FINAL 11:52: P4 sem votos → VERDADE; a Vanessa fala primeiro no microfone, convite para sócia da Confeitaria T&V, META BATIDA com Rose/Kel/Davi; P6 apagada; saldo real R$ 14); 17:52 = Téo Explica (fora da fábrica); calendário vai até seg 11/1 (não precisou estender) · 20/12 21:47: plano de seg 21/12 = só Vlog do Prédio 12:52 + TÉO EXPLICA 3D 17:52 (fora da fábrica; sem post 2D e sem ficha). Sáb 19/12 NÃO SAIU (planejamento de 18/12 não rodou: sem fichas) → Ponte P5 FINAL remarcada para qua 23/12 17:52 e o rodízio civilizacao/e_se/explicativo andou 1 horário (especial de domingo fixo); Linda e Trancado saem de ativas (encerradas 18/12 e 20/12); calendário vai até seg 11/1",
   "posts": {
    "seg": [
     "12:52 VLOG DO PRÉDIO (Téo, fora da fábrica, a partir de 14/12; sempre 'link na bio')",
@@ -683,18 +672,22 @@
    "2026-12-19": {
     "11:52": {
      "historia": "civilizacao",
-     "parte": 1
+     "parte": 1,
+     "nao_publicado": true,
+     "obs": "NÃO SAIU: o planejamento de 18/12 à noite não rodou (sem fichas em fabrica/2026-12-19)"
     },
     "14:52": {
      "historia": "conto",
      "parte": 1,
-     "obs": "conto (criado na véspera)"
+     "obs": "conto (criado na véspera) · NÃO SAIU: o planejamento de 18/12 à noite não rodou (sem fichas em fabrica/2026-12-19)",
+     "nao_publicado": true
     },
     "17:52": {
      "historia": "a-ponte-caida",
      "parte": 5,
-     "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
-     "final": true
+     "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz) · NÃO SAIU: o planejamento de 18/12 à noite não rodou (sem fichas em fabrica/2026-12-19)",
+     "final": true,
+     "nao_publicado": true
     }
    },
    "2026-12-20": {
@@ -745,13 +738,15 @@
      "obs": "conto (criado na véspera)"
     },
     "17:52": {
-     "historia": "e_se",
-     "parte": 1
+     "historia": "a-ponte-caida",
+     "parte": 5,
+     "final": true,
+     "obs": "PARTE FINAL RÁPIDA remarcada (não saiu em sáb 19/12 17:52: sem ficha); vai para o próximo horário 2D livre e o rodízio anda (plano de 20/12 21:47)"
     }
    },
    "2026-12-24": {
     "17:52": {
-     "historia": "explicativo",
+     "historia": "e_se",
      "parte": 1
     },
     "21:52": {
@@ -762,7 +757,7 @@
    },
    "2026-12-25": {
     "11:52": {
-     "historia": "civilizacao",
+     "historia": "explicativo",
      "parte": 1
     },
     "17:52": {
@@ -773,7 +768,7 @@
    },
    "2026-12-26": {
     "11:52": {
-     "historia": "explicativo",
+     "historia": "civilizacao",
      "parte": 1
     },
     "14:52": {
@@ -782,7 +777,7 @@
      "obs": "conto (criado na véspera)"
     },
     "17:52": {
-     "historia": "civilizacao",
+     "historia": "explicativo",
      "parte": 1
     }
    },
@@ -793,7 +788,7 @@
      "obs": "estilo especial da semana (Minecraft ou low-poly)"
     },
     "17:52": {
-     "historia": "e_se",
+     "historia": "civilizacao",
      "parte": 1
     },
     "21:52": {
@@ -823,13 +818,13 @@
      "obs": "conto (criado na véspera)"
     },
     "17:52": {
-     "historia": "explicativo",
+     "historia": "e_se",
      "parte": 1
     }
    },
    "2026-12-31": {
     "17:52": {
-     "historia": "civilizacao",
+     "historia": "explicativo",
      "parte": 1
     },
     "21:52": {
@@ -840,7 +835,7 @@
    },
    "2027-01-01": {
     "11:52": {
-     "historia": "e_se",
+     "historia": "civilizacao",
      "parte": 1
     },
     "17:52": {
@@ -851,7 +846,7 @@
    },
    "2027-01-02": {
     "11:52": {
-     "historia": "civilizacao",
+     "historia": "e_se",
      "parte": 1
     },
     "14:52": {
@@ -860,7 +855,7 @@
      "obs": "conto (criado na véspera)"
     },
     "17:52": {
-     "historia": "e_se",
+     "historia": "civilizacao",
      "parte": 1
     }
    },
@@ -871,7 +866,7 @@
      "obs": "estilo especial da semana (Minecraft ou low-poly)"
     },
     "17:52": {
-     "historia": "explicativo",
+     "historia": "e_se",
      "parte": 1
     },
     "21:52": {
@@ -901,13 +896,13 @@
      "obs": "conto (criado na véspera)"
     },
     "17:52": {
-     "historia": "civilizacao",
+     "historia": "explicativo",
      "parte": 1
     }
    },
    "2027-01-07": {
     "17:52": {
-     "historia": "e_se",
+     "historia": "civilizacao",
      "parte": 1
     },
     "21:52": {
@@ -918,7 +913,7 @@
    },
    "2027-01-08": {
     "11:52": {
-     "historia": "explicativo",
+     "historia": "e_se",
      "parte": 1
     },
     "17:52": {
@@ -929,7 +924,7 @@
    },
    "2027-01-09": {
     "11:52": {
-     "historia": "e_se",
+     "historia": "explicativo",
      "parte": 1
     },
     "14:52": {
@@ -938,7 +933,7 @@
      "obs": "conto (criado na véspera)"
     },
     "17:52": {
-     "historia": "explicativo",
+     "historia": "e_se",
      "parte": 1
     }
    },
@@ -949,7 +944,7 @@
      "obs": "estilo especial da semana (Minecraft ou low-poly)"
     },
     "17:52": {
-     "historia": "civilizacao",
+     "historia": "explicativo",
      "parte": 1
     },
     "21:52": {
@@ -971,7 +966,7 @@
    "ultimo-onibus": "2026-12-13 17:52 parte 5 (FINAL)",
    "apagao-as-21h07": "2026-12-17 17:52 parte 3 (FINAL)",
    "linda-ate-sabado": "2026-12-18 17:52 parte 5 (FINAL)",
-   "a-ponte-caida": "2026-12-19 17:52 parte 5 (FINAL)",
+   "a-ponte-caida": "2026-12-23 17:52 parte 5 (FINAL) (remarcada; era 19/12)",
    "trancado-no-shopping": "2026-12-20 17:52 parte 2 (FINAL)"
   },
   "formatos_2d": {

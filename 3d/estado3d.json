@@ -1,983 +1,1043 @@
 {
-  "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
-  "historia_atual": "minutos-de-recreio",
-  "titulo": "",
-  "fila_historias": [
-    {
-      "slug": "minutos-de-recreio",
-      "modelo": "2",
-      "ideia_de": "O Preço do Amanhã",
-      "doc": "3d/historias/fila/filmes-modelo2.md"
-    },
-    {
-      "slug": "labirinto-da-cidade",
-      "modelo": "2",
-      "ideia_de": "Maze Runner",
-      "doc": "3d/historias/fila/filmes-modelo2.md"
-    },
-    {
-      "slug": "cidade-das-cameras",
-      "modelo": "2",
-      "ideia_de": "O Show de Truman",
-      "doc": "3d/historias/fila/filmes-modelo2.md"
-    },
-    {
-      "slug": "vila-da-cerca",
-      "modelo": "2",
-      "ideia_de": "A Vila",
-      "doc": "3d/historias/fila/filmes-modelo2.md"
-    },
-    {
-      "slug": "cubo-das-salas",
-      "modelo": "2",
-      "ideia_de": "Cubo",
-      "doc": "3d/historias/fila/filmes-modelo2.md"
-    },
-    {
-      "slug": "cidade-sem-cor",
-      "modelo": "2",
-      "ideia_de": "O Doador de Memórias",
-      "doc": "3d/historias/fila/filmes-modelo2.md"
-    }
-  ],
-  "historias_publicadas": [
-    {
-      "slug": "voltar-no-tempo",
-      "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
-      "premissa": "Nessa cidade, voltar 10 segundos no tempo apaga o rosto de quem você ama",
-      "data": "2026-12-01"
-    },
-    {
-      "slug": "primeira-palavra",
-      "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
-      "premissa": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder",
-      "data": "2026-12-03"
-    },
-    {
-      "slug": "cada-mentira-apaga-uma-luz",
-      "titulo": "Nessa cidade, cada mentira apaga uma luz",
-      "premissa": "Nessa cidade, cada mentira apaga uma luz da sua casa (final em loop, tom leve)",
-      "data": "2026-12-06"
-    },
-    {
-      "slug": "huss-poder-aleatorio",
-      "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
-      "premissa": "Cada HUSS! dá um poder aleatório; o Téo treina até o HUSS 3000",
-      "data": "2026-12-08"
-    },
-    {
-      "slug": "poco-da-luz",
-      "titulo": "Nessa cidade, o sol é dividido por andar",
-      "premissa": "Nessa cidade, o sol é dividido por andar (Modelo 2)",
-      "data": "2026-12-10"
-    },
-    {
-      "slug": "trem-que-nunca-para",
-      "titulo": "Nessa cidade, a nota decide o seu vagão",
-      "premissa": "Nessa cidade, a nota decide o seu vagão (Modelo 2)",
-      "data": "2026-12-13"
-    },
-    {
-      "slug": "cidade-dividida-p3",
-      "titulo": "Nessa cidade, o muro só tinha um lado",
-      "premissa": "Cidade Dividida, parte 3/3 (final)",
-      "data": "2026-12-17"
-    },
-    {
-      "slug": "toque-de-silencio",
-      "titulo": "Nessa cidade, quem faz barulho é levado",
-      "premissa": "Toque de Silêncio, parte 1/3: quem faz barulho depois das 22h é levado por um caminhão",
-      "data": "2026-12-20"
-    }
-  ],
-  "episodios": [
-    {
-      "historia": "voltar-no-tempo",
-      "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
-      "data": "2026-12-01",
-      "status": "publicado",
-      "aprovado_pelo_dono": true,
-      "video": "videos/teo3d/voltar-no-tempo.mp4",
-      "capa": "videos/teo3d/voltar-no-tempo-capa.jpg",
-      "legenda": "Nessa cidade, voltar 10 segundos no tempo apaga o rosto de quem você ama. ⏪\nEu voltei uma vez. Pra salvar a minha melhor amiga.\n\nManda pra quem guarda as suas fotos mais bonitas 📸\n\n#historiacurta #animacao3d #nessacidade",
-      "duracao": 102.6,
-      "qc": {
-        "vozes": "ok (transcrição conferida; 'robô' corrigido)",
-        "imagem": "ok",
-        "quadros_piscando_consertados": 270,
-        "musica": "baixinha (-42 LUFS antes do mix)",
-        "volume": "-14.7 LUFS"
-      },
-      "media_id": "17996912292098942",
-      "publicado_em": "2026-12-02T00:55:00-03:00 (exceção do dono: terça 1/12, publicada na execução de 1/12 21:52)",
-      "tiktok": {
-        "id": "7714742507489429524",
-        "privacidade": "so_eu (teste de 2/12; o dono torna público no app)",
-        "postado_em": "2026-12-02T12:22:00-04:00",
-        "video": "videos/teo3d/voltar-no-tempo-tiktok.mp4",
-        "id_windsor": "7714742793805090054"
-      }
-    },
-    {
-      "historia": "primeira-palavra",
-      "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
-      "data": "2026-12-03",
-      "status": "publicado",
-      "video": "videos/teo3d/primeira-palavra.mp4",
-      "capa": "videos/teo3d/primeira-palavra-capa.jpg",
-      "legenda": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder. ✨\nA minha era segredo. Até o dia em que a minha melhor amiga precisou dela.\n\nManda pra quem sempre te diz sim 💛\n\n#historiacurta #animacao3d #nessacidade",
-      "duracao": 126.6,
-      "premissa": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder (história de PODERES, P1–P9)",
-      "qc": {
-        "referencias_ok": "sim: 126,6 s (até 150 nas de poderes), 419 palavras = 3,4 palavras/s, ~68 planos (1 corte a cada ~1,8 s), plano médio, legenda CAIXA ALTA 1–3 palavras com amarelo e nomes de poder grandes na cor do poder, cartão final 2,8 s",
-        "nota_viral": 9,
-        "nota_detalhe": "parada do dedo 1 (Bia flutuando e nuvem de chuva em 0,0 s, mas plano ainda calmo), gancho 2, ritmo 3–20 s 2, curiosidade/emoção 2 (palavra secreta, fita, promessa), final 2",
-        "estilo_ok": "sim: regra em 0,0 s sobre a rua com poderes; 4 moradores com número (40 plantas, ônibus 22, 10 s, 3 andares) e cor própria; Téo sem poder conhecido (P2); pistas fita/frase da mãe/lâmpada voltam (P3); promessa quebrada para salvar a Bia (P4); 'não apaga, sim acende' (P5); batidas Sim dourado/Salto rosa/Turbo laranja/Chuva azul (P6); final feliz com o Nestor dizendo sim e última frase fechando a regra (P7); sem violência (P8)",
-        "imagem": "ok (folha do vídeo todo + quadros 0/1,5/3/6/10/15 s); 2 olhos e 1 boca em todos; nada preto ou congelado",
-        "personagens": "Téo, mãe, Bia iguais ao registro; Osmar/Célia/Caio iguais a Rosto.tsx; Nestor novo registrado",
-        "vozes": "transcrição do áudio final = 419 palavras, igual ao roteiro (whisper só erra nomes: Célia/Osmar/Téo); gancho ElevenLabs só na 1ª frase; mãe, Bia, Nestor com seus ajustes",
-        "narracao": "3,4 palavras/s, sem silêncio > 1,2 s",
-        "musica": "trilha original do som.py (caixinha + pad, menor → maior no SIM dourado), -26 dB abaixo da voz",
-        "volume": "-14.7 LUFS",
-        "tecnica": "1080x1920, 30 fps, com áudio AAC",
-        "quadros_piscando_consertados": 4,
-        "problemas": "leves: luz azul da aura deixa o rosto da dona Célia mais claro; o plano da rede (~8 s) mostra pouco da Célia; não refeito (custaria novo render de 30 min)"
-      },
-      "media_id": "18138165592813027",
-      "publicado_em": "2026-12-03T21:53:00-03:00",
-      "story_estreou_media_id": "18023739650958201",
-      "tiktok": {
-        "id": "7715248764386102549",
-        "metricool_id": 453435548,
-        "status": "publicado",
-        "privacidade": "publico",
-        "postado_em": "2026-12-03T21:00:00-04:00",
-        "video": "videos/teo3d/primeira-palavra-tiktok.mp4"
-      }
-    },
-    {
-      "historia": "cada-mentira-apaga-uma-luz",
-      "titulo": "Nessa cidade, cada mentira apaga uma luz",
-      "data": "2026-12-06",
-      "status": "publicado",
-      "video": "videos/teo3d/cada-mentira-apaga-uma-luz.mp4",
-      "capa": "videos/teo3d/cada-mentira-apaga-uma-luz-capa.jpg",
-      "legenda": "Nessa cidade, cada mentira apaga uma luz da sua casa. 💡\nA minha nunca apagou nenhuma. E eu mentia muito. Até descobrir quem acendia tudo de volta.\n\nManda pra quem te conta uma lorota por dia 😂\n\n#historiacurta #animacao3d #nessacidade",
-      "duracao": 129.3,
-      "premissa": "Nessa cidade, cada mentira apaga uma luz da sua casa (10 lâmpadas na frente; verdade difícil acende de volta). Tom LEVE. Teste: FINAL EM LOOP.",
-      "qc": {
-        "referencias_ok": "sim: 129,3 s (126,4 s de fala + cartão 2,8 s; dentro de 90–130), 413 palavras = 3,3 palavras/s, ~90 planos (1 corte a cada ~1,4 s), plano médio, legenda CAIXA ALTA 1–3 palavras com amarelo; PLIM/PUF e números grandes nas batidas; cartão final 2,8 s",
-        "nota_viral": 8,
-        "nota_detalhe": "parada do dedo 1 (lâmpada do Osmar faz PUF em 0,3 s com ele assustado e o Téo sorrindo, mas o plano é de rua), gancho 2 (regra + 'a minha nunca apagou, e olha que eu minto muito' em 5 s), ritmo 3–20 s 2 (4 moradores com número: 9, 29/20 anos/3, cachorro, puf puf), curiosidade/emoção 2 (mãe falando com as lâmpadas, segredo, verdades em batida), final 1 (feliz e em loop, mas sem susto grande antes)",
-        "estilo_ok": "sim: regra em 0,0 s sobre plano com lâmpada apagando; exemplos com números; pistas (casa nunca apaga, mãe na varanda, 'a luz dessa casa é comigo') voltam no segredo; virada = a mãe dizia uma verdade por cada mentira; final feliz com abraço e árvore acesa; última frase fecha a regra e devolve a 2ª frase (loop); gírias só na Bia ('lorota', 'papo reto'); nenhuma imagem parada > 2 s",
-        "imagem": "ok (folha do vídeo todo + quadros 0/1,5/3/6/10/15 s); 2 olhos e 1 boca em todos; nada preto ou congelado; 1 plano corrigido depois do render (Bia de costas em 'Agora sim, papo reto' → refeito só esse trecho, 41 quadros)",
-        "personagens": "Téo, mãe, Bia iguais ao registro; Osmar, Célia, Caio, Nestor iguais a Rosto.tsx/Palavra.tsx; nenhum personagem novo",
-        "vozes": "transcrição do áudio final = 409/413 palavras, igual ao roteiro (whisper só erra 'Plim', nomes e números curtos); gancho ElevenLabs só na 1ª frase; mãe e Bia com seus ajustes; 'Plec'→'Puf', 'caô'→'lorota' e 'Plim! N'→'Plim! Agora são N' trocados antes do render por pronúncia",
-        "narracao": "3,3 palavras/s, pausas ≤ 0,25 s, sem silêncio > 1,2 s",
-        "musica": "trilha original do som.py (caixinha + pad, menor → maior na 1ª verdade), -42 LUFS sozinha = 26 dB abaixo da voz",
-        "volume": "-14.8 LUFS",
-        "tecnica": "1080x1920, 30 fps, com áudio AAC",
-        "quadros_piscando_consertados": 4,
-        "problemas": "leves: alguns planos de fachada cortam um pouco as placas largas ('VERDADE = PLIM'); cenas da festa à noite ficam alaranjadas pela luz das lâmpadas; o pedido de 'Agora são três' tem o rosto do Caio um pouco escuro. Não refeito (render completo ~30 min)"
-      },
-      "media_id": "17983887369152930",
-      "publicado_em": "2026-12-06T21:55:00-03:00",
-      "tiktok": {
-        "id": "7716360405290847494",
-        "metricool_id": 457042296,
-        "status": "publicado",
-        "privacidade": "publico",
-        "postado_em": "2026-12-06T21:59:00-03:00",
-        "video": "videos/teo3d/cada-mentira-apaga-uma-luz-tiktok.mp4",
-        "id_metricool_published": "7716359796886292488",
-        "obs_id": "fechamento 6/12: o id que o Metricool devolveu (7716359796886292488) não existe no Windsor; o video_id real do TikTok (criado 21:59) é 7716360405290847494"
-      },
-      "estreou_story_media_id": "17992061535084248"
-    },
-    {
-      "historia": "huss-poder-aleatorio",
-      "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
-      "data": "2026-12-08",
-      "status": "publicado",
-      "aprovado_pelo_dono": true,
-      "video": "videos/teo3d/huss-poder-aleatorio.mp4",
-      "capa": "videos/teo3d/huss-poder-aleatorio-capa.jpg",
-      "legenda": "Nessa cidade, cada HUSS! te dá um poder aleatório. 💥\nO meu nunca dava nada. Até o HUSS número três mil.\n\nManda pra quem treina enquanto todo mundo zoa 💪\n\n#historiacurta #animacao3d #nessacidade",
-      "duracao": 105.7,
-      "producao": "feita na conversa com o dono na noite de 7/12 (prévias v1–v4 + abertura com piano alto); a tarefa de produção de 8/12 não precisa refazer",
-      "qc": {
-        "referencias_ok": "sim: 105,7 s (102,9 s de fala + cartão 2,8 s), ~310 palavras, ~70 planos, plano médio, legenda 1–3 palavras com amarelo, HUSS! grande sincronizado com cada batida",
-        "nota_viral": 9,
-        "estilo_ok": "regra em 0,0 s com 4 moradores fazendo HUSS; bordão sonoro do meme volta 6 vezes; re-gancho aos ~49 s (HUSS guardados); final feliz e cidade toda treinando",
-        "imagem": "folhas de quadros conferidas; ajustes de câmera (cozinha, banheiro, ladeira, bolo)",
-        "personagens": "Téo, Mãe, Bia, Caio, Osmar, Célia + Bolinha (nova)",
-        "vozes": "transcrição conferida; gancho ElevenLabs com o 'RUSS' trocado pelo HUSS do meme",
-        "narracao": "ok",
-        "musica": "piano do dono; abertura alta (+20 dB por 2,5 s, pedido do dono 7/12) e depois ~-40 LUFS",
-        "quadros_piscando_consertados": 28,
-        "problemas": "nenhum pendente; dono aprovou a prévia ('Gostei')"
-      },
-      "media_id": "18151068739605705",
-      "publicado_em": "2026-12-08T21:55:00-03:00",
-      "story_estreou_media_id": "18117964139331796",
-      "tiktok": {
-        "id": "7717102372912155911",
-        "metricool_id": 460158371,
-        "status": "publicado",
-        "privacidade": "publico",
-        "postado_em": "2026-12-08T21:58:00-03:00",
-        "video": "videos/teo3d/huss-poder-aleatorio-tiktok.mp4",
-        "obs_id": "fechamento 8/12: o id do Metricool (7717102017176553490) não é o video_id do Windsor; o real (criado 21:58) é 7717102372912155911",
-        "id_metricool_published": "7717102017176553490"
-      }
-    },
-    {
-      "historia": "poco-da-luz",
-      "titulo": "Nessa cidade, o sol é dividido por andar",
-      "data": "2026-12-10",
-      "modelo": "2",
-      "status": "publicado",
-      "video": "videos/teo3d/poco-da-luz.mp4",
-      "capa": "videos/teo3d/poco-da-luz-capa.jpg",
-      "legenda": "Nessa cidade, o sol é dividido por andar. ☀️\nA minha irmã só ganhava um minuto de luz por dia… até eu descobrir quem mandava aquela luzinha.\n\nManda pra quem divide até o último pedaço com você 💛\n\n#historiacurta #animacao3d #nessacidade",
-      "duracao": 121.4,
-      "qc": {
-        "referencias_ok": "sim: 121,4 s (118,6 s de fala + cartão 2,8 s), 361 palavras (~3,1 palavras/s com as pausas e os sinais), ~85 planos (1 corte a cada ~1,4 s), legenda de UMA palavra (amarelo = chave, vermelho = perigo), HUD ANDAR/LUZ com ▲▼ e POF!, mapa do poço aos 5,6 s, flash branco na virada (88,8 s) e no sol chegando no fundo (102 s), cartão final @mundoemhistorias",
-        "nota_viral": 8,
-        "estilo_ok": "Modelo 2: poço vertical com 50 andares em volta do vão reconhecível no 1º plano (F1); motor trocado comida→luz do sol (F2); as 4 coisas (F3): Lili com 1 minuto de luz em 0–4 s, pergunta 'quem manda a luzinha?' até 72 s, lanterna da Lili quebra (pessoal), virada da vovó Zezé que mandava a própria luz; humor de boa (nariz branco, cachorro de óculos, cueca no raio de sol, OI de trás pra frente); nada do filme (nome, cena, fala); sem terror. Testes do dia: pergunta no meio (48,8 s, ~40%) com faixa na tela; som-assinatura em 0,0 s + 5 voltas. Final feliz e última frase fecha a regra.",
-        "imagem": "folha do vídeo todo + abertura conferidas; closes refeitos (cabeça cortada no 1º teste de stills), cenas noturnas clareadas; subida final refeita (andares pulando)",
-        "personagens": "2 olhos e 1 boca em todos; Téo = TEO_R6; barba do Osmar tirada para não cobrir a boca; braços colados; lanternas suaves",
-        "vozes": "transcrição final bate com o roteiro (whisper só confunde 'Zezé' e 'protetor', fala ok); Lili com ajuste novo 1.2 (1.3 saía ininteligível); gancho ElevenLabs leu certo",
-        "narracao": "ok, sem silêncio > 1,2 s",
-        "musica": "piano do dono; abertura média (+14 dB por 2,5 s) e depois -44,6 LUFS sozinha (bem baixinha); final -15,0 LUFS integrado",
-        "quadros_piscando_consertados": 13,
-        "problemas": "algumas cenas noturnas continuam escuras (de propósito, mas no limite); o limpar_quadros apagava as piscadas de propósito do código OI e os flashes: ganhou a opção --proteger (janelas de efeito), quadros em faixas = 0; duração 121 s, acima do alvo 100–115 s dos APRENDIZADOS"
-      },
-      "ideia_de_filme": "poço vertical de níveis (não citar o nome)",
-      "testes": [
-        "pergunta no meio aos 48,8 s",
-        "som-assinatura do código OI em 0,0 s + 5 voltas"
-      ],
-      "media_id": "18420498565081254",
-      "publicado_em": "2026-12-10T21:53:00-03:00",
-      "story_estreou_media_id": "18092589767294378",
-      "tiktok": {
-        "id": "7717844530875190536",
-        "metricool_id": 463268873,
-        "status": "publicado",
-        "privacidade": "publico",
-        "postado_em": "2026-12-10T21:58:00-04:00",
-        "video": "videos/teo3d/poco-da-luz-tiktok.mp4"
-      }
-    },
-    {
-      "historia": "trem-que-nunca-para",
-      "titulo": "Nessa cidade, a nota decide o seu vagão",
-      "data": "2026-12-13",
-      "modelo": "2",
-      "status": "publicado",
-      "video": "videos/teo3d/trem-que-nunca-para.mp4",
-      "capa": "videos/teo3d/trem-que-nunca-para-capa.jpg",
-      "legenda": "Nessa cidade, a nota decide o seu vagão. 🚆\nA minha melhor amiga caiu pro último vagão por meio ponto… até eu descobrir quem dirige esse trem.\n\nManda pra quem tem a letra mais feia que você conhece ✍️\n\n#historiacurta #animacao3d #nessacidade",
-      "duracao": "120,3 s",
-      "gancho": "Nessa cidade, a nota decide o seu vagão. (voz do Téo: créditos ElevenLabs acabaram — 59 caracteres sobrando)",
-      "qc": {
-        "referencias_ok": true,
-        "nota_viral": 8,
-        "estilo_ok": true,
-        "imagem": "81 planos (1 corte a cada ~1,48 s), legenda de 1 palavra (amarelo/vermelho), HUD VAGÃO/NOTA/VELOCIDADE/AURA com seta e POF!, flash branco na virada, cartão final; 2 planos refeitos antes do QC final (close do Vicente que ficava preto e a locomotiva em silhueta)",
-        "personagens": "TEO_R6, Bia R6, Vicente e Senhora novos (registrados); 2 olhos e 1 boca em todos; boca mexe só em quem fala",
-        "vozes": "transcrição final bate com o roteiro (Whisper só confunde 'Nota dez vai'/'só abre' de leve); Téo Piper 0.88; Bia, Vicente, Senhora com ajustes próprios",
-        "narracao": "392 palavras em 117,6 s = 3,3 palavras/s; sem silêncio > 1,2 s",
-        "musica": "piano do dono, abertura média 2,5 s e depois ~-44 LUFS sozinha; final -15 LUFS integrado",
-        "quadros_piscando_consertados": "16 no 1º render + 13 após emendar os 2 planos; 2ª passada 0",
-        "problemas": "re-gancho 'E isso foi só o começo.' caiu aos ~54 s (teste pedia 40–45 s); 120 s (acima dos 100–115 s do teste); gancho sem ElevenLabs (créditos acabaram)"
-      },
-      "media_id": "18092888150283331",
-      "publicado_em": "2026-12-13T21:55:00-03:00",
-      "youtube": {
-        "id": "J16ozCaBVy0",
-        "url": "https://www.youtube.com/watch?v=J16ozCaBVy0",
-        "status": "publicado",
-        "postado_em": "2026-12-13T21:57:00-03:00"
-      },
-      "tiktok": {
-        "id": "7718958115403681044",
-        "metricool_id": 466924064,
-        "status": "publicado",
-        "privacidade": "publico",
-        "postado_em": "2026-12-13T21:59:00-03:00",
-        "video": "videos/teo3d/trem-que-nunca-para-tiktok.mp4",
-        "obs_id": "fechamento 13/12: o id do Metricool (7718957668291037185) não é o video_id do Windsor; o real (criado 21:59) é 7718958115403681044",
-        "id_metricool_published": "7718957668291037185"
-      },
-      "story_estreou_media_id": "18101899847434216"
-    },
-    {
-      "historia": "cidade-dividida-p1",
-      "titulo": "Nessa cidade, um muro separa dois sistemas",
-      "data": "2026-12-15",
-      "modelo": "2",
-      "serie_especial": "cidade-dividida",
-      "parte": "1/3",
-      "status": "publicado",
-      "video": "videos/teo3d/cidade-dividida-p1.mp4",
-      "capa": "videos/teo3d/cidade-dividida-p1-capa.jpg",
-      "embreve_titulo_novo": "videos/teo3d/cidade-dividida-p1-embreve-2026-12-15.jpg (NÃO postado por esta tarefa: o prompt dela proíbe publicar)",
-      "legenda": "Capitalismo x comunismo: o que cada lado prometeu 🧱 (Parte 1/3)\nManda pra quem vive discutindo isso\n#historiacurta #animacao3d #nessacidade",
-      "titulo_tiktok": "Nessa cidade, um muro separa dois sistemas (Parte 1/3)",
-      "duracao": "65,3 s",
-      "composicao": "src/eps/Divida.tsx + divida_parts.tsx",
-      "producao": "3d/ep_divida",
-      "comentario_destaque": null,
-      "faixa_final": "não aplicada: numa parte de série a faixa 'o comentário mais curtido vira o próximo vídeo' contradiz o cartão 'PARTE 2 · AMANHÃ 21:52'",
-      "viral_predictor": {
-        "viral_probability": 52,
-        "fatores": {
-          "instagram": {
-            "hook_strength": 62,
-            "novelty_score": 70,
-            "emotional_resonance": 55,
-            "visual_appeal": 68,
-            "timing_factor": 45
-          },
-          "tiktok": {
-            "first_3_seconds": 58,
-            "comment_potential": 80,
-            "shareability": 62,
-            "completion_rate_estimate": 60,
-            "music_trend_fit": 40
-          }
-        },
-        "fator_mais_fraco": "timing_factor (parte de série: partes 1/N da conta ficam em ~120–300 views)",
-        "refeito": "abertura refeita: 1ª versão abria com a cidade de longe e a linha ainda invisível em 0,0 s (nota ~45); refação abre no rolo de tinta pintando a linha amarela em close e recua até a cidade (52)"
-      },
-      "qc": {
-        "referencias_ok": "65,3 s (abaixo dos 90 s porque o roteiro do dono para a P1 tem ~220 palavras; falas mantidas, só trocas de pronúncia do Piper); 3,6 palavras/s; 45 planos em 62,6 s de fala = 1 corte a cada 1,39 s; legenda de uma palavra; HUD ANO 0→5 com ▲▼ e POF!; mapa da cidade dividida em 1,6 s; cartão final PARTE 1/3 + PARTE 2 AMANHÃ 21:52 + @mundoemhistorias",
-        "nota_viral": 7,
-        "estilo_ok": "gancho em 0,0 s com a linha sendo pintada; regra explicada nas 2 primeiras frases + mapa; cada frase com cenário próprio (banca, 3 bancas, preço R$5→R$4, pastel de brigadeiro, fila, posto de saúde, escola, oficina FECHADO, mega oficina, guichê com carimbo NEGADO, padaria nº 3, palanque, placa SÓ COM PERMISSÃO); justo com os dois lados (acertos e problemas de cada um); sem políticos, partidos, países ou símbolos; SEM final feliz e terminando em gancho por exceção do dono; flash na virada (58,9 s)",
-        "imagem": "Modelo 2 (CharR6, sol com sombras, ano 5 em luz fria de fim de tarde); 2 olhos e 1 boca em todos; Chefe com óculos escuros; legendas legíveis",
-        "personagens": "TEO_R6 e BIA iguais ao registro; novos: PAI, JORGE, ROSA, CHEFE, GUARDA, FUNC, IG1-3",
-        "vozes": "Piper: Téo, Bia, Jorge (novo). Gancho com a voz do Téo: créditos ElevenLabs acabaram (59 caracteres livres)",
-        "narracao": "transcrição do áudio final confere com o roteiro",
-        "musica": "piano do dono, abertura média 2,5 s e baixinho depois (~-44 LUFS sozinho)",
-        "quadros_piscando_consertados": 4,
-        "problemas": "duração curta (65 s) para o formato; nota do viral predictor 52 (<60) por ser parte de série"
-      },
-      "media_id": "18085380170379646",
-      "publicado_em": "2026-12-15T21:55:00-03:00",
-      "youtube": {
-        "id": "U2PPZZtw-II",
-        "url": "https://www.youtube.com/watch?v=U2PPZZtw-II",
-        "status": "publicado",
-        "postado_em": "2026-12-15T21:02:00-03:00"
-      },
-      "tiktok": {
-        "id": "7719700704394251527",
-        "metricool_id": 470420244,
-        "status": "publicado",
-        "privacidade": "publico",
-        "postado_em": "2026-12-15T22:01:00-03:00",
-        "video": "videos/teo3d/cidade-dividida-p1-tiktok.mp4",
-        "obs_id": "fechamento 15/12: confirmado no Windsor (criado 22:01 Brasília, público, 17 views na 1ª hora)"
-      },
-      "story_estreou_media_id": "18242870290320277"
-    },
-    {
-      "historia": "cidade-dividida-p2",
-      "titulo": "Nessa cidade, a promessa virou outra coisa",
-      "data": "2026-12-16",
-      "modelo": "2",
-      "serie_especial": "cidade-dividida",
-      "parte": "2/3",
-      "status": "publicado",
-      "video": "videos/teo3d/cidade-dividida-p2.mp4",
-      "capa": "videos/teo3d/cidade-dividida-p2-capa.jpg",
-      "legenda": "Cidade Dividida · Parte 2 🧱\nManda pra quem precisa ver isso\n#historiacurta #animacao3d #nessacidade",
-      "titulo_tiktok": "Cidade Dividida (Parte 2/3)",
-      "duracao": "65,6 s",
-      "gancho": "Vinte anos depois, os dois lados viraram o contrário do que prometeram. (voz do Téo: créditos ElevenLabs acabaram — 59 caracteres sobrando)",
-      "composicao": "src/eps/Divida2.tsx + divida2_parts.tsx (reaproveita City/elenco de divida_parts.tsx da P1)",
-      "producao": "3d/ep_divida2",
-      "comentario_destaque": null,
-      "faixa_final": "não aplicada (como na P1: numa parte de série a faixa contradiz o cartão 'PARTE 3 (FINAL) · AMANHÃ 21:52')",
-      "viral_predictor": {
-        "viral_probability": 62,
-        "fatores": {
-          "instagram": {
-            "hook_strength": 68,
-            "novelty_score": 65,
-            "emotional_resonance": 62,
-            "visual_appeal": 70,
-            "timing_factor": 55
-          },
-          "tiktok": {
-            "first_3_seconds": 64,
-            "comment_potential": 85,
-            "shareability": 66,
-            "completion_rate_estimate": 62,
-            "music_trend_fit": 40
-          }
-        },
-        "motivos": "gancho = as duas promessas carimbadas em close em 0,0–1,6 s ('NÃO PRA TODOS' no outdoor do Lado Livre, 'NÃO VIROU' na faixa do Lado Igual) com a fala 'Vinte anos depois, os dois lados viraram o contrário do que prometeram'; tema de debate (comentários); timing mais fraco porque é a Parte 2 (depende de quem viu a P1) e sai no mesmo dia do conto",
-        "fator_mais_fraco": "timing_factor (parte 2 de série, post extra de quarta)",
-        "refeito": "1ª versão abria num plano aéreo da cidade (~54, o mesmo erro da P1); refação só dos 3,5 s iniciais: outdoor 'QUEM TRABALHA, SOBE' carimbado em close em 0,0 s → faixa 'NINGUÉM PASSA NECESSIDADE' carimbada → cidade inteira (62)"
-      },
-      "virality_predictor_higgsfield": "indisponível (Higgsfield não conectada)",
-      "qc": {
-        "referencias_ok": "65,6 s (62,8 s de fala + cartão 2,8 s; roteiro do dono para a P2 tem ~230 palavras, mantido); 3,7 palavras/s; 42 planos em 62,8 s = 1 corte a cada ~1,5 s; legenda de uma palavra (amarelo/vermelho); HUD ANO 20→5 (anteriormente)→12→20 com ▲▼ e POF!; ANTERIORMENTE de 1 frase (3,5–8,2 s, ~4,7 s: a frase do roteiro tem 17 palavras) com faixa e tom sépia; flash nos carimbos, no banco e no muro; cartão PARTE 3 (FINAL) · AMANHÃ 21:52 + @mundoemhistorias",
-        "nota_viral": 8,
-        "estilo_ok": "falas do roteiro do dono (trocas só de pronúncia: 'Tinha pão pra todo mundo. Mas só de um tipo. E tinha fila.', 'foi reclamar', 'Todas para o mesmo lado', 'em um mês'); cada frase com cenário próprio (robôs de entrega, PASTEL DO PAI 30 LOJAS, estudo às 23:40, OFICINA JÚNIOR, escadas NASCEU EM CIMA/EMBAIXO, BANCO FALIU, fila com caixas, maleta, jornal PREFEITO E A MALETA, urna, fila da Padaria Nº 3, sapatos MODELO 1/MODELO 2, carros do ANO 0, carro preto, loja SÓ CONSELHO, palanque, caixote na praça, fábrica com a cadeira vazia, jornal TUDO ÓTIMO, travessia com seta LIVRE, Chefe tirando os óculos, betoneira e blocos do muro); justo com os dois lados (Livre: invenção, subida possível mas desigual, crise do banco, tentativa de corrupção barrada por jornal e voto; Igual: pão e casa pra todos, mas fila, nada novo, elite, quem reclama some fora da tela, jornal único, fuga e muro); sem políticos, partidos, países ou símbolos reais; sem violência (a pessoa some fora da tela: cadeira vazia); sem final feliz e terminando em gancho por exceção do dono",
-        "imagem": "Modelo 2 (CharR6, sol com sombras; fim em luz fria como o ANO 5 da P1); 2 olhos e 1 boca em todos; folha de stills revisada 4 vezes antes do render (câmeras coladas, estudo escuro, degrau, maleta, sapatos, fábrica e X preto corrigidos) e 4 trechos re-renderizados depois (abertura, fila de demitidos, maleta)",
-        "personagens": "TEO_R6, BIA, CHEFE, GUARDA, IG1–3, FUNC iguais à P1; PAI e JORGE da P1 envelhecidos (PAI20 de terno com o avental, JORGE20 com barba branca); novos: FILHO do Jorge, MOCA da escada, RICO de cartola, PREF (prefeito), VIZIG (vizinho da Bia de boné)",
-        "vozes": "Piper: Téo 0.88 e Bia (ajuste travado), iguais à P1; ninguém novo fala; gancho com a voz do Téo (ElevenLabs sem créditos)",
-        "narracao": "transcrição do áudio final confere com o roteiro (Whisper só troca 'Bia'→'via' e 'sapato'→'sapatro' por causa da mixagem; nas falas isoladas saiu certo)",
-        "musica": "piano do dono, abertura média 2,5 s e depois baixinho (música sozinha após 4,5 s: -44,6 LUFS); final -14,8 LUFS integrado; sem silêncio > 1,2 s",
-        "quadros_piscando_consertados": 0,
-        "problemas": "duração 65,6 s (abaixo dos 90 s do formato, igual à P1, porque o roteiro do dono é curto); ANTERIORMENTE com ~4,7 s (frase do roteiro mantida); créditos ElevenLabs acabaram"
-      },
-      "media_id": "18145717867718559",
-      "publicado_em": "2026-12-16 21:55",
-      "youtube": {
-        "id": "cmJxsTGYMF4",
-        "url": "https://www.youtube.com/watch?v=cmJxsTGYMF4",
-        "status": "publicado",
-        "postado_em": "2026-12-16T21:57:00-03:00",
-        "capa": "sem_permissao"
-      },
-      "story_media_id": "17946730755400118",
-      "tiktok": {
-        "id": "7720070920458472710",
-        "metricool_id": 472099296,
-        "status": "publicado",
-        "privacidade": "publico",
-        "postado_em": "2026-12-16T21:58:00-03:00",
-        "video": "videos/teo3d/cidade-dividida-p2-tiktok.mp4",
-        "obs": "fechamento 16/12: confirmado no Windsor (criado 21:58 Brasília, 27 views na 1ª hora)",
-        "url": "https://www.tiktok.com/@mundo.em.historias1/video/7720070920458472710"
-      }
-    },
-    {
-      "historia": "cidade-dividida-p3",
-      "titulo": "Nessa cidade, o muro só tinha um lado",
-      "data": "2026-12-17",
-      "modelo": "2",
-      "serie_especial": "cidade-dividida",
-      "parte": "3/3",
-      "status": "publicado",
-      "video": "videos/teo3d/cidade-dividida-p3.mp4",
-      "capa": "videos/teo3d/cidade-dividida-p3-capa.jpg",
-      "legenda": "Cidade Dividida · Parte 3 (final) 🧱\nManda pra quem discute isso no almoço de família\n#historiacurta #animacao3d #nessacidade",
-      "titulo_tiktok": "Cidade Dividida (Parte 3/3)",
-      "duracao": "58,2 s",
-      "gancho": "Nessa cidade, o muro tinha guarda de um lado só. (voz do Téo: créditos ElevenLabs acabaram — 59 caracteres sobrando)",
-      "composicao": "src/eps/Divida3.tsx (reaproveita City/Muro/Fabrica/Urna das P1/P2; novos: torre com holofote, arame, escadas, balão, túnel, alto-falante, buraco, quarto da Bia à luz de vela, carta)",
-      "producao": "3d/ep_divida3",
-      "qc": {
-        "referencias_ok": "58,2 s (55,5 s de fala + cartão 2,8 s; roteiro do dono para a P3 tem ~190 palavras, mantido); 3,4 palavras/s; ~38 planos = 1 corte a cada ~1,5 s; legenda de uma palavra (amarelo/vermelho); HUD ANO 30→20 (anteriormente)→30 com ▲▼ e POF!; ANTERIORMENTE ~3,1 s (ajuste do dono); abertura de perto e em movimento (holofote girando, depois recua ao longo do muro); virada visual em 41,9 s com flash, boom e contador TENTATIVAS DE SAIR girando; cartão CIDADE DIVIDIDA · FIM + @mundoemhistorias",
-        "nota_viral": 8,
-        "estilo_ok": "falas do roteiro do dono (trocas só de pronúncia no Piper: vírgulas em 4 falas; carta abre com 'Querido Téo,' porque 'Téo' no começo saía 'Então/até'); cada frase com cenário próprio (torre e holofote, faixas NINGUÉM VIGIA x GUARDA 24 H, escadas/balão/túnel, holofotes pra dentro, homem no banco sob outdoor SUPER CARRO, LIQUIDAÇÃO FECHANDO, protesto MAIS AJUDA! x MENOS IMPOSTO!, urna AJUDA DESEMPREGO, É DEMAIS!, briga e aperto de mão, operários tapando buraco, alto-falante TUDO ÓTIMO, BURACO DO ANO 0, papel por cima do muro, Bia à luz de vela, fila + carro preto, Bia na janela, carta sem assinatura, muro, promessas carimbadas NÃO ENTREGOU, cadeira vazia, escada no muro, close do Téo); justo com os dois lados; sem palavras proibidas, políticos, países ou símbolos reais; sem violência (quem some, some fora da tela); sem final feliz por exceção do dono",
-        "imagem": "Modelo 2 (CharR6, sombras; noite clareada após a 1ª folha); folha de stills revisada 3 vezes antes do render (câmeras atrás de cabeças, câmera do outro lado do muro, close escuro, quarto da Bia, carta cortada, buraco sob a torre corrigidos)",
-        "personagens": "TEO_R6, BIA, CHEFE, GUARDA, IG1–3, VIZ1–4 iguais às P1/P2; novos sem fala: SEMTETO (homem no banco), OPER/OPER2 (operários)",
-        "vozes": "Piper: Téo 0.88 e Bia (ajuste travado); gancho com a voz do Téo (ElevenLabs sem créditos)",
-        "narracao": "transcrição do áudio final confere com o roteiro (Whisper troca 'Brigaram'→'Pregaram', 'pulando'→'colando', 'Téo'→'Téu' por causa da mixagem; 'elite e um' sai rápido)",
-        "musica": "piano do dono, abertura média 2,5 s e depois baixinho; final -15,0 LUFS integrado; sem silêncio > 1,2 s",
-        "quadros_piscando_consertados": 6,
-        "problemas": "duração 58,2 s (abaixo dos 90 s do formato, como P1/P2, porque o roteiro do dono é curto); créditos ElevenLabs acabaram; virada em 41,9 s (pedido ~44 s)"
-      },
-      "media_id": "18428742376159931",
-      "publicado_em": "2026-12-17T21:55:00-03:00",
-      "youtube": {
-        "id": "QLGiUSRD1Xk",
-        "url": "https://www.youtube.com/watch?v=QLGiUSRD1Xk",
-        "status": "publicado",
-        "postado_em": "2026-12-17T21:56:00-03:00",
-        "capa": "sem_permissao"
-      },
-      "tiktok": {
-        "id": "7720443158764489992",
-        "metricool_id": "473768431",
-        "status": "publicado",
-        "privacidade": "publico",
-        "postado_em": "2026-12-17T22:00:00-03:00",
-        "video": "videos/teo3d/cidade-dividida-p3-tiktok.mp4"
-      }
-    },
-    {
-      "historia": "toque-de-silencio",
-      "titulo": "Nessa cidade, quem faz barulho é levado",
-      "data": "2026-12-20",
-      "modelo": "2",
-      "serie_especial": "toque-de-silencio",
-      "parte": "1/3",
-      "status": "publicado",
-      "video": "videos/teo3d/toque-de-silencio.mp4",
-      "capa": "videos/teo3d/toque-de-silencio-capa.jpg",
-      "legenda": "Toque de Silêncio · Parte 1 🎧\nChuta aí: pra onde o caminhão leva? 👀\n#historiacurta #animacao3d #nessacidade",
-      "titulo_tiktok": "Toque de Silêncio (Parte 1/3)",
-      "duracao": "57,7 s",
-      "gancho": "Nessa cidade, quem faz barulho depois das dez da noite é levado por um caminhão. (voz do Téo: créditos ElevenLabs acabaram — 59 caracteres sobrando)",
-      "composicao": "src/eps/Toque.tsx + src/eps/toque_parts.tsx (cidade de noite com tapete na rua, casas, postes, placas TOQUE DE SILÊNCIO 22h–6h, torre do relógio, quadro LEVADOS 37, portão da estrada com corrente, caminhão preto com antena de prato que gira, quarto do Téo com relógio digital, sofá e armário)",
-      "producao": "3d/ep_toque",
-      "bordao_sonoro": "3d/audio/toque-hic.wav (soluço original sintetizado, 4 batidas + eco às 22:00)",
-      "comentario_destaque": null,
-      "faixa_final": "tools/comentario_destaque.py final 2.5 s",
-      "skills": "video-making e remotion-best-practices não carregadas (economia); técnica seguida: folhas de stills antes do render, re-render só de trechos. Viral Predictor pela cópia do repositório (Higgsfield não conectada)",
-      "viral_predictor": {
-        "viral_probability": 64,
-        "fatores": {
-          "instagram_reels": {
-            "hook_strength": 68,
-            "novelty_score": 72,
-            "emotional_resonance": 62,
-            "visual_appeal": 66,
-            "timing_factor": 70
-          },
-          "tiktok": {
-            "first_3_seconds": 60,
-            "music_trend_fit": 40,
-            "comment_potential": 72,
-            "shareability": 50,
-            "completion_rate_estimate": 70
-          }
-        },
-        "fator_mais_fraco": "first_3_seconds (o 1º quadro é a antena em close já girando, mas o problema pessoal — soluço — só entra aos 5,3 s)",
-        "refeito": "antes do render final: as 2 frases extras ('ninguém viu quem dirige', 'pantufa/tapete') tinham empurrado o soluço para 10 s; voltaram para depois do 'faltam dez minutos' e o soluço voltou aos 5,3 s como no roteiro (~58 → 64)"
-      },
-      "qc": {
-        "referencias_ok": "57,7 s (54,9 s de fala + cartão 2,8 s; abaixo dos 60–70 s da série porque o roteiro do dono tem ~150 palavras — completei com 6 frases curtas do próprio doc: pantufa/tapete, LEVADOS 37, quem dirige, 'a gente fazia tudo junto', confete, faróis); 188 palavras = 3,4 palavras/s; ~44 planos = 1 corte a cada ~1,3 s; legenda de uma palavra (amarelo/vermelho); HUD relógio 21:50→22:00 (vermelho a partir de 21:59) + SOLUÇOS 1→4 ▲, LEVADOS 37 ▲, SAÍDA FECHADA ▼ com POF!; mapa da regra aos 3,8 s; virada visual em 32,2 s (56%) com flash, boom e câmera subindo até o portão; flash no HIC! das 22:00; cartão PARTE 1/3 · PARTE 2 TERÇA 21:52 + @mundoemhistorias",
-        "nota_viral": 9,
-        "estilo_ok": "Modelo 2; série Toque de Silêncio P1 (falas do roteiro, só 'Me escondi'→'Então me escondi', 'A antena virou'→'Aí, a antena virou', 'Faltam'→'E faltam', 'água'… por pronúncia; frases extras curtas tiradas do Visual fixo/pistas do doc); abertura DE PERTO e em movimento (antena girando) com a regra em 0,0 s; F1 cidade silenciosa reconhecível; F2 motor = caminhão do silêncio; F3: soluço + 10 min (5,3 s), pergunta 'pra onde leva?', Bia calada, virada fica para a P3; F8 portão fechado e antena que ouve espirro a 3 ruas mostrados; F9 respiração, água de cabeça pra baixo, armário; pistas: confete no cabelo da Bia, LEVADOS 37; humor leve (pantufas, molhou a cara, ATCHIM!); termina no gancho 'Segue pra ver a Parte 2' (exceção da série); nada do filme (nome, criatura, cena)",
-        "imagem": "folhas de stills revisadas 4 vezes antes do render (antena fora do quadro, câmeras dentro do armário maciço, travesseiro cobrindo os olhos, portão escuro, Bia fora do quadro, luz estourando a pele do Téo corrigidos); 2 olhos e 1 boca em todos; nada preto",
-        "personagens": "TEO_R6 e BIA (iguais ao registro); novos sem fala: PANT1–PANT4 (vizinhos de pantufa), caminhão do silêncio",
-        "vozes": "Piper faber 0.88 (Téo); gancho com a voz do Téo (ElevenLabs sem créditos: 59 caracteres); HIC! é som original",
-        "narracao": "transcrição do áudio final confere com o roteiro (Whisper escreve 'Saí da cidade' sem a interrogação, 'espio' por 'espirro', 'guieto', 'faroes' — leitura do Piper ok)",
-        "musica": "piano do dono via musica_fundo (abertura média 2,5 s, depois baixinho; música sozinha -44,6 LUFS); final -15,1 LUFS integrado; sem silêncio > 1,2 s",
-        "quadros_piscando_consertados": 2,
-        "problemas": "duração 57,7 s (pouco abaixo dos 60–70 s da série); créditos ElevenLabs acabaram; a cena de cabeça pra baixo é a menos legível"
-      },
-      "media_id": "17926638747461554",
-      "publicado_em": "2026-12-20T21:55:00-03:00",
-      "youtube": {
-        "id": "4s-a_nMy3Ug",
-        "url": "https://www.youtube.com/watch?v=4s-a_nMy3Ug",
-        "status": "publicado",
-        "postado_em": "2026-12-20T21:56:00-03:00",
-        "capa": "sem_permissao"
-      },
-      "story_estreou_media_id": "18082043162583274",
-      "tiktok": {
-        "id": "7721555276578557205",
-        "metricool_id": 477730956,
-        "status": "publicado",
-        "privacidade": "publico",
-        "postado_em": "2026-12-20T21:58:00-03:00",
-        "video": "videos/teo3d/toque-de-silencio-tiktok.mp4",
-        "url": "https://www.tiktok.com/@mundo.em.historias1/video/7721555276578557205"
-      }
-    }
-  ],
-  "vozes": {
-    "teo": "Piper pt_BR-faber-medium --length-scale 0.88 (sem efeito)",
-    "narrador_canal": "ElevenLabs voice_id bpHcUMPGcBDm8xy573Qb (João Paulistano), eleven_multilingual_v2, generations_count 1 — só a 1ª frase",
-    "mae": "Piper faber 0.88 + ffmpeg asetrate=22050*1.07,aresample=22050,atempo=0.935",
-    "bia": "Piper faber 0.88 + ffmpeg asetrate=22050*1.13,aresample=22050,atempo=0.885",
-    "tico": "Piper faber 0.88 + ffmpeg asetrate=22050*1.03,aresample=22050,atempo=0.97,flanger=delay=1:depth=3:speed=6,aecho=0.8:0.5:14:0.35",
-    "nestor": "Piper faber 0.88 + ffmpeg asetrate=22050*0.9,aresample=22050,atempo=1.08",
-    "caio": "Piper faber 0.88 + ffmpeg asetrate=22050*1.2,aresample=22050,atempo=0.85",
-    "gato_bolinha": "Piper faber 0.88 + ffmpeg asetrate=22050*1.6,aresample=22050,atempo=0.7 (só \"Miau!\")",
-    "huss": "HUSS! do meme (áudio do dono 7/12): 3d/audio/huss-meme-forte.wav (único) e huss-meme-frase.wav (trios); mixado em ep_huss/som.py",
-    "lili": "Piper faber 0.88 + ffmpeg asetrate=22050*1.2,aresample=22050,atempo=0.85 (1.3 ficou ininteligível; evitar \"sol\"/\"Téo!\" no começo da fala)",
-    "zeze": "Piper faber 0.88 + ffmpeg asetrate=22050*1.1,aresample=22050,atempo=0.86,vibrato=f=5:d=0.1",
-    "sinal_poco": "SOM-ASSINATURA original: 3d/audio/poco-sinal-oi.wav (bipe 1046 Hz, código OI = 3 longas + 2 curtas, eco curto), gerado em ep_poco/som.py",
-    "vicente": "Piper faber 0.88 + ffmpeg asetrate=22050*0.92,aresample=22050,atempo=1.06,vibrato=f=4:d=0.06",
-    "dona_vagao4": "Piper faber 0.88 + ffmpeg asetrate=22050*1.09,aresample=22050,atempo=0.92",
-    "apito_trem": "SOM-ASSINATURA original: 3d/audio/trem-apito.wav (acorde lá-dó#-mi com sopro, 2 toques), gerado em ep_trem/som.py",
-    "jorge": "Piper faber 0.88 + ffmpeg asetrate=22050*0.86,aresample=22050,atempo=1.12 (Seu Jorge, Cidade dividida)",
-    "hic_toque": "SOM-ASSINATURA original: 3d/audio/toque-hic.wav (soluço sintetizado), gerado em ep_toque/som.py"
+ "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
+ "historia_atual": "minutos-de-recreio",
+ "titulo": "",
+ "fila_historias": [
+  {
+   "slug": "minutos-de-recreio",
+   "modelo": "2",
+   "ideia_de": "O Preço do Amanhã",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
   },
-  "elenco": {
-    "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",
-    "tico": "Robot em src/Scene.tsx",
-    "mae": "MAE em src/eps/Rosto.tsx: pele #c98a5c, vestido roxo #7a58a8, coque #3a2416, avental laranja #f08a24, cílios",
-    "bia": "BIA em src/eps/Rosto.tsx: pele #8d5a3b, jaqueta verde #3fa34d, tranças #1a1010 com elástico rosa, cílios",
-    "nestor": "NESTOR em src/eps/Palavra.tsx: pele #e8c0a0, careca, bigode branco, camisa cinza #6a6a72, calça #3a3a44; poder NÃO (cinza)",
-    "osmar_celia_caio": "OSMAR, CELIA, CAIO em src/eps/Rosto.tsx (copiados iguais em Palavra.tsx)",
-    "caio": "CAIO em src/eps/Palavra.tsx/Mentira.tsx: pele #a8693f, camiseta laranja #e85d3a, boné verde #1f8f5a",
-    "bolinha": "Cat em src/eps/Huss.tsx: gata cinza gordinha #8a8a96, coleira vermelha #e0242a, olhos pretos (dourados quando brilha)",
-    "modelo2_poco": "Modelo 2 (CharR6) em src/eps/Poco.tsx: TEO_R6; LILI (irmã do Téo, escala 0,72, pele #b9774f, pijama rosa #e86a9a listrado #f8d0e0, coque); ZEZE (vovó do andar 27, pele #e3b48f, cardigã lilás #8a6ab8, avental #d8c8a8, coque branco); BIA R6 (jaqueta verde #3fa34d com zíper, tranças); OSMAR R6 (camisa azul listrada, boné #22305a, nariz branco de protetor); VIZ1–VIZ4 moradores",
-    "vicente": "VICENTE (Modelo 2) em src/eps/trem_parts.tsx: R6, pele #e0b090, macacão azul #3a5a8a com alças #22324f, quepe #22324f, cabelo branco, crachá MAQ (maquinista do trem-que-nunca-para)",
-    "dona_vagao4": "DONA (Modelo 2) em src/eps/trem_parts.tsx: R6, pele #d9a07a, casaco verde-água #2f8a7a, cabelo grisalho chanel #a8a8b0",
-    "bia_r6": "BIA (Modelo 2) em src/eps/Poco.tsx e trem_parts.tsx: R6, jaqueta verde #3fa34d, tranças",
-    "cidade_dividida": "Modelo 2 em src/eps/divida_parts.tsx: PAI do Téo (pele #9a5f3a, camisa branca, avental #e85d3a, bigode); JORGE (pele #e3b48f, camisa xadrez vermelha #b8282a/#1f2a5a, careca); ROSA mãe da Bia (pele #7a4a2e, jaleco branco, crachá DRA, coque); CHEFE do Conselho (terno cinza #6a6a72, gravata #7a1a1a, óculos escuros, cabelo grisalho); GUARDA (verde-oliva #3a4a3a, quepe); FUNC do guichê (azul #5a6a8a, crachá CONS); IG1–IG3 moradores do Lado Igual (roupa bege #b8ad94); BIA e TEO_R6 iguais",
-    "cidade_dividida_p2": "Modelo 2 em src/eps/divida2_parts.tsx (P2, ANO 20): PAI20 = PAI de terno azul-escuro #2a2f45 com gravata laranja e o avental, cabelo grisalho; JORGE20 = JORGE com barba branca; FILHO do Jorge (macacão azul #2f6db3 com alças, cabelo espetado, crachá JR); MOCA da escada (blusa verde-água #3fa0a0, avental branco, coque); RICO (terno preto, gravata dourada, bigode, cartola); PREF prefeito (paletó #3a4a6a, gravata azul); CHEFE_SEM = CHEFE sem os óculos; VIZIG vizinho da Bia (roupa bege do Lado Igual + boné #5a5446)",
-    "toque_de_silencio": "Modelo 2 em src/eps/toque_parts.tsx: PANT1–PANT4 vizinhos de pantufa (bota felpuda rosa/azul/amarela; PANT4 com barba grisalha); Truck = caminhão do silêncio preto com antena de prato; TEO_R6 e BIA iguais"
+  {
+   "slug": "labirinto-da-cidade",
+   "modelo": "2",
+   "ideia_de": "Maze Runner",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
   },
-  "em_breve": [
-    {
-      "data": "2026-12-15",
-      "titulo": "Nessa cidade, quem faz barulho é levado",
-      "postado_em": "2026-12-15T07:18:00-03:00",
-      "imagem": "videos/teo3d/toque-de-silencio-embreve-2026-12-15.jpg",
-      "media_id": "18040874114904684",
-      "horario_do_video": "21:52"
-    },
-    {
-      "data": "2026-12-01",
-      "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
-      "postado_em": "2026-12-01T08:19:00-03:00",
-      "imagem": "videos/teo3d/voltar-no-tempo-embreve-2026-12-01.jpg",
-      "media_id": "17931664302424775",
-      "horario_do_video": "21:52"
-    },
-    {
-      "data": "2026-12-03",
-      "titulo": "NOVA HISTÓRIA DO TÉO",
-      "postado_em": "2026-12-03T08:19:00-03:00",
-      "imagem": "videos/teo3d/proxima-embreve.jpg",
-      "media_id": "17923790268535711",
-      "horario_do_video": "21:52"
-    },
-    {
-      "data": "2026-12-06",
-      "titulo": "NOVA HISTÓRIA DO TÉO",
-      "postado_em": "2026-12-06T09:18:00-03:00",
-      "imagem": "videos/teo3d/proxima-embreve-2026-12-06.jpg",
-      "media_id": "17917994028489460",
-      "horario_do_video": "21:52"
-    },
-    {
-      "data": "2026-12-08",
-      "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
-      "postado_em": "2026-12-08T07:19:00-03:00",
-      "imagem": "videos/teo3d/huss-poder-aleatorio-embreve.jpg",
-      "horario_do_video": "21:52",
-      "media_id": "18474106384136821"
-    },
-    {
-      "data": "2026-12-10",
-      "titulo": "NOVA HISTÓRIA DO TÉO",
-      "postado_em": "2026-12-10T08:18:00-03:00",
-      "imagem": "videos/teo3d/proxima-embreve-2026-12-10.jpg",
-      "horario_do_video": "21:52",
-      "media_id": "17918039139287665"
-    },
-    {
-      "data": "2026-12-10",
-      "titulo": "Nessa cidade, o sol é dividido por andar",
-      "postado_em": "2026-12-10T13:15:00-03:00",
-      "imagem": "videos/teo3d/poco-da-luz-embreve-2026-12-10.jpg",
-      "horario_do_video": "21:52",
-      "media_id": "18098640317173450",
-      "obs": "cartaz corrigido com título (o das 8:18 saiu sem título)"
-    },
-    {
-      "data": "2026-12-13",
-      "titulo": "Nessa cidade, a nota decide o seu vagão",
-      "postado_em": "2026-12-13T08:18:00-03:00",
-      "imagem": "videos/teo3d/trem-que-nunca-para-embreve-2026-12-13.jpg",
-      "media_id": "17959280394284021",
-      "horario_do_video": "21:52",
-      "obs": "cartaz 3D postado às 8h18 (o das 7h17 não chegou a sair); título travado"
-    },
-    {
-      "data": "2026-12-16",
-      "titulo": "Nessa cidade, a promessa virou outra coisa",
-      "postado_em": "2026-12-16T07:18:00-03:00",
-      "imagem": "videos/teo3d/cidade-dividida-p2-embreve-2026-12-16.jpg",
-      "media_id": "18065787098640560",
-      "horario_do_video": "21:52",
-      "obs": "série especial Cidade dividida P2 (post extra); título travado em titulo_por_data"
-    },
-    {
-      "data": "2026-12-17",
-      "titulo": "Nessa cidade, o muro só tinha um lado",
-      "postado_em": "2026-12-17T08:20:12-03:00",
-      "imagem": "videos/teo3d/cidade-dividida-p3-embreve-2026-12-17.jpg",
-      "horario_do_video": "21:52",
-      "obs": "série especial Cidade dividida P3 (final); título travado em titulo_por_data",
-      "media_id": "18049896656836424"
-    },
-    {
-      "data": "2026-12-20",
-      "titulo": "Nessa cidade, quem faz barulho é levado",
-      "serie": "Toque de Silêncio",
-      "parte": "1/3",
-      "postado_em": "2026-12-20T08:49:42-03:00",
-      "imagem": "videos/teo3d/toque-de-silencio-embreve-2026-12-20.jpg",
-      "horario_do_video": "21:52",
-      "media_id": "18124569173002850"
-    }
-  ],
-  "notas": [],
-  "historia_huss": {
-    "pedido": "dono 7/12/2026: usar o meme HUSS! como motor da história, 'o mais viral e aleatório', sair terça 8/12 21:52",
-    "roteiro": "3d/historias/huss-poder-aleatorio.md"
+  {
+   "slug": "cidade-das-cameras",
+   "modelo": "2",
+   "ideia_de": "O Show de Truman",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
   },
-  "modelos": {
-    "1": "Modelo 1 (HUSS!): Char toon, comédia leve, base ep_huss/Huss.tsx",
-    "2": "Modelo 2: CharR6 de bloco, luz de cinema e sombras, tenso e realista com humor de boa, base CharR6.tsx/TesteLuz.tsx"
+  {
+   "slug": "vila-da-cerca",
+   "modelo": "2",
+   "ideia_de": "A Vila",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
   },
-  "modelo_por_data": {
-    "2026-12-15": "2",
-    "2026-12-16": "2",
-    "2026-12-17": "2",
-    "2026-12-20": "2",
-    "2026-12-22": "2",
-    "2026-12-24": "2"
+  {
+   "slug": "cubo-das-salas",
+   "modelo": "2",
+   "ideia_de": "Cubo",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
   },
-  "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1).",
-  "regra_filmes": "Dono 8/12: histórias do Modelo 2 baseadas em filmes tensos (como O Poço), mudando a história; regras em 3d/historias/fila/filmes-modelo2.md",
-  "titulo_por_data": {
-    "2026-12-15": {
-      "slug": "cidade-dividida-p1",
-      "titulo": "Nessa cidade, um muro separa dois sistemas",
-      "travado": "SÉRIE ESPECIAL do dono (15/12/2026 12h48, na conversa): \"Cidade dividida\" em 3 partes, roteiro em 3d/historias/cidade-dividida.md; exceção às regras de história completa e final feliz SÓ para estes 3 vídeos; substitui toque-de-silencio, que foi para dom 20/12"
-    },
-    "2026-12-13": {
-      "slug": "trem-que-nunca-para",
-      "titulo": "Nessa cidade, a nota decide o seu vagão",
-      "travado": "escolhido e travado no cartaz EM BREVE de 13/12 (7h17); história da fila (Expresso do Amanhã); não mudar"
-    },
-    "2026-12-10": {
-      "slug": "poco-da-luz",
-      "titulo": "Nessa cidade, o sol é dividido por andar",
-      "travado": "cartaz EM BREVE corrigido em 10/12 com este título; não mudar"
-    },
-    "2026-12-16": {
-      "slug": "cidade-dividida-p2",
-      "titulo": "Nessa cidade, a promessa virou outra coisa",
-      "travado": "SÉRIE ESPECIAL do dono (15/12/2026 12h48, na conversa): \"Cidade dividida\" em 3 partes, roteiro em 3d/historias/cidade-dividida.md; exceção às regras de história completa e final feliz SÓ para estes 3 vídeos; post EXTRA de quarta 21:52"
-    },
-    "2026-12-17": {
-      "slug": "cidade-dividida-p3",
-      "titulo": "Nessa cidade, o muro só tinha um lado",
-      "travado": "SÉRIE ESPECIAL do dono (15/12/2026 12h48, na conversa): \"Cidade dividida\" em 3 partes, roteiro em 3d/historias/cidade-dividida.md; exceção às regras de história completa e final feliz SÓ para estes 3 vídeos"
-    },
-    "2026-12-20": {
-      "slug": "toque-de-silencio",
-      "titulo": "Nessa cidade, quem faz barulho é levado",
-      "travado": "título anunciado no cartaz EM BREVE de 15/12; adiado pelo dono para dom 20/12 por causa da série Cidade dividida; não mudar; vira a PARTE 1/3 da série Toque de Silêncio (dono 18/12/2026 19h06: \"Pode fazer outra série\"), mesmo slug e mesmo título; roteiro em 3d/historias/toque-de-silencio.md. Cartaz EM BREVE desta parte: python3 tools/cartaz3d.py embreve videos/teo3d/<slug>-embreve-<AAAA-MM-DD>.jpg \"\" \"<DD/MM> · 21h52\" --serie \"Toque de Silêncio\" --parte \"1/3\" (série: só nome + PARTE N, sem subtítulo)."
-    },
-    "2026-12-22": {
-      "slug": "toque-de-silencio-p2",
-      "titulo": "Nessa cidade, quem é levado volta sorrindo",
-      "travado": "SÉRIE Toque de Silêncio (dono 18/12/2026 19h06, na conversa: \"Pode fazer outra série. Deixe tudo certo para publicar, fazer, planejar tudo nas tarefas\"); roteiro em 3d/historias/toque-de-silencio.md; não mudar. Cartaz EM BREVE desta parte: python3 tools/cartaz3d.py embreve videos/teo3d/<slug>-embreve-<AAAA-MM-DD>.jpg \"\" \"<DD/MM> · 21h52\" --serie \"Toque de Silêncio\" --parte \"2/3\" (série: só nome + PARTE N, sem subtítulo). DONO 20/12/2026 23h56: cartaz EM BREVE no MESMO ESTILO do ESTREOU (cena real do vídeo dentro do card + faixa amarela) e \"nome da série em tudo\" (capa, cartaz e ESTREOU iguais). O cartaz desta data JÁ ESTÁ PRONTO e conferido: videos/teo3d/toque-de-silencio-p2-embreve-2026-12-22.jpg (cena do Téo assustado da Parte 1). Poste ESSE arquivo; não gere outro com a ficha do Téo. Capa do vídeo: python3 tools/cartaz3d.py capa videos/teo3d/<slug>-capa.jpg <still limpo da capa> --serie \"Toque de Silêncio\" --parte \"2/3\"."
-    },
-    "2026-12-24": {
-      "slug": "toque-de-silencio-p3",
-      "titulo": "Nessa cidade, o silêncio tinha um segredo",
-      "travado": "SÉRIE Toque de Silêncio (dono 18/12/2026 19h06, na conversa: \"Pode fazer outra série. Deixe tudo certo para publicar, fazer, planejar tudo nas tarefas\"); roteiro em 3d/historias/toque-de-silencio.md; não mudar. Cartaz EM BREVE desta parte: python3 tools/cartaz3d.py embreve videos/teo3d/<slug>-embreve-<AAAA-MM-DD>.jpg \"\" \"<DD/MM> · 21h52\" --serie \"Toque de Silêncio\" --parte \"3/3\" (série: só nome + PARTE N, sem subtítulo). DONO 20/12/2026 23h56: cartaz EM BREVE no MESMO ESTILO do ESTREOU (cena real do vídeo dentro do card + faixa amarela) e \"nome da série em tudo\" (capa, cartaz e ESTREOU iguais). Acrescente --foto <quadro.jpg>, com quadro.jpg tirado da PARTE 2 (ffmpeg -ss <seg> -i videos/teo3d/toque-de-silencio-p2.mp4 -frames:v 1 quadro.jpg; Téo de frente e expressivo, confira com Read); nunca a ficha do Téo antigo. Capa do vídeo: python3 tools/cartaz3d.py capa videos/teo3d/<slug>-capa.jpg <still limpo da capa> --serie \"Toque de Silêncio\" --parte \"3/3\"."
-    }
+  {
+   "slug": "cidade-sem-cor",
+   "modelo": "2",
+   "ideia_de": "O Doador de Memórias",
+   "doc": "3d/historias/fila/filmes-modelo2.md"
+  }
+ ],
+ "historias_publicadas": [
+  {
+   "slug": "voltar-no-tempo",
+   "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
+   "premissa": "Nessa cidade, voltar 10 segundos no tempo apaga o rosto de quem você ama",
+   "data": "2026-12-01"
   },
-  "regra_titulo_travado": "Dono 10/12/2026: o cartaz EM BREVE do Téo 3D NUNCA sai só com 'NOVA HISTÓRIA DO TÉO'; tem que ter o título da história. O título de cada dia fica em titulo_por_data[AAAA-MM-DD] = {slug, titulo}. Quem chegar primeiro (o cartaz EM BREVE de manhã) escolhe a história (historia_atual se ainda não publicada; senão a 1ª de fila_historias, respeitando modelo_por_data) e escreve o título 'Nessa cidade, ...' (até ~45 caracteres, sem nome de filme). Depois disso a história e o título ficam TRAVADOS: a produção das 15:23 usa exatamente esse slug e esse título na capa, na legenda e no vídeo.",
-  "explicativos": [
-    {
-      "slug": "elevador",
-      "titulo": "Como funciona o elevador",
-      "data": "2026-12-14",
-      "tema": "Como o elevador sobe, desce e não cai: máquina de tração, contrapeso, guias, cabos de suspensão, limitador de velocidade, freio de segurança (Otis, 1854) e para-choque",
-      "status": "publicado",
-      "video": "videos/teo3d/explica-elevador.mp4",
-      "capa": "videos/teo3d/explica-elevador-capa.jpg",
-      "legenda": "Como um elevador consegue não cair nem quando o cabo arrebenta? 🛗\nO Téo monta um elevador peça por peça: motor, contrapeso, guias, cabos, limitador, freio de segurança e para-choque.\n\nManda pra quem tem medo de elevador 😅\n\n#comofunciona #curiosidades #animacao3d",
-      "duracao": "143,9 s",
-      "roteiro": "3d/explica/elevador.md",
-      "composicao": "src/eps/Elevador.tsx",
-      "refrao": "Térreo expresso!",
-      "fontes": [
-        "https://bdm.unb.br/bitstream/10483/13095/1/2015_FelipedeOliveiraFerreira.pdf",
-        "https://elevatorworld.com/?p=113820",
-        "https://elevatorworld.com/?p=66857",
-        "https://revistas.icesp.br/index.php/TEC-USU/article/download/1311/1065",
-        "https://www.dir.ca.gov/Title8/3036.html",
-        "https://revistapesquisa.fapesp.br/rumo-aos-ceus-das-cidades/",
-        "https://www.guinnessworldrecords.com/world-records/72451-first-safety-elevator-lift"
-      ],
-      "qc": {
-        "nota": 9,
-        "parada_do_dedo": 2,
-        "clareza": 2,
-        "corrente": 2,
-        "e_por_isso_e_comparacoes": 1,
-        "final": 2,
-        "detalhes": "corda arrebenta em 0,55 s (X + queda + POF da melancia em 2,4 s); 7 elos, cada um com fracasso → solução → cartão amarelo do termo + etiqueta ①–⑦ + KIT ELEVADOR n/7; 6 rebobinares com VHS; 3 'é por isso que'; comparações 30 m = 10 andares, gangorra, 12×, 115%; RECAPITULANDO com lista 7/7, PARABÉNS, chamada TÉCNICO/PASSAGEIRO e cartão final SEGUNDA E SEXTA: TÉO EXPLICA",
-        "numeros_conferidos": "40–50% (UnB + Elevator World), 12× com 3+ cabos (NBR 16042/EN 81-20), 115% (NM 207 + Cal. Code §3036), 1854 Nova York (FAPESP + Guinness)",
-        "narracao": "482 palavras em ~141 s (3,4 palavras/s); voz do Téo no Piper, falas conferidas com faster-whisper (corrigidos: 'Térreo' → 'Térrio', 'Nova Iórque', 'Elisha Ótis', 'lá em cima um motor', 'precisa puxar')",
-        "imagem": "1080x1920, 30 fps, 143,9 s; 3 trechos re-renderizados (1854, porta/musiquinha, 4 coisas) e emendados; quadros piscando consertados: 35 (flashes) e 2ª passada 0",
-        "musica": "explicativo.mp3 (MC808) abertura média 2,5 s e depois baixinha; final -14,8 LUFS; sem silêncio > 1,2 s",
-        "problemas": "comparações do dia a dia só em parte (12× e 115% sem comparação concreta); ritmo no limite (3,4 palavras/s)"
-      },
-      "musica": "do dono (explicativo.mp3, MC808 escolhida a pedido do dono em 11/12)",
-      "skills": [
-        "video-making (stills antes do render, trechos re-renderizados)",
-        "remotion-best-practices (não consultada; motor já conhecido)"
-      ],
-      "media_id": "17960915910269512",
-      "publicado_em": "2026-12-14T17:55-03:00",
-      "hora": "17:55",
-      "story": {
-        "media_id": "17876837460643985",
-        "imagem": "videos/teo3d/explica-elevador-story.jpg"
-      },
-      "tiktok": {
-        "id": "7719267206126701832",
-        "metricool_id": 468425391,
-        "status": "publicado",
-        "privacidade": "publico",
-        "postado_em": "2026-12-14T17:59-03:00",
-        "video": "videos/teo3d/explica-elevador-tiktok.mp4",
-        "url": "https://www.tiktok.com/@mundo.em.historias1/video/7719267206126701832"
-      },
-      "recap_inicio_s": 115.7,
-      "duracao_s": 143.9,
-      "recap_check": {
-        "data": "2026-12-18",
-        "recap_inicio_s": 115.7,
-        "ig_tempo_medio_s": 13.4,
-        "tt_retencao_no_recap_pct": 4,
-        "tt_retencao_fim_pct": 1,
-        "conclusao": "Quase ninguém chega no recap: TikTok 4% no segundo 116 e 1% no fim (143 s); Instagram tempo médio 13,4 s (127 views, skip 35%). O vídeo tem 144 s: o recap fica depois de 80% do tempo. Sugestão: vídeo mais curto/recap mais cedo e gancho antes dele."
-      }
-    },
-    {
-      "slug": "aviao-sem-motor",
-      "titulo": "Os 2 motores apagaram… e o avião não caiu?",
-      "data": "2026-12-18",
-      "tema": "Por que um avião com os dois motores apagados não cai: sustentação da asa, voo planado (razão de planeio ~11–12:1), turbina de ar de impacto (RAT) e o caso real Air Transat 236 (2001, Açores, ~120 km planando, 306 vivos)",
-      "status": "publicado",
-      "video": "videos/teo3d/explica-aviao-sem-motor.mp4",
-      "capa": "videos/teo3d/explica-aviao-sem-motor-capa.jpg",
-      "legenda": "Os 2 motores apagaram a 10 km de altura… e o avião não caiu? ✈️\nO Téo explica a asa, o voo planado e a hélice escondida na barriga do avião.\n\nManda pra quem tem medo de avião 😅\n\n#curiosidades #comofunciona #animacao3d",
-      "duracao": "51,3 s",
-      "duracao_s": 51.3,
-      "recap_inicio_s": 43.17,
-      "formato": "muralha",
-      "roteiro": "3d/explica/aviao-sem-motor.md",
-      "composicao": "src/eps/ExplicaAviao.tsx",
-      "primeira_frase": "Os dois motores desse avião apagaram a dez quilômetros de altura… e o avião voou mais cento e vinte quilômetros.",
-      "fontes": [
-        "https://faa.gov/lessons_learned/transport_airplane/accidents/C-GITS",
-        "https://en.wikipedia.org/wiki/Air_Transat_Flight_236",
-        "https://skybrary.aero/articles/glide-performance",
-        "https://www.smithsonianmag.com/history-of-flight/deadstick-landings-9024499/",
-        "https://www2.anac.gov.br/anacpedia/ing-por/tr6496.htm",
-        "https://www.gov.br/anac/pt-br/centrais-de-conteudo/biblioteca/asas-do-conhecimento/05-cartilha-asas-do-conhecimento-aerodinamica-do-voo.pdf",
-        "https://olhardigital.com.br/2023/02/23/carros-e-tecnologia/por-que-o-aviao-voa-e-nao-cai-entenda-como-funciona-uma-aeronave/"
-      ],
-      "qc": {
-        "nota": 9,
-        "fato_chocante_0s": 2,
-        "clareza": 2,
-        "corrente": 2,
-        "e_por_isso_e_comparacoes": 2,
-        "duracao_40_60": 2,
-        "detalhes": "fato chocante falado e escrito gigante em 0,0 s (OS 2 MOTORES APAGARAM / …E NÃO CAIU?) com os motores em chama/fumaça e o Téo espantado na nuvem; 3 elos (sustentação, voo planado, turbina de ar de impacto), cada um com problema → solução → cartão amarelo + etiqueta ①②③; 2 fracassos com X + rebobinar; 'é por isso que' = caso real dos Açores; comparações: bicicleta na descida sem pedalar, desce 1 km → anda +10 km; piada do empurrão; recap de 1 frase que volta ao fato; 'Me segue, que segunda tem outra.' (hoje é sexta, o próximo sai segunda); cartão final SEGUNDA E SEXTA: TÉO EXPLICA",
-        "numeros_conferidos": "2º motor apagou a ~34.500 pés ≈ 10,5 km (FAA + SKYbrary); ~65 NM ≈ 120 km até Lajes (Wikipedia + SKYbrary); 306 a bordo, 0 mortes (Wikipedia + FAA: só feridos na evacuação); razão de planeio 767 = 12 (Smithsonian) e A330 ~11:1 (SKYbrary) ⇒ 'mais de dez'; RAT abriu automaticamente (Wikipedia) e definição ANACpédia",
-        "narracao": "171 palavras, 48,7 s de fala (3,5 palavras/s); Piper faber 0.88; falas conferidas com faster-whisper (corrigidos: 'e ele voou'→'e o avião voou', 'Ninguém morreu'→'E todo mundo sobreviveu', 'derruba'→'faz o avião cair', 'Segue'→'Me segue')",
-        "imagem": "1080x1920, 30 fps, 51,3 s; um render só; folha de stills antes (Téo aproximado na abertura, câmera da asa e do empurrão ajustadas); quadros piscando consertados 19+1 e 3ª passada 0",
-        "musica": "explicativo.mp3 (MC808) abertura média 2,5 s e depois baixinha (música sozinha -49,9 LUFS antes do loudnorm); final -14,7 LUFS; sem silêncio > 1,2 s (só o cartão final)",
-        "problemas": "etiqueta '① SUSTENTAÇÃO' sai um pouco cortada à esquerda no plano da asa (o cartão amarelo grande aparece inteiro); Virality Predictor da Higgsfield indisponível"
-      },
-      "viral_predictor": {
-        "viral_probability": 72,
-        "fatores": {
-          "hook_strength": 80,
-          "novelty_score": 70,
-          "emotional_resonance": 65,
-          "visual_appeal": 75,
-          "timing_factor": 75,
-          "first_3_seconds": 80,
-          "comment_potential": 55,
-          "shareability": 70,
-          "completion_rate_estimate": 65,
-          "music_trend_fit": 50
-        },
-        "fator_mais_fraco": "comment_potential (sem pergunta polêmica; chamada só para seguir)",
-        "refeito": false
-      },
-      "virality_predictor": "indisponivel",
-      "teste_3s": {
-        "resultado": "passou",
-        "quadros": "0,0 s: texto gigante 'OS 2 MOTORES APAGARAM' + motores com chama laranja e fumaça preta + Téo espantado na nuvem + HUD ALTURA 10 km / MOTORES 0/2; 1,0 s: etiquetas MOTOR 1 ✕ / MOTOR 2 ✕; 2,5 s: régua vermelha '10 km' até o oceano + cartão '10 km DE ALTURA'"
-      },
-      "musica": "do dono (explicativo.mp3, MC808 escolhida a pedido do dono em 11/12)",
-      "skills": [
-        "video-making (stills antes do render)",
-        "remotion-best-practices (motor já conhecido, não consultada)",
-        "viral-predictor (nota própria, Higgsfield não conectada)"
-      ],
-      "media_id": "17922309072542225",
-      "publicado_em": "2026-12-18T17:55-03:00",
-      "story_id": "18393970165230998",
-      "tiktok": {
-        "id": "7720752469197770004",
-        "metricool_id": 475121553,
-        "status": "publicado",
-        "privacidade": "publico",
-        "postado_em": "2026-12-18T18:01-03:00",
-        "video": "videos/teo3d/explica-aviao-sem-motor-tiktok.mp4",
-        "url": "https://www.tiktok.com/@mundo.em.historias1/video/7720752469197770004"
-      }
-    }
-  ],
-  "explicativo_regra": "TÉO EXPLICA (dono 11/12): segunda 17:52, regras E1–E10 de 3d/ESTILO.md; música do dono em assets/musica/explicativo.* (até chegar, piano). Registre cada um aqui: {slug, titulo, data, tema, status, video, capa, legenda, media_id, tiktok}.",
-  "especiais": [
-    {
-      "slug": "predio-claude",
-      "titulo": "Tour no Prédio Claude",
-      "data": "2026-12-14",
-      "hora": "12:52",
-      "status": "publicado",
-      "aprovado_por": "dono (13/12, revisou na conversa)",
-      "video": "videos/especiais/predio-claude.mp4",
-      "video_tiktok": "videos/especiais/predio-claude-tiktok.mp4",
-      "capa": "videos/especiais/predio-claude-capa.jpg",
-      "duracao": 98.4,
-      "modelo": "vlog no Prédio Claude (CharR6, src/eps/Predio.tsx, 3d/ep_predio)",
-      "legenda": "Fiz um tour no prédio onde 16 agentes de IA trabalham pra mim 🏢🤖\nCada andar é um nicho: tem estúdio 3D, fábrica 2D, sala dos contos, central de comentários... e um agente que me julga.\nQuer entrar no prédio e ver quem está trabalhando agora? Link na bio 👆\n#bastidores #animacao3d #inteligenciaartificial",
-      "tipo": "vlog",
-      "media_id": "18366246451220974",
-      "publicado_em": "2026-12-14 12:53",
-      "skills": "nenhuma (vlog pronto e aprovado pelo dono, publicado sem mudanças)",
-      "story_media_id": "18151642904561918",
-      "tiktok": {
-        "id": "7719189164456987924",
-        "metricool_id": 467949331,
-        "status": "PUBLISHED",
-        "privacidade": "PUBLIC_TO_EVERYONE",
-        "postado_em": "2026-12-14 12:56 (Brasília)",
-        "video": "videos/especiais/predio-claude-tiktok.mp4",
-        "url": "https://www.tiktok.com/@mundo.em.historias1/video/7719189164456987924"
-      }
-    }
-  ],
-  "serie_especial": {
-    "slug": "toque-de-silencio",
-    "nome": "Toque de Silêncio",
-    "doc": "3d/historias/toque-de-silencio.md",
-    "partes": {
-      "2026-12-20": "toque-de-silencio",
-      "2026-12-22": "toque-de-silencio-p2",
-      "2026-12-24": "toque-de-silencio-p3"
-    },
-    "regra": "Série pedida pelo dono em 18/12/2026 19h06 (\"Pode fazer outra série. Deixe tudo certo para publicar, fazer, planejar tudo nas tarefas\"). 3 partes de 60–70 s nos horários normais do Téo 3D (produção 15:23, publicação 21:52). Regras no bloco SÉRIE \"TOQUE DE SILÊNCIO\" no topo de 3d/ESTILO.md e roteiro em 3d/historias/toque-de-silencio.md. Na produção, registre no episódio \"titulo_tiktok\" = titulo_redes[hoje]; na publicação, o título do TikTok e do YouTube (+ \" #shorts\") é esse, não o \"Nessa cidade...\".",
-    "titulo_redes": {
-      "2026-12-20": "Toque de Silêncio (Parte 1/3)",
-      "2026-12-22": "Toque de Silêncio (Parte 2/3)",
-      "2026-12-24": "Toque de Silêncio (Parte 3/3)"
-    }
+  {
+   "slug": "primeira-palavra",
+   "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
+   "premissa": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder",
+   "data": "2026-12-03"
   },
-  "series_anteriores": [
-    {
-      "slug": "cidade-dividida",
-      "doc": "3d/historias/cidade-dividida.md",
-      "partes": {
-        "2026-12-15": "cidade-dividida-p1",
-        "2026-12-16": "cidade-dividida-p2",
-        "2026-12-17": "cidade-dividida-p3"
-      },
-      "regra": "SÉRIE ESPECIAL do dono (15/12/2026 12h48, na conversa): \"Cidade dividida\" em 3 partes, roteiro em 3d/historias/cidade-dividida.md; exceção às regras de história completa e final feliz SÓ para estes 3 vídeos. Cada parte é produzida a partir da sua tabela no doc; PARTE N/3 na capa; ANTERIORMENTE de 1 frase nas partes 2 e 3; sem final feliz; justo com os dois lados; nada de políticos, partidos, países ou símbolos reais. historia_atual continua toque-de-silencio (sai dom 20/12)."
-    }
-  ]
+  {
+   "slug": "cada-mentira-apaga-uma-luz",
+   "titulo": "Nessa cidade, cada mentira apaga uma luz",
+   "premissa": "Nessa cidade, cada mentira apaga uma luz da sua casa (final em loop, tom leve)",
+   "data": "2026-12-06"
+  },
+  {
+   "slug": "huss-poder-aleatorio",
+   "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
+   "premissa": "Cada HUSS! dá um poder aleatório; o Téo treina até o HUSS 3000",
+   "data": "2026-12-08"
+  },
+  {
+   "slug": "poco-da-luz",
+   "titulo": "Nessa cidade, o sol é dividido por andar",
+   "premissa": "Nessa cidade, o sol é dividido por andar (Modelo 2)",
+   "data": "2026-12-10"
+  },
+  {
+   "slug": "trem-que-nunca-para",
+   "titulo": "Nessa cidade, a nota decide o seu vagão",
+   "premissa": "Nessa cidade, a nota decide o seu vagão (Modelo 2)",
+   "data": "2026-12-13"
+  },
+  {
+   "slug": "cidade-dividida-p3",
+   "titulo": "Nessa cidade, o muro só tinha um lado",
+   "premissa": "Cidade Dividida, parte 3/3 (final)",
+   "data": "2026-12-17"
+  },
+  {
+   "slug": "toque-de-silencio",
+   "titulo": "Nessa cidade, quem faz barulho é levado",
+   "premissa": "Toque de Silêncio, parte 1/3: quem faz barulho depois das 22h é levado por um caminhão",
+   "data": "2026-12-20"
+  }
+ ],
+ "episodios": [
+  {
+   "historia": "voltar-no-tempo",
+   "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
+   "data": "2026-12-01",
+   "status": "publicado",
+   "aprovado_pelo_dono": true,
+   "video": "videos/teo3d/voltar-no-tempo.mp4",
+   "capa": "videos/teo3d/voltar-no-tempo-capa.jpg",
+   "legenda": "Nessa cidade, voltar 10 segundos no tempo apaga o rosto de quem você ama. ⏪\nEu voltei uma vez. Pra salvar a minha melhor amiga.\n\nManda pra quem guarda as suas fotos mais bonitas 📸\n\n#historiacurta #animacao3d #nessacidade",
+   "duracao": 102.6,
+   "qc": {
+    "vozes": "ok (transcrição conferida; 'robô' corrigido)",
+    "imagem": "ok",
+    "quadros_piscando_consertados": 270,
+    "musica": "baixinha (-42 LUFS antes do mix)",
+    "volume": "-14.7 LUFS"
+   },
+   "media_id": "17996912292098942",
+   "publicado_em": "2026-12-02T00:55:00-03:00 (exceção do dono: terça 1/12, publicada na execução de 1/12 21:52)",
+   "tiktok": {
+    "id": "7714742507489429524",
+    "privacidade": "so_eu (teste de 2/12; o dono torna público no app)",
+    "postado_em": "2026-12-02T12:22:00-04:00",
+    "video": "videos/teo3d/voltar-no-tempo-tiktok.mp4",
+    "id_windsor": "7714742793805090054"
+   }
+  },
+  {
+   "historia": "primeira-palavra",
+   "titulo": "Nessa cidade, a primeira palavra decide o seu poder",
+   "data": "2026-12-03",
+   "status": "publicado",
+   "video": "videos/teo3d/primeira-palavra.mp4",
+   "capa": "videos/teo3d/primeira-palavra-capa.jpg",
+   "legenda": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder. ✨\nA minha era segredo. Até o dia em que a minha melhor amiga precisou dela.\n\nManda pra quem sempre te diz sim 💛\n\n#historiacurta #animacao3d #nessacidade",
+   "duracao": 126.6,
+   "premissa": "Nessa cidade, a primeira palavra que você falou quando era bebê decide o seu poder (história de PODERES, P1–P9)",
+   "qc": {
+    "referencias_ok": "sim: 126,6 s (até 150 nas de poderes), 419 palavras = 3,4 palavras/s, ~68 planos (1 corte a cada ~1,8 s), plano médio, legenda CAIXA ALTA 1–3 palavras com amarelo e nomes de poder grandes na cor do poder, cartão final 2,8 s",
+    "nota_viral": 9,
+    "nota_detalhe": "parada do dedo 1 (Bia flutuando e nuvem de chuva em 0,0 s, mas plano ainda calmo), gancho 2, ritmo 3–20 s 2, curiosidade/emoção 2 (palavra secreta, fita, promessa), final 2",
+    "estilo_ok": "sim: regra em 0,0 s sobre a rua com poderes; 4 moradores com número (40 plantas, ônibus 22, 10 s, 3 andares) e cor própria; Téo sem poder conhecido (P2); pistas fita/frase da mãe/lâmpada voltam (P3); promessa quebrada para salvar a Bia (P4); 'não apaga, sim acende' (P5); batidas Sim dourado/Salto rosa/Turbo laranja/Chuva azul (P6); final feliz com o Nestor dizendo sim e última frase fechando a regra (P7); sem violência (P8)",
+    "imagem": "ok (folha do vídeo todo + quadros 0/1,5/3/6/10/15 s); 2 olhos e 1 boca em todos; nada preto ou congelado",
+    "personagens": "Téo, mãe, Bia iguais ao registro; Osmar/Célia/Caio iguais a Rosto.tsx; Nestor novo registrado",
+    "vozes": "transcrição do áudio final = 419 palavras, igual ao roteiro (whisper só erra nomes: Célia/Osmar/Téo); gancho ElevenLabs só na 1ª frase; mãe, Bia, Nestor com seus ajustes",
+    "narracao": "3,4 palavras/s, sem silêncio > 1,2 s",
+    "musica": "trilha original do som.py (caixinha + pad, menor → maior no SIM dourado), -26 dB abaixo da voz",
+    "volume": "-14.7 LUFS",
+    "tecnica": "1080x1920, 30 fps, com áudio AAC",
+    "quadros_piscando_consertados": 4,
+    "problemas": "leves: luz azul da aura deixa o rosto da dona Célia mais claro; o plano da rede (~8 s) mostra pouco da Célia; não refeito (custaria novo render de 30 min)"
+   },
+   "media_id": "18138165592813027",
+   "publicado_em": "2026-12-03T21:53:00-03:00",
+   "story_estreou_media_id": "18023739650958201",
+   "tiktok": {
+    "id": "7715248764386102549",
+    "metricool_id": 453435548,
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-03T21:00:00-04:00",
+    "video": "videos/teo3d/primeira-palavra-tiktok.mp4"
+   }
+  },
+  {
+   "historia": "cada-mentira-apaga-uma-luz",
+   "titulo": "Nessa cidade, cada mentira apaga uma luz",
+   "data": "2026-12-06",
+   "status": "publicado",
+   "video": "videos/teo3d/cada-mentira-apaga-uma-luz.mp4",
+   "capa": "videos/teo3d/cada-mentira-apaga-uma-luz-capa.jpg",
+   "legenda": "Nessa cidade, cada mentira apaga uma luz da sua casa. 💡\nA minha nunca apagou nenhuma. E eu mentia muito. Até descobrir quem acendia tudo de volta.\n\nManda pra quem te conta uma lorota por dia 😂\n\n#historiacurta #animacao3d #nessacidade",
+   "duracao": 129.3,
+   "premissa": "Nessa cidade, cada mentira apaga uma luz da sua casa (10 lâmpadas na frente; verdade difícil acende de volta). Tom LEVE. Teste: FINAL EM LOOP.",
+   "qc": {
+    "referencias_ok": "sim: 129,3 s (126,4 s de fala + cartão 2,8 s; dentro de 90–130), 413 palavras = 3,3 palavras/s, ~90 planos (1 corte a cada ~1,4 s), plano médio, legenda CAIXA ALTA 1–3 palavras com amarelo; PLIM/PUF e números grandes nas batidas; cartão final 2,8 s",
+    "nota_viral": 8,
+    "nota_detalhe": "parada do dedo 1 (lâmpada do Osmar faz PUF em 0,3 s com ele assustado e o Téo sorrindo, mas o plano é de rua), gancho 2 (regra + 'a minha nunca apagou, e olha que eu minto muito' em 5 s), ritmo 3–20 s 2 (4 moradores com número: 9, 29/20 anos/3, cachorro, puf puf), curiosidade/emoção 2 (mãe falando com as lâmpadas, segredo, verdades em batida), final 1 (feliz e em loop, mas sem susto grande antes)",
+    "estilo_ok": "sim: regra em 0,0 s sobre plano com lâmpada apagando; exemplos com números; pistas (casa nunca apaga, mãe na varanda, 'a luz dessa casa é comigo') voltam no segredo; virada = a mãe dizia uma verdade por cada mentira; final feliz com abraço e árvore acesa; última frase fecha a regra e devolve a 2ª frase (loop); gírias só na Bia ('lorota', 'papo reto'); nenhuma imagem parada > 2 s",
+    "imagem": "ok (folha do vídeo todo + quadros 0/1,5/3/6/10/15 s); 2 olhos e 1 boca em todos; nada preto ou congelado; 1 plano corrigido depois do render (Bia de costas em 'Agora sim, papo reto' → refeito só esse trecho, 41 quadros)",
+    "personagens": "Téo, mãe, Bia iguais ao registro; Osmar, Célia, Caio, Nestor iguais a Rosto.tsx/Palavra.tsx; nenhum personagem novo",
+    "vozes": "transcrição do áudio final = 409/413 palavras, igual ao roteiro (whisper só erra 'Plim', nomes e números curtos); gancho ElevenLabs só na 1ª frase; mãe e Bia com seus ajustes; 'Plec'→'Puf', 'caô'→'lorota' e 'Plim! N'→'Plim! Agora são N' trocados antes do render por pronúncia",
+    "narracao": "3,3 palavras/s, pausas ≤ 0,25 s, sem silêncio > 1,2 s",
+    "musica": "trilha original do som.py (caixinha + pad, menor → maior na 1ª verdade), -42 LUFS sozinha = 26 dB abaixo da voz",
+    "volume": "-14.8 LUFS",
+    "tecnica": "1080x1920, 30 fps, com áudio AAC",
+    "quadros_piscando_consertados": 4,
+    "problemas": "leves: alguns planos de fachada cortam um pouco as placas largas ('VERDADE = PLIM'); cenas da festa à noite ficam alaranjadas pela luz das lâmpadas; o pedido de 'Agora são três' tem o rosto do Caio um pouco escuro. Não refeito (render completo ~30 min)"
+   },
+   "media_id": "17983887369152930",
+   "publicado_em": "2026-12-06T21:55:00-03:00",
+   "tiktok": {
+    "id": "7716360405290847494",
+    "metricool_id": 457042296,
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-06T21:59:00-03:00",
+    "video": "videos/teo3d/cada-mentira-apaga-uma-luz-tiktok.mp4",
+    "id_metricool_published": "7716359796886292488",
+    "obs_id": "fechamento 6/12: o id que o Metricool devolveu (7716359796886292488) não existe no Windsor; o video_id real do TikTok (criado 21:59) é 7716360405290847494"
+   },
+   "estreou_story_media_id": "17992061535084248"
+  },
+  {
+   "historia": "huss-poder-aleatorio",
+   "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
+   "data": "2026-12-08",
+   "status": "publicado",
+   "aprovado_pelo_dono": true,
+   "video": "videos/teo3d/huss-poder-aleatorio.mp4",
+   "capa": "videos/teo3d/huss-poder-aleatorio-capa.jpg",
+   "legenda": "Nessa cidade, cada HUSS! te dá um poder aleatório. 💥\nO meu nunca dava nada. Até o HUSS número três mil.\n\nManda pra quem treina enquanto todo mundo zoa 💪\n\n#historiacurta #animacao3d #nessacidade",
+   "duracao": 105.7,
+   "producao": "feita na conversa com o dono na noite de 7/12 (prévias v1–v4 + abertura com piano alto); a tarefa de produção de 8/12 não precisa refazer",
+   "qc": {
+    "referencias_ok": "sim: 105,7 s (102,9 s de fala + cartão 2,8 s), ~310 palavras, ~70 planos, plano médio, legenda 1–3 palavras com amarelo, HUSS! grande sincronizado com cada batida",
+    "nota_viral": 9,
+    "estilo_ok": "regra em 0,0 s com 4 moradores fazendo HUSS; bordão sonoro do meme volta 6 vezes; re-gancho aos ~49 s (HUSS guardados); final feliz e cidade toda treinando",
+    "imagem": "folhas de quadros conferidas; ajustes de câmera (cozinha, banheiro, ladeira, bolo)",
+    "personagens": "Téo, Mãe, Bia, Caio, Osmar, Célia + Bolinha (nova)",
+    "vozes": "transcrição conferida; gancho ElevenLabs com o 'RUSS' trocado pelo HUSS do meme",
+    "narracao": "ok",
+    "musica": "piano do dono; abertura alta (+20 dB por 2,5 s, pedido do dono 7/12) e depois ~-40 LUFS",
+    "quadros_piscando_consertados": 28,
+    "problemas": "nenhum pendente; dono aprovou a prévia ('Gostei')"
+   },
+   "media_id": "18151068739605705",
+   "publicado_em": "2026-12-08T21:55:00-03:00",
+   "story_estreou_media_id": "18117964139331796",
+   "tiktok": {
+    "id": "7717102372912155911",
+    "metricool_id": 460158371,
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-08T21:58:00-03:00",
+    "video": "videos/teo3d/huss-poder-aleatorio-tiktok.mp4",
+    "obs_id": "fechamento 8/12: o id do Metricool (7717102017176553490) não é o video_id do Windsor; o real (criado 21:58) é 7717102372912155911",
+    "id_metricool_published": "7717102017176553490"
+   }
+  },
+  {
+   "historia": "poco-da-luz",
+   "titulo": "Nessa cidade, o sol é dividido por andar",
+   "data": "2026-12-10",
+   "modelo": "2",
+   "status": "publicado",
+   "video": "videos/teo3d/poco-da-luz.mp4",
+   "capa": "videos/teo3d/poco-da-luz-capa.jpg",
+   "legenda": "Nessa cidade, o sol é dividido por andar. ☀️\nA minha irmã só ganhava um minuto de luz por dia… até eu descobrir quem mandava aquela luzinha.\n\nManda pra quem divide até o último pedaço com você 💛\n\n#historiacurta #animacao3d #nessacidade",
+   "duracao": 121.4,
+   "qc": {
+    "referencias_ok": "sim: 121,4 s (118,6 s de fala + cartão 2,8 s), 361 palavras (~3,1 palavras/s com as pausas e os sinais), ~85 planos (1 corte a cada ~1,4 s), legenda de UMA palavra (amarelo = chave, vermelho = perigo), HUD ANDAR/LUZ com ▲▼ e POF!, mapa do poço aos 5,6 s, flash branco na virada (88,8 s) e no sol chegando no fundo (102 s), cartão final @mundoemhistorias",
+    "nota_viral": 8,
+    "estilo_ok": "Modelo 2: poço vertical com 50 andares em volta do vão reconhecível no 1º plano (F1); motor trocado comida→luz do sol (F2); as 4 coisas (F3): Lili com 1 minuto de luz em 0–4 s, pergunta 'quem manda a luzinha?' até 72 s, lanterna da Lili quebra (pessoal), virada da vovó Zezé que mandava a própria luz; humor de boa (nariz branco, cachorro de óculos, cueca no raio de sol, OI de trás pra frente); nada do filme (nome, cena, fala); sem terror. Testes do dia: pergunta no meio (48,8 s, ~40%) com faixa na tela; som-assinatura em 0,0 s + 5 voltas. Final feliz e última frase fecha a regra.",
+    "imagem": "folha do vídeo todo + abertura conferidas; closes refeitos (cabeça cortada no 1º teste de stills), cenas noturnas clareadas; subida final refeita (andares pulando)",
+    "personagens": "2 olhos e 1 boca em todos; Téo = TEO_R6; barba do Osmar tirada para não cobrir a boca; braços colados; lanternas suaves",
+    "vozes": "transcrição final bate com o roteiro (whisper só confunde 'Zezé' e 'protetor', fala ok); Lili com ajuste novo 1.2 (1.3 saía ininteligível); gancho ElevenLabs leu certo",
+    "narracao": "ok, sem silêncio > 1,2 s",
+    "musica": "piano do dono; abertura média (+14 dB por 2,5 s) e depois -44,6 LUFS sozinha (bem baixinha); final -15,0 LUFS integrado",
+    "quadros_piscando_consertados": 13,
+    "problemas": "algumas cenas noturnas continuam escuras (de propósito, mas no limite); o limpar_quadros apagava as piscadas de propósito do código OI e os flashes: ganhou a opção --proteger (janelas de efeito), quadros em faixas = 0; duração 121 s, acima do alvo 100–115 s dos APRENDIZADOS"
+   },
+   "ideia_de_filme": "poço vertical de níveis (não citar o nome)",
+   "testes": [
+    "pergunta no meio aos 48,8 s",
+    "som-assinatura do código OI em 0,0 s + 5 voltas"
+   ],
+   "media_id": "18420498565081254",
+   "publicado_em": "2026-12-10T21:53:00-03:00",
+   "story_estreou_media_id": "18092589767294378",
+   "tiktok": {
+    "id": "7717844530875190536",
+    "metricool_id": 463268873,
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-10T21:58:00-04:00",
+    "video": "videos/teo3d/poco-da-luz-tiktok.mp4"
+   }
+  },
+  {
+   "historia": "trem-que-nunca-para",
+   "titulo": "Nessa cidade, a nota decide o seu vagão",
+   "data": "2026-12-13",
+   "modelo": "2",
+   "status": "publicado",
+   "video": "videos/teo3d/trem-que-nunca-para.mp4",
+   "capa": "videos/teo3d/trem-que-nunca-para-capa.jpg",
+   "legenda": "Nessa cidade, a nota decide o seu vagão. 🚆\nA minha melhor amiga caiu pro último vagão por meio ponto… até eu descobrir quem dirige esse trem.\n\nManda pra quem tem a letra mais feia que você conhece ✍️\n\n#historiacurta #animacao3d #nessacidade",
+   "duracao": "120,3 s",
+   "gancho": "Nessa cidade, a nota decide o seu vagão. (voz do Téo: créditos ElevenLabs acabaram — 59 caracteres sobrando)",
+   "qc": {
+    "referencias_ok": true,
+    "nota_viral": 8,
+    "estilo_ok": true,
+    "imagem": "81 planos (1 corte a cada ~1,48 s), legenda de 1 palavra (amarelo/vermelho), HUD VAGÃO/NOTA/VELOCIDADE/AURA com seta e POF!, flash branco na virada, cartão final; 2 planos refeitos antes do QC final (close do Vicente que ficava preto e a locomotiva em silhueta)",
+    "personagens": "TEO_R6, Bia R6, Vicente e Senhora novos (registrados); 2 olhos e 1 boca em todos; boca mexe só em quem fala",
+    "vozes": "transcrição final bate com o roteiro (Whisper só confunde 'Nota dez vai'/'só abre' de leve); Téo Piper 0.88; Bia, Vicente, Senhora com ajustes próprios",
+    "narracao": "392 palavras em 117,6 s = 3,3 palavras/s; sem silêncio > 1,2 s",
+    "musica": "piano do dono, abertura média 2,5 s e depois ~-44 LUFS sozinha; final -15 LUFS integrado",
+    "quadros_piscando_consertados": "16 no 1º render + 13 após emendar os 2 planos; 2ª passada 0",
+    "problemas": "re-gancho 'E isso foi só o começo.' caiu aos ~54 s (teste pedia 40–45 s); 120 s (acima dos 100–115 s do teste); gancho sem ElevenLabs (créditos acabaram)"
+   },
+   "media_id": "18092888150283331",
+   "publicado_em": "2026-12-13T21:55:00-03:00",
+   "youtube": {
+    "id": "J16ozCaBVy0",
+    "url": "https://www.youtube.com/watch?v=J16ozCaBVy0",
+    "status": "publicado",
+    "postado_em": "2026-12-13T21:57:00-03:00"
+   },
+   "tiktok": {
+    "id": "7718958115403681044",
+    "metricool_id": 466924064,
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-13T21:59:00-03:00",
+    "video": "videos/teo3d/trem-que-nunca-para-tiktok.mp4",
+    "obs_id": "fechamento 13/12: o id do Metricool (7718957668291037185) não é o video_id do Windsor; o real (criado 21:59) é 7718958115403681044",
+    "id_metricool_published": "7718957668291037185"
+   },
+   "story_estreou_media_id": "18101899847434216"
+  },
+  {
+   "historia": "cidade-dividida-p1",
+   "titulo": "Nessa cidade, um muro separa dois sistemas",
+   "data": "2026-12-15",
+   "modelo": "2",
+   "serie_especial": "cidade-dividida",
+   "parte": "1/3",
+   "status": "publicado",
+   "video": "videos/teo3d/cidade-dividida-p1.mp4",
+   "capa": "videos/teo3d/cidade-dividida-p1-capa.jpg",
+   "embreve_titulo_novo": "videos/teo3d/cidade-dividida-p1-embreve-2026-12-15.jpg (NÃO postado por esta tarefa: o prompt dela proíbe publicar)",
+   "legenda": "Capitalismo x comunismo: o que cada lado prometeu 🧱 (Parte 1/3)\nManda pra quem vive discutindo isso\n#historiacurta #animacao3d #nessacidade",
+   "titulo_tiktok": "Nessa cidade, um muro separa dois sistemas (Parte 1/3)",
+   "duracao": "65,3 s",
+   "composicao": "src/eps/Divida.tsx + divida_parts.tsx",
+   "producao": "3d/ep_divida",
+   "comentario_destaque": null,
+   "faixa_final": "não aplicada: numa parte de série a faixa 'o comentário mais curtido vira o próximo vídeo' contradiz o cartão 'PARTE 2 · AMANHÃ 21:52'",
+   "viral_predictor": {
+    "viral_probability": 52,
+    "fatores": {
+     "instagram": {
+      "hook_strength": 62,
+      "novelty_score": 70,
+      "emotional_resonance": 55,
+      "visual_appeal": 68,
+      "timing_factor": 45
+     },
+     "tiktok": {
+      "first_3_seconds": 58,
+      "comment_potential": 80,
+      "shareability": 62,
+      "completion_rate_estimate": 60,
+      "music_trend_fit": 40
+     }
+    },
+    "fator_mais_fraco": "timing_factor (parte de série: partes 1/N da conta ficam em ~120–300 views)",
+    "refeito": "abertura refeita: 1ª versão abria com a cidade de longe e a linha ainda invisível em 0,0 s (nota ~45); refação abre no rolo de tinta pintando a linha amarela em close e recua até a cidade (52)"
+   },
+   "qc": {
+    "referencias_ok": "65,3 s (abaixo dos 90 s porque o roteiro do dono para a P1 tem ~220 palavras; falas mantidas, só trocas de pronúncia do Piper); 3,6 palavras/s; 45 planos em 62,6 s de fala = 1 corte a cada 1,39 s; legenda de uma palavra; HUD ANO 0→5 com ▲▼ e POF!; mapa da cidade dividida em 1,6 s; cartão final PARTE 1/3 + PARTE 2 AMANHÃ 21:52 + @mundoemhistorias",
+    "nota_viral": 7,
+    "estilo_ok": "gancho em 0,0 s com a linha sendo pintada; regra explicada nas 2 primeiras frases + mapa; cada frase com cenário próprio (banca, 3 bancas, preço R$5→R$4, pastel de brigadeiro, fila, posto de saúde, escola, oficina FECHADO, mega oficina, guichê com carimbo NEGADO, padaria nº 3, palanque, placa SÓ COM PERMISSÃO); justo com os dois lados (acertos e problemas de cada um); sem políticos, partidos, países ou símbolos; SEM final feliz e terminando em gancho por exceção do dono; flash na virada (58,9 s)",
+    "imagem": "Modelo 2 (CharR6, sol com sombras, ano 5 em luz fria de fim de tarde); 2 olhos e 1 boca em todos; Chefe com óculos escuros; legendas legíveis",
+    "personagens": "TEO_R6 e BIA iguais ao registro; novos: PAI, JORGE, ROSA, CHEFE, GUARDA, FUNC, IG1-3",
+    "vozes": "Piper: Téo, Bia, Jorge (novo). Gancho com a voz do Téo: créditos ElevenLabs acabaram (59 caracteres livres)",
+    "narracao": "transcrição do áudio final confere com o roteiro",
+    "musica": "piano do dono, abertura média 2,5 s e baixinho depois (~-44 LUFS sozinho)",
+    "quadros_piscando_consertados": 4,
+    "problemas": "duração curta (65 s) para o formato; nota do viral predictor 52 (<60) por ser parte de série"
+   },
+   "media_id": "18085380170379646",
+   "publicado_em": "2026-12-15T21:55:00-03:00",
+   "youtube": {
+    "id": "U2PPZZtw-II",
+    "url": "https://www.youtube.com/watch?v=U2PPZZtw-II",
+    "status": "publicado",
+    "postado_em": "2026-12-15T21:02:00-03:00"
+   },
+   "tiktok": {
+    "id": "7719700704394251527",
+    "metricool_id": 470420244,
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-15T22:01:00-03:00",
+    "video": "videos/teo3d/cidade-dividida-p1-tiktok.mp4",
+    "obs_id": "fechamento 15/12: confirmado no Windsor (criado 22:01 Brasília, público, 17 views na 1ª hora)"
+   },
+   "story_estreou_media_id": "18242870290320277"
+  },
+  {
+   "historia": "cidade-dividida-p2",
+   "titulo": "Nessa cidade, a promessa virou outra coisa",
+   "data": "2026-12-16",
+   "modelo": "2",
+   "serie_especial": "cidade-dividida",
+   "parte": "2/3",
+   "status": "publicado",
+   "video": "videos/teo3d/cidade-dividida-p2.mp4",
+   "capa": "videos/teo3d/cidade-dividida-p2-capa.jpg",
+   "legenda": "Cidade Dividida · Parte 2 🧱\nManda pra quem precisa ver isso\n#historiacurta #animacao3d #nessacidade",
+   "titulo_tiktok": "Cidade Dividida (Parte 2/3)",
+   "duracao": "65,6 s",
+   "gancho": "Vinte anos depois, os dois lados viraram o contrário do que prometeram. (voz do Téo: créditos ElevenLabs acabaram — 59 caracteres sobrando)",
+   "composicao": "src/eps/Divida2.tsx + divida2_parts.tsx (reaproveita City/elenco de divida_parts.tsx da P1)",
+   "producao": "3d/ep_divida2",
+   "comentario_destaque": null,
+   "faixa_final": "não aplicada (como na P1: numa parte de série a faixa contradiz o cartão 'PARTE 3 (FINAL) · AMANHÃ 21:52')",
+   "viral_predictor": {
+    "viral_probability": 62,
+    "fatores": {
+     "instagram": {
+      "hook_strength": 68,
+      "novelty_score": 65,
+      "emotional_resonance": 62,
+      "visual_appeal": 70,
+      "timing_factor": 55
+     },
+     "tiktok": {
+      "first_3_seconds": 64,
+      "comment_potential": 85,
+      "shareability": 66,
+      "completion_rate_estimate": 62,
+      "music_trend_fit": 40
+     }
+    },
+    "motivos": "gancho = as duas promessas carimbadas em close em 0,0–1,6 s ('NÃO PRA TODOS' no outdoor do Lado Livre, 'NÃO VIROU' na faixa do Lado Igual) com a fala 'Vinte anos depois, os dois lados viraram o contrário do que prometeram'; tema de debate (comentários); timing mais fraco porque é a Parte 2 (depende de quem viu a P1) e sai no mesmo dia do conto",
+    "fator_mais_fraco": "timing_factor (parte 2 de série, post extra de quarta)",
+    "refeito": "1ª versão abria num plano aéreo da cidade (~54, o mesmo erro da P1); refação só dos 3,5 s iniciais: outdoor 'QUEM TRABALHA, SOBE' carimbado em close em 0,0 s → faixa 'NINGUÉM PASSA NECESSIDADE' carimbada → cidade inteira (62)"
+   },
+   "virality_predictor_higgsfield": "indisponível (Higgsfield não conectada)",
+   "qc": {
+    "referencias_ok": "65,6 s (62,8 s de fala + cartão 2,8 s; roteiro do dono para a P2 tem ~230 palavras, mantido); 3,7 palavras/s; 42 planos em 62,8 s = 1 corte a cada ~1,5 s; legenda de uma palavra (amarelo/vermelho); HUD ANO 20→5 (anteriormente)→12→20 com ▲▼ e POF!; ANTERIORMENTE de 1 frase (3,5–8,2 s, ~4,7 s: a frase do roteiro tem 17 palavras) com faixa e tom sépia; flash nos carimbos, no banco e no muro; cartão PARTE 3 (FINAL) · AMANHÃ 21:52 + @mundoemhistorias",
+    "nota_viral": 8,
+    "estilo_ok": "falas do roteiro do dono (trocas só de pronúncia: 'Tinha pão pra todo mundo. Mas só de um tipo. E tinha fila.', 'foi reclamar', 'Todas para o mesmo lado', 'em um mês'); cada frase com cenário próprio (robôs de entrega, PASTEL DO PAI 30 LOJAS, estudo às 23:40, OFICINA JÚNIOR, escadas NASCEU EM CIMA/EMBAIXO, BANCO FALIU, fila com caixas, maleta, jornal PREFEITO E A MALETA, urna, fila da Padaria Nº 3, sapatos MODELO 1/MODELO 2, carros do ANO 0, carro preto, loja SÓ CONSELHO, palanque, caixote na praça, fábrica com a cadeira vazia, jornal TUDO ÓTIMO, travessia com seta LIVRE, Chefe tirando os óculos, betoneira e blocos do muro); justo com os dois lados (Livre: invenção, subida possível mas desigual, crise do banco, tentativa de corrupção barrada por jornal e voto; Igual: pão e casa pra todos, mas fila, nada novo, elite, quem reclama some fora da tela, jornal único, fuga e muro); sem políticos, partidos, países ou símbolos reais; sem violência (a pessoa some fora da tela: cadeira vazia); sem final feliz e terminando em gancho por exceção do dono",
+    "imagem": "Modelo 2 (CharR6, sol com sombras; fim em luz fria como o ANO 5 da P1); 2 olhos e 1 boca em todos; folha de stills revisada 4 vezes antes do render (câmeras coladas, estudo escuro, degrau, maleta, sapatos, fábrica e X preto corrigidos) e 4 trechos re-renderizados depois (abertura, fila de demitidos, maleta)",
+    "personagens": "TEO_R6, BIA, CHEFE, GUARDA, IG1–3, FUNC iguais à P1; PAI e JORGE da P1 envelhecidos (PAI20 de terno com o avental, JORGE20 com barba branca); novos: FILHO do Jorge, MOCA da escada, RICO de cartola, PREF (prefeito), VIZIG (vizinho da Bia de boné)",
+    "vozes": "Piper: Téo 0.88 e Bia (ajuste travado), iguais à P1; ninguém novo fala; gancho com a voz do Téo (ElevenLabs sem créditos)",
+    "narracao": "transcrição do áudio final confere com o roteiro (Whisper só troca 'Bia'→'via' e 'sapato'→'sapatro' por causa da mixagem; nas falas isoladas saiu certo)",
+    "musica": "piano do dono, abertura média 2,5 s e depois baixinho (música sozinha após 4,5 s: -44,6 LUFS); final -14,8 LUFS integrado; sem silêncio > 1,2 s",
+    "quadros_piscando_consertados": 0,
+    "problemas": "duração 65,6 s (abaixo dos 90 s do formato, igual à P1, porque o roteiro do dono é curto); ANTERIORMENTE com ~4,7 s (frase do roteiro mantida); créditos ElevenLabs acabaram"
+   },
+   "media_id": "18145717867718559",
+   "publicado_em": "2026-12-16 21:55",
+   "youtube": {
+    "id": "cmJxsTGYMF4",
+    "url": "https://www.youtube.com/watch?v=cmJxsTGYMF4",
+    "status": "publicado",
+    "postado_em": "2026-12-16T21:57:00-03:00",
+    "capa": "sem_permissao"
+   },
+   "story_media_id": "17946730755400118",
+   "tiktok": {
+    "id": "7720070920458472710",
+    "metricool_id": 472099296,
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-16T21:58:00-03:00",
+    "video": "videos/teo3d/cidade-dividida-p2-tiktok.mp4",
+    "obs": "fechamento 16/12: confirmado no Windsor (criado 21:58 Brasília, 27 views na 1ª hora)",
+    "url": "https://www.tiktok.com/@mundo.em.historias1/video/7720070920458472710"
+   }
+  },
+  {
+   "historia": "cidade-dividida-p3",
+   "titulo": "Nessa cidade, o muro só tinha um lado",
+   "data": "2026-12-17",
+   "modelo": "2",
+   "serie_especial": "cidade-dividida",
+   "parte": "3/3",
+   "status": "publicado",
+   "video": "videos/teo3d/cidade-dividida-p3.mp4",
+   "capa": "videos/teo3d/cidade-dividida-p3-capa.jpg",
+   "legenda": "Cidade Dividida · Parte 3 (final) 🧱\nManda pra quem discute isso no almoço de família\n#historiacurta #animacao3d #nessacidade",
+   "titulo_tiktok": "Cidade Dividida (Parte 3/3)",
+   "duracao": "58,2 s",
+   "gancho": "Nessa cidade, o muro tinha guarda de um lado só. (voz do Téo: créditos ElevenLabs acabaram — 59 caracteres sobrando)",
+   "composicao": "src/eps/Divida3.tsx (reaproveita City/Muro/Fabrica/Urna das P1/P2; novos: torre com holofote, arame, escadas, balão, túnel, alto-falante, buraco, quarto da Bia à luz de vela, carta)",
+   "producao": "3d/ep_divida3",
+   "qc": {
+    "referencias_ok": "58,2 s (55,5 s de fala + cartão 2,8 s; roteiro do dono para a P3 tem ~190 palavras, mantido); 3,4 palavras/s; ~38 planos = 1 corte a cada ~1,5 s; legenda de uma palavra (amarelo/vermelho); HUD ANO 30→20 (anteriormente)→30 com ▲▼ e POF!; ANTERIORMENTE ~3,1 s (ajuste do dono); abertura de perto e em movimento (holofote girando, depois recua ao longo do muro); virada visual em 41,9 s com flash, boom e contador TENTATIVAS DE SAIR girando; cartão CIDADE DIVIDIDA · FIM + @mundoemhistorias",
+    "nota_viral": 8,
+    "estilo_ok": "falas do roteiro do dono (trocas só de pronúncia no Piper: vírgulas em 4 falas; carta abre com 'Querido Téo,' porque 'Téo' no começo saía 'Então/até'); cada frase com cenário próprio (torre e holofote, faixas NINGUÉM VIGIA x GUARDA 24 H, escadas/balão/túnel, holofotes pra dentro, homem no banco sob outdoor SUPER CARRO, LIQUIDAÇÃO FECHANDO, protesto MAIS AJUDA! x MENOS IMPOSTO!, urna AJUDA DESEMPREGO, É DEMAIS!, briga e aperto de mão, operários tapando buraco, alto-falante TUDO ÓTIMO, BURACO DO ANO 0, papel por cima do muro, Bia à luz de vela, fila + carro preto, Bia na janela, carta sem assinatura, muro, promessas carimbadas NÃO ENTREGOU, cadeira vazia, escada no muro, close do Téo); justo com os dois lados; sem palavras proibidas, políticos, países ou símbolos reais; sem violência (quem some, some fora da tela); sem final feliz por exceção do dono",
+    "imagem": "Modelo 2 (CharR6, sombras; noite clareada após a 1ª folha); folha de stills revisada 3 vezes antes do render (câmeras atrás de cabeças, câmera do outro lado do muro, close escuro, quarto da Bia, carta cortada, buraco sob a torre corrigidos)",
+    "personagens": "TEO_R6, BIA, CHEFE, GUARDA, IG1–3, VIZ1–4 iguais às P1/P2; novos sem fala: SEMTETO (homem no banco), OPER/OPER2 (operários)",
+    "vozes": "Piper: Téo 0.88 e Bia (ajuste travado); gancho com a voz do Téo (ElevenLabs sem créditos)",
+    "narracao": "transcrição do áudio final confere com o roteiro (Whisper troca 'Brigaram'→'Pregaram', 'pulando'→'colando', 'Téo'→'Téu' por causa da mixagem; 'elite e um' sai rápido)",
+    "musica": "piano do dono, abertura média 2,5 s e depois baixinho; final -15,0 LUFS integrado; sem silêncio > 1,2 s",
+    "quadros_piscando_consertados": 6,
+    "problemas": "duração 58,2 s (abaixo dos 90 s do formato, como P1/P2, porque o roteiro do dono é curto); créditos ElevenLabs acabaram; virada em 41,9 s (pedido ~44 s)"
+   },
+   "media_id": "18428742376159931",
+   "publicado_em": "2026-12-17T21:55:00-03:00",
+   "youtube": {
+    "id": "QLGiUSRD1Xk",
+    "url": "https://www.youtube.com/watch?v=QLGiUSRD1Xk",
+    "status": "publicado",
+    "postado_em": "2026-12-17T21:56:00-03:00",
+    "capa": "sem_permissao"
+   },
+   "tiktok": {
+    "id": "7720443158764489992",
+    "metricool_id": "473768431",
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-17T22:00:00-03:00",
+    "video": "videos/teo3d/cidade-dividida-p3-tiktok.mp4"
+   }
+  },
+  {
+   "historia": "toque-de-silencio",
+   "titulo": "Nessa cidade, quem faz barulho é levado",
+   "data": "2026-12-20",
+   "modelo": "2",
+   "serie_especial": "toque-de-silencio",
+   "parte": "1/3",
+   "status": "publicado",
+   "video": "videos/teo3d/toque-de-silencio.mp4",
+   "capa": "videos/teo3d/toque-de-silencio-capa.jpg",
+   "legenda": "Toque de Silêncio · Parte 1 🎧\nChuta aí: pra onde o caminhão leva? 👀\n#historiacurta #animacao3d #nessacidade",
+   "titulo_tiktok": "Toque de Silêncio (Parte 1/3)",
+   "duracao": "57,7 s",
+   "gancho": "Nessa cidade, quem faz barulho depois das dez da noite é levado por um caminhão. (voz do Téo: créditos ElevenLabs acabaram — 59 caracteres sobrando)",
+   "composicao": "src/eps/Toque.tsx + src/eps/toque_parts.tsx (cidade de noite com tapete na rua, casas, postes, placas TOQUE DE SILÊNCIO 22h–6h, torre do relógio, quadro LEVADOS 37, portão da estrada com corrente, caminhão preto com antena de prato que gira, quarto do Téo com relógio digital, sofá e armário)",
+   "producao": "3d/ep_toque",
+   "bordao_sonoro": "3d/audio/toque-hic.wav (soluço original sintetizado, 4 batidas + eco às 22:00)",
+   "comentario_destaque": null,
+   "faixa_final": "tools/comentario_destaque.py final 2.5 s",
+   "skills": "video-making e remotion-best-practices não carregadas (economia); técnica seguida: folhas de stills antes do render, re-render só de trechos. Viral Predictor pela cópia do repositório (Higgsfield não conectada)",
+   "viral_predictor": {
+    "viral_probability": 64,
+    "fatores": {
+     "instagram_reels": {
+      "hook_strength": 68,
+      "novelty_score": 72,
+      "emotional_resonance": 62,
+      "visual_appeal": 66,
+      "timing_factor": 70
+     },
+     "tiktok": {
+      "first_3_seconds": 60,
+      "music_trend_fit": 40,
+      "comment_potential": 72,
+      "shareability": 50,
+      "completion_rate_estimate": 70
+     }
+    },
+    "fator_mais_fraco": "first_3_seconds (o 1º quadro é a antena em close já girando, mas o problema pessoal — soluço — só entra aos 5,3 s)",
+    "refeito": "antes do render final: as 2 frases extras ('ninguém viu quem dirige', 'pantufa/tapete') tinham empurrado o soluço para 10 s; voltaram para depois do 'faltam dez minutos' e o soluço voltou aos 5,3 s como no roteiro (~58 → 64)"
+   },
+   "qc": {
+    "referencias_ok": "57,7 s (54,9 s de fala + cartão 2,8 s; abaixo dos 60–70 s da série porque o roteiro do dono tem ~150 palavras — completei com 6 frases curtas do próprio doc: pantufa/tapete, LEVADOS 37, quem dirige, 'a gente fazia tudo junto', confete, faróis); 188 palavras = 3,4 palavras/s; ~44 planos = 1 corte a cada ~1,3 s; legenda de uma palavra (amarelo/vermelho); HUD relógio 21:50→22:00 (vermelho a partir de 21:59) + SOLUÇOS 1→4 ▲, LEVADOS 37 ▲, SAÍDA FECHADA ▼ com POF!; mapa da regra aos 3,8 s; virada visual em 32,2 s (56%) com flash, boom e câmera subindo até o portão; flash no HIC! das 22:00; cartão PARTE 1/3 · PARTE 2 TERÇA 21:52 + @mundoemhistorias",
+    "nota_viral": 9,
+    "estilo_ok": "Modelo 2; série Toque de Silêncio P1 (falas do roteiro, só 'Me escondi'→'Então me escondi', 'A antena virou'→'Aí, a antena virou', 'Faltam'→'E faltam', 'água'… por pronúncia; frases extras curtas tiradas do Visual fixo/pistas do doc); abertura DE PERTO e em movimento (antena girando) com a regra em 0,0 s; F1 cidade silenciosa reconhecível; F2 motor = caminhão do silêncio; F3: soluço + 10 min (5,3 s), pergunta 'pra onde leva?', Bia calada, virada fica para a P3; F8 portão fechado e antena que ouve espirro a 3 ruas mostrados; F9 respiração, água de cabeça pra baixo, armário; pistas: confete no cabelo da Bia, LEVADOS 37; humor leve (pantufas, molhou a cara, ATCHIM!); termina no gancho 'Segue pra ver a Parte 2' (exceção da série); nada do filme (nome, criatura, cena)",
+    "imagem": "folhas de stills revisadas 4 vezes antes do render (antena fora do quadro, câmeras dentro do armário maciço, travesseiro cobrindo os olhos, portão escuro, Bia fora do quadro, luz estourando a pele do Téo corrigidos); 2 olhos e 1 boca em todos; nada preto",
+    "personagens": "TEO_R6 e BIA (iguais ao registro); novos sem fala: PANT1–PANT4 (vizinhos de pantufa), caminhão do silêncio",
+    "vozes": "Piper faber 0.88 (Téo); gancho com a voz do Téo (ElevenLabs sem créditos: 59 caracteres); HIC! é som original",
+    "narracao": "transcrição do áudio final confere com o roteiro (Whisper escreve 'Saí da cidade' sem a interrogação, 'espio' por 'espirro', 'guieto', 'faroes' — leitura do Piper ok)",
+    "musica": "piano do dono via musica_fundo (abertura média 2,5 s, depois baixinho; música sozinha -44,6 LUFS); final -15,1 LUFS integrado; sem silêncio > 1,2 s",
+    "quadros_piscando_consertados": 2,
+    "problemas": "duração 57,7 s (pouco abaixo dos 60–70 s da série); créditos ElevenLabs acabaram; a cena de cabeça pra baixo é a menos legível"
+   },
+   "media_id": "17926638747461554",
+   "publicado_em": "2026-12-20T21:55:00-03:00",
+   "youtube": {
+    "id": "4s-a_nMy3Ug",
+    "url": "https://www.youtube.com/watch?v=4s-a_nMy3Ug",
+    "status": "publicado",
+    "postado_em": "2026-12-20T21:56:00-03:00",
+    "capa": "sem_permissao"
+   },
+   "story_estreou_media_id": "18082043162583274",
+   "tiktok": {
+    "id": "7721555276578557205",
+    "metricool_id": 477730956,
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-20T21:58:00-03:00",
+    "video": "videos/teo3d/toque-de-silencio-tiktok.mp4",
+    "url": "https://www.tiktok.com/@mundo.em.historias1/video/7721555276578557205"
+   }
+  }
+ ],
+ "vozes": {
+  "teo": "Piper pt_BR-faber-medium --length-scale 0.88 (sem efeito)",
+  "narrador_canal": "ElevenLabs voice_id bpHcUMPGcBDm8xy573Qb (João Paulistano), eleven_multilingual_v2, generations_count 1 — só a 1ª frase",
+  "mae": "Piper faber 0.88 + ffmpeg asetrate=22050*1.07,aresample=22050,atempo=0.935",
+  "bia": "Piper faber 0.88 + ffmpeg asetrate=22050*1.13,aresample=22050,atempo=0.885",
+  "tico": "Piper faber 0.88 + ffmpeg asetrate=22050*1.03,aresample=22050,atempo=0.97,flanger=delay=1:depth=3:speed=6,aecho=0.8:0.5:14:0.35",
+  "nestor": "Piper faber 0.88 + ffmpeg asetrate=22050*0.9,aresample=22050,atempo=1.08",
+  "caio": "Piper faber 0.88 + ffmpeg asetrate=22050*1.2,aresample=22050,atempo=0.85",
+  "gato_bolinha": "Piper faber 0.88 + ffmpeg asetrate=22050*1.6,aresample=22050,atempo=0.7 (só \"Miau!\")",
+  "huss": "HUSS! do meme (áudio do dono 7/12): 3d/audio/huss-meme-forte.wav (único) e huss-meme-frase.wav (trios); mixado em ep_huss/som.py",
+  "lili": "Piper faber 0.88 + ffmpeg asetrate=22050*1.2,aresample=22050,atempo=0.85 (1.3 ficou ininteligível; evitar \"sol\"/\"Téo!\" no começo da fala)",
+  "zeze": "Piper faber 0.88 + ffmpeg asetrate=22050*1.1,aresample=22050,atempo=0.86,vibrato=f=5:d=0.1",
+  "sinal_poco": "SOM-ASSINATURA original: 3d/audio/poco-sinal-oi.wav (bipe 1046 Hz, código OI = 3 longas + 2 curtas, eco curto), gerado em ep_poco/som.py",
+  "vicente": "Piper faber 0.88 + ffmpeg asetrate=22050*0.92,aresample=22050,atempo=1.06,vibrato=f=4:d=0.06",
+  "dona_vagao4": "Piper faber 0.88 + ffmpeg asetrate=22050*1.09,aresample=22050,atempo=0.92",
+  "apito_trem": "SOM-ASSINATURA original: 3d/audio/trem-apito.wav (acorde lá-dó#-mi com sopro, 2 toques), gerado em ep_trem/som.py",
+  "jorge": "Piper faber 0.88 + ffmpeg asetrate=22050*0.86,aresample=22050,atempo=1.12 (Seu Jorge, Cidade dividida)",
+  "hic_toque": "SOM-ASSINATURA original: 3d/audio/toque-hic.wav (soluço sintetizado), gerado em ep_toque/som.py"
+ },
+ "elenco": {
+  "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",
+  "tico": "Robot em src/Scene.tsx",
+  "mae": "MAE em src/eps/Rosto.tsx: pele #c98a5c, vestido roxo #7a58a8, coque #3a2416, avental laranja #f08a24, cílios",
+  "bia": "BIA em src/eps/Rosto.tsx: pele #8d5a3b, jaqueta verde #3fa34d, tranças #1a1010 com elástico rosa, cílios",
+  "nestor": "NESTOR em src/eps/Palavra.tsx: pele #e8c0a0, careca, bigode branco, camisa cinza #6a6a72, calça #3a3a44; poder NÃO (cinza)",
+  "osmar_celia_caio": "OSMAR, CELIA, CAIO em src/eps/Rosto.tsx (copiados iguais em Palavra.tsx)",
+  "caio": "CAIO em src/eps/Palavra.tsx/Mentira.tsx: pele #a8693f, camiseta laranja #e85d3a, boné verde #1f8f5a",
+  "bolinha": "Cat em src/eps/Huss.tsx: gata cinza gordinha #8a8a96, coleira vermelha #e0242a, olhos pretos (dourados quando brilha)",
+  "modelo2_poco": "Modelo 2 (CharR6) em src/eps/Poco.tsx: TEO_R6; LILI (irmã do Téo, escala 0,72, pele #b9774f, pijama rosa #e86a9a listrado #f8d0e0, coque); ZEZE (vovó do andar 27, pele #e3b48f, cardigã lilás #8a6ab8, avental #d8c8a8, coque branco); BIA R6 (jaqueta verde #3fa34d com zíper, tranças); OSMAR R6 (camisa azul listrada, boné #22305a, nariz branco de protetor); VIZ1–VIZ4 moradores",
+  "vicente": "VICENTE (Modelo 2) em src/eps/trem_parts.tsx: R6, pele #e0b090, macacão azul #3a5a8a com alças #22324f, quepe #22324f, cabelo branco, crachá MAQ (maquinista do trem-que-nunca-para)",
+  "dona_vagao4": "DONA (Modelo 2) em src/eps/trem_parts.tsx: R6, pele #d9a07a, casaco verde-água #2f8a7a, cabelo grisalho chanel #a8a8b0",
+  "bia_r6": "BIA (Modelo 2) em src/eps/Poco.tsx e trem_parts.tsx: R6, jaqueta verde #3fa34d, tranças",
+  "cidade_dividida": "Modelo 2 em src/eps/divida_parts.tsx: PAI do Téo (pele #9a5f3a, camisa branca, avental #e85d3a, bigode); JORGE (pele #e3b48f, camisa xadrez vermelha #b8282a/#1f2a5a, careca); ROSA mãe da Bia (pele #7a4a2e, jaleco branco, crachá DRA, coque); CHEFE do Conselho (terno cinza #6a6a72, gravata #7a1a1a, óculos escuros, cabelo grisalho); GUARDA (verde-oliva #3a4a3a, quepe); FUNC do guichê (azul #5a6a8a, crachá CONS); IG1–IG3 moradores do Lado Igual (roupa bege #b8ad94); BIA e TEO_R6 iguais",
+  "cidade_dividida_p2": "Modelo 2 em src/eps/divida2_parts.tsx (P2, ANO 20): PAI20 = PAI de terno azul-escuro #2a2f45 com gravata laranja e o avental, cabelo grisalho; JORGE20 = JORGE com barba branca; FILHO do Jorge (macacão azul #2f6db3 com alças, cabelo espetado, crachá JR); MOCA da escada (blusa verde-água #3fa0a0, avental branco, coque); RICO (terno preto, gravata dourada, bigode, cartola); PREF prefeito (paletó #3a4a6a, gravata azul); CHEFE_SEM = CHEFE sem os óculos; VIZIG vizinho da Bia (roupa bege do Lado Igual + boné #5a5446)",
+  "toque_de_silencio": "Modelo 2 em src/eps/toque_parts.tsx: PANT1–PANT4 vizinhos de pantufa (bota felpuda rosa/azul/amarela; PANT4 com barba grisalha); Truck = caminhão do silêncio preto com antena de prato; TEO_R6 e BIA iguais"
+ },
+ "em_breve": [
+  {
+   "data": "2026-12-15",
+   "titulo": "Nessa cidade, quem faz barulho é levado",
+   "postado_em": "2026-12-15T07:18:00-03:00",
+   "imagem": "videos/teo3d/toque-de-silencio-embreve-2026-12-15.jpg",
+   "media_id": "18040874114904684",
+   "horario_do_video": "21:52"
+  },
+  {
+   "data": "2026-12-01",
+   "titulo": "Nessa cidade, voltar no tempo apaga um rosto",
+   "postado_em": "2026-12-01T08:19:00-03:00",
+   "imagem": "videos/teo3d/voltar-no-tempo-embreve-2026-12-01.jpg",
+   "media_id": "17931664302424775",
+   "horario_do_video": "21:52"
+  },
+  {
+   "data": "2026-12-03",
+   "titulo": "NOVA HISTÓRIA DO TÉO",
+   "postado_em": "2026-12-03T08:19:00-03:00",
+   "imagem": "videos/teo3d/proxima-embreve.jpg",
+   "media_id": "17923790268535711",
+   "horario_do_video": "21:52"
+  },
+  {
+   "data": "2026-12-06",
+   "titulo": "NOVA HISTÓRIA DO TÉO",
+   "postado_em": "2026-12-06T09:18:00-03:00",
+   "imagem": "videos/teo3d/proxima-embreve-2026-12-06.jpg",
+   "media_id": "17917994028489460",
+   "horario_do_video": "21:52"
+  },
+  {
+   "data": "2026-12-08",
+   "titulo": "Nessa cidade, cada HUSS! te dá um poder aleatório",
+   "postado_em": "2026-12-08T07:19:00-03:00",
+   "imagem": "videos/teo3d/huss-poder-aleatorio-embreve.jpg",
+   "horario_do_video": "21:52",
+   "media_id": "18474106384136821"
+  },
+  {
+   "data": "2026-12-10",
+   "titulo": "NOVA HISTÓRIA DO TÉO",
+   "postado_em": "2026-12-10T08:18:00-03:00",
+   "imagem": "videos/teo3d/proxima-embreve-2026-12-10.jpg",
+   "horario_do_video": "21:52",
+   "media_id": "17918039139287665"
+  },
+  {
+   "data": "2026-12-10",
+   "titulo": "Nessa cidade, o sol é dividido por andar",
+   "postado_em": "2026-12-10T13:15:00-03:00",
+   "imagem": "videos/teo3d/poco-da-luz-embreve-2026-12-10.jpg",
+   "horario_do_video": "21:52",
+   "media_id": "18098640317173450",
+   "obs": "cartaz corrigido com título (o das 8:18 saiu sem título)"
+  },
+  {
+   "data": "2026-12-13",
+   "titulo": "Nessa cidade, a nota decide o seu vagão",
+   "postado_em": "2026-12-13T08:18:00-03:00",
+   "imagem": "videos/teo3d/trem-que-nunca-para-embreve-2026-12-13.jpg",
+   "media_id": "17959280394284021",
+   "horario_do_video": "21:52",
+   "obs": "cartaz 3D postado às 8h18 (o das 7h17 não chegou a sair); título travado"
+  },
+  {
+   "data": "2026-12-16",
+   "titulo": "Nessa cidade, a promessa virou outra coisa",
+   "postado_em": "2026-12-16T07:18:00-03:00",
+   "imagem": "videos/teo3d/cidade-dividida-p2-embreve-2026-12-16.jpg",
+   "media_id": "18065787098640560",
+   "horario_do_video": "21:52",
+   "obs": "série especial Cidade dividida P2 (post extra); título travado em titulo_por_data"
+  },
+  {
+   "data": "2026-12-17",
+   "titulo": "Nessa cidade, o muro só tinha um lado",
+   "postado_em": "2026-12-17T08:20:12-03:00",
+   "imagem": "videos/teo3d/cidade-dividida-p3-embreve-2026-12-17.jpg",
+   "horario_do_video": "21:52",
+   "obs": "série especial Cidade dividida P3 (final); título travado em titulo_por_data",
+   "media_id": "18049896656836424"
+  },
+  {
+   "data": "2026-12-20",
+   "titulo": "Nessa cidade, quem faz barulho é levado",
+   "serie": "Toque de Silêncio",
+   "parte": "1/3",
+   "postado_em": "2026-12-20T08:49:42-03:00",
+   "imagem": "videos/teo3d/toque-de-silencio-embreve-2026-12-20.jpg",
+   "horario_do_video": "21:52",
+   "media_id": "18124569173002850"
+  }
+ ],
+ "notas": [],
+ "historia_huss": {
+  "pedido": "dono 7/12/2026: usar o meme HUSS! como motor da história, 'o mais viral e aleatório', sair terça 8/12 21:52",
+  "roteiro": "3d/historias/huss-poder-aleatorio.md"
+ },
+ "modelos": {
+  "1": "Modelo 1 (HUSS!): Char toon, comédia leve, base ep_huss/Huss.tsx",
+  "2": "Modelo 2: CharR6 de bloco, luz de cinema e sombras, tenso e realista com humor de boa, base CharR6.tsx/TesteLuz.tsx"
+ },
+ "modelo_por_data": {
+  "2026-12-15": "2",
+  "2026-12-16": "2",
+  "2026-12-17": "2",
+  "2026-12-20": "2",
+  "2026-12-22": "2",
+  "2026-12-24": "2"
+ },
+ "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1).",
+ "regra_filmes": "Dono 8/12: histórias do Modelo 2 baseadas em filmes tensos (como O Poço), mudando a história; regras em 3d/historias/fila/filmes-modelo2.md",
+ "titulo_por_data": {
+  "2026-12-15": {
+   "slug": "cidade-dividida-p1",
+   "titulo": "Nessa cidade, um muro separa dois sistemas",
+   "travado": "SÉRIE ESPECIAL do dono (15/12/2026 12h48, na conversa): \"Cidade dividida\" em 3 partes, roteiro em 3d/historias/cidade-dividida.md; exceção às regras de história completa e final feliz SÓ para estes 3 vídeos; substitui toque-de-silencio, que foi para dom 20/12"
+  },
+  "2026-12-13": {
+   "slug": "trem-que-nunca-para",
+   "titulo": "Nessa cidade, a nota decide o seu vagão",
+   "travado": "escolhido e travado no cartaz EM BREVE de 13/12 (7h17); história da fila (Expresso do Amanhã); não mudar"
+  },
+  "2026-12-10": {
+   "slug": "poco-da-luz",
+   "titulo": "Nessa cidade, o sol é dividido por andar",
+   "travado": "cartaz EM BREVE corrigido em 10/12 com este título; não mudar"
+  },
+  "2026-12-16": {
+   "slug": "cidade-dividida-p2",
+   "titulo": "Nessa cidade, a promessa virou outra coisa",
+   "travado": "SÉRIE ESPECIAL do dono (15/12/2026 12h48, na conversa): \"Cidade dividida\" em 3 partes, roteiro em 3d/historias/cidade-dividida.md; exceção às regras de história completa e final feliz SÓ para estes 3 vídeos; post EXTRA de quarta 21:52"
+  },
+  "2026-12-17": {
+   "slug": "cidade-dividida-p3",
+   "titulo": "Nessa cidade, o muro só tinha um lado",
+   "travado": "SÉRIE ESPECIAL do dono (15/12/2026 12h48, na conversa): \"Cidade dividida\" em 3 partes, roteiro em 3d/historias/cidade-dividida.md; exceção às regras de história completa e final feliz SÓ para estes 3 vídeos"
+  },
+  "2026-12-20": {
+   "slug": "toque-de-silencio",
+   "titulo": "Nessa cidade, quem faz barulho é levado",
+   "travado": "título anunciado no cartaz EM BREVE de 15/12; adiado pelo dono para dom 20/12 por causa da série Cidade dividida; não mudar; vira a PARTE 1/3 da série Toque de Silêncio (dono 18/12/2026 19h06: \"Pode fazer outra série\"), mesmo slug e mesmo título; roteiro em 3d/historias/toque-de-silencio.md. Cartaz EM BREVE desta parte: python3 tools/cartaz3d.py embreve videos/teo3d/<slug>-embreve-<AAAA-MM-DD>.jpg \"\" \"<DD/MM> · 21h52\" --serie \"Toque de Silêncio\" --parte \"1/3\" (série: só nome + PARTE N, sem subtítulo)."
+  },
+  "2026-12-22": {
+   "slug": "toque-de-silencio-p2",
+   "titulo": "Nessa cidade, quem é levado volta sorrindo",
+   "travado": "SÉRIE Toque de Silêncio (dono 18/12/2026 19h06, na conversa: \"Pode fazer outra série. Deixe tudo certo para publicar, fazer, planejar tudo nas tarefas\"); roteiro em 3d/historias/toque-de-silencio.md; não mudar. Cartaz EM BREVE desta parte: python3 tools/cartaz3d.py embreve videos/teo3d/<slug>-embreve-<AAAA-MM-DD>.jpg \"\" \"<DD/MM> · 21h52\" --serie \"Toque de Silêncio\" --parte \"2/3\" (série: só nome + PARTE N, sem subtítulo). DONO 20/12/2026 23h56: cartaz EM BREVE no MESMO ESTILO do ESTREOU (cena real do vídeo dentro do card + faixa amarela) e \"nome da série em tudo\" (capa, cartaz e ESTREOU iguais). O cartaz desta data JÁ ESTÁ PRONTO e conferido: videos/teo3d/toque-de-silencio-p2-embreve-2026-12-22.jpg (cena do Téo assustado da Parte 1). Poste ESSE arquivo; não gere outro com a ficha do Téo. Capa do vídeo: python3 tools/cartaz3d.py capa videos/teo3d/<slug>-capa.jpg <still limpo da capa> --serie \"Toque de Silêncio\" --parte \"2/3\"."
+  },
+  "2026-12-24": {
+   "slug": "toque-de-silencio-p3",
+   "titulo": "Nessa cidade, o silêncio tinha um segredo",
+   "travado": "SÉRIE Toque de Silêncio (dono 18/12/2026 19h06, na conversa: \"Pode fazer outra série. Deixe tudo certo para publicar, fazer, planejar tudo nas tarefas\"); roteiro em 3d/historias/toque-de-silencio.md; não mudar. Cartaz EM BREVE desta parte: python3 tools/cartaz3d.py embreve videos/teo3d/<slug>-embreve-<AAAA-MM-DD>.jpg \"\" \"<DD/MM> · 21h52\" --serie \"Toque de Silêncio\" --parte \"3/3\" (série: só nome + PARTE N, sem subtítulo). DONO 20/12/2026 23h56: cartaz EM BREVE no MESMO ESTILO do ESTREOU (cena real do vídeo dentro do card + faixa amarela) e \"nome da série em tudo\" (capa, cartaz e ESTREOU iguais). Acrescente --foto <quadro.jpg>, com quadro.jpg tirado da PARTE 2 (ffmpeg -ss <seg> -i videos/teo3d/toque-de-silencio-p2.mp4 -frames:v 1 quadro.jpg; Téo de frente e expressivo, confira com Read); nunca a ficha do Téo antigo. Capa do vídeo: python3 tools/cartaz3d.py capa videos/teo3d/<slug>-capa.jpg <still limpo da capa> --serie \"Toque de Silêncio\" --parte \"3/3\"."
+  }
+ },
+ "regra_titulo_travado": "Dono 10/12/2026: o cartaz EM BREVE do Téo 3D NUNCA sai só com 'NOVA HISTÓRIA DO TÉO'; tem que ter o título da história. O título de cada dia fica em titulo_por_data[AAAA-MM-DD] = {slug, titulo}. Quem chegar primeiro (o cartaz EM BREVE de manhã) escolhe a história (historia_atual se ainda não publicada; senão a 1ª de fila_historias, respeitando modelo_por_data) e escreve o título 'Nessa cidade, ...' (até ~45 caracteres, sem nome de filme). Depois disso a história e o título ficam TRAVADOS: a produção das 15:23 usa exatamente esse slug e esse título na capa, na legenda e no vídeo.",
+ "explicativos": [
+  {
+   "slug": "elevador",
+   "titulo": "Como funciona o elevador",
+   "data": "2026-12-14",
+   "tema": "Como o elevador sobe, desce e não cai: máquina de tração, contrapeso, guias, cabos de suspensão, limitador de velocidade, freio de segurança (Otis, 1854) e para-choque",
+   "status": "publicado",
+   "video": "videos/teo3d/explica-elevador.mp4",
+   "capa": "videos/teo3d/explica-elevador-capa.jpg",
+   "legenda": "Como um elevador consegue não cair nem quando o cabo arrebenta? 🛗\nO Téo monta um elevador peça por peça: motor, contrapeso, guias, cabos, limitador, freio de segurança e para-choque.\n\nManda pra quem tem medo de elevador 😅\n\n#comofunciona #curiosidades #animacao3d",
+   "duracao": "143,9 s",
+   "roteiro": "3d/explica/elevador.md",
+   "composicao": "src/eps/Elevador.tsx",
+   "refrao": "Térreo expresso!",
+   "fontes": [
+    "https://bdm.unb.br/bitstream/10483/13095/1/2015_FelipedeOliveiraFerreira.pdf",
+    "https://elevatorworld.com/?p=113820",
+    "https://elevatorworld.com/?p=66857",
+    "https://revistas.icesp.br/index.php/TEC-USU/article/download/1311/1065",
+    "https://www.dir.ca.gov/Title8/3036.html",
+    "https://revistapesquisa.fapesp.br/rumo-aos-ceus-das-cidades/",
+    "https://www.guinnessworldrecords.com/world-records/72451-first-safety-elevator-lift"
+   ],
+   "qc": {
+    "nota": 9,
+    "parada_do_dedo": 2,
+    "clareza": 2,
+    "corrente": 2,
+    "e_por_isso_e_comparacoes": 1,
+    "final": 2,
+    "detalhes": "corda arrebenta em 0,55 s (X + queda + POF da melancia em 2,4 s); 7 elos, cada um com fracasso → solução → cartão amarelo do termo + etiqueta ①–⑦ + KIT ELEVADOR n/7; 6 rebobinares com VHS; 3 'é por isso que'; comparações 30 m = 10 andares, gangorra, 12×, 115%; RECAPITULANDO com lista 7/7, PARABÉNS, chamada TÉCNICO/PASSAGEIRO e cartão final SEGUNDA E SEXTA: TÉO EXPLICA",
+    "numeros_conferidos": "40–50% (UnB + Elevator World), 12× com 3+ cabos (NBR 16042/EN 81-20), 115% (NM 207 + Cal. Code §3036), 1854 Nova York (FAPESP + Guinness)",
+    "narracao": "482 palavras em ~141 s (3,4 palavras/s); voz do Téo no Piper, falas conferidas com faster-whisper (corrigidos: 'Térreo' → 'Térrio', 'Nova Iórque', 'Elisha Ótis', 'lá em cima um motor', 'precisa puxar')",
+    "imagem": "1080x1920, 30 fps, 143,9 s; 3 trechos re-renderizados (1854, porta/musiquinha, 4 coisas) e emendados; quadros piscando consertados: 35 (flashes) e 2ª passada 0",
+    "musica": "explicativo.mp3 (MC808) abertura média 2,5 s e depois baixinha; final -14,8 LUFS; sem silêncio > 1,2 s",
+    "problemas": "comparações do dia a dia só em parte (12× e 115% sem comparação concreta); ritmo no limite (3,4 palavras/s)"
+   },
+   "musica": "do dono (explicativo.mp3, MC808 escolhida a pedido do dono em 11/12)",
+   "skills": [
+    "video-making (stills antes do render, trechos re-renderizados)",
+    "remotion-best-practices (não consultada; motor já conhecido)"
+   ],
+   "media_id": "17960915910269512",
+   "publicado_em": "2026-12-14T17:55-03:00",
+   "hora": "17:55",
+   "story": {
+    "media_id": "17876837460643985",
+    "imagem": "videos/teo3d/explica-elevador-story.jpg"
+   },
+   "tiktok": {
+    "id": "7719267206126701832",
+    "metricool_id": 468425391,
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-14T17:59-03:00",
+    "video": "videos/teo3d/explica-elevador-tiktok.mp4",
+    "url": "https://www.tiktok.com/@mundo.em.historias1/video/7719267206126701832"
+   },
+   "recap_inicio_s": 115.7,
+   "duracao_s": 143.9,
+   "recap_check": {
+    "data": "2026-12-18",
+    "recap_inicio_s": 115.7,
+    "ig_tempo_medio_s": 13.4,
+    "tt_retencao_no_recap_pct": 4,
+    "tt_retencao_fim_pct": 1,
+    "conclusao": "Quase ninguém chega no recap: TikTok 4% no segundo 116 e 1% no fim (143 s); Instagram tempo médio 13,4 s (127 views, skip 35%). O vídeo tem 144 s: o recap fica depois de 80% do tempo. Sugestão: vídeo mais curto/recap mais cedo e gancho antes dele."
+   }
+  },
+  {
+   "slug": "aviao-sem-motor",
+   "titulo": "Os 2 motores apagaram… e o avião não caiu?",
+   "data": "2026-12-18",
+   "tema": "Por que um avião com os dois motores apagados não cai: sustentação da asa, voo planado (razão de planeio ~11–12:1), turbina de ar de impacto (RAT) e o caso real Air Transat 236 (2001, Açores, ~120 km planando, 306 vivos)",
+   "status": "publicado",
+   "video": "videos/teo3d/explica-aviao-sem-motor.mp4",
+   "capa": "videos/teo3d/explica-aviao-sem-motor-capa.jpg",
+   "legenda": "Os 2 motores apagaram a 10 km de altura… e o avião não caiu? ✈️\nO Téo explica a asa, o voo planado e a hélice escondida na barriga do avião.\n\nManda pra quem tem medo de avião 😅\n\n#curiosidades #comofunciona #animacao3d",
+   "duracao": "51,3 s",
+   "duracao_s": 51.3,
+   "recap_inicio_s": 43.17,
+   "formato": "muralha",
+   "roteiro": "3d/explica/aviao-sem-motor.md",
+   "composicao": "src/eps/ExplicaAviao.tsx",
+   "primeira_frase": "Os dois motores desse avião apagaram a dez quilômetros de altura… e o avião voou mais cento e vinte quilômetros.",
+   "fontes": [
+    "https://faa.gov/lessons_learned/transport_airplane/accidents/C-GITS",
+    "https://en.wikipedia.org/wiki/Air_Transat_Flight_236",
+    "https://skybrary.aero/articles/glide-performance",
+    "https://www.smithsonianmag.com/history-of-flight/deadstick-landings-9024499/",
+    "https://www2.anac.gov.br/anacpedia/ing-por/tr6496.htm",
+    "https://www.gov.br/anac/pt-br/centrais-de-conteudo/biblioteca/asas-do-conhecimento/05-cartilha-asas-do-conhecimento-aerodinamica-do-voo.pdf",
+    "https://olhardigital.com.br/2023/02/23/carros-e-tecnologia/por-que-o-aviao-voa-e-nao-cai-entenda-como-funciona-uma-aeronave/"
+   ],
+   "qc": {
+    "nota": 9,
+    "fato_chocante_0s": 2,
+    "clareza": 2,
+    "corrente": 2,
+    "e_por_isso_e_comparacoes": 2,
+    "duracao_40_60": 2,
+    "detalhes": "fato chocante falado e escrito gigante em 0,0 s (OS 2 MOTORES APAGARAM / …E NÃO CAIU?) com os motores em chama/fumaça e o Téo espantado na nuvem; 3 elos (sustentação, voo planado, turbina de ar de impacto), cada um com problema → solução → cartão amarelo + etiqueta ①②③; 2 fracassos com X + rebobinar; 'é por isso que' = caso real dos Açores; comparações: bicicleta na descida sem pedalar, desce 1 km → anda +10 km; piada do empurrão; recap de 1 frase que volta ao fato; 'Me segue, que segunda tem outra.' (hoje é sexta, o próximo sai segunda); cartão final SEGUNDA E SEXTA: TÉO EXPLICA",
+    "numeros_conferidos": "2º motor apagou a ~34.500 pés ≈ 10,5 km (FAA + SKYbrary); ~65 NM ≈ 120 km até Lajes (Wikipedia + SKYbrary); 306 a bordo, 0 mortes (Wikipedia + FAA: só feridos na evacuação); razão de planeio 767 = 12 (Smithsonian) e A330 ~11:1 (SKYbrary) ⇒ 'mais de dez'; RAT abriu automaticamente (Wikipedia) e definição ANACpédia",
+    "narracao": "171 palavras, 48,7 s de fala (3,5 palavras/s); Piper faber 0.88; falas conferidas com faster-whisper (corrigidos: 'e ele voou'→'e o avião voou', 'Ninguém morreu'→'E todo mundo sobreviveu', 'derruba'→'faz o avião cair', 'Segue'→'Me segue')",
+    "imagem": "1080x1920, 30 fps, 51,3 s; um render só; folha de stills antes (Téo aproximado na abertura, câmera da asa e do empurrão ajustadas); quadros piscando consertados 19+1 e 3ª passada 0",
+    "musica": "explicativo.mp3 (MC808) abertura média 2,5 s e depois baixinha (música sozinha -49,9 LUFS antes do loudnorm); final -14,7 LUFS; sem silêncio > 1,2 s (só o cartão final)",
+    "problemas": "etiqueta '① SUSTENTAÇÃO' sai um pouco cortada à esquerda no plano da asa (o cartão amarelo grande aparece inteiro); Virality Predictor da Higgsfield indisponível"
+   },
+   "viral_predictor": {
+    "viral_probability": 72,
+    "fatores": {
+     "hook_strength": 80,
+     "novelty_score": 70,
+     "emotional_resonance": 65,
+     "visual_appeal": 75,
+     "timing_factor": 75,
+     "first_3_seconds": 80,
+     "comment_potential": 55,
+     "shareability": 70,
+     "completion_rate_estimate": 65,
+     "music_trend_fit": 50
+    },
+    "fator_mais_fraco": "comment_potential (sem pergunta polêmica; chamada só para seguir)",
+    "refeito": false
+   },
+   "virality_predictor": "indisponivel",
+   "teste_3s": {
+    "resultado": "passou",
+    "quadros": "0,0 s: texto gigante 'OS 2 MOTORES APAGARAM' + motores com chama laranja e fumaça preta + Téo espantado na nuvem + HUD ALTURA 10 km / MOTORES 0/2; 1,0 s: etiquetas MOTOR 1 ✕ / MOTOR 2 ✕; 2,5 s: régua vermelha '10 km' até o oceano + cartão '10 km DE ALTURA'"
+   },
+   "musica": "do dono (explicativo.mp3, MC808 escolhida a pedido do dono em 11/12)",
+   "skills": [
+    "video-making (stills antes do render)",
+    "remotion-best-practices (motor já conhecido, não consultada)",
+    "viral-predictor (nota própria, Higgsfield não conectada)"
+   ],
+   "media_id": "17922309072542225",
+   "publicado_em": "2026-12-18T17:55-03:00",
+   "story_id": "18393970165230998",
+   "tiktok": {
+    "id": "7720752469197770004",
+    "metricool_id": 475121553,
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-18T18:01-03:00",
+    "video": "videos/teo3d/explica-aviao-sem-motor-tiktok.mp4",
+    "url": "https://www.tiktok.com/@mundo.em.historias1/video/7720752469197770004"
+   }
+  },
+  {
+   "slug": "airbag",
+   "titulo": "Tem uma explosão no seu volante… e ela salva você?",
+   "data": "2026-12-21",
+   "tema": "Como o airbag funciona: sensor/acelerômetro sente a freada da batida, faísca + gerador de gás (pó vira nitrogênio), bolsa enche a até ~300 km/h em ~0,03 s (mais rápido que uma piscada ~0,4 s), furos de ventilação esvaziam enquanto seguram; a 'fumaça' branca é talco/amido",
+   "status": "aprovado",
+   "video": "videos/teo3d/explica-airbag.mp4",
+   "capa": "videos/teo3d/explica-airbag-capa.jpg",
+   "legenda": "Tem uma explosão no seu volante… e ela salva você? 💥🚗\nO Téo explica o sensor, o gerador de gás e os furinhos do airbag.\n\nManda pra quem dirige 😅\n\n#curiosidades #comofunciona #animacao3d",
+   "duracao": "47,8 s",
+   "duracao_s": 47.8,
+   "recap_inicio_s": 38.84,
+   "formato": "muralha",
+   "roteiro": "3d/explica/airbag.md",
+   "composicao": "src/eps/ExplicaAirbag.tsx",
+   "primeira_frase": "Tem uma explosão guardada no volante do seu carro… e ela salva a sua vida.",
+   "fontes": [
+    "https://auto.howstuffworks.com/car-driving-safety/safety-regulatory-devices/airbag1.htm",
+    "https://www.scientificamerican.com/article/how-do-airbags-work/",
+    "https://mwg.aaa.com/via/car/how-does-airbag-work",
+    "https://www.slashgear.com/2197980/how-airbags-deploy-so-quickly-in-a-crash-physics-explained/",
+    "https://www.slashgear.com/1888606/airbags-powder-dangers/",
+    "https://olhardigital.com.br/2024/01/06/carros-e-tecnologia/airbag-como-ele-funciona-e-como-e-acionado/",
+    "https://canaltech.com.br/saude/por-que-piscamos-191243/"
+   ],
+   "qc": {
+    "nota": 9,
+    "fato_chocante_0s": 2,
+    "clareza": 2,
+    "corrente": 2,
+    "e_por_isso_e_comparacoes": 2,
+    "duracao_40_60": 2,
+    "detalhes": "fato falado e escrito gigante em 0,0 s (TEM UMA EXPLOSÃO NO SEU VOLANTE / …E ELA SALVA VOCÊ?) com o clarão no volante e o airbag enchendo na cara do Téo espantado; 3 elos (acelerômetro, gerador de gás, furos de ventilação), cada um com problema → solução → cartão amarelo + etiqueta ①②③; 2 fracassos com X + rebobinar (corpo indo pro volante; saco duro = parede); 'é por isso que' = fumaça branca é talco; comparações: mais rápido que uma piscada (0,03 s × 0,4 s), 300 km/h, saco duro = parede; piada do espirro; recap de 1 frase que volta ao fato; 'Me segue aí, que sexta tem outra.'; cartão final SEGUNDA E SEXTA: TÉO EXPLICA",
+    "numeros_conferidos": "até 200 mph = 322 km/h (HowStuffWorks + AAA) ⇒ 'trezentos'; enche em ~30 ms (Scientific American), 1/25 s (HSW), 1/20 s (AAA) ⇒ cartão 0,03 s; piscada ~400 ms (Canaltech) e 'quicker than you can blink' (SlashGear); acelerômetro (SlashGear) + sensor de desaceleração (AAA/HSW); azida de sódio → nitrogênio (Sci Am + Olhar Digital); furos esvaziam ~1 s (HSW) + esvaziamento absorve energia (Sci Am); pó = talco/amido (HSW, AAA, SlashGear)",
+    "narracao": "~154 palavras, 45,1 s de fala (3,4 palavras/s); Piper faber 0.88; falas conferidas com faster-whisper (corrigidos: 'enche'→'infla', 'pro airbag não grudar'→'pra bolsa não colar', 'Segue'→'Me segue aí'; 'airbag' escrito 'érbégui' para o Piper)",
+    "imagem": "1080x1920, 30 fps, 47,8 s; um render só; 3 folhas de stills antes (câmeras de dentro do carro estavam fora do lugar/atrás do Téo, teto tapando o rosto → carro em corte sem teto nos planos internos; parede de espuma tapando o sensor tirada desses planos; etiquetas grandes demais diminuídas); quadros piscando consertados 9",
+    "musica": "explicativo.mp3 (MC808) abertura média 2,5 s e depois baixinha (música sozinha -48,6 LUFS depois dos 4,5 s, antes do loudnorm); final -14,9 LUFS",
+    "problemas": "a plaquinha 'SALVOU! ✓' do 3º plano fica atrás do título da abertura; plano de fora da fumaça branca fica ~3 s com a mesma câmera; Virality Predictor da Higgsfield indisponível"
+   },
+   "viral_predictor": {
+    "viral_probability": 73,
+    "fatores": {
+     "hook_strength": 82,
+     "novelty_score": 72,
+     "emotional_resonance": 65,
+     "visual_appeal": 72,
+     "timing_factor": 76,
+     "first_3_seconds": 82,
+     "comment_potential": 55,
+     "shareability": 72,
+     "completion_rate_estimate": 66,
+     "music_trend_fit": 50
+    },
+    "fator_mais_fraco": "comment_potential (chamada só para seguir, sem pergunta)",
+    "refeito": false
+   },
+   "virality_predictor": "indisponivel (Higgsfield não conectada)",
+   "teste_3s": "passou: 0,0 s texto gigante TEM UMA EXPLOSÃO NO SEU VOLANTE + clarão laranja no volante + Téo espantado; 1,0 s airbag cheio na cara do Téo; 2,5 s Téo afundado no airbag + '…E ELA SALVA VOCÊ?'",
+   "musica": "assets/musica/explicativo.mp3 (MC808)"
+  }
+ ],
+ "explicativo_regra": "TÉO EXPLICA (dono 11/12): segunda 17:52, regras E1–E10 de 3d/ESTILO.md; música do dono em assets/musica/explicativo.* (até chegar, piano). Registre cada um aqui: {slug, titulo, data, tema, status, video, capa, legenda, media_id, tiktok}.",
+ "especiais": [
+  {
+   "slug": "predio-claude",
+   "titulo": "Tour no Prédio Claude",
+   "data": "2026-12-14",
+   "hora": "12:52",
+   "status": "publicado",
+   "aprovado_por": "dono (13/12, revisou na conversa)",
+   "video": "videos/especiais/predio-claude.mp4",
+   "video_tiktok": "videos/especiais/predio-claude-tiktok.mp4",
+   "capa": "videos/especiais/predio-claude-capa.jpg",
+   "duracao": 98.4,
+   "modelo": "vlog no Prédio Claude (CharR6, src/eps/Predio.tsx, 3d/ep_predio)",
+   "legenda": "Fiz um tour no prédio onde 16 agentes de IA trabalham pra mim 🏢🤖\nCada andar é um nicho: tem estúdio 3D, fábrica 2D, sala dos contos, central de comentários... e um agente que me julga.\nQuer entrar no prédio e ver quem está trabalhando agora? Link na bio 👆\n#bastidores #animacao3d #inteligenciaartificial",
+   "tipo": "vlog",
+   "media_id": "18366246451220974",
+   "publicado_em": "2026-12-14 12:53",
+   "skills": "nenhuma (vlog pronto e aprovado pelo dono, publicado sem mudanças)",
+   "story_media_id": "18151642904561918",
+   "tiktok": {
+    "id": "7719189164456987924",
+    "metricool_id": 467949331,
+    "status": "PUBLISHED",
+    "privacidade": "PUBLIC_TO_EVERYONE",
+    "postado_em": "2026-12-14 12:56 (Brasília)",
+    "video": "videos/especiais/predio-claude-tiktok.mp4",
+    "url": "https://www.tiktok.com/@mundo.em.historias1/video/7719189164456987924"
+   }
+  }
+ ],
+ "serie_especial": {
+  "slug": "toque-de-silencio",
+  "nome": "Toque de Silêncio",
+  "doc": "3d/historias/toque-de-silencio.md",
+  "partes": {
+   "2026-12-20": "toque-de-silencio",
+   "2026-12-22": "toque-de-silencio-p2",
+   "2026-12-24": "toque-de-silencio-p3"
+  },
+  "regra": "Série pedida pelo dono em 18/12/2026 19h06 (\"Pode fazer outra série. Deixe tudo certo para publicar, fazer, planejar tudo nas tarefas\"). 3 partes de 60–70 s nos horários normais do Téo 3D (produção 15:23, publicação 21:52). Regras no bloco SÉRIE \"TOQUE DE SILÊNCIO\" no topo de 3d/ESTILO.md e roteiro em 3d/historias/toque-de-silencio.md. Na produção, registre no episódio \"titulo_tiktok\" = titulo_redes[hoje]; na publicação, o título do TikTok e do YouTube (+ \" #shorts\") é esse, não o \"Nessa cidade...\".",
+  "titulo_redes": {
+   "2026-12-20": "Toque de Silêncio (Parte 1/3)",
+   "2026-12-22": "Toque de Silêncio (Parte 2/3)",
+   "2026-12-24": "Toque de Silêncio (Parte 3/3)"
+  }
+ },
+ "series_anteriores": [
+  {
+   "slug": "cidade-dividida",
+   "doc": "3d/historias/cidade-dividida.md",
+   "partes": {
+    "2026-12-15": "cidade-dividida-p1",
+    "2026-12-16": "cidade-dividida-p2",
+    "2026-12-17": "cidade-dividida-p3"
+   },
+   "regra": "SÉRIE ESPECIAL do dono (15/12/2026 12h48, na conversa): \"Cidade dividida\" em 3 partes, roteiro em 3d/historias/cidade-dividida.md; exceção às regras de história completa e final feliz SÓ para estes 3 vídeos. Cada parte é produzida a partir da sua tabela no doc; PARTE N/3 na capa; ANTERIORMENTE de 1 frase nas partes 2 e 3; sem final feliz; justo com os dois lados; nada de políticos, partidos, países ou símbolos reais. historia_atual continua toque-de-silencio (sai dom 20/12)."
+  }
+ ]
 }

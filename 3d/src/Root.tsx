@@ -19,6 +19,7 @@ import { TesteLuz } from "./eps/TesteLuz";
 import { Predio, PREDIO_FRAMES, PredioCapa } from "./eps/Predio";
 import { Elevador, ELEVADOR_FRAMES, ElevadorCapa } from "./eps/Elevador";
 import { ExplicaAviao, AVIAO_FRAMES, ExplicaAviaoCapa } from "./eps/ExplicaAviao";
+import { ExplicaAirbag, AIRBAG_FRAMES, ExplicaAirbagCapa } from "./eps/ExplicaAirbag";
 export const Root: React.FC = () => (
   <>
   <Composition id="Mascote" component={Mascote} durationInFrames={1} fps={30} width={1920} height={1080} />
@@ -48,6 +49,8 @@ export const Root: React.FC = () => (
   <Composition id="Elevador" component={Elevador} durationInFrames={ELEVADOR_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="ExplicaAviao" component={ExplicaAviao} durationInFrames={AVIAO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="ExplicaAviaoCapa" component={ExplicaAviaoCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
+  <Composition id="ExplicaAirbag" component={ExplicaAirbag} durationInFrames={AIRBAG_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="ExplicaAirbagCapa" component={ExplicaAirbagCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="ElevadorCapa" component={ElevadorCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   </>
 );

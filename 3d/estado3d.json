@@ -979,7 +979,18 @@
       "virality_predictor": "indisponivel (Higgsfield não conectada)",
       "teste_3s": "passou: 0,0 s texto gigante TEM UMA EXPLOSÃO NO SEU VOLANTE + clarão laranja no volante + Téo espantado; 1,0 s airbag cheio na cara do Téo; 2,5 s Téo afundado no airbag + '…E ELA SALVA VOCÊ?'",
       "musica": "assets/musica/explicativo.mp3 (MC808)",
-      "media_id": "18159362272536046"
+      "media_id": "18159362272536046",
+      "publicado_em": "2026-12-21T17:55-03:00",
+      "story_id": "18114425911923266",
+      "tiktok": {
+        "id": "7721864593924017416",
+        "metricool_id": 479301073,
+        "status": "publicado",
+        "privacidade": "publico",
+        "postado_em": "2026-12-21T17:00-03:00",
+        "video": "videos/teo3d/explica-airbag-tiktok.mp4",
+        "url": "https://www.tiktok.com/@mundo.em.historias1/video/7721864593924017416"
+      }
     }
   ],
   "explicativo_regra": "TÉO EXPLICA (dono 11/12): segunda 17:52, regras E1–E10 de 3d/ESTILO.md; música do dono em assets/musica/explicativo.* (até chegar, piano). Registre cada um aqui: {slug, titulo, data, tema, status, video, capa, legenda, media_id, tiktok}.",

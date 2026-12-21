@@ -17,6 +17,7 @@ import { TesteR6 } from "./eps/TesteR6";
 import { TesteR6Anim } from "./eps/TesteR6Anim";
 import { TesteLuz } from "./eps/TesteLuz";
 import { Predio, PREDIO_FRAMES, PredioCapa } from "./eps/Predio";
+import { Vlog20261221, VLOG1221_FRAMES, Vlog20261221Capa } from "./eps/Vlog20261221";
 import { Elevador, ELEVADOR_FRAMES, ElevadorCapa } from "./eps/Elevador";
 import { ExplicaAviao, AVIAO_FRAMES, ExplicaAviaoCapa } from "./eps/ExplicaAviao";
 import { ExplicaAirbag, AIRBAG_FRAMES, ExplicaAirbagCapa } from "./eps/ExplicaAirbag";
@@ -36,6 +37,8 @@ export const Root: React.FC = () => (
   <Composition id="Poco" component={Poco} durationInFrames={POCO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="PredioCapa" component={PredioCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Predio" component={Predio} durationInFrames={PREDIO_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="Vlog20261221" component={Vlog20261221} durationInFrames={VLOG1221_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="Vlog20261221Capa" component={Vlog20261221Capa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Trem" component={Trem} durationInFrames={TREM_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="TremCapa" component={TremCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Toque" component={Toque} durationInFrames={TOQUE_FRAMES} fps={30} width={1080} height={1920} />

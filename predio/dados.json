@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T00:47:47Z",
+ "at": "2026-12-21T15:48:27Z",
  "triggers": [
   {
    "name": "Morning brief",
@@ -462,12 +462,12 @@
   },
   {
    "ts": "2026-12-18T20:54:11+00:00",
-   "views": 251,
+   "views": 252,
    "cap": "Os 2 motores apagaram a 10 km de altura… e o avião não caiu? ✈️"
   },
   {
    "ts": "2026-12-18T14:55:26+00:00",
-   "views": 125,
+   "views": 126,
    "cap": "FINAL: no casamento da minha ex-melhor amiga, eu ia pegar o microfone… e ela falou primeiro. 🎂"
   },
   {
@@ -477,13 +477,18 @@
   },
   {
    "ts": "2026-12-20T20:54:19+00:00",
-   "views": 124,
+   "views": 139,
    "cap": "FINAL: o segurança que guiou você a noite toda não aparecia em nenhuma câmera… e tinha um motivo. 🔦"
   },
   {
    "ts": "2026-12-20T14:54:17+00:00",
-   "views": 1435,
+   "views": 1446,
    "cap": "Ela voltou pra praia onde nasceu. 25 anos depois. 🐢🌙"
+  },
+  {
+   "ts": "2026-12-21T00:54:45+00:00",
+   "views": 1695,
+   "cap": "Toque de Silêncio · Parte 1 🎧"
   }
  ],
  "tt": [
@@ -551,13 +556,19 @@
    "ts": "2026-12-18T21:03:03Z",
    "views": 161,
    "dur": 51.414,
-   "avg": 11.42
+   "avg": 11.38
   },
   {
    "ts": "2026-12-18T01:02:40Z",
    "views": 161,
    "dur": 58.339,
    "avg": 10.77
+  },
+  {
+   "ts": "2026-12-21T00:58:17Z",
+   "views": 106,
+   "dur": 57.834,
+   "avg": 64.49
   }
  ]
 }

@@ -25,11 +25,12 @@ Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por se
 
 ## Calibração (nota x views reais)
 - 16/12 (24h, CONFIRMADO): Cidade dividida P1 nota 52 → 1.538 views (acima da mediana do Téo 3D ~1.500), pulo 17,2%, 49,7 s de 65,6 s = 76% assistido (o maior % da conta). A nota ERROU para baixo: não punir parte 1/3 do Téo nem vídeo de ~65 s no timing_factor; tema de debate + vídeo curto pesam a favor. P2 (nota 62) fechou 24h com 1.367 e pulo 30,3%: nota coerente.
+- 20/12 (48h): Téo Explica avião nota 72 → 251 views, pulo 29%, 37% assistido: 2x o elevador (127), mas bem abaixo do Téo 3D e da Muralha (~1.300). A nota acertou a direção dentro da categoria, mas 72 é alto demais para o Téo Explica: sem história/personagem em jogo, limitar a ~60 até a categoria passar de 500 views.
 - 17/12 (24h): Piano nota 64 → 187 views, abaixo da mediana dos contos (469); a nota subestimou o peso da duração (110 s, 26% assistido): em conto 2D, duração acima de ~100 s deveria derrubar mais a nota.
 
 ## Registro
 - 15/12 · Téo 3D série especial · Cidade dividida P1/3 · 52 · timing_factor (parte de série) · abertura refeita: cidade de longe sem a linha → rolo pintando a linha amarela em close em 0,0 s · 45 → 52 · 24h: 1.538 views, pulo 17,2%, 76% assistido
 - 16/12 · conto 2D · O Piano das 22h07 · 64 · duração 110 s (retenção) · sem refação (gancho pessoal com prazo 'FALTAM 21h' e rosto em 0,0 s seguraram a nota) · 24h: 187 views (abaixo da mediana dos contos, 469), pulo 27,0%, 28,8 s de 110 s = 26%
 - 16/12 · Téo 3D série especial · Cidade dividida P2/3 · 62 · timing_factor (parte 2, post extra) · abertura refeita: plano aéreo → outdoor 'QUEM TRABALHA, SOBE' carimbado 'NÃO PRA TODOS' em close em 0,0 s + faixa 'NINGUÉM PASSA NECESSIDADE' carimbada 'NÃO VIROU' · ~54 → 62 · 24h: 1.367 views (perto da mediana do Téo 3D), pulo 30,3%, 43,6 s = 66%
-- 18/12 · Téo Explica (Muralha) · Os 2 motores apagaram… e o avião não caiu? · 72 · comment_potential (só 'me segue', sem pergunta) · sem refação (Téo afastado na abertura foi aproximado ANTES do render, na folha de stills) · 24h: a medir
+- 18/12 · Téo Explica (Muralha) · Os 2 motores apagaram… e o avião não caiu? · 72 · comment_potential (só 'me segue', sem pergunta) · sem refação (Téo afastado na abertura foi aproximado ANTES do render, na folha de stills) · 48h: 251 views, pulo 29%, 19,2 s de 51 s = 37%
 - 20/12 · Téo 3D série · Toque de Silêncio P1/3 · 64 · first_3_seconds (problema pessoal só aos 5,3 s) · antes do render: frases extras tiradas da frente do soluço (10 s → 5,3 s); 1º quadro = antena em close girando · ~58 → 64 · 24h: a medir

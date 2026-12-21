@@ -1,14 +1,8 @@
 {
   "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
-  "historia_atual": "toque-de-silencio",
-  "titulo": "Nessa cidade, quem faz barulho é levado",
+  "historia_atual": "minutos-de-recreio",
+  "titulo": "",
   "fila_historias": [
-    {
-      "slug": "toque-de-silencio",
-      "modelo": "2",
-      "ideia_de": "Um Lugar Silencioso",
-      "doc": "3d/historias/fila/filmes-modelo2.md"
-    },
     {
       "slug": "minutos-de-recreio",
       "modelo": "2",
@@ -88,6 +82,12 @@
       "titulo": "Nessa cidade, o muro só tinha um lado",
       "premissa": "Cidade Dividida, parte 3/3 (final)",
       "data": "2026-12-17"
+    },
+    {
+      "slug": "toque-de-silencio",
+      "titulo": "Nessa cidade, quem faz barulho é levado",
+      "premissa": "Toque de Silêncio, parte 1/3: quem faz barulho depois das 22h é levado por um caminhão",
+      "data": "2026-12-20"
     }
   ],
   "episodios": [
@@ -562,7 +562,18 @@
         "id": "4s-a_nMy3Ug",
         "url": "https://www.youtube.com/watch?v=4s-a_nMy3Ug",
         "status": "publicado",
-        "postado_em": "2026-12-20T21:56:00-03:00"
+        "postado_em": "2026-12-20T21:56:00-03:00",
+        "capa": "sem_permissao"
+      },
+      "story_estreou_media_id": "18082043162583274",
+      "tiktok": {
+        "id": "7721555276578557205",
+        "metricool_id": 477730956,
+        "status": "publicado",
+        "privacidade": "publico",
+        "postado_em": "2026-12-20T21:58:00-03:00",
+        "video": "videos/teo3d/toque-de-silencio-tiktok.mp4",
+        "url": "https://www.tiktok.com/@mundo.em.historias1/video/7721555276578557205"
       }
     }
   ],

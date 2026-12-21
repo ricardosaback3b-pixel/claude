@@ -9,7 +9,11 @@
    "parte": 1,
    "data": "2026-12-20",
    "horario": "11:52",
-   "ficha": "fabrica/2026-12-20/1152.json"
+   "ficha": "fabrica/2026-12-20/1152.json",
+   "n": 1,
+   "status": "publicada",
+   "media_id": "18034153892692429",
+   "publicada_em": "2026-12-20T14:54:17Z"
   }
  ],
  "personagens": {

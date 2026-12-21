@@ -292,6 +292,28 @@
    "parte": 3,
    "media_id": "18114681125264268",
    "obs": "final; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-18T14:52:00Z",
+   "slug": "linda-ate-sabado",
+   "parte": 5,
+   "media_id": "18161823223597268",
+   "obs": "final; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-20T14:54:17Z",
+   "slug": "a-luz-do-quiosque",
+   "parte": 1,
+   "media_id": "18034153892692429",
+   "tipo": "especial",
+   "obs": "registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-20T20:54:19Z",
+   "slug": "trancado-no-shopping",
+   "parte": 2,
+   "media_id": "18124432607096435",
+   "obs": "final; registrado pelo Fechamento"
   }
  ],
  "ultimo_estilo": "andar",

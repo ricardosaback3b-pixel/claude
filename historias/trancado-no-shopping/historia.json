@@ -641,7 +641,7 @@
   },
   {
    "n": 2,
-   "status": "pronta",
+   "status": "publicada",
    "final": true,
    "escolha_anterior": "A (ESCADA, padrão: 0 votos na P1)",
    "resumo": "FINAL: pela escada você tira o Nando do elevador (chave vermelha, guiado pelo Jorge); na central, grava o homem de capuz esvaziando a joalheria; o Jorge não aparece em nenhuma câmera porque é o segurança aposentado há 3 anos que mora em frente, nunca devolveu o rádio e vigia de uma salinha antiga do subsolo (funcionário do mês 2011); às 6h a polícia já espera na porta, o vídeo mostra o rosto do homem; vocês três saem pela porta da frente; às 8h a entrevista é na administração do shopping e a gerente diz 'você já começou'; a mãe responde; o Jorge volta como funcionário do mês.",
@@ -1332,7 +1332,9 @@
     ]
    },
    "ficha": "fabrica/2026-12-20/1752.json",
-   "versao_padrao": "A"
+   "versao_padrao": "A",
+   "media_id": "18124432607096435",
+   "publicada_em": "2026-12-20T20:54:19Z"
   }
  ],
  "personagens_travados": {

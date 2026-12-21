@@ -2600,7 +2600,7 @@
   },
   {
    "n": 5,
-   "status": "planejada",
+   "status": "publicada",
    "final": true,
    "ficha": "fabrica/2026-12-18/1152.json",
    "versao_padrao": "A",
@@ -3337,7 +3337,8 @@
     ]
    },
    "publicado": true,
-   "media_id": "18161823223597268"
+   "media_id": "18161823223597268",
+   "publicada_em": "2026-12-18 11:52 (Brasília)"
   }
  ],
  "meta": {

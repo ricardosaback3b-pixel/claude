@@ -1,0 +1,62 @@
+(0, 'teo', True, ' Em  10  minutos  eu  gravo  e  a  minha  voz  virou  isso.')
+(1, 'teoz', True, ' Oi  gente!')
+(2, 'teo', False, ' eu  gravo  toda  a  segunda  no  set  do  prédio  clode.')
+(3, 'teo', True, ' Aqui,  cada  sala  tem  uma  gente  que  faz  uma  parte  dos  meus  vídeos.')
+(4, 'teo', True, ' E  um  deles  faz  a  minha  voz.')
+(5, 'teo', True, ' Subi  correndo  pro  sexto  andar.')
+(6, 'teo', True, ' O  elevador  nunca  foi  tão  devagar.')
+(7, 'teo', True, ' O  agente  que  explica,  tudo  me  olhou.')
+(8, 'exp', True, ' Isso  eu  explico  em  20  minutos.')
+(9, 'teoz', True, ' Eu  tenho  oito.')
+(10, 'teo', True, ' ele  começou  a  explicar  mesmo  assim.')
+(11, 'teo', True, ' A  moça  dos  cartazes  foi  pior.')
+(12, 'cart', True, ' Já  fiz  o  cartaz,  o  teu  esquilo.')
+(13, 'teoz', True, ' Não.')
+(14, 'teo', True, ' E  aí,  o  pior  de  todos.')
+(15, 'dir', False, ' O  set  fica  pronto  em  5  minutos.')
+(16, 'teo', True, ' Eu  me  escondi  na  sala  de  descanso.')
+(17, 'teo', False, ' Nem  o  vídeo  game  me  ajudou.')
+(18, 'teo', True, ' Fiquei  do  lado  de  uma  gente  que  dorme  desde  ontem.')
+(19, 'teo', True, ' Era  o  fim.  Eu  ia  gravar  com  voz  de  esquilo.')
+(20, 'teo', True, ' foi  aí  que  eu  vi  o  notebook  na  barriga  dele.')
+(21, 'teo', True, ' Ele  dormiu  com  o  dedo  no  botão  da  minha  voz.')
+(22, 'teoz', True, ' Acorda!  Acorda!')
+(23, 'sono', True, ' Ah,  eu  fui  mal.')
+(24, 'teo', True, ' testando  voltou.')
+(25, 'teo', True, ' Aí  eu  desci  correndo  pra  gravar.')
+(26, 'dir', True, ' gravando.')
+(27, 'teo', True, ' Gravei  com  um  segundo  sobrando.')
+(28, 'teo', True, ' Agora,  toda  segunda,  alguém  acorda  ele  antes  de  mim.')
+(29, 'teo', True, ' e  o  cartaz  do  teu  esquilo.  Ela  guardou  de  lembrança.')
+(30, 'teo', True, ' Você  quer  ver  esse  prédio  trabalhando  agora  ao  vivo.  Link  na  bio.')
+0 0.1 Em dez minutos eu gravo... e a minha voz virou iss
+1 2.562 Oi, gente!
+2 3.504 Eu gravo toda segunda no set do Prédio Claude.
+3 5.811 Aqui, cada sala tem um agente que faz uma parte do
+4 8.996 E um deles faz a minha voz.
+5 10.462 Subi correndo pro sexto andar.
+6 11.869 O elevador nunca foi tão devagar.
+7 13.567 O agente que explica tudo me olhou...
+8 15.217 Isso eu explico... em vinte minutos.
+9 17.108 Eu tenho oito!
+10 17.964 Ele começou a explicar mesmo assim.
+11 19.84 A moça dos cartazes foi pior.
+12 21.418 Já fiz o cartaz! O Téo Esquilo!
+13 23.873 Não!
+14 24.452 E aí, o pior de todos:
+15 25.923 Ô Téo! O set fica pronto em cinco minutos!
+16 29.518 Eu me escondi na sala de descanso.
+17 31.177 Nem o videogame ajudou.
+18 32.324 Fiquei do lado de um agente que dorme desde ontem.
+19 34.642 Era o fim. Eu ia gravar com voz de esquilo.
+20 37.433 Foi aí que eu vi o notebook na barriga dele.
+21 39.269 Ele dormiu com o dedo... no botão da minha voz.
+22 41.422 Acorda, acorda!
+23 42.579 Hã? Ah... foi mal.
+24 44.283 Testando... Voltou!
+25 45.386 Aí eu desci correndo pra gravar.
+26 46.931 Gravando!
+27 47.773 Gravei com um segundo sobrando.
+28 49.277 Agora, toda segunda, alguém acorda ele antes de mi
+29 52.0 E o cartaz do Téo Esquilo? Ela guardou de lembranç
+30 55.048 Você quer ver esse prédio trabalhando agora, ao vi

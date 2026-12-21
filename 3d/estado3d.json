@@ -1018,7 +1018,7 @@
       "titulo": "Faltam 10 minutos… e minha voz virou de esquilo",
       "data": "2026-12-21",
       "hora": "12:52",
-      "status": "aprovado",
+      "status": "publicado",
       "video": "videos/especiais/vlog-20261221.mp4",
       "video_tiktok": "videos/especiais/vlog-20261221-tiktok.mp4",
       "capa": "videos/especiais/vlog-20261221-capa.jpg",
@@ -1061,7 +1061,9 @@
         },
         "fator_mais_fraco": "comment_potential (sem pergunta no fim)",
         "refeito": false
-      }
+      },
+      "media_id": "18103633928532860",
+      "publicado_em": "2026-12-21T12:53-03:00"
     }
   ],
   "serie_especial": {

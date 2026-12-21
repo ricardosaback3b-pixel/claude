@@ -7,6 +7,11 @@ Uso (dentro do repositório):
   (embreve: nome da série + PARTE grande em cima e o título da parte como subtítulo;
    estreou: faixa só "PARTE 2 SAIU!", sem repetir a série; sem "/3": dono 16/12 "deixa normal, parte 2, parte 3"). Dono, 16/12/2026: "senão eu não sei que é a mesma história".
 
+Parte de série com cena (dono 20/12/2026, "nesse estilo" = igual ao ESTREOU, e "nome da série em tudo"):
+  python3 tools/cartaz3d.py embreve <saida.jpg> "" "22/12 · 21h52" --serie "Toque de Silêncio" --parte "2/3" --foto <quadro.jpg>
+  (quadro.jpg = um quadro da PARTE ANTERIOR: ffmpeg -ss <seg> -i <video_anterior.mp4> -frames:v 1 quadro.jpg; escolha um
+   com o Téo de frente/expressivo; o HUD de cima e a legenda de baixo são cortados sozinhos)
+  python3 tools/cartaz3d.py capa <saida.jpg> <still_limpo.jpg> --serie "Toque de Silêncio" --parte "2/3"   (capa do vídeo da parte)
 embreve: Téo da ficha (3d/teo_mascote.png) sobre a cidade à noite + título + selo "EM 3D" + faixa amarela
          "EM BREVE / data · horário". Não precisa do vídeo pronto.
 estreou: capa real do vídeo (se passar o caminho e ela existir) ou o mesmo fundo do embreve, com a faixa
@@ -129,16 +134,51 @@ def faixa(im, linhas):
         d.text((W / 2, top + 35 + lh * (i + 0.5)), l, font=f, fill=(0, 0, 0), anchor="mm")
 
 
-def capa_reduzida(caminho):
+def cena(caminho):
+    """Quadro do vídeo sem o HUD de cima nem a legenda de baixo: a faixa do meio fica nítida e
+    o resto do 9:16 é a própria cena desfocada (sem zoom exagerado)."""
+    q = Image.open(caminho).convert("RGB").resize((W, H))
+    meio = q.crop((0, int(H * 0.15), W, int(H * 0.76)))
+    im = q.filter(ImageFilter.GaussianBlur(30))
+    im = Image.blend(im, Image.new("RGB", (W, H), (10, 12, 30)), 0.35)
+    im.paste(meio, (0, (H - meio.height) // 2 + 60))
+    return im
+
+
+def capa_serie(foto, serie, parte, cru=False):
+    """Capa de parte de série (dono 20/12/2026: "nome da série em tudo", no estilo da capa do vídeo):
+    caixa "NESSA CIDADE..." fica de fora; nome da série grande + caixa amarela "PARTE N"."""
+    im = Image.open(foto).convert("RGB").resize((W, H)) if cru else cena(foto)  # cru = still limpo da produção
+    d = ImageDraw.Draw(im)
+    y = 330
+    palavras = serie.upper().split()
+    linhas = [" ".join(palavras[:len(palavras) // 2 + len(palavras) % 2]), " ".join(palavras[len(palavras) // 2 + len(palavras) % 2:])] if len(serie) > 14 else [serie.upper()]
+    for i, l in enumerate(x for x in linhas if x):
+        size = 150
+        f = font(size)
+        while f.getlength(l) > W - 120:
+            size -= 4
+            f = font(size)
+        d.text((W / 2, y), l, font=f, fill=(255, 255, 255) if i == 0 else YELLOW, anchor="mt", stroke_width=12, stroke_fill=(0, 0, 0))
+        y += int(size * 1.15)
+    f = font(80)
+    t = "PARTE " + parte.split("/")[0] + (" · FINAL" if "/" in parte and parte.split("/")[0] == parte.split("/")[1] else "")
+    w = f.getlength(t)
+    d.rounded_rectangle([(W - w) / 2 - 40, 1480, (W + w) / 2 + 40, 1610], 22, fill=YELLOW, outline=(17, 17, 17), width=8)
+    d.text((W / 2, 1545), t, font=f, fill=(17, 17, 17), anchor="mm")
+    return im
+
+
+def capa_reduzida(caminho, base=1460):
     """Capa inteira (com o título dela) reduzida acima da faixa, sobre um fundo desfocado da própria capa.
 
     Antes a capa ocupava a tela toda e a faixa amarela cobria o fim do título da capa
     ("CADA MENTIRA APAGA..." sem o "UMA LUZ"). Agora nada da capa fica embaixo da faixa.
     """
-    capa = Image.open(caminho).convert("RGB").resize((W, H))
+    capa = caminho if isinstance(caminho, Image.Image) else Image.open(caminho).convert("RGB").resize((W, H))
     im = capa.filter(ImageFilter.GaussianBlur(40))
     im = Image.blend(im, Image.new("RGB", (W, H), (10, 12, 30)), 0.45)
-    topo, base = 230, 1460  # abaixo do nome do perfil no story, acima da faixa (top ~1506)
+    topo = 230  # abaixo do nome do perfil no story, acima da faixa (top ~1506)
     s = (base - topo) / H
     pw, ph = int(W * s), int(H * s)
     peq = capa.resize((pw, ph))
@@ -157,10 +197,21 @@ def main():
         i = a.index("--serie"); serie = a[i + 1]; del a[i:i + 2]
     if "--parte" in a:
         i = a.index("--parte"); parte = a[i + 1]; del a[i:i + 2]
+    foto = None
+    if "--foto" in a:
+        i = a.index("--foto"); foto = a[i + 1]; del a[i:i + 2]
+    if a[1] == "capa":  # capa do vídeo de parte de série: capa <saida.jpg> <still.jpg> --serie X --parte N/T
+        capa_serie(a[3], serie, parte, cru=True).save(a[2], quality=92)
+        print(a[2])
+        return
     modo, out, tit = a[1], a[2], a[3]
     top = (lambda img: serie_topo(img, serie, parte, tit)) if serie and parte else (lambda img: titulo(img, tit))
     if modo == "estreou" and len(sys.argv) > 4 and os.path.exists(sys.argv[4]):
         im = capa_reduzida(sys.argv[4])
+    elif modo == "embreve" and foto and serie and parte:
+        im = capa_reduzida(capa_serie(foto, serie, parte), base=1360)  # mesmo estilo do ESTREOU (dono 20/12)
+    elif modo == "embreve" and foto:
+        im = capa_reduzida(foto, base=1360)
     else:
         im = fundo()
         t, m = teo()

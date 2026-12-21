@@ -1,4 +1,4 @@
-> NOME ÚNICO: em legenda, título do TikTok/YouTube, cartazes e respostas a comentários a série se chama SÓ "Toque de Silêncio" + "Parte N" (ex.: legenda linha 1 "Toque de Silêncio · Parte 2 🎧"; título TikTok/YouTube "Toque de Silêncio (Parte 2/3)"). Os títulos "Nessa cidade, ..." das partes ficam só na capa e no cartaz travado.
+> NOME ÚNICO: em legenda, título do TikTok/YouTube, cartazes e respostas a comentários a série se chama SÓ "Toque de Silêncio" + "Parte N" (ex.: legenda linha 1 "Toque de Silêncio · Parte 2 🎧"; título TikTok/YouTube "Toque de Silêncio (Parte 2/3)"). Os títulos "Nessa cidade, ..." das partes ficam só na fala de abertura. CAPA, cartaz EM BREVE e ESTREOU mostram o NOME DA SÉRIE + "PARTE N" (dono 20/12/2026: "nome da série em tudo"; capa com `python3 tools/cartaz3d.py capa ... --serie "Toque de Silêncio" --parte "N/3"`).
 > NUNCA o nome do filme de referência (F4) em nada: vídeo, capa, legenda, título, cartaz, comentários.
 
 # Nessa cidade, quem faz barulho é levado — SÉRIE EM 3 PARTES
@@ -83,7 +83,7 @@ Legenda: "Toque de Silêncio · Parte 1 🎧" / "Chuta aí: pra onde o caminhão
 ---
 
 ## PARTE 2/3 — "Nessa cidade, quem é levado volta sorrindo" (ter 22/12, 60–70 s, ~180 palavras)
-Capa: "PRA ONDE O CAMINHÃO LEVA?" + "PARTE 2/3" + Téo dentro do caminhão cercado de gente sorrindo de fone.
+Capa: "TOQUE DE SILÊNCIO" + "PARTE 2" (tools/cartaz3d.py capa) + Téo dentro do caminhão cercado de gente sorrindo de fone.
 Legenda: "Toque de Silêncio · Parte 2 🎧" / "Chuta aí: o que tem no galpão? 👀" / "#historiacurta #animacao3d #nessacidade"
 
 | Fala | Cenário e objetos (D1) |
@@ -106,7 +106,7 @@ Legenda: "Toque de Silêncio · Parte 2 🎧" / "Chuta aí: o que tem no galpão
 ---
 
 ## PARTE 3/3 (FINAL) — "Nessa cidade, o silêncio tinha um segredo" (qui 24/12, 60–70 s, ~200 palavras)
-Capa: "O SEGREDO DO SILÊNCIO" + "PARTE 3/3 · FINAL" + Téo e Bia de fone no meio de uma multidão dançando.
+Capa: "TOQUE DE SILÊNCIO" + "PARTE 3 · FINAL" (tools/cartaz3d.py capa) + Téo e Bia de fone no meio de uma multidão dançando.
 Legenda: "Toque de Silêncio · Parte 3 (final) 🎧" / "Você ia fazer barulho de propósito? 😂" / "#historiacurta #animacao3d #nessacidade"
 
 | Fala | Cenário e objetos (D1) |

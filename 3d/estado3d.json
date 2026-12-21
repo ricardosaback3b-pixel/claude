@@ -925,7 +925,7 @@
       "titulo": "Tem uma explosão no seu volante… e ela salva você?",
       "data": "2026-12-21",
       "tema": "Como o airbag funciona: sensor/acelerômetro sente a freada da batida, faísca + gerador de gás (pó vira nitrogênio), bolsa enche a até ~300 km/h em ~0,03 s (mais rápido que uma piscada ~0,4 s), furos de ventilação esvaziam enquanto seguram; a 'fumaça' branca é talco/amido",
-      "status": "aprovado",
+      "status": "publicado",
       "video": "videos/teo3d/explica-airbag.mp4",
       "capa": "videos/teo3d/explica-airbag-capa.jpg",
       "legenda": "Tem uma explosão no seu volante… e ela salva você? 💥🚗\nO Téo explica o sensor, o gerador de gás e os furinhos do airbag.\n\nManda pra quem dirige 😅\n\n#curiosidades #comofunciona #animacao3d",
@@ -978,7 +978,8 @@
       },
       "virality_predictor": "indisponivel (Higgsfield não conectada)",
       "teste_3s": "passou: 0,0 s texto gigante TEM UMA EXPLOSÃO NO SEU VOLANTE + clarão laranja no volante + Téo espantado; 1,0 s airbag cheio na cara do Téo; 2,5 s Téo afundado no airbag + '…E ELA SALVA VOCÊ?'",
-      "musica": "assets/musica/explicativo.mp3 (MC808)"
+      "musica": "assets/musica/explicativo.mp3 (MC808)",
+      "media_id": "18159362272536046"
     }
   ],
   "explicativo_regra": "TÉO EXPLICA (dono 11/12): segunda 17:52, regras E1–E10 de 3d/ESTILO.md; música do dono em assets/musica/explicativo.* (até chegar, piano). Registre cada um aqui: {slug, titulo, data, tema, status, video, capa, legenda, media_id, tiktok}.",

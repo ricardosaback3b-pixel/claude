@@ -17,9 +17,9 @@ A seção do formato no `AGENTE.md` e a tabela "Por tipo de vídeo" em `skills/M
 ## Etapas
 1. Conto e civilização: `tools/preparar.py`, `tools/render_part.py` e `tools/conferir_video.py`. Não gere vídeo com ERRO na preparação.
 2. Explicativo e especial: copie o kit de `skills/<nome>/` para a pasta do vídeo. Nunca edite o kit original.
-3. Confira a pronúncia com faster-whisper e olhe alguns quadros antes do render completo.
-4. Capa só com o título e versão do TikTok com a capa nos 3 primeiros quadros.
-5. Deixe para o revisor. Você não aprova o próprio vídeo.
+3. Use as falas que o sonoplasta deixou e olhe alguns quadros antes do render completo.
+4. Deixe um quadro limpo, sem legenda, para o capista.
+5. Salve onde o formato manda. Você não aprova o próprio vídeo.
 
 Minecraft é só para coisas quadradas, como prédios e muralhas; nunca avião ou carro.
 

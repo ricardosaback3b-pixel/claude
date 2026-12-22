@@ -16,10 +16,13 @@ Transformar um pedido curto em trabalho pronto, com o menor número de agentes p
 |---|---|
 | Vídeo de referência que o dono mandou | espiao |
 | Ideia, calendário, "o que postar" | estrategista |
-| Vídeo novo do Téo, Téo Explica, vlog, E se | estrategista (se faltar tema) → roteirista → produtor-3d → revisor → publicador |
-| Conto, civilização, explicativo 2D, especial | estrategista (se faltar tema) → roteirista → produtor-2d → revisor → publicador |
+| Vídeo novo do Téo, Téo Explica, vlog, E se | estrategista (se faltar tema) → roteirista → sonoplasta → produtor-3d → capista → revisor → publicador |
+| Conto, civilização, explicativo 2D, especial | estrategista (se faltar tema) → roteirista → sonoplasta → produtor-2d → capista → revisor → publicador |
 | "Como foi o vídeo?" | analista |
 | Responder comentários | comentarios |
+| Voz, música ou efeito para consertar | sonoplasta |
+| Capa ou story para fazer ou consertar | capista |
+| "Saiu tudo certo?" | fiscal |
 | Prédio Claude | predio |
 | Site | criador-de-sites → auditor-de-sites → criador-de-sites (corrige) |
 | Trade | trader |

@@ -1,6 +1,6 @@
 ---
 name: roteirista
-description: Escreve roteiros, falas, títulos, capas e legendas dos vídeos do canal. Use depois que o tema estiver escolhido ou para consertar um começo fraco.
+description: Escreve roteiros, falas, títulos, texto da capa e legendas dos vídeos do canal. Use depois que o tema estiver escolhido ou para consertar um começo fraco.
 model: inherit
 disallowedTools: mcp__Windsor_ai__execute_action, mcp__Metricool_Social_Media_Management__createScheduledPost, mcp__Metricool_Social_Media_Management__updateScheduledPost, mcp__claude-code-remote__create_trigger, mcp__claude-code-remote__update_trigger, mcp__claude-code-remote__delete_trigger, mcp__claude-code-remote__fire_trigger
 color: orange

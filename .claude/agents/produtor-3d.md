@@ -15,12 +15,12 @@ Transformar o roteiro em vídeo vertical bonito e certo no primeiro render.
 `3d/README.md`, a seção do formato em `3d/ESTILO.md`, `3d/estado3d.json` (vozes, elenco, modelo do dia) e a parte da sua tarefa em `skills/MAPA-SKILLS.md`. Skills: `video-making` e, se travar, `remotion-best-practices`.
 
 ## Etapas
-1. Gere as falas e confira cada uma com faster-whisper. Troque a palavra que sair errada antes de seguir.
+1. Use as falas, os tempos e o `som.py` que o sonoplasta deixou. Se não houver, chame o problema no resumo antes de improvisar voz.
 2. Copie o episódio mais parecido e reaproveite cenários e personagens.
 3. Folha de quadros parados com `3d/stills.mjs`. Olhe e corrija antes do render.
 4. Um render só, com `--concurrency=1`. Depois `3d/limpar_quadros.py`.
-5. Capa bonita também no quadradinho do perfil e versão do TikTok com a capa nos 3 primeiros quadros.
-6. Salve onde o formato manda e deixe para o revisor. Você não aprova o próprio vídeo.
+5. Junte o som, confira a duração e deixe um quadro limpo, sem legenda, para o capista.
+6. Salve onde o formato manda. Você não aprova o próprio vídeo.
 
 Defeito numa cena: refaça só essa cena. Código no jeito da skill `ponytail`: o mínimo que resolve bem.
 

@@ -1,14 +1,14 @@
 {
- "at": "2026-12-21T15:48:27Z",
+ "at": "2026-12-22T00:47:28Z",
  "triggers": [
   {
    "name": "Morning brief",
    "enabled": true,
    "cron_expression": "39 11 * * *",
-   "next_run_at": "2026-12-21T11:39:00Z",
+   "next_run_at": "2026-12-22T11:39:00Z",
    "last_run": {
-    "fired_at": "2026-12-20T07:39:21Z",
-    "finished_at": "2026-12-20T07:44:20Z",
+    "fired_at": "2026-12-21T07:39:31Z",
+    "finished_at": "2026-12-21T07:44:56Z",
     "status": "SUCCEEDED"
    }
   },
@@ -16,10 +16,10 @@
    "name": "Heartbeat",
    "enabled": true,
    "cron_expression": "9 11,17,23 * * *",
-   "next_run_at": "2026-12-21T11:09:00Z",
+   "next_run_at": "2026-12-22T11:09:00Z",
    "last_run": {
-    "fired_at": "2026-12-20T23:09:29Z",
-    "finished_at": "2026-12-20T23:11:08Z",
+    "fired_at": "2026-12-21T23:09:31Z",
+    "finished_at": "2026-12-21T23:12:47Z",
     "status": "SUCCEEDED"
    }
   },
@@ -27,10 +27,10 @@
    "name": "Vlog do Prédio · Produzir e publicar (segunda 12:52) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 23 10 * * 1",
-   "next_run_at": "2026-12-21T13:23:00Z",
+   "next_run_at": "2026-12-28T13:23:00Z",
    "last_run": {
-    "fired_at": "2026-12-14T13:23:44Z",
-    "finished_at": "2026-12-14T15:59:04Z",
+    "fired_at": "2026-12-21T13:23:29Z",
+    "finished_at": "2026-12-21T15:56:41Z",
     "status": "SUCCEEDED"
    }
   },
@@ -49,10 +49,10 @@
    "name": "Téo Explica · Publicar (segunda e sexta) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 17 * * 1,5",
-   "next_run_at": "2026-12-21T20:52:00Z",
+   "next_run_at": "2026-12-25T20:52:00Z",
    "last_run": {
-    "fired_at": "2026-12-18T20:52:25Z",
-    "finished_at": "2026-12-18T21:06:58Z",
+    "fired_at": "2026-12-21T20:52:21Z",
+    "finished_at": "2026-12-21T21:02:36Z",
     "status": "SUCCEEDED"
    }
   },
@@ -60,10 +60,10 @@
    "name": "Téo Explica · Produzir (segunda) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 23 9 * * 1,5",
-   "next_run_at": "2026-12-21T12:23:00Z",
+   "next_run_at": "2026-12-25T12:23:00Z",
    "last_run": {
-    "fired_at": "2026-12-18T12:23:47Z",
-    "finished_at": "2026-12-18T12:50:03Z",
+    "fired_at": "2026-12-21T12:23:53Z",
+    "finished_at": "2026-12-21T12:59:54Z",
     "status": "SUCCEEDED"
    }
   },
@@ -93,21 +93,21 @@
    "name": "Fechamento da noite (fiscalizar + insights) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 23 23 * * *",
-   "next_run_at": "2026-12-21T02:23:00Z",
+   "next_run_at": "2026-12-22T02:23:00Z",
    "last_run": {
-    "fired_at": "2026-12-20T02:23:33Z",
-    "finished_at": "2026-12-20T02:23:43Z",
-    "status": "FAILED"
+    "fired_at": "2026-12-21T02:23:43Z",
+    "finished_at": "2026-12-21T02:29:07Z",
+    "status": "SUCCEEDED"
    }
   },
   {
    "name": "Téo 3D · Publicar história (Instagram + TikTok + YouTube) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 21 * * 2,4,0",
-   "next_run_at": "2026-12-21T00:52:00Z",
+   "next_run_at": "2026-12-23T00:52:00Z",
    "last_run": {
-    "fired_at": "2026-12-18T00:52:40Z",
-    "finished_at": "2026-12-18T01:03:55Z",
+    "fired_at": "2026-12-21T00:52:30Z",
+    "finished_at": "2026-12-21T01:01:10Z",
     "status": "SUCCEEDED"
    }
   },
@@ -126,10 +126,10 @@
    "name": "Responder comentários @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 35 13,19,23 * * *",
-   "next_run_at": "2026-12-21T02:35:00Z",
+   "next_run_at": "2026-12-22T02:35:00Z",
    "last_run": {
-    "fired_at": "2026-12-20T22:35:38Z",
-    "finished_at": "2026-12-20T22:36:34Z",
+    "fired_at": "2026-12-21T22:35:27Z",
+    "finished_at": "2026-12-21T22:40:46Z",
     "status": "SUCCEEDED"
    }
   },
@@ -170,21 +170,21 @@
    "name": "Fábrica 1 · Planejar cronograma @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 47 21 * * *",
-   "next_run_at": "2026-12-21T00:50:38Z",
+   "next_run_at": "2026-12-22T00:50:38Z",
    "last_run": {
-    "fired_at": "2026-12-20T00:50:54Z",
-    "finished_at": "2026-12-20T00:51:02Z",
-    "status": "FAILED"
+    "fired_at": "2026-12-21T00:50:57Z",
+    "finished_at": "2026-12-21T00:53:31Z",
+    "status": "SUCCEEDED"
    }
   },
   {
    "name": "Fábrica 1b · Em breve (stories) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 17 7,8,9 * * *",
-   "next_run_at": "2026-12-21T10:18:21Z",
+   "next_run_at": "2026-12-22T10:18:21Z",
    "last_run": {
-    "fired_at": "2026-12-20T12:18:45Z",
-    "finished_at": "2026-12-20T12:19:19Z",
+    "fired_at": "2026-12-21T12:18:37Z",
+    "finished_at": "2026-12-21T12:18:54Z",
     "status": "SUCCEEDED"
    }
   }

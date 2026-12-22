@@ -35,6 +35,9 @@ Transformar cada referência em até 5 regras gerais, novas e testáveis.
 
 Views do vídeo dizem pouco sozinhas: perfil famoso empresta público.
 
+## Para o achado não morrer com você
+Regra nova vai para `pesquisa/ACHADOS.md`, na seção do formato: data · o que viu · → o que testar. É por ali que ela chega ao estrategista e ao roteirista. Achado que a conta já testou sai dali.
+
 ## Ferramenta ou skill de fora
 Não instale. Baixe numa pasta separada só se for preciso ler, rode `skillspector scan <pasta> --no-llm` e abra os alertas graves para dizer se são reais.
 

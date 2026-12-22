@@ -49,6 +49,8 @@ MAPA = [
  ('skills/MAPA-SKILLS.md', 'Higgsfield', {rev}, TODOS), ('skills/MAPA-SKILLS.md', 'Skills que NÃO', {'diretor', 'espiao'}, TODOS),
  ('skills/viral-predictor/APRENDIZADOS.md', '', {rev}, TODOS), ('skills/viral-predictor/APRENDIZADOS.md', 'Erros que', {rot, p3, p2, rev}, TODOS), ('skills/viral-predictor/APRENDIZADOS.md', 'O que deu nota alta', {rot, est, rev}, TODOS),
  ('skills/viral-predictor/APRENDIZADOS.md', 'Calibração', {rev, ana, est}, TODOS), ('skills/viral-predictor/APRENDIZADOS.md', 'Registro', {ana}, TODOS),
+ ('pesquisa/ACHADOS.md', '', {'espiao', est, rot}, TODOS), ('pesquisa/ACHADOS.md', 'Ganchos', {'espiao', est, rot}, TODOS), ('pesquisa/ACHADOS.md', 'Téo 3D', {'espiao', est, rot}, D3),
+ ('pesquisa/ACHADOS.md', 'Contos e civ', {'espiao', est, rot}, M2), ('pesquisa/ACHADOS.md', 'Explicativos', {'espiao', est, rot, p2, p3}, KIT | {'explica'}), ('pesquisa/ACHADOS.md', 'Algoritmo', {'espiao', est, ana, pub}, TODOS),
  ('APRENDIZADOS.md', '', {est, ana}, TODOS), ('APRENDIZADOS.md', 'O que funciona', {est, rot, ana, rev, 'espiao'}, TODOS), ('APRENDIZADOS.md', 'O que não funciona', {est, rot, ana, rev, 'espiao'}, TODOS), ('APRENDIZADOS.md', 'Hipóteses', {est, ana}, TODOS),
  ('APRENDIZADOS.md', 'TikTok', {ana, est}, TODOS), ('APRENDIZADOS.md', 'Testes a fazer', {est, rot, ana}, TODOS), ('APRENDIZADOS.md', 'Recomendações', {est, rot, som, p3, p2, ana}, TODOS), ('APRENDIZADOS.md', 'Ranking', {est, ana}, TODOS),
  ('APRENDIZADOS.md', 'Histórico', {ana}, TODOS), ('APRENDIZADOS.md', 'Referência: Custki', {rot}, {'teo3d'}),

@@ -2,6 +2,13 @@
 
 Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 
+## O que o dono já decidiu (nunca apagar; regra nova dele entra aqui)
+- Todo vídeo passa por revisão antes de postar: imagem, áudio, falas e história. (22/11)
+- O 3D tem o mesmo rigor do 2D. (30/11)
+- Nota viral baixa: refazer e aprender com o erro. (23/11 e 15/12)
+- O Viral Predictor roda em todo vídeo. (15/12)
+- Avaliar do zero, sem saber quem fez nem o que mudou. (22/12)
+
 ## Lições
 - 15/12/2026 · Elevador ganhou 9/10 na revisão interna e fez 114 views. → Na dúvida, a nota mais baixa; abertura de aula não passa.
 - 21/12/2026 · Toque P1 levou nota 64 e fez 1.695. → Objeto da regra em close no 0,0 s vale mais do que a régua dizia.

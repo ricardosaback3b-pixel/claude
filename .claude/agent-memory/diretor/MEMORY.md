@@ -2,6 +2,12 @@
 
 Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 
+## O que o dono já decidiu (nunca apagar; regra nova dele entra aqui)
+- Quer tudo resolvido sem precisar fazer nada, mas decide ele mesmo mudança de operação, calendário, perfil e Prédio. (16/12)
+- "Sempre resolva": falhou, corrija e termine, não só avise. (30/11)
+- Ao consertar, mudar só o necessário. (22/11)
+- O gasto tem que caber no limite normal; o limite dobrado acaba em 3/1/2027. (22/12)
+
 ## Lições
 - 22/12/2026 · Chamado como ajudante, o diretor não tem a ferramenta Agent e não consegue delegar. → Ser sempre a conversa principal; senão, devolver o plano.
 - 22/12/2026 · Agente pode ir para segundo plano mesmo com run_in_background false. → Esperar a entrega antes de chamar o próximo.

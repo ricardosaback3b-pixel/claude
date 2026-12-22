@@ -2,6 +2,19 @@
 
 Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 
+## O que o dono já decidiu (nunca apagar; regra nova dele entra aqui)
+- Final feliz sempre, salvo quando ele pedir outra coisa naquela série. (29/11)
+- Nunca começo triste, como morte do pai. (5/12)
+- Sempre dar uma explicada antes: o que é a coisa, quando muda, como as pessoas se conhecem, sem deixar lento. (14/12)
+- Nada de pedir curtida, comentário ou dinheiro antes de contar a história. (1/12)
+- Tem que ser gostosa de assistir e fazer sentido; "é interessante? pense nisso". (7 e 8/12)
+- Inspirado em filme: o lugar fica igual, muda só o motor da regra; nunca o nome do filme. (8/12)
+- Explicativo com termo técnico certo e pesquisado, depois da explicação simples; frase de efeito criada por nós. (11/12)
+- Téo Explica curto, abrindo com o fato chocante. (14/12)
+- Vlog de segunda é história dentro do prédio, com "link na bio" só no fim. (14/12)
+- Série se chama só pelo nome dela + Parte N. (16/12)
+- Gíria e meme em história leve; em história séria, não. (30/11)
+
 ## Lições
 - 14/12/2026 · "A nota decide o vagão": o dono não entendeu que nota era. → Escrever a palavra inteira e dizer quando a regra muda.
 - 20/12/2026 · Explicação antes do problema atrasou o gancho. → Problema pessoal até 6 s; enchimento, nunca antes.

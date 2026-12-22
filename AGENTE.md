@@ -1,4 +1,4 @@
-> EQUIPE DE AGENTES SEPARADOS (dono, 22/12/2026; vale POR CIMA do texto da tarefa, SÓ na tarefa "Conto · Produzir e revisar (v2)", a partir de 23/12/2026): leia `EQUIPE.md` ANTES de começar e siga a passagem de lá. Um agente faz, outro avalia do zero, e o defeito volta para quem errou. As regras de história, imagem, voz e prazo da tarefa continuam iguais. Nas outras tarefas, ignore este bloco.
+> EQUIPE (dono, 22/12/2026, 18h35: "atualize todas as tarefas para o diretor distribuir", "nota abaixo de 7 manda de volta"; vale POR CIMA do texto de QUALQUER tarefa agendada em QUEM faz, QUEM avalia e O QUE ler): PARE AQUI. Leia `EQUIPE.md`, ache a sua tarefa na tabela e siga. Não leia este arquivo inteiro, mesmo que a tarefa mande: as regras da sua área saem com `python3 tools/regras.py <agente> <formato>`. O que entregar, horários, travas, contas e publicação continuam os da tarefa.
 
 > VIRAL PREDICTOR OBRIGATÓRIO (dono, 15/12/2026; vale para TODO vídeo, em QUALQUER tarefa que produz ou revisa vídeo: Téo 3D, Téo Explica, vlog, contos, civilizações, especiais, séries 2D): antes de marcar um vídeo "aprovado", rode a skill `skills/viral-predictor/` do jeito descrito em skills/MAPA-SKILLS.md > "Higgsfield" > "VIRAL PREDICTOR INDEPENDENTE" (nota 0–100 por fator, calibrada com os números reais da conta; abaixo de 60 refaz a abertura e dá a nota de novo, no máximo 1 refação). Registre "viral_predictor" no item/ficha e cite a nota no resumo. APRENDER (dono, 15/12): leia skills/viral-predictor/APRENDIZADOS.md ANTES do roteiro e, depois da nota, registre lá o resultado e a lição (o que deu nota baixa e o que resolveu; o que deu nota alta), para cada vez ter menos notas baixas. Isto é ALÉM da nota de viralidade própria de cada tarefa, não no lugar dela. Se a Higgsfield estiver conectada, rode também o Virality Predictor dela.
 
@@ -236,6 +236,19 @@ Como os rostos funcionam agora (`sprites.py`): nos personagens da cartela os olh
 **A animação tem que fazer sentido:** só mexe a boca quem está falando naquela fala; a boca combina com a emoção da frase (triste não sorri, susto abre "o"); quem escuta fica com a boca original; o personagem não troca de lado, tamanho nem roupa entre cenas seguidas sem motivo; o cenário combina com o que está sendo narrado naquele momento. Se algo não fizer sentido, corrija o roteiro (`mouth`, `chars`, `bg_params`) e renderize de novo.
 Se um personagem novo mostrar erro na imagem de rostos, corrija a posição dos olhos/boca dele em `assets/personagens/rostos.json` (ou marque `sem_boca: true`) e confira de novo; não publique com o erro.
 
+## Alerta e urgência R1–R8 (referência do dono, 25/11/2026: "use isso"; estava só nas tarefas, trazida para cá em 22/12)
+Só a técnica, nunca o tema, as falas ou o visual da referência. Vale para os vídeos do motor 2D. As séries usam todas; civilização usa R1–R4; conto, R1 só se combinar com o tom leve, e nunca R5–R7.
+- R1. Em 0,0 s, banner de alerta no terço de cima (remetente pequeno, título GRANDE de até 4 palavras, 1 linha de instrução) junto com a 1ª fala ou som. Alerta da própria história, sem imitar marca, app ou órgão real. O rosto do personagem aparece até 1,5 s. Vale como o "gancho escrito grande".
+- R2. Falas de 2 a 6 palavras, urgentes, uma por cena; narração de no máximo 12 palavras por cena.
+- R3. Câmera nunca parada; tremor leve só nas cenas de perigo.
+- R4. O perigo atinge alguém com nome, visível na cena.
+- R5. Com votação: cada opção é uma etiqueta na imagem com número concreto, as duas arriscadas, e cartão final de 2–3 s com dois botões. Sem votação: o prazo ou perigo vira etiqueta com número.
+- R6. Duração de série: 45–60 s (até 65 s com o ANTERIORMENTE).
+- R7. História nova pode ser em 2ª pessoa; série em andamento não muda.
+- R8. "Manda pra quem..." na legenda.
+Primeiro quadro (23/11): rosto em close + gancho escrito GRANDE (até 5 palavras, legível sem som) + fala em 0,0 s. Nunca cartão escuro, tela vazia ou 3 s de imagem parada. Sem faixas "VOCÊS ESCOLHERAM" ou "NO FINAL VOCÊ DECIDE" durante o vídeo.
+META, partes 2+ (exceção do dono, 1/12): depois do gancho e do ANTERIORMENTE, pode mostrar cedo, em ~6–8 s, o resultado REAL da parte anterior (tools/meta.py) e 2–3 comentários gentis. É agradecimento, não pedido. Saldo quase zero: pule.
+
 ## Regras dos virais (regra do dono, 23/11)
 Tiradas dos 3 vídeos virais de referência e dos insights ruins da A Ponte Caída P1 e do Último Ônibus P2. Valem para TODO pré-roteiro e toda história nova:
 1. Frase 1 = o conflito já acontecendo, com algo pessoal em jogo e um detalhe concreto (hora, número, prazo). Ex.: "Às 6h20 todos os celulares da cidade tocaram ao mesmo tempo." Nada de abrir com clima, nada de apresentação. Nas partes 2+, a retomada (máx. 3 s) já traz um fato NOVO.
@@ -283,8 +296,6 @@ Vale por cima de qualquer regra que proíba recapitulação. Em todo pré-roteir
 - Depois, a 1ª cena nova com fato NOVO. Isso substitui a "retomada do gancho (máx. 3 s)". Nunca abra o vídeo pelo recap.
 
 ## Contos de uma parte só (regra do dono, 30/11)
-> EQUIPE DE AGENTES SEPARADOS (dono, 22/12/2026; vale POR CIMA do texto da tarefa, SÓ na tarefa "Conto · Produzir e revisar (v2)", a partir de 23/12/2026): leia `EQUIPE.md` ANTES de começar e siga a passagem de lá. Um agente faz, outro avalia do zero, e o defeito volta para quem errou. As regras de história, imagem, voz e prazo da tarefa continuam iguais. Nas outras tarefas, ignore este bloco.
-
 CONTO REMARCADO (dono, 5/12): se `fabrica/<amanhã>/1452.json` JÁ EXISTIR (conto remarcado pelo dono, campo "remarcado"), NÃO crie outro conto nem sobrescreva a ficha: só confira e ajuste o necessário. Quando AMANHÃ for QUARTA-FEIRA ou SÁBADO (Brasília), o Planejamento cria, além das fichas das séries, `fabrica/<amanhã>/1452.json`: um CONTO, história completa numa parte só. É um POST EXTRA; as séries continuam iguais nos horários delas. Nos outros dias, não crie 1452.json. (Exceção autorizada a "não invente histórias novas" e a "não crie 1452".)
 - História NOVA e original a cada conto, LEVE, aconchegante ou engraçada, SEMPRE com FINAL FELIZ (nada de terror, morte, violência ou suspense pesado). Varie os temas (amizade, família, bicho de estimação, vizinhos, primeiro emprego, reencontro, gentileza que volta, surpresa de aniversário...). Não repita premissas (veja `estado.json > contos`).
 - Duração 1,5 a 2 min: 28 a 40 cenas curtas (2–4 s), 230–320 palavras faladas, começo, meio e fim fechados no vídeo.

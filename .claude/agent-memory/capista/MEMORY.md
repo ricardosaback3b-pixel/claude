@@ -2,6 +2,15 @@
 
 Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 
+## O que o dono já decidiu (nunca apagar; regra nova dele entra aqui)
+- Nome da série + Parte N em tudo: capa, EM BREVE e ESTREOU. Sem "/3" e sem subtítulo. (16 e 20/12)
+- EM BREVE no estilo do ESTREOU: cena real da parte anterior e faixa amarela. (20/12)
+- O cartaz do Téo sempre leva o título da história. (10/12)
+- Bonita também no quadradinho do perfil. (1/12)
+- Data escrita, nunca "hoje". (22/11)
+- Shorts também têm capa. (16/12)
+- Frases curtas e grandes nos stories. (22/11)
+
 ## Lições
 - 01/12/2026 · Capa da estreia ficou cortada na grade do perfil. → Tudo na faixa central; conferir em 270x360.
 - 20/12/2026 · O EM BREVE tinha nome diferente do vídeo e o Téo antigo. → Nome da série em tudo e cena real da parte anterior.

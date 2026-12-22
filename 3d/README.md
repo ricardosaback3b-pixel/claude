@@ -1,3 +1,5 @@
+> EQUIPE (dono, 22/12/2026, 18h35: "atualize todas as tarefas para o diretor distribuir", "nota abaixo de 7 manda de volta"; vale POR CIMA do texto de QUALQUER tarefa agendada em QUEM faz, QUEM avalia e O QUE ler): PARE AQUI. Leia `EQUIPE.md`, ache a sua tarefa na tabela e siga. Não leia este arquivo inteiro, mesmo que a tarefa mande: as regras da sua área saem com `python3 tools/regras.py <agente> <formato>`. O que entregar, horários, travas, contas e publicação continuam os da tarefa.
+
 > SKILLS (dono, 13/12/2026): antes de começar, leia `skills/MAPA-SKILLS.md` e use as skills da seção da sua tarefa e do tipo de vídeo. Ele manda por cima de listas de skills mais antigas.
 
 # Motor 3D do @mundoemhistorias (Remotion + three.js)

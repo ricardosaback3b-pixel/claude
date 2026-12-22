@@ -2,6 +2,16 @@
 
 Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 
+## O que o dono já decidiu (nunca apagar; regra nova dele entra aqui)
+- Horários de post fixos; não trocar 2D por 3D de lugar. (30/11)
+- Téo 3D terça, quinta e domingo 21:52; Téo Explica segunda e sexta 17:52; vlog segunda 12:52; conto quarta e sábado 14:52. (2 a 13/12)
+- Nada de série 2D nova em partes; no lugar, civilização, E se, explicativo e especial. (11/12)
+- Tema das civilizações: entender o lugar ou fugir dele. (11/12)
+- Toda ideia passa antes pelo filtro: é gancho de verdade? muda a história? faz zona? (16/12)
+- Comentário mais curtido pode virar o próximo vídeo. (10/12)
+- Minecraft só para coisa quadrada. (11/12)
+- Enquanto o limite estiver dobrado (até 3/1), caprichar ao máximo. (22/12)
+
 ## Lições
 - 11/12/2026 · Poço da Luz fez 322 views porque todo mundo podia sair pelo caminho fácil. → Descartar ideia com saída óbvia sem resposta na tela.
 - 16/12/2026 · A nota viral de uma parte 1 do Téo foi 52 e o vídeo fez 1.538. → Não descartar boa premissa só pela nota.

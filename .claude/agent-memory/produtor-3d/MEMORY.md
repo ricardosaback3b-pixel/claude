@@ -2,6 +2,15 @@
 
 Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 
+## O que o dono já decidiu (nunca apagar; regra nova dele entra aqui)
+- Téo com o visual original; recusou o redesenho. (5/12)
+- Câmera não pode ficar colada no personagem; enquadrar como nas referências. (30/11)
+- Bordas arredondadas e cidade ficam como estão. (30/11)
+- Modelo 2: braço colado ao corpo, em 3 peças, movimento fluido, roupa e cabelo detalhados, lanterna suave. (8/12)
+- Quadro piscando: prevenir na hora de fazer e sempre corrigir. (1/12)
+- E se…? no estilo da Cidade Dividida; nada de boneco genérico "todo estranho". (16/12)
+- Personagem ou parte do corpo fora do lugar tem que ser consertado antes de entregar. (21/12)
+
 ## Lições
 - 01/12/2026 · Render com concurrency 2 quebrou cerca de 8% dos quadros. → Sempre 1.
 - 16/12/2026 · O dono rejeitou o boneco genérico do kit. → E se…? é com o Téo do Modelo 2.

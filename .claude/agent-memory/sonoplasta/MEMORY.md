@@ -2,6 +2,14 @@
 
 Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 
+## O que o dono já decidiu (nunca apagar; regra nova dele entra aqui)
+- Cada personagem tem a sua voz, e ela nunca muda. (23/11)
+- Voz grátis do Téo aprovada. ElevenLabs só no gancho. (30/11)
+- Piano do canal em todos os vídeos. (7/12)
+- Abertura da música em volume médio, depois baixinha. (8/12)
+- Téo Explica com a música própria dele. (11/12)
+- História de herói sem piano: música tensa de edit, ritmo "bem massa". (22/12)
+
 ## Lições
 - 08/12/2026 · A abertura da música do HUSS! ficou forte demais para o dono. → Abertura em volume médio.
 - 13/12/2026 · Piper fala mal "torres" e "Arroz!" sozinho. → Trocar a palavra ou pôr numa frase.

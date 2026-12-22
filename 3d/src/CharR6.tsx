@@ -227,7 +227,7 @@ const HeadLamp: React.FC<{ y: number; z: number; on: boolean; beam?: boolean }> 
     </group>
   );
 };
-export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rotY?: number; expr?: Expr; mouth?: number; armR?: number; armL?: number; walk?: number | null; scale?: number; bob?: number; lamp?: boolean; idle?: number; beam?: boolean }> = ({ look: L, pos, rotY = 0, expr = "neutral", mouth = 0, armR = 0, armL = 0, walk = null, scale = 1, bob = 0, lamp = true, idle = 0, beam = true }) => {
+export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rotY?: number; expr?: Expr; mouth?: number; armR?: number; armL?: number; walk?: number | null; scale?: number; bob?: number; lamp?: boolean; idle?: number; beam?: boolean; sit?: number; headTilt?: number }> = ({ look: L, pos, rotY = 0, expr = "neutral", mouth = 0, armR = 0, armL = 0, walk = null, scale = 1, bob = 0, lamp = true, idle = 0, beam = true, sit = 0, headTilt = 0 }) => {
   // movimento fluido: pernas em seno, braços com atraso de fase e "ease" (mais tempo nas pontas), corpo sobe/desce e balança
   const sw = walk === null ? 0 : Math.sin(walk) * 0.55;
   const ease = (x: number) => Math.sign(x) * Math.pow(Math.abs(x), 0.8);
@@ -244,7 +244,7 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
     <group ref={root} position={[pos[0], pos[1] + bob + yb, pos[2]]} rotation={[0, rotY, sway]} scale={scale}>
       {/* pernas 1x2x1 (fenda entre elas) */}
       {[-1, 1].map((sd) => (
-        <group key={sd} position={[sd * (U / 2 + 0.01), 2 * U, 0]} rotation={[sd * sw, 0, 0]}>
+        <group key={sd} position={[sd * (U / 2 + 0.01), 2 * U, 0]} rotation={[sd * sw - sit * Math.PI / 2, 0, 0]}>
           <Box s={[U - 0.02, 2 * U, U]} c={L.pants} p={[0, -U, 0]} front={legTex(L, sd)} r={0.04} />
         </group>
       ))}
@@ -278,7 +278,7 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
       })}
       {L.cape && <mesh geometry={rb(2 * U + 0.1, 3.3 * U, 0.08, 0.03)} material={plast(L.cape, 0.7)} position={[0, 2.45 * U, -U / 2 - 0.07]} rotation={[0.06 + (walk === null ? 0 : Math.abs(Math.sin(walk)) * 0.12), 0, 0]} />}
       {/* cabeça arredondada */}
-      <group position={[0, 4 * U + H / 2 + 0.02, 0]} rotation={[0, 0, -sway * 1.4]}>
+      <group position={[0, 4 * U + H / 2 + 0.02, 0]} rotation={[headTilt, 0, -sway * 1.4]}>
         <mesh geometry={rb(H, H, H, 0.26)} material={plast(L.skin, 0.45)} />
         <mesh position={[0, -0.02, H / 2 + 0.004]}><planeGeometry args={[H * 0.9, H * 0.9]} /><meshBasicMaterial map={face} transparent toneMapped={false} /></mesh>
         {L.beard && <mesh geometry={rb(H * 0.7, H * 0.32, 0.12, 0.05)} material={plast(L.beard, 0.8)} position={[0, -H * 0.3, H / 2 + 0.03]} />}

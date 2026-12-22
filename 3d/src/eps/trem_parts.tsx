@@ -104,7 +104,7 @@ export const VIZ3: R6Look = { skin: "#e8c0a0", top: "#5a7a9a", pants: "#3a3a44",
 export const VIZ4: R6Look = { skin: "#c98a5c", top: "#7a58a8", pants: "#56407a", hair: "#3a2416", hairStyle: "bun", lash: true, apron: "#f08a24", boots: "#3a2a20" };
 export const ROUPAO: R6Look = { skin: "#f0c8a8", top: "#f4f0e6", pants: "#f4f0e6", belt: "#d8c8a8", hair: "#e8c050", hairStyle: "short", boots: "#f4f0e6" };
 export const ROUPAO2: R6Look = { skin: "#8d5a3b", top: "#f8e0ea", pants: "#f8e0ea", belt: "#e8a8c0", hair: "#1a1010", hairStyle: "bun", lash: true, boots: "#f4f0e6" };
-export type CP = { look: R6Look; pos: [number, number, number]; rotY?: number; expr?: Expr; mouth?: number; armR?: number; armL?: number; walk?: number | null; scale?: number; idle?: number; bob?: number };
+export type CP = { look: R6Look; pos: [number, number, number]; rotY?: number; expr?: Expr; mouth?: number; armR?: number; armL?: number; walk?: number | null; scale?: number; idle?: number; bob?: number; sit?: number; headTilt?: number };
 export const C: React.FC<CP> = (p) => <CharR6 lamp={false} {...p} idle={p.idle ?? 0} />;
 export const hand = (pos: [number, number, number], rotY = 0, sc = 1, side = 1): [number, number, number] => {
   const lx = side * 1.08 * sc, ly = 1.95 * sc, lz = 1.25 * sc;

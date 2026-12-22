@@ -1,0 +1,35 @@
+# (quem, texto, pausa_depois_s) — SÉRIE "Toque de Silêncio" PARTE 2/3 (dono 18/12/2026; roteiro 3d/historias/toque-de-silencio.md). MODELO 2.
+# 'hic' = o SOLUÇO (bordão sonoro, sempre o mesmo arquivo 3d/audio/toque-hic.wav, mixado no som.py)
+# Falas do roteiro da Parte 2 + frases curtas de humor/detalhe tiradas do próprio doc (pantufas, plaquinha, soluço) para chegar perto dos 60 s.
+FALAS = [
+ ("gancho", "Eles me levaram.", 0.25),
+ ("teo", "Nessa cidade, quem é levado volta sorrindo.", 0.1),
+ ("teo", "Anteriormente: um soluço, às dez da noite.", 0.05),
+ ("hic", "HIC!", 0.15),
+ ("teo", "Lá dentro, ninguém falava.", 0.1),
+ ("teo", "Seis vizinhos de pantufa, sentados no escuro.", 0.1),
+ ("teo", "E todo mundo balançava a cabeça igualzinho. Em silêncio.", 0.2),
+ ("teo", "Eu pensei: é lavagem cerebral.", 0.1),
+ ("teo", "Daqui a pouco, eu vou balançar a cabeça também.", 0.25),
+ ("teo", "Tentei ver quem dirigia. A janelinha da frente era preta.", 0.2),
+ ("teo", "Eu tentei abrir a porta. Trancada por fora.", 0.1),
+ ("teo", "Tinha até uma plaquinha: só abre na chegada.", 0.15),
+ ("hic", "HIC!", 0.1),
+ ("teo", "E ninguém nem olhou pra mim.", 0.3),
+ ("teo", "No chão, confete. Igual ao do cabelo da Bia.", 0.2),
+ ("teo", "E no meu pulso, uma etiqueta: convidado número trinta e oito.", 0.2),
+ ("teo", "Trinta e sete levados antes de mim. Eu era o próximo.", 0.25),
+ ("teo", "Convidado? Pra quê?", 0.15),
+ ("teo", "Ninguém convida alguém trancando a porta por fora.", 0.35),
+ ("teo", "O caminhão parou.", 0.15),
+ ("teo", "Meu coração batia mais alto que o soluço.", 0.2),
+ ("teo", "Todo mundo tirou o fone ao mesmo tempo. E sorriu pra mim.", 0.2),
+ ("teo", "Eu dei um sorriso de volta. De nervoso.", 0.3),
+ ("teo", "A porta abriu num galpão escuro, com uma luz piscando lá no fundo.", 0.15),
+ ("teo", "Tinha cheiro de pipoca.", 0.25),
+ ("teo", "Aí, alguém lá de dentro chamou o meu nome.", 0.3),
+ ("bia", "Oi, Téo.", 0.4),
+ ("teo", "Era a voz da Bia.", 0.4),
+ ("teo", "Segue pra ver a Parte 3.", 0.5),
+]
+PIPER = lambda t: t

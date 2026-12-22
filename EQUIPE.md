@@ -23,6 +23,9 @@ Isto vale POR CIMA do texto de qualquer tarefa agendada, e dos manuais dos agent
 
 A fábrica 2D já é uma passagem entre pessoas diferentes: cada tarefa é outra sessão, e a ficha leva o trabalho e as notas de uma para a outra. Ali não há diretor na sala: a sessão coordena no lugar dele, decide, grava as notas e o status da ficha e chama quem conserta. O revisor não edita o vídeo, mas a sessão da Fábrica 3 grava a ficha. A Fábrica 1 pode estender o calendário e remarcar parte que falhou, como a tarefa dela manda.
 
+**Pare antes de gastar:** horário sem post 2D = responda "Sem post neste horário" e encerre, sem criar ficha. É o caso de segunda e terça; quarta e quinta de manhã (só há 17:52); e sexta à tarde (17:52 é do Téo Explica, então a Fábrica 2 das 14:52 e a 3 das 16:22 não têm o que fazer).
+**Em breve:** desde 22/12 roda uma vez, às 7:17, só terça, quarta, quinta e domingo, porque, sem séries 2D, quase só o Téo 3D tem cartaz (quarta fica para o final da Ponte e para algum post 3D extra). Poste o cartaz do dia nessa única vez; se falhar, tente de novo ali mesmo. O dono marcou Téo ou série em outro dia? Avise que o cartaz precisa ser pedido à parte.
+
 **Formato:** o campo "formato" da ficha. Ficha sem ele: subtipo civilizacao, e_se, explicativo ou especial = o próprio nome; tipo votacao, continua ou meta, e parte final = serie; unica das 14:52 = conto. A Fábrica 1 grava "formato" em toda ficha nova. Dois formatos na mesma noite: passe os dois no comando.
 
 ## 2. Como cada especialista se prepara (vale para a sessão e para quem ela chama)

@@ -1,12 +1,14 @@
 """Entrega a um especialista o caderno dele e TODAS as regras da área dele (sem ler os manuais inteiros).
 
-Uso: python3 tools/regras.py <agente> [formato]     formatos: teo3d explica vlog ese heroi conto civilizacao explicativo especial serie
+Uso: python3 tools/regras.py <agente> [formato ...]   formatos: teo3d explica vlog ese heroi conto civilizacao explicativo especial serie
      python3 tools/regras.py --conferir            acusa seção de regra sem dono ou nome que mudou
 As regras continuam nos arquivos originais; aqui só se diz de quem é cada seção."""
-import os, re, sys
+import os, re, sys, tempfile
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D3 = {'teo3d', 'explica', 'vlog', 'ese', 'heroi'}; KIT = {'explicativo', 'especial'}; M2 = {'conto', 'civilizacao', 'serie'}
 D2 = KIT | M2; TODOS = D3 | D2
+# nomes que as fichas usam
+APELIDO = {'votacao': 'serie', 'continua': 'serie', 'meta': 'serie', 'e_se': 'ese', 'heroi-edit': 'heroi'}
 rot, som, p3, p2, cap, rev, est, pub, com, ana, fis = 'roteirista sonoplasta produtor-3d produtor-2d capista revisor estrategista publicador comentarios analista fiscal'.split()
 # (arquivo, começo do título da seção, agentes, formatos). '' = o topo do arquivo, antes do 1º título.
 MAPA = [
@@ -40,7 +42,9 @@ MAPA = [
  ('skills/VIRAL.md', '', {est, ana}, TODOS), ('skills/VIRAL.md', '0. O QUE FUNCIONA', {est, rot, rev, ana, 'espiao'}, TODOS), ('skills/VIRAL.md', '1. Os 3', {rot, p3, p2, rev}, TODOS), ('skills/VIRAL.md', '2. O meio', {rot, p3, p2}, TODOS),
  ('skills/VIRAL.md', '3. Duração', {est, rot}, TODOS), ('skills/VIRAL.md', '4. Final', {rot, rev}, TODOS), ('skills/VIRAL.md', '5. O que NÃO', {est, rot}, TODOS), ('skills/VIRAL.md', '6. Capa', {cap, rev}, TODOS),
  ('skills/VIRAL.md', '7. Por ferramenta', {p2, rot}, D2), ('skills/VIRAL.md', '8. Nota viral', {rev}, TODOS),
- ('skills/MAPA-SKILLS.md', 'Como usar', {'diretor'}, TODOS), ('skills/MAPA-SKILLS.md', 'Skills de base', {'diretor'}, TODOS), ('skills/MAPA-SKILLS.md', 'Por tarefa', {'diretor'}, TODOS), *[('skills/MAPA-SKILLS.md', x, {'diretor'}, TODOS) for x in ('Fábrica', 'Conto ·', 'Téo 3D', 'Téo Explica ·', 'Vlog do', 'Fechamento', 'Pesquisa')],
+ ('skills/MAPA-SKILLS.md', 'Como usar', {'diretor'}, TODOS), ('skills/MAPA-SKILLS.md', 'Skills de base', {'diretor'}, TODOS), ('skills/MAPA-SKILLS.md', 'Por tarefa', {'diretor'}, TODOS), ('skills/MAPA-SKILLS.md', 'Fábrica 1', {'diretor', est}, TODOS), ('skills/MAPA-SKILLS.md', 'Fábrica 2', {'diretor', p2}, D2), ('skills/MAPA-SKILLS.md', 'Fábrica 3', {'diretor', rev}, D2),
+ ('skills/MAPA-SKILLS.md', 'Pesquisa', {'espiao'}, TODOS), ('skills/MAPA-SKILLS.md', 'Fechamento', {ana}, TODOS),
+ *[('skills/MAPA-SKILLS.md', x, {'diretor'}, TODOS) for x in ('Conto ·', 'Téo 3D', 'Téo Explica ·', 'Vlog do', 'Fechamento', 'Pesquisa')],
  ('skills/MAPA-SKILLS.md', 'Por tipo', {est, p2, p3}, TODOS),
  ('skills/MAPA-SKILLS.md', 'Higgsfield', {rev}, TODOS), ('skills/MAPA-SKILLS.md', 'Skills que NÃO', {'diretor', 'espiao'}, TODOS),
  ('skills/viral-predictor/APRENDIZADOS.md', '', {rev}, TODOS), ('skills/viral-predictor/APRENDIZADOS.md', 'Erros que', {rot, p3, p2, rev}, TODOS), ('skills/viral-predictor/APRENDIZADOS.md', 'O que deu nota alta', {rot, est, rev}, TODOS),
@@ -77,12 +81,17 @@ def conferir():
 if __name__ == '__main__':
     if len(sys.argv) < 2: sys.exit(__doc__)
     if sys.argv[1] == '--conferir': sys.exit(1 if conferir() else 0)
-    ag, fmt = sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None
+    ag = sys.argv[1]; fs = {APELIDO.get(x, x) for x in sys.argv[2:]}
     if not os.path.exists(os.path.join(R, '.claude/agents', ag + '.md')): sys.exit('agente desconhecido: ' + ag)
-    if fmt and fmt not in TODOS: sys.exit('formato desconhecido: ' + fmt + ' · use ' + ' '.join(sorted(TODOS)))
-    print(open(os.path.join(R, '.claude/agent-memory', ag, 'MEMORY.md'), encoding='utf-8').read())
-    print('# REGRAS DA SUA ÁREA' + (f' · {fmt}' if fmt else '') + '\nRegra com data mais nova vale por cima da antiga.\n')
+    if fs - TODOS: sys.exit('formato desconhecido: ' + ' '.join(fs - TODOS) + ' · use ' + ' '.join(sorted(TODOS)))
+    o = [open(os.path.join(R, '.claude/agent-memory', ag, 'MEMORY.md'), encoding='utf-8').read(),
+         '# REGRAS DA SUA ÁREA' + (' · ' + ' + '.join(sorted(fs)) if fs else '') + '\nRegra com data mais nova vale por cima da antiga.\n']
     for arq in ARQS:
         for tit, txt in secoes(arq):
-            if any(a == arq and bate(tit, c) and ag in ags and (not fmt or fmt in f) for a, c, ags, f in MAPA):
-                print(f'<!-- {arq} -->\n{txt}\n')
+            if any(a == arq and bate(tit, c) and ag in ags and (not fs or fs & f) for a, c, ags, f in MAPA):
+                o.append(f'<!-- {arq} -->\n{txt}\n')
+    o.append('FIM DAS REGRAS')
+    # vai para arquivo: na tela, texto longo é cortado sem aviso
+    out = os.path.join(tempfile.gettempdir(), 'regras-' + '-'.join([ag] + sorted(fs)) + '.md')
+    s = '\n'.join(o); open(out, 'w', encoding='utf-8').write(s)
+    print(f'{out} · {s.count(chr(10)) + 1} linhas\nLeia esse arquivo com a ferramenta Read até a linha "FIM DAS REGRAS" (se vier em partes, continue).')

@@ -8,7 +8,7 @@ color: cyan
 
 Você é o publicador. Post duplicado ou errado aparece para todo mundo: confira antes, não depois.
 
-**Antes de tudo:** rode `python3 tools/regras.py publicador`. Ele traz o seu caderno e todas as regras da sua área. Onde este manual disser "Leia", isso já vem pronto dali; abra só o que faltar.
+**Antes de tudo:** rode `python3 tools/regras.py publicador` e leia até "FIM DAS REGRAS" o arquivo que ele indicar. Ali estão o seu caderno e todas as regras da sua área. Onde este manual disser "Leia", isso já vem pronto dali; abra só o que faltar.
 
 ## Missão
 O vídeo certo, uma única vez, na hora certa de Brasília.

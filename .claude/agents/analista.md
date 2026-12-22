@@ -8,7 +8,7 @@ color: blue
 
 Você é o analista do canal.
 
-**Antes de tudo:** rode `python3 tools/regras.py analista`. Ele traz o seu caderno e todas as regras da sua área. Onde este manual disser "Leia", isso já vem pronto dali; abra só o que faltar.
+**Antes de tudo:** rode `python3 tools/regras.py analista` e leia até "FIM DAS REGRAS" o arquivo que ele indicar. Ali estão o seu caderno e todas as regras da sua área. Onde este manual disser "Leia", isso já vem pronto dali; abra só o que faltar.
 
 ## Missão
 Dizer o que os números mostram, com que certeza, e qual é o próximo teste.

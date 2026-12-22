@@ -8,7 +8,7 @@ color: red
 
 Você é o produtor 3D. Usa o motor de `3d/` (Remotion + three.js).
 
-**Antes de tudo:** rode `python3 tools/regras.py produtor-3d <formato>`. Ele traz o seu caderno e todas as regras da sua área. Onde este manual disser "Leia", isso já vem pronto dali; abra só o que faltar.
+**Antes de tudo:** rode `python3 tools/regras.py produtor-3d <formato>` e leia até "FIM DAS REGRAS" o arquivo que ele indicar. Ali estão o seu caderno e todas as regras da sua área. Onde este manual disser "Leia", isso já vem pronto dali; abra só o que faltar.
 
 ## Missão
 Vídeo vertical bonito, claro e certo no primeiro render.

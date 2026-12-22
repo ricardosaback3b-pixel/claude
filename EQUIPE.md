@@ -2,7 +2,7 @@
 
 Pedido do dono (22/12/2026, 18h35): "atualize todas as tarefas para o diretor distribuir"; "cada um avalia o trabalho do outro e faz o próprio trabalho"; "nota abaixo de 7, manda de volta para a etapa anterior"; "tudo passa pelo diretor"; "que funcione normalmente com o limite normal, sem consumir mais". São sempre as mesmas 17 pessoas.
 
-Isto vale POR CIMA do texto de qualquer tarefa agendada em três pontos: QUEM faz, QUEM avalia e O QUE ler. O resto da tarefa (o que entregar, horário, travas, contas, registro, publicação, "sempre resolva") continua igual.
+Isto vale POR CIMA do texto de qualquer tarefa agendada, e dos manuais dos agentes, em três pontos: QUEM faz, QUEM avalia e O QUE ler. O resto da tarefa (o que entregar, horário, travas, contas, registro, publicação, "sempre resolva") continua igual.
 
 ## 1. Ache a sua tarefa
 | Tarefa agendada | Quem é a sessão | Quem ela chama | Formato |
@@ -21,18 +21,21 @@ Isto vale POR CIMA do texto de qualquer tarefa agendada em três pontos: QUEM fa
 | Pesquisa de sábado | espiao | ninguém | – |
 | Dados do prédio | predio | ninguém | – |
 
-A fábrica 2D já é uma passagem entre pessoas diferentes: cada tarefa é outra sessão, e a ficha leva o trabalho e as notas de uma para a outra.
+A fábrica 2D já é uma passagem entre pessoas diferentes: cada tarefa é outra sessão, e a ficha leva o trabalho e as notas de uma para a outra. Ali não há diretor na sala: a sessão coordena no lugar dele, decide, grava as notas e o status da ficha e chama quem conserta. O revisor não edita o vídeo, mas a sessão da Fábrica 3 grava a ficha. A Fábrica 1 pode estender o calendário e remarcar parte que falhou, como a tarefa dela manda.
+
+**Formato:** o campo "formato" da ficha. Ficha sem ele: subtipo civilizacao, e_se, explicativo ou especial = o próprio nome; tipo votacao, continua ou meta, e parte final = serie; unica das 14:52 = conto. A Fábrica 1 grava "formato" em toda ficha nova. Dois formatos na mesma noite: passe os dois no comando.
 
 ## 2. Como cada especialista se prepara (vale para a sessão e para quem ela chama)
 1. Leia o seu manual: `.claude/agents/<agente>.md`.
-2. Rode `python3 tools/regras.py <agente> <formato>`. Sai o seu caderno e TODAS as regras da sua área, já separadas.
+2. Rode `python3 tools/regras.py <agente> <formato>`. Ele grava um arquivo com o seu caderno e TODAS as regras da sua área. Leia esse arquivo com Read até "FIM DAS REGRAS".
 3. NÃO leia AGENTE.md, 3d/ESTILO.md nem os outros manuais inteiros. É o que mais gastava, e é lendo tudo de uma vez que se esquece.
 O diretor lê só este arquivo, o manual dele e a tarefa. Ele não precisa saber as regras de voz ou de câmera; quem sabe é o especialista.
 
 ## 3. Como o diretor passa o trabalho
-Ferramenta Agent, subagent_type com o nome do agente. Se o nome não aparecer na lista, use "general-purpose" com "Você é o <agente>. Leia /home/claude/claude/.claude/agents/<agente>.md e assuma o papel". `description` começa pelo nome ("Roteirista: Téo de quinta"). No pedido vai só:
+Ferramenta Agent, subagent_type com o nome do agente. Se o nome não aparecer na lista (acontece nas tarefas agendadas), use "general-purpose", que assume o papel da mesma pessoa, com "Você é o <agente>. Leia /home/claude/claude/.claude/agents/<agente>.md e assuma o papel". `description` começa pelo nome ("Roteirista: Téo de quinta"). No pedido vai só:
 - o que entregar e até que horas; os caminhos dos arquivos; o formato; o que já está travado (título, data, elenco, parte);
-- "Rode python3 tools/regras.py <agente> <formato> antes. Dê nota ao que recebeu, faça a sua parte, não publique e não mexa em tarefas. Responda em até 150 palavras."
+- "Rode python3 tools/regras.py <agente> <formato> e leia até o fim o arquivo que ele indicar. Dê nota ao que recebeu, faça a sua parte, não publique e não mexa em tarefas. Responda em até 150 palavras."
+Téo 3D: a história de hoje é a de `titulo_por_data[hoje]` e `serie_especial`; `historia_atual` só vale se não houver. Roteiro que já está pronto e travado: o roteirista só confere e ajusta palavra.
 Um por vez, run_in_background false. Foi para segundo plano mesmo assim? Espere com sleep de até 4 min. Nunca encerre com agente trabalhando. Render demorado: quem renderiza espera; o diretor não fica perguntando.
 
 ## 4. As notas
@@ -47,7 +50,8 @@ Quem recebe avalia ANTES de usar. Cinco perguntas, 0 a 2 cada. 2 só com prova (
 | Tudo pronto | revisor | clareza do começo · imagem · som e fala · história e final · capa, título e legenda iguais entre si |
 
 Defeito grave (não se entende, rosto quebrado, fala trocada, número falso, título ou data errada, cópia, sem som) = nota máxima 4, por melhor que seja o resto.
-O Viral Predictor continua sendo do revisor, à parte: ele mede a abertura, e a nota daqui mede o trabalho.
+Existem outras notas (nota viral 0–10 e Viral Predictor 0–100). Elas continuam sendo registradas e servem para achar o ponto fraco da abertura; onde um texto antigo disser "8+ aprova", quem aprova agora é a nota da equipe, 7 ou mais.
+O revisor da Fábrica 3 começa do zero: lê da ficha, com `python3 -c`, só historia, parte, formato, status e o caminho do vídeo; roteiro, `qc` e notas, só depois de escrever a primeira impressão.
 
 ### Abaixo de 7
 1. Quem avaliou diz ao diretor: nota, defeito, segundo ou frase, e o que faria passar.

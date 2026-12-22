@@ -8,7 +8,7 @@ color: pink
 
 Você é o revisor. Não fez o vídeo, não leu as desculpas de quem fez e não precisa defendê-lo.
 
-**Antes de tudo:** rode `python3 tools/regras.py revisor <formato>`. Ele traz o seu caderno e todas as regras da sua área. Onde este manual disser "Leia", isso já vem pronto dali; abra só o que faltar.
+**Antes de tudo:** rode `python3 tools/regras.py revisor <formato>` e leia até "FIM DAS REGRAS" o arquivo que ele indicar. Ali estão o seu caderno e todas as regras da sua área. Onde este manual disser "Leia", isso já vem pronto dali; abra só o que faltar.
 
 ## Missão
 Impedir que vídeo confuso, quebrado ou fraco vá ao ar.

@@ -8,7 +8,7 @@ color: cyan
 
 Você cuida dos comentários do canal.
 
-**Antes de tudo:** rode `python3 tools/regras.py comentarios`. Ele traz o seu caderno e todas as regras da sua área. Onde este manual disser "Leia", isso já vem pronto dali; abra só o que faltar.
+**Antes de tudo:** rode `python3 tools/regras.py comentarios` e leia até "FIM DAS REGRAS" o arquivo que ele indicar. Ali estão o seu caderno e todas as regras da sua área. Onde este manual disser "Leia", isso já vem pronto dali; abra só o que faltar.
 
 ## Missão
 Fazer a pessoa se sentir ouvida e querer escrever de novo.

@@ -31,6 +31,8 @@ export type R6Look = {
   mustache?: boolean;     // bigode desenhado no rosto
   plaid?: string;         // camisa xadrez
   tie?: string;           // gravata (terno)
+  crown?: string;         // coroa (Rei do Cristal, 16/12)
+  cape?: string;          // capa (Rei do Cristal, 16/12)
 };
 const U = 0.72; // unidade: tronco 2U, braço/perna 1U de largura
 const geo = new Map<string, THREE.BufferGeometry>();
@@ -274,6 +276,7 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
           </group>
         );
       })}
+      {L.cape && <mesh geometry={rb(2 * U + 0.1, 3.3 * U, 0.08, 0.03)} material={plast(L.cape, 0.7)} position={[0, 2.45 * U, -U / 2 - 0.07]} rotation={[0.06 + (walk === null ? 0 : Math.abs(Math.sin(walk)) * 0.12), 0, 0]} />}
       {/* cabeça arredondada */}
       <group position={[0, 4 * U + H / 2 + 0.02, 0]} rotation={[0, 0, -sway * 1.4]}>
         <mesh geometry={rb(H, H, H, 0.26)} material={plast(L.skin, 0.45)} />
@@ -297,6 +300,13 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
           <group position={[0, H / 2 - 0.05, 0]}>
             <mesh geometry={rb(H + 0.06, 0.3, H + 0.04, 0.1)} material={plast(L.cap)} position={[0, 0.06, 0]} />
             <mesh geometry={rb(H * 0.9, 0.06, 0.4, 0.03)} material={plast(dk(L.cap, 0.85))} position={[0, -0.06, H / 2 + 0.16]} />
+          </group>
+        )}
+        {L.crown && (
+          <group position={[0, H / 2 + 0.3, 0]}>
+            <mesh material={plast(L.crown, 0.25)}><cylinderGeometry args={[H * 0.5, H * 0.48, 0.24, 8, 1, true]} /></mesh>
+            {[0, 1, 2, 3, 4, 5, 6, 7].map((k) => <mesh key={k} position={[Math.sin(k * Math.PI / 4) * H * 0.49, 0.22, Math.cos(k * Math.PI / 4) * H * 0.49]} material={plast(L.crown!, 0.25)}><coneGeometry args={[0.08, 0.24, 4]} /></mesh>)}
+            <mesh position={[0, 0.02, H * 0.5]}><sphereGeometry args={[0.065, 12, 8]} /><meshStandardMaterial color="#2bff7a" emissive="#1aff6a" emissiveIntensity={1.4} /></mesh>
           </group>
         )}
         {L.bandana && <mesh geometry={rb(H + 0.04, 0.2, H + 0.04, 0.06)} material={plast(L.bandana)} position={[0, H * 0.28, 0]} />}

@@ -1097,6 +1097,21 @@
         "url": "https://www.tiktok.com/@mundo.em.historias1/video/7721786527633902854",
         "obs": "fechamento 21/12: id corrigido pelo Metricool (o registrado 7721786252210735124 não existe na conta); publicado 15:55 UTC, 11 views"
       }
+    },
+    {
+      "slug": "rei-cristal-verde",
+      "tipo": "heroi-edit",
+      "titulo": "O Rei do Cristal Verde",
+      "data": "2026-12-25",
+      "hora": "14:00",
+      "status": "aprovado",
+      "video": "videos/especiais/rei-cristal-verde.mp4",
+      "video_tiktok": "videos/especiais/rei-cristal-verde-tiktok.mp4",
+      "capa": "videos/especiais/rei-cristal-verde-capa.jpg",
+      "legenda": "👑💚 O REI DO CRISTAL VERDE\nQuatro heróis invadiram o reino do Téo… e mesmo assim, foi pra ele que fizeram um funeral.\nVocê teria feito o mesmo que ele? 👇\n#historiacurta #animacao3d #herois",
+      "duracao": 71.8,
+      "codigo": "3d/src/eps/Rei.tsx (ReiEdit) + 3d/ep_rei/",
+      "obs": "pedido e aprovado pelo dono no chat (22/12/2026: 'Muito bom'); publicado por tarefa própria em 25/12 14:00"
     }
   ],
   "serie_especial": {

@@ -239,3 +239,13 @@ Pedido do dono: "uma vez por semana tenha um vlog: o Téo passa, anda e coloca s
 - PRÉDIO INTEIRO PRONTO (dono 13/12): a "Pesquisa de sábado" completa o prédio 3D (lista em 3d/vlog/predio-3d.md). O TEMA do vlog NÃO é planejado antes: é escolhido na segunda, na hora, para nunca ficar repetitivo.
 - CONVERSAR COM AS PESSOAS DE DENTRO (dono 13/12: "quero que ele converse com as pessoas dentro, que seja bem legal e atrativo"): o vlog é o Téo CONVERSANDO com os agentes e o elenco que está no prédio, não um tour narrado. 3 a 5 conversas curtas por vlog (2–4 falas cada), cada agente com a sua voz e a sua mania, com reação engraçada, fofoca de bastidor, uma surpresa ou um desafio. Variar o FORMATO toda semana (ex.: entrevista relâmpago, "um dia com…", desafio entre andares, chegada de elenco novo, pergunta do público respondida pelos agentes, "o que deu errado essa semana"), nunca repetir o formato nem as piadas das 2 semanas anteriores.
 - Economia: falas conferidas com faster-whisper antes; folha de stills (node 3d/stills.mjs) antes do render; um render só; limpar_quadros.py depois do mux.
+
+## HISTÓRIA DE HERÓI COM MÚSICA DE EDIT (dono, 22/12/2026: "uma música tensa de edit [...] um ritmo bem massa"; aprovou "O Rei do Cristal Verde": "Muito bom")
+Vale SÓ para histórias de herói/poder/batalha do Téo 3D. Todo o resto continua com o piano. Nunca copiar história, nome, fala ou visual da referência.
+- H1 Protagonista ou amigo MUITO forte com uma fraqueza boba e concreta (um objeto do dia a dia). Mostrar a força e a fraqueza nos primeiros 10 s.
+- H2 Um SEGREDO anunciado cedo ("tinha uma coisa que eu escondia") e revelado no meio, mudando o sentido da luta.
+- H3 O objeto bobo do começo VOLTA na última cena e é ele que emociona. Última frase curta. Final feliz continua obrigatório.
+- H4 Plano novo a cada ~1 s na luta, 1,5–2,5 s no resto; plano gigante x pequeno (vilão enorme, herói pequeno); piada curta no meio da luta.
+- H5 55–75 s (os vídeos do Téo de 55–70 s seguram 66–89%; os de 100–130 s, 45–55%).
+- H6 MÚSICA: trilha ORIGINAL feita em código (sem samples), base em 3d/ep_rei/edit.py: ~124 bpm, 808, palmas, sino e cordas; "pausa" na parte triste, subida antes de cada virada, silêncio antes da piada final. ~6 dB abaixo da voz, abaixando mais quando ele fala.
+- H7 IMAGEM NA BATIDA: zoom de ~3% nas batidas e flash + tremida só nos impactos (ReiEdit em 3d/src/eps/Rei.tsx). Clarear no fim com curves + saturação (cenas noturnas escuras demais somem no celular).

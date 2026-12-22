@@ -338,6 +338,7 @@ Quinta e sábado, 17:52, desde 24/12/2026. Usa o horário 2D que já existe: nã
 - QUALIDADE: teste não é rascunho. Mesma revisão, nota 7 ou mais, final feliz e regras de personagem, voz e segurança iguais. O revisor não tira ponto por ser diferente, só por ser confuso ou malfeito.
 - SEM AVISO: nada de "teste" no vídeo, na capa ou na legenda.
 - RESULTADO: registre uma linha em `pesquisa/TESTES.md` ao planejar. O analista completa com 24 h no Instagram (48 h no TikTok, se saiu lá): deu certo, não deu ou não deu para saber. Um resultado bom é pista: repita no próximo teste do mesmo formato; com 3 na mesma direção vira regra em APRENDIZADOS.md. Muito ruim 2 vezes: abandone.
+- REEL DE TESTE DO INSTAGRAM (o que o dono quer, 22/12/2026: "aquele que vai só pros que não são inscritos"): a conta profissional precisa ser pública e ter 200 seguidores; em 20/12 tinha 25. Até lá, o vídeo teste sai como Reel normal. O analista olha os seguidores toda semana e avisa o dono ao chegar em 200. Aí, com o ok dele, o publicador passa a postar esses dois pelo Metricool, tipo `TRIAL_REEL`; tentar antes faz a postagem falhar.
 - NÃO DEU TEMPO de criar um teste bom? Sai o vídeo normal do dia, e a linha diz "sem teste".
 
 ## Histórias de civilização de uma parte só (regra do dono, 11/12/2026; vale por cima das regras de séries, do calendário antigo e das tarefas, só nestes vídeos)

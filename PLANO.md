@@ -1,30 +1,27 @@
-# PLANO — 21/12/2026 (segunda-feira)
+# PLANO — 22/12/2026 (terça-feira)
 
-Estação 1 (Planejamento), feito em 20/12 ~21:55 (Brasília).
+Estação 1 (Planejamento), feito em 21/12 ~21:55 (Brasília).
 
 ## Cronograma do dia
 
 | Horário | História / formato | Parte | Ficha | 1ª frase do gancho |
 |---|---|---|---|---|
-| 12:52 | Vlog do Prédio (Téo, fora da fábrica) | — | — | — |
-| 17:52 | TÉO EXPLICA 3D (fora da fábrica, tarefas "Téo Explica · Produzir/Publicar") | — | — | — |
+| 21:52 | Téo 3D (fora da fábrica, tarefas "Téo 3D · Produzir/Publicar história") | — | — | — |
 
-**Segunda: sem post 2D e sem ficha.** Nenhuma ficha em `fabrica/2026-12-21/`.
+**Terça: só Téo 3D às 21:52.** Sem post 2D, sem conto e nenhuma ficha em `fabrica/2026-12-22/`.
 
 ## O que mudou nesta noite
 
-- **Sáb 19/12 não saiu**: o planejamento de 18/12 à noite não rodou (não há `fabrica/2026-12-19/` nem commit "plano 2026-12-19"), então a civilização 11:52, o conto 14:52 e a **Ponte P5 FINAL 17:52** ficaram sem ficha. No calendário, 19/12 está marcado `nao_publicado`.
-- Pela regra "parte que falhar vai para o próximo post livre e o resto anda": **A Ponte Caída P5 FINAL → qua 23/12 17:52**; o rodízio civilizacao → e_se → explicativo andou 1 horário (o especial de domingo 11:52 ficou fixo). A última civilização (dom 10/1 17:52) saiu do fim e volta quando o calendário for estendido.
-- Encerradas: Linda Até Sábado (P5, 18/12) e Trancado no Shopping (P2, 20/12) → `concluidas` (junto com Apagão). Em `ativas` fica só A Ponte Caída.
-- Fichas de 11, 12 e 13/12 apagadas (mais de 7 dias). Catálogos conferidos: OK. Nenhum personagem nem voz novos.
-- Calendário vai até seg 11/1 (21 dias): não precisou estender.
-- Próximos posts 2D: qua 23/12 17:52 Ponte P5 FINAL · qui 24/12 17:52 E se…? · sex 25/12 11:52 Explicativo · sáb 26/12 11:52 Civilização (+ conto qua 23/12 14:52; o plano de terça à noite cria as fichas de quarta).
+- Nada de novo no calendário: sáb 20/12 saiu completo (especial low-poly "A Luz do Quiosque" 11:52 + Trancado no Shopping P2 FINAL 17:52).
+- Séries: Teleférico, Último Ônibus, Apagão, Linda e Trancado no Shopping já terminaram. Falta só **A Ponte Caída P5 FINAL (qua 23/12 17:52)** — a ficha (com o final feliz e a limpeza da P6 em historia.json) sai no plano de amanhã à noite, junto com o conto 14:52.
+- Nenhuma ficha com mais de 7 dias para apagar (mais antiga: 16/12). Catálogos conferidos: OK. Nenhum personagem nem voz novos.
+- Calendário vai até seg 11/1 (20 dias): não precisou estender.
+- Próximos posts 2D: qua 23/12 17:52 Ponte P5 FINAL · qui 24/12 17:52 E se…? · sex 25/12 11:52 Explicativo · sáb 26/12 11:52 Civilização (+ contos qua 23/12 e sáb 26/12 14:52).
 
 ## Calendário (estado.json > cronograma_semanal > calendario)
 
 | Dia | Horário | História / formato | Parte | Obs. |
 |---|---|---|---|---|
-| seg 21/12 | 17:52 | TÉO EXPLICA (3D) | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
 | ter 22/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
 | qua 23/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
 | qua 23/12 | 17:52 | A Ponte Caída | 5 · FINAL | PARTE FINAL RÁPIDA remarcada (não saiu em sáb 19/12 17:52: sem ficha); vai para o próximo horário 2D livre e o rodízio anda (plano de 20/12 21:47) |

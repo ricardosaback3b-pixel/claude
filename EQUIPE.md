@@ -73,6 +73,7 @@ Conto 13:20 · Téo Explica 16:30 · vlog 12:10 · Téo 3D 20:45 · Fábrica 2 e
 - Cada um anota no próprio caderno o que muda o próximo trabalho (no máximo 1 ou 2 linhas por vez). Agente que só lê devolve a linha, e o coordenador grava.
 - Fechamento da noite: depois de analisar, o analista leva a lição ao caderno de quem pode usá-la (começo fraco: roteirista; objeto que não se entendeu: produtor; capa: capista). Só com número que prova, no máximo 3 por noite. Compare também a nota final do revisor com o resultado real e corrija a régua dele.
 - O espião guarda o que achou em `pesquisa/ACHADOS.md`, na seção certa. Na Pesquisa de sábado, isso é além do que a tarefa manda, e o envio ao GitHub é a cada achado. Dali, o estrategista e o roteirista recebem sozinhos.
+- Vídeo teste (quinta e sábado, 17:52): o estrategista define a pergunta na véspera, e o analista responde no Fechamento, em `pesquisa/TESTES.md`. Regra em AGENTE.md, seção "Vídeo teste".
 - Correção nova do dono entra no caderno do especialista, em "O que o dono já decidiu", com a data. Essa parte nunca é apagada.
 - Mudou ou criou uma seção de regra? Rode `python3 tools/regras.py --conferir`: ele acusa regra sem dono.
 

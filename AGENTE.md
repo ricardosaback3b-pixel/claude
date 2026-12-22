@@ -330,6 +330,16 @@ Nenhuma série é abandonada: cada uma termina com final feliz.
 - **SEGUNDA VIRA TÉO EXPLICA (dono, 11/12):** a partir de seg 14/12 nenhuma segunda tem post 2D nem ficha (as tarefas da fábrica 2D nem rodam na segunda); às 17:52 sai o vídeo explicativo 3D do Téo (3d/ESTILO.md > "TÉO EXPLICA").
 - **CIVILIZAÇÃO (dono, 11/12; vale por cima das datas acima):** a partir de sáb 12/12 os horários 2D alternam 1 história de civilização de uma parte só e 1 parte de série; o calendário foi refeito (séries terminam até 10/1) e NÃO há mais séries novas em partes. Veja a seção "Histórias de civilização de uma parte só".
 
+## Vídeo teste, 2 por semana (dono, 22/12/2026: "2 vezes por semana poste um vídeo teste")
+Quinta e sábado, 17:52, desde 24/12/2026. Usa o horário 2D que já existe: não é post a mais, não troca horário e segue o rodízio de formatos. No calendário, esses itens têm `"teste": true`; ao estender o calendário, marque também.
+- O QUE É: um vídeo completo e caprichado, do formato daquele dia, em que UMA coisa muda de propósito para aprender (abertura, duração, estilo visual, tipo de história, final, legenda). O resto fica como nos vídeos comuns; se duas coisas mudam, não dá para saber qual funcionou. Exceção: estreia de formato ou estilo novo, em que o teste é o formato.
+- DE ONDE VEM: `pesquisa/ACHADOS.md` (espião), "Testes a fazer" de APRENDIZADOS.md e comentários do público. O estrategista escolhe no Planejamento da véspera. Nunca repita teste já respondido em `pesquisa/TESTES.md`.
+- NA FICHA: `"teste": {"pergunta", "o_que_muda", "comparar_com", "medida", "deu_certo_se"}`, decidido ANTES de postar. Ex.: pergunta "abrir pelo final prende mais?"; medida "pulo até 3 s"; deu certo se "ficar abaixo da mediana do formato".
+- QUALIDADE: teste não é rascunho. Mesma revisão, nota 7 ou mais, final feliz e regras de personagem, voz e segurança iguais. O revisor não tira ponto por ser diferente, só por ser confuso ou malfeito.
+- SEM AVISO: nada de "teste" no vídeo, na capa ou na legenda.
+- RESULTADO: registre uma linha em `pesquisa/TESTES.md` ao planejar. O analista completa com 24 h no Instagram (48 h no TikTok, se saiu lá): deu certo, não deu ou não deu para saber. Um resultado bom é pista: repita no próximo teste do mesmo formato; com 3 na mesma direção vira regra em APRENDIZADOS.md. Muito ruim 2 vezes: abandone.
+- NÃO DEU TEMPO de criar um teste bom? Sai o vídeo normal do dia, e a linha diz "sem teste".
+
 ## Histórias de civilização de uma parte só (regra do dono, 11/12/2026; vale por cima das regras de séries, do calendário antigo e das tarefas, só nestes vídeos)
 Pedido do dono: "Quero que as 2D tenham temas parecidos [com o Téo 3D: entender a civilização ou fugir dela] e várias histórias de uma parte só." Ele escolheu: começar JÁ, intercaladas com as séries; os contos de quarta/sábado continuam LEVES como estão.
 - CALENDÁRIO: a partir de sáb 12/12 os horários 2D (11:52/17:52) ALTERNAM 1 história de civilização e 1 parte de série (`estado.json > cronograma_semanal > calendario`, item `"historia": "civilizacao"`). As séries em andamento seguem até o fim (nenhuma é abandonada) e terminam até 10/1. NÃO crie mais séries em partes; quando as séries acabarem, todo horário 2D vira civilização. Isto é a liberação do dono para histórias novas (exceção a "não invente histórias novas").

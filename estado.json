@@ -769,7 +769,8 @@
    "2026-12-24": {
     "17:52": {
      "historia": "e_se",
-     "parte": 1
+     "parte": 1,
+     "teste": true
     },
     "21:52": {
      "historia": "teo-3d",
@@ -800,7 +801,8 @@
     },
     "17:52": {
      "historia": "explicativo",
-     "parte": 1
+     "parte": 1,
+     "teste": true
     }
    },
    "2026-12-27": {
@@ -847,7 +849,8 @@
    "2026-12-31": {
     "17:52": {
      "historia": "explicativo",
-     "parte": 1
+     "parte": 1,
+     "teste": true
     },
     "21:52": {
      "historia": "teo-3d",
@@ -878,7 +881,8 @@
     },
     "17:52": {
      "historia": "civilizacao",
-     "parte": 1
+     "parte": 1,
+     "teste": true
     }
    },
    "2027-01-03": {
@@ -925,7 +929,8 @@
    "2027-01-07": {
     "17:52": {
      "historia": "civilizacao",
-     "parte": 1
+     "parte": 1,
+     "teste": true
     },
     "21:52": {
      "historia": "teo-3d",
@@ -956,7 +961,8 @@
     },
     "17:52": {
      "historia": "e_se",
-     "parte": 1
+     "parte": 1,
+     "teste": true
     }
    },
    "2027-01-10": {
@@ -1001,7 +1007,16 @@
    ],
    "especial": "domingo 11:52 (Minecraft ou low-poly)"
   },
-  "ativas_obs": "todas terminam na parte FINAL marcada no calendário (series_encerrando); depois saem de ativas"
+  "ativas_obs": "todas terminam na parte FINAL marcada no calendário (series_encerrando); depois saem de ativas",
+  "video_teste": {
+   "dias": [
+    "qui 17:52",
+    "sáb 17:52"
+   ],
+   "regra": "AGENTE.md > Vídeo teste",
+   "desde": "2026-12-24",
+   "pedido": "dono, 22/12/2026: \"2 vezes por semana poste um vídeo teste\""
+  }
  },
  "obs_estilo": "4/12: Apagão às 21h07 (estreia 5/12) usa 'cartela'; o conto A Carta da Quarta Série (5/12) usa 'andar'; a próxima história nova (Trancado no Shopping, 11/12) usa 'cartela'. · 10/12: Trancado no Shopping criado em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'.",
  "civilizacoes": [

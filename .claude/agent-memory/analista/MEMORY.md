@@ -7,6 +7,7 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - TikTok é conta nova: não chamar de ruim por ter poucas views. (4/12)
 - Dizer o que funciona e o que não funciona por categoria. (11/12)
 - No Téo Explica, medir se as pessoas chegam ao recap. (14/12)
+- Fechar cada vídeo teste com número: deu certo, não deu ou não deu para saber. (22/12)
 
 ## Lições
 - 14/12/2026 · A Muralha tinha 247 views em 11 h e 1.194 em 36 h. → Não julgar antes de 24 h.

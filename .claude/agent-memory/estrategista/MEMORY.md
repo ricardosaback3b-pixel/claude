@@ -11,6 +11,7 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - Comentário mais curtido pode virar o próximo vídeo. (10/12)
 - Minecraft só para coisa quadrada. (11/12)
 - Enquanto o limite estiver dobrado (até 3/1), caprichar ao máximo. (22/12)
+- Dois vídeos teste por semana, quinta e sábado 17:52, no lugar do 2D do dia. (22/12)
 
 ## Lições
 - 11/12/2026 · Poço da Luz fez 322 views porque todo mundo podia sair pelo caminho fácil. → Descartar ideia com saída óbvia sem resposta na tela.

@@ -87,5 +87,8 @@ Conto 13:20 · Téo Explica 16:30 · vlog 12:10 · Téo 3D 20:45 · Fábrica 2 e
 - **Modo enxuto** (Téo Explica e vlog, a partir de 4/1/2027, quando o limite volta ao normal): roteirista → produtor-3d → revisor. O produtor faz também o som e a capa; para isso, roda `tools/regras.py` com sonoplasta e capista. O Téo 3D continua com a equipe completa.
 - Sem a ferramenta Agent, ou agente que falhou 2 vezes: a sessão faz a etapa com o manual daquele especialista e escreve "SEM AGENTE SEPARADO" no papel e no resumo.
 
+## Senha nunca vai para o GitHub
+`tools/regras.py` liga sozinho um verificador que barra o commit se achar senha, chave ou token (dono, 22/12/2026). Barrou? Tire o segredo do arquivo; nunca use `--no-verify`. Commit antes de rodar o regras.py: rode `python3 tools/segredos.py` primeiro.
+
 ## 8. Resumo para o dono
 Resultado; quem fez; as notas (ex.: "roteiro 8, som 9, vídeo 6 → 8, final 8"); o que voltou e por quê; o que ficou pendente.

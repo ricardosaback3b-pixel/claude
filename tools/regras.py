@@ -3,7 +3,7 @@
 Uso: python3 tools/regras.py <agente> [formato ...]   formatos: teo3d explica vlog ese heroi conto civilizacao explicativo especial serie
      python3 tools/regras.py --conferir            acusa seção de regra sem dono ou nome que mudou
 As regras continuam nos arquivos originais; aqui só se diz de quem é cada seção."""
-import os, re, sys, tempfile
+import os, re, subprocess, sys, tempfile
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D3 = {'teo3d', 'explica', 'vlog', 'ese', 'heroi'}; KIT = {'explicativo', 'especial'}; M2 = {'conto', 'civilizacao', 'serie'}
 D2 = KIT | M2; TODOS = D3 | D2
@@ -83,6 +83,8 @@ def conferir():
 
 if __name__ == '__main__':
     if len(sys.argv) < 2: sys.exit(__doc__)
+    # todo agente passa por aqui: liga o verificador de senhas (tools/segredos.py) nesta cópia do repositório
+    subprocess.run(['git', '-C', R, 'config', 'core.hooksPath', '.githooks'], capture_output=True)
     if sys.argv[1] == '--conferir': sys.exit(1 if conferir() else 0)
     ag = sys.argv[1]; fs = {APELIDO.get(x, x) for x in sys.argv[2:]}
     if not os.path.exists(os.path.join(R, '.claude/agents', ag + '.md')): sys.exit('agente desconhecido: ' + ag)

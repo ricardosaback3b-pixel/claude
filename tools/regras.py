@@ -22,7 +22,7 @@ MAPA = [
  ('AGENTE.md', 'Alerta e urgência', {rot, p2, rev}, M2), ('AGENTE.md', 'Regras dos virais', {rot, est, rev}, M2), ('AGENTE.md', 'Final feliz', {rot, rev}, {'serie'}),
  ('AGENTE.md', 'Referências virais novas', {rot, est}, M2), ('AGENTE.md', 'Histórias de META', {rot, est, com}, {'serie'}), ('AGENTE.md', 'Anteriormente', {rot, p2, rev}, {'serie'}),
  ('AGENTE.md', 'Contos de uma parte', {est, rot, p2, rev}, {'conto'}), ('AGENTE.md', 'Cronograma semanal', {est, fis}, TODOS),
- ('AGENTE.md', 'Vídeo teste', {'espiao', est, rot, p2, p3, rev, ana, fis}, KIT | {'ese', 'civilizacao'}), ('pesquisa/TESTES.md', '', {'espiao', est, ana}, KIT | {'ese', 'civilizacao'}),
+ ('AGENTE.md', 'Vídeo teste', {'espiao', est, rot, p2, p3, rev, pub, ana, fis}, KIT | {'ese', 'civilizacao'}), ('pesquisa/TESTES.md', '', {'espiao', est, ana}, KIT | {'ese', 'civilizacao'}),
  ('AGENTE.md', 'Histórias de civilização', {est, rot, p2, rev}, {'civilizacao'}), ('AGENTE.md', 'Contexto antes do pedido', {rot, rev}, {'serie'}),
  ('AGENTE.md', 'Regras de estilo dos virais (V1', {rot, p2, rev}, M2), ('AGENTE.md', 'Regras de estilo V8', {rot, p2, p3}, TODOS),
  ('AGENTE.md', 'Regras de estilo dos virais V14', {est, rot, p2, p3, com}, TODOS), ('AGENTE.md', 'Formatos novos', {est, p2}, KIT | {'ese'}),

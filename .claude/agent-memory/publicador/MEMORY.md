@@ -9,6 +9,7 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - Bio, rótulos e configurações: só com ele. (22/11)
 - Horário sempre de Brasília. (24/11)
 - Os Téo 3D saem também no YouTube, no canal em português. (16/12)
+- Com 200 seguidores, os 2 vídeos teste da semana (quinta e sábado, 17:52) saem como Reel de teste, sem perguntar de novo. (22/12)
 
 ## Lições
 - 02/12/2026 · TikTok ignora capa separada na conta pessoal. → Capa nos 3 primeiros quadros.

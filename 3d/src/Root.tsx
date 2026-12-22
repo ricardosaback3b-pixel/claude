@@ -9,6 +9,7 @@ import { Huss, HUSS_FRAMES } from "./eps/Huss";
 import { Poco, POCO_FRAMES, PocoCapa } from "./eps/Poco";
 import { Trem, TREM_FRAMES, TremCapa } from "./eps/Trem";
 import { Divida, DIVIDA_FRAMES, DividaCapa } from "./eps/Divida";
+import { Natal, NATAL_FRAMES, NatalCapa } from "./eps/Natal";
 import { Rei, REI_FRAMES, ReiCapa, ReiEdit, REI_EDIT_FRAMES } from "./eps/Rei";
 import { Toque, TOQUE_FRAMES, ToqueCapa } from "./eps/Toque";
 import { Toque2, TOQUE2_FRAMES, Toque2Capa } from "./eps/Toque2";
@@ -50,6 +51,8 @@ export const Root: React.FC = () => (
   <Composition id="Divida" component={Divida} durationInFrames={DIVIDA_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Rei" component={Rei} durationInFrames={REI_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="ReiEdit" component={ReiEdit} durationInFrames={REI_EDIT_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="Natal" component={Natal} durationInFrames={NATAL_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="NatalCapa" component={NatalCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="ReiCapa" component={ReiCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="DividaCapa" component={DividaCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Divida2" component={Divida2} durationInFrames={DIVIDA2_FRAMES} fps={30} width={1080} height={1920} />

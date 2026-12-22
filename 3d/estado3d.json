@@ -1168,6 +1168,19 @@
    "duracao": 71.8,
    "codigo": "3d/src/eps/Rei.tsx (ReiEdit) + 3d/ep_rei/",
    "obs": "pedido e aprovado pelo dono no chat (22/12/2026: 'Muito bom'); publicado por tarefa própria em 25/12 14:00"
+  },
+  {
+   "slug": "heroina-de-uma-noite",
+   "tipo": "heroi-edit",
+   "titulo": "A Heroína de Uma Noite",
+   "data": "",
+   "status": "aguardando_dono",
+   "video": "videos/especiais/heroina-de-uma-noite.mp4",
+   "capa": "videos/especiais/heroina-de-uma-noite-capa.jpg",
+   "legenda": "🎅💪 A HEROÍNA DE UMA NOITE\nA heroína mais forte do mundo só tem força na noite de Natal… e só o Téo sabe quem ela é.\nQuem é a heroína da sua família? 👇\n#natal #historiacurta #animacao3d",
+   "duracao": 66.9,
+   "codigo": "3d/src/eps/Natal.tsx + natal_parts.tsx + 3d/ep_natal/",
+   "obs": "NÃO publicar sem o ok do dono (sugestão: qui 24/12 14:00)"
   }
  ],
  "serie_especial": {

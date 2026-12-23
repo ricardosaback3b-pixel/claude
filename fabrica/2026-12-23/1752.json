@@ -1,7 +1,7 @@
 {
  "data": "2026-12-23",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-23T00:55:00Z",
  "criado_por": "Fábrica 1 · Planejar (22/12 21:50)",
  "horario": "17:52",
@@ -756,14 +756,13 @@
   "producao": "roteiro do Planejamento mantido (já cumpria as regras e o fecho da parte final); só ajustes visuais"
  },
  "estilo_v1_v7": {
-  "V1": "ok: cada fato com objeto/etiqueta (corda desamarrada, MÃOS SOLTAS, 1 TÊNIS, LANTERNA 0%, celular 1 barra, LOCALIZAÇÃO ENVIADA, RIO SILÊNCIO, FORMIGAS ↑, RELÓGIO !TREMOR, TRILHA SUMIU, CARRO LEVADO, carta do aviso, reportagem)",
-  "V2": "ok: placar 'HH:MM · LANTERNA N%' em todas as cenas de 5 a 22, fora da cena 1 e do ANTERIORMENTE",
-  "V3": "ok: 3 sinais antes da queda (rio calou 11, formigas 12, relógio da Célia 13); martelos 'Levou a trilha.' / 'E o meu carro.' (16–17) e '...sorte. Fim.' (20)",
-  "V4": "ok: Júnior de um tênis só desde a P2; Célia segura ele pelo capuz",
-  "V5": "não se aplica (sem votação); vulnerabilidade da Célia na cena 19 'Dessa vez, eu cortei a corda'",
-  "V6": "ok: cena 4 'Vocês escolheram confiar.' sem % (P4 com 0 votos)",
-  "V7": "não se aplica (parte final, sem votação)",
-  "producao": "aplicado: banner 1 BARRA · 200 m, placar 21:33·3% → 21:40·0% → 23:58 ENCOSTA CAIU → 05:42 HELICÓPTERO, etiquetas fixas, ANTERIORMENTE sépia, cartão FIM; conferido na folha"
+  "V1": "ok",
+  "V2": "ok",
+  "V3": "ok",
+  "V4": "ok",
+  "V5": "não se aplica",
+  "V6": "ok (só o fato, 0 votos)",
+  "V7": "não se aplica"
  },
  "anteriormente": {
   "cenas": [
@@ -775,17 +774,17 @@
   "duracao": "3,6 s (1,2 s cada)",
   "v6": "só o fato da escolha 'Vocês escolheram confiar', sem % (0 votos na P4)"
  },
- "contexto_antes_do_pedido": "não se aplica (parte final, sem pedido nem votação); nada de 24h/amanhã/próxima parte",
+ "contexto_antes_do_pedido": "ok, sem pedido (parte final); só o convite a seguir na última cena (~63 s de 69,7 s)",
  "nota_viral": {
   "nota": 8,
   "itens": {
-   "a_parada_do_dedo": 2,
-   "b_gancho_1_frase": 2,
-   "c_ritmo_ate_20s": 2,
-   "d_regancho_meio": 2,
-   "e_final_fecha_e_seguir": 0
+   "a": 2,
+   "b": 2,
+   "c": 1,
+   "d": 2,
+   "e": 1
   },
-  "motivo": "rosto do Rafa + banner 1 BARRA · 200 m + fala em 0,0 s; gancho de 1 frase com a decisão que a P4 deixou; recap curto de 3,6 s; 3 sinais empilhados e queda da encosta perto de 40 s (re-gancho). Final fecha a frase da P1 ('ponte que cai é sorte'), mas a série acaba e o motivo para seguir é genérico; e partes 2+ de série 2D ficam em 86–316 views (APRENDIZADOS)."
+  "motivo": "QC: banner + rosto do Rafa + fala em 0,0 s; gancho com a decisão da P4; placar V2 e V1 em todas as cenas; ritmo perde 1 (cenas de 3,4–4,1 s, cartão LANTERNA 0% parado); final feliz com virada da Célia que sabia mais + 'Manda pra quem acompanhou', mas série acaba (e=1)."
  },
  "notas": {
   "ideia": {
@@ -807,5 +806,47 @@
   "media_id": "18165984772507883"
  },
  "produzido_em": "2026-12-23T18:15:00Z",
- "produzido_por": "Fábrica 2 · Produção (23/12 14:52)"
+ "produzido_por": "Fábrica 2 · Produção (23/12 14:52)",
+ "controle_qualidade": {
+  "revisado_em": "2026-12-23T16:50-03:00",
+  "por": "Fábrica 3 · Controle de qualidade",
+  "correcoes": [
+   "cena 13 (encosta desce): faltava a chuva que cai a noite toda e o cenário ficava limpo/pobre no pico da história → bg_params chuva + neblina",
+   "cena 14 (Célia segura o Júnior pelo capuz): zoom_tremido cortava a Dona Célia pela borda e a etiqueta CAPUZ cobria o olho do Júnior → cam shake, personagens em 0.33/0.68, CAPUZ no gorro",
+   "cena 21 (DONA CÉLIA · HEROÍNA): etiqueta '@mundoemhistorias · histórias novas' cobria o rosto da Célia no zoom → removida (repetia a cena 22)",
+   "re-renderizado com tools/sobreposicoes.py + faixa V14 (comentario_destaque.py final, 2,5 s antes do cartão FIM em 66,67 s); folha conferida de novo"
+  ],
+  "checado": [
+   "ficha x calendário 23/12 17:52 x cartaz embreve5 (Rafa, Parte 5): ok",
+   "personagens == personagens_travados, vozes iguais (preparar.py ok, catálogos ok)",
+   "ANTERIORMENTE 3 cenas/3,6 s depois do gancho, sépia",
+   "duração 69,7 s (parte final 55–75 s), áudio sem silêncio além do cartão FIM",
+   "links raw vídeo/capa 200",
+   "final feliz + Fim. + convite a seguir; sem PARTE 6/24h/amanhã",
+   "legenda com FINAL na 1ª linha e Manda pra quem; escuro em 2 cenas"
+  ]
+ },
+ "anteriormente_ok": "ok: cenas 2–4, 3,6 s, depois do gancho, fatos certos (corda cortada P3/P4, tremor 38 s, escolha CONFIAR)",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (placar V2)",
+  "5": "ok",
+  "6": "ok (final feliz por cima)",
+  "7": "não se aplica (parte final: Fim + seguir)",
+  "8": "ok",
+  "9": "corrigido (cena 14 sem corte de personagem; cena 21 sem etiqueta no rosto)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok",
+  "R5": "não se aplica (sem votação)",
+  "R6": "ok pela regra da parte final (55–75 s)",
+  "R7": "não se aplica (série em 1ª pessoa)",
+  "R8": "ok"
+ },
+ "resultado_cedo_ok": "não se aplica (não é META)"
 }

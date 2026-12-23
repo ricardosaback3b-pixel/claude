@@ -1963,7 +1963,9 @@
       "bg": "ponte",
       "bg_params": {
        "hora": "noite",
-       "quebrada": true
+       "quebrada": true,
+       "chuva": true,
+       "neblina": true
       },
       "cam": "shake",
       "text": "Meia-noite menos dois. A encosta do outro lado desceu *inteira*.",
@@ -1988,18 +1990,18 @@
        "hora": "noite",
        "chuva": true
       },
-      "cam": "zoom_tremido",
+      "cam": "shake",
       "chars": [
        {
         "ref": "JUNIOR",
-        "x": 0.3,
+        "x": 0.33,
         "scale": 0.95,
         "eyes": "arregalado",
         "mouth": "o"
        },
        {
         "ref": "CELIA",
-        "x": 0.72,
+        "x": 0.68,
         "scale": 0.95,
         "brows": "bravo",
         "flip": true
@@ -2019,8 +2021,8 @@
        },
        {
         "texto": "CAPUZ",
-        "y": 1350,
-        "x": 540
+        "y": 880,
+        "x": 356
        }
       ],
       "placar": "23:58 · ENCOSTA CAIU",
@@ -2204,11 +2206,6 @@
          20
         ],
         "y": 300,
-        "x": 540
-       },
-       {
-        "texto": "@mundoemhistorias · histórias novas",
-        "y": 1400,
         "x": 540
        }
       ],

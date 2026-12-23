@@ -314,6 +314,13 @@
    "parte": 2,
    "media_id": "18124432607096435",
    "obs": "final; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-23T14:55:20-03:00",
+   "slug": "os-bilhetes-no-avental",
+   "parte": 1,
+   "media_id": "17968820601250781",
+   "obs": "conto (final); story NOVA HISTÓRIA 18007990881030838"
   }
  ],
  "ultimo_estilo": "cartela",
@@ -385,7 +392,9 @@
    "slug": "os-bilhetes-no-avental",
    "titulo": "Os Bilhetes no Avental",
    "data": "2026-12-23",
-   "resumo": "Novata no 1º emprego acha toda manhã um bilhete com dica no avental; é do cozinheiro rabugento, que aprendeu o truque com a mãe dela 25 anos atrás; efetivada na véspera de Natal."
+   "resumo": "Novata no 1º emprego acha toda manhã um bilhete com dica no avental; é do cozinheiro rabugento, que aprendeu o truque com a mãe dela 25 anos atrás; efetivada na véspera de Natal.",
+   "media_id": "17968820601250781",
+   "publicado_em": "2026-12-23T14:55:20-03:00"
   }
  ],
  "cronograma_semanal": {

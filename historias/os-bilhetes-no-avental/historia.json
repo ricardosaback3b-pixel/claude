@@ -3,7 +3,7 @@
  "titulo": "Os Bilhetes no Avental",
  "tipo": "unica",
  "genero": "conto leve · primeiro emprego / gentileza que volta",
- "status": "planejada",
+ "status": "publicada",
  "estilo": "cartela",
  "narrador": "DUDA",
  "biblia": "Conto de uma parte só (regra do dono 30/11), quarta 23/12 14:52. Tema: PRIMEIRO EMPREGO / gentileza que volta (novo: diferente do Bolo da Vó Nena, da Carta, da Festa e do Piano). Duda, 18, está no 1º emprego na Lanchonete Estrela da Manhã. O período de experiência acaba AMANHÃ às 18h (véspera de Natal): se for efetivada, o 1º salário inteiro paga o presente que ela prometeu pra mãe. Toda manhã, desde o 1º dia, aparece um bilhete dobrado no bolso do avental dela com uma dica certeira (\"Mesa 4 pede o café antes de sentar\", \"Sorria pro Seu Jorge: ele finge que é bravo\", \"A máquina de suco trava: bate 2x do lado esquerdo\"). Ninguém assume. A suspeita óbvia é a gerente Dona Rosana (que dá a nota da experiência); ela nega e mostra a letra diferente. A pior suspeita: Seu Lino, o cozinheiro de chapéu alto que não fala com ela e só resmunga. Virada: Duda chega mais cedo e pega o Seu Lino escrevendo o bilhete nº 9. Ele conta que no 1º emprego dele, 25 anos atrás, nessa mesma cozinha, uma garçonete deixava bilhetes no bolso dele; ele guarda o último até hoje, assinado 'Lúcia' — a mãe da Duda. Final feliz: Dona Rosana efetiva a Duda (crachá 'EFETIVADA' em vez de 'EXPERIÊNCIA'); ela compra o presente da mãe e leva o Seu Lino pra ceia; na última cena ela escreve o 1º bilhete dela pro próximo novato. Nada triste, ninguém humilhado.",
@@ -33,7 +33,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "pronta",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-23/1452.json",
    "resumo": "Duda descobre que os bilhetes no avental são do cozinheiro rabugento, que aprendeu o truque com a mãe dela 25 anos atrás, e é efetivada na véspera de Natal.",
    "pre_roteiro": "ver fabrica/2026-12-23/1452.json",
@@ -963,7 +963,9 @@
     ]
    },
    "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/os-bilhetes-no-avental/parte1.mp4",
-   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/os-bilhetes-no-avental/capa1.jpg"
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/os-bilhetes-no-avental/capa1.jpg",
+   "media_id": "17968820601250781",
+   "publicado_em": "2026-12-23T14:55:20-03:00"
   }
  ],
  "personagens_travados": {

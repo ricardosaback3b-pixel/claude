@@ -1,0 +1,1017 @@
+{
+ "data": "2026-12-23",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "criado_em": "2026-12-23T00:55:00Z",
+ "criado_por": "Fábrica 1 · Planejar (22/12 21:50)",
+ "horario": "14:52",
+ "historia": "os-bilhetes-no-avental",
+ "titulo": "Os Bilhetes no Avental",
+ "parte": 1,
+ "tipo": "unica",
+ "formato": "conto",
+ "votacao": false,
+ "final": true,
+ "estilo": "cartela",
+ "versao_padrao": "unica",
+ "em_breve": {
+  "pulado": "conto: sem cartaz EM BREVE; a tarefa Conto 2 posta o story NOVA HISTÓRIA ao publicar"
+ },
+ "comentario_destaque": null,
+ "faixa_final": true,
+ "v14": "V14: faixa 'O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO' nos 2,5 s finais (tools/comentario_destaque.py final); sem balão no começo (comentarios_destaque.json sem chave 2026-12-23|1452)",
+ "contexto_antes_do_pedido": "sem pedido; só convite 'Manda pra quem tá no primeiro emprego' na última cena, em ~86 s de 89 s",
+ "duracao_alvo": "~90 s (teste APRENDIZADOS 21/12: conto de 70–90 s; piso da regra do conto 1,5 min) · 28–30 cenas · ~230 palavras",
+ "testes": [
+  "conto de ~90 s (mais curto que o Piano, 110 s): comparar com a mediana dos contos (469) e o % assistido",
+  "tema primeiro emprego + mistério repetido (bilhete toda manhã)"
+ ],
+ "elenco": "DUDA garota_bone kokoro:pf_dora 1.05/1.04 (narradora); LINO cozinheiro kokoro:pm_santa 0.96/0.94; ROSANA mulher_terno kokoro:pf_dora 0.97/0.98 (todos novos, estilo cartela; ultimo_estilo andar → cartela)",
+ "skills": [
+  "motor 2D da fábrica (tools/render_part.py)",
+  "kokoro-tts"
+ ],
+ "versoes": {
+  "unica": {
+   "resumo": "Duda descobre que os bilhetes no avental são do Seu Lino, o cozinheiro rabugento, que aprendeu o costume com a mãe dela (Lúcia) 25 anos atrás, e é efetivada na véspera de Natal.",
+   "titulo": "Os Bilhetes no Avental",
+   "capa_texto": "Os Bilhetes no Avental",
+   "legenda": "História curta com final feliz: os bilhetes misteriosos no avental da novata 📝☕\nToda manhã, um bilhete com uma dica aparece no bolso da Duda. O período de experiência acaba na véspera de Natal, às 18h.\n\nQuem você acha que escrevia os bilhetes?\n\nManda pra quem tá no primeiro emprego.\nSegue @mundoemhistorias pra mais histórias com final feliz.\n\n#historiacurta #primeiroemprego #finalfeliz",
+   "palavras": 240,
+   "cenas": 30,
+   "duracao_estimada": "~89 s (soma das cenas; fala 75 s a 3,2 palavras/s + pausas e martelos)",
+   "cinco_perguntas": {
+    "regra": "Toda manhã aparece no bolso do avental da Duda um bilhete com uma dica certeira, e ninguém assume.",
+    "o_que_perde": "A efetivação (a experiência acaba 24/12 às 18h) e o presente prometido pra mãe com o 1º salário.",
+    "pergunta_do_fim": "Quem escreve os bilhetes?",
+    "virada": "É o Seu Lino, que recebia bilhetes da Lúcia, mãe da Duda, no 1º emprego dele: os bilhetes são uma gentileza devolvida.",
+    "saida_facil": "Ela pergunta: a Rosana mostra a letra torta, o Lino desconversa; o avental fica na cozinha, que abre às 5h, antes do turno dela, por isso só no último dia ela chega às 4h52."
+   },
+   "teste_3_frases": "'Toda manhã aparece um bilhete no bolso do meu avental. Desde o primeiro dia, com uma dica certeira. Ninguém assume. Meu período de experiência acaba amanhã, às seis da tarde.' Sem 'de quê?' nem 'isso muda?': o bilhete é diário, o prazo é fixo.",
+   "pre_roteiro": [
+    {
+     "n": 1,
+     "seg": 3.5,
+     "plano": "close",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "amanhecer",
+      "luz": "acesa"
+     },
+     "cam": "zoom_forte",
+     "chars": [
+      {
+       "ref": "DUDA",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "arregalado",
+       "brows": "surpreso",
+       "mouth": "o"
+      }
+     ],
+     "text": "Toda manhã aparece um *bilhete* no bolso do meu avental.",
+     "etiquetas": [
+      {
+       "texto": "BILHETE Nº 8",
+       "cor": [
+        230,
+        170,
+        20
+       ],
+       "grande": true,
+       "y": 360
+      },
+      {
+       "texto": "BOLSO DO AVENTAL",
+       "y": 1450
+      }
+     ],
+     "hook": true,
+     "cover": true,
+     "nota": "0,0 s: rosto da Duda + bilhete dobrado saindo do bolso + texto GRANDE; fala em 0,0 s"
+    },
+    {
+     "n": 2,
+     "seg": 3.5,
+     "plano": "objeto",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "amanhecer",
+      "luz": "acesa"
+     },
+     "cam": "in",
+     "text": "Desde o primeiro dia, com uma dica *certeira*. Ninguém assume.",
+     "prop": {
+      "type": "bilhete",
+      "lines": [
+       "Nº 8",
+       "Mesa 4 pede o café",
+       "ANTES de sentar."
+      ]
+     }
+    },
+    {
+     "n": 3,
+     "seg": 3.5,
+     "plano": "aberto",
+     "bg": "lanchonete",
+     "bg_params": {
+      "hora": "dia",
+      "texto": "ESTRELA DA MANHÃ"
+     },
+     "cam": "pan_r",
+     "chars": [
+      {
+       "ref": "DUDA",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "normal",
+       "brows": "preocupado"
+      }
+     ],
+     "text": "Meu período de *experiência* acaba amanhã, às seis da tarde.",
+     "etiquetas": [
+      {
+       "texto": "CRACHÁ: DUDA · EXPERIÊNCIA",
+       "cor": [
+        230,
+        170,
+        20
+       ],
+       "y": 900
+      },
+      {
+       "texto": "FALTAM 30h · 24/12 · 18:00",
+       "cor": [
+        200,
+        30,
+        40
+       ],
+       "relogio": true,
+       "y": 300
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "seg": 4.0,
+     "plano": "objeto",
+     "bg": "lanchonete",
+     "bg_params": {
+      "hora": "dia",
+      "texto": "ESTRELA DA MANHÃ"
+     },
+     "cam": "zoom_forte",
+     "text": "Se eu ficar, o primeiro salário vira o presente da minha *mãe*.",
+     "prop": {
+      "type": "celular",
+      "title": "FOTO · VITRINE",
+      "lines": [
+       "Máquina de costura",
+       "Mãe olha há 3 Natais",
+       "!Etiqueta: 1º SALÁRIO"
+      ]
+     },
+     "v4": "mãe olha a máquina há 3 Natais"
+    },
+    {
+     "n": 5,
+     "seg": 2.5,
+     "plano": "objeto",
+     "bg": "lanchonete",
+     "bg_params": {
+      "hora": "dia",
+      "texto": "ESTRELA DA MANHÃ"
+     },
+     "cam": "in",
+     "text": "O bilhete *três* salvou a máquina de suco.",
+     "prop": {
+      "type": "bilhete",
+      "lines": [
+       "Nº 3",
+       "A máquina de suco trava:",
+       "bate 2x do lado esquerdo."
+      ]
+     }
+    },
+    {
+     "n": 6,
+     "seg": 3.5,
+     "plano": "aberto",
+     "bg": "lanchonete",
+     "bg_params": {
+      "hora": "dia",
+      "texto": "ESTRELA DA MANHÃ"
+     },
+     "cam": "shake",
+     "chars": [
+      {
+       "ref": "DUDA",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "fechado",
+       "brows": "bravo",
+       "mouth": "o"
+      }
+     ],
+     "text": "Bati duas vezes. Funcionou. Na frente de uma *fila inteira*.",
+     "etiquetas": [
+      {
+       "texto": "MÁQUINA DE SUCO · BATE 2x ←",
+       "cor": [
+        230,
+        170,
+        20
+       ],
+       "y": 1150
+      },
+      {
+       "texto": "FILA: 11 PESSOAS",
+       "y": 320
+      }
+     ],
+     "v4": "fila de 11 olhando"
+    },
+    {
+     "n": 7,
+     "seg": 3,
+     "plano": "objeto",
+     "bg": "lanchonete",
+     "bg_params": {
+      "hora": "dia",
+      "texto": "ESTRELA DA MANHÃ"
+     },
+     "cam": "pan_l",
+     "text": "O *seis* avisou da avaliação surpresa. Um dia antes.",
+     "prop": {
+      "type": "bilhete",
+      "lines": [
+       "Nº 6",
+       "Amanhã: avaliação surpresa.",
+       "Crachá RETO!"
+      ]
+     }
+    },
+    {
+     "n": 8,
+     "seg": 4.0,
+     "plano": "aberto",
+     "bg": "lanchonete",
+     "bg_params": {
+      "hora": "dia",
+      "texto": "ESTRELA DA MANHÃ"
+     },
+     "cam": "out",
+     "chars": [
+      {
+       "ref": "ROSANA",
+       "x": 0.72,
+       "scale": 0.95,
+       "brows": "neutro"
+      },
+      {
+       "ref": "DUDA",
+       "x": 0.3,
+       "scale": 0.95,
+       "look": 1
+      }
+     ],
+     "text": "Só podia ser a Dona *Rosana*. Ela dá a nota da experiência.",
+     "etiquetas": [
+      {
+       "texto": "FICHA DE AVALIAÇÃO · DUDA",
+       "cor": [
+        230,
+        170,
+        20
+       ],
+       "y": 1300
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "seg": 2,
+     "plano": "close",
+     "bg": "lanchonete",
+     "bg_params": {
+      "hora": "dia",
+      "texto": "ESTRELA DA MANHÃ"
+     },
+     "cam": "zoom_rosto",
+     "chars": [
+      {
+       "ref": "DUDA",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "normal",
+       "brows": "surpreso"
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "DUDA",
+       "texto": "É a *senhora*, né?"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "seg": 2,
+     "plano": "reação",
+     "bg": "lanchonete",
+     "bg_params": {
+      "hora": "dia",
+      "texto": "ESTRELA DA MANHÃ"
+     },
+     "cam": "zoom_rosto",
+     "chars": [
+      {
+       "ref": "ROSANA",
+       "x": 0.5,
+       "scale": 0.95,
+       "brows": "surpreso",
+       "mouth": "o"
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "ROSANA",
+       "texto": "Eu? Olha a minha *letra*."
+      }
+     ],
+     "etiquetas": [
+      {
+       "texto": "PRANCHETA",
+       "y": 1350
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "seg": 3.5,
+     "plano": "objeto",
+     "bg": "lanchonete",
+     "bg_params": {
+      "hora": "dia",
+      "texto": "ESTRELA DA MANHÃ"
+     },
+     "cam": "pan_r",
+     "text": "A letra dela é toda torta. A do bilhete, *redondinha*.",
+     "prop": {
+      "type": "lista",
+      "title": "LETRA x LETRA",
+      "lines": [
+       "Rosana: t o r t a",
+       "Bilhete: redondinha",
+       "!NÃO É ELA"
+      ]
+     },
+     "v4": "letra torta x redondinha (graça sem humilhar)"
+    },
+    {
+     "n": 12,
+     "seg": 3.5,
+     "plano": "aberto",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "dia",
+      "luz": "acesa"
+     },
+     "cam": "pan_l",
+     "chars": [
+      {
+       "ref": "LINO",
+       "x": 0.5,
+       "scale": 0.95,
+       "brows": "bravo"
+      }
+     ],
+     "text": "Sobrou o Seu *Lino*. O cozinheiro que nunca falou comigo.",
+     "etiquetas": [
+      {
+       "texto": "CHAPÉU · 40 cm",
+       "cor": [
+        230,
+        170,
+        20
+       ],
+       "y": 260
+      },
+      {
+       "texto": "SÓ RESMUNGA",
+       "y": 1400
+      }
+     ],
+     "v4": "chapéu do tamanho de um bolo"
+    },
+    {
+     "n": 13,
+     "seg": 2,
+     "plano": "reação",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "dia",
+      "luz": "acesa"
+     },
+     "cam": "in",
+     "chars": [
+      {
+       "ref": "DUDA",
+       "x": 0.3,
+       "scale": 0.95,
+       "brows": "preocupado"
+      },
+      {
+       "ref": "LINO",
+       "x": 0.72,
+       "scale": 0.95,
+       "brows": "bravo",
+       "flip": true
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "DUDA",
+       "texto": "O senhor escreve *bilhete*?"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "seg": 2,
+     "plano": "close",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "dia",
+      "luz": "acesa"
+     },
+     "cam": "zoom_rosto",
+     "chars": [
+      {
+       "ref": "LINO",
+       "x": 0.5,
+       "scale": 0.95,
+       "brows": "bravo",
+       "mouth": "triste"
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "LINO",
+       "texto": "Tenho cara de *carteiro*?"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "seg": 3.5,
+     "plano": "objeto",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "amanhecer",
+      "luz": "apagada"
+     },
+     "cam": "zoom_forte",
+     "text": "O avental dorme pendurado aqui. E a cozinha abre às *cinco*.",
+     "etiquetas": [
+      {
+       "texto": "AVENTAL DA DUDA",
+       "y": 1300
+      }
+     ],
+     "prop": {
+      "type": "placa",
+      "title": "COZINHA ABRE 05:00"
+     },
+     "saida_facil": "por que ela não flagra antes: o avental fica na cozinha, que abre às 5h, antes do turno dela"
+    },
+    {
+     "n": 16,
+     "seg": 3.5,
+     "plano": "close",
+     "bg": "sala_estar",
+     "bg_params": {
+      "hora": "noite",
+      "luz": "acesa",
+      "texto": "MÃE ♥"
+     },
+     "cam": "zoom_rosto",
+     "chars": [
+      {
+       "ref": "DUDA",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "normal",
+       "brows": "preocupado",
+       "mouth": "triste"
+      }
+     ],
+     "text": "De noite, bate o medo. E se eu não for *efetivada*?",
+     "etiquetas": [
+      {
+       "texto": "FALTAM 18h",
+       "cor": [
+        200,
+        30,
+        40
+       ],
+       "relogio": true,
+       "y": 300
+      },
+      {
+       "texto": "PORTA-RETRATO DA MÃE",
+       "y": 1350
+      }
+     ],
+     "vulnerabilidade": true
+    },
+    {
+     "n": 17,
+     "seg": 3.5,
+     "plano": "aberto",
+     "bg": "rua_amanhecer",
+     "bg_params": {
+      "sign": "ESTRELA DA MANHÃ",
+      "hora": "amanhecer"
+     },
+     "cam": "pan_r",
+     "chars": [
+      {
+       "ref": "DUDA",
+       "x": 0.5,
+       "scale": 0.95,
+       "brows": "neutro"
+      }
+     ],
+     "text": "Último dia. Chego antes do sol. A luz da cozinha tá *acesa*.",
+     "etiquetas": [
+      {
+       "texto": "24/12 · 04:52 · FALTAM 13h",
+       "cor": [
+        200,
+        30,
+        40
+       ],
+       "relogio": true,
+       "y": 300
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "seg": 3,
+     "plano": "close",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "amanhecer",
+      "luz": "acesa"
+     },
+     "cam": "zoom_tremido",
+     "chars": [
+      {
+       "ref": "LINO",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "normal",
+       "brows": "neutro"
+      }
+     ],
+     "text": "Seu Lino. De caneta na mão. Bilhete número *nove*.",
+     "etiquetas": [
+      {
+       "texto": "BILHETE Nº 9",
+       "cor": [
+        230,
+        170,
+        20
+       ],
+       "y": 1300
+      }
+     ],
+     "tensao": true
+    },
+    {
+     "n": 19,
+     "seg": 2,
+     "plano": "close",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "amanhecer",
+      "luz": "acesa"
+     },
+     "cam": "zoom_rosto",
+     "chars": [
+      {
+       "ref": "LINO",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "arregalado",
+       "brows": "surpreso",
+       "mouth": "o"
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "LINO",
+       "texto": "Era pra ser *segredo*."
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "seg": 3.5,
+     "plano": "objeto",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "amanhecer",
+      "luz": "acesa"
+     },
+     "cam": "in",
+     "text": "Vinte e cinco anos atrás, o novato daqui era *ele*.",
+     "prop": {
+      "type": "bilhete",
+      "lines": [
+       "(papel amarelado)",
+       "Não queima o pão, Lino.",
+       "Você consegue."
+      ]
+     },
+     "v4": "'Não queima o pão, Lino' guardado na carteira há 25 anos"
+    },
+    {
+     "n": 21,
+     "seg": 4.0,
+     "plano": "objeto",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "amanhecer",
+      "luz": "acesa"
+     },
+     "cam": "zoom_forte",
+     "text": "Alguém deixava bilhetes no bolso dele. O último, ele guarda até hoje.",
+     "prop": {
+      "type": "bilhete",
+      "lines": [
+       "Não queima o pão, Lino.",
+       "Você consegue.",
+       "— Lúcia"
+      ]
+     }
+    },
+    {
+     "n": 22,
+     "seg": 1.5,
+     "plano": "reação",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "amanhecer",
+      "luz": "acesa"
+     },
+     "cam": "zoom_rosto",
+     "chars": [
+      {
+       "ref": "DUDA",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "arregalado",
+       "brows": "surpreso",
+       "mouth": "o"
+      }
+     ],
+     "text": "Assinado: *Lúcia*.",
+     "martelo": true
+    },
+    {
+     "n": 23,
+     "seg": 1.5,
+     "plano": "objeto",
+     "bg": "sala_estar",
+     "bg_params": {
+      "hora": "noite",
+      "luz": "acesa",
+      "texto": "MÃE ♥"
+     },
+     "cam": "zoom_forte",
+     "text": "Minha *mãe*.",
+     "prop": {
+      "type": "placa",
+      "title": "PORTA-RETRATO · LÚCIA, MINHA MÃE"
+     },
+     "martelo": true,
+     "mae": "Lúcia só como objeto (porta-retrato desenhado como prop), nunca personagem"
+    },
+    {
+     "n": 24,
+     "seg": 2.5,
+     "plano": "close",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "amanhecer",
+      "luz": "acesa"
+     },
+     "cam": "pan_l",
+     "chars": [
+      {
+       "ref": "LINO",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "normal",
+       "brows": "neutro"
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "LINO",
+       "texto": "Vi o nome na sua *ficha*."
+      }
+     ],
+     "etiquetas": [
+      {
+       "texto": "FICHA · CONTATO: LÚCIA (MÃE)",
+       "cor": [
+        230,
+        170,
+        20
+       ],
+       "y": 1300
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "seg": 2.5,
+     "plano": "reação",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "amanhecer",
+      "luz": "acesa"
+     },
+     "cam": "out",
+     "chars": [
+      {
+       "ref": "DUDA",
+       "x": 0.3,
+       "scale": 0.95,
+       "eyes": "fechado"
+      },
+      {
+       "ref": "LINO",
+       "x": 0.72,
+       "scale": 0.95,
+       "flip": true
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "LINO",
+       "texto": "Tô devolvendo o *favor*."
+      }
+     ],
+     "etiquetas": [
+      {
+       "texto": "SORRISO Nº 1 DO SEU LINO",
+       "cor": [
+        30,
+        150,
+        70
+       ],
+       "y": 280
+      }
+     ],
+     "v4": "primeiro sorriso dele"
+    },
+    {
+     "n": 26,
+     "seg": 3,
+     "plano": "aberto",
+     "bg": "lanchonete",
+     "bg_params": {
+      "hora": "tarde",
+      "texto": "ESTRELA DA MANHÃ"
+     },
+     "cam": "zoom_rosto",
+     "chars": [
+      {
+       "ref": "ROSANA",
+       "x": 0.72,
+       "scale": 0.95,
+       "brows": "neutro"
+      },
+      {
+       "ref": "DUDA",
+       "x": 0.3,
+       "scale": 0.95,
+       "eyes": "arregalado",
+       "look": 1
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "ROSANA",
+       "texto": "*Efetivada*. Bem-vinda, Duda."
+      }
+     ],
+     "etiquetas": [
+      {
+       "texto": "24/12 · 18:00",
+       "cor": [
+        30,
+        150,
+        70
+       ],
+       "relogio": true,
+       "y": 300
+      },
+      {
+       "texto": "CRACHÁ: ~EXPERIÊNCIA~ → EFETIVADA",
+       "cor": [
+        30,
+        150,
+        70
+       ],
+       "y": 1350
+      }
+     ],
+     "martelo": true,
+     "v10": "EXPERIÊNCIA riscado em vermelho, EFETIVADA escrito em verde"
+    },
+    {
+     "n": 27,
+     "seg": 4.0,
+     "plano": "aberto",
+     "bg": "sala_estar",
+     "bg_params": {
+      "hora": "noite",
+      "luz": "acesa",
+      "texto": "FELIZ NATAL"
+     },
+     "cam": "pan_r",
+     "chars": [
+      {
+       "ref": "DUDA",
+       "x": 0.3,
+       "scale": 0.95
+      },
+      {
+       "ref": "LINO",
+       "x": 0.72,
+       "scale": 0.95,
+       "flip": true
+      }
+     ],
+     "text": "Na ceia, teve presente com *laço*. E um convidado de chapéu alto.",
+     "etiquetas": [
+      {
+       "texto": "PRESENTE: MÁQUINA DE COSTURA · PRA MÃE",
+       "cor": [
+        230,
+        170,
+        20
+       ],
+       "y": 1350
+      },
+      {
+       "texto": "CONVIDADO: SEU LINO",
+       "y": 300
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "seg": 2,
+     "plano": "close",
+     "bg": "sala_estar",
+     "bg_params": {
+      "hora": "noite",
+      "luz": "acesa",
+      "texto": "FELIZ NATAL"
+     },
+     "cam": "zoom_rosto",
+     "chars": [
+      {
+       "ref": "LINO",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "fechado",
+       "brows": "neutro"
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "LINO",
+       "texto": "Trouxe pão. *Sem queimar*."
+      }
+     ],
+     "etiquetas": [
+      {
+       "texto": "PÃO · DOURADO",
+       "cor": [
+        230,
+        170,
+        20
+       ],
+       "y": 1350
+      }
+     ],
+     "v4": "callback do 'não queima o pão'"
+    },
+    {
+     "n": 29,
+     "seg": 4.0,
+     "plano": "objeto",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "amanhecer",
+      "luz": "acesa"
+     },
+     "cam": "in",
+     "text": "Semana que vem chega um novato. O bilhete número *um* é meu.",
+     "prop": {
+      "type": "bilhete",
+      "lines": [
+       "Nº 1",
+       "Bate 2x do lado esquerdo.",
+       "Você já é daqui."
+      ]
+     }
+    },
+    {
+     "n": 30,
+     "seg": 2.5,
+     "plano": "close",
+     "bg": "cozinha",
+     "bg_params": {
+      "hora": "amanhecer",
+      "luz": "acesa"
+     },
+     "cam": "out",
+     "chars": [
+      {
+       "ref": "DUDA",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "normal",
+       "brows": "neutro"
+      }
+     ],
+     "text": "Manda pra quem tá no *primeiro emprego*.",
+     "etiquetas": [
+      {
+       "texto": "@mundoemhistorias",
+       "y": 1400
+      }
+     ],
+     "hook": true,
+     "final": true
+    }
+   ]
+  }
+ },
+ "problemas": [],
+ "regra_explicada_antes": "Cenas 1–3 (~9 s): O QUE (bilhete com dica no bolso do avental), QUANDO (toda manhã, desde o 1º dia; ninguém assume) e PRAZO (experiência acaba amanhã 18h); cena 4 = por que importa (1º salário = presente da mãe). Imagem junto: bilhete Nº 8, crachá EXPERIÊNCIA, relógio FALTAM 30h.",
+ "regras_virais": {
+  "1": "frase 1 = bilhete no MEU avental (pessoal + objeto concreto), prazo e mãe em até 9 s",
+  "2": "sem currículo: Lino entra por 'nunca falou comigo', Rosana por 'dá a nota da experiência'",
+  "3": "primeiros 15 s: bilhete 8 → prazo 30h → presente da mãe → bilhete 3 → fila; narração ≤12 palavras",
+  "4": "relógio em 4 cenas: FALTAM 30h (3) → 18h (16) → 04:52 · 13h (17) → 18:00 EFETIVADA (26)",
+  "5": "bilhetes Nº 8, 3, 6, 9, o antigo assinado Lúcia e o Nº 1 dela; celular com a vitrine",
+  "6": "virada por quem sabe mais (Lino + bilhete 'Lúcia'); fim feliz, não resumo (regra do conto ignora a 7)",
+  "7": "não se aplica (conto): sem 'Comenta PARTE'",
+  "8": "legenda: 1ª linha de busca + 'Manda pra quem tá no primeiro emprego'",
+  "9": "1ª pessoa (Duda), mistério repetido diário"
+ },
+ "estilo_v1_v7": {
+  "V1": "ok: todo fato vira objeto (bilhetes numerados com texto, crachá EXPERIÊNCIA→EFETIVADA, ficha de avaliação, máquina de suco, placa COZINHA ABRE 05:00, porta-retrato, ficha CONTATO: LÚCIA); nunca 2 cenas seguidas só personagem parado",
+  "V2": "não se aplica (conto)",
+  "V3": "ok: 'Assinado: Lúcia.' / 'Minha mãe.' na virada (22–23); 'Efetivada.' e 'Sem queimar.' no fim",
+  "V4": "ok: 'Não queima o pão, Lino' guardado 25 anos (+ callback 'Trouxe pão. Sem queimar.'), chapéu de 40 cm, fila de 11 vendo ela bater na máquina, letra torta x redondinha; ninguém humilhado",
+  "V5": "ok (vulnerabilidade): cena 16, 'De noite, bate o medo. E se eu não for efetivada?'",
+  "V6": "não se aplica (sem votação)",
+  "V7": "não se aplica (sem votação)"
+ },
+ "nota_viral": {
+  "nota": 8,
+  "itens": {
+   "a_parada_do_dedo": 2,
+   "b_gancho_1_frase": 2,
+   "c_ritmo_ate_20s": 2,
+   "d_regancho_meio": 1,
+   "e_final_fecha_e_seguir": 1
+  },
+  "motivo": "rosto + bilhete + BILHETE Nº 8 em 0,0 s; gancho de 1 frase com objeto pessoal; fato novo a cada cena até 20 s. Meio: duas suspeitas descartadas, sem re-gancho forte aos 40–45 s (o mais perto é a placa 05:00 aos ~45 s). Fim fecha o bilhete com o Nº 1 dela, mas o motivo pra seguir é fraco ('Manda pra...' não gera envios, APRENDIZADOS)."
+ },
+ "notas": {
+  "ideia": {
+   "nota": 8,
+   "itens": {
+    "regra_em_2_frases": "sim",
+    "algo_pessoal": "sim (efetivação + presente da mãe)",
+    "saida_facil": "respondida (cozinha abre às 5h; Rosana e Lino negam)",
+    "1o_quadro": "sim (bilhete saindo do bolso)",
+    "nao_repete": "sim (primeiro emprego; contos anteriores: bolo, carta, festa, piano)"
+   },
+   "defeito": "a mãe ter trabalhado ali sem a Duda saber precisa de 1 frase para não virar furo; resolvido com a ficha 'CONTATO: LÚCIA (MÃE)' e o Lino dizendo 'Vi o nome na sua ficha'."
+  }
+ }
+}

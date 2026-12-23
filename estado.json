@@ -316,7 +316,7 @@
    "obs": "final; registrado pelo Fechamento"
   }
  ],
- "ultimo_estilo": "andar",
+ "ultimo_estilo": "cartela",
  "concluidas": [
   "cidade-sirene",
   "elevador",
@@ -380,10 +380,16 @@
    "resumo": "Mel procura quem toca piano às 22h07 antes da votação que vai proibir; é Dona Celeste (aprendeu aos 79), que assinou contra si mesma; o prédio vota 27 x 18 e ela toca no hall.",
    "media_id": "18222135067345507",
    "publicado": "2026-12-16T17:55:15Z"
+  },
+  {
+   "slug": "os-bilhetes-no-avental",
+   "titulo": "Os Bilhetes no Avental",
+   "data": "2026-12-23",
+   "resumo": "Novata no 1º emprego acha toda manhã um bilhete com dica no avental; é do cozinheiro rabugento, que aprendeu o truque com a mãe dela 25 anos atrás; efetivada na véspera de Natal."
   }
  ],
  "cronograma_semanal": {
-  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12) · 7/12 21:47: plano de ter 8/12 = só Téo 3D 21:52 (sem ficha 2D) · 8/12 21:47: plano de qua 9/12 (conto A Carta da Quarta Série conferido; Apagão P2: a voz vai atrás da Cida, regra nº 4) · 9/12 21:47: plano de qui 10/12 (Linda P4: Davi entra, o bolo do casamento é a receita da Tati; VERDADE x FESTA; P3 0 votos → padrão A) · 10/12 21:47: plano de sex 11/12 (Ponte P4 CONFIA x RIO, P3 0 votos → padrão AMARRA; ESTREIA Trancado no Shopping P1 ESCADA x DUTO, estilo cartela) · 11/12 12h (dono): metade dos horários 2D vira HISTÓRIA DE CIVILIZAÇÃO de uma parte só (entender a civilização ou fugir dela), alternando com as séries a partir de sáb 12/12; nenhuma série nova em partes; séries terminam até 2027-01-08 · 11/12 12h40 (dono): SEGUNDA 17:52 vira TÉO EXPLICA (vídeo explicativo 3D semanal, fora da fábrica) a partir de 14/12; segunda sem post 2D; calendário refeito · 13/12 21:47: plano de seg 14/12 = só TÉO EXPLICA 3D 17:52 (fora da fábrica; sem post 2D e sem ficha); calendário vai até 11/1 (não precisou estender) · 14/12 21:47: plano de ter 15/12 = só Téo 3D 21:52 (fora da fábrica; sem post 2D e sem ficha); calendário vai até seg 11/1 (não precisou estender); 'ativas' atualizado pelo calendário (Teleférico → concluídas) · 15/12 21:47: plano de qua 16/12 = conto 14:52 'O Piano das 22h07' (andar) + 1º E se…? 17:52 'moeda do arranha-céu' (zach-d-films); calendário vai até seg 11/1 (não precisou estender) · 16/12 21:50: plano de qui 17/12 (Apagão P3 FINAL: Seu Lauro mandou o aviso e conhece o Eco do Solar; lanternas às 23h07; amanhecer no pátio; P4–P6 apagadas) · 17/12 21:50: plano de sex 18/12 (Linda P5 FINAL 11:52: P4 sem votos → VERDADE; a Vanessa fala primeiro no microfone, convite para sócia da Confeitaria T&V, META BATIDA com Rose/Kel/Davi; P6 apagada; saldo real R$ 14); 17:52 = Téo Explica (fora da fábrica); calendário vai até seg 11/1 (não precisou estender) · 20/12 21:47: plano de seg 21/12 = só Vlog do Prédio 12:52 + TÉO EXPLICA 3D 17:52 (fora da fábrica; sem post 2D e sem ficha). Sáb 19/12 NÃO SAIU (planejamento de 18/12 não rodou: sem fichas) → Ponte P5 FINAL remarcada para qua 23/12 17:52 e o rodízio civilizacao/e_se/explicativo andou 1 horário (especial de domingo fixo); Linda e Trancado saem de ativas (encerradas 18/12 e 20/12); calendário vai até seg 11/1",
+  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12) · 7/12 21:47: plano de ter 8/12 = só Téo 3D 21:52 (sem ficha 2D) · 8/12 21:47: plano de qua 9/12 (conto A Carta da Quarta Série conferido; Apagão P2: a voz vai atrás da Cida, regra nº 4) · 9/12 21:47: plano de qui 10/12 (Linda P4: Davi entra, o bolo do casamento é a receita da Tati; VERDADE x FESTA; P3 0 votos → padrão A) · 10/12 21:47: plano de sex 11/12 (Ponte P4 CONFIA x RIO, P3 0 votos → padrão AMARRA; ESTREIA Trancado no Shopping P1 ESCADA x DUTO, estilo cartela) · 11/12 12h (dono): metade dos horários 2D vira HISTÓRIA DE CIVILIZAÇÃO de uma parte só (entender a civilização ou fugir dela), alternando com as séries a partir de sáb 12/12; nenhuma série nova em partes; séries terminam até 2027-01-08 · 11/12 12h40 (dono): SEGUNDA 17:52 vira TÉO EXPLICA (vídeo explicativo 3D semanal, fora da fábrica) a partir de 14/12; segunda sem post 2D; calendário refeito · 13/12 21:47: plano de seg 14/12 = só TÉO EXPLICA 3D 17:52 (fora da fábrica; sem post 2D e sem ficha); calendário vai até 11/1 (não precisou estender) · 14/12 21:47: plano de ter 15/12 = só Téo 3D 21:52 (fora da fábrica; sem post 2D e sem ficha); calendário vai até seg 11/1 (não precisou estender); 'ativas' atualizado pelo calendário (Teleférico → concluídas) · 15/12 21:47: plano de qua 16/12 = conto 14:52 'O Piano das 22h07' (andar) + 1º E se…? 17:52 'moeda do arranha-céu' (zach-d-films); calendário vai até seg 11/1 (não precisou estender) · 16/12 21:50: plano de qui 17/12 (Apagão P3 FINAL: Seu Lauro mandou o aviso e conhece o Eco do Solar; lanternas às 23h07; amanhecer no pátio; P4–P6 apagadas) · 17/12 21:50: plano de sex 18/12 (Linda P5 FINAL 11:52: P4 sem votos → VERDADE; a Vanessa fala primeiro no microfone, convite para sócia da Confeitaria T&V, META BATIDA com Rose/Kel/Davi; P6 apagada; saldo real R$ 14); 17:52 = Téo Explica (fora da fábrica); calendário vai até seg 11/1 (não precisou estender) · 20/12 21:47: plano de seg 21/12 = só Vlog do Prédio 12:52 + TÉO EXPLICA 3D 17:52 (fora da fábrica; sem post 2D e sem ficha). Sáb 19/12 NÃO SAIU (planejamento de 18/12 não rodou: sem fichas) → Ponte P5 FINAL remarcada para qua 23/12 17:52 e o rodízio civilizacao/e_se/explicativo andou 1 horário (especial de domingo fixo); Linda e Trancado saem de ativas (encerradas 18/12 e 20/12); calendário vai até seg 11/1 · 22/12 21:50: plano de qua 23/12 (conto 14:52 'Os Bilhetes no Avental', cartela; Ponte P5 FINAL 17:52: P4 0 votos → CONFIA → Final A, P6 apagada); calendário vai até seg 11/1 (não precisou estender)",
   "posts": {
    "seg": [
     "12:52 VLOG DO PRÉDIO (Téo, fora da fábrica, a partir de 14/12; sempre 'link na bio')",
@@ -755,15 +761,18 @@
    },
    "2026-12-23": {
     "14:52": {
-     "historia": "conto",
+     "historia": "os-bilhetes-no-avental",
      "parte": 1,
-     "obs": "conto (criado na véspera)"
+     "obs": "conto (criado na véspera 22/12): primeiro emprego / gentileza que volta",
+     "titulo": "Os Bilhetes no Avental",
+     "ficha": "fabrica/2026-12-23/1452.json"
     },
     "17:52": {
      "historia": "a-ponte-caida",
      "parte": 5,
      "final": true,
-     "obs": "PARTE FINAL RÁPIDA remarcada (não saiu em sáb 19/12 17:52: sem ficha); vai para o próximo horário 2D livre e o rodízio anda (plano de 20/12 21:47)"
+     "obs": "PARTE FINAL RÁPIDA remarcada (não saiu em sáb 19/12 17:52: sem ficha); vai para o próximo horário 2D livre e o rodízio anda (plano de 20/12 21:47)",
+     "ficha": "fabrica/2026-12-23/1752.json"
     }
    },
    "2026-12-24": {

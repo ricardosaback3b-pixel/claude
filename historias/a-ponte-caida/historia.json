@@ -5,7 +5,7 @@
   "genero": "sobrevivência na serra",
   "status": "ativa",
   "narrador": "RAFA",
-  "biblia": "Gênero: sobrevivência na serra, sem sobrenatural. Rafa (narrador, 1ª pessoa, guia de trilha há 8 anos, camisa verde e câmera no pescoço) leva três turistas numa trilha de um dia na Serra do Vento. Na volta, a ponte pênsil sobre o rio cai 10 segundos antes de atravessarem: a corda foi cortada. Do outro lado ficam o carro e o caminho de volta. Sem sinal, escurece, tempestade. Mistério central (resolve na P6): quem cortou a corda e por quê? Personagens e segredos: Dona Célia (aposentada, cabelo grisalho preso, casaco roxo) é geóloga aposentada; viu sinais de deslizamento na encosta do outro lado (rio barrento, formigas subindo, cheiro de terra molhada, rachaduras) e cortou a corda para impedir a travessia; anos atrás ninguém acreditou num aviso dela. Júnior (17, moletom cinza com capuz) filmou sem querer a Célia perto da corda; o vídeo aparece no celular dele mais tarde. Marina (camiseta azul, coque) diz ser médica, mas é jornalista investigando a empresa de turismo do Rafa por ignorar a segurança (pista falsa; ela sabe primeiros socorros). Torceu o tornozelo na P1. Segredo do Rafa: sabia que a ponte estava velha e não avisou a empresa a tempo. Final A (o público confia mais na Célia): o grupo fica do lado de cá, a encosta do outro lado desaba de madrugada levando a trilha e o carro; resgate de helicóptero ao amanhecer; Célia revela tudo e vira heroína; Rafa assume o erro da ponte. Final B (o público desconfia mais): Rafa tenta atravessar pelo rio para buscar ajuda, a encosta começa a desabar, Célia o puxa de volta no último segundo e confessa; todos sobrevivem; a verdade sobre a ponte e a reportagem da Marina vêm à tona. As escolhas de confiar (salvar o grupo junto, ouvir a Célia) somam para o Final A; as de desconfiar/separar somam para o Final B. Parte 1: dilema A buscar o Júnior no escuro (deixa Marina machucada e Célia, possível suspeita) x B ficar e montar abrigo (Júnior sozinho no vale).",
+  "biblia": "Gênero: sobrevivência na serra, sem sobrenatural. Rafa (narrador, 1ª pessoa, guia de trilha há 8 anos, camisa verde e câmera no pescoço) leva três turistas numa trilha de um dia na Serra do Vento. Na volta, a ponte pênsil sobre o rio cai 10 segundos antes de atravessarem: a corda foi cortada. Do outro lado ficam o carro e o caminho de volta. Sem sinal, escurece, tempestade. Mistério central (resolve na P6): quem cortou a corda e por quê? Personagens e segredos: Dona Célia (aposentada, cabelo grisalho preso, casaco roxo) é geóloga aposentada; viu sinais de deslizamento na encosta do outro lado (rio barrento, formigas subindo, cheiro de terra molhada, rachaduras) e cortou a corda para impedir a travessia; anos atrás ninguém acreditou num aviso dela. Júnior (17, moletom cinza com capuz) filmou sem querer a Célia perto da corda; o vídeo aparece no celular dele mais tarde. Marina (camiseta azul, coque) diz ser médica, mas é jornalista investigando a empresa de turismo do Rafa por ignorar a segurança (pista falsa; ela sabe primeiros socorros). Torceu o tornozelo na P1. Segredo do Rafa: sabia que a ponte estava velha e não avisou a empresa a tempo. Final A (o público confia mais na Célia): o grupo fica do lado de cá, a encosta do outro lado desaba de madrugada levando a trilha e o carro; resgate de helicóptero ao amanhecer; Célia revela tudo e vira heroína; Rafa assume o erro da ponte. Final B (o público desconfia mais): Rafa tenta atravessar pelo rio para buscar ajuda, a encosta começa a desabar, Célia o puxa de volta no último segundo e confessa; todos sobrevivem; a verdade sobre a ponte e a reportagem da Marina vêm à tona. As escolhas de confiar (salvar o grupo junto, ouvir a Célia) somam para o Final A; as de desconfiar/separar somam para o Final B. Parte 1: dilema A buscar o Júnior no escuro (deixa Marina machucada e Célia, possível suspeita) x B ficar e montar abrigo (Júnior sozinho no vale). Parte 4: 0 votos → padrão CONFIA (soltar a Célia e subir até o sinal) → Final A. Parte 5 = FINAL (dono 11/12): Final A com final feliz; P6 não existe.",
   "personagens": {
     "RAFA": {
       "nome": "Rafa",
@@ -1602,11 +1602,12 @@
     },
     {
       "n": 5,
-      "status": "a_escrever"
-    },
-    {
-      "n": 6,
-      "status": "a_escrever"
+      "status": "planejada",
+      "final": true,
+      "ficha": "fabrica/2026-12-23/1752.json",
+      "versao_padrao": "unica",
+      "resumo": "PARTE FINAL (P4 sem votos → padrão CONFIA): Rafa solta a Dona Célia e todos sobem os 200 m até a barra de sinal; a encosta do outro lado desaba e leva a trilha e o carro; a Célia conta o aviso de anos atrás que ninguém ouviu; o Júnior manda a localização; helicóptero ao amanhecer; Célia heroína, Rafa assume o erro da ponte, Marina publica a reportagem com a ajuda do Rafa.",
+      "cover_text": "A Ponte Caída · Parte 5 · FINAL"
     }
   ],
   "personagens_travados": {
@@ -1651,7 +1652,8 @@
     "desde": "P2 (3/12)",
     "p2": "19:40·31% → 20:34·9%",
     "p3": "A: 20:36·9% → 20:58·6% · B (calou, noite avançou): 23:04·9% → 23:28·6%",
-    "p4": "A: 21:04·6% → 21:31·3% · B (subindo, a lanterna morre): 21:04·6% → 21:31·0%"
+    "p4": "A: 21:04·6% → 21:31·3% · B (subindo, a lanterna morre): 21:04·6% → 21:31·0%",
+    "p5": "21:33·3% → 21:40·LANTERNA 0% → 23:58·ENCOSTA CAIU → 05:42·HELICÓPTERO (fim da série)"
   },
   "votacao_por_palavra": {
     "desde": "P2 (3/12)",
@@ -1667,7 +1669,9 @@
     "p4": {
       "A": "CONFIA",
       "B": "RIO"
-    }
+    },
+    "p5": "sem votação (parte final)"
   },
-  "arco_seguinte": "P4 (sex 11/12 11:52): consequência de AMARRA/SOBE; deslizamento começa (alarme do carro, tremor 38 s); Marina e Rafa se acertam; CONFIA x RIO. P5 (seg 14/12): madrugada, a encosta cai (trilha/carro do outro lado) e a Célia conta do aviso que ninguém ouviu anos atrás. P6 (sáb 19/12) FINAL FELIZ: helicóptero ao amanhecer; Célia heroína; Rafa assume o erro da ponte; Marina publica a reportagem com o Rafa ajudando."
+  "arco_seguinte": "Série encerrada na P5 FINAL (qua 23/12 17:52; remarcada de sáb 19/12, que não saiu). P6 apagada (dono 11/12: parte final rápida).",
+  "parte_final": 5
 }

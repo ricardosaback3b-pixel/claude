@@ -21,3 +21,4 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - 22/12/2026 · "Menos um fio" não deixava claro se era bom ou ruim. → Dizer o resultado na fala: "Errei, perdi um fio".
 - 22/12/2026 · "Pra sempre" que se desfaz com uma frase vira furo. → Atribuir a crença a alguém, mas sem citar objeto que ainda não apareceu: "a placa diz" confundiu o revisor; "pra sempre, dizem" resolve.
 - 22/12/2026 · No exemplo do morador, só se entendeu na frase seguinte que a corda dele tinha arrebentado. → Dizer a consequência na mesma frase do exemplo.
+- 22/12/2026 · Parte final 2D: "fecho + Fim. + convite" não cabe em 12 palavras e gasta 2 das 22 cenas. → Reservar as 2 últimas cenas desde o começo; o fecho repete uma fala da Parte 1.

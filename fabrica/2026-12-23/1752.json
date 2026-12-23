@@ -1,0 +1,793 @@
+{
+ "data": "2026-12-23",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "criado_em": "2026-12-23T00:55:00Z",
+ "criado_por": "Fábrica 1 · Planejar (22/12 21:50)",
+ "horario": "17:52",
+ "historia": "a-ponte-caida",
+ "titulo": "A Ponte Caída",
+ "parte": 5,
+ "tipo": "votacao",
+ "formato": "serie",
+ "votacao": false,
+ "final": true,
+ "estilo": "cartela",
+ "versao_padrao": "unica",
+ "instrucoes_estacoes": "PARTE FINAL RÁPIDA: Produção, Controle de qualidade e Publicação seguem a seção 'Partes finais rápidas das séries' do AGENTE.md POR CIMA dos textos das tarefas (sem votação nova; NADA de 'Comenta PARTE N+1' nem próxima parte; última frase = fecho + Fim. + convite a seguir; capa Parte N · FINAL)",
+ "observacao": "PARTE FINAL RÁPIDA remarcada (sáb 19/12 17:52 não saiu: sem ficha). P4 publicada 11/12 (media 18657162016052208) → esta é a seguinte. P4 teve 0 votos registrados (leituras do Windsor pausadas desde 21/12) → padrão A = CONFIA → Final A da bíblia. P6 apagada de historia.json; parte_final = 5.",
+ "placar_parcial": "P4: 0 votos registrados → padrão CONFIA. V6: só o fato da escolha, sem %.",
+ "comentario_destaque": null,
+ "faixa_final": true,
+ "v14": "faixa O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO nos 2,5 s antes do cartão FIM (sem balão: comentarios_destaque.json sem chave 2026-12-23|1752)",
+ "versoes": {
+  "unica": {
+   "resumo": "Rafa solta a Dona Célia, o grupo sobe até o sinal, a encosta do outro lado leva a trilha e o carro, o Júnior manda a localização e o helicóptero chega às 5h42: Célia heroína, Rafa assume a ponte e Marina publica a reportagem com ele.",
+   "capa_texto": "A Ponte Caída · Parte 5 · FINAL",
+   "cover_text": "Parte 5 · FINAL",
+   "legenda": "FINAL: a Dona Célia cortou a ponte para salvar todo mundo. 🌉🚁\nA Ponte Caída · Parte 5 · FINAL\nVocês escolheram CONFIAR. E confiar salvou o grupo.\n\nVocê teria soltado a Dona Célia?\n\nManda pra quem acompanhou a Ponte desde a Parte 1.\nSegue @mundoemhistorias pras histórias novas. Começa da Parte 1 no perfil.\n\n#historiaanimada #suspense #sobrevivencia #finalfeliz #historiaempartes",
+   "palavras": 172,
+   "cenas": 22,
+   "duracao_estimada": "~61 s (soma das cenas; fala 54 s a 3,2 palavras/s; ANTERIORMENTE 3,6 s)",
+   "cinco_perguntas": {
+    "regra": "Sem ponte e sem sinal, só existe 1 barra de sinal no alto, a 200 m, e a encosta do outro lado está andando.",
+    "o_que_perde": "O grupo inteiro: Júnior, Marina machucada e a própria Célia.",
+    "pergunta_do_fim": "Confiar em quem cortou a ponte salva ou mata?",
+    "virada": "A encosta do outro lado desaba e leva a trilha e o carro: o corte da Célia foi o que salvou todos.",
+    "saida_facil": "Atravessar o rio até o carro: o rio subiu +1 m e a encosta caiu exatamente lá; a lanterna morreu, então só a voz da Célia guia."
+   },
+   "pre_roteiro": [
+    {
+     "n": 1,
+     "seg": 3.5,
+     "plano": "close",
+     "bg": "floresta_noite",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true
+     },
+     "cam": "zoom_tremido",
+     "chars": [
+      {
+       "ref": "RAFA",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "arregalado",
+       "brows": "preocupado",
+       "mouth": "o"
+      }
+     ],
+     "text": "Eu soltei quem cortou a ponte. E agora ela vai na *frente*.",
+     "etiquetas": [
+      {
+       "texto": "CORDA · DESAMARRADA",
+       "cor": [
+        200,
+        20,
+        40
+       ],
+       "y": 1450
+      }
+     ],
+     "hook": true,
+     "cover": true,
+     "banner": {
+      "remetente": "CELULAR DO JÚNIOR · 21:32",
+      "titulo": "1 BARRA · 200 m",
+      "instrucao": "Subam agora. Todos juntos.",
+      "cor": [
+       200,
+       20,
+       40
+      ]
+     },
+     "nota": "R1: banner da própria história (celular do Júnior), fictício; rosto do Rafa em close em 0,0 s; fala em 0,0 s"
+    },
+    {
+     "n": 2,
+     "seg": 1.2,
+     "plano": "objeto",
+     "bg": "ponte",
+     "bg_params": {
+      "hora": "noite",
+      "quebrada": true,
+      "neblina": true
+     },
+     "cam": "zoom_forte",
+     "text": "A Dona Célia cortou a corda.",
+     "etiquetas": [
+      {
+       "texto": "CORDA · CORTADA",
+       "cor": [
+        200,
+        20,
+        40
+       ],
+       "y": 1100
+      }
+     ],
+     "anteriormente": true
+    },
+    {
+     "n": 3,
+     "seg": 1.2,
+     "plano": "objeto",
+     "bg": "escuro",
+     "bg_params": {},
+     "cam": "in",
+     "text": "O chão tremeu trinta e oito segundos.",
+     "prop": {
+      "type": "celular",
+      "title": "RELÓGIO DA CÉLIA · 21:22",
+      "lines": [
+       "Chuva: 71 mm",
+       "!Tremor: 38 s"
+      ]
+     },
+     "anteriormente": true
+    },
+    {
+     "n": 4,
+     "seg": 1.2,
+     "plano": "reação",
+     "bg": "floresta_noite",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true
+     },
+     "cam": "pan_r",
+     "chars": [
+      {
+       "ref": "CELIA",
+       "x": 0.3,
+       "scale": 0.95,
+       "mouth": "triste"
+      },
+      {
+       "ref": "RAFA",
+       "x": 0.72,
+       "scale": 0.95,
+       "flip": true
+      }
+     ],
+     "text": "Vocês escolheram *confiar*.",
+     "anteriormente": true,
+     "v6": "P4 teve 0 votos (<5): só o fato da escolha, sem % nem contagem"
+    },
+    {
+     "n": 5,
+     "seg": 2.5,
+     "plano": "close",
+     "bg": "floresta_noite",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true
+     },
+     "cam": "zoom_rosto",
+     "chars": [
+      {
+       "ref": "CELIA",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "normal",
+       "brows": "bravo",
+       "mouth": "o"
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "CELIA",
+       "texto": "Sobe. Todo mundo junto. *Agora*."
+      }
+     ],
+     "etiquetas": [
+      {
+       "texto": "MÃOS · SOLTAS",
+       "cor": [
+        40,
+        140,
+        70
+       ],
+       "y": 1350
+      }
+     ],
+     "placar": "21:33 · LANTERNA 3%",
+     "fato_novo": "Célia solta, guiando o grupo morro acima"
+    },
+    {
+     "n": 6,
+     "seg": 4.0,
+     "plano": "aberto",
+     "bg": "floresta_noite",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true
+     },
+     "cam": "pan_l",
+     "chars": [
+      {
+       "ref": "MARINA",
+       "x": 0.3,
+       "scale": 0.95,
+       "brows": "preocupado",
+       "mouth": "triste"
+      },
+      {
+       "ref": "JUNIOR",
+       "x": 0.72,
+       "scale": 0.95,
+       "mouth": "o",
+       "flip": true
+      }
+     ],
+     "text": "A Marina nas minhas costas. O Júnior, de um tênis *só*.",
+     "etiquetas": [
+      {
+       "texto": "MARINA · TORNOZELO TORCIDO",
+       "cor": [
+        30,
+        90,
+        200
+       ],
+       "x": 300,
+       "y": 300
+      },
+      {
+       "texto": "JÚNIOR · 1 TÊNIS SÓ",
+       "x": 760,
+       "y": 1400
+      }
+     ],
+     "placar": "21:36 · LANTERNA 2%",
+     "nota_visual": "os dois citados aparecem (o Rafa narra fora de quadro); Marina com o pé erguido"
+    },
+    {
+     "n": 7,
+     "seg": 3,
+     "plano": "objeto",
+     "bg": "escuro",
+     "bg_params": {},
+     "cam": "shake",
+     "text": "Às nove e quarenta, a lanterna morreu. Escuro *total*.",
+     "prop": {
+      "type": "placa",
+      "title": "LANTERNA 0%"
+     },
+     "placar": "21:40 · LANTERNA 0%",
+     "tensao": true
+    },
+    {
+     "n": 8,
+     "seg": 3.5,
+     "plano": "objeto",
+     "bg": "floresta_noite",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true,
+      "neblina": true
+     },
+     "cam": "zoom_forte",
+     "text": "Duzentos metros acima, o celular do Júnior achou a *barra*.",
+     "prop": {
+      "type": "celular",
+      "title": "CELULAR DO JÚNIOR · 3%",
+      "lines": [
+       "Sinal: 1 barra",
+       "Enviando localização..."
+      ]
+     },
+     "placar": "22:51 · LANTERNA 0%"
+    },
+    {
+     "n": 9,
+     "seg": 3.0,
+     "plano": "close",
+     "bg": "floresta_noite",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true
+     },
+     "cam": "zoom_rosto",
+     "chars": [
+      {
+       "ref": "JUNIOR",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "arregalado",
+       "brows": "surpreso",
+       "mouth": "o"
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "JUNIOR",
+       "texto": "Mandei! A localização *foi*!"
+      }
+     ],
+     "etiquetas": [
+      {
+       "texto": "LOCALIZAÇÃO · ENVIADA ✓",
+       "cor": [
+        40,
+        140,
+        70
+       ],
+       "y": 1350
+      }
+     ],
+     "placar": "22:52 · LANTERNA 0%"
+    },
+    {
+     "n": 10,
+     "seg": 3,
+     "plano": "aberto",
+     "bg": "rio",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true
+     },
+     "cam": "pan_r",
+     "text": "Uma hora depois, lá embaixo, o rio parou de *roncar*.",
+     "etiquetas": [
+      {
+       "texto": "RIO · SILÊNCIO",
+       "cor": [
+        200,
+        20,
+        40
+       ],
+       "y": 1250
+      }
+     ],
+     "placar": "23:49 · LANTERNA 0%",
+     "sinal_errado": 1,
+     "tensao": true
+    },
+    {
+     "n": 11,
+     "seg": 3,
+     "plano": "objeto",
+     "bg": "floresta_noite",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true
+     },
+     "cam": "in",
+     "text": "As formigas subiram pelos nossos pés. Morro acima. *Todas*.",
+     "etiquetas": [
+      {
+       "texto": "FORMIGAS ↑ MORRO ACIMA",
+       "cor": [
+        200,
+        20,
+        40
+       ],
+       "y": 1300
+      }
+     ],
+     "placar": "23:52 · LANTERNA 0%",
+     "sinal_errado": 2
+    },
+    {
+     "n": 12,
+     "seg": 2.5,
+     "plano": "close",
+     "bg": "floresta_noite",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true
+     },
+     "cam": "zoom_tremido",
+     "chars": [
+      {
+       "ref": "CELIA",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "arregalado",
+       "brows": "preocupado",
+       "mouth": "o"
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "CELIA",
+       "texto": "Agora. *Segurem firme*."
+      }
+     ],
+     "etiquetas": [
+      {
+       "texto": "RELÓGIO DA CÉLIA · !TREMOR",
+       "cor": [
+        200,
+        20,
+        40
+       ],
+       "y": 1350
+      }
+     ],
+     "placar": "23:57 · LANTERNA 0%",
+     "sinal_errado": 3,
+     "tensao": true
+    },
+    {
+     "n": 13,
+     "seg": 3,
+     "plano": "aberto",
+     "bg": "ponte",
+     "bg_params": {
+      "hora": "noite",
+      "quebrada": true,
+      "chuva": true,
+      "alerta": true
+     },
+     "cam": "shake",
+     "text": "Meia-noite menos dois. A encosta do outro lado desceu *inteira*.",
+     "etiquetas": [
+      {
+       "texto": "ENCOSTA · OUTRO LADO",
+       "cor": [
+        200,
+        20,
+        40
+       ],
+       "y": 1200
+      }
+     ],
+     "placar": "23:58 · ENCOSTA CAIU",
+     "tensao": true,
+     "tint": [
+      150,
+      40,
+      30
+     ]
+    },
+    {
+     "n": 14,
+     "seg": 3.5,
+     "plano": "reação",
+     "bg": "floresta_noite",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true
+     },
+     "cam": "zoom_tremido",
+     "chars": [
+      {
+       "ref": "JUNIOR",
+       "x": 0.3,
+       "scale": 0.95,
+       "eyes": "arregalado",
+       "mouth": "o"
+      },
+      {
+       "ref": "CELIA",
+       "x": 0.72,
+       "scale": 0.95,
+       "brows": "bravo",
+       "flip": true
+      }
+     ],
+     "text": "O Júnior escorregou. A Dona Célia segurou ele pelo *capuz*.",
+     "etiquetas": [
+      {
+       "texto": "JÚNIOR",
+       "cor": [
+        200,
+        20,
+        40
+       ],
+       "y": 300
+      },
+      {
+       "texto": "CAPUZ",
+       "y": 1350
+      }
+     ],
+     "placar": "23:58 · ENCOSTA CAIU",
+     "tensao": true,
+     "r4": "o perigo atinge o Júnior, nomeado na etiqueta"
+    },
+    {
+     "n": 15,
+     "seg": 1.5,
+     "plano": "objeto",
+     "bg": "rio",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true,
+      "neblina": true
+     },
+     "cam": "zoom_forte",
+     "text": "Levou a *trilha*.",
+     "etiquetas": [
+      {
+       "texto": "TRILHA · SUMIU",
+       "cor": [
+        200,
+        20,
+        40
+       ],
+       "y": 1200
+      }
+     ],
+     "placar": "23:58 · ENCOSTA CAIU",
+     "martelo": true
+    },
+    {
+     "n": 16,
+     "seg": 1.5,
+     "plano": "objeto",
+     "bg": "estrada",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true,
+      "texto": "SERRA DO VENTO"
+     },
+     "cam": "shake",
+     "text": "E o meu *carro*.",
+     "etiquetas": [
+      {
+       "texto": "CARRO DO RAFA · LEVADO",
+       "cor": [
+        200,
+        20,
+        40
+       ],
+       "y": 1200
+      }
+     ],
+     "placar": "23:59 · ENCOSTA CAIU",
+     "martelo": true
+    },
+    {
+     "n": 17,
+     "seg": 3.5,
+     "plano": "objeto",
+     "bg": "floresta_noite",
+     "bg_params": {
+      "hora": "noite",
+      "chuva": true
+     },
+     "cam": "pan_l",
+     "text": "Anos atrás, ela avisou de outra encosta. Ninguém *ouviu*.",
+     "prop": {
+      "type": "carta",
+      "title": "AVISO DA GEÓLOGA CÉLIA",
+      "lines": [
+       "Encosta vai ceder.",
+       "Fechem a trilha.",
+       "!ARQUIVADO · ninguém ouviu"
+      ]
+     },
+     "placar": "00:20 · LANTERNA 0%"
+    },
+    {
+     "n": 18,
+     "seg": 3.0,
+     "plano": "close",
+     "bg": "floresta_noite",
+     "bg_params": {
+      "hora": "noite",
+      "neblina": true
+     },
+     "cam": "zoom_rosto",
+     "chars": [
+      {
+       "ref": "CELIA",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "normal",
+       "brows": "neutro",
+       "mouth": "triste"
+      }
+     ],
+     "linhas": [
+      {
+       "voz": "CELIA",
+       "texto": "Dessa vez, eu cortei a *corda*."
+      }
+     ],
+     "placar": "00:21 · LANTERNA 0%"
+    },
+    {
+     "n": 19,
+     "seg": 3,
+     "plano": "aberto",
+     "bg": "rio",
+     "bg_params": {
+      "hora": "amanhecer",
+      "neblina": true
+     },
+     "cam": "out",
+     "chars": [
+      {
+       "ref": "RAFA",
+       "x": 0.3,
+       "scale": 0.95,
+       "eyes": "arregalado"
+      },
+      {
+       "ref": "JUNIOR",
+       "x": 0.72,
+       "scale": 0.95,
+       "mouth": "o",
+       "flip": true
+      }
+     ],
+     "text": "Às cinco e quarenta e dois, o barulho de um *helicóptero*.",
+     "etiquetas": [
+      {
+       "texto": "RESGATE ↑",
+       "cor": [
+        40,
+        140,
+        70
+       ],
+       "y": 280
+      }
+     ],
+     "placar": "05:42 · HELICÓPTERO",
+     "martelo": false
+    },
+    {
+     "n": 20,
+     "seg": 3.5,
+     "plano": "objeto",
+     "bg": "rua_amanhecer",
+     "bg_params": {
+      "sign": "SERRA DO VENTO",
+      "hora": "amanhecer"
+     },
+     "cam": "in",
+     "text": "Eu assumi o erro da ponte velha. A Marina publicou tudo, *comigo*.",
+     "prop": {
+      "type": "celular",
+      "title": "REPORTAGEM · por Marina",
+      "lines": [
+       "Geóloga salva grupo na Serra do Vento",
+       "Guia assume: laudo da ponte VENCIDO",
+       "+com a ajuda do guia Rafa"
+      ]
+     },
+     "placar": "05:42 · HELICÓPTERO",
+     "nota_v1": "caderno da Marina 'O guia ficou.' pode entrar como etiqueta pequena"
+    },
+    {
+     "n": 21,
+     "seg": 4,
+     "plano": "aberto",
+     "bg": "rio",
+     "bg_params": {
+      "hora": "amanhecer"
+     },
+     "cam": "zoom_rosto",
+     "chars": [
+      {
+       "ref": "CELIA",
+       "x": 0.3,
+       "scale": 0.95,
+       "eyes": "fechado"
+      },
+      {
+       "ref": "RAFA",
+       "x": 0.72,
+       "scale": 0.95,
+       "flip": true
+      }
+     ],
+     "text": "A Célia tinha razão: ponte que cai pode ser *sorte*. Fim.",
+     "etiquetas": [
+      {
+       "texto": "DONA CÉLIA · HEROÍNA",
+       "cor": [
+        230,
+        170,
+        20
+       ],
+       "y": 300
+      },
+      {
+       "texto": "@mundoemhistorias · histórias novas",
+       "y": 1400
+      }
+     ],
+     "placar": "05:42 · HELICÓPTERO",
+     "martelo": true,
+     "callback": "P1 cena 10: 'às vezes, uma ponte que cai é sorte'"
+    },
+    {
+     "n": 22,
+     "seg": 3,
+     "plano": "close",
+     "bg": "rio",
+     "bg_params": {
+      "hora": "amanhecer"
+     },
+     "cam": "out",
+     "chars": [
+      {
+       "ref": "JUNIOR",
+       "x": 0.5,
+       "scale": 0.95,
+       "eyes": "normal",
+       "brows": "neutro"
+      }
+     ],
+     "text": "Segue o @mundoemhistorias pras histórias *novas*.",
+     "etiquetas": [
+      {
+       "texto": "@mundoemhistorias",
+       "cor": [
+        230,
+        170,
+        20
+       ],
+       "y": 1400
+      }
+     ],
+     "placar": "05:42 · HELICÓPTERO",
+     "final": true,
+     "tts": "ler '@mundoemhistorias' como 'arroba mundo em histórias'",
+     "nota_visual": "Júnior sorrindo de um tênis só, sol nascendo; faixa V14 nos 2,5 s antes do fim"
+    }
+   ]
+  }
+ },
+ "problemas": [],
+ "regras_virais": {
+  "1": "cena 1: 'Eu soltei quem cortou a ponte' + banner 1 BARRA · 200 m; 1ª cena nova (5) já com fato novo (Célia solta, na frente)",
+  "2": "sem currículo; todos já conhecidos",
+  "3": "cada cena até 15 s traz fato novo (mãos soltas, Marina nas costas, lanterna 0%); narração ≤12 palavras",
+  "4": "placar V2 em 18 cenas: 21:33·3% → 21:40·0% → 23:58 ENCOSTA CAIU → 05:42 HELICÓPTERO",
+  "5": "celular do Júnior (barra/localização), relógio da Célia, aviso arquivado, reportagem no celular",
+  "6": "virada com quem sabe mais (Célia e o aviso antigo); acima dela vale o final feliz da parte final",
+  "7": "substituída pela regra das partes finais: 'Fim.' + convite a seguir; sem 'Comenta PARTE 6'",
+  "8": "legenda com FINAL na 1ª linha + 'Manda pra quem acompanhou a Ponte'",
+  "9": "série em andamento: mantém 1ª pessoa do Rafa"
+ },
+ "estilo_v1_v7": {
+  "V1": "ok: cada fato com objeto/etiqueta (corda desamarrada, MÃOS SOLTAS, 1 TÊNIS, LANTERNA 0%, celular 1 barra, LOCALIZAÇÃO ENVIADA, RIO SILÊNCIO, FORMIGAS ↑, RELÓGIO !TREMOR, TRILHA SUMIU, CARRO LEVADO, carta do aviso, reportagem)",
+  "V2": "ok: placar 'HH:MM · LANTERNA N%' em todas as cenas de 5 a 22, fora da cena 1 e do ANTERIORMENTE",
+  "V3": "ok: 3 sinais antes da queda (rio calou 11, formigas 12, relógio da Célia 13); martelos 'Levou a trilha.' / 'E o meu carro.' (16–17) e '...sorte. Fim.' (20)",
+  "V4": "ok: Júnior de um tênis só desde a P2; Célia segura ele pelo capuz",
+  "V5": "não se aplica (sem votação); vulnerabilidade da Célia na cena 19 'Dessa vez, eu cortei a corda'",
+  "V6": "ok: cena 4 'Vocês escolheram confiar.' sem % (P4 com 0 votos)",
+  "V7": "não se aplica (parte final, sem votação)"
+ },
+ "anteriormente": {
+  "cenas": [
+   2,
+   3,
+   4
+  ],
+  "filtro": "sépia/desaturado + faixa ANTERIORMENTE (anteriormente: true)",
+  "duracao": "3,6 s (1,2 s cada)",
+  "v6": "só o fato da escolha 'Vocês escolheram confiar', sem % (0 votos na P4)"
+ },
+ "contexto_antes_do_pedido": "sem pedido; só convite a seguir em ~58 s de 61 s",
+ "nota_viral": {
+  "nota": 8,
+  "itens": {
+   "a_parada_do_dedo": 2,
+   "b_gancho_1_frase": 2,
+   "c_ritmo_ate_20s": 2,
+   "d_regancho_meio": 2,
+   "e_final_fecha_e_seguir": 0
+  },
+  "motivo": "rosto do Rafa + banner 1 BARRA · 200 m + fala em 0,0 s; gancho de 1 frase com a decisão que a P4 deixou; recap curto de 3,6 s; 3 sinais empilhados e queda da encosta perto de 40 s (re-gancho). Final fecha a frase da P1 ('ponte que cai é sorte'), mas a série acaba e o motivo para seguir é genérico; e partes 2+ de série 2D ficam em 86–316 views (APRENDIZADOS)."
+ },
+ "notas": {
+  "ideia": {
+   "nota": 8,
+   "itens": {
+    "regra_em_2_frases": "sim",
+    "algo_pessoal": "sim (grupo inteiro; Rafa e o erro da ponte)",
+    "saida_facil": "respondida (rio +1 m e a encosta caindo do lado do carro)",
+    "1o_quadro": "sim (Rafa com a corda desamarrada + banner)",
+    "nao_repete": "sim (fecha a bíblia, Final A)"
+   },
+   "defeito": "série 2D na Parte 5: formato que a conta mostra fraco (86–316 views); não é defeito da ficha."
+  }
+ },
+ "coerencia": "Nomes, sprites e vozes travados; placar continua de 21:31·3% (P4 A); Marina tornozelo (P1); Júnior sem um tênis (P2); relógio da Célia (P3/P4); 1 barra a 200 m (P4); alarme do carro (P4) vira o carro levado; caderno 'O guia ficou' (P4) → reportagem com o Rafa; frase da Célia na P1 'ponte que cai é sorte' fecha a série."
+}

@@ -630,7 +630,21 @@
         "problemas": "ElevenLabs recusou o gancho (erro do servidor), saiu na voz do Téo; 'Oi, Téo' da Bia sai meio 'Oi, Teu'; a cena da janelinha preta e a da porta são as mais escuras"
       },
       "media_id": "18126494390095291",
-      "postado_em": "2026-12-22T21:55-03:00"
+      "postado_em": "2026-12-22T21:55-03:00",
+      "youtube": {
+        "id": "piqvQT7ymvc",
+        "url": "https://www.youtube.com/watch?v=piqvQT7ymvc",
+        "status": "publicado",
+        "postado_em": "2026-12-22T21:56-03:00"
+      },
+      "tiktok": {
+        "id": null,
+        "metricool_id": 481547388,
+        "status": "agendado",
+        "privacidade": "publico",
+        "postado_em": "2026-12-22T21:58-03:00",
+        "video": "videos/teo3d/toque-de-silencio-p2-tiktok.mp4"
+      }
     }
   ],
   "vozes": {

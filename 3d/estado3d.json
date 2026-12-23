@@ -1,9 +1,33 @@
 {
-  "_equipe": "LEIA PRIMEIRO (dono, 22/12/2026): esta sessão é um especialista fixo da equipe. Veja quem é você em EQUIPE.md, seção 1; leia .claude/agents/<agente>.md e rode python3 tools/regras.py <agente>. Prova de que fez isso: comece a mensagem do commit com o seu nome entre colchetes, ex.: [publicador] ou [comentarios]. O texto da tarefa continua valendo.",
-  "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
-  "historia_atual": "minutos-de-recreio",
+  "_equipe": "LEIA PRIMEIRO (dono, 22/12/2026): esta sessão é um especialista fixo da equipe. Veja quem é você em EQUIPE.md, seção 1; leia .claude/agents/<agente>.md e rode python3 tools/regras.py <agente>. Prova de que fez isso: comece a mensagem do commit com o seu nome entre colchetes, ex.: [publicador] ou [comentarios]. O texto da tarefa continua valendo. DIAS NOVOS DO TÉO 3D (dono, 23/12/2026: \"Faça o que acha melhor para viralizar. O agente certo tem toda a autorização para mudar o que precisa. Requisito: tem que ter o Téo\"): SEGUNDA, terça, quinta, SEXTA e domingo, 21:52. Segunda e sexta são dias normais de Téo 3D (produzir 15:23, publicar 21:52, nas 3 redes), mesmo onde o texto da tarefa ainda diz só \"terça, quinta e domingo\". O Téo Explica e o vlog do Prédio estão pausados.",
+  "formato": "historia_completa: 55 a 70 s, final feliz (desde 25/12/2026; antes 90-150 s). Partes de série: ver serie_especial.",
+  "historia_atual": "cubo-das-salas",
   "titulo": "",
   "fila_historias": [
+    {
+      "slug": "cubo-das-salas",
+      "modelo": "2",
+      "ideia_de": "Cubo",
+      "doc": "3d/historias/fila/filmes-modelo2.md"
+    },
+    {
+      "slug": "espirro-que-troca",
+      "modelo": "1",
+      "ideia_de": "original",
+      "doc": "3d/historias/fila/comedia-modelo1.md"
+    },
+    {
+      "slug": "cidade-sem-cor",
+      "modelo": "2",
+      "ideia_de": "O Doador de Memórias",
+      "doc": "3d/historias/fila/filmes-modelo2.md"
+    },
+    {
+      "slug": "vila-da-cerca",
+      "modelo": "2",
+      "ideia_de": "A Vila",
+      "doc": "3d/historias/fila/filmes-modelo2.md"
+    },
     {
       "slug": "minutos-de-recreio",
       "modelo": "2",
@@ -20,24 +44,6 @@
       "slug": "cidade-das-cameras",
       "modelo": "2",
       "ideia_de": "O Show de Truman",
-      "doc": "3d/historias/fila/filmes-modelo2.md"
-    },
-    {
-      "slug": "vila-da-cerca",
-      "modelo": "2",
-      "ideia_de": "A Vila",
-      "doc": "3d/historias/fila/filmes-modelo2.md"
-    },
-    {
-      "slug": "cubo-das-salas",
-      "modelo": "2",
-      "ideia_de": "Cubo",
-      "doc": "3d/historias/fila/filmes-modelo2.md"
-    },
-    {
-      "slug": "cidade-sem-cor",
-      "modelo": "2",
-      "ideia_de": "O Doador de Memórias",
       "doc": "3d/historias/fila/filmes-modelo2.md"
     }
   ],
@@ -815,7 +821,9 @@
     "2026-12-17": "2",
     "2026-12-20": "2",
     "2026-12-22": "2",
-    "2026-12-24": "2"
+    "2026-12-24": "2",
+    "2026-12-25": "2",
+    "2026-12-28": "1"
   },
   "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1).",
   "regra_filmes": "Dono 8/12: histórias do Modelo 2 baseadas em filmes tensos (como O Poço), mudando a história; regras em 3d/historias/fila/filmes-modelo2.md",
@@ -859,6 +867,14 @@
       "slug": "toque-de-silencio-p3",
       "titulo": "Nessa cidade, o silêncio tinha um segredo",
       "travado": "SÉRIE Toque de Silêncio (dono 18/12/2026 19h06, na conversa: \"Pode fazer outra série. Deixe tudo certo para publicar, fazer, planejar tudo nas tarefas\"); roteiro em 3d/historias/toque-de-silencio.md; não mudar. Cartaz EM BREVE desta parte: python3 tools/cartaz3d.py embreve videos/teo3d/<slug>-embreve-<AAAA-MM-DD>.jpg \"\" \"<DD/MM> · 21h52\" --serie \"Toque de Silêncio\" --parte \"3/3\" (série: só nome + PARTE N, sem subtítulo). DONO 20/12/2026 23h56: cartaz EM BREVE no MESMO ESTILO do ESTREOU (cena real do vídeo dentro do card + faixa amarela) e \"nome da série em tudo\" (capa, cartaz e ESTREOU iguais). Acrescente --foto <quadro.jpg>, com quadro.jpg tirado da PARTE 2 (ffmpeg -ss <seg> -i videos/teo3d/toque-de-silencio-p2.mp4 -frames:v 1 quadro.jpg; Téo de frente e expressivo, confira com Read); nunca a ficha do Téo antigo. Capa do vídeo: python3 tools/cartaz3d.py capa videos/teo3d/<slug>-capa.jpg <still limpo da capa> --serie \"Toque de Silêncio\" --parte \"3/3\"."
+    },
+    "2026-12-25": {
+      "slug": "cubo-das-salas",
+      "titulo": "Nessa cidade, as salas trocam de lugar"
+    },
+    "2026-12-28": {
+      "slug": "espirro-que-troca",
+      "titulo": "Nessa cidade, todo espirro te troca de lugar"
     }
   },
   "regra_titulo_travado": "Dono 10/12/2026: o cartaz EM BREVE do Téo 3D NUNCA sai só com 'NOVA HISTÓRIA DO TÉO'; tem que ter o título da história. O título de cada dia fica em titulo_por_data[AAAA-MM-DD] = {slug, titulo}. Quem chegar primeiro (o cartaz EM BREVE de manhã) escolhe a história (historia_atual se ainda não publicada; senão a 1ª de fila_historias, respeitando modelo_por_data) e escreve o título 'Nessa cidade, ...' (até ~45 caracteres, sem nome de filme). Depois disso a história e o título ficam TRAVADOS: a produção das 15:23 usa exatamente esse slug e esse título na capa, na legenda e no vídeo.",
@@ -1084,7 +1100,7 @@
       }
     }
   ],
-  "explicativo_regra": "TÉO EXPLICA (dono 11/12): segunda 17:52, regras E1–E10 de 3d/ESTILO.md; música do dono em assets/musica/explicativo.* (até chegar, piano). Registre cada um aqui: {slug, titulo, data, tema, status, video, capa, legenda, media_id, tiktok}.",
+  "explicativo_regra": "PAUSADO em 23/12/2026 (3 de 3 ficaram entre 127 e 252 views). Não produzir. TÉO EXPLICA (dono 11/12): segunda 17:52, regras E1–E10 de 3d/ESTILO.md; música do dono em assets/musica/explicativo.* (até chegar, piano). Registre cada um aqui: {slug, titulo, data, tema, status, video, capa, legenda, media_id, tiktok}.",
   "especiais": [
     {
       "slug": "predio-claude",

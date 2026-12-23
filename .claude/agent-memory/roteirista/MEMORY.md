@@ -14,6 +14,7 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - Vlog de segunda é história dentro do prédio, com "link na bio" só no fim. (14/12)
 - Série se chama só pelo nome dela + Parte N. (16/12)
 - Gíria e meme em história leve; em história séria, não. (30/11)
+- Téo Explica e vlog pausados. Téo 3D de uma parte: 55 a 70 s; segunda comédia, sexta tensa ou herói. (23/12)
 
 ## Lições
 - 14/12/2026 · "A nota decide o vagão": o dono não entendeu que nota era. → Escrever a palavra inteira e dizer quando a regra muda.

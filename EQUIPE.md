@@ -4,6 +4,15 @@ Pedido do dono (22/12/2026, 18h35): "atualize todas as tarefas para o diretor di
 
 Isto vale POR CIMA do texto de qualquer tarefa agendada, e dos manuais dos agentes, em três pontos: QUEM faz, QUEM avalia e O QUE ler. O resto da tarefa (o que entregar, horário, travas, contas, registro, publicação, "sempre resolva") continua igual.
 
+## 0. MUDANÇA DE 23/12/2026 (vale por cima de tudo neste arquivo, nos manuais e nas tarefas)
+Dono, 23/12/2026: "Faça o que acha melhor para viralizar. O agente certo tem toda a autorização para mudar o que precisa. Requisito: tem que ter o Téo". Motivo: em 21/12 só saíram vlog (160) e Téo Explica (137) e a conta caiu de 3.276 para 351 views no dia; o Téo 3D faz cerca de 1.500.
+- **Téo 3D: segunda, terça, quinta, sexta e domingo, 21:52** (produzir 15:23), nas mesmas tarefas. Segunda e sexta são dias normais, mesmo que o texto da tarefa não os cite. Primeiro dia novo: sex 25/12.
+- **Pausados: Téo Explica e vlog do Prédio.** Não produzir nem publicar, nem como "sempre resolva". Só voltam se o dono pedir.
+- **História de uma parte: 55 a 70 s**, final feliz, 1 ou 2 exemplos de moradores. O revisor não reprova por ser menor que 90 s. O analista compara com as de 100 a 130 s depois de 4 vídeos.
+- **Segunda = comédia (Modelo 1); sexta = tensa ou de herói (Modelo 2)**, para não cansar. O dono pode trocar.
+- **Explicativo sem o Téo saiu do rodízio.** No lugar: construção em blocos com o Téo (`especial`, skill minecraft) ou E se com o Téo. Contos e civilizações seguem como estão.
+- **TikTok:** o Metricool grátis aceita 20 posts por mês. Se recusar por limite, registre "tiktok": {"status": "pendente", "motivo": "limite do mês"}, avise o dono e siga; Instagram e YouTube saem normalmente.
+
 ## 1. Ache a sua tarefa
 | Tarefa agendada | Quem é a sessão | Quem ela chama | Formato |
 |---|---|---|---|
@@ -23,8 +32,8 @@ Isto vale POR CIMA do texto de qualquer tarefa agendada, e dos manuais dos agent
 
 A fábrica 2D já é uma passagem entre pessoas diferentes: cada tarefa é outra sessão, e a ficha leva o trabalho e as notas de uma para a outra. Ali não há diretor na sala: a sessão coordena no lugar dele, decide, grava as notas e o status da ficha e chama quem conserta. O revisor não edita o vídeo, mas a sessão da Fábrica 3 grava a ficha. A Fábrica 1 pode estender o calendário e remarcar parte que falhou, como a tarefa dela manda.
 
-**Pare antes de gastar:** horário sem post 2D = responda "Sem post neste horário" e encerre, sem criar ficha. É o caso de segunda e terça; quarta e quinta de manhã (só há 17:52); e sexta à tarde (17:52 é do Téo Explica, então a Fábrica 2 das 14:52 e a 3 das 16:22 não têm o que fazer).
-**Em breve:** desde 22/12 roda uma vez, às 7:17, só terça, quarta, quinta e domingo, porque, sem séries 2D, quase só o Téo 3D tem cartaz (quarta fica para o final da Ponte e para algum post 3D extra). Poste o cartaz do dia nessa única vez; se falhar, tente de novo ali mesmo. O dono marcou Téo ou série em outro dia? Avise que o cartaz precisa ser pedido à parte.
+**Pare antes de gastar:** horário sem post 2D = responda "Sem post neste horário" e encerre, sem criar ficha. É o caso de segunda e terça; quarta e quinta de manhã (só há 17:52); e sexta à tarde (não há 17:52, então a Fábrica 2 das 14:52 e a 3 das 16:22 não têm o que fazer).
+**Em breve:** desde 22/12 roda uma vez, às 7:17, todo dia menos sábado (segunda e sexta entraram em 23/12), porque, sem séries 2D, quase só o Téo 3D tem cartaz (quarta fica para o final da Ponte e para algum post 3D extra). Poste o cartaz do dia nessa única vez; se falhar, tente de novo ali mesmo. O dono marcou Téo ou série em outro dia? Avise que o cartaz precisa ser pedido à parte.
 
 **Formato:** o campo "formato" da ficha. Ficha sem ele: subtipo civilizacao, e_se, explicativo ou especial = o próprio nome; tipo votacao, continua ou meta, e parte final = serie; unica das 14:52 = conto. A Fábrica 1 grava "formato" em toda ficha nova. Dois formatos na mesma noite: passe os dois no comando.
 

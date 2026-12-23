@@ -309,6 +309,7 @@ CONTO REMARCADO (dono, 5/12): se `fabrica/<amanhã>/1452.json` JÁ EXISTIR (cont
 - COMENTÁRIO MAIS CURTIDO (dono, 10/12): se `comentarios_destaque.json` tiver a chave `<data>|1452`, a premissa do conto é a ideia desse comentário, com o balão no começo e a menção na legenda; todo conto termina com a faixa "O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO". Siga a seção V14 ("Regras de estilo dos virais V14").
 
 ## Cronograma semanal (regras do dono, 1/12; vale por cima de horários antigos deste manual)
+> MUDANÇA DE 23/12/2026, POR CIMA DE TUDO NESTA SEÇÃO (dono, 23/12/2026: "Faça o que acha melhor para viralizar. O agente certo tem toda a autorização para mudar o que precisa. Requisito: tem que ter o Téo"): segunda = só Téo 3D 21:52; sexta = 11:52 2D + Téo 3D 21:52. Téo Explica (17:52) e vlog (12:52) estão PAUSADOS. Nenhum horário novo de 2D: segunda, terça e sexta 17:52 continuam sem ficha.
 Horários de Brasília. Posts por dia (contando contos e Téo 3D):
 - Segunda: 2 (**12:52 VLOG DO PRÉDIO** a partir de 14/12, tarefa "Vlog do Prédio · Produzir e publicar"; **17:52 TÉO EXPLICA 3D a partir de 14/12**, sem post 2D e sem ficha; feito fora da fábrica pelas tarefas "Téo Explica · Produzir" e "Téo Explica · Publicar").
 - Terça: 1 (**21:52 Téo 3D a partir de 8/12**, sem post 2D; feito fora da fábrica pelas tarefas "Téo 3D · Produzir história" e "Téo 3D · Publicar história").
@@ -403,6 +404,7 @@ Registre em `comentarios_destaque.json` > `"<AAAA-MM-DD>|<HHMM>"` (data e horár
 Pedido do dono: "Quero que você coloque cada skill na regra de cada tipo de vídeo"; "no lugar dessas histórias por parte que estão só pra continuar postando todo dia, eu quero que você inove um pouquinho"; "use os que são normais mesmo: conto, E se, explicando as coisas". Ele escolheu: (1) as 6 séries em andamento terminam com UMA PARTE FINAL RÁPIDA cada; (2) as civilizações de uma parte só continuam no rodízio; (3) entram os formatos "E se…?" em 3D, Explicativo e, às vezes, Minecraft/low-poly.
 
 ### Calendário (estado.json > cronograma_semanal > calendario, refeito em 11/12)
+> MUDANÇA DE 23/12/2026, POR CIMA DO RODÍZIO ABAIXO E DAS TAREFAS (dono, 23/12/2026: "Faça o que acha melhor para viralizar. O agente certo tem toda a autorização para mudar o que precisa. Requisito: tem que ter o Téo"): não planeje mais "explicativo". Rodízio: civilizacao → e_se (com o Téo) → "especial" com "skill": "minecraft" (construção em blocos, o Téo narra e aparece nos 2 primeiros segundos). Nunca dois vídeos de blocos no mesmo dia. Domingo 11:52 continua especial.
 - Os horários 2D (11:52/17:52) a partir de sáb 12/12 trazem `"historia"`: `"civilizacao"`, `"e_se"`, `"explicativo"`, `"especial"` ou a PARTE FINAL de uma série (`"final": true`). Rodízio: civilizacao → e_se → explicativo; domingo 11:52 = especial. Contos (qua/sáb 14:52), Téo 3D e Téo Explica não mudam.
 - Finais: Teleférico P4 (12/12 17:52), Último Ônibus P5 (13/12 17:52), Apagão P3 (17/12 17:52), Linda P5 (18/12 17:52), Ponte P5 (19/12 17:52), Shopping P2 (20/12 17:52). Depois disso, nenhuma série em partes; o Planejamento estende o calendário só com o rodízio acima.
 - NUNCA crie séries novas em partes.

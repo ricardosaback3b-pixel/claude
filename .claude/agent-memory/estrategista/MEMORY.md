@@ -4,7 +4,8 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 
 ## O que o dono já decidiu (nunca apagar; regra nova dele entra aqui)
 - Horários de post fixos; não trocar 2D por 3D de lugar. (30/11)
-- Téo 3D terça, quinta e domingo 21:52; Téo Explica segunda e sexta 17:52; vlog segunda 12:52; conto quarta e sábado 14:52. (2 a 13/12)
+- Téo 3D segunda, terça, quinta, sexta e domingo 21:52; conto quarta e sábado 14:52; Téo Explica e vlog pausados. (23/12)
+- Quem substitui um formato fraco tem que ter o Téo. Ele liberou mudar o que precisar para viralizar. (23/12)
 - Nada de série 2D nova em partes; no lugar, civilização, E se, explicativo e especial. (11/12)
 - Tema das civilizações: entender o lugar ou fugir dele. (11/12)
 - Toda ideia passa antes pelo filtro: é gancho de verdade? muda a história? faz zona? (16/12)

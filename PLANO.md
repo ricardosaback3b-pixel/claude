@@ -14,7 +14,7 @@ Estação 1 (Planejamento), feito em 22/12 ~21:50 (Brasília). Pré-roteiros esc
 - A Ponte Caída P5 FINAL: P4 sem votos → padrão CONFIA → Final A com final feliz; P6 apagada de historia.json (parte_final 5). Com ela, todas as 6 séries terminam.
 - Personagens/vozes novos: Duda (garota_bone, pf_dora 1.05/1.04), Seu Lino (cozinheiro, pm_santa 0.96/0.94), Dona Rosana (mulher_terno, pf_dora 0.97/0.98). ultimo_estilo → cartela.
 - Calendário vai até seg 11/1: não precisou estender. Nenhuma ficha com mais de 7 dias.
-- Próximos 2D: qui 24/12 17:52 E se…? (teste) · sex 25/12 11:52 Explicativo · sáb 26/12 11:52 Civilização · sáb 26/12 17:52 Explicativo (teste).
+- Próximos 2D: qui 24/12 17:52 E se…? (teste) · sex 25/12 11:52 Especial em blocos com o Téo · sáb 26/12 11:52 Civilização · sáb 26/12 17:52 E se…? com o Téo (teste).
 
 ## Calendário (estado.json > cronograma_semanal > calendario)
 
@@ -24,43 +24,43 @@ Estação 1 (Planejamento), feito em 22/12 ~21:50 (Brasília). Pré-roteiros esc
 | qua 23/12 | 17:52 | a-ponte-caida | 5 · FINAL | PARTE FINAL RÁPIDA remarcada (não saiu em sáb 19/12 17:52: sem ficha); vai para o próximo horário 2D livre e o rodízio anda (plano de 20/12 21:47) |
 | qui 24/12 | 17:52 | E se…? · VÍDEO TESTE | 1 |  |
 | qui 24/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
-| sex 25/12 | 11:52 | Explicativo | 1 |  |
-| sex 25/12 | 17:52 | Téo Explica 3D | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
+| sex 25/12 | 11:52 | Especial em blocos com o Téo | 1 |  |
+| sex 25/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); no lugar do Téo Explica |
 | sáb 26/12 | 11:52 | Civilização | 1 |  |
 | sáb 26/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
-| sáb 26/12 | 17:52 | Explicativo · VÍDEO TESTE | 1 |  |
+| sáb 26/12 | 17:52 | E se…? com o Téo · VÍDEO TESTE | 1 |  |
 | dom 27/12 | 11:52 | Especial | 1 | estilo especial da semana (Minecraft ou low-poly) |
 | dom 27/12 | 17:52 | Civilização | 1 |  |
 | dom 27/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
-| seg 28/12 | 17:52 | Téo Explica 3D | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
+| seg 28/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); no lugar do Téo Explica |
 | ter 29/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
 | qua 30/12 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
 | qua 30/12 | 17:52 | E se…? | 1 |  |
-| qui 31/12 | 17:52 | Explicativo · VÍDEO TESTE | 1 |  |
+| qui 31/12 | 17:52 | Especial em blocos com o Téo · VÍDEO TESTE | 1 |  |
 | qui 31/12 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
 | sex 01/01 | 11:52 | Civilização | 1 |  |
-| sex 01/01 | 17:52 | Téo Explica 3D | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
+| sex 01/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); no lugar do Téo Explica |
 | sáb 02/01 | 11:52 | E se…? | 1 |  |
 | sáb 02/01 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
 | sáb 02/01 | 17:52 | Civilização · VÍDEO TESTE | 1 |  |
 | dom 03/01 | 11:52 | Especial | 1 | estilo especial da semana (Minecraft ou low-poly) |
 | dom 03/01 | 17:52 | E se…? | 1 |  |
 | dom 03/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
-| seg 04/01 | 17:52 | Téo Explica 3D | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
+| seg 04/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); no lugar do Téo Explica |
 | ter 05/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); sem post 2D |
 | qua 06/01 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
-| qua 06/01 | 17:52 | Explicativo | 1 |  |
+| qua 06/01 | 17:52 | Especial em blocos com o Téo | 1 |  |
 | qui 07/01 | 17:52 | Civilização · VÍDEO TESTE | 1 |  |
 | qui 07/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
 | sex 08/01 | 11:52 | E se…? | 1 |  |
-| sex 08/01 | 17:52 | Téo Explica 3D | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
-| sáb 09/01 | 11:52 | Explicativo | 1 |  |
+| sex 08/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); no lugar do Téo Explica |
+| sáb 09/01 | 11:52 | Especial em blocos com o Téo | 1 |  |
 | sáb 09/01 | 14:52 | Conto novo | 1 | conto (criado na véspera) |
 | sáb 09/01 | 17:52 | E se…? · VÍDEO TESTE | 1 |  |
 | dom 10/01 | 11:52 | Especial | 1 | estilo especial da semana (Minecraft ou low-poly) |
-| dom 10/01 | 17:52 | Explicativo | 1 |  |
+| dom 10/01 | 17:52 | E se…? com o Téo | 1 |  |
 | dom 10/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica) |
-| seg 11/01 | 17:52 | Téo Explica 3D | — | TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha |
+| seg 11/01 | 21:52 | Téo 3D | — | Téo 3D (fora da fábrica); no lugar do Téo Explica |
 
 ## Pré-roteiro 14:52 · Os Bilhetes no Avental
 Resumo: Duda descobre que os bilhetes no avental são do Seu Lino, o cozinheiro rabugento, que aprendeu o costume com a mãe dela (Lúcia) 25 anos atrás, e é efetivada na véspera de Natal.

@@ -1214,14 +1214,16 @@
       "slug": "heroina-de-uma-noite",
       "tipo": "heroi-edit",
       "titulo": "A Heroína de Uma Noite",
-      "data": "",
-      "status": "aguardando_dono",
+      "data": "2026-12-24",
+      "status": "aprovado",
       "video": "videos/especiais/heroina-de-uma-noite.mp4",
       "capa": "videos/especiais/heroina-de-uma-noite-capa.jpg",
       "legenda": "🎅💪 A HEROÍNA DE UMA NOITE\nA heroína mais forte do mundo só tem força na noite de Natal… e só o Téo sabe quem ela é.\nQuem é a heroína da sua família? 👇\n#natal #historiacurta #animacao3d",
       "duracao": 66.9,
       "codigo": "3d/src/eps/Natal.tsx + natal_parts.tsx + 3d/ep_natal/",
-      "obs": "NÃO publicar sem o ok do dono (sugestão: qui 24/12 14:00)"
+      "obs": "aprovado pelo dono no chat em 23/12/2026; Instagram por tarefa própria em 24/12 14:00; TikTok agendado no Metricool",
+      "hora": "14:00",
+      "video_tiktok": "videos/especiais/heroina-de-uma-noite-tiktok.mp4"
     }
   ],
   "serie_especial": {

@@ -7,6 +7,7 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - "Sempre resolva": falhou, corrija e termine, não só avise. (30/11)
 - Ao consertar, mudar só o necessário. (22/11)
 - O gasto tem que caber no limite normal; o limite dobrado acaba em 3/1/2027. (22/12)
+- Os agentes administram os créditos dele: leia `creditos.json` antes de produzir e siga o nível. Compra ou plano, só ele. (23/12)
 
 ## Lições
 - 22/12/2026 · Chamado como ajudante, o diretor não tem a ferramenta Agent e não consegue delegar. → Ser sempre a conversa principal; senão, devolver o plano.

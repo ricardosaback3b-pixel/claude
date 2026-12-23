@@ -99,6 +99,19 @@ A Fábrica 1 já abre esse papel na véspera, um por ficha (`1452-passagem.md`, 
 - **Modo enxuto** (Téo Explica e vlog, a partir de 4/1/2027, quando o limite volta ao normal): roteirista → produtor-3d → revisor. O produtor faz também o som e a capa; para isso, roda `tools/regras.py` com sonoplasta e capista. O Téo 3D continua com a equipe completa.
 - Sem a ferramenta Agent, ou agente que falhou 2 vezes: a sessão faz a etapa com o manual daquele especialista e escreve "SEM AGENTE SEPARADO" no papel e no resumo.
 
+### Créditos: os agentes administram (dono, 23/12/2026: "quero que os agentes administrem os meus créditos")
+O saldo fica em `creditos.json`. **O fiscal é o caixa:** atualiza no Fechamento, com a varredura de tarefas que já faz. **O diretor e quem coordena leem antes de produzir** e obedecem ao nível, sem perguntar ao dono.
+- **Claude.** Ninguém aqui enxerga a porcentagem usada; o sinal é tarefa com `USAGE_LIMIT_REACHED`. Nenhuma nos últimos 7 dias, ou só antes da última renovação (domingo, 7h) = verde. Uma desde a renovação = amarelo. Uma hoje, ou duas desde a renovação = vermelho. Na semana de 4/1/2027, comece em amarelo.
+  - **Verde:** tudo normal.
+  - **Amarelo:** modo enxuto também no Téo 3D; no máximo 1 volta por vídeo; E se vira construção em blocos ou civilização; a Pesquisa de sábado encerra sem pesquisar.
+  - **Vermelho:** só Téo 3D, publicação do que está pronto e comentários. Nos horários 2D, use vídeo pronto; sem vídeo pronto, só produza se o dia não tiver outro post. O que ficou para trás é remarcado, nunca apagado.
+  - **Nunca corte:** a revisão antes de postar e o post do dia. Dia vazio derruba o alcance.
+- **Metricool (TikTok), 20 por mês, contando os agendados.** Antes de agendar, o publicador confere `resta` e `reservado_para`, e desconta depois. Sem vaga: registre "tiktok": {"status": "sem_vaga"} e publique só no Instagram e no YouTube. Ordem das vagas: final de série, Téo 3D, especial com o Téo. No dia 1º, o fiscal reconta com `getScheduledPosts` e distribui o mês.
+- **ElevenLabs:** só a 1ª frase do Téo 3D, uma geração por vídeo. Restou menos de 500 caracteres: voz grátis.
+- **OpenArt, Firecrawl e qualquer outro:** só com pedido do dono.
+- **Dinheiro:** nenhum agente compra, assina, renova ou muda plano. Faltou crédito? Avise o dono com o que falta e o que acontece sem ele.
+- No resumo do Fechamento, 1 linha: "Créditos: Claude <nível>; TikTok <resta> no mês; ElevenLabs <resta>".
+
 ## Senha nunca vai para o GitHub
 `tools/regras.py` liga sozinho um verificador que barra o commit se achar senha, chave ou token (dono, 22/12/2026). Barrou? Tire o segredo do arquivo; nunca use `--no-verify`. Commit antes de rodar o regras.py: rode `python3 tools/segredos.py` primeiro.
 

@@ -1,7 +1,7 @@
 {
  "data": "2026-12-23",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "aprovado",
  "criado_em": "2026-12-23T00:55:00Z",
  "criado_por": "Fábrica 1 · Planejar (22/12 21:50)",
  "horario": "14:52",
@@ -37,8 +37,8 @@
    "titulo": "Os Bilhetes no Avental",
    "capa_texto": "Os Bilhetes no Avental",
    "legenda": "História curta com final feliz: os bilhetes misteriosos no avental da novata 📝☕\nToda manhã, um bilhete com uma dica aparece no bolso da Duda. O período de experiência acaba na véspera de Natal, às 18h.\n\nQuem você acha que escrevia os bilhetes?\n\nManda pra quem tá no primeiro emprego.\nSegue @mundoemhistorias pra mais histórias com final feliz.\n\n#historiacurta #primeiroemprego #finalfeliz",
-   "palavras": 240,
-   "cenas": 30,
+   "palavras": 248,
+   "cenas": 32,
    "duracao_estimada": "~89 s (soma das cenas; fala 75 s a 3,2 palavras/s + pausas e martelos)",
    "cinco_perguntas": {
     "regra": "Toda manhã aparece no bolso do avental da Duda um bilhete com uma dica certeira, e ninguém assume.",
@@ -965,10 +965,16 @@
      "hook": true,
      "final": true
     }
-   ]
+   ],
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/os-bilhetes-no-avental/parte1.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/os-bilhetes-no-avental/capa1.jpg",
+   "duracao": 93.6,
+   "roteiro": "historias/os-bilhetes-no-avental/historia.json > partes[0].script (32 cenas; render: tools/sobreposicoes.py, etiquetas_fixas)"
   }
  },
- "problemas": [],
+ "problemas": [
+  "roteiro final com 32 cenas (pré-roteiro 30): +1 bilhete Nº 4 (V4) e a fala da Rosana dividida em 2 cenas (V10 no crachá); 248 palavras (aviso do preparar: ideal 190–240 das séries; conto pede 230–320)"
+ ],
  "regra_explicada_antes": "Cenas 1–3 (~9 s): O QUE (bilhete com dica no bolso do avental), QUANDO (toda manhã, desde o 1º dia; ninguém assume) e PRAZO (experiência acaba amanhã 18h); cena 4 = por que importa (1º salário = presente da mãe). Imagem junto: bilhete Nº 8, crachá EXPERIÊNCIA, relógio FALTAM 30h.",
  "regras_virais": {
   "1": "frase 1 = bilhete no MEU avental (pessoal + objeto concreto), prazo e mãe em até 9 s",
@@ -982,13 +988,11 @@
   "9": "1ª pessoa (Duda), mistério repetido diário"
  },
  "estilo_v1_v7": {
-  "V1": "ok: todo fato vira objeto (bilhetes numerados com texto, crachá EXPERIÊNCIA→EFETIVADA, ficha de avaliação, máquina de suco, placa COZINHA ABRE 05:00, porta-retrato, ficha CONTATO: LÚCIA); nunca 2 cenas seguidas só personagem parado",
-  "V2": "não se aplica (conto)",
-  "V3": "ok: 'Assinado: Lúcia.' / 'Minha mãe.' na virada (22–23); 'Efetivada.' e 'Sem queimar.' no fim",
-  "V4": "ok: 'Não queima o pão, Lino' guardado 25 anos (+ callback 'Trouxe pão. Sem queimar.'), chapéu de 40 cm, fila de 11 vendo ela bater na máquina, letra torta x redondinha; ninguém humilhado",
-  "V5": "ok (vulnerabilidade): cena 16, 'De noite, bate o medo. E se eu não for efetivada?'",
-  "V6": "não se aplica (sem votação)",
-  "V7": "não se aplica (sem votação)"
+  "V1_fato_vira_objeto": "todo fato vira objeto/etiqueta: bilhetes Nº 8/3/4/6/1, celular da vitrine, placa COZINHA ABRE 5H, prancheta, lista LETRA x LETRA, ficha MÃE · LÚCIA, etiquetas com prazo (FALTAM 30H → 18H → 13H → 24/12 18:00); nunca 2 cenas seguidas só com personagem parado",
+  "V4_detalhe_concreto": "fila de 11 pessoas olhando; máquina de costura que a mãe olha há 3 Natais; bilhete 'Não queima o pão, Lino' guardado 25 anos (callback 'Trouxe pão. Sem queimar.')",
+  "V10": "crachá EXPERIÊNCIA riscado em vermelho → EFETIVADA em verde",
+  "momento_de_coragem": "cena 17 (medo à noite, 'E se eu não for efetivada?') e cena 18 (chega às 4h52 pra descobrir) antes da virada feliz",
+  "gancho": "close da Duda + 'QUEM ESCREVE OS BILHETES?' grande no topo + fala em 0,0 s"
  },
  "nota_viral": {
   "nota": 8,
@@ -1013,5 +1017,16 @@
    },
    "defeito": "a mãe ter trabalhado ali sem a Duda saber precisa de 1 frase para não virar furo; resolvido com a ficha 'CONTATO: LÚCIA (MÃE)' e o Lino dizendo 'Vi o nome na sua ficha'."
   }
+ },
+ "aprovado_em": "2026-12-23T12:38:43Z",
+ "aprovado_por": "Conto v2 · Produzir e revisar (23/12 09:23)",
+ "checado": {
+  "quadros": "folha de quadros de todas as cenas (conferir_video.py) + quadros extras 70–77 s e 89 s: cozinha/lanchonete/sala/rua personalizadas; Duda, Lino e Rosana com o mesmo físico do começo ao fim; 1 boca e 2 olhos em cada um (folha de rostos); bilhetes, celular, lista e crachá legíveis",
+  "corrigido_na_revisao": "1ª rodada: letreiro ESTRELA DA MANHÃ ficava atrás do selo do topo (cenarios.lanchonete ganhou bg_params.neon_y, padrão igual ao antigo) e o @ d'água cobria a 1ª linha dos bilhetes (props descidos com y). 2ª rodada ok.",
+  "audio": "ffprobe 93,6 s com áudio; silencedetect (-45 dB, 1,2 s) sem silêncio longo; vozes travadas: Duda pf_dora 1.05, Lino pm_santa 0.96, Rosana pf_dora 0.97; falas = roteiro (falas.json)",
+  "coerencia": "mistério fecha (bilhetes = Seu Lino, gentileza devolvida da Lúcia, mãe da Duda); efetivada às 18h de 24/12; ceia com presente e o Lino; final feliz; começo sem tristeza; nada pesado",
+  "capa": "título do conto, sem número de parte",
+  "faixa_final": "V14 'O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO' de 88,0 a 90,5 s (antes do cartão FIM, que começa em 90,5 s)",
+  "links": "raw do vídeo e da capa = 200"
  }
 }

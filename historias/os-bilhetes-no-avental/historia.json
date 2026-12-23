@@ -33,7 +33,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "planejada",
+   "status": "pronta",
    "ficha": "fabrica/2026-12-23/1452.json",
    "resumo": "Duda descobre que os bilhetes no avental são do cozinheiro rabugento, que aprendeu o truque com a mãe dela 25 anos atrás, e é efetivada na véspera de Natal.",
    "pre_roteiro": "ver fabrica/2026-12-23/1452.json",
@@ -961,7 +961,9 @@
       "text": "Manda pra quem tá no *primeiro emprego*."
      }
     ]
-   }
+   },
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/os-bilhetes-no-avental/parte1.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/os-bilhetes-no-avental/capa1.jpg"
   }
  ],
  "personagens_travados": {

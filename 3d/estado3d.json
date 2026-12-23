@@ -89,6 +89,12 @@
       "titulo": "Nessa cidade, quem faz barulho é levado",
       "premissa": "Toque de Silêncio, parte 1/3: quem faz barulho depois das 22h é levado por um caminhão",
       "data": "2026-12-20"
+    },
+    {
+      "slug": "toque-de-silencio-p2",
+      "titulo": "Nessa cidade, quem é levado volta sorrindo",
+      "premissa": "Toque de Silêncio, parte 2/3: dentro do caminhão e o galpão 7",
+      "data": "2026-12-22"
     }
   ],
   "episodios": [
@@ -635,16 +641,18 @@
         "id": "piqvQT7ymvc",
         "url": "https://www.youtube.com/watch?v=piqvQT7ymvc",
         "status": "publicado",
-        "postado_em": "2026-12-22T21:56-03:00"
+        "postado_em": "2026-12-22T21:56-03:00",
+        "capa": "sem_permissao"
       },
       "tiktok": {
-        "id": null,
+        "id": "7722296923075594247",
         "metricool_id": 481547388,
-        "status": "agendado",
+        "status": "publicado",
         "privacidade": "publico",
         "postado_em": "2026-12-22T21:58-03:00",
         "video": "videos/teo3d/toque-de-silencio-p2-tiktok.mp4"
-      }
+      },
+      "story_estreou": "18426672133085124"
     }
   ],
   "vozes": {

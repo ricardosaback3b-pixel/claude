@@ -1,5 +1,5 @@
 {
-  "_equipe": "LEIA PRIMEIRO (dono, 22/12/2026): esta sessão é um especialista fixo da equipe. Veja quem é você em EQUIPE.md, seção 1; leia .claude/agents/<agente>.md e rode python3 tools/regras.py <agente>. O texto da tarefa continua valendo.",
+  "_equipe": "LEIA PRIMEIRO (dono, 22/12/2026): esta sessão é um especialista fixo da equipe. Veja quem é você em EQUIPE.md, seção 1; leia .claude/agents/<agente>.md e rode python3 tools/regras.py <agente>. Prova de que fez isso: comece a mensagem do commit com o seu nome entre colchetes, ex.: [publicador] ou [comentarios]. O texto da tarefa continua valendo.",
   "formato": "historia_completa (regra do dono 30/11: estilo 3d/ESTILO.md, 90-150 s, final feliz)",
   "historia_atual": "minutos-de-recreio",
   "titulo": "",

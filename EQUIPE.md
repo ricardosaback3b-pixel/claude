@@ -72,6 +72,9 @@ Conto 13:20 · Téo Explica 16:30 · vlog 12:10 · Téo 3D 20:45 · Fábrica 2 e
 ## 5. Papel que acompanha o vídeo
 `fabrica/<data>/<HHMM>-passagem.md`, uma linha por etapa: hora · quem · entregou o quê (caminho) · nota que recebeu e de quem · defeito · volta. Quem coordena escreve e envia ao GitHub depois de cada etapa. Sessão caiu? A próxima lê esse papel e continua de onde parou, sem refazer. As fichas 2D guardam também `"notas": {"roteiro", "video", "final"}`.
 
+A Fábrica 1 já abre esse papel na véspera, um por ficha (`1452-passagem.md`, `1752-passagem.md`), com a linha do estrategista e a do roteirista. Quem produz continua no mesmo papel.
+**Assinatura:** toda sessão que seguiu a equipe começa a mensagem do commit com o seu nome: `[publicador] ...`, `[comentarios] ...`, `[diretor] ...`. É assim que o fiscal sabe quem usou o caderno. Sem comentário novo, não precisa de commit.
+
 ## 6. Aprender
 - Cada um anota no próprio caderno o que muda o próximo trabalho (no máximo 1 ou 2 linhas por vez). Agente que só lê devolve a linha, e o coordenador grava.
 - Fechamento da noite: depois de analisar, o analista leva a lição ao caderno de quem pode usá-la (começo fraco: roteirista; objeto que não se entendeu: produtor; capa: capista). Só com número que prova, no máximo 3 por noite. Compare também a nota final do revisor com o resultado real e corrija a régua dele.

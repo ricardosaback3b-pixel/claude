@@ -60,9 +60,15 @@ MAPA = [
 APOSENTADAS = {('AGENTE.md', x) for x in ('Várias histórias', 'Passo a passo de cada', 'Criar história')} | {('3d/README.md', x) for x in ('', 'Formato e estilo', 'Séries escritas')} | {('skills/MAPA-SKILLS.md', '')}
 ARQS = list(dict.fromkeys(m[0] for m in MAPA))
 
+def ler(arq):
+    # cópia parcial do repositório (sparse) não tem todos os arquivos: busca no git o que faltar
+    p = os.path.join(R, arq)
+    if os.path.exists(p): return open(p, encoding='utf-8').read()
+    return subprocess.run(['git', '-C', R, 'show', 'HEAD:' + arq], capture_output=True, check=True).stdout.decode('utf-8')
+
 def secoes(arq):
     out = []
-    bruto = re.sub(r'(?m)^> EQUIPE \(.*\n+', '', open(os.path.join(R, arq), encoding='utf-8').read())
+    bruto = re.sub(r'(?m)^> EQUIPE \(.*\n+', '', ler(arq))
     for p in re.split(r'(?m)^(?=#{2,3} )', bruto):
         m = re.match(r'#{2,3} (.*)', p); out.append((m.group(1) if m else '', p.strip()))
     return out
@@ -89,7 +95,7 @@ if __name__ == '__main__':
     ag = sys.argv[1]; fs = {APELIDO.get(x, x) for x in sys.argv[2:]}
     if not os.path.exists(os.path.join(R, '.claude/agents', ag + '.md')): sys.exit('agente desconhecido: ' + ag)
     if fs - TODOS: sys.exit('formato desconhecido: ' + ' '.join(fs - TODOS) + ' · use ' + ' '.join(sorted(TODOS)))
-    o = [open(os.path.join(R, '.claude/agent-memory', ag, 'MEMORY.md'), encoding='utf-8').read(),
+    o = [ler(f'.claude/agent-memory/{ag}/MEMORY.md'),
          '# REGRAS DA SUA ÁREA' + (' · ' + ' + '.join(sorted(fs)) if fs else '') + '\nRegra com data mais nova vale por cima da antiga.\n']
     for arq in ARQS:
         for tit, txt in secoes(arq):

@@ -83,7 +83,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Bia** (BIA): desenho `andar_garota_loira`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
 - **Operador** (TONICO): desenho `andar_idoso`, voz `kokoro:pm_santa` pitch 0.94 speed 0.9
 
-## Os Bilhetes no Avental (`os-bilhetes-no-avental`) — estilo `cartela`, planejada
+## Os Bilhetes no Avental (`os-bilhetes-no-avental`) — estilo `cartela`, publicada
 - **Duda** (DUDA): desenho `garota_bone`, voz `kokoro:pf_dora` pitch 1.05 speed 1.04
 - **Seu Lino** (LINO): desenho `cozinheiro`, voz `kokoro:pm_santa` pitch 0.96 speed 0.94
 - **Dona Rosana** (ROSANA): desenho `mulher_terno`, voz `kokoro:pf_dora` pitch 0.97 speed 0.98

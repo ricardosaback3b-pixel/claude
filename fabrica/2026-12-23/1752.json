@@ -1,7 +1,7 @@
 {
  "data": "2026-12-23",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-23T00:55:00Z",
  "criado_por": "Fábrica 1 · Planejar (22/12 21:50)",
  "horario": "17:52",
@@ -848,5 +848,15 @@
   "R7": "não se aplica (série em 1ª pessoa)",
   "R8": "ok"
  },
- "resultado_cedo_ok": "não se aplica (não é META)"
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "publicado": {
+  "em": "2026-12-23T17:54:00-03:00",
+  "versao": "unica",
+  "placar": {
+   "votos": "0 registrados (Windsor leituras pausadas) -> padrão CONFIA"
+  },
+  "media_id": "18176296696463695",
+  "primeiro_comentario_id": "18118623233579994",
+  "story": "videos/a-ponte-caida/story5.jpg"
+ }
 }

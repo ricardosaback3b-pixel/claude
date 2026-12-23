@@ -15,7 +15,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 
 ## A Luz do Quiosque (`a-luz-do-quiosque`) — estilo `None`, 
 
-## A Ponte Caída (`a-ponte-caida`) — estilo `cartela`, ativa
+## A Ponte Caída (`a-ponte-caida`) — estilo `cartela`, ENCERRADA (P5 FINAL publicada 23/12)
 - **Rafa** (RAFA): desenho `fotografo`, voz `piper:cadu` pitch 1.0 speed 1.0
 - **Dona Célia** (CELIA): desenho `vovozinha`, voz `kokoro:pf_dora` pitch 0.88 speed 0.9
 - **Júnior** (JUNIOR): desenho `garoto_gorro_preto`, voz `kokoro:pm_alex` pitch 1.12 speed 1.06

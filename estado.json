@@ -780,7 +780,9 @@
      "parte": 5,
      "final": true,
      "obs": "PARTE FINAL RÁPIDA remarcada (não saiu em sáb 19/12 17:52: sem ficha); vai para o próximo horário 2D livre e o rodízio anda (plano de 20/12 21:47)",
-     "ficha": "fabrica/2026-12-23/1752.json"
+     "ficha": "fabrica/2026-12-23/1752.json",
+     "publicado": true,
+     "media_id": "18176296696463695"
     }
    },
    "2026-12-24": {

@@ -5,7 +5,9 @@
     "nivel": "verde",
     "motivo": "limite dobrado até 03/01/2027; última falha por limite: 20/12/2026",
     "renova": "domingo, 7h",
-    "a_partir_de_2027-01-04": "começa em amarelo até passar uma semana sem falha por limite"
+    "a_partir_de_2027-01-04": "começa em amarelo até passar uma semana sem falha por limite",
+    "usado_pct": null,
+    "minutos": {}
   },
   "metricool": {
     "mes": "2026-12",

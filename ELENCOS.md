@@ -7,11 +7,6 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Júlia** (JULIA): desenho `andar_medica`, voz `kokoro:mix:pf_dora*0.85+pm_alex*0.15` pitch 1.0 speed 1.0
 - **Seu Tonho** (TONHO): desenho `andar_pai`, voz `piper:faber` pitch 0.97 speed 0.95
 
-## Os Bilhetes no Avental (`os-bilhetes-no-avental`) — estilo `cartela`, planejada
-- **Duda** (DUDA): desenho `garota_bone`, voz `kokoro:pf_dora` pitch 1.05 speed 1.04
-- **Seu Lino** (LINO): desenho `cozinheiro`, voz `kokoro:pm_santa` pitch 0.96 speed 0.94
-- **Dona Rosana** (ROSANA): desenho `mulher_terno`, voz `kokoro:pf_dora` pitch 0.97 speed 0.98
-
 ## A Festa Que Todo Mundo Estragou (`a-festa-que-todo-mundo-estragou`) — estilo `cartela`, planejada
 - **Nina** (NINA): desenho `menina_laco_amarelo`, voz `kokoro:pf_dora` pitch 1.08 speed 1.05
 - **Pai** (PAI): desenho `homem_camisa_verde`, voz `kokoro:pm_alex` pitch 1.0 speed 1.0
@@ -87,6 +82,11 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Dr. Paulo** (PAULO): desenho `andar_cientista`, voz `kokoro:pm_alex` pitch 0.98 speed 1.0
 - **Bia** (BIA): desenho `andar_garota_loira`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
 - **Operador** (TONICO): desenho `andar_idoso`, voz `kokoro:pm_santa` pitch 0.94 speed 0.9
+
+## Os Bilhetes no Avental (`os-bilhetes-no-avental`) — estilo `cartela`, planejada
+- **Duda** (DUDA): desenho `garota_bone`, voz `kokoro:pf_dora` pitch 1.05 speed 1.04
+- **Seu Lino** (LINO): desenho `cozinheiro`, voz `kokoro:pm_santa` pitch 0.96 speed 0.94
+- **Dona Rosana** (ROSANA): desenho `mulher_terno`, voz `kokoro:pf_dora` pitch 0.97 speed 0.98
 
 ## Trancado no Shopping (`trancado-no-shopping`) — estilo `cartela`, ativa
 - **Você** (VOCE): desenho `homem_barba_gravata`, voz `piper:jeff` pitch 1.02 speed 1.04

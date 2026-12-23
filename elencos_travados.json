@@ -460,6 +460,32 @@
      "speed": 1.0
     }
    }
+  },
+  "os-bilhetes-no-avental": {
+   "titulo": "Os Bilhetes no Avental",
+   "personagens": {
+    "DUDA": {
+     "nome": "Duda",
+     "sprite": "garota_bone",
+     "voz": "kokoro:pf_dora",
+     "pitch": 1.05,
+     "speed": 1.04
+    },
+    "LINO": {
+     "nome": "Seu Lino",
+     "sprite": "cozinheiro",
+     "voz": "kokoro:pm_santa",
+     "pitch": 0.96,
+     "speed": 0.94
+    },
+    "ROSANA": {
+     "nome": "Dona Rosana",
+     "sprite": "mulher_terno",
+     "voz": "kokoro:pf_dora",
+     "pitch": 0.97,
+     "speed": 0.98
+    }
+   }
   }
  }
 }

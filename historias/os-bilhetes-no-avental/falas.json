@@ -1,0 +1,192 @@
+{
+ "vozes": {
+  "DUDA": {
+   "nome": "Duda",
+   "sprite": "garota_bone",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.05,
+   "speed": 1.04
+  },
+  "LINO": {
+   "nome": "Seu Lino",
+   "sprite": "cozinheiro",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.96,
+   "speed": 0.94
+  },
+  "ROSANA": {
+   "nome": "Dona Rosana",
+   "sprite": "mulher_terno",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.97,
+   "speed": 0.98
+  }
+ },
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "DUDA",
+    "texto": "Toda manhã aparece um *bilhete* no bolso do meu avental."
+   },
+   {
+    "cena": 2,
+    "personagem": "DUDA",
+    "texto": "Desde o primeiro dia, com uma dica *certeira*. Ninguém assume."
+   },
+   {
+    "cena": 3,
+    "personagem": "DUDA",
+    "texto": "Meu período de *experiência* acaba amanhã, às seis da tarde."
+   },
+   {
+    "cena": 4,
+    "personagem": "DUDA",
+    "texto": "Se eu ficar, o primeiro salário vira o presente da minha *mãe*."
+   },
+   {
+    "cena": 5,
+    "personagem": "DUDA",
+    "texto": "O bilhete *três* salvou a máquina de suco."
+   },
+   {
+    "cena": 6,
+    "personagem": "DUDA",
+    "texto": "Bati duas vezes. Funcionou. Na frente de uma *fila inteira*."
+   },
+   {
+    "cena": 7,
+    "personagem": "DUDA",
+    "texto": "O *quatro* transformou o freguês mais bravo num amigo."
+   },
+   {
+    "cena": 8,
+    "personagem": "DUDA",
+    "texto": "O *seis* avisou da avaliação surpresa. Um dia antes."
+   },
+   {
+    "cena": 9,
+    "personagem": "DUDA",
+    "texto": "Só podia ser a Dona *Rosana*. Ela dá a nota da experiência."
+   },
+   {
+    "cena": 10,
+    "personagem": "DUDA",
+    "texto": "É a *senhora*, né?"
+   },
+   {
+    "cena": 11,
+    "personagem": "ROSANA",
+    "texto": "Eu? Olha a minha *letra*."
+   },
+   {
+    "cena": 12,
+    "personagem": "DUDA",
+    "texto": "A letra dela é toda torta. A do bilhete, *redondinha*."
+   },
+   {
+    "cena": 13,
+    "personagem": "DUDA",
+    "texto": "Sobrou o Seu *Lino*. O cozinheiro que nunca falou comigo."
+   },
+   {
+    "cena": 14,
+    "personagem": "DUDA",
+    "texto": "O senhor escreve *bilhete*?"
+   },
+   {
+    "cena": 15,
+    "personagem": "LINO",
+    "texto": "Tenho cara de *carteiro*?"
+   },
+   {
+    "cena": 16,
+    "personagem": "DUDA",
+    "texto": "O avental dorme pendurado aqui. E a cozinha abre às *cinco*."
+   },
+   {
+    "cena": 17,
+    "personagem": "DUDA",
+    "texto": "De noite, bate o medo. E se eu não for *efetivada*?"
+   },
+   {
+    "cena": 18,
+    "personagem": "DUDA",
+    "texto": "Último dia. Chego antes do sol. A luz da cozinha tá *acesa*."
+   },
+   {
+    "cena": 19,
+    "personagem": "DUDA",
+    "texto": "Seu Lino. De caneta na mão. Bilhete número *nove*."
+   },
+   {
+    "cena": 20,
+    "personagem": "LINO",
+    "texto": "Era pra ser *segredo*."
+   },
+   {
+    "cena": 21,
+    "personagem": "DUDA",
+    "texto": "Vinte e cinco anos atrás, o novato daqui era *ele*."
+   },
+   {
+    "cena": 22,
+    "personagem": "DUDA",
+    "texto": "Alguém deixava bilhetes no bolso dele. O último, ele guarda até hoje."
+   },
+   {
+    "cena": 23,
+    "personagem": "DUDA",
+    "texto": "Assinado: *Lúcia*."
+   },
+   {
+    "cena": 24,
+    "personagem": "DUDA",
+    "texto": "Minha *mãe*."
+   },
+   {
+    "cena": 25,
+    "personagem": "LINO",
+    "texto": "Vi o nome na sua *ficha*."
+   },
+   {
+    "cena": 26,
+    "personagem": "LINO",
+    "texto": "Tô devolvendo o *favor*."
+   },
+   {
+    "cena": 27,
+    "personagem": "ROSANA",
+    "texto": "*Efetivada*."
+   },
+   {
+    "cena": 28,
+    "personagem": "ROSANA",
+    "texto": "Bem-vinda, *Duda*."
+   },
+   {
+    "cena": 29,
+    "personagem": "DUDA",
+    "texto": "Na ceia, teve presente com *laço*. E um convidado de chapéu alto."
+   },
+   {
+    "cena": 30,
+    "personagem": "LINO",
+    "texto": "Trouxe pão. *Sem queimar*."
+   },
+   {
+    "cena": 31,
+    "personagem": "DUDA",
+    "texto": "Semana que vem chega um novato. O bilhete número *um* é meu."
+   },
+   {
+    "cena": 32,
+    "personagem": "DUDA",
+    "texto": "Manda pra quem tá no *primeiro emprego*."
+   }
+  ]
+ }
+}

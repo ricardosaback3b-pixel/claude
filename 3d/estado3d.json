@@ -1320,6 +1320,26 @@
         "metricool_id": 481825024,
         "status": "PUBLISHING"
       }
+    },
+    {
+      "slug": "motor-em-chamas",
+      "tipo": "realista-3d",
+      "titulo": "Motor em Chamas",
+      "data": "2026-12-28",
+      "hora": "11:00",
+      "status": "aprovado",
+      "video": "videos/especiais/motor-em-chamas.mp4",
+      "video_tiktok": "videos/especiais/motor-em-chamas-tiktok.mp4",
+      "capa": "videos/especiais/motor-em-chamas-capa.jpg",
+      "legenda": "Um motor pegou fogo no meio do voo. E agora, comandante? ✈️🔥\nEsse é o passo a passo que o piloto segue pra apagar o fogo e pousar com um motor só.\nVocê ia lembrar de tudo ou ia travar? 👇\nModelo 3D: A320-family (FlightGear) · Imagens: Sentinel-2 cloudless by EOX\n#aviacao #aviao #piloto",
+      "duracao": 56.8,
+      "rotulo_ia": true,
+      "obs": "vídeo teste ultrarrealista (Blender), voz do Téo; rótulo de IA porque é ultrarrealista (regra do dono, 16/12). Data e hora escolhidas pelo estrategista: segunda só tem o Téo 3D às 21:52. Publica por tarefa própria; nenhuma outra tarefa deve postar.",
+      "tiktok": {
+        "status": "pendente",
+        "motivo": "limite do mês no Metricool",
+        "previsto": "2027-01-04 11:00, por tarefa própria"
+      }
     }
   ],
   "serie_especial": {

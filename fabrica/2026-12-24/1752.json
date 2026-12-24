@@ -1,0 +1,219 @@
+{
+ "data": "2026-12-24",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "criado_em": "2026-12-24T00:55:00Z",
+ "horario": "17:52",
+ "historia": "e-se-buraco-ate-o-outro-lado",
+ "titulo": "E Se Eu Cavasse até o Outro Lado da Terra?",
+ "parte": 1,
+ "votacao": false,
+ "tipo": "unica",
+ "subtipo": "e_se",
+ "skill": "motor 3d/ MODELO 2 (TEO_R6, como a Cidade Dividida) + remotion-best-practices",
+ "final": true,
+ "versao_padrao": "unica",
+ "em_breve": {
+  "pulado": "formato de uma parte só: sem cartaz EM BREVE; o story NOVO! sai na publicação"
+ },
+ "instrucoes_estacoes": "FORMATO NOVO (e_se): Produção, Controle de qualidade e Publicação seguem a seção 'Formatos novos dos horários 2D' do AGENTE.md POR CIMA dos textos das tarefas — inclusive 'E se…? com o Téo no MODELO 2' (motor 3d/, TEO_R6 protagonista e narrador, voz do Téo Piper faber --length-scale 0.88; Téo visível nos 2 primeiros segundos e no final; NUNCA makeHuman nem cabeças brancas). VÍDEO TESTE (seção 'Vídeo teste'): sem nenhum aviso de teste no vídeo, capa ou legenda; o publicador confere seguidores (reel_teste só com 200+).",
+ "observacao": "1º E SE…? com o Téo no MODELO 2. Reaproveite de 3d/src/eps/divida_parts.tsx a cidade com sol e sombras, o HUD (números grandes que mudam ▲▼ + POF!), as etiquetas e o vizinho JORGE (R6Look já pronto). Adereços novos simples em blocos: pá, buraco no quintal, placa 'JAPÃO →', globo com linha atravessando, torre de perfuração, termômetro, corte da Terra em camadas (crosta/manto/núcleo), túnel de vidro, cronômetro, boia amarela, mar. Folha de stills antes do render (2 olhos e 1 boca em todos), limpar_quadros.py. Piano do dono (abertura média 2,5 s, depois ~26 dB abaixo). Legenda de 1–2 palavras Poppins Bold maiúsculas, palavra-chave amarela. Transcreva com faster-whisper: a fala diz 'uns doze quilômetros' e a TELA mostra o número exato '12.262 m' (V8); se o Piper errar 'zero vírgula dois', troque por 'nem um por cento' mantendo '0,2%' na tela.",
+ "duracao_alvo": "35–40 s (E se 30–45 s), 13 planos, ~113 palavras",
+ "regra_explicada_antes": "a 1ª frase já diz a ação (cavar) e o destino (outro lado da Terra); o mito (Japão) vem em 2,8 s e a virada em 5,2 s; termos ('poço mais fundo do mundo', 'centro') ditos em palavras leigas, sem jargão.",
+ "algo_em_jogo_para_o_teo": "o Téo está cavando de verdade no quintal, com o vizinho rindo; a pá dele derrete; ele mesmo pula e sai de boia (APRENDIZADOS: explicativo sem algo em jogo para o Téo não funciona)",
+ "fontes": [
+  {
+   "fato": "Poço Superprofundo de Kola (Rússia): 12.262 m, cerca de 20 anos para chegar lá, rocha a ~180 °C no fundo, perfuração parada em 1992",
+   "url": "https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/"
+  },
+  {
+   "fato": "mesmo poço de Kola: o buraco mais fundo do mundo, cerca de 12 km (confirmação em português)",
+   "url": "https://www.gazetasp.com.br/cotidiano/o-buraco-mais-profundo-da-terra-tem-12-km-mas-fenomeno-inesperado-impediu-avanco-quando-a-obra-ja-estava-em-80/"
+  },
+  {
+   "fato": "núcleo interno ~5.200 °C; núcleo entre ~4.400 e 6.000 °C",
+   "url": "https://education.nationalgeographic.org/resource/core/"
+  },
+  {
+   "fato": "raio médio da Terra 6.371 km (12 km / 6.371 km ≈ 0,19%)",
+   "url": "https://canaltech.com.br/ciencia/qual-e-o-raio-da-terra/"
+  },
+  {
+   "fato": "queda por um túnel atravessando a Terra: ~38 min (Klotz, American Journal of Physics, 2015) no lugar dos 42 min clássicos",
+   "url": "https://phys.org/news/2015-03-fall-hole-earth.html"
+  },
+  {
+   "fato": "mito brasileiro de 'sair no Japão'; mapa de antípodas mostra que a maioria cai no mar",
+   "url": "https://dol.com.br/tuedoide/curiosidades/noticia-443183-o-que-aconteceria-se-voce-cavasse-um-buraco-para-sair-do-outro-lado-da-terra-este-mapa-mostra-onde-voce-chegaria.html"
+  },
+  {
+   "fato": "conta própria do antípoda: São Paulo (23,5° S; 46,6° O) → 23,5° N; 133,4° L = Mar das Filipinas/Oceano Pacífico, centenas de km ao sul do Japão; Rio → 22,9° N 136,8° L, também mar",
+   "url": "cálculo (latitude invertida, longitude +180°)"
+  }
+ ],
+ "pesquisa": [
+  {
+   "termo": "Poço Superprofundo de Kola",
+   "o_que_faz": "buraco científico mais fundo já feito",
+   "numero": "12.262 m · ~20 anos · ~180 °C",
+   "fonte_1": "Scientific American",
+   "fonte_2": "Gazeta SP"
+  },
+  {
+   "termo": "núcleo da Terra",
+   "o_que_faz": "centro de ferro e níquel",
+   "numero": "~5.200 °C (núcleo interno)",
+   "fonte_1": "National Geographic Education",
+   "fonte_2": "InfoEscola/Toda Matéria (busca)"
+  },
+  {
+   "termo": "túnel de gravidade",
+   "o_que_faz": "queda livre de um lado ao outro da Terra",
+   "numero": "~38 min (42 min no cálculo clássico)",
+   "fonte_1": "Phys.org (Klotz 2015)",
+   "fonte_2": "Live Science"
+  },
+  {
+   "termo": "antípoda",
+   "o_que_faz": "ponto exatamente do outro lado da Terra",
+   "numero": "Brasil → oceano (não o Japão)",
+   "fonte_1": "DOL (mapa de antípodas)",
+   "fonte_2": "cálculo próprio de coordenadas"
+  }
+ ],
+ "estrutura_viral": "pergunta 'E se…?' do Téo em 0,0 s com pazada e texto grande → 'todo mundo acha' (Japão) → 'Mas… no mar' (globo, V10) → escalada 12.262 m (V8) → 180 °C → nem 0,2% (V9) → 5.200 °C → humor (pá derrete) → re-gancho 'e se desse pra pular?' → 38 min de queda → resposta surpreendente: sai no mar, de boia (frases-martelo) → Manda pra quem…",
+ "nota_viral_plano": {
+  "parada_do_dedo": 2,
+  "pergunta_clara": 2,
+  "virada_mas": 2,
+  "escalada": 2,
+  "resposta_final": 2
+ },
+ "teste": {
+  "pergunta": "O Téo do Modelo 2 como protagonista do E se…? prende mais que o boneco do kit?",
+  "o_que_muda": "estreia do estilo novo: Téo (TEO_R6, motor 3d/ Modelo 2, voz do Téo) no lugar do boneco do kit zach-d-films; estrutura do E se igual",
+  "comparar_com": "E se da moeda do arranha-céu (16/12): 281 views, pulo 33,9%, 44% assistido",
+  "medida": "pulo até 3 s e % assistido no Instagram com 24 h (TikTok 48 h)",
+  "deu_certo_se": "pulo abaixo de 33,9% E % assistido acima de 44%"
+ },
+ "reel_teste": null,
+ "testes": [
+  "VÍDEO TESTE da semana: estreia do E se com o Téo no Modelo 2 🧪"
+ ],
+ "comentario_destaque": null,
+ "faixa_final": false,
+ "v14": "formato novo: V14 não listada para E se; sem balão",
+ "contexto_antes_do_pedido": "ok, sem pedido de interação; só 'Manda pra quem…' em ~33,4 s de ~37 s",
+ "legenda": "E se você cavasse um buraco até o outro lado da Terra? 🕳️🌎\nSpoiler: daqui do Brasil não dá no Japão. O Téo descobriu o buraco mais fundo do mundo, o calor do centro da Terra e quanto tempo levaria a queda.\n\nManda pra quem ainda acha que chega no Japão 😂\n\n#ese #curiosidades #animacao3d",
+ "capa": {
+  "texto": "E SE EU CAVASSE ATÉ O OUTRO LADO?",
+  "imagem": "o Téo com a pá dentro do buraco olhando para cima, terra voando, globo atrás com linha atravessando; tudo dentro da faixa central 1080x1440"
+ },
+ "pre_roteiro": {
+  "narrador": "TÉO (TEO_R6), 1ª pessoa, voz do Téo: Piper faber --length-scale 0.88",
+  "personagens": {
+   "TÉO": "TEO_R6 (moletom amarelo, calça azul, topete preto)",
+   "VIZINHO": "JORGE de 3d/src/eps/divida_parts.tsx (camisa xadrez vermelha, careca), sem fala, só reage"
+  },
+  "cenarios": [
+   "quintal ensolarado da cidade do Modelo 2 (muro baixo, grama, buraco)",
+   "globo terrestre no céu",
+   "corte da Terra em camadas",
+   "túnel de vidro atravessando o globo",
+   "oceano azul aberto com sol"
+  ],
+  "planos": [
+   {
+    "t": "0,0–2,8 s",
+    "fala": "E se eu cavasse um buraco até o outro lado da Terra?",
+    "imagem": "GANCHO: em 0,0 s o TÉO (TEO_R6) no quintal ensolarado da cidade do Modelo 2, pá fincada na grama, olhando para a câmera; já dá a 1ª pazada (terra voando, POF). Texto GRANDE 'CAVAR ATÉ O JAPÃO?' + pop; HUD no topo 'PROFUNDIDADE 0 m'. Câmera em leve push-in.",
+    "hud": "PROFUNDIDADE 0 m",
+    "legenda": "CAVAR / ATÉ O JAPÃO?"
+   },
+   {
+    "t": "2,8–5,2 s",
+    "fala": "Todo mundo acha que sai no Japão.",
+    "imagem": "o vizinho (JORGE do elenco CharR6, camisa xadrez vermelha) debruçado no muro, rindo e apontando para baixo; placa de madeira cravada no buraco 'JAPÃO →' com seta para baixo; etiqueta vermelha 'MITO' entra com pop",
+    "hud": "PROFUNDIDADE 1 m",
+    "legenda": "SAI NO / JAPÃO"
+   },
+   {
+    "t": "5,2–8,0 s",
+    "fala": "Mas daqui do Brasil… a gente sai no meio do mar.",
+    "imagem": "corte seco (whip) para o globo terrestre girando no céu da cidade: linha amarela atravessa do Brasil até o outro lado e sai num ponto AZUL no oceano, longe do Japão; etiqueta 'OCEANO PACÍFICO'; a placa 'JAPÃO' ganha X vermelho (V10: riscado e reescrito 'MAR' em verde)",
+    "hud": "SAÍDA: MAR",
+    "legenda": "MAS… / NO MAR"
+   },
+   {
+    "t": "8,0–10,6 s",
+    "fala": "E o buraco mais fundo do mundo tem só uns doze quilômetros.",
+    "imagem": "V8: HUD de profundidade vira odômetro e gira até parar em '12.262 m' com tic; ao lado, torre de perfuração de blocos com etiqueta 'POÇO MAIS FUNDO DO MUNDO · RÚSSIA'; o Téo de boca aberta (2 olhos, 1 boca)",
+    "hud": "12.262 m",
+    "legenda": "12.262 / METROS"
+   },
+   {
+    "t": "10,6–12,8 s",
+    "fala": "Levaram uns vinte anos. E pararam.",
+    "imagem": "calendário de parede arrancando folhas até a etiqueta '~20 ANOS'; corte para a broca girando cada vez mais devagar até parar; carimbo vermelho 'PAROU' (frases-martelo: 'E pararam.' num corte só)",
+    "hud": "12.262 m",
+    "legenda": "20 ANOS / PAROU"
+   },
+   {
+    "t": "12,8–15,4 s",
+    "fala": "Lá embaixo, a rocha já tinha cento e oitenta graus.",
+    "imagem": "corte em visão de corte do chão: o poço fino descendo, rocha ficando laranja embaixo; termômetro grande subindo até '180 °C' com chiado; o Téo abanando a mão como se queimasse",
+    "hud": "180 °C",
+    "legenda": "180 / GRAUS"
+   },
+   {
+    "t": "15,4–18,4 s",
+    "fala": "Isso não é nem zero vírgula dois por cento do caminho.",
+    "imagem": "V9 (única vez): 2 barras verticais entram uma por batida: '12 km' (fiapinho) e '6.371 km ATÉ O CENTRO' (barra enorme que sobe para fora da tela); anotação à mão com seta 'nem começou!'",
+    "hud": "0,2% DO CAMINHO",
+    "legenda": "NEM / 0,2%"
+   },
+   {
+    "t": "18,4–21,2 s",
+    "fala": "No centro da Terra, são uns cinco mil e duzentos graus.",
+    "imagem": "câmera mergulha pelo corte da Terra (crosta → manto → núcleo laranja-branco); termômetro dispara e estoura em '5.200 °C' com flash e câmera lenta; etiqueta 'NÚCLEO'",
+    "hud": "5.200 °C",
+    "legenda": "5.200 / GRAUS"
+   },
+   {
+    "t": "21,2–23,4 s",
+    "fala": "Minha pá derreteria antes da metade.",
+    "imagem": "humor: a pá do Téo em close derretendo e pingando como sorvete; o Téo olha para a câmera com cara de 'sério?'; o vizinho gargalha no muro",
+    "hud": "5.200 °C",
+    "legenda": "A PÁ / DERRETE"
+   },
+   {
+    "t": "23,4–26,0 s",
+    "fala": "Mas e se desse pra pular?",
+    "imagem": "RE-GANCHO: 'Mas…' com corte seco; túnel reto de vidro atravessando o globo (ilustrativo); o Téo de óculos de mergulho na borda, contagem '3, 2, 1' na placa",
+    "hud": "TÚNEL PRONTO",
+    "legenda": "E SE / PULASSE?"
+   },
+   {
+    "t": "26,0–30,6 s",
+    "fala": "Eu cairia uns trinta e oito minutos.",
+    "imagem": "o Téo cai em câmera lenta pelo túnel, braços abertos, rindo; cronômetro grande no canto do vidro corre de '00:00' até '38:00'; linhas de velocidade; passa pelo brilho do centro",
+    "hud": "⏱ 38 min",
+    "legenda": "38 / MINUTOS"
+   },
+   {
+    "t": "30,6–33,4 s",
+    "fala": "Direto no mar. De boia.",
+    "imagem": "POF! o Téo brota de um buraco no meio do oceano azul com boia amarela na cintura, splash em câmera lenta; peixe olha para ele; etiqueta 'OUTRO LADO DO MUNDO'. Frases-martelo: 'Direto no mar.' / 'De boia.' em 2 cortes",
+    "hud": "SAÍDA: MAR ✔",
+    "legenda": "NO MAR / DE BOIA"
+   },
+   {
+    "t": "33,4–37,0 s",
+    "fala": "Manda pra quem ainda acha que chega no Japão.",
+    "imagem": "o Téo boiando acena para a câmera, sorriso; cartão final simples '@mundoemhistorias · E SE… toda semana' (sem número inventado)",
+    "hud": "",
+    "legenda": "MANDA PRA / QUEM ACHA"
+   }
+  ]
+ }
+}

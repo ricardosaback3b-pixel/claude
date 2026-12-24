@@ -1,0 +1,10 @@
+{
+ "TÉO": {
+  "visual": "TEO_R6 (3d/src/CharR6.tsx)",
+  "voz": "piper faber --length-scale 0.88"
+ },
+ "VIZINHO": {
+  "visual": "JORGE (3d/src/eps/divida_parts.tsx)",
+  "voz": "sem fala"
+ }
+}

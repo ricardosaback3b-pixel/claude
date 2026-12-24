@@ -1,0 +1,118 @@
+{
+ "slug": "e-se-buraco-ate-o-outro-lado",
+ "titulo": "E Se Eu Cavasse até o Outro Lado da Terra?",
+ "tipo": "unica",
+ "subtipo": "e_se",
+ "skill": "motor 3d/ MODELO 2 (TEO_R6, como a Cidade Dividida) + remotion-best-practices",
+ "status": "planejada",
+ "estilo": "motor 3d/ MODELO 2 (CharR6)",
+ "tema": "cavar até o outro lado da Terra: antípoda do Brasil no mar, poço de Kola 12.262 m/180 °C, núcleo ~5.200 °C, queda de ~38 min",
+ "narrador": "TÉO",
+ "voz": "piper faber --length-scale 0.88",
+ "parte_final": 1,
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-24/1752.json",
+   "planos": [
+    {
+     "t": "0,0–2,8 s",
+     "fala": "E se eu cavasse um buraco até o outro lado da Terra?",
+     "imagem": "GANCHO: em 0,0 s o TÉO (TEO_R6) no quintal ensolarado da cidade do Modelo 2, pá fincada na grama, olhando para a câmera; já dá a 1ª pazada (terra voando, POF). Texto GRANDE 'CAVAR ATÉ O JAPÃO?' + pop; HUD no topo 'PROFUNDIDADE 0 m'. Câmera em leve push-in.",
+     "hud": "PROFUNDIDADE 0 m",
+     "legenda": "CAVAR / ATÉ O JAPÃO?"
+    },
+    {
+     "t": "2,8–5,2 s",
+     "fala": "Todo mundo acha que sai no Japão.",
+     "imagem": "o vizinho (JORGE do elenco CharR6, camisa xadrez vermelha) debruçado no muro, rindo e apontando para baixo; placa de madeira cravada no buraco 'JAPÃO →' com seta para baixo; etiqueta vermelha 'MITO' entra com pop",
+     "hud": "PROFUNDIDADE 1 m",
+     "legenda": "SAI NO / JAPÃO"
+    },
+    {
+     "t": "5,2–8,0 s",
+     "fala": "Mas daqui do Brasil… a gente sai no meio do mar.",
+     "imagem": "corte seco (whip) para o globo terrestre girando no céu da cidade: linha amarela atravessa do Brasil até o outro lado e sai num ponto AZUL no oceano, longe do Japão; etiqueta 'OCEANO PACÍFICO'; a placa 'JAPÃO' ganha X vermelho (V10: riscado e reescrito 'MAR' em verde)",
+     "hud": "SAÍDA: MAR",
+     "legenda": "MAS… / NO MAR"
+    },
+    {
+     "t": "8,0–10,6 s",
+     "fala": "E o buraco mais fundo do mundo tem só uns doze quilômetros.",
+     "imagem": "V8: HUD de profundidade vira odômetro e gira até parar em '12.262 m' com tic; ao lado, torre de perfuração de blocos com etiqueta 'POÇO MAIS FUNDO DO MUNDO · RÚSSIA'; o Téo de boca aberta (2 olhos, 1 boca)",
+     "hud": "12.262 m",
+     "legenda": "12.262 / METROS"
+    },
+    {
+     "t": "10,6–12,8 s",
+     "fala": "Levaram uns vinte anos. E pararam.",
+     "imagem": "calendário de parede arrancando folhas até a etiqueta '~20 ANOS'; corte para a broca girando cada vez mais devagar até parar; carimbo vermelho 'PAROU' (frases-martelo: 'E pararam.' num corte só)",
+     "hud": "12.262 m",
+     "legenda": "20 ANOS / PAROU"
+    },
+    {
+     "t": "12,8–15,4 s",
+     "fala": "Lá embaixo, a rocha já tinha cento e oitenta graus.",
+     "imagem": "corte em visão de corte do chão: o poço fino descendo, rocha ficando laranja embaixo; termômetro grande subindo até '180 °C' com chiado; o Téo abanando a mão como se queimasse",
+     "hud": "180 °C",
+     "legenda": "180 / GRAUS"
+    },
+    {
+     "t": "15,4–18,4 s",
+     "fala": "Isso não é nem zero vírgula dois por cento do caminho.",
+     "imagem": "V9 (única vez): 2 barras verticais entram uma por batida: '12 km' (fiapinho) e '6.371 km ATÉ O CENTRO' (barra enorme que sobe para fora da tela); anotação à mão com seta 'nem começou!'",
+     "hud": "0,2% DO CAMINHO",
+     "legenda": "NEM / 0,2%"
+    },
+    {
+     "t": "18,4–21,2 s",
+     "fala": "No centro da Terra, são uns cinco mil e duzentos graus.",
+     "imagem": "câmera mergulha pelo corte da Terra (crosta → manto → núcleo laranja-branco); termômetro dispara e estoura em '5.200 °C' com flash e câmera lenta; etiqueta 'NÚCLEO'",
+     "hud": "5.200 °C",
+     "legenda": "5.200 / GRAUS"
+    },
+    {
+     "t": "21,2–23,4 s",
+     "fala": "Minha pá derreteria antes da metade.",
+     "imagem": "humor: a pá do Téo em close derretendo e pingando como sorvete; o Téo olha para a câmera com cara de 'sério?'; o vizinho gargalha no muro",
+     "hud": "5.200 °C",
+     "legenda": "A PÁ / DERRETE"
+    },
+    {
+     "t": "23,4–26,0 s",
+     "fala": "Mas e se desse pra pular?",
+     "imagem": "RE-GANCHO: 'Mas…' com corte seco; túnel reto de vidro atravessando o globo (ilustrativo); o Téo de óculos de mergulho na borda, contagem '3, 2, 1' na placa",
+     "hud": "TÚNEL PRONTO",
+     "legenda": "E SE / PULASSE?"
+    },
+    {
+     "t": "26,0–30,6 s",
+     "fala": "Eu cairia uns trinta e oito minutos.",
+     "imagem": "o Téo cai em câmera lenta pelo túnel, braços abertos, rindo; cronômetro grande no canto do vidro corre de '00:00' até '38:00'; linhas de velocidade; passa pelo brilho do centro",
+     "hud": "⏱ 38 min",
+     "legenda": "38 / MINUTOS"
+    },
+    {
+     "t": "30,6–33,4 s",
+     "fala": "Direto no mar. De boia.",
+     "imagem": "POF! o Téo brota de um buraco no meio do oceano azul com boia amarela na cintura, splash em câmera lenta; peixe olha para ele; etiqueta 'OUTRO LADO DO MUNDO'. Frases-martelo: 'Direto no mar.' / 'De boia.' em 2 cortes",
+     "hud": "SAÍDA: MAR ✔",
+     "legenda": "NO MAR / DE BOIA"
+    },
+    {
+     "t": "33,4–37,0 s",
+     "fala": "Manda pra quem ainda acha que chega no Japão.",
+     "imagem": "o Téo boiando acena para a câmera, sorriso; cartão final simples '@mundoemhistorias · E SE… toda semana' (sem número inventado)",
+     "hud": "",
+     "legenda": "MANDA PRA / QUEM ACHA"
+    }
+   ]
+  }
+ ],
+ "elenco_3d": {
+  "TÉO": "TEO_R6 (protagonista e narrador)",
+  "VIZINHO": "JORGE (CharR6, Cidade Dividida), sem fala"
+ },
+ "personagens": {}
+}

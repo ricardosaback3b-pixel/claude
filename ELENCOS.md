@@ -33,6 +33,10 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Prefeito** (PREFEITO): desenho `prefeito`, voz `kokoro:pm_santa` pitch 0.92 speed 0.9
 - **Policial** (POLICIAL): desenho `policial`, voz `piper:jeff` pitch 0.97 speed 1.0
 
+## E Se Eu Cavasse até o Outro Lado da Terra? (`e-se-buraco-ate-o-outro-lado`) — estilo `motor 3d/ MODELO 2 (CharR6)`, planejada
+- **Téo** (TÉO): `TEO_R6` (3d/src/CharR6.tsx), voz `piper:faber --length-scale 0.88` (voz fixa do E se)
+- **Vizinho** (VIZINHO): `JORGE` (3d/src/eps/divida_parts.tsx), sem fala
+
 ## E Se Você Soltasse uma Moeda do Arranha-Céu? (`e-se-moeda-do-arranha-ceu`) — estilo `zach-d-films (3D cartoon em código)`, publicada
 
 ## O Andar que Não Existe (`elevador`) — estilo `andar`, concluida

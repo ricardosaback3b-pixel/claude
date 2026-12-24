@@ -94,17 +94,17 @@ const CANAL_ROOMS=[
 ];
 const S=(d,h,m,dur)=>({d,h,m,dur});
 const CANAL_AGENTS=[
-  {room:'3d',nome:'Produtor Téo 3D',cargo:'Roteiro, vozes, render e controle de qualidade',modelo:'Opus',turnos:[S([2,4,0],15,23,90)],faz:'Escreve a história "Nessa cidade…", gera as vozes, renderiza o 3D do Téo, dá a nota viral e aprova.',shirt:0xe07a2e,hair:0x2b1a0e},
-  {room:'3d',nome:'Publicador Téo 3D',cargo:'Instagram + TikTok',modelo:'Sonnet',turnos:[S([2,4,0],21,52,15)],faz:'Posta o Téo 3D no Instagram e no TikTok e solta o story "ESTREOU EM 3D!".',shirt:0x2e86de,hair:0x111111},
+  {room:'3d',nome:'Produtor Téo 3D',cargo:'Roteiro, vozes, render e controle de qualidade',modelo:'Opus',turnos:[S([1,2,4,5,0],15,23,90)],faz:'Escreve a história "Nessa cidade…", gera as vozes, renderiza o 3D do Téo, dá a nota viral e aprova.',shirt:0xe07a2e,hair:0x2b1a0e},
+  {room:'3d',nome:'Publicador Téo 3D',cargo:'Instagram + TikTok + YouTube',modelo:'Sonnet',turnos:[S([1,2,4,5,0],21,52,15)],faz:'Posta o Téo 3D no Instagram, no TikTok e no YouTube e solta o story "ESTREOU EM 3D!".',shirt:0x2e86de,hair:0x111111},
   {room:'2d',nome:'Planejador',cargo:'Cronograma do dia seguinte',modelo:'—',turnos:null,quando:'Toda noite',faz:'Monta o cronograma, roteiros, elenco e vozes do dia seguinte, sem mudar personagens.',shirt:0x8e44ad,hair:0x4a2b12},
-  {room:'2d',nome:'Produtor 2D',cargo:'Civilizações, E se…?, explicativos 2D',modelo:'—',turnos:null,quando:'Turnos do cronograma 2D',faz:'Renderiza os vídeos 2D com cenários caprichados e cortes rápidos.',shirt:0xc0392b,hair:0x111111},
+  {room:'2d',nome:'Produtor 2D',cargo:'Civilizações, E se…? e construções em blocos',modelo:'—',turnos:null,quando:'Turnos do cronograma 2D',faz:'Renderiza os vídeos 2D com cenários caprichados e cortes rápidos.',shirt:0xc0392b,hair:0x111111},
   {room:'2d',nome:'Revisor (QC)',cargo:'Revisão obrigatória',modelo:'—',turnos:null,quando:'1h30 antes de cada post',faz:'Confere imagem, bocas e olhos, vozes, cenários e coerência antes de liberar.',shirt:0x16a085,hair:0x6b3e1f},
   {room:'2d',nome:'Publicador 2D',cargo:'Posts do rodízio 2D',modelo:'—',turnos:null,quando:'Horários fixos do cronograma',faz:'Publica os 2D no horário de Brasília, com capa e legenda.',shirt:0x34495e,hair:0x2b1a0e},
-  {room:'exp',nome:'Produtor Téo Explica',cargo:'Explicativo "como funciona"',modelo:'Opus',turnos:[S([1],9,23,90)],faz:'Pesquisa o tema, confere cada número e monta o explicativo 3D com o Téo.',shirt:0xf1c40f,hair:0x111111},
-  {room:'exp',nome:'Publicador Téo Explica',cargo:'Instagram + TikTok',modelo:'Opus',turnos:[S([1],17,52,15)],faz:'Publica o Téo Explica nas duas redes e posta o story "NOVO! TÉO EXPLICA".',shirt:0x2980b9,hair:0x4a2b12},
+  {room:'exp',nome:'Produtor Téo Explica',cargo:'Explicativo "como funciona"',modelo:'Opus',turnos:null,quando:'Sem vídeo agendado',faz:'Pesquisa o tema, confere cada número e monta o explicativo 3D com o Téo.',shirt:0xf1c40f,hair:0x111111},
+  {room:'exp',nome:'Publicador Téo Explica',cargo:'Instagram + TikTok',modelo:'Opus',turnos:null,quando:'Sem vídeo agendado',faz:'Publica o Téo Explica nas duas redes e posta o story "NOVO! TÉO EXPLICA".',shirt:0x2980b9,hair:0x4a2b12},
   {room:'conto',nome:'Produtor de Contos',cargo:'História curta com final feliz',modelo:'Opus',turnos:[S([3,6],9,23,30)],faz:'Escreve e renderiza o conto de uma parte só, leve e com final feliz, e revisa.',shirt:0xd35400,hair:0x2b1a0e},
   {room:'conto',nome:'Publicador de Contos',cargo:'Quarta e sábado',modelo:'Opus',turnos:[S([3,6],14,52,10)],faz:'Publica o conto e o story "NOVA HISTÓRIA!".',shirt:0x27ae60,hair:0x111111},
-  {room:'pub',nome:'Cartazista',cargo:'Stories "EM BREVE"',modelo:'—',turnos:null,quando:'Depois do planejamento',faz:'Cria os cartazes de cinema "EM BREVE / data · hora" de cada vídeo do dia.',shirt:0xe84393,hair:0xf5d061},
+  {room:'pub',nome:'Cartazista',cargo:'Stories "EM BREVE"',modelo:'—',turnos:null,quando:'De manhã, menos sábado',faz:'Cria os cartazes de cinema "EM BREVE / data · hora" de cada vídeo do dia.',shirt:0xe84393,hair:0xf5d061},
   {room:'pub',nome:'Respostas',cargo:'Comentários Instagram + TikTok',modelo:'—',turnos:null,quando:'Ao longo do dia',faz:'Responde os comentários, conta votos e indica a parte certa.',shirt:0x00b894,hair:0x2b1a0e},
   {room:'ana',nome:'Fechamento da Noite',cargo:'Fiscal + comentários + insights',modelo:'Opus',turnos:[S(ALL,23,23,15)],faz:'Fiscaliza o dia, responde os comentários da noite e atualiza o caderno do que viraliza.',shirt:0x6c5ce7,hair:0x111111},
   {room:'ana',nome:'Pesquisador de Sábado',cargo:'Caça vídeos virais',modelo:'Opus',turnos:[S([0],0,47,110),S([0],2,47,110),S([0],4,47,110)],faz:'Usa os créditos que sobram da semana para pesquisar virais e anotar regras por categoria.',shirt:0xfdcb6e,hair:0x4a2b12},
@@ -152,7 +152,7 @@ function tvChat(){const ig=LIVE.ig||[],rec=LIVE.rec||[];const lp=LIVE.lastPub;co
   const tt=(LIVE.tt||[])[0];if(tt)opts.push(freshV(tt)?'No TikTok o último acabou de sair, ainda sem média':`No TikTok o último tá com ${viewsTxt(tt.views)}`);
   return opts.length?opts[Math.floor(Math.random()*opts.length)]:null;}
 function spFmt(iso){
-  if(!iso)return '—';
+  if(isNaN(Date.parse(iso)))return '—';
   const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date(iso)).map(x=>[x.type,x.value]));
   return `${DOW[['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday)]} ${String(+p.hour%24).padStart(2,'0')}:${p.minute}`;
 }
@@ -611,35 +611,26 @@ function buildFree(fg,F){
 /* ================= SET DE FILMAGEM ================= */
 /* histórias que estão sendo produzidas (retrato tirado do repositório em 12/12; o quadro "Quadro do set" nas tarefas agendadas, se existir, tem prioridade) */
 const TEO_LOOK={nome:'Téo',shirt:'#e8b33a',pants:'#1d3a6e',hair:'#1a0f08',skin:'#b5683c',acc:['logo','relogio','topete']};
-const BOARD={atualizado:'2026-12-12',producoes:[
- {tipo:'conto',data:'2026-12-12',post:'14:52',titulo:'A Festa Que Todo Mundo Estragou',cenario:'festa',
-  elenco:[{nome:'Nina',shirt:'#ff8fb1',pants:'#ff8fb1',hair:'#3b2412',skin:'#d9a47a',acc:['laco']},{nome:'Pai',shirt:'#2e8b57',pants:'#2c3e50',hair:'#2b1a0e',skin:'#c68a5a'},{nome:'Dona Neusa',shirt:'#e84393',pants:'#4a2b3a',hair:'#7a3b1f',skin:'#e0b08a'},{nome:'Seu Beto',shirt:'#ffffff',pants:'#333333',hair:'#555555',skin:'#d9a47a',acc:['chef','bigode']}],
-  falas:[['Nina','Começou com um bilhete colado na geladeira.'],['Pai','Nina! Não lê a geladeira!'],['Nina','Que geladeira?'],['Nina','Meu pai é o pior escondedor do mundo.'],['Nina','Ele enfiou quarenta balões no carro.'],['Nina','Vinte e três pessoas guardando segredo. No meu tablet.']]},
- {tipo:'2d',data:'2026-12-12',post:'17:52',titulo:'O Teleférico Parou · Parte 4',cenario:'teleferico',
-  elenco:[{nome:'Você',shirt:'#e74c3c',pants:'#2c3e50',hair:'#2b1a0e',skin:'#d9a47a'},{nome:'Dr. Paulo',shirt:'#dfe6e9',pants:'#34495e',hair:'#7f8c8d',skin:'#e0b08a',acc:['jaleco','oculos']},{nome:'Bia',shirt:'#ff8fb1',pants:'#34495e',hair:'#f1d27a',skin:'#f1c9a5'},{nome:'Operador',shirt:'#2e86de',pants:'#2c3e50',hair:'#cfcfcf',skin:'#c68a5a',acc:['cap','bigode'],capColor:'#2c3e50'}],
-  falas:[['Bia','A torre tá balançando!'],['Você','A cabine sete caiu.'],['Você','Dois rádios. Duas ordens.'],['Operador','Não pisa na escada. O parafuso de cima tá frouxo.'],['Você','Cinco e meia. Vocês chegaram na torre.']]},
- {tipo:'3d',data:'2026-12-13',post:'21:52',titulo:'Nessa cidade, o seu vagão é decidido pela nota',cenario:'trem',
-  elenco:[TEO_LOOK,{nome:'Bia',shirt:'#3fa34d',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['trancas']},{nome:'Maquinista',shirt:'#34495e',pants:'#2c3e50',hair:'#dddddd',skin:'#e3b48f',acc:['cap','bigode'],capColor:'#22305a'},{nome:'Colega',shirt:'#e74c3c',pants:'#2c3e50',hair:'#2b1a0e',skin:'#c68a5a'}],
-  falas:[['Téo','Nessa cidade… nada é normal.'],['Téo','A porta apitou vermelho.'],['Bia','Caí pro último vagão por meio ponto!'],['Maquinista','Eu nunca aprendi a frear…']]},
- {tipo:'3d',data:'2026-12-15',post:'21:52',titulo:'Nessa cidade, um muro separa dois sistemas · Parte 1/3',cenario:'cidade',
-  elenco:[TEO_LOOK,{nome:'Bia',shirt:'#3fa34d',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['trancas']},{nome:'Pai do Téo',shirt:'#f4f1ea',pants:'#2c3e50',hair:'#2b1a0e',skin:'#d9a47a',acc:['chef','bigode']},{nome:'Seu Jorge',shirt:'#b03a2e',pants:'#34495e',hair:'#d9a47a',skin:'#d9a47a'}],
-  falas:[['Téo','Nessa cidade, uma linha amarela dividiu tudo ao meio.'],['Téo','E a minha melhor amiga ficou do outro lado.'],['Bia','Aqui ninguém paga médico, Téo!'],['Seu Jorge','E agora? Quem me ajuda?'],['Bia','Negado. Porque já existe a Padaria Número Três.']]},
- {tipo:'3d',data:'2026-12-16',post:'21:52',titulo:'Nessa cidade, a promessa virou outra coisa · Parte 2/3',cenario:'cidade',
-  elenco:[TEO_LOOK,{nome:'Bia',shirt:'#3fa34d',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['trancas']},{nome:'Pai do Téo',shirt:'#f4f1ea',pants:'#2c3e50',hair:'#2b1a0e',skin:'#d9a47a',acc:['chef','bigode']},{nome:'Chefe do Conselho',shirt:'#7f8c8d',pants:'#4d5656',hair:'#111111',skin:'#e0b08a',acc:['oculos']}],
-  falas:[['Téo','Vinte anos depois, os dois lados viraram o contrário do que prometeram.'],['Téo','O pastel do meu pai virou trinta lojas.'],['Bia','Sapato tem dois modelos: o marrom e o marrom.'],['Téo','Começaram a construir um muro.']]},
- {tipo:'3d',data:'2026-12-17',post:'21:52',titulo:'Nessa cidade, o muro só tinha um lado · Parte 3/3',cenario:'cidade',
-  elenco:[TEO_LOOK,{nome:'Bia',shirt:'#3fa34d',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['trancas']},{nome:'Dona Rosa',shirt:'#ffffff',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['jaleco']},{nome:'Chefe do Conselho',shirt:'#7f8c8d',pants:'#4d5656',hair:'#111111',skin:'#e0b08a',acc:['oculos']}],
-  falas:[['Téo','Nessa cidade, o muro tinha guarda de um lado só.'],['Téo','Mas a gente podia reclamar.'],['Bia','Téo, aqui a gente ganhou igualdade.'],['Téo','E você? Morava em qual lado?']]},
- {tipo:'3d',data:'2026-12-20',post:'21:52',titulo:'Nessa cidade, quem faz barulho é levado · Parte 1/3',cenario:'cidade',
-  elenco:[TEO_LOOK,{nome:'Bia',shirt:'#3fa34d',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['trancas']},{nome:'Vizinho',shirt:'#9b59b6',pants:'#9b59b6',hair:'#555555',skin:'#e0b08a'}],
-  falas:[['Téo','Nessa cidade, quem faz barulho depois das dez da noite é levado por um caminhão.'],['Téo','E hoje eu tô com soluço.'],['Téo','Faltam dez minutos.'],['Téo','Nem a Bia, a minha melhor amiga, conta pra onde foi.']]},
- {tipo:'3d',data:'2026-12-22',post:'21:52',titulo:'Nessa cidade, quem é levado volta sorrindo · Parte 2/3',cenario:'cidade',
-  elenco:[TEO_LOOK,{nome:'Bia',shirt:'#3fa34d',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['trancas']},{nome:'Vizinho',shirt:'#9b59b6',pants:'#9b59b6',hair:'#555555',skin:'#e0b08a'}],
-  falas:[['Téo','Eles me levaram.'],['Téo','Lá dentro, ninguém falava.'],['Téo','E todo mundo balançava a cabeça igualzinho.'],['Téo','Tentei abrir a porta. Trancada por fora.']]},
+const BOARD={atualizado:'2026-12-24',producoes:[
+ {tipo:'conto',data:'2026-12-23',post:'14:52',titulo:'Os Bilhetes no Avental',cenario:'cidade',
+  elenco:[{nome:'Duda',shirt:'#ff8fb1',pants:'#2c3e50',hair:'#3b2412',skin:'#d9a47a',acc:['cap'],capColor:'#e84393'},{nome:'Seu Lino',shirt:'#ffffff',pants:'#333333',hair:'#555555',skin:'#c68a5a',acc:['chef','bigode']},{nome:'Dona Rosana',shirt:'#34495e',pants:'#2c3e50',hair:'#2b1a0e',skin:'#e0b08a'}],
+  falas:[['Duda','Toda manhã aparece um bilhete no bolso do meu avental.'],['Duda','É a senhora, né?'],['Dona Rosana','Eu? Olha a minha letra.'],['Duda','O senhor escreve bilhete?'],['Seu Lino','Tenho cara de carteiro?']]},
+ {tipo:'2d',subtipo:'e_se',data:'2026-12-24',post:'17:52',titulo:'E Se Eu Cavasse até o Outro Lado da Terra?',cenario:'cidade',
+  elenco:[TEO_LOOK,{nome:'Vizinho',shirt:'#b03a2e',pants:'#34495e',hair:'#d9a47a',skin:'#d9a47a'}],
+  falas:[['Téo','E se eu cavasse um buraco até o outro lado da Terra?'],['Téo','Todo mundo acha que sai no Japão.'],['Téo','Minha pá derreteria antes da metade.'],['Téo','Mas e se desse pra pular?']]},
  {tipo:'3d',data:'2026-12-24',post:'21:52',titulo:'Nessa cidade, o silêncio tinha um segredo · Parte 3/3',cenario:'cidade',
   elenco:[TEO_LOOK,{nome:'Bia',shirt:'#3fa34d',pants:'#2c3e50',hair:'#1a1010',skin:'#8d5a3b',acc:['trancas']},{nome:'Prefeito',shirt:'#1f4e9c',pants:'#1f4e9c',hair:'#3b2412',skin:'#c68a5a'}],
   falas:[['Téo','Anteriormente: o caminhão me levou, e a Bia me chamou.'],['Téo','E por que ninguém contava?'],['Téo','Nessa cidade, o silêncio tinha um segredo.']]},
- {tipo:'exp',data:'2026-12-14',post:'17:52',titulo:'Téo Explica · tema da semana',cenario:'greenscreen',elenco:[TEO_LOOK],falas:[['Téo','Como isso funciona? Eu te explico!']]},
+ {tipo:'3d',data:'2026-12-25',post:'14:00',titulo:'O Rei do Cristal Verde',cenario:'cidade',elenco:[TEO_LOOK],falas:[]},
+ {tipo:'3d',data:'2026-12-25',post:'21:52',titulo:'Nessa cidade, as salas trocam de lugar',cenario:'cidade',
+  elenco:[TEO_LOOK,{nome:'Nina',shirt:'#ff8fb1',pants:'#ff8fb1',hair:'#1a0f08',skin:'#b5683c',acc:['laco']}],
+  falas:[['Téo','Nessa cidade, as salas trocam de lugar.']]},
+ {tipo:'3d',data:'2026-12-27',post:'21:52',titulo:'Nessa cidade, ninguém enxerga as cores',cenario:'cidade',
+  elenco:[TEO_LOOK,{nome:'Guardião',shirt:'#8a8f98',pants:'#5b6068',hair:'#dddddd',skin:'#e0b08a'}],
+  falas:[['Téo','Nessa cidade, ninguém enxerga as cores.']]},
+ {tipo:'3d',data:'2026-12-28',post:'21:52',titulo:'Nessa cidade, todo espirro te troca de lugar',cenario:'cidade',
+  elenco:[TEO_LOOK,{nome:'Lili',shirt:'#e86a9a',pants:'#2c3e50',hair:'#1a0f08',skin:'#b5683c',acc:['laco']}],
+  falas:[['Téo','Nessa cidade, todo espirro te troca de lugar.'],['Téo','ATCHIM!']]},
 ]};
 const SUBT={civilizacao:'Civilização',e_se:'E se…?',explicativo:'Explicativo 2D',especial:'Especial',unica:'Conto'};
 function prodName(e,t){const b=PRODS[t||e&&e.tipo];return (b?b.nome:'')+(e&&e.subtipo&&SUBT[e.subtipo]?' · '+SUBT[e.subtipo]:'');}
@@ -652,7 +643,10 @@ function getBoard(){
 function spDate(d=new Date()){return new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);}
 function entryFor(tipo,when){
   const B=getBoard().producoes.filter(e=>e.tipo===tipo);if(!B.length)return null;const day=spDate(when||new Date());
-  const today=B.filter(e=>e.data===day);if(today.length)return today[0];
+  const today=B.filter(e=>e.data===day).sort((a,b)=>(a.post||'')<(b.post||'')?-1:1);
+  // dois posts no mesmo dia: vale o que ainda vai sair (30 min de folga para a estreia)
+  const hm=new Date(+(when||new Date())-18e5).toLocaleTimeString('en-GB',{timeZone:'America/Sao_Paulo'}).slice(0,5);
+  if(today.length)return today.find(e=>(e.post||'99')>=hm)||today[today.length-1];
   const fut=B.filter(e=>e.data>day).sort((a,b)=>a.data<b.data?-1:1);if(fut.length)return fut[0];
   return B.sort((a,b)=>a.data<b.data?1:-1)[0];
 }
@@ -1715,7 +1709,7 @@ function agentOf(t){return CANAL_AGENTS.find(a=>(a.trigs||[]).includes(t));}
 const ONEOFF3D=t=>('cron_expression' in t)&&!t.cron_expression&&/Produzir|Publicar/i.test(t.name||'')&&!/Explica|Conto|Fábrica|2D|Vlog/i.test(t.name||'');
 function fitsAgent(a,t){if(ONEOFF3D(t))return a.nome===(/Publicar/i.test(t.name)?'Publicador Téo 3D':'Produtor Téo 3D');return (MATCH[a.nome]||[]).some(r=>r.test(t.name||''));}
 function onTriggers(all){
-  all=all.filter(t=>!('cron_expression' in t)||/@mundoemhistorias|Quadro do set/i.test(t.name||''));LIVE.trig=all;LIVE.at=Date.now();
+  all=all.filter(t=>!('cron_expression' in t)||ONEOFF3D(t)||/@mundoemhistorias|Quadro do set/i.test(t.name||''));LIVE.trig=all;LIVE.at=Date.now();
   for(const a of CANAL_AGENTS){a.trigs=all.filter(t=>t.enabled&&fitsAgent(a,t));a._steps=undefined;}
   // evento mais recente para o letreiro
   let ev=[];
@@ -1744,7 +1738,7 @@ async function startLive(){
   async function pull(){
     try{
       const today=spDate(),tom=addDay(today,1);const fab=[];
-      await Promise.all([today,tom].flatMap(day=>SLOTS.map(async s=>{const d=await get(`fabrica/${day}/${s}.json`);if(d&&d.horario)fab.push(Object.assign({_day:day},d));})));
+      await Promise.all([today,tom].flatMap(day=>SLOTS.map(async s=>{const d=await get(`fabrica/${day}/${s}.json`);if(d&&d.publicado&&isNaN(Date.parse(d.publicado.em)))d.publicado.em=day+'T'+d.horario+':00-03:00';if(d&&d.horario)fab.push(Object.assign({_day:day},d));})));
       fab.sort((a,b)=>(a._day+a.horario)<(b._day+b.horario)?-1:1);
       // quadro de histórias
       const prods=[];
@@ -1754,14 +1748,15 @@ async function startLive(){
           const parte=fl&&fl.partes&&(fl.partes[String(d.parte||1)]||Object.values(fl.partes)[0]);
           if(Array.isArray(parte))falas=parte.filter(x=>x&&x.texto).slice(0,6).map(x=>[(P[x.personagem]||{}).nome||x.personagem,String(x.texto)]);}
         if(!elenco.length&&typeof d.elenco==='string')elenco=d.elenco.split(';').map(x=>x.trim().split(/\s+/)[0]).filter(Boolean).slice(0,4).map(n=>lookFor(n[0]+n.slice(1).toLowerCase()));
+        const PP=d.pre_roteiro&&d.pre_roteiro.personagens;if(!elenco.length&&PP&&!Array.isArray(PP)&&typeof PP==='object')elenco=Object.keys(PP).slice(0,4).map(n=>lookFor(n[0]+n.slice(1).toLowerCase()));
         prods.push({tipo:isConto(d)?'conto':'2d',subtipo:isConto(d)?null:(d.subtipo||null),data:d._day,post:d.horario,titulo:d.titulo+(d.parte&&d.tipo!=='unica'?' · Parte '+d.parte:''),cenario:cen((d.historia||'')+' '+d.titulo),elenco,falas,_d:d});}
-      const e3=await get('3d/estado3d.json');const old3=BOARD.producoes.find(e=>e.tipo==='3d');const oldx=BOARD.producoes.find(e=>e.tipo==='exp');
+      const e3=await get('3d/estado3d.json');const old3=BOARD.producoes.find(e=>e.tipo==='3d');
       if(old3){const B3=BOARD.producoes.filter(e=>e.tipo==='3d');const tpd=(e3&&e3.titulo_por_data)||{};const SE=(e3&&e3.serie_especial&&e3.serie_especial.partes)||{};const tot=Object.keys(SE).length;
-        const n=nextStart(byName('Publicador Téo 3D').userData.agent.turnos);const days=new Set(Object.keys(SE).filter(d=>d>=today));if(n)days.add(spDate(new Date(n)));
-        for(const day of [...days].sort()){const tp=tpd[day];const fromB=B3.find(e=>e.data===day);const base=fromB||B3.find(e=>!/Parte \d/.test(e.titulo))||old3;const pn=SE[day]?Object.keys(SE).sort().indexOf(day)+1:0;const m=pn?[0,pn]:null;
+        const n=nextStart(byName('Publicador Téo 3D').userData.agent.turnos);const days=new Set(Object.keys(tpd).filter(d=>d>=today));if(n)days.add(spDate(new Date(n)));
+        for(const day of [...days].sort()){const tp=tpd[day];const fromB=B3.find(e=>e.data===day&&e.post==='21:52');const base=fromB||Object.assign({},old3,{titulo:'Téo 3D',elenco:[TEO_LOOK],falas:[]});const pn=SE[day]?Object.keys(SE).sort().indexOf(day)+1:0;const m=pn?[0,pn]:null;
           const tit=tp&&tp.titulo?tp.titulo+(m&&SE[day]?' · Parte '+m[1]+(tot?'/'+tot:''):''):(fromB?fromB.titulo:(e3&&e3.titulo)||base.titulo);
-          prods.push(Object.assign({},base,{titulo:tit,data:day}));}}
-      if(oldx)prods.push(oldx);
+          prods.push(Object.assign({},base,{titulo:tit,data:day,post:'21:52'}));}
+        for(const s of (e3&&e3.especiais)||[])if(s.data>=today&&s.hora)prods.push({tipo:'3d',data:s.data,post:s.hora,titulo:s.titulo,cenario:'cidade',elenco:[TEO_LOOK],falas:[]});}
       if(prods.length){BOARD.producoes=prods;BOARD.atualizado=today;LIVE.boardLive=true;}
       // turnos pela agenda + arquivos (nomes no formato das tarefas)
       const T=[];const now=Date.now();

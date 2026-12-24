@@ -82,50 +82,57 @@ const FLOORS=[
   {n:3,name:'Andar livre',sub:'Escolha um nicho',kind:'free'},
   {n:4,name:'Set de Filmagem',sub:'Gravações · camarim · elenco',kind:'set'},
   {n:5,name:'Lounge',sub:'Café, jogos e descanso',kind:'lounge'},
-  {n:6,name:'Mundo em Histórias',sub:'@mundoemhistorias · 16 agentes',kind:'canal'},
+  {n:6,name:'Mundo em Histórias',sub:'@mundoemhistorias · 17 agentes',kind:'canal'},
 ];
 const CANAL_ROOMS=[
-  {id:'3d',  name:'Estúdio Téo 3D',      x:-10,z:-6, w:10,d:8, carpet:0x183a3a},
-  {id:'2d',  name:'Fábrica 2D',          x:0,  z:-6, w:10,d:8, carpet:0x2a2140},
-  {id:'exp', name:'Téo Explica',         x:10, z:-6, w:10,d:8, carpet:0x15324a},
-  {id:'conto',name:'Sala dos Contos',    x:-10,z:6,  w:10,d:8, carpet:0x3a2a18},
+  {id:'3d',  name:'Estúdio 3D',          x:-10,z:-6, w:10,d:8, carpet:0x183a3a},
+  {id:'2d',  name:'Estúdio 2D',          x:0,  z:-6, w:10,d:8, carpet:0x2a2140},
+  {id:'exp', name:'Direção e Roteiro',   x:10, z:-6, w:10,d:8, carpet:0x15324a},
+  {id:'conto',name:'Sites e Trade',      x:-10,z:6,  w:10,d:8, carpet:0x3a2a18},
   {id:'pub', name:'Central de Publicação',x:0, z:6,  w:10,d:8, carpet:0x1d2a1d},
   {id:'ana', name:'Análise & Pesquisa',  x:10, z:6,  w:10,d:8, carpet:0x2c1d24},
 ];
 const S=(d,h,m,dur)=>({d,h,m,dur});
 const CANAL_AGENTS=[
-  {room:'3d',nome:'Produtor Téo 3D',cargo:'Roteiro, vozes, render e controle de qualidade',modelo:'Opus',turnos:[S([1,2,4,5,0],15,23,90)],faz:'Escreve a história "Nessa cidade…", gera as vozes, renderiza o 3D do Téo, dá a nota viral e aprova.',shirt:0xe07a2e,hair:0x2b1a0e},
-  {room:'3d',nome:'Publicador Téo 3D',cargo:'Instagram + TikTok + YouTube',modelo:'Sonnet',turnos:[S([1,2,4,5,0],21,52,15)],faz:'Posta o Téo 3D no Instagram, no TikTok e no YouTube e solta o story "ESTREOU EM 3D!".',shirt:0x2e86de,hair:0x111111},
-  {room:'2d',nome:'Planejador',cargo:'Cronograma do dia seguinte',modelo:'—',turnos:null,quando:'Toda noite',faz:'Monta o cronograma, roteiros, elenco e vozes do dia seguinte, sem mudar personagens.',shirt:0x8e44ad,hair:0x4a2b12},
-  {room:'2d',nome:'Produtor 2D',cargo:'Civilizações, E se…? e construções em blocos',modelo:'—',turnos:null,quando:'Turnos do cronograma 2D',faz:'Renderiza os vídeos 2D com cenários caprichados e cortes rápidos.',shirt:0xc0392b,hair:0x111111},
-  {room:'2d',nome:'Revisor (QC)',cargo:'Revisão obrigatória',modelo:'—',turnos:null,quando:'1h30 antes de cada post',faz:'Confere imagem, bocas e olhos, vozes, cenários e coerência antes de liberar.',shirt:0x16a085,hair:0x6b3e1f},
-  {room:'2d',nome:'Publicador 2D',cargo:'Posts do rodízio 2D',modelo:'—',turnos:null,quando:'Horários fixos do cronograma',faz:'Publica os 2D no horário de Brasília, com capa e legenda.',shirt:0x34495e,hair:0x2b1a0e},
-  {room:'exp',nome:'Produtor Téo Explica',cargo:'Explicativo "como funciona"',modelo:'Opus',turnos:null,quando:'Sem vídeo agendado',faz:'Pesquisa o tema, confere cada número e monta o explicativo 3D com o Téo.',shirt:0xf1c40f,hair:0x111111},
-  {room:'exp',nome:'Publicador Téo Explica',cargo:'Instagram + TikTok',modelo:'Opus',turnos:null,quando:'Sem vídeo agendado',faz:'Publica o Téo Explica nas duas redes e posta o story "NOVO! TÉO EXPLICA".',shirt:0x2980b9,hair:0x4a2b12},
-  {room:'conto',nome:'Produtor de Contos',cargo:'História curta com final feliz',modelo:'Opus',turnos:[S([3,6],9,23,30)],faz:'Escreve e renderiza o conto de uma parte só, leve e com final feliz, e revisa.',shirt:0xd35400,hair:0x2b1a0e},
-  {room:'conto',nome:'Publicador de Contos',cargo:'Quarta e sábado',modelo:'Opus',turnos:[S([3,6],14,52,10)],faz:'Publica o conto e o story "NOVA HISTÓRIA!".',shirt:0x27ae60,hair:0x111111},
-  {room:'pub',nome:'Cartazista',cargo:'Stories "EM BREVE"',modelo:'—',turnos:null,quando:'De manhã, menos sábado',faz:'Cria os cartazes de cinema "EM BREVE / data · hora" de cada vídeo do dia.',shirt:0xe84393,hair:0xf5d061},
-  {room:'pub',nome:'Respostas',cargo:'Comentários Instagram + TikTok',modelo:'—',turnos:null,quando:'Ao longo do dia',faz:'Responde os comentários, conta votos e indica a parte certa.',shirt:0x00b894,hair:0x2b1a0e},
-  {room:'ana',nome:'Fechamento da Noite',cargo:'Fiscal + comentários + insights',modelo:'Opus',turnos:[S(ALL,23,23,15)],faz:'Fiscaliza o dia, responde os comentários da noite e atualiza o caderno do que viraliza.',shirt:0x6c5ce7,hair:0x111111},
-  {room:'ana',nome:'Pesquisador de Sábado',cargo:'Caça vídeos virais',modelo:'Opus',turnos:[S([0],0,47,110),S([0],2,47,110),S([0],4,47,110)],faz:'Usa os créditos que sobram da semana para pesquisar virais e anotar regras por categoria.',shirt:0xfdcb6e,hair:0x4a2b12},
+  {room:'exp',nome:'Diretor',cargo:'Chefe da equipe',modelo:'—',faz:'Recebe os pedidos, divide o trabalho entre os agentes e confere cada entrega.',shirt:0x1b2a49,hair:0x111111},
+  {room:'exp',nome:'Estrategista',cargo:'Ideias e calendário',modelo:'—',faz:'Escolhe os temas e monta o cronograma do dia seguinte.',shirt:0x8e44ad,hair:0x4a2b12},
+  {room:'exp',nome:'Roteirista',cargo:'Histórias, títulos e legendas',modelo:'—',faz:'Escreve o roteiro, o título, o texto da capa e a legenda de cada vídeo.',shirt:0xd35400,hair:0x2b1a0e},
+  {room:'3d',nome:'Produtor 3D',cargo:'Vídeos do Téo',modelo:'—',faz:'Monta e renderiza os vídeos 3D do Téo.',shirt:0xe07a2e,hair:0x2b1a0e},
+  {room:'3d',nome:'Sonoplasta',cargo:'Vozes, música e efeitos',modelo:'—',faz:'Faz as vozes, os tempos da legenda, a música e os efeitos.',shirt:0x00a8b5,hair:0x111111},
+  {room:'2d',nome:'Produtor 2D',cargo:'Contos, civilizações e blocos',modelo:'—',faz:'Monta e renderiza os contos, as civilizações e as construções em blocos.',shirt:0xc0392b,hair:0x111111},
+  {room:'2d',nome:'Capista',cargo:'Capas e stories',modelo:'—',faz:'Cria as capas e os stories EM BREVE e ESTREOU.',shirt:0xe84393,hair:0xf5d061},
+  {room:'2d',nome:'Revisor',cargo:'Aprova ou reprova',modelo:'—',faz:'Confere imagem, vozes, história e capa antes de liberar o vídeo.',shirt:0x16a085,hair:0x6b3e1f},
+  {room:'pub',nome:'Publicador',cargo:'Instagram + TikTok + YouTube',modelo:'Sonnet',faz:'Posta os vídeos aprovados nas redes, no horário de Brasília.',shirt:0x2e86de,hair:0x111111},
+  {room:'pub',nome:'Comentários',cargo:'Conversa com o público',modelo:'Sonnet',faz:'Responde os comentários puxando conversa.',shirt:0x00b894,hair:0x2b1a0e},
+  {room:'ana',nome:'Analista',cargo:'Números das redes',modelo:'Sonnet',faz:'Lê as visualizações e a retenção e mostra o que funciona.',shirt:0x6c5ce7,hair:0x111111},
+  {room:'ana',nome:'Fiscal',cargo:'Confere se tudo saiu',modelo:'Sonnet',faz:'Confere se os posts do dia saíram e se o dia seguinte está pronto.',shirt:0x34495e,hair:0x2b1a0e},
+  {room:'ana',nome:'Espião',cargo:'Caça vídeos virais',modelo:'Sonnet',faz:'Estuda vídeos virais e referências e anota o que funciona.',shirt:0xfdcb6e,hair:0x4a2b12},
+  {room:'conto',nome:'Criador de Sites',cargo:'Sites e páginas',modelo:'—',faz:'Cria e atualiza os sites.',shirt:0x2980b9,hair:0x4a2b12},
+  {room:'conto',nome:'Auditor de Sites',cargo:'Segurança e busca',modelo:'—',faz:'Testa a segurança, a privacidade e a busca dos sites.',shirt:0x7f8c8d,hair:0x111111},
+  {room:'conto',nome:'Trader',cargo:'Cripto no simulado',modelo:'—',faz:'Testa estratégias com dados históricos, só no simulado.',shirt:0x27ae60,hair:0x111111},
+  {room:'conto',nome:'Zelador do Prédio',cargo:'Cuida do Prédio Claude',modelo:'Sonnet',faz:'Mantém o prédio igual ao que está acontecendo de verdade.',shirt:0xf1c40f,hair:0x2b1a0e},
 ];
-// quais tarefas agendadas cada agente representa (pelo nome da tarefa)
-const MATCH={
- 'Produtor Téo 3D':[/Téo 3D · Produzir/i],
- 'Publicador Téo 3D':[/Téo 3D · Publicar/i],
- 'Planejador':[/Planej/i],
- 'Produtor 2D':[/^(?!.*(Téo|Conto)).*(Produzir|Produção|Estação 2)/i],
- 'Revisor (QC)':[/^(?!.*Conto).*(Revis|Controle de qualidade|Estação 3|Inspe)/i],
- 'Publicador 2D':[/^(?!.*(Téo|Conto|story|stories)).*Publica/i],
- 'Produtor Téo Explica':[/Téo Explica · Produzir/i],
- 'Publicador Téo Explica':[/Téo Explica · Publicar/i],
- 'Produtor de Contos':[/Conto.*Produzir/i],
- 'Publicador de Contos':[/Conto.*Publicar/i],
- 'Cartazista':[/EM BREVE|Cartaz/i],
- 'Respostas':[/Responder coment/i],
- 'Fechamento da Noite':[/Fechamento/i],
- 'Pesquisador de Sábado':[/Pesquisa de sábado/i],
-};
+// tarefas agendadas: quem trabalha em cada uma. Vale a primeira que combinar com o nome.
+const TAREFAS=[
+  {nome:'Téo 3D · Produzir',rx:/Téo 3D · Produzir/i,tipo:'3d',fase:'prod',quem:['Diretor','Roteirista','Sonoplasta','Produtor 3D','Capista','Revisor'],turnos:[S([1,2,4,5,0],15,23,90)]},
+  {nome:'Téo 3D · Publicar',rx:/Téo 3D · Publicar/i,tipo:'3d',fase:'pub',quem:['Publicador'],turnos:[S([1,2,4,5,0],21,52,15)]},
+  {rx:/Téo Explica · Produzir/i,tipo:'exp',fase:'prod',quem:['Diretor','Roteirista','Sonoplasta','Produtor 3D','Capista','Revisor']},
+  {rx:/Téo Explica · Publicar/i,tipo:'exp',fase:'pub',quem:['Publicador']},
+  {nome:'Conto · Produzir',rx:/Conto.*Produzir/i,tipo:'conto',fase:'prod',quem:['Diretor','Roteirista','Produtor 2D','Revisor'],turnos:[S([3,6],9,23,30)]},
+  {nome:'Conto · Publicar',rx:/Conto.*Publicar/i,tipo:'conto',fase:'pub',quem:['Publicador'],turnos:[S([3,6],14,52,10)]},
+  {nome:'Em breve',rx:/EM BREVE|Cartaz/i,quem:['Capista'],turnos:[S([0,1,2,3,4,5],7,17,3)]},
+  {nome:'Planejamento 2D',rx:/Planej/i,quem:['Estrategista','Roteirista'],turnos:[S(ALL,21,47,12)]},
+  {rx:/Revis|Controle de qualidade|Estação 3|Inspe/i,quem:['Revisor']},
+  {rx:/Produzir|Produção|Estação 2/i,tipo:'2d',fase:'prod',quem:['Produtor 2D']},
+  {rx:/Publica/i,tipo:'2d',fase:'pub',quem:['Publicador']},
+  {nome:'Responder comentários',rx:/Responder coment/i,quem:['Comentários'],turnos:[S(ALL,13,35,4),S(ALL,19,35,4),S(ALL,23,35,4)]},
+  {nome:'Fechamento',rx:/Fechamento/i,quem:['Fiscal','Analista'],turnos:[S(ALL,23,23,15)]},
+  {nome:'Pesquisa de sábado',rx:/Pesquisa de sábado/i,quem:['Espião'],turnos:[S([0],0,47,110),S([0],2,47,110),S([0],4,47,110)]},
+  {nome:'Dados do prédio',rx:/Dados do prédio/i,quem:['Zelador do Prédio'],turnos:[S(ALL,12,46,8),S(ALL,21,46,8)]},
+];
+for(const a of CANAL_AGENTS){a.turnos=TAREFAS.filter(x=>x.turnos&&x.quem.includes(a.nome)).flatMap(x=>x.turnos);if(!a.turnos.length)a.turnos=null;a.quando=TAREFAS.some(x=>x.quem.includes(a.nome))?'Pelo cronograma do canal':'Quando é chamado';}
+const tarefaDe=t=>ONEOFF3D(t)?TAREFAS[/Publicar/i.test(t.name)?1:0]:TAREFAS.find(x=>x.rx.test(t.name||''));
+const trigsDe=(tipo,fase)=>(LIVE.trig||[]).filter(t=>{const x=t.enabled&&tarefaDe(t);return x&&x.tipo===tipo&&x.fase===fase;});
 const SITES_AGENTS=[
   {nome:'Atendente',cargo:'Formulário do site',modelo:'—',turnos:null,quando:'Vaga aberta',faz:'Manda o formulário (marca, público, tom, seções) e organiza o pedido. Skill: fazer-site.',shirt:0x7f8c8d,hair:0x111111,idle:true},
   {nome:'Designer',cargo:'Visual e animações',modelo:'—',turnos:null,quando:'Vaga aberta',faz:'Cuida do visual com as skills de design e as bibliotecas de animação.',shirt:0x7f8c8d,hair:0x4a2b12,idle:true},
@@ -190,7 +197,7 @@ function cronTxt(c){
   return `${days} · ${times.join(', ')}`;
 }
 function turnosTxt(a){
-  if(a.trigs&&a.trigs.length) return a.trigs.map(t=>cronTxt(t.cron_expression)).join(' | ');
+  const cr=[...new Set((a.trigs||[]).filter(t=>t.cron_expression).map(t=>cronTxt(t.cron_expression)))];if(cr.length)return cr.join(' | ');
   if(!a.turnos) return a.quando;
   const g={};
   for(const t of a.turnos){const k=t.d.length===7?'todo dia':t.d.map(x=>DOW[x]).join(', ');(g[k]=g[k]||[]).push(`${t.h}:${String(t.m).padStart(2,'0')}`);}
@@ -356,7 +363,7 @@ const ELEV={};let SET_FG=null,filmCam=null,filmRT=null,recSign=null,recTex={},do
 const MARKS=[new THREE.Vector3(-8.3,0,-6.2),new THREE.Vector3(-10,0,-6.3),new THREE.Vector3(-6.6,0,-6.3),new THREE.Vector3(-11.6,0,-6.6),new THREE.Vector3(-5,0,-6.6)];const GS_MARK=new THREE.Vector3(1.4,0,-7.4);const CRAFT=[];const BEAMS=[];const SCENES={};const SHAFT={x:16.1,z:-1.3};let SCHED=null,SCRIPT=null,TIMELINE=null;let LOUNGE_FG=null,LOBBY_FG=null,RECEP=null,LOBBY_SCREEN=null;const LOBBY_DOORS=[];const LSPOTS=[];const LUSED={};let PONG=null;
 const CAM_SEATS=[];const CAM_SOFA=[];
 const BOOKC=[0xc0392b,0x2980b9,0xd8b25a,0x27ae60,0x8e44ad,0xecf0f1,0xe67e22];
-const ROOM_BOARD={'3d':'render','2d':'story','exp':'quadro','conto':'livros','pub':'social','ana':'chart'};
+const ROOM_BOARD={'3d':'render','2d':'livros','exp':'story','conto':'quadro','pub':'social','ana':'chart'};
 let AG_COUNT=0;
 const ACTS=['sofa','cafe','wander','cafe','sofa','wander'];
 const LOUNGE={sofa:[],cafe:[],used:{}};
@@ -634,7 +641,7 @@ const BOARD={atualizado:'2026-12-24',producoes:[
 ]};
 const SUBT={civilizacao:'Civilização',e_se:'E se…?',explicativo:'Explicativo 2D',especial:'Especial',unica:'Conto'};
 function prodName(e,t){const b=PRODS[t||e&&e.tipo];return (b?b.nome:'')+(e&&e.subtipo&&SUBT[e.subtipo]?' · '+SUBT[e.subtipo]:'');}
-const PRODS={'3d':{agent:'Produtor Téo 3D',pub:'Publicador Téo 3D',nome:'Téo 3D'},'exp':{agent:'Produtor Téo Explica',pub:'Publicador Téo Explica',nome:'Téo Explica'},'conto':{agent:'Produtor de Contos',pub:'Publicador de Contos',nome:'Conto'},'2d':{agent:'Produtor 2D',pub:'Publicador 2D',nome:'Fábrica 2D'}};
+const PRODS={'3d':{agent:'Produtor 3D',nome:'Téo 3D'},'exp':{agent:'Produtor 3D',nome:'Téo Explica'},'conto':{agent:'Produtor 2D',nome:'Conto'},'2d':{agent:'Produtor 2D',nome:'Fábrica 2D'}};
 function getBoard(){
   if(LIVE.trig){const t=LIVE.trig.find(x=>/Quadro do set/i.test(x.name||''));const pr=t&&t.derived_state&&t.derived_state.prompt;
     if(pr){const a=pr.indexOf('{'),b=pr.lastIndexOf('}');if(a>=0&&b>a){try{const j=JSON.parse(pr.slice(a,b+1));if(j&&Array.isArray(j.producoes))return j;}catch(e){}}}}
@@ -1112,8 +1119,7 @@ function setTarget(ag,T){const u=ag.userData;u.target=T;if(u.seq||u.state==='rid
 
 /* ---------- fases reais da produção (pelos horários das tarefas) ---------- */
 function prodState(t){
-  const P=byName(PRODS[t].agent),Q=byName(PRODS[t].pub);const now=Date.now();
-  const pt=P&&P.userData.agent.trigs||[],qt=Q&&Q.userData.agent.trigs||[];
+  const now=Date.now();const pt=trigsDe(t,'prod'),qt=trigsDe(t,'pub');
   if(pt.some(running))return 'gravando';
   const nx=pt.map(x=>Date.parse(x.next_run_at)).filter(x=>x>now).sort()[0];
   if(nx){const m=(nx-now)/60000;if(m<=15)return 'posicao';if(m<=45)return 'maquiagem';}
@@ -1152,7 +1158,7 @@ function drawSchedule(){
   if(!SCHED)return;const g=SCHED.c.getContext('2d');g.fillStyle='#0e141f';g.fillRect(0,0,512,320);g.fillStyle='#d8b25a';g.fillRect(0,0,512,46);
   g.fillStyle='#111';g.font='800 24px system-ui,sans-serif';g.fillText('PRÓXIMAS GRAVAÇÕES',16,31);
   const rows=[];const now=Date.now();
-  for(const t of Object.keys(PRODS)){const P=byName(PRODS[t].agent);for(const x of (P&&P.userData.agent.trigs)||[]){if(running(x))rows.push([0,'● AGORA',PRODS[t].nome,(entryFor(t)||{}).titulo||'']);else if(x.next_run_at){const d=Date.parse(x.next_run_at);rows.push([d,spFmt(x.next_run_at),PRODS[t].nome,(entryFor(t,new Date(d))||{}).titulo||'']);}}}
+  for(const t of Object.keys(PRODS)){for(const x of trigsDe(t,'prod')){if(running(x))rows.push([0,'● AGORA',PRODS[t].nome,(entryFor(t)||{}).titulo||'']);else if(x.next_run_at){const d=Date.parse(x.next_run_at);rows.push([d,spFmt(x.next_run_at),PRODS[t].nome,(entryFor(t,new Date(d))||{}).titulo||'']);}}}
   rows.sort((a,b)=>a[0]-b[0]);
   if(!rows.length){g.fillStyle='#cfd6e2';g.font='500 22px system-ui';g.fillText(LIVE.trig?'Nenhuma gravação agendada':'Carregando horários reais…',16,100);}
   {const live=getBoard()!==BOARD||LIVE.boardLive;g.fillStyle=live?'#3ddc84':'#ffd166';g.font='500 13px system-ui';g.fillText(live?'● histórias dos arquivos do canal':'○ histórias: retrato do repositório de '+BOARD.atualizado.split('-').reverse().join('/'),16,312);}
@@ -1160,7 +1166,7 @@ function drawSchedule(){
   SCHED.t.needsUpdate=true;
 }
 function nextEntry(){if(PHASE.entry&&PHASE.fase!=='livre')return PHASE.entry;let best=null,bt=Infinity;
-  if(LIVE.trig)for(const t of Object.keys(PRODS)){const P=byName(PRODS[t].agent);for(const x of (P&&P.userData.agent.trigs)||[]){const d=Date.parse(x.next_run_at);if(d&&d<bt){bt=d;best=entryFor(t,new Date(d));}}}
+  if(LIVE.trig)for(const t of Object.keys(PRODS)){for(const x of trigsDe(t,'prod')){const d=Date.parse(x.next_run_at);if(d&&d<bt){bt=d;best=entryFor(t,new Date(d));}}}
   return best||entryFor('3d');}
 function drawProdScreens(t){
   if(SCRIPT){const g=SCRIPT.c.getContext('2d'),e=nextEntry();g.fillStyle='#f4f1ea';g.fillRect(0,0,512,320);g.fillStyle='#1d3557';g.fillRect(0,0,512,44);
@@ -1177,7 +1183,7 @@ function drawProdScreens(t){
 let presenceFirst=true;
 function presenceTick(){
   if(!LIVE.trig)return;const now=Date.now();const need=[];
-  for(const t of Object.keys(PRODS)){const P=byName(PRODS[t].agent),Q=byName(PRODS[t].pub);const pt=P&&P.userData.agent.trigs||[],qt=Q&&Q.userData.agent.trigs||[];
+  for(const t of Object.keys(PRODS)){const pt=trigsDe(t,'prod'),qt=trigsDe(t,'pub');
     const run=pt.some(running);const nx=pt.map(x=>Date.parse(x.next_run_at)).filter(x=>x>now).sort()[0];const pub=qt.map(x=>Date.parse(x.next_run_at)).filter(x=>x>now).sort()[0];
     const lr=pt.map(x=>x.last_run).filter(r=>r&&r.finished_at).map(r=>Date.parse(r.finished_at)).sort().pop();
     let when=null;if(run)when=now;else if(nx&&nx-now<=60*60000)when=nx;else if(pub&&pub-now<8*36e5&&lr&&now-lr<10*36e5)when=now;
@@ -1419,7 +1425,7 @@ function arrive(u,ag){
   else{u.state='break';const d=u.dest;if(d.rot!=null)ag.rotation.y=d.rot;u.pose=d.kind==='sofa'?'sofa':d.kind==='coffee'?'coffee':'stand';u.wait=3+Math.random()*6;}
 }
 let firstPass=true;
-const PAIRS=[['Produtor Téo 3D','Publicador Téo 3D','Vídeo do Téo 3D aprovado ✔'],['Produtor Téo Explica','Publicador Téo Explica','Explicativo pronto e aprovado ✔'],['Produtor de Contos','Publicador de Contos','Conto de hoje aprovado ✔'],['Produtor 2D','Revisor (QC)','Vídeo 2D pronto pra revisão'],['Revisor (QC)','Publicador 2D','Revisão feita ✔ pode publicar'],['Planejador','Cartazista','Cronograma pronto, pode fazer os cartazes']];
+const PAIRS=[['Produtor 2D','Revisor','Vídeo pronto pra revisão'],['Revisor','Publicador','Revisão feita ✔ pode publicar'],['Estrategista','Capista','Cronograma pronto, pode fazer os cartazes'],['Fiscal','Analista','Dia conferido ✔ olha os números']];
 const CONVS=[];const DELIVERED={};
 const canal=()=>agentMeshes.filter(a=>a.userData.seat);
 const byName=n=>canal().find(a=>a.userData.agent.nome===n);
@@ -1444,7 +1450,7 @@ function lineAbout(ag,avoid){
   const a=ag.userData.agent,opts=[];const lr=lastRun(a),nx=nextRun(a);
   if(lr)opts.push(lr.finished_at?`Meu último turno foi ${spFmt(lr.fired_at)}, ${/FAIL/.test(lr.status||'')?'deu erro ✖':'deu certo ✔'}${minsOf(lr)?' em '+minsOf(lr)+' min':''}`:`Tô no meio do turno desde ${spFmt(lr.fired_at).split(' ')[1]}`);
   if(nx)opts.push(`Meu próximo turno é ${spFmt(nx)}`);
-  if(LIVE.ig&&LIVE.ig.length&&/Fechamento|Pesquisador|Publicador/.test(a.nome)){const v=LIVE.ig[0];opts.push(`"${v.cap.slice(0,20)}…" já tem ${v.views.toLocaleString('pt-BR')} views`);}
+  if(LIVE.ig&&LIVE.ig.length&&/Analista|Espião|Publicador/.test(a.nome)){const v=LIVE.ig[0];opts.push(`"${v.cap.slice(0,20)}…" já tem ${v.views.toLocaleString('pt-BR')} views`);}
   const on=canal().filter(x=>x.userData.working).length;opts.push(on?`${on} ${on>1?'colegas trabalhando':'colega trabalhando'} agora`:'Ninguém no turno agora, tudo em dia');
   let o2=opts.filter(x=>!avoid||!x.includes(avoid));if(!o2.length)o2=[nextRun(a)?'Eu volto '+spFmt(nextRun(a)):'Tô de boa hoje'];
   return o2[Math.floor(Math.random()*o2.length)];
@@ -1600,7 +1606,7 @@ function drawMonitors(){
       u.mon[0].tx.needsUpdate=true;}
     // tela 2: passos da tarefa ou números
     if(u.mon[1]){const g=u.mon[1].c.getContext('2d');g.fillStyle='#0b1220';g.fillRect(0,0,384,224);g.font='800 18px system-ui,sans-serif';g.fillStyle='#d8b25a';
-      const steps=stepsOf(a);const isData=/Fechamento|Pesquisador/.test(a.nome)&&LIVE.ig&&LIVE.ig.length;const isPub=/Publicador|Cartazista/.test(a.nome)&&LIVE.trig;
+      const steps=stepsOf(a);const isData=/Analista|Espião/.test(a.nome)&&LIVE.ig&&LIVE.ig.length;const isPub=/Publicador|Capista/.test(a.nome)&&LIVE.trig;
       if(run&&steps){g.fillText('PASSOS DA TAREFA',14,28);const el=(now-Date.parse(run.last_run.fired_at))/60000,typ=(a.turnos&&a.turnos[0]&&a.turnos[0].dur)||30;const cur=Math.min(steps.length-1,Math.floor(el/typ*steps.length));
         g.font='500 17px system-ui,sans-serif';steps.forEach((st,i)=>{g.fillStyle=i<cur?'#3ddc84':i===cur?'#fff':'#5b6578';g.fillText((i<cur?'✔ ':i===cur?'▸ ':'· ')+st,14,58+i*24);});}
       else if(isData){g.fillText('INSTAGRAM · ÚLTIMOS VÍDEOS',14,28);const mx=Math.max(...LIVE.ig.map(r=>r.views),1);
@@ -1617,7 +1623,7 @@ function setPostFor(ag){
   if(typeof PHASE==='undefined'||!SET_FG||!PHASE.tipo||(PHASE.fase!=='gravando'&&PHASE.fase!=='posicao'))return null;
   const n=ag.userData.agent.nome,t=PHASE.tipo;
   if(n===PRODS[t].agent)return {p:V(-6.4,6.0),rot:0,txt:'🎬 dirigindo no set'};
-  if(t==='2d'&&n==='Revisor (QC)'&&ag.userData.working)return {p:V(.8,4.4),rot:0,txt:'✂️ na edição do set'};
+  if(t==='2d'&&n==='Revisor'&&ag.userData.working)return {p:V(.8,4.4),rot:0,txt:'✂️ na edição do set'};
   return null;
 }
 function refreshStatuses(){
@@ -1705,9 +1711,11 @@ function setLive(state,msg){
   LIVE.state=state;liveDot.classList.toggle('on',state==='on');
   liveTxt.textContent=msg||(state==='on'?'Ao vivo':state==='err'?'Sem conexão agora · usando horários fixos':'Ao vivo indisponível aqui · usando horários fixos');
 }
-function agentOf(t){return CANAL_AGENTS.find(a=>(a.trigs||[]).includes(t));}
+function agentOf(t){const x=tarefaDe(t);return x&&CANAL_AGENTS.find(a=>a.nome===x.quem[0]);}
 const ONEOFF3D=t=>('cron_expression' in t)&&!t.cron_expression&&/Produzir|Publicar/i.test(t.name||'')&&!/Explica|Conto|Fábrica|2D|Vlog/i.test(t.name||'');
-function fitsAgent(a,t){if(ONEOFF3D(t))return a.nome===(/Publicar/i.test(t.name)?'Publicador Téo 3D':'Produtor Téo 3D');return (MATCH[a.nome]||[]).some(r=>r.test(t.name||''));}
+function fitsAgent(a,t){const x=tarefaDe(t);if(!x)return false;
+  if(x.tipo==='2d'&&x.fase==='prod'&&(entryFor('2d')||{}).subtipo==='e_se')return a.nome==='Produtor 3D'; // E se…? é feito no 3D
+  return x.quem.includes(a.nome);}
 function onTriggers(all){
   all=all.filter(t=>!('cron_expression' in t)||ONEOFF3D(t)||/@mundoemhistorias|Quadro do set/i.test(t.name||''));LIVE.trig=all;LIVE.at=Date.now();
   for(const a of CANAL_AGENTS){a.trigs=all.filter(t=>t.enabled&&fitsAgent(a,t));a._steps=undefined;}
@@ -1752,7 +1760,7 @@ async function startLive(){
         prods.push({tipo:isConto(d)?'conto':'2d',subtipo:isConto(d)?null:(d.subtipo||null),data:d._day,post:d.horario,titulo:d.titulo+(d.parte&&d.tipo!=='unica'?' · Parte '+d.parte:''),cenario:cen((d.historia||'')+' '+d.titulo),elenco,falas,_d:d});}
       const e3=await get('3d/estado3d.json');const old3=BOARD.producoes.find(e=>e.tipo==='3d');
       if(old3){const B3=BOARD.producoes.filter(e=>e.tipo==='3d');const tpd=(e3&&e3.titulo_por_data)||{};const SE=(e3&&e3.serie_especial&&e3.serie_especial.partes)||{};const tot=Object.keys(SE).length;
-        const n=nextStart(byName('Publicador Téo 3D').userData.agent.turnos);const days=new Set(Object.keys(tpd).filter(d=>d>=today));if(n)days.add(spDate(new Date(n)));
+        const n=nextStart(TAREFAS[1].turnos);const days=new Set(Object.keys(tpd).filter(d=>d>=today));if(n)days.add(spDate(new Date(n)));
         for(const day of [...days].sort()){const tp=tpd[day];const fromB=B3.find(e=>e.data===day&&e.post==='21:52');const base=fromB||Object.assign({},old3,{titulo:'Téo 3D',elenco:[TEO_LOOK],falas:[]});const pn=SE[day]?Object.keys(SE).sort().indexOf(day)+1:0;const m=pn?[0,pn]:null;
           const tit=tp&&tp.titulo?tp.titulo+(m&&SE[day]?' · Parte '+m[1]+(tot?'/'+tot:''):''):(fromB?fromB.titulo:(e3&&e3.titulo)||base.titulo);
           prods.push(Object.assign({},base,{titulo:tit,data:day,post:'21:52'}));}
@@ -1761,29 +1769,28 @@ async function startLive(){
       // turnos pela agenda + arquivos (nomes no formato das tarefas)
       const T=[];const now=Date.now();
       const mk=(name,start,dur,done,doneAt)=>{const st=Date.parse(start),en=st+dur*60000;return {name,enabled:true,_st:st,_en:en,run:now>=st&&now<en&&!done,fin:done?(doneAt||new Date(Math.min(en,now)).toISOString()):(now>=en?new Date(en).toISOString():null),start};};
-      for(const a of CANAL_AGENTS){if(!a.turnos)continue;const nm={'Produtor Téo 3D':'Téo 3D · Produzir','Publicador Téo 3D':'Téo 3D · Publicar','Produtor Téo Explica':'Téo Explica · Produzir','Publicador Téo Explica':'Téo Explica · Publicar','Produtor de Contos':'Conto · Produzir','Publicador de Contos':'Conto · Publicar','Fechamento da Noite':'Fechamento','Pesquisador de Sábado':'Pesquisa de sábado'}[a.nome];if(!nm)continue;
-        for(const o of occurrences(a.turnos)){let done=false,at=null;if(a.nome==='Publicador de Contos'){const c=fab.find(f=>isConto(f)&&f._day===spDate(new Date(o.st))&&f.publicado);if(c){done=true;at=c.publicado.em;}}
+      for(const a of TAREFAS){if(!a.turnos)continue;const nm=a.nome;
+        for(const o of occurrences(a.turnos)){let done=false,at=null;if(nm==='Conto · Publicar'){const c=fab.find(f=>isConto(f)&&f._day===spDate(new Date(o.st))&&f.publicado);if(c){done=true;at=c.publicado.em;}}
           T.push(mk(nm,new Date(o.st).toISOString(),o.dur,done,at));}}
       for(const d of fab){if(isConto(d))continue;const [hh,mm]=d.horario.split(':').map(Number);const H=hh*60+mm;const pub=!!d.publicado;
         const ok=pub||/aprovad/.test(d.status||'');
         const pe=d.produzido_em&&Date.parse(d.produzido_em)?new Date(Date.parse(d.produzido_em)).toISOString():null;
         for(const [nm,off,dur] of [['Produzir 2D',-150,45],['Revisão 2D',-90,30]]){const st=iso(d._day,H+off);if(ok&&Date.parse(st)>now)continue;T.push(mk(nm,st,dur,ok,nm==='Produzir 2D'&&pe&&Date.parse(pe)>Date.parse(st)?pe:null));}
         T.push(mk('Publicar 2D',iso(d._day,H),12,pub,pub?d.publicado.em:null));}
-      T.push(...occurrences([{d:[0,1,2,3,4,5,6],h:22,m:0,dur:60}]).map(o=>mk('Planejamento 2D',new Date(o.st).toISOString(),60,false)));
       // junta por nome: última execução + próxima
       const by={};for(const t of T){(by[t.name]=by[t.name]||[]).push(t);}
       const all=Object.entries(by).map(([name,L])=>{L.sort((a,b)=>a._st-b._st);const past=L.filter(x=>x._st<=now);const lr=past[past.length-1];const nx=L.find(x=>x._st>now);
         return {name,enabled:true,next_run_at:nx?nx.start:null,last_run:lr?{fired_at:lr.start,finished_at:lr.run?null:lr.fin,status:'SUCCESS'}:null};});
       const D=await pullDados();let real=null;
       if(D&&Array.isArray(D.triggers)&&D.triggers.length&&now-Date.parse(D.at)<3*36e5){
-        const durOf=n=>{for(const a of CANAL_AGENTS){if((MATCH[a.nome]||[]).some(r=>r.test(n)))return (a.turnos&&a.turnos[0]&&a.turnos[0].dur)||30;}return 30;};
+        const durOf=n=>{const x=tarefaDe({name:n});return x&&x.turnos?x.turnos[0].dur:30;};
         real=D.triggers.filter(t=>t.enabled!==false).map(t=>{const x={name:t.name,enabled:true,next_run_at:t.next_run_at,last_run:t.last_run||null,cron_expression:t.cron_expression};
           const nx=Date.parse(t.next_run_at);if(nx&&nx<=now){const dur=durOf(t.name)*60000;x.last_run={fired_at:t.next_run_at,finished_at:now-nx>dur?new Date(nx+dur).toISOString():null,status:'SUCCESS'};
-            const fut=T.filter(y=>y.name&&y._st>now&&(MATCH[Object.keys(MATCH).find(k=>(MATCH[k]||[]).some(r=>r.test(t.name)))]||[]).some(r=>r.test(y.name))).sort((a,b)=>a._st-b._st)[0];x.next_run_at=fut?fut.start:null;}
+            const fut=T.filter(y=>y.name&&y._st>now&&tarefaDe(t)&&tarefaDe(y)===tarefaDe(t)).sort((a,b)=>a._st-b._st)[0];x.next_run_at=fut?fut.start:null;}
           return x;});}
       if(!real&&D&&Array.isArray(D.triggers)){for(const t of D.triggers){if(t.enabled===false)continue;
           if(!t.cron_expression&&t.next_run_at&&Date.parse(t.next_run_at)>now)all.push({name:t.name,enabled:true,next_run_at:t.next_run_at,last_run:null,cron_expression:''});
-          const r=t.last_run;if(r&&r.fired_at&&!r.finished_at&&now-Date.parse(r.fired_at)<4*36e5){const x=all.find(y=>Object.values(MATCH).some(L=>L.some(rx=>rx.test(t.name)&&rx.test(y.name))));if(x)x.last_run=r;else all.push({name:t.name,enabled:true,next_run_at:null,last_run:r,cron_expression:t.cron_expression||''});}}}
+          const r=t.last_run;if(r&&r.fired_at&&!r.finished_at&&now-Date.parse(r.fired_at)<4*36e5){const x=all.find(y=>tarefaDe(t)&&tarefaDe(y)===tarefaDe(t));if(x)x.last_run=r;else all.push({name:t.name,enabled:true,next_run_at:null,last_run:r,cron_expression:t.cron_expression||''});}}}
       onTriggers(real||all);LIVE.realTrig=!!real;
       {const lp=fab.filter(f=>f.publicado&&f.publicado.em).sort((a,b)=>Date.parse(b.publicado.em)-Date.parse(a.publicado.em))[0];LIVE.lastPub=lp?{titulo:lp.titulo,em:lp.publicado.em}:null;}
       const last=fab.filter(f=>f.publicado&&f.publicado.em).sort((a,b)=>Date.parse(b.publicado.em)-Date.parse(a.publicado.em))[0];

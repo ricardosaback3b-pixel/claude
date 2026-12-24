@@ -14,7 +14,7 @@ Você é o zelador do Prédio Claude (`predio/index.html`, publicado em ricardos
 O prédio mostra exatamente o que a fábrica está fazendo, bonito e leve no celular.
 
 ## Como a página funciona
-- Um arquivo só, grande. Ache o trecho com `grep -n` antes de ler. `BOARD` é o quadro do set (histórias, elenco, falas); `FLOORS`, `CANAL_ROOMS` e `CANAL_AGENTS` são andares, salas e pessoas; `MATCH` liga tarefa a agente.
+- Um arquivo só, grande. Ache o trecho com `grep -n` antes de ler. `BOARD` é o quadro do set (histórias, elenco, falas); `FLOORS`, `CANAL_ROOMS` e `CANAL_AGENTS` são andares, salas e pessoas; `TAREFAS` diz quais agentes trabalham em cada tarefa agendada e em que horário.
 - Horários e views vêm de `predio/dados.json`, que a tarefa "Dados do prédio" atualiza às 12:46 e 21:46. Não edite à mão.
 - Títulos do Téo vêm de `titulo_por_data` e `serie_especial` em `3d/estado3d.json`.
 - Existem duas cópias: esta e o artifact "Prédio Claude". Mude as duas; se não alcançar uma, diga qual ficou antiga.

@@ -508,6 +508,7 @@ function placeAgent(fg,a,r,k,n){
   u.mon=desk.userData.screens.map(sc=>{const c=document.createElement('canvas');c.width=384;c.height=224;const tx=new THREE.CanvasTexture(c);tx.colorSpace=THREE.SRGBColorSpace;sc.material=new THREE.MeshBasicMaterial({map:tx});return {c,tx};});
   AG_COUNT++;
   const nl=label(a.nome,'…',{scale:.6});fg.add(nl);u.tag=nl;u.tagKey='';
+  u.placa=label(a.nome,null,{scale:.5});u.placa.position.set(cx,1.75,cz);fg.add(u.placa); // de quem é a mesa quando ele não está sentado
 }
 function buildLounge(fg){
   /* sala de TV na ponta oeste do corredor */
@@ -639,6 +640,7 @@ const BOARD={atualizado:'2026-12-24',producoes:[
  {tipo:'3d',data:'2026-12-27',post:'21:52',titulo:'Nessa cidade, ninguém enxerga as cores',cenario:'cidade',
   elenco:[TEO_LOOK,{nome:'Guardião',shirt:'#8a8f98',pants:'#5b6068',hair:'#dddddd',skin:'#e0b08a'}],
   falas:[['Téo','Nessa cidade, ninguém enxerga as cores.']]},
+ {tipo:'3d',data:'2026-12-28',post:'11:00',titulo:'Motor em Chamas',cenario:'cidade',elenco:[TEO_LOOK],falas:[]},
  {tipo:'3d',data:'2026-12-28',post:'21:52',titulo:'Nessa cidade, todo espirro te troca de lugar',cenario:'cidade',
   elenco:[TEO_LOOK,{nome:'Lili',shirt:'#e86a9a',pants:'#2c3e50',hair:'#1a0f08',skin:'#b5683c',acc:['laco']}],
   falas:[['Téo','Nessa cidade, todo espirro te troca de lugar.'],['Téo','ATCHIM!']]},
@@ -1926,6 +1928,7 @@ function tick(){
   const pm=mode==='passeio';
   for(const ag of agentMeshes){const u=ag.userData;if(!ag.parent.visible)continue;applyPose(u,t,ag);
     if(u.tag&&!u.fixedTag&&u.tag.parent!==ag.parent)ag.parent.add(u.tag);
+    if(u.placa)u.placa.visible=mode!=='predio'&&u.state!=='seat'&&FLOORS[cur].kind==='canal'&&(!pm||camera.position.distanceTo(u.placa.getWorldPosition(_wp))<9);
     if(u.tag&&!u.fixedTag){u.tag.position.set(ag.position.x,(u.pose==='type'||u.pose==='sofa')?2.25:2.55,ag.position.z);}
     if(u.tag){const b=u.tag.userData.base||(u.tag.userData.base=[u.tag.scale.x,u.tag.scale.y]);const dd=pm?camera.position.distanceTo(ag.getWorldPosition(_wp)):0;const k=pm?.45*Math.min(2.6,Math.max(1,dd/3.5)):1;u.tag.scale.set(b[0]*k,b[1]*k,1);
       if(pm)u.tag.visible=dd<16;else u.tag.visible=mode!=='predio';}}

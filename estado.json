@@ -795,7 +795,9 @@
      "subtipo": "e_se",
      "skill": "motor 3d/ Modelo 2 (TEO_R6)",
      "ficha": "fabrica/2026-12-24/1752.json",
-     "obs": "VÍDEO TESTE: estreia do E se com o Téo no Modelo 2"
+     "obs": "VÍDEO TESTE: estreia do E se com o Téo no Modelo 2",
+     "publicado": true,
+     "media_id": "18122694017584124"
     },
     "21:52": {
      "historia": "teo-3d",

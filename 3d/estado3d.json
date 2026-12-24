@@ -661,18 +661,63 @@
       "modelo": "2",
       "serie_especial": "toque-de-silencio",
       "parte": "3/3",
-      "status": "produzido",
+      "status": "aprovado",
       "video": "videos/teo3d/toque-de-silencio-p3.mp4",
       "capa_still": "3d/out/toque3_capa_still.jpg",
       "titulo_tiktok": "Toque de Silêncio (Parte 3/3)",
       "duracao": "60,7 s",
       "planos": 43,
-      "composicao": "src/eps/Toque3.tsx + src/eps/toque3_parts.tsx (festa no galpão: multidão de fone com luz, globo, feixes coloridos, palco FESTA DO SILÊNCIO, mesa de som DJ BIA com telinha HIC-HIC-HIC, caixa PEGUE SEU FONE; quarto do bebê com berço, móbile e SHHH; casa do prefeito com SHHH; panelaço imaginado nas janelas; praça de dia com placa SEXTA: FESTA DE FONE PRA TODOS e caminhão com laço). Sem contador LEVADOS. Personagem novo: prefeito + bebê (elenco).",
+      "composicao": "src/eps/Toque3.tsx + src/eps/toque3_parts.tsx + 3d/ep_toque3/",
       "producao": "3d/ep_toque3",
       "som": "3d/out/toque3_final.wav (sonoplasta)",
       "comentario_destaque": null,
       "faixa_final": "tools/comentario_destaque.py final 2.5 s",
-      "limpar_quadros": "0 consertados (--proteger 4.4-4.8,16.2-16.6,19.2-19.8,38.9-39.5,44.1-45.7,48.3-48.7)"
+      "limpar_quadros": "0 consertados (--proteger 4.4-4.8,16.2-16.6,19.2-19.8,38.9-39.5,44.1-45.7,48.3-48.7)",
+      "capa": "videos/teo3d/toque-de-silencio-p3-capa.jpg",
+      "legenda": "Toque de Silêncio · Parte 3 (final) 🎧\nVocê ia fazer barulho de propósito? 😂\n#historiacurta #animacao3d #nessacidade",
+      "gancho": "Dentro do galpão, tinha mil pessoas dançando... sem som nenhum. (ElevenLabs, 1 geração)",
+      "notas": {
+        "roteiro": 8,
+        "som": 8,
+        "video": "8 (capista) / 4 → 9 (revisor)"
+      },
+      "skills": [
+        "video-making",
+        "viral-predictor"
+      ],
+      "qc": {
+        "referencias_ok": true,
+        "nota_viral": 7,
+        "viral_predictor": {
+          "viral_probability": 60,
+          "fatores": {
+            "hook_strength": 65,
+            "novelty_score": 65,
+            "emotional_resonance": 62,
+            "visual_appeal": 62,
+            "timing_factor": 70,
+            "first_3_seconds": 58,
+            "comment_potential": 55,
+            "shareability": 35,
+            "completion_rate_estimate": 66,
+            "music_trend_fit": 40
+          },
+          "fator_mais_fraco": "first_3_seconds",
+          "refeito": true
+        },
+        "nota_equipe": 9,
+        "estilo_ok": true,
+        "imagem": "aprovada (volta 1): prefeito com rosto visível e canguru na barriga; caminhão com detalhes; luz final boa",
+        "personagens": "Téo e Bia com pele marrom no final e na capa; prefeito certo",
+        "vozes": "ok pela transcrição; gancho ElevenLabs; timbre e emoção não conferidos",
+        "narracao": "igual ao roteiro (faster-whisper)",
+        "musica": "-14,1 LUFS no total; abertura média; cartão final -41,4 LUFS",
+        "quadros_piscando_consertados": 0,
+        "problemas": [
+          "Abertura sem close de pantufas e fones (só o texto MIL PESSOAS. ZERO SOM. e o dançarino)"
+        ],
+        "historico": "1ª revisão reprovou (equipe 4: bebê cobria o rosto do prefeito, pele clara, 1º quadro fraco); corrigido em trechos e aprovado"
+      }
     }
   ],
   "vozes": {

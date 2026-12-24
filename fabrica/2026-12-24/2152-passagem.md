@@ -6,3 +6,4 @@
 - 24/12 16:41 · capista · videos/teo3d/toque-de-silencio-p3-capa.jpg + -legenda.txt · nota recebida 8/10 (vídeo; leves: 6–8 s dois planos escuros, letreiro FESTA cortado em 0 e 54 s) · sem volta
 - 24/12 16:46 · revisor · REPROVADO: equipe 4/10 (defeito grave), viral 6/10, predictor 52 · bebê cobre rosto do prefeito 19,5–21 e 46–48 s; pele Téo/Bia clara no final e capa; 1º quadro tronco sem cabeça; caminhão todo preto 50–51 s; piano -31 LUFS no cartão · volta 1 → produtor-3d (e capista depois)
 - 24/12 17:08 · produtor-3d + capista · volta 1 feita: prefeito com rosto (16–22/44–50 s), luz final e pele, abertura pantufas+"MIL PESSOAS. ZERO SOM.", caminhão detalhado, cartão -41 LUFS; capa refeita (pele ~#b9774f) → volta ao revisor
+- 24/12 17:09 · revisor · APROVADO na volta 1: equipe 9/10, viral 7/10, predictor 60 · pendência leve: abertura sem close de pantufas/fones · episódio aprovado em 3d/estado3d.json

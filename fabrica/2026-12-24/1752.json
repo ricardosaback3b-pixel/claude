@@ -1,7 +1,7 @@
 {
  "data": "2026-12-24",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-24T00:55:00Z",
  "horario": "17:52",
  "historia": "e-se-buraco-ate-o-outro-lado",
@@ -103,7 +103,7 @@
  "comentario_destaque": null,
  "faixa_final": false,
  "v14": "formato novo: V14 não listada para E se; sem balão",
- "contexto_antes_do_pedido": "ok, sem pedido de interação; só \"Manda pra quem…\" em ~26,3 s de 31,3 s",
+ "contexto_antes_do_pedido": "ok, sem pedido de interação; só 'Manda pra quem…' em 26,3 s de 31,3 s",
  "legenda": "E se você cavasse um buraco até o outro lado da Terra? 🕳️🌎\nSpoiler: daqui do Brasil não dá no Japão. O Téo descobriu o buraco mais fundo do mundo, o calor do centro da Terra e quanto tempo levaria a queda.\n\nManda pra quem ainda acha que chega no Japão 😂\n\n#ese #curiosidades #animacao3d",
  "capa": {
   "texto": "E SE EU CAVASSE ATÉ O OUTRO LADO?",
@@ -230,7 +230,7 @@
  },
  "produzido_em": "2026-12-24T18:30:00Z",
  "produzido_por": "Fábrica 2 · Produção (24/12 14:52) [produtor-3d]",
- "estilo_v1_v7": "não se aplica (formato E se); V8 odômetro 12.262 m, V9 barras 12 km x 6.371 km, V10 JAPÃO riscado → MAR escrito ao vivo: aplicados",
+ "estilo_v1_v7": "não se aplica (formato E se; seção Formatos novos); V8/V9/V10 aplicados, V9 corrigido com sobreposição",
  "regras_virais": "não se aplicam as de série; E se: pergunta + texto grande + Téo cavando em 0,0 s; Mas… no mar (globo) em 4,2 s; escalada 12.262 m → 180 °C → 0,2% → 5.200 °C; re-gancho \"Mas e se desse pra pular?\" em 20,7 s; resposta no mar de bóia; Manda pra quem.",
  "voz": "Téo: Piper faber --length-scale 0.88; transcrição faster-whisper conferida (diferenças só de reconhecimento: \"eu\" engolido em \"se eu cavasse\")",
  "musica": "piano do dono (tools/musica_fundo.py), abertura 2,5 s e depois ~26 dB abaixo; -14 LUFS",
@@ -239,5 +239,43 @@
   "Produção: 31,3 s (alvo da ficha 35–40 s; E se 30–45 s ok). Fala \"nem um por cento\" no lugar de \"zero vírgula dois\" (Piper), tela mostra 0,2% como a ficha previa.",
   "Produção: SEM AGENTE SEPARADO (a própria sessão fez som, render e capa como produtor-3d). Pequenos defeitos aceitos: na queda o rosto do Téo fica de cabeça para baixo perto do cronômetro; etiqueta \"12 km\" da barra pequena encosta na borda esquerda; cena do vizinho (1 m) não mostra o Téo.",
   "Produção: quadros em faixas consertados pelo limpar_quadros.py: 3 (flashes protegidos)."
- ]
+ ],
+ "controle_qualidade": {
+  "por": "Fábrica 3 · Controle de qualidade (24/12 16:22)",
+  "em": "2026-12-24T19:40:00Z",
+  "formato": "E se (seção 'Formatos novos' + 'E se…? com o Téo no MODELO 2' do AGENTE.md por cima da tarefa)",
+  "checado": [
+   "ficha produzido; vídeo 1080x1920 30 fps, 31,3 s (E se 30–45 s), áudio presente, -14,8 LUFS; único silêncio = 1,2 s no fim (cartão)",
+   "links raw do vídeo e da capa: 200",
+   "transcrição faster-whisper bate com o roteiro (diferenças só de reconhecimento do Piper: 'cavaço', 'Devaram', 'pade rateria'); voz do Téo Piper faber 0.88 conforme ficha",
+   "fatos conferidos contra as fontes da ficha: 12.262 m, ~20 anos, ~180 °C, 0,2% (12/6.371), ~5.200 °C, 38 min, saída no mar (antípoda de SP no Pacífico)",
+   "Téo visível em 0,0 s (com pá, texto GRANDE 'CAVAR ATÉ O JAPÃO?', HUD 0 m) e no final (de boia acenando até 28,6 s, quando termina a última fala); cartão final 2,6 s",
+   "personagens só TEO_R6 e JORGE (CharR6), 2 olhos e 1 boca na folha; nada de makeHuman/cabeças brancas",
+   "HUD com números que mudam, etiquetas, legenda 1 palavra Poppins Bold com palavra-chave amarela; nada preto/piscando",
+   "capa: título dentro da faixa central, sem Parte N; legenda com pergunta na linha 1, 'Manda pra quem...', 3 hashtags; sem aviso de teste"
+  ],
+  "corrigido": [
+   "cena 0,2% (14,35–15,9 s): etiqueta '12 km' saía cortada como '2 km' e '6.371 km ATÉ O CENTRO' cortada na borda; acrescentada sobreposição legível 'BURACO: 12 km' / 'ATÉ O CENTRO: 6.371 km' (sem re-render 3D, áudio intacto)"
+  ],
+  "aceitos": [
+   "placa 'JAPÃO' cruza a legenda 'ACHA' por ~0,2 s em 2,9 s",
+   "rosto do Téo de cabeça para baixo na queda (é a queda)",
+   "cena do vizinho sem o Téo (1 s)"
+  ]
+ },
+ "anteriormente_ok": "não se aplica (uma parte só)",
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "regras_virais_ok": "não se aplicam as de série (relógio, votação, ANTERIORMENTE); estrutura E se ok: pergunta+texto grande 0,0 s, 'todo mundo acha' 2,8 s, 'Mas… no mar' 4,2 s, escalada, re-gancho 20,7 s, resposta no mar de boia, Manda pra quem",
+ "referencia_25_11_ok": "não se aplica (formato E se)",
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "parada_do_dedo": 2,
+   "pergunta_clara": 2,
+   "virada_mas": 2,
+   "escalada": 2,
+   "resposta_final": 1
+  },
+  "motivo": "antes da correção 8 (escalada 1: barra 12 km ilegível, lia-se '2 km'); depois 9. Resposta final 1: boia é boa virada, mas termina num cartão amarelo de 2,6 s sem o Téo em vez dele acenando junto do cartão como o plano previa."
+ }
 }

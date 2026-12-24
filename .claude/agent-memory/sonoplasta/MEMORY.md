@@ -14,3 +14,4 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - 08/12/2026 · A abertura da música do HUSS! ficou forte demais para o dono. → Abertura em volume médio.
 - 13/12/2026 · Piper fala mal "torres" e "Arroz!" sozinho. → Trocar a palavra ou pôr numa frase.
 - 22/12/2026 · "Espirrou" sai enrolado; no Toque P2, "Galpão", "Cedo" e "Oi, Téo" confundiram o transcritor. → Testar esses antes e avisar o dono do segundo exato.
+- 24/12/2026 · Toque P3: HuggingFace deu 429 no faster-whisper; "nunca prendeu" virava "aprendeu" e "Ele dava" virava "e lhe dava"; ElevenLabs do gancho funcionou (63 créditos). → Baixar config/model.bin/tokenizer/vocabulary por curl e usar FW_MODEL=pasta; trocar "nunca" por "não" antes de verbo com "p"; final com volume+alimiter a 192 kHz (loudnorm sozinho deu -15,1 e pico -1,2).

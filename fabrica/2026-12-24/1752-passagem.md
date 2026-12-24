@@ -1,0 +1,1 @@
+- 24/12 15:30 · Produção (Fábrica 2, produtor-3d) · E se buraco: Modelo 2 TEO_R6, 24 planos, 31,3 s; ficha produzido

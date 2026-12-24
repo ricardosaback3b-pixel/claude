@@ -1,7 +1,7 @@
 {
  "data": "2026-12-24",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "criado_em": "2026-12-24T00:55:00Z",
  "horario": "17:52",
  "historia": "e-se-buraco-ate-o-outro-lado",
@@ -103,7 +103,7 @@
  "comentario_destaque": null,
  "faixa_final": false,
  "v14": "formato novo: V14 não listada para E se; sem balão",
- "contexto_antes_do_pedido": "ok, sem pedido de interação; só 'Manda pra quem…' em ~33,4 s de ~37 s",
+ "contexto_antes_do_pedido": "ok, sem pedido de interação; só \"Manda pra quem…\" em ~26,3 s de 31,3 s",
  "legenda": "E se você cavasse um buraco até o outro lado da Terra? 🕳️🌎\nSpoiler: daqui do Brasil não dá no Japão. O Téo descobriu o buraco mais fundo do mundo, o calor do centro da Terra e quanto tempo levaria a queda.\n\nManda pra quem ainda acha que chega no Japão 😂\n\n#ese #curiosidades #animacao3d",
  "capa": {
   "texto": "E SE EU CAVASSE ATÉ O OUTRO LADO?",
@@ -215,5 +215,29 @@
     "legenda": "MANDA PRA / QUEM ACHA"
    }
   ]
- }
+ },
+ "versoes": {
+  "unica": {
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/e-se-buraco-ate-o-outro-lado/e-se-buraco-ate-o-outro-lado.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/e-se-buraco-ate-o-outro-lado/capa.jpg",
+   "legenda": "E se você cavasse um buraco até o outro lado da Terra? 🕳️🌎\nSpoiler: daqui do Brasil não dá no Japão. O Téo descobriu o buraco mais fundo do mundo, o calor do centro da Terra e quanto tempo levaria a queda.\n\nManda pra quem ainda acha que chega no Japão 😂\n\n#ese #curiosidades #animacao3d",
+   "duracao": 31.3,
+   "roteiro": "E se eu cavasse um buraco até o outro lado da Terra?\nTodo mundo acha que sai no Japão.\nMas daqui do Brasil... a gente sai no meio do mar.\nE o buraco mais fundo do mundo tem só uns doze quilômetros.\nLevaram uns vinte anos. E pararam.\nLá embaixo, a rocha já tinha cento e oitenta graus.\nIsso não é nem um por cento do caminho.\nNo centro da Terra, são uns cinco mil e duzentos graus.\nMinha pá derreteria antes da metade.\nMas e se desse pra pular?\nEu cairia uns trinta e oito minutos.\nDireto no mar.\nDe bóia.\nManda pra quem ainda acha que chega no Japão.",
+   "skill": "motor 3d/ MODELO 2 (TEO_R6) · 3d/src/eps/EseBuraco.tsx",
+   "planos": 24,
+   "palavras": 111
+  }
+ },
+ "produzido_em": "2026-12-24T18:30:00Z",
+ "produzido_por": "Fábrica 2 · Produção (24/12 14:52) [produtor-3d]",
+ "estilo_v1_v7": "não se aplica (formato E se); V8 odômetro 12.262 m, V9 barras 12 km x 6.371 km, V10 JAPÃO riscado → MAR escrito ao vivo: aplicados",
+ "regras_virais": "não se aplicam as de série; E se: pergunta + texto grande + Téo cavando em 0,0 s; Mas… no mar (globo) em 4,2 s; escalada 12.262 m → 180 °C → 0,2% → 5.200 °C; re-gancho \"Mas e se desse pra pular?\" em 20,7 s; resposta no mar de bóia; Manda pra quem.",
+ "voz": "Téo: Piper faber --length-scale 0.88; transcrição faster-whisper conferida (diferenças só de reconhecimento: \"eu\" engolido em \"se eu cavasse\")",
+ "musica": "piano do dono (tools/musica_fundo.py), abertura 2,5 s e depois ~26 dB abaixo; -14 LUFS",
+ "problemas": [
+  "Produção: a ficha traz \"final\": true, mas é E se de uma parte só (não é parte final de série); segui a seção de formatos novos (nada de Fim/Parte). Só aviso, nada mudado.",
+  "Produção: 31,3 s (alvo da ficha 35–40 s; E se 30–45 s ok). Fala \"nem um por cento\" no lugar de \"zero vírgula dois\" (Piper), tela mostra 0,2% como a ficha previa.",
+  "Produção: SEM AGENTE SEPARADO (a própria sessão fez som, render e capa como produtor-3d). Pequenos defeitos aceitos: na queda o rosto do Téo fica de cabeça para baixo perto do cronômetro; etiqueta \"12 km\" da barra pequena encosta na borda esquerda; cena do vizinho (1 m) não mostra o Téo.",
+  "Produção: quadros em faixas consertados pelo limpar_quadros.py: 3 (flashes protegidos)."
+ ]
 }

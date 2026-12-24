@@ -82,19 +82,19 @@ const FLOORS=[
   {n:3,name:'Andar livre',sub:'Escolha um nicho',kind:'free'},
   {n:4,name:'Set de Filmagem',sub:'Gravações · camarim · elenco',kind:'set'},
   {n:5,name:'Lounge',sub:'Café, jogos e descanso',kind:'lounge'},
-  {n:6,name:'Mundo em Histórias',sub:'@mundoemhistorias · 17 agentes',kind:'canal'},
+  {n:6,name:'Mundo em Histórias',sub:'@mundoemhistorias · 15 agentes',kind:'canal'},
 ];
 const CANAL_ROOMS=[
   {id:'3d',  name:'Estúdio 3D',          x:-10,z:-6, w:10,d:8, carpet:0x183a3a},
   {id:'2d',  name:'Estúdio 2D',          x:0,  z:-6, w:10,d:8, carpet:0x2a2140},
-  {id:'exp', name:'Direção e Roteiro',   x:10, z:-6, w:10,d:8, carpet:0x15324a},
-  {id:'conto',name:'Sites e Trade',      x:-10,z:6,  w:10,d:8, carpet:0x3a2a18},
+  {id:'exp', name:'Ideias e Roteiro',    x:10, z:-6, w:10,d:8, carpet:0x15324a},
+  {id:'conto',name:'Sala do Diretor',    x:-10,z:6,  w:10,d:8, carpet:0x3a2a18},
   {id:'pub', name:'Central de Publicação',x:0, z:6,  w:10,d:8, carpet:0x1d2a1d},
   {id:'ana', name:'Análise & Pesquisa',  x:10, z:6,  w:10,d:8, carpet:0x2c1d24},
 ];
 const S=(d,h,m,dur)=>({d,h,m,dur});
 const CANAL_AGENTS=[
-  {room:'exp',nome:'Diretor',cargo:'Chefe da equipe',modelo:'—',faz:'Recebe os pedidos, divide o trabalho entre os agentes e confere cada entrega.',shirt:0x1b2a49,hair:0x111111},
+  {room:'conto',nome:'Diretor',cargo:'Chefe da equipe',modelo:'—',faz:'Recebe os pedidos, divide o trabalho entre os agentes e confere cada entrega.',shirt:0x1b2a49,hair:0x111111},
   {room:'exp',nome:'Estrategista',cargo:'Ideias e calendário',modelo:'—',faz:'Escolhe os temas e monta o cronograma do dia seguinte.',shirt:0x8e44ad,hair:0x4a2b12},
   {room:'exp',nome:'Roteirista',cargo:'Histórias, títulos e legendas',modelo:'—',faz:'Escreve o roteiro, o título, o texto da capa e a legenda de cada vídeo.',shirt:0xd35400,hair:0x2b1a0e},
   {room:'3d',nome:'Produtor 3D',cargo:'Vídeos do Téo',modelo:'—',faz:'Monta e renderiza os vídeos 3D do Téo.',shirt:0xe07a2e,hair:0x2b1a0e},
@@ -107,28 +107,26 @@ const CANAL_AGENTS=[
   {room:'ana',nome:'Analista',cargo:'Números das redes',modelo:'Sonnet',faz:'Lê as visualizações e a retenção e mostra o que funciona.',shirt:0x6c5ce7,hair:0x111111},
   {room:'ana',nome:'Fiscal',cargo:'Confere se tudo saiu',modelo:'Sonnet',faz:'Confere se os posts do dia saíram e se o dia seguinte está pronto.',shirt:0x34495e,hair:0x2b1a0e},
   {room:'ana',nome:'Espião',cargo:'Caça vídeos virais',modelo:'Sonnet',faz:'Estuda vídeos virais e referências e anota o que funciona.',shirt:0xfdcb6e,hair:0x4a2b12},
-  {room:'conto',nome:'Criador de Sites',cargo:'Sites e páginas',modelo:'—',faz:'Cria e atualiza os sites.',shirt:0x2980b9,hair:0x4a2b12},
-  {room:'conto',nome:'Auditor de Sites',cargo:'Segurança e busca',modelo:'—',faz:'Testa a segurança, a privacidade e a busca dos sites.',shirt:0x7f8c8d,hair:0x111111},
-  {room:'conto',nome:'Trader',cargo:'Cripto no simulado',modelo:'—',faz:'Testa estratégias com dados históricos, só no simulado.',shirt:0x27ae60,hair:0x111111},
-  {room:'conto',nome:'Zelador do Prédio',cargo:'Cuida do Prédio Claude',modelo:'Sonnet',faz:'Mantém o prédio igual ao que está acontecendo de verdade.',shirt:0xf1c40f,hair:0x2b1a0e},
+  {room:'ana',nome:'Auditor de Sites',cargo:'Segurança e busca',modelo:'—',faz:'Testa a segurança, a privacidade e a busca dos sites.',shirt:0x7f8c8d,hair:0x111111},
+  {room:'pub',nome:'Prédio',cargo:'Cuida do Prédio Claude',modelo:'Sonnet',faz:'Mantém o prédio igual ao que está acontecendo de verdade.',shirt:0xf1c40f,hair:0x2b1a0e},
 ];
 // tarefas agendadas: quem trabalha em cada uma. Vale a primeira que combinar com o nome.
 const TAREFAS=[
-  {nome:'Téo 3D · Produzir',rx:/Téo 3D · Produzir/i,tipo:'3d',fase:'prod',quem:['Diretor','Roteirista','Sonoplasta','Produtor 3D','Capista','Revisor'],turnos:[S([1,2,4,5,0],15,23,90)]},
+  {nome:'Téo 3D · Produzir',rx:/Téo 3D · Produzir/i,tipo:'3d',fase:'prod',quem:['Diretor','Roteirista','Sonoplasta','Produtor 3D','Capista','Revisor'],passa:'Publicador',turnos:[S([1,2,4,5,0],15,23,90)]},
   {nome:'Téo 3D · Publicar',rx:/Téo 3D · Publicar/i,tipo:'3d',fase:'pub',quem:['Publicador'],turnos:[S([1,2,4,5,0],21,52,15)]},
   {rx:/Téo Explica · Produzir/i,tipo:'exp',fase:'prod',quem:['Diretor','Roteirista','Sonoplasta','Produtor 3D','Capista','Revisor']},
   {rx:/Téo Explica · Publicar/i,tipo:'exp',fase:'pub',quem:['Publicador']},
-  {nome:'Conto · Produzir',rx:/Conto.*Produzir/i,tipo:'conto',fase:'prod',quem:['Diretor','Roteirista','Produtor 2D','Revisor'],turnos:[S([3,6],9,23,30)]},
+  {nome:'Conto · Produzir',rx:/Conto.*Produzir/i,tipo:'conto',fase:'prod',quem:['Diretor','Roteirista','Produtor 2D','Revisor'],passa:'Publicador',turnos:[S([3,6],9,23,30)]},
   {nome:'Conto · Publicar',rx:/Conto.*Publicar/i,tipo:'conto',fase:'pub',quem:['Publicador'],turnos:[S([3,6],14,52,10)]},
   {nome:'Em breve',rx:/EM BREVE|Cartaz/i,quem:['Capista'],turnos:[S([0,1,2,3,4,5],7,17,3)]},
-  {nome:'Planejamento 2D',rx:/Planej/i,quem:['Estrategista','Roteirista'],turnos:[S(ALL,21,47,12)]},
-  {rx:/Revis|Controle de qualidade|Estação 3|Inspe/i,quem:['Revisor']},
-  {rx:/Produzir|Produção|Estação 2/i,tipo:'2d',fase:'prod',quem:['Produtor 2D']},
+  {nome:'Planejamento 2D',rx:/Planej/i,quem:['Estrategista','Roteirista'],passa:'Capista',turnos:[S(ALL,21,47,12)]},
+  {rx:/Revis|Controle de qualidade|Estação 3|Inspe/i,quem:['Revisor'],passa:'Publicador'},
+  {rx:/Produzir|Produção|Estação 2/i,tipo:'2d',fase:'prod',quem:['Produtor 2D'],passa:'Revisor'},
   {rx:/Publica/i,tipo:'2d',fase:'pub',quem:['Publicador']},
   {nome:'Responder comentários',rx:/Responder coment/i,quem:['Comentários'],turnos:[S(ALL,13,35,4),S(ALL,19,35,4),S(ALL,23,35,4)]},
-  {nome:'Fechamento',rx:/Fechamento/i,quem:['Fiscal','Analista'],turnos:[S(ALL,23,23,15)]},
-  {nome:'Pesquisa de sábado',rx:/Pesquisa de sábado/i,quem:['Espião'],turnos:[S([0],0,47,110),S([0],2,47,110),S([0],4,47,110)]},
-  {nome:'Dados do prédio',rx:/Dados do prédio/i,quem:['Zelador do Prédio'],turnos:[S(ALL,12,46,8),S(ALL,21,46,8)]},
+  {nome:'Fechamento',rx:/Fechamento/i,quem:['Fiscal','Analista'],passa:'Estrategista',turnos:[S(ALL,23,23,15)]},
+  {nome:'Pesquisa de sábado',rx:/Pesquisa de sábado/i,quem:['Espião'],passa:'Estrategista',turnos:[S([0],0,47,110),S([0],2,47,110),S([0],4,47,110)]},
+  {nome:'Dados do prédio',rx:/Dados do prédio/i,quem:['Prédio'],turnos:[S(ALL,12,46,8),S(ALL,21,46,8)]},
 ];
 for(const a of CANAL_AGENTS){a.turnos=TAREFAS.filter(x=>x.turnos&&x.quem.includes(a.nome)).flatMap(x=>x.turnos);if(!a.turnos.length)a.turnos=null;a.quando=TAREFAS.some(x=>x.quem.includes(a.nome))?'Pelo cronograma do canal':'Quando é chamado';}
 const tarefaDe=t=>ONEOFF3D(t)?TAREFAS[/Publicar/i.test(t.name)?1:0]:TAREFAS.find(x=>x.rx.test(t.name||''));
@@ -363,7 +361,7 @@ const ELEV={};let SET_FG=null,filmCam=null,filmRT=null,recSign=null,recTex={},do
 const MARKS=[new THREE.Vector3(-8.3,0,-6.2),new THREE.Vector3(-10,0,-6.3),new THREE.Vector3(-6.6,0,-6.3),new THREE.Vector3(-11.6,0,-6.6),new THREE.Vector3(-5,0,-6.6)];const GS_MARK=new THREE.Vector3(1.4,0,-7.4);const CRAFT=[];const BEAMS=[];const SCENES={};const SHAFT={x:16.1,z:-1.3};let SCHED=null,SCRIPT=null,TIMELINE=null;let LOUNGE_FG=null,LOBBY_FG=null,RECEP=null,LOBBY_SCREEN=null;const LOBBY_DOORS=[];const LSPOTS=[];const LUSED={};let PONG=null;
 const CAM_SEATS=[];const CAM_SOFA=[];
 const BOOKC=[0xc0392b,0x2980b9,0xd8b25a,0x27ae60,0x8e44ad,0xecf0f1,0xe67e22];
-const ROOM_BOARD={'3d':'render','2d':'livros','exp':'story','conto':'quadro','pub':'social','ana':'chart'};
+const ROOM_BOARD={'3d':'render','2d':'livros','exp':'story','conto':'social','pub':'social','ana':'chart'};
 let AG_COUNT=0;
 const ACTS=['sofa','cafe','wander','cafe','sofa','wander'];
 const LOUNGE={sofa:[],cafe:[],used:{}};
@@ -479,6 +477,7 @@ function buildCanal(fg){
     const list=CANAL_AGENTS.filter(a=>a.room===r.id);
     list.forEach((a,k)=>placeAgent(fg,a,r,k,list.length));
   });
+  salaDiretor(fg);
   // extras por sala
   const tripod=new THREE.Group();for(let i=0;i<3;i++){const lg=box(.03,1.3,.03,BLACK);lg.position.set(Math.cos(i*2.1)*.18,.6,Math.sin(i*2.1)*.18);lg.rotation.set(Math.sin(i*2.1)*.25,0,-Math.cos(i*2.1)*.25);tripod.add(lg);}
   const cam=box(.32,.22,.4,BLACK);cam.position.y=1.32;const lens=new THREE.Mesh(new THREE.CylinderGeometry(.08,.09,.18,10),DARK);lens.rotation.x=Math.PI/2;lens.position.set(0,1.32,-.28);tripod.add(cam,lens);tripod.position.set(-6.4,0,-8.6);fg.add(tripod);
@@ -489,15 +488,24 @@ function buildCanal(fg){
   fg.traverse(o=>{if(o.isMesh&&o.material!==GLASS&&!o.material.transparent){o.castShadow=true;o.receiveShadow=true;}});
   fl.castShadow=false;
 }
+/* sala de vidro do Diretor: o vidro não entra no mapa de obstáculos, o rodapé dourado entra */
+const PORTA=new THREE.Vector3(-10,2.2,2);
+function salaDiretor(fg){
+  const parede=(x,z,w,d)=>{const v=box(w,FH-.3,d,GLASS);v.position.set(x,(FH-.3)/2,z);fg.add(v);
+    for(const y of [.07,FH-.3]){const b=box(Math.max(w,.1),.14,Math.max(d,.1),GOLD);b.position.set(x,y,z);fg.add(b);}};
+  parede(-12.95,2,3.9,.05);parede(-6.85,2,4.3,.05);parede(-4.7,6,.05,8);
+  for(const [x,z] of [[-11,2],[-9,2],[-4.7,2],[-4.7,9.95]]){const c=box(.1,FH-.3,.1,GOLD);c.position.set(x,(FH-.3)/2,z);fg.add(c);}
+}
 function placeAgent(fg,a,r,k,n){
   const cols=Math.min(n,2), rows=Math.ceil(n/2);
   const cx=r.x+((k%2)-(cols-1)/2)*3.6, cz=r.z+(Math.floor(k/2)-(rows-1)/2)*2.6-(r.z<0?.6:-.6);
   const desk=makeDesk(k+r.id.length*3,true);desk.position.set(cx,0,cz);
-  const facing=r.z<0?0:Math.PI; desk.rotation.y=facing; fg.add(desk);
+  const up=r.z<0||a.nome==='Diretor'; // o Diretor fica de frente para a porta
+  const facing=up?0:Math.PI; desk.rotation.y=facing; fg.add(desk);
   const ag=makeAgent(a,k+r.x+AG_COUNT);
   const sgn=r.z<0?-1:1;                       // lado do corredor
-  const seat=new THREE.Vector3(cx,0,cz+(r.z<0?.75:-.75));
-  const stand=new THREE.Vector3(cx+ .9,0,seat.z+(r.z<0?.55:-.55));
+  const seat=new THREE.Vector3(cx,0,cz+(up?.75:-.75));
+  const stand=new THREE.Vector3(cx+ .9,0,seat.z+(up?.55:-.55));
   ag.position.copy(seat);ag.rotation.y=facing;fg.add(ag);agentMeshes.push(ag);
   const u=ag.userData;
   Object.assign(u,{seat,stand,facing,sgn,door:r.x,state:'seat',pose:'type',path:[],act:ACTS[AG_COUNT%ACTS.length],idx:AG_COUNT,cool:5+Math.random()*10,fg});
@@ -1425,7 +1433,6 @@ function arrive(u,ag){
   else{u.state='break';const d=u.dest;if(d.rot!=null)ag.rotation.y=d.rot;u.pose=d.kind==='sofa'?'sofa':d.kind==='coffee'?'coffee':'stand';u.wait=3+Math.random()*6;}
 }
 let firstPass=true;
-const PAIRS=[['Produtor 2D','Revisor','Vídeo pronto pra revisão'],['Revisor','Publicador','Revisão feita ✔ pode publicar'],['Estrategista','Capista','Cronograma pronto, pode fazer os cartazes'],['Fiscal','Analista','Dia conferido ✔ olha os números']];
 const CONVS=[];const DELIVERED={};
 const canal=()=>agentMeshes.filter(a=>a.userData.seat);
 const byName=n=>canal().find(a=>a.userData.agent.nome===n);
@@ -1487,21 +1494,11 @@ function wanderTarget(u){
 }
 function socialTick(t,dt){
   const A=canal();
-  // entrega real: quando um produtor termina de verdade, leva o resultado ao próximo da fila
-  for(const [pn,qn,msg] of PAIRS){
-    const P=byName(pn),Q=byName(qn);if(!P||!Q||P.parent!==canalFg()||Q.parent!==canalFg()||P.userData.trav||Q.userData.trav)continue;const lr=lastRun(P.userData.agent);
-    if(!lr||!lr.finished_at||/FAIL/.test(lr.status||''))continue;
-    const key=pn+lr.finished_at;if(DELIVERED[key])continue;
-    if(Date.now()-Date.parse(lr.finished_at)>20*60000){DELIVERED[key]=1;continue;}
-    const u=P.userData;if(u.working||u.conv||u.state==='walk'||u.visit)continue;
-    DELIVERED[key]=1;releaseSpot(u);u.visit={to:Q,msg,fin:lr.finished_at,tries:0};
-    u.path=route(P.position,Q.position.clone().add(V(.8,0)));u.after='visit';u.state='walk';u.pose='walk';
-  }
   // encontros no corredor
   for(const a of A){const u=a.userData;u.cool-=dt;
-    if(u.conv||u.cool>0||u.working||u.visit)continue;
+    if(u.conv||u.cool>0||u.working)continue;
     const wand=(u.state==='walk'&&u.dest&&u.dest.wander)||(u.state==='break'&&u.dest&&u.dest.wander);if(!wand)continue;
-    for(const b of A){if(b===a)continue;const v=b.userData;if(v.conv||v.cool>0||v.working||v.visit)continue;
+    for(const b of A){if(b===a)continue;const v=b.userData;if(v.conv||v.cool>0||v.working)continue;
       if(a.parent===b.parent&&a.position.distanceTo(b.position)<1.3&&v.state!=='seat'&&v.state!=='walk'){
         freezeForChat(a,'wander');freezeForChat(b,'wander');
         startConv(a,b,[[a,'E aí, '+b.userData.agent.nome.split(' ')[0]+'! '+lineAbout(a)],[b,REPLIES[Math.floor(Math.random()*REPLIES.length)]+' '+lineAbout(b,'colega')],[a,'Fechou, bom intervalo!']]);break;}}}
@@ -1517,19 +1514,41 @@ function socialTick(t,dt){
       say(x,tv[Math.floor(Math.random()*2)]);}
   }
 }
-function arriveVisit(u,ag){
-  const Q=u.visit.to;
-  if(ag.position.distanceTo(Q.position)>1.7&&u.visit.tries<2){u.visit.tries++;u.path=route(ag.position,Q.position.clone().add(V(.8,0)));u.state='walk';u.pose='walk';return;}
-  u.state='chat';u.pose='stand';u.resume='return';freezeForChat(Q,'wander');
-  const nx=nextRun(Q.userData.agent);
-  startConv(ag,Q,[[ag,`${u.visit.msg} (terminei ${spFmt(u.visit.fin).split(' ')[1]})`],[Q,nx?`Valeu! Eu entro ${spFmt(nx)}`:'Valeu, deixa comigo!'],[ag,'👊']]);
-  u.visit=null;
+/* ---------- cartinha: o trabalho voando de um agente para o próximo ---------- */
+const CARTA_MAT=new THREE.SpriteMaterial({map:canvasTex(256,176,(g,w,h)=>{g.clearRect(0,0,w,h);g.fillStyle='#fffaf0';g.strokeStyle='#d8b25a';g.lineWidth=8;g.lineJoin='round';
+  g.beginPath();g.rect(8,8,w-16,h-16);g.fill();g.stroke();g.beginPath();g.moveTo(10,12);g.lineTo(w/2,h*.6);g.lineTo(w-10,12);g.stroke();
+  g.fillStyle='#d63031';g.beginPath();g.arc(w/2,h*.6,17,0,7);g.fill();}),transparent:true,depthTest:false});
+let CARTA=null,cartaAt=0;
+// Dentro da tarefa a ordem é a da equipe e a hora de cada passagem é estimada pelo tempo; no fim da tarefa a hora é a real.
+function passagens(){
+  const out=[],now=Date.now();
+  for(const t of LIVE.trig||[]){const x=tarefaDe(t),r=t.last_run;if(!x||!r||!r.fired_at)continue;const q=quemFaz(x);
+    if(running(t)&&q.length>1){const dur=(x.turnos?x.turnos[0].dur:30)*6e4,k=Math.min(q.length-1,Math.floor((now-Date.parse(r.fired_at))/dur*q.length));
+      if(k>0)out.push([t.name+r.fired_at+k,q[k-1],q[k]]);}
+    else if(r.finished_at&&x.passa&&!/FAIL/.test(r.status||'')&&now-Date.parse(r.finished_at)<20*6e4)out.push([t.name+r.finished_at,q[q.length-1],x.passa]);}
+  return out;
+}
+const noAndar=ag=>ag.parent===canalFg();
+function lugar(ag){return (noAndar(ag)?ag.position:ag.userData.seat).clone().setY(1.5);}
+function tickCarta(t){
+  if(mode==='predio'||!canalFg().visible)return; // só gasta a cartinha se alguém estiver vendo o andar
+  if(!CARTA){
+    if(t<cartaAt)return;cartaAt=t+1;
+    const p=passagens().find(p=>!DELIVERED[p[0]]);if(!p)return;DELIVERED[p[0]]=1;
+    const de=byName(p[1]),pra=byName(p[2]);if(!de||!pra)return;
+    const A=lugar(de),B=lugar(pra),pts=[A];if(p[1]==='Diretor'||p[2]==='Diretor')pts.push(PORTA);else pts.push(A.clone().lerp(B,.5).setY(2.9));pts.push(B);
+    const s=new THREE.Sprite(CARTA_MAT);s.scale.set(1.1,.76,1);s.renderOrder=11;canalFg().add(s);
+    CARTA={s,pra,t0:t,dur:Math.max(3,A.distanceTo(B)/4),c:new THREE.CatmullRomCurve3(pts)};
+    if(noAndar(de))say(de,'Minha parte tá pronta! Vai pra '+p[2]+' 📨');
+  }
+  const C=CARTA,k=Math.min(1,(t-C.t0)/C.dur);C.s.position.copy(C.c.getPoint(k*k*(3-2*k)));C.s.position.y+=Math.sin(t*5)*.08;CARTA_MAT.rotation=Math.sin(t*4)*.28;
+  if(k>=1){canalFg().remove(C.s);if(noAndar(C.pra))say(C.pra,'Chegou! 📬 Deixa comigo');CARTA=null;cartaAt=t+2;}
 }
 function updateAgents(dt,t){
   const A=canal();
   for(const ag of A){
     const u=ag.userData;
-    if(u.post&&!(u.trav&&u.target&&u.target.setPost)&&!u.conv&&u.state!=='riding'&&u.state!=='boarding'){releaseSpot(u);releaseL(u);u.visit=null;u.trav=true;u.target={fg:SET_FG,p:u.post.p,rot:u.post.rot,pose:'type',setPost:true,txt:''};u.state='route';}
+    if(u.post&&!(u.trav&&u.target&&u.target.setPost)&&!u.conv&&u.state!=='riding'&&u.state!=='boarding'){releaseSpot(u);releaseL(u);u.trav=true;u.target={fg:SET_FG,p:u.post.p,rot:u.post.rot,pose:'type',setPost:true,txt:''};u.state='route';}
     if(!u.post&&u.trav&&u.target&&u.target.setPost&&u.state!=='riding'&&u.state!=='boarding'){u.target={fg:u.fg,p:u.seat.clone(),seat:true,txt:''};u.state='route';}
     if(u.trav){agentTravel(ag,u,dt);continue;}
     if(u.state==='seat'&&!u.working&&!u.conv&&LOUNGE_FG&&Math.random()<.8){const sp=freeLSpot(u);
@@ -1540,16 +1559,16 @@ function updateAgents(dt,t){
       if(firstPass){ag.position.copy(u.dest.p);u.after='break';arrive(u,ag);continue;}
       u.path=pathToBreak(u,u.dest);u.after='break';u.state='walk';u.pose='walk';
     } else if(u.working&&!u.conv&&(u.state==='break'||(u.state==='walk'&&u.after!=='seat'))){
-      releaseSpot(u);u.visit=null;u.path=pathToSeat(u,ag.position);u.after='seat';u.state='walk';u.pose='walk';u.dest=null;
+      releaseSpot(u);u.path=pathToSeat(u,ag.position);u.after='seat';u.state='walk';u.pose='walk';u.dest=null;
     } else if(u.state==='break'&&u.dest&&u.dest.wander&&!u.conv){
       u.wait-=dt;if(u.wait<=0){u.dest=wanderTarget(u);u.path=nav(ag.position,u.dest.p);u.after='break';u.state='walk';u.pose='walk';}
     }
     if(u.state==='walk'){
       const tgt=u.path[0];
-      if(!tgt){u.after==='visit'?arriveVisit(u,ag):arrive(u,ag);continue;}
+      if(!tgt){arrive(u,ag);continue;}
       const dx=tgt.x-ag.position.x,dz=tgt.z-ag.position.z,L=Math.hypot(dx,dz);
       let sp=1.4*dt;
-      if(L<=Math.max(sp,.12)){ag.position.x=tgt.x;ag.position.z=tgt.z;u.path.shift();if(!u.path.length){u.after==='visit'?arriveVisit(u,ag):arrive(u,ag);}continue;}
+      if(L<=Math.max(sp,.12)){ag.position.x=tgt.x;ag.position.z=tgt.z;u.path.shift();if(!u.path.length){arrive(u,ag);}continue;}
       let vx=dx/L,vz=dz/L,px=0,pz=0;
       // desviar dos colegas: ninguém atravessa ninguém
       for(const o of A.filter(o=>o.parent===ag.parent).concat(CASTM.filter(c=>c.parent===ag.parent&&c.visible))){if(o===ag)continue;const ox=ag.position.x-o.position.x,oz=ag.position.z-o.position.z,d=Math.hypot(ox,oz);
@@ -1569,7 +1588,7 @@ function updateAgents(dt,t){
     if(u.bubble){if(u.bubble.parent!==ag.parent)ag.parent.add(u.bubble);u.bubble.position.set(ag.position.x,(u.pose==='type'||u.pose==='sofa')?2.75:3.05,ag.position.z);u.bubble.visible=(ag.parent.visible&&mode!=='predio')||ag.parent===CAB.g;
       if(clock.elapsedTime>u.bubbleUntil){u.bubble.parent&&u.bubble.parent.remove(u.bubble);u.bubble.material.map.dispose();u.bubble=null;}}
   }
-  if(!firstPass){socialTick(t,dt);tickConvs(t);}
+  if(!firstPass){socialTick(t,dt);tickConvs(t);tickCarta(t);}
   firstPass=false;
 }
 /* ================= MONITORES COM DADOS REAIS ================= */
@@ -1711,11 +1730,10 @@ function setLive(state,msg){
   LIVE.state=state;liveDot.classList.toggle('on',state==='on');
   liveTxt.textContent=msg||(state==='on'?'Ao vivo':state==='err'?'Sem conexão agora · usando horários fixos':'Ao vivo indisponível aqui · usando horários fixos');
 }
-function agentOf(t){const x=tarefaDe(t);return x&&CANAL_AGENTS.find(a=>a.nome===x.quem[0]);}
+function agentOf(t){const x=tarefaDe(t);return x&&CANAL_AGENTS.find(a=>a.nome===quemFaz(x)[0]);}
 const ONEOFF3D=t=>('cron_expression' in t)&&!t.cron_expression&&/Produzir|Publicar/i.test(t.name||'')&&!/Explica|Conto|Fábrica|2D|Vlog/i.test(t.name||'');
-function fitsAgent(a,t){const x=tarefaDe(t);if(!x)return false;
-  if(x.tipo==='2d'&&x.fase==='prod'&&(entryFor('2d')||{}).subtipo==='e_se')return a.nome==='Produtor 3D'; // E se…? é feito no 3D
-  return x.quem.includes(a.nome);}
+function fitsAgent(a,t){const x=tarefaDe(t);return !!x&&quemFaz(x).includes(a.nome);}
+const quemFaz=x=>x.tipo==='2d'&&x.fase==='prod'&&(entryFor('2d')||{}).subtipo==='e_se'?['Produtor 3D']:x.quem; // E se…? é feito no 3D
 function onTriggers(all){
   all=all.filter(t=>!('cron_expression' in t)||ONEOFF3D(t)||/@mundoemhistorias|Quadro do set/i.test(t.name||''));LIVE.trig=all;LIVE.at=Date.now();
   for(const a of CANAL_AGENTS){a.trigs=all.filter(t=>t.enabled&&fitsAgent(a,t));a._steps=undefined;}

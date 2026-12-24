@@ -1,8 +1,8 @@
 # Aprendizados do @mundoemhistorias
 
-Atualizado toda noite pelo Fechamento da noite (parte C). O Planejamento e as tarefas de produção leem este arquivo. Versão da análise de ter 22/12 (23:23 Brasília).
+Atualizado toda noite pelo Fechamento da noite (parte C). O Planejamento e as tarefas de produção leem este arquivo. Versão da análise de qua 23/12 (23:23 Brasília).
 
-> ATENÇÃO (desde 21/12, ainda em 22/12): as leituras do Windsor.ai estão PAUSADAS (plano grátis aceita 1 conta; há 3 conectadas: Instagram, TikTok e YouTube). Publicar e postar story continua funcionando; ler insights e comentários não. Números dos reels vêm do Metricool (até 21/12); o TikTok do Metricool está parado nos números de 21/12.
+> ATENÇÃO (desde 21/12, ainda em 23/12): as leituras do Windsor.ai estão PAUSADAS (plano grátis aceita 1 conta; há 3 conectadas: Instagram, TikTok e YouTube). Publicar e postar story continua funcionando; ler insights e comentários não. Números dos reels vêm do Metricool (até 21/12); o TikTok do Metricool está parado nos números de 21/12.
 
 ## O que funciona (confirmado)
 - TÉO 3D HISTÓRIA COMPLETA é o melhor formato (8 de 9 com 24h+ entre 1.367 e 1.695 views; mediana ~1.510, ~10x a mediana 2D de ~130): Toque de Silêncio P1 1.716 (24h+, pulo 23,5%), primeira-palavra 1.685, cada-mentira 1.566, Cidade P1 1.542, Trem 1.512, HUSS! 1.504, voltar-no-tempo 1.478, Cidade P2 1.371. Exceção: Poço da Luz 322.
@@ -21,8 +21,8 @@ Atualizado toda noite pelo Fechamento da noite (parte C). O Planejamento e as ta
 - TÉO EXPLICA como formato (confirmado 22/12, 3 de 3): elevador 144s 127, avião 51s 252 (pulo 29%), airbag 47,8s 137 (pulo 42,6%, 19% assistido). O formato Muralha não resolveu: o explicativo puro, sem algo em jogo para o Téo, fica ~10x abaixo do especial Muralha de domingo (1.194–1.338).
 
 ## Hipóteses em teste
-- SÉRIE CURTA DO TÉO (Parte N/3): Cidade P1 1.542 → P2 1.371 → P3 864 (−44%). Toque P1 1.695 em ~15h (melhor estreia do Téo); P2/P3 dirão se a queda se repete.
-- PARTE 2+ ABRINDO COM A REGRA/FATO NOVO (sem recap): Cidade P3 pulo 21,3% x 30,3% da P2; no TikTok a P3 segurou menos aos 3s (42% x 48%). n=1.
+- SÉRIE CURTA DO TÉO (Parte N/3): a queda P1→P2 variou muito: Cidade 1.542 → 1.371 (−11%) → P3 864; Toque de Silêncio 1.716 → P2 762 (−56%, 63,3s, pulo 30,4%, 48% assistido, ~25h), abaixo da metade da mediana do Téo 3D (~1.500). Hipótese: a parte 2+ só segura quando a regra nova da parte é forte sozinha. A P3 do Toque (24/12) decide; até lá, preferir histórias completas.
+- PARTE 2+ ABRINDO COM A REGRA/FATO NOVO (sem recap): misto. Cidade P3 pulo 21,3% x 30,3% da P2; Toque P2 (sem recap) pulo 30,4% x 23,5% da P1; no TikTok a Cidade P3 segurou menos aos 3s (42% x 48%). Neutro (n=2).
 - TÉO EXPLICA COM ALGO EM JOGO PARA O TÉO (ideia para o dono decidir): o Téo dentro da situação (no avião, no carro) com um problema pessoal na 1ª frase, como nas histórias que fazem 1.500. Não testado.
 - VLOG = HISTÓRIA NO PRÉDIO: 1º em 21/12 (61s): 160 views, pulo 35,9%, 23% assistido. Pulo melhor que os bastidores (42–44%), alcance igual (134–220). n=1.
 - CONTO longo com "regra explicada antes": Piano (110s) 188 views (mediana dos contos 469), 26% assistido. A duração pesa mais.
@@ -34,7 +34,7 @@ Atualizado toda noite pelo Fechamento da noite (parte C). O Planejamento e as ta
 - Viral Predictor erra para baixo nas partes 1 do Téo 3D (Cidade P1 52 → 1.538; Toque P1 64 → 1.695) e para cima no Téo Explica (avião 72 → 252; airbag 73 → 137) e no vlog-história (66 → 160).
 
 ## TikTok (@mundo.em.historias1, conta nova desde 2/12)
-- Conta nova: poucas views é normal; julgar por proporções. Nunca comparar views com o Instagram. Nada vai para "não funciona" antes de 10 vídeos públicos e 30 dias (hoje: 14 públicos, 19 dias).
+- Conta nova: poucas views é normal; julgar por proporções. Nunca comparar views com o Instagram. Nada vai para "não funciona" antes de 10 vídeos públicos e 30 dias (hoje: ~15 públicos, 21 dias).
 - Seguidores: 2 (20/12). For You traz 94–100% das views.
 - Até 12/12: primeira-palavra 462, 17,2% assistido, 8,0 curtidas/100; cada-mentira 193, 13,0%; HUSS! 434, 13,1%; Poço 109, 11,0%.
 - 14/12: vlog 127, 8,2%; elevador 260, 11,2%.
@@ -43,18 +43,18 @@ Atualizado toda noite pelo Fechamento da noite (parte C). O Planejamento e as ta
 - Cidade P3 (15 dias, 58s): 161; 18,5%; 0,9% até o fim; 9,3 curtidas/100; 3s 42%.
 - Téo Explica avião (16 dias, 51s): 161; 22,2%; 0 curtidas; 2% chegam aos 50s (recap).
 - Toque de Silêncio P1 (18 dias, 57,8s, ~47h, via Metricool): 111 views; 6,3 curtidas/100; 0 comentários/envios (tempo assistido indisponível: Windsor pausado).
-- Vlog 21/12 (<12h): 11 views. Airbag 21/12 e Toque P2 22/12 (público): ainda não aparecem (Metricool parado em 21/12). Não julgar.
+- Vlog 21/12 (<12h): 11 views. Airbag 21/12 e Toque P2 22/12 (público): em 23/12 ainda não aparecem (Metricool parado em 21/12; Windsor pausado). Não julgar.
 - Mesmo vídeo nas duas redes: Cidade P3 89% no IG x 18,5% no TikTok; avião 37% x 22%. O TikTok perde ~metade até 3s.
 - Hipótese: ~65s segura mais % que 100–130s também no TikTok; partes 2 e 3 perdem mais cedo que a P1.
 
 ## Testes a fazer (máx. 3)
-- Toque de Silêncio P2: abrir com a regra/fato novo em 0,0s, sem recap; comparar o pulo dos 3s com a P1 (13%) e a curva dos 3s no TikTok.
-- Toque de Silêncio P2 (legenda): 2ª linha com palavras de tema e busca ("história de suspense animada em 3D · cidade do silêncio"); medir alcance de não seguidores x P1.
-- Conto de quarta 23/12: mirar 70–90s mantendo gancho pessoal com prazo; comparar com a mediana dos contos (469).
+- Toque de Silêncio P3 (24/12, legenda): o teste de legenda NÃO foi aplicado na P2. Na P3: linha 1 = a regra da parte como gancho que se entende sozinho ("Nessa cidade, o silêncio tinha um segredo…"); linha 2 = "Toque de Silêncio · Parte 3 (final)" + palavras de tema e busca ("história de suspense animada em 3D"). Medir views e pulo x P2 (762, 30,4%).
+- Toque P3 (24/12, 1º quadro): o fato novo da parte já acontecendo em 0,0s (sem cena da parte anterior); ver se cai menos que a P2 (−56%).
+- Conto 23/12 (Os Bilhetes no Avental, 89s): resultado com 24h; comparar com a mediana dos contos (469) e com o Piano (110s, 188, 26%).
 
 ## Recomendações para o próximo vídeo
 - Téo 3D (as duas redes): 55–70s, história que faz sentido + algo pessoal em jogo na 1ª frase + o objeto da regra em close em 0,0s. O Toque P1 (antena em close girando no 1º quadro, 57,7s) é o modelo atual.
-- Séries do Téo (as duas redes): parte 2+ abre com a regra ou o fato novo em 0,0s; nada de recap nos 5 primeiros segundos; no máximo 3 partes.
+- Séries do Téo (as duas redes): a P2 do Toque perdeu 56% da P1; até a P3 decidir, preferir histórias completas. Se for série: no máximo 3 partes, cada parte com regra/fato novo forte que se entende sozinho na 1ª frase e na 1ª linha da legenda (nome da série + "Parte N" depois).
 - Especial de domingo 11:52: manter história curta de uma parte (low-poly ou Minecraft) com fato real na legenda.
 - Não deixar dia sem post.
 - Téo Explica (as duas redes): curto não basta (airbag 137). Na 1ª frase, o Téo DENTRO da situação com algo pessoal em jogo (ex.: "Eu tava no carro quando o volante explodiu… e foi isso que me salvou"); fechar sem recap longo. Levar ao dono a ideia de mudar o formato, sem mexer nas tarefas.
@@ -73,6 +73,7 @@ Atualizado toda noite pelo Fechamento da noite (parte C). O Planejamento e as ta
 - 20/12: Cidade P3 864 e 89% → Téo 3D de 55–70s confirmado; avião 251; 19/12 sem posts → alcance 83.
 - 21/12: Windsor com leituras pausadas (plano grátis, 3 contas); Luz do Quiosque 1.446 → especial de domingo confirmado; Toque P1 1.695 em ~15h = melhor Téo 3D; Shopping P2 FINAL 139; id do TikTok do vlog corrigido.
 - 22/12: Windsor ainda pausado; reels via Metricool. Toque P1 fecha 1.716. Airbag 137 → Téo Explica vira "não funciona" (3 de 3 entre 127–252). Vlog-história 160: só o pulo melhorou. Viral Predictor errou para cima nos dois. TikTok sem dados novos. Buscas web sem ideia nova testável.
+- 23/12: Windsor pausado (3º dia); reels via Metricool. Toque P2 762 com ~25h (−56% da P1; pulo 30,4%) → série do Téo volta a ⚖️; abrir a P2 sem recap não melhorou o pulo (neutro, n=2); teste de legenda passa para a P3. Viral Predictor da P2 (68) → 762. Conto e Ponte P5 FINAL de hoje: julgar amanhã. TikTok sem dados novos.
 
 ## Referência: Custki (estudo de estilo, 5/12)
 - Regras gerais (sem copiar): mascote fixo protagonista; legenda de UMA palavra gigante; capa no pico da ação; "Nesta cidade…" + regra com preço em 1ª pessoa; 1ª frase = regra + o protagonista é a exceção; plano novo a cada 1,5–2,7s; não comparar views (o Instagram dele herda a fama do YouTube).

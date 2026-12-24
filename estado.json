@@ -1,15 +1,7 @@
 {
  "horarios": "9h, 12h, 15h, 18h, 21h (America/Campo_Grande)",
  "vez": 0,
- "ativas": [
-  {
-   "slug": "a-ponte-caida",
-   "tipo": "votacao",
-   "estilo": "cartela",
-   "proxima": "P5 FINAL qua 23/12 17:52 (remarcada: não saiu em 19/12)",
-   "termina": "P5 qua 23/12 17:52 (parte final rápida)"
-  }
- ],
+ "ativas": [],
  "historico": [
   {
    "quando": "2026-11-21T16:30:59Z",
@@ -321,6 +313,13 @@
    "parte": 1,
    "media_id": "17968820601250781",
    "obs": "conto (final); story NOVA HISTÓRIA 18007990881030838"
+  },
+  {
+   "quando": "2026-12-23T17:54:00-03:00",
+   "slug": "a-ponte-caida",
+   "parte": 5,
+   "media_id": "18176296696463695",
+   "obs": "final; registrado pelo Fechamento"
   }
  ],
  "ultimo_estilo": "cartela",
@@ -773,7 +772,9 @@
      "parte": 1,
      "obs": "conto (criado na véspera 22/12): primeiro emprego / gentileza que volta",
      "titulo": "Os Bilhetes no Avental",
-     "ficha": "fabrica/2026-12-23/1452.json"
+     "ficha": "fabrica/2026-12-23/1452.json",
+     "publicado": true,
+     "media_id": "17968820601250781"
     },
     "17:52": {
      "historia": "a-ponte-caida",

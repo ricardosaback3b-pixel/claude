@@ -9,7 +9,7 @@ import { Cam, smooth, glide, cu, shake, Glow, C, BIA, Sky, CamRig, lerp, canvasT
 import { Sun } from "./divida_parts";
 import { Town, Moon, Warm, Truck, V3, BOARD, PANT1, PANT2, PANT3, PANT4 } from "./toque_parts";
 import { Fone, tagTex, Galpao, GAL } from "./toque2_parts";
-import { Salao, MiniCrowd, DANCERS, FX, STAGE_Y, BIA_F, MESA_F, TEO_F, PREF_F, fcol, MesaSom, Prefeito, Baby, Quarto, QX, BERCO, PlacaSexta, Laco, Panela, Colher, Escadinha, Confete, ConfettiRain, handAt, PANT7, PANT8 } from "./toque3_parts";
+import { TruckDia, Salao, MiniCrowd, DANCERS, FX, STAGE_Y, BIA_F, MESA_F, TEO_F, PREF_F, fcol, MesaSom, Prefeito, Baby, Quarto, QX, BERCO, PlacaSexta, Laco, Panela, Colher, Escadinha, Confete, ConfettiRain, handAt, PANT7, PANT8 } from "./toque3_parts";
 
 const L = timing.starts as number[];
 const TOTAL = timing.total as number;
@@ -42,11 +42,11 @@ function shotAt(t: number, m: number): Shot {
   const flashAll = t >= HIC_AT && t < HIC_AT + 0.25 ? 1 : t >= HIC3_AT && t < L[19] ? 0.5 * Math.pow(Math.max(0, Math.sin(t * PI * 4)), 4) : 0;
   type TO = { show?: boolean; p?: [number, number, number]; rotY?: number; expr?: string; armR?: number; armL?: number; bob?: number; tilt?: number; walk?: number | null; fone?: boolean };
   type BO = { show?: boolean; p?: [number, number, number]; rotY?: number; expr?: string; armR?: number; armL?: number; mouth?: number };
-  const festa = (o: { teo?: TO; bia?: BO; pref?: { show?: boolean; dance?: number; expr?: string; armR?: number; armL?: number }; mesaWave?: number; dancers?: boolean; mini?: boolean; hide?: number[] } = {}) => {
+  const festa = (o: { teo?: TO; bia?: BO; pref?: { show?: boolean; dance?: number; expr?: string; armR?: number; armL?: number }; mesaWave?: number; dancers?: boolean; mini?: boolean; hide?: number[]; k?: number } = {}) => {
     const tp = o.teo?.p ?? TEO_F;
     return (
       <>
-        <Salao t={t} calm={calm} flashAll={flashAll} />
+        <Salao t={t} calm={calm} flashAll={flashAll} k={o.k ?? 1} />
         {o.mini !== false && <MiniCrowd t={t} c={[FX, 0, 0]} freeze={fz} look={[tp[0], tp[2]]} lc={lc} />}
         {o.dancers !== false && DANCERS.map((d, i) => {
           if (o.hide?.includes(i)) return null;
@@ -86,7 +86,7 @@ function shotAt(t: number, m: number): Shot {
 
   // ---------- 0: DE PERTO e em movimento: pantufas pulando no concreto → a câmera sobe e revela a multidão
   const D0 = DANCERS[0].p;
-  add(0, (lt) => ({ sky: PARTY, fog: [14, 70], cam: glide(lt, 1.75, [FX - 1.2, 0.6, 11.0], [FX - 1.2, 5.2, 13.2], [FX - 1.9, 0.7, 3.0], [FX, 3.0, -4], 42), node: festa({ hide: [10] }) }));
+  add(0, (lt) => ({ sky: PARTY, fog: [14, 70], cam: glide(lt, 1.0, [FX - 1.5, 0.8, 10.0], [FX - 1.2, 5.2, 13.2], [FX - 2.0, 2.0, 3.0], [FX, 3.0, -4], 48), node: <>{festa({ hide: [10] })}<Warm at={[FX - 2.2, 2.0, 3.0]} from={[1, 1.5, 5]} i={50} c="#fff0e0" d={12} /></> }));
   // dançando: plano largo de cima
   add(W(0, 6), (lt) => ({ sky: PARTY, fog: [14, 70], cam: glide(lt, 1.1, [FX + 11, 9.5, 15], [FX + 9, 8.8, 13], [FX, 2, -4], [FX - 0.5, 2, -4.5], 56), node: festa() }));
   // sem som nenhum: close no fone aceso de uma vizinha (tudo mudo)
@@ -115,7 +115,7 @@ function shotAt(t: number, m: number): Shot {
   // ---------- 7: VIRADA (flash + POF!): o prefeito dançando devagar, bebê dormindo no canguru
   add(L[7], (lt) => ({ sky: PARTY, fog: [14, 70], flash: Math.max(0, 1 - lt * 7), cam: glide(lt, 1.6, [PREF_F[0] + 2.4, 4.0, PREF_F[2] + 7.4], [PREF_F[0] + 1.8, 3.8, PREF_F[2] + 6.4], [PREF_F[0], 2.8, PREF_F[2]], [PREF_F[0], 2.9, PREF_F[2]], 40), node: <>{festa({ teo: { show: false }, pref: { show: true, dance: 0.6 }, hide: [0, 4, 10] })}<Warm at={[PREF_F[0], 3, PREF_F[2]]} from={[1.5, 2, 3]} i={60} c="#fff0e0" d={10} /></> }));
   // ---------- 8: ele só queria que o bebê dormisse (close do bebê) → quarto com berço e SHHH → caminhão saindo de ré
-  const BB = V3(PREF_F[0] + Math.sin(0.35) * 0.66, 2.78, PREF_F[2] + Math.cos(0.35) * 0.66);
+  const BB = V3(PREF_F[0] + Math.sin(0.35) * 0.7, 2.2, PREF_F[2] + Math.cos(0.35) * 0.7);
   add(L[8], (lt) => ({ sky: PARTY, fog: [14, 70], cam: glide(lt, 1.5, [BB[0] + 1.0, BB[1] + 0.5, BB[2] + 2.9], [BB[0] + 0.8, BB[1] + 0.45, BB[2] + 2.4], [BB[0], BB[1] + 0.1, BB[2]], [BB[0], BB[1] + 0.1, BB[2]], 36), node: <>{festa({ teo: { show: false }, pref: { show: true, dance: 0.4 }, hide: [0, 4, 10] })}<Warm at={BB} from={[0.6, 1.2, 2]} i={30} c="#fff0e0" d={6} /></> }));
   add(W(8, 7), (lt) => ({ sky: "#0a1020", fog: [20, 60], cam: glide(lt, 1.7, [QX + 2.6, 4.6, 6.2], [QX + 1.8, 4.3, 4.8], [QX - 0.8, 2.6, -2.6], [QX - 0.8, 2.6, -2.6], 48), node: <Quarto t={t} /> }));
   const HOUSE_Z = -24;
@@ -166,14 +166,14 @@ function shotAt(t: number, m: number): Shot {
   add(W(20, 6), (lt) => ({ sky: MORN, fog: [80, 300], cam: glide(lt, 1.6, [PL[0] + 9.6 * bn[0], 3.5, PL[2] + 9.6 * bn[1]], [PL[0] + 8.6 * bn[0], 3.4, PL[2] + 8.6 * bn[1]], [PL[0], 3.3, PL[2]], [PL[0], 3.3, PL[2]], 56), node: praca({ pref: false }) }));
   add(W(20, 12), (lt) => ({ sky: MORN, fog: [80, 300], cam: glide(lt, 0.9, [3.5, 7.5, -30], [2.5, 7.8, -32], [0, 2.5, -52], [0, 2.5, -53], 54), node: praca({ crowd: true, pref: false }) }));
   const TKP = V3(3.0, 0, -36);
-  add(W(20, 14), (lt) => ({ sky: MORN, fog: [80, 300], cam: glide(lt, 1.3, [-4.4, 5.6, -17.5], [-4.0, 5.4, -19.0], [2.8, 3.0, -34], [2.8, 3.0, -34], 44), node: <>{praca({ crowd: true, pref: false })}<Truck p={TKP} rotY={PI / 2} /><Laco p={TKP} rotY={PI / 2} /></> }));
+  add(W(20, 14), (lt) => ({ sky: MORN, fog: [80, 300], cam: glide(lt, 1.3, [-4.4, 5.6, -17.5], [-4.0, 5.4, -19.0], [2.8, 3.0, -34], [2.8, 3.0, -34], 44), node: <>{praca({ crowd: true, pref: false })}<Truck p={TKP} rotY={PI / 2} lights={1} /><TruckDia p={TKP} rotY={PI / 2} /><Laco p={TKP} rotY={PI / 2} /></> }));
   // ---------- 21: e a Bia voltou a falar comigo (Téo e Bia rindo, dividindo um fone)
   const TB = V3(FX - 1.55, 0, -7.4), BB2 = V3(FX + 1.55, 0, -7.4);
   const duo = (dance: number) => { const j = dance * 0.25 * Math.abs(Math.sin(t * PI * 2)); return <>
-    {festa({ teo: { p: [TB[0], 0, TB[2]], rotY: 0.12, expr: "happy", armR: -0.1, armL: dance ? -2.6 : -0.4, bob: j, fone: false }, bia: { p: [BB2[0], 0, BB2[2]], rotY: -0.12, expr: "happy", armR: dance ? -2.6 : -0.4, armL: -0.1 } , hide: [4, 5] })}
+    {festa({ teo: { p: [TB[0], 0, TB[2]], rotY: 0.12, expr: "happy", armR: -0.1, armL: dance ? -2.6 : -0.4, bob: j, fone: false }, bia: { p: [BB2[0], 0, BB2[2]], rotY: -0.12, expr: "happy", armR: dance ? -2.6 : -0.4, armL: -0.1 } , hide: [4, 5], k: 0.5 })}
     <group position={[FX, j + 3.35 + 0.0, TB[2]]}><group scale={[3.9, 1, 1]}><Fone p={[0, -3.35, 0]} rotY={0} c="#2f9a3a" /></group></group>
   </>; };
-  add(L[21], (lt) => ({ sky: PARTY, fog: [14, 70], cam: glide(lt, 1.6, [FX + 0.6, 4.2, 1.8], [FX + 0.4, 4.1, 0.8], [FX, 3.1, -7.4], [FX, 3.15, -7.4], 54), node: <>{duo(0)}<Warm at={[FX, 3.2, -7.4]} from={[0.5, 1.5, 4]} i={60} c="#fff0e0" d={10} /></> }));
+  add(L[21], (lt) => ({ sky: PARTY, fog: [14, 70], cam: glide(lt, 1.6, [FX + 0.6, 4.2, 1.8], [FX + 0.4, 4.1, 0.8], [FX, 3.1, -7.4], [FX, 3.15, -7.4], 54), node: <>{duo(0)}</> }));
   // ---------- 22: nessa cidade, quem faz barulho… ganha uma festa (dançando, confete caindo) → grua para cima
   add(L[22], (lt) => ({ sky: PARTY, fog: [14, 70], cam: glide(lt, 1.4, [FX + 2.6, 3.8, 0.4], [FX + 1.8, 4.2, -0.6], [FX, 3.0, -7.4], [FX, 3.1, -7.4], 46), node: <>{duo(1)}<ConfettiRain c={[FX, 0, -7.4]} t={t} w={9} /></> }));
   add(W(22, 5), (lt) => ({ sky: PARTY, fog: [14, 70], cam: glide(lt, 1.1, [FX + 1.5, 5.0, 2.0], [FX + 2.5, 10.5, 8.0], [FX, 3.0, -7.4], [FX, 1.5, -6], 52), node: <>{duo(1)}<ConfettiRain c={[FX, 0, -7.4]} t={t} w={12} n={90} /></> }));
@@ -228,6 +228,16 @@ const EndCard: React.FC<{ t: number }> = ({ t }) => (
     </div>
   </AbsoluteFill>
 );
+const Gancho: React.FC<{ t: number }> = ({ t }) => {
+  if (t >= 1.3) return null;
+  const k = 1 - smooth(t, 1.1, 1.3);
+  return (
+    <div style={{ position: "absolute", top: 300, left: 0, right: 0, textAlign: "center", fontFamily: "Montserrat", fontWeight: 900, fontSize: 92, lineHeight: 1.1, WebkitTextStroke: "16px #000", paintOrder: "stroke fill", textShadow: "0 8px 0 rgba(0,0,0,0.45)", opacity: k }}>
+      <div style={{ color: "#ffd400" }}>MIL PESSOAS.</div>
+      <div style={{ color: "#ff3b30" }}>ZERO SOM.</div>
+    </div>
+  );
+};
 const PartTag: React.FC = () => (
   <div style={{ position: "absolute", top: 54, right: 44, fontFamily: "Montserrat", fontWeight: 900, fontSize: 40, color: "#ffd21f", background: "rgba(10,10,20,0.78)", border: "4px solid #ffd21f", borderRadius: 14, padding: "6px 18px" }}>PARTE 3/3</div>
 );
@@ -341,6 +351,7 @@ export const Toque3: React.FC = () => {
       {shot.kind === "3d" && <Hud t={t} />}
       {shot.kind !== "end" && <PartTag />}
       <Burst t={t} />
+      <Gancho t={t} />
       {shot.kind !== "end" && <Caption t={t} />}
       {s3?.flash ? <AbsoluteFill style={{ background: `rgba(255,255,255,${Math.min(1, s3.flash)})` }} /> : null}
     </AbsoluteFill>
@@ -356,7 +367,7 @@ export const Toque3Capa: React.FC = () => {
       <ThreeCanvas shadows width={1080} height={1920} gl={{ antialias: true, preserveDrawingBuffer: true }} camera={{ fov: 45, position: [0, 3, 10] }}>
         <Sky c={PARTY} fog={[14, 70]} />
         <CamRig cam={{ pos: [FX + 0.3, 4.4, 2.6], look: [FX, 3.1, -7.4], fov: 50 }} />
-        <Salao t={t} />
+        <Salao t={t} k={0.5} />
         <MiniCrowd t={t} c={[FX, 0, 0]} lc="#3af0ff" />
         {DANCERS.map((d, i) => { if (i === 4 || i === 5) return null; const j = 0.3 * Math.abs(Math.sin(t * PI * 2 + d.ph)); const ry = 0.45 * Math.sin(t * 0.9 + d.ph); return <group key={i}><C look={d.look} pos={d.p} rotY={ry} expr="happy" idle={t + i} bob={j} armR={-2.6} armL={-0.6} /><Fone p={[d.p[0], j, d.p[2]]} rotY={ry} /></group>; })}
         <MesaSom p={MESA_F} t={t} />
@@ -366,7 +377,7 @@ export const Toque3Capa: React.FC = () => {
         <Fone p={BB2} rotY={-0.12} c="#2f9a3a" />
         <group position={BB2} rotation={[0, -0.12, 0]}><Confete p={[0, 3.35, 0]} t={t} s={1.2} /></group>
         <ConfettiRain c={[FX, 0, -7.4]} t={t} w={9} />
-        <Warm at={[FX, 3.2, -7.4]} from={[0.5, 1.5, 4]} i={70} c="#fff0e0" d={10} />
+        
       </ThreeCanvas>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,0.4) 100%)" }} />
     </AbsoluteFill>

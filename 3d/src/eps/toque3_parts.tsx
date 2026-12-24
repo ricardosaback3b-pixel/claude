@@ -71,10 +71,10 @@ export const Prefeito: React.FC<{ p: [number, number, number]; rotY?: number; t:
       {fone && <Fone p={[0, bob, 0]} rotY={0} c="#1a2a5a" />}
       <group position={[0, bob, 0]}>
         {/* alças do canguru */}
-        {[-1, 1].map((sd) => <B key={sd} s={[0.16, 1.5, 0.06]} p={[sd * 0.42, 2.45, 0.39]} c="#3a3a44" cast={false} />)}
-        <B s={[1.0, 0.95, 0.42]} p={[0, 2.05, 0.6]} c="#4a5a6a" rough={0.9} />
-        <B s={[1.04, 0.12, 0.46]} p={[0, 2.5, 0.6]} c="#3a4654" cast={false} />
-        <Baby p={[0, 2.78, 0.66]} s={0.95} fone={fone} />
+        {[-1, 1].map((sd) => <B key={sd} s={[0.16, 1.3, 0.06]} p={[sd * 0.42, 2.2, 0.39]} c="#3a3a44" cast={false} />)}
+        <B s={[1.0, 0.85, 0.42]} p={[0, 1.6, 0.6]} c="#4a5a6a" rough={0.9} />
+        <B s={[1.04, 0.12, 0.46]} p={[0, 2.0, 0.6]} c="#3a4654" cast={false} />
+        <Baby p={[0, 2.2, 0.7]} s={0.8} fone={fone} />
       </group>
     </group>
   );
@@ -184,7 +184,7 @@ export const DANCERS: { look: R6Look; p: [number, number, number]; ph: number }[
   { look: PANT4, p: V3(FX + 7.2, 0, 6.2), ph: 2.9 },
 ];
 // salão: chão, paredes, teto, globo, feixes, palco, letreiro, caixa de fones, luzes
-export const Salao: React.FC<{ t: number; calm?: number; flashAll?: number }> = ({ t, calm = 0, flashAll = 0 }) => {
+export const Salao: React.FC<{ t: number; calm?: number; flashAll?: number; k?: number }> = ({ t, calm = 0, flashAll = 0, k = 1 }) => {
   const lc = calm > 0.5 ? "#f4f0ff" : fcol(t);
   const lc2 = calm > 0.5 ? "#f4f0ff" : fcol(t + 0.8);
   const ct = concTex();
@@ -235,11 +235,11 @@ export const Salao: React.FC<{ t: number; calm?: number; flashAll?: number }> = 
         <Cyl p={[-1.4, 3.6, -0.3]} r={0.06} h={2.4} c="#555" /><Cyl p={[1.4, 3.6, -0.3]} r={0.06} h={2.4} c="#555" /><mesh position={[0, 4.75, 0.1]}><planeGeometry args={[3.2, 1.2]} /><meshStandardMaterial map={signTex(["PEGUE SEU FONE", "FESTA 22h – 6h"], "#ffd400", "#111", 512, 192)} roughness={0.6} /></mesh>
       </group>
       {/* luzes */}
-      <hemisphereLight args={[calm > 0.5 ? "#c8c8e0" : "#9a88d8", "#2a1a30", 1.9 + flashAll]} />
+      <hemisphereLight args={[calm > 0.5 ? "#c8c8e0" : "#9a88d8", "#2a1a30", (1.9 + flashAll) * k]} />
       <primitive object={tgt} position={[FX, 0, -1]} />
-      <spotLight ref={ref} position={[FX + 3, 12.4, 6]} angle={0.95} penumbra={0.9} intensity={170} distance={34} decay={1.2} color="#fff0e0" castShadow shadow-mapSize-width={1024} shadow-mapSize-height={1024} shadow-bias={-0.0015} />
-      <pointLight position={[FX - 9, 8, 2]} intensity={70} distance={26} decay={1.3} color={lc} />
-      <pointLight position={[FX + 9, 8, -3]} intensity={70} distance={26} decay={1.3} color={lc2} />
+      <spotLight ref={ref} position={[FX + 3, 12.4, 6]} angle={0.95} penumbra={0.9} intensity={170 * k} distance={34} decay={1.2} color="#fff0e0" castShadow shadow-mapSize-width={1024} shadow-mapSize-height={1024} shadow-bias={-0.0015} />
+      <pointLight position={[FX - 9, 8, 2]} intensity={70 * k} distance={26} decay={1.3} color={lc} />
+      <pointLight position={[FX + 9, 8, -3]} intensity={70 * k} distance={26} decay={1.3} color={lc2} />
       <pointLight position={[FX, 6, -9]} intensity={50} distance={18} decay={1.3} color="#ff5ab0" />
       <directionalLight position={[FX - 6, 9, -30]} intensity={1.0} color="#5a78ff" />
     </group>
@@ -332,3 +332,20 @@ export const Escadinha: React.FC<{ p: [number, number, number]; rotY?: number }>
 );
 // convite de papel CONVIDADO 38 (reaproveita a textura da Parte 2)
 export { Fone };
+
+// detalhes do caminhão para o plano de dia (coordenadas locais do Truck): frisos cromados, faixa amarela, letreiro, refletores
+export const TruckDia: React.FC<{ p: [number, number, number]; rotY?: number }> = ({ p, rotY = 0 }) => (
+  <group position={p} rotation={[0, rotY, 0]}>
+    {[-1, 1].map((sd) => <group key={sd}>
+      <B s={[6.3, 0.14, 0.03]} p={[-2, 1.5, sd * 1.92]} c="#e8e8f0" metal={0.9} rough={0.2} cast={false} />
+      <B s={[6.3, 0.3, 0.03]} p={[-2, 2.0, sd * 1.92]} c="#ffd400" e="#ffd400" ei={0.3} cast={false} />
+      <B s={[6.3, 0.14, 0.03]} p={[-2, 4.9, sd * 1.92]} c="#e8e8f0" metal={0.9} rough={0.2} cast={false} />
+      <mesh position={[-2, 3.5, sd * 1.93]} rotation={[0, sd > 0 ? 0 : Math.PI, 0]}><planeGeometry args={[5.4, 1.4]} /><meshStandardMaterial map={signTex(["FESTA DE FONE", "CARONA GRÁTIS"], "#f4f0e6", "#111", 512, 140, "#c8201a")} roughness={0.6} /></mesh>
+      <B s={[0.06, 0.4, 0.5]} p={[-5.25, 1.6, sd * 1.5]} c="#ff2010" e="#ff2010" ei={1.5} cast={false} />
+      <B s={[2.9, 0.1, 0.03]} p={[2.7, 1.3, sd * 1.82]} c="#e8e8f0" metal={0.9} rough={0.2} cast={false} />
+    </group>)}
+    {[-1.2, 1.2].map((zz) => <B key={zz} s={[0.04, 3.9, 0.1]} p={[-5.27, 3.1, zz * 0.02]} c="#e8e8f0" metal={0.9} rough={0.2} cast={false} />)}
+    <B s={[0.03, 0.3, 3.6]} p={[-5.27, 1.4, 0]} c="#ffd400" cast={false} />
+    <pointLight position={[-2, 4, 6]} intensity={60} distance={14} color="#fff4e0" />
+  </group>
+);

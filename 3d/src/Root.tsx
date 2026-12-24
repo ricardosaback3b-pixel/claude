@@ -14,6 +14,7 @@ import { Natal, NATAL_FRAMES, NatalCapa } from "./eps/Natal";
 import { Rei, REI_FRAMES, ReiCapa, ReiEdit, REI_EDIT_FRAMES } from "./eps/Rei";
 import { Toque, TOQUE_FRAMES, ToqueCapa } from "./eps/Toque";
 import { Toque2, TOQUE2_FRAMES, Toque2Capa } from "./eps/Toque2";
+import { Toque3, TOQUE3_FRAMES, Toque3Capa } from "./eps/Toque3";
 import { Divida2, DIVIDA2_FRAMES, DividaCapa2 } from "./eps/Divida2";
 import { Divida3, DIVIDA3_FRAMES, DividaCapa3 } from "./eps/Divida3";
 import { TesteV2 } from "./eps/TesteV2";
@@ -49,6 +50,8 @@ export const Root: React.FC = () => (
   <Composition id="ToqueCapa" component={ToqueCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Toque2" component={Toque2} durationInFrames={TOQUE2_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Toque2Capa" component={Toque2Capa} durationInFrames={1} fps={30} width={1080} height={1920} />
+  <Composition id="Toque3" component={Toque3} durationInFrames={TOQUE3_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="Toque3Capa" component={Toque3Capa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="EseBuraco" component={EseBuraco} durationInFrames={ESEBURACO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="EseBuracoCapa" component={EseBuracoCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Divida" component={Divida} durationInFrames={DIVIDA_FRAMES} fps={30} width={1080} height={1920} />

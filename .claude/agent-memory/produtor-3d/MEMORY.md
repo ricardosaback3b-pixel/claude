@@ -16,3 +16,4 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - 16/12/2026 · O dono rejeitou o boneco genérico do kit. → E se…? é com o Téo do Modelo 2.
 - 22/12/2026 · Primeiro plano era uma chapa cinza sem leitura. → Mostrar o objeto inteiro e em ação no primeiro quadro.
 - 22/12/2026 · Toque P2: fone citado na fala não aparecia, placa cortada na borda, relógio cobrindo outra placa. → Conferir na folha todo objeto que a fala cita.
+- 24/12/2026 · Toque P3: na folha, 9 planos com câmera dentro de casa (Town: casas em x 7–15) ou atrás de figurante. → Na Town, câmera com |x| < 6; na multidão, esconder quem fica na linha da câmera (festa({hide})); close com cu dist ≥ 1,4; dois R6 lado a lado a ≥ 3,0 de distância, senão os braços se cruzam.

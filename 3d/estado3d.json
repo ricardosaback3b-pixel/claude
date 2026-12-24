@@ -653,6 +653,26 @@
         "video": "videos/teo3d/toque-de-silencio-p2-tiktok.mp4"
       },
       "story_estreou": "18426672133085124"
+    },
+    {
+      "historia": "toque-de-silencio-p3",
+      "titulo": "Nessa cidade, o silêncio tinha um segredo",
+      "data": "2026-12-24",
+      "modelo": "2",
+      "serie_especial": "toque-de-silencio",
+      "parte": "3/3",
+      "status": "produzido",
+      "video": "videos/teo3d/toque-de-silencio-p3.mp4",
+      "capa_still": "3d/out/toque3_capa_still.jpg",
+      "titulo_tiktok": "Toque de Silêncio (Parte 3/3)",
+      "duracao": "60,7 s",
+      "planos": 43,
+      "composicao": "src/eps/Toque3.tsx + src/eps/toque3_parts.tsx (festa no galpão: multidão de fone com luz, globo, feixes coloridos, palco FESTA DO SILÊNCIO, mesa de som DJ BIA com telinha HIC-HIC-HIC, caixa PEGUE SEU FONE; quarto do bebê com berço, móbile e SHHH; casa do prefeito com SHHH; panelaço imaginado nas janelas; praça de dia com placa SEXTA: FESTA DE FONE PRA TODOS e caminhão com laço). Sem contador LEVADOS. Personagem novo: prefeito + bebê (elenco).",
+      "producao": "3d/ep_toque3",
+      "som": "3d/out/toque3_final.wav (sonoplasta)",
+      "comentario_destaque": null,
+      "faixa_final": "tools/comentario_destaque.py final 2.5 s",
+      "limpar_quadros": "0 consertados (--proteger 4.4-4.8,16.2-16.6,19.2-19.8,38.9-39.5,44.1-45.7,48.3-48.7)"
     }
   ],
   "vozes": {
@@ -692,7 +712,21 @@
     "toque_de_silencio": "Modelo 2 em src/eps/toque_parts.tsx: PANT1–PANT4 vizinhos de pantufa (bota felpuda rosa/azul/amarela; PANT4 com barba grisalha); Truck = caminhão do silêncio preto com antena de prato; TEO_R6 e BIA iguais",
     "PANT5": "Modelo 2, vizinho de pantufa (VIZ1 + pantufa verde), sem fala — Toque de Silêncio P2",
     "PANT6": "Modelo 2, vizinho de pantufa (VIZ2 + pantufa laranja), sem fala — Toque de Silêncio P2",
-    "silhueta_bia": "Modelo 2, recorte preto de tranças (toque2_parts Silhouette), só na P2"
+    "silhueta_bia": "Modelo 2, recorte preto de tranças (toque2_parts Silhouette), só na P2",
+    "prefeito": {
+      "modelo": "2",
+      "onde": "PREFEITO + Prefeito em src/eps/toque3_parts.tsx",
+      "visual": "R6, pele #d9a07a, terno azul #2a4a8a (paletó e calça), gravata vermelha #c8201a, cabelo grisalho #7a7a82 curto, bigode, sapato preto; canguru cinza-azulado #4a5a6a com alças #3a3a44 no peito com o bebê",
+      "voz": "não fala (se falar: voz do Téo mais grave via asetrate, README)",
+      "estreia": "toque-de-silencio-p3 (24/12/2026)"
+    },
+    "bebe_prefeito": {
+      "modelo": "2",
+      "onde": "Baby em src/eps/toque3_parts.tsx",
+      "visual": "cabeça R6 pequena pele #c98a5c, olhos fechados (dormindo), bochecha rosada, touca vermelha #d8302a com faixa e pompom brancos, fonezinho amarelo #ffd400 com luz verde",
+      "voz": "sem fala"
+    },
+    "pant7_10": "PANT7–PANT10 em src/eps/toque3_parts.tsx: VIZ3, VIZ4, VIZ1, VIZ2 com pantufas (#f4a0c0, #a0d0f4, #a0f4c8, #f4e0a0)"
   },
   "em_breve": [
     {

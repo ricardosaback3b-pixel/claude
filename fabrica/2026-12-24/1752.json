@@ -1,7 +1,7 @@
 {
  "data": "2026-12-24",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-24T00:55:00Z",
  "horario": "17:52",
  "historia": "e-se-buraco-ate-o-outro-lado",
@@ -96,7 +96,7 @@
   "medida": "pulo até 3 s e % assistido no Instagram com 24 h (TikTok 48 h)",
   "deu_certo_se": "pulo abaixo de 33,9% E % assistido acima de 44%"
  },
- "reel_teste": null,
+ "reel_teste": false,
  "testes": [
   "VÍDEO TESTE da semana: estreia do E se com o Téo no Modelo 2 🧪"
  ],
@@ -277,5 +277,15 @@
    "resposta_final": 1
   },
   "motivo": "antes da correção 8 (escalada 1: barra 12 km ilegível, lia-se '2 km'); depois 9. Resposta final 1: boia é boa virada, mas termina num cartão amarelo de 2,6 s sem o Téo em vez dele acenando junto do cartão como o plano previa."
+ },
+ "publicado": {
+  "em": "2026-12-24T17:5x-03:00",
+  "versao": "unica",
+  "media_id": "18122694017584124",
+  "comentario_id": "18138988516769425",
+  "story_id": "18123813157787420",
+  "reel_teste": false,
+  "seguidores": "sem leitura (Windsor leituras pausadas por limite do plano Free); último número conhecido: 2 em 20/12; Reel normal",
+  "placar": null
  }
 }

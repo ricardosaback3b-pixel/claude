@@ -15,3 +15,4 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 ## Lições
 - 01/12/2026 · Capa da estreia ficou cortada na grade do perfil. → Tudo na faixa central; conferir em 270x360.
 - 20/12/2026 · O EM BREVE tinha nome diferente do vídeo e o Téo antigo. → Nome da série em tudo e cena real da parte anterior.
+- 24/12/2026 · Capa da parte final: cartaz3d.py capa com --parte "3/3" já escreve "PARTE 3 · FINAL" sozinho. → Usar N/N na última parte, sem mexer na ferramenta.

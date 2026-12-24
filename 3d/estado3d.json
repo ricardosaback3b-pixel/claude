@@ -1339,6 +1339,13 @@
         "status": "pendente",
         "motivo": "limite do mês no Metricool",
         "previsto": "2027-01-04 11:00, por tarefa própria"
+      },
+      "youtube": {
+        "id": "sFYw-Fc2nhQ",
+        "url": "https://www.youtube.com/watch?v=sFYw-Fc2nhQ",
+        "status": "programado",
+        "publica_em": "2026-12-28T11:00:00-03:00",
+        "obs": "pedido do dono em 24/12; já enviado e programado, NÃO enviar de novo"
       }
     }
   ],

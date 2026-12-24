@@ -1,0 +1,2 @@
+# Passagem · Téo 3D 24/12/2026 21:52 · toque-de-silencio-p3 (Toque de Silêncio, Parte 3/3 FINAL, Modelo 2)
+- 24/12 15:35 · diretor · abriu a passagem; história travada em titulo_por_data[2026-12-24] e serie_especial; créditos Claude verde; ElevenLabs 10000 livres

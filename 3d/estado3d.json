@@ -798,6 +798,17 @@
       "imagem": "videos/teo3d/toque-de-silencio-p2-embreve-2026-12-22.jpg",
       "media_id": "18163681651524769",
       "horario_do_video": "21:52"
+    },
+    {
+      "data": "2026-12-24",
+      "titulo": "Nessa cidade, o silêncio tinha um segredo",
+      "serie": "Toque de Silêncio",
+      "parte": "3/3",
+      "postado_em": "2026-12-24T07:19:00-03:00",
+      "imagem": "videos/teo3d/toque-de-silencio-p3-embreve-2026-12-24.jpg",
+      "horario_do_video": "21:52",
+      "media_id": "17931131850201683",
+      "obs": "cartaz no estilo da série (nome da série + PARTE 3/3, cena da parte 2); título travado em titulo_por_data"
     }
   ],
   "notas": [],

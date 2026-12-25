@@ -760,7 +760,10 @@
   "dona_vagao4": "Piper faber 0.88 + ffmpeg asetrate=22050*1.09,aresample=22050,atempo=0.92",
   "apito_trem": "SOM-ASSINATURA original: 3d/audio/trem-apito.wav (acorde lá-dó#-mi com sopro, 2 toques), gerado em ep_trem/som.py",
   "jorge": "Piper faber 0.88 + ffmpeg asetrate=22050*0.86,aresample=22050,atempo=1.12 (Seu Jorge, Cidade dividida)",
-  "hic_toque": "SOM-ASSINATURA original: 3d/audio/toque-hic.wav (soluço sintetizado), gerado em ep_toque/som.py"
+  "hic_toque": "SOM-ASSINATURA original: 3d/audio/toque-hic.wav (soluço sintetizado), gerado em ep_toque/som.py",
+  "nina": "Piper faber 0.88 + ffmpeg asetrate=22050*1.16,aresample=22050,atempo=0.88,treble=g=3:f=3000 (irmã caçula do Téo, Cubo das salas 25/12)",
+  "inventor": "Piper faber 0.88 + ffmpeg asetrate=22050*0.89,aresample=22050,atempo=1.07,vibrato=f=6.5:d=0.14 (velhinho inventor do cubo, 25/12)",
+  "cuco_cubo": "SOM-ASSINATURA original: 3d/audio/cubo-cuco.wav (6 sininhos laranja-verde-azul-roxo-vermelho-amarelo + cu-cu de madeira, 1,85 s), gerado em ep_cubo/som.py"
  },
  "elenco": {
   "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",

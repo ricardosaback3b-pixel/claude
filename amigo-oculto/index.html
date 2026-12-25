@@ -35,6 +35,10 @@
   <header class="topo">
     <h1>Amigo<br>Oculto</h1>
     <p>Escreva os nomes, sorteie e mande para cada pessoa um papelzinho secreto no WhatsApp. É grátis e sem cadastro.</p>
+    <section id="feitos" class="feitos" hidden>
+      <h2>Sorteios que você já fez</h2>
+      <ul id="lista-feitos"></ul>
+    </section>
   </header>
 
   <form id="form" class="papel" novalidate>
@@ -70,6 +74,7 @@
       <p id="placar" class="placar" role="status"></p>
       <ol id="links" class="bilhetes"></ol>
       <button type="button" id="refazer" class="leve">Mudar a lista e sortear de novo</button>
+      <p class="outro"><a href="./?novo">Fazer outro sorteio, sem apagar este</a></p>
     </div>
   </section>
 
@@ -100,7 +105,7 @@
       <p class="dica">Guarde segredo e não encaminhe este link.</p>
     </div>
   </div>
-  <p class="rodape-link"><a href="./">Fazer um sorteio para o meu grupo</a></p>
+  <p class="rodape-link"><a href="./?novo">Fazer um sorteio para o meu grupo</a></p>
 </main>
 
 <noscript><p class="papel">Este site precisa de JavaScript para fazer o sorteio.</p></noscript>

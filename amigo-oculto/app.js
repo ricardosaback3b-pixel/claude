@@ -23,6 +23,42 @@ const salvar = () => {
   try { localStorage.setItem(CHAVE, JSON.stringify(est)); } catch { /* idem */ }
 };
 
+// Sorteios já feitos, para começar outro sem perder os links dos anteriores.
+const FEITOS = 'amigo-oculto-feitos';
+let feitos = [];
+try {
+  feitos = JSON.parse(localStorage.getItem(FEITOS)) || [];
+} catch { /* idem */ }
+const salvarFeitos = () => {
+  try { localStorage.setItem(FEITOS, JSON.stringify(feitos)); } catch { /* idem */ }
+};
+
+// "?novo" vem do convite: abre sempre uma folha em branco.
+if (location.search === '?novo') {
+  if (est.links) {
+    feitos.unshift(est);
+    salvarFeitos();
+    est = novo();
+    salvar();
+  }
+  history.replaceState(null, '', location.pathname); // recarregar não começa outro
+}
+
+function desenharFeitos() {
+  $('feitos').hidden = !!est.links || !feitos.length;
+  $('lista-feitos').replaceChildren(...feitos.map((f, i) => {
+    const b = el('button', { type: 'button', className: 'leve', textContent: `${f.grupo.trim() || f.links.map((l) => l.nome).slice(0, 2).join(', ') + '…'} (${f.links.length} pessoas)` });
+    b.onclick = () => {
+      if (est.pessoas.some((p) => p.nome.trim()) && !confirm('A lista que você está montando agora será apagada. Abrir o sorteio já feito?')) return;
+      [est] = feitos.splice(i, 1);
+      salvarFeitos();
+      mostrarOrganizar();
+      scrollTo(0, 0);
+    };
+    return el('li', {}, b);
+  }));
+}
+
 // ---------- formulário ----------
 function desenharPessoas() {
   $('pessoas').replaceChildren(...est.pessoas.map((p, i) => {
@@ -118,8 +154,10 @@ $('mais-regra').onclick = () => {
 };
 for (const c of CAMPOS) $('form').elements[c].oninput = (e) => { est[c] = e.target.value; salvar(); };
 $('limpar').onclick = () => {
-  if (!confirm('Apagar todos os nomes e detalhes deste aparelho?')) return;
+  if (!confirm(feitos.length ? 'Apagar esta lista e também os sorteios já feitos neste aparelho?' : 'Apagar todos os nomes e detalhes deste aparelho?')) return;
   est = novo();
+  feitos = [];
+  salvarFeitos();
   mostrarOrganizar();
 };
 
@@ -216,6 +254,7 @@ function mostrarOrganizar() {
   $('resultado').hidden = !est.links;
   mudou();
   for (const c of CAMPOS) $('form').elements[c].value = est[c];
+  desenharFeitos();
   if (est.links) desenharLinks();
 }
 

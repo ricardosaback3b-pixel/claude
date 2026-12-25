@@ -17,6 +17,13 @@ a{color:inherit;text-underline-offset:3px}
 .topo p{margin-top:18px;font:500 1.1875rem/1.45 var(--mao);max-width:25em}
 .dica{color:var(--suave);font-size:.9375rem;margin:4px 0 10px}
 
+/* sorteios guardados neste aparelho */
+.feitos{margin-top:22px}
+.feitos h2{font-size:1.1875rem}
+.feitos ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.feitos .leve{margin:0;overflow-wrap:anywhere}
+.outro a{display:inline-block;padding:12px 0}
+
 /* folha arrancada do caderno: furos em cima, margem vermelha à esquerda */
 .papel{--m:46px;--d:16px;background:linear-gradient(90deg,#0000 calc(var(--m) - 8px),var(--margem) 0 calc(var(--m) - 6px),#0000 0) var(--papel);padding:46px var(--d) 26px calc(var(--m) + 6px);min-width:0;
   -webkit-mask:radial-gradient(circle 6px at 13px 16px,#0000 95%,#000) 0 0/26px 100%;mask:radial-gradient(circle 6px at 13px 16px,#0000 95%,#000) 0 0/26px 100%}

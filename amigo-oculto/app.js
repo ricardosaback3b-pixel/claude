@@ -293,7 +293,7 @@ function mostrarPresente(d) {
 }
 
 function confete() {
-  const cores = ['#ffffff', '#cf2a1e', '#1d2b94', '#ffffff'];
+  const cores = ['#ffffff', '#4be08a', '#12804a', '#bff3d3'];
   for (let i = 0; i < 60; i++) {
     const c = el('i', { className: 'confete' });
     c.style.background = cores[i % 4];

@@ -21,7 +21,7 @@ export function montarPesos(pessoas, regras) {
     const a = pos.get(r.a);
     const b = pos.get(r.b);
     pesos[a][b] = Math.min(pesos[a][b], PESO[r.tipo]);
-    if (r.dois) pesos[b][a] = Math.min(pesos[b][a], PESO[r.tipo]);
+    pesos[b][a] = Math.min(pesos[b][a], PESO[r.tipo]);
   }
   return pesos;
 }

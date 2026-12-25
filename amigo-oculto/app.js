@@ -56,37 +56,51 @@ function adicionar() {
 const chamar = (p, i) => p.nome.trim() || `Pessoa ${i + 1}`;
 const opcoes = () => est.pessoas.map((p, i) => el('option', { value: p.id, textContent: chamar(p, i) }));
 
+const nomeDe = (id) => {
+  const i = est.pessoas.findIndex((p) => p.id === id);
+  return i < 0 ? '' : chamar(est.pessoas[i], i);
+};
+
+function explicar(r) {
+  const [a, b] = [nomeDe(r.a), nomeDe(r.b)];
+  if (!a || !b) return 'Escolha as duas pessoas.';
+  if (r.a === r.b) return 'Escolha duas pessoas diferentes.';
+  return r.tipo === 'nunca'
+    ? `${a} nunca vai tirar ${b}, e ${b} nunca vai tirar ${a}.`
+    : `${a} e ${b} ainda podem se tirar, mas é bem mais difícil.`;
+}
+
 function desenharRegras() {
   $('regras').replaceChildren(...est.regras.map((r, i) => {
-    const escolha = (campo, texto, itens) => {
-      const s = rotulo(el('select', {}, ...itens), texto);
-      s.value = r[campo];
-      s.onchange = () => { r[campo] = campo === 'tipo' ? s.value : Number(s.value); salvar(); };
+    const frase = el('p', { className: 'frase', textContent: explicar(r) });
+    frase.setAttribute('aria-live', 'polite');
+    const guardar = () => { salvar(); frase.textContent = explicar(r); };
+    const pessoa = (campo, texto) => {
+      const s = rotulo(el('select', {}, el('option', { value: '', textContent: 'Escolha' }), ...opcoes()), `Dupla ${i + 1}: ${texto}`);
+      s.value = r[campo] ?? '';
+      s.onchange = () => { r[campo] = s.value === '' ? null : Number(s.value); guardar(); };
       return s;
     };
-    const dois = el('input', { type: 'checkbox', checked: r.dois });
-    dois.onchange = () => { r.dois = dois.checked; salvar(); };
-    const tirar = rotulo(el('button', { type: 'button', className: 'tirar', textContent: '×' }), `Remover combinação ${i + 1}`);
+    const opcao = (tipo, texto) => {
+      const o = el('input', { type: 'radio', name: `dupla${i}`, checked: r.tipo === tipo });
+      o.onchange = () => { r.tipo = tipo; guardar(); };
+      return el('label', {}, o, el('span', { textContent: texto }));
+    };
+    const tirar = rotulo(el('button', { type: 'button', className: 'texto', textContent: 'Remover dupla' }), `Remover dupla ${i + 1}`);
     tirar.onclick = () => { est.regras.splice(i, 1); mudou(); $('mais-regra').focus(); };
-    return el('li', { className: 'regra' },
-      escolha('a', `Combinação ${i + 1}: quem tira`, opcoes()),
-      escolha('tipo', `Combinação ${i + 1}: chance`, [
-        el('option', { value: 'menos', textContent: 'tem menos chance de tirar' }),
-        el('option', { value: 'nunca', textContent: 'não pode tirar' }),
-      ]),
-      escolha('b', `Combinação ${i + 1}: quem é tirado`, opcoes()),
-      el('label', { className: 'dois' }, dois, 'Vale também ao contrário'),
-      tirar);
+    return el('li', { className: 'dupla' },
+      el('div', { className: 'par' }, pessoa('a', 'primeira pessoa'), 'e', pessoa('b', 'segunda pessoa')),
+      rotulo(el('fieldset', { className: 'chance' }, opcao('menos', 'Menos chance'), opcao('nunca', 'Nunca')), `Dupla ${i + 1}: podem se tirar?`),
+      frase, tirar);
   }));
+  $('mais-regra').textContent = est.regras.length ? 'Adicionar outra dupla' : 'Escolher uma dupla';
   $('mais-regra').disabled = est.pessoas.length < 2;
 }
 
 // Atualiza só os textos, para não perder o foco enquanto a pessoa digita.
 function nomesDasRegras() {
-  for (const s of $('regras').querySelectorAll('select')) for (const o of s.options) {
-    const i = est.pessoas.findIndex((p) => String(p.id) === o.value);
-    if (i >= 0) o.textContent = chamar(est.pessoas[i], i);
-  }
+  for (const o of $('regras').querySelectorAll('option:not([value=""])')) o.textContent = nomeDe(Number(o.value));
+  $('regras').querySelectorAll('.frase').forEach((p, i) => (p.textContent = explicar(est.regras[i])));
 }
 
 function mudou() { salvar(); desenharPessoas(); desenharRegras(); $('erro').textContent = ''; }
@@ -98,7 +112,7 @@ function falhar(texto, campo) {
 
 $('mais').onclick = adicionar;
 $('mais-regra').onclick = () => {
-  est.regras.push({ a: est.pessoas[0].id, b: est.pessoas[1].id, tipo: 'menos', dois: true });
+  est.regras.push({ a: null, b: null, tipo: 'menos' });
   mudou();
   $('regras').lastElementChild.querySelector('select').focus();
 };
@@ -125,11 +139,11 @@ $('form').onsubmit = (e) => {
   const pessoas = est.pessoas.filter((p) => p.nome.trim());
   if (pessoas.length < 3) return falhar('Coloque pelo menos 3 pessoas para sortear.', nomes.find((n) => !n.value.trim()) || $('mais'));
   const ids = new Set(pessoas.map((p) => p.id));
-  if (est.regras.some((r) => !ids.has(r.a) || !ids.has(r.b))) return falhar('Há uma combinação com uma pessoa sem nome. Preencha o nome ou remova a combinação.');
-  if (est.regras.some((r) => r.a === r.b)) return falhar('Há uma combinação com a mesma pessoa dos dois lados.');
+  if (est.regras.some((r) => !ids.has(r.a) || !ids.has(r.b))) return falhar('Falta escolher alguém em uma dupla. Complete ou remova a dupla.');
+  if (est.regras.some((r) => r.a === r.b)) return falhar('Uma dupla está com a mesma pessoa duas vezes. Troque uma delas.');
 
   const tirou = sortear(montarPesos(pessoas, est.regras));
-  if (!tirou) return falhar('Com essas combinações o sorteio não fecha. Troque algum "não pode tirar" por "tem menos chance".');
+  if (!tirou) return falhar('Com essas duplas o sorteio não fecha. Troque alguma de "Nunca" para "Menos chance".');
 
   est.links = pessoas.map((p, i) => ({
     nome: p.nome.trim(),

@@ -3,6 +3,7 @@
 Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 
 ## O que o dono já decidiu (nunca apagar; regra nova dele entra aqui)
+- Vídeo de blocos: aplicar o TESTE DO LEIGO; a Pirâmide levou nota 9 e o dono achou "muito por cima". AGENTE.md > EXPLICAR O NEGÓCIO INTEIRO. (25/12)
 - Todo vídeo passa por revisão antes de postar: imagem, áudio, falas e história. (22/11)
 - O 3D tem o mesmo rigor do 2D. (30/11)
 - Nota viral baixa: refazer e aprender com o erro. (23/11 e 15/12)

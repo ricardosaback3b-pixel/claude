@@ -3,6 +3,7 @@
 Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 
 ## O que o dono já decidiu (nunca apagar; regra nova dele entra aqui)
+- Vídeo de blocos: o porquê de cada passo aparece desenhado (corte, zoom, setas). AGENTE.md > EXPLICAR O NEGÓCIO INTEIRO. (25/12)
 - Só personagens dos catálogos permitidos, com o mesmo físico até o fim. (22/11)
 - Contar bocas e olhos; a animação tem que fazer sentido. (23/11)
 - Cenário de excelência, nunca pobre nem genérico; efeito só quando a história pede. (23/11)

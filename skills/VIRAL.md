@@ -85,7 +85,7 @@ Dados até 24/12/2026, 23:23 (APRENDIZADOS.md; Windsor com leituras pausadas des
 
 ## 7. Por ferramenta (o que a torna viral)
 - zach-d-films (E se…?): pergunta em 0,0 s; "muita gente acha…" → "Mas…"; impacto em câmera lenta + onda vermelha no pico; 1 corte a cada 1,5–2 s; resposta surpreendente no fim.
-- minecraft (construção em blocos): a construção cai bloco por bloco NO RITMO da fala; cada etapa com etiqueta + número real; fracasso → rebobinar → solução; payoff final com a palavra grande e a obra pronta girando.
+- minecraft (construção em blocos): a construção cai bloco por bloco NO RITMO da fala; cada etapa com etiqueta + número real; fracasso → rebobinar → solução; final com a frase que junta todos os passos e a obra pronta girando (60–80 s; AGENTE.md > EXPLICAR O NEGÓCIO INTEIRO).
 - low-poly: micro-história com algo pessoal em jogo em 0,0 s; 3–5 cenas; virada emocional + final feliz; legenda amarela pequena do kit.
 - kurzgesagt / stick-figure / explainroo (explicativos 2D): fato surpreendente com número em 0,0 s; explicação leiga → termo técnico (cartão amarelo + "ding") → "Mas…" + rebobinar; 1–2 "É por isso que…" ligados ao dia a dia; termos pesquisados em 2 fontes.
 - Motor 2D (séries finais, civilizações, contos): banner + rosto em 0,0 s; fato vira objeto (V1); contexto antes de qualquer pedido; furo óbvio respondido cedo nas civilizações.

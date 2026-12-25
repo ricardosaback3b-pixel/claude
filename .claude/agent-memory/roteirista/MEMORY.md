@@ -3,6 +3,7 @@
 Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 
 ## O que o dono já decidiu (nunca apagar; regra nova dele entra aqui)
+- Vídeo de blocos (Minecraft) explica o negócio inteiro, passo por passo, com o porquê de cada um; nunca "o segredo é X" e pronto. AGENTE.md > EXPLICAR O NEGÓCIO INTEIRO. (25/12)
 - Final feliz sempre, salvo quando ele pedir outra coisa naquela série. (29/11)
 - Nunca começo triste, como morte do pai. (5/12)
 - Sempre dar uma explicada antes: o que é a coisa, quando muda, como as pessoas se conhecem, sem deixar lento. (14/12)

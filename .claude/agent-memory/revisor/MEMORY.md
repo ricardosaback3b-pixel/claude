@@ -14,3 +14,4 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - 21/12/2026 · Toque P1 levou nota 64 e fez 1.695. → Objeto da regra em close no 0,0 s vale mais do que a régua dizia.
 - 22/12/2026 · Folha de 54 quadros a cada 2 s perdia o final de vídeo longo. → 1 quadro por segundo, várias folhas.
 - 24/12/2026 · bebê no canguru cobriu o rosto do prefeito e a luz final clareou a pele do Téo/Bia; o produtor disse ter posto close na abertura e a folha não mostrou → personagem com algo no peito: ver o rosto em close; medir a pele do Téo na capa contra #b9774f; conferir no quadro real o que o produtor afirma.
+- 25/12/2026 · Conto que falava de bilhete e avental mostrou 3 s de rosto parado, sem bilhete nem avental na imagem (só etiqueta escrita); levou 8 na nota viral e teve 51% de pulo. → Objeto citado na 1ª frase tem que aparecer desenhado nos 3 primeiros segundos; etiqueta com o nome dele não conta. Conferir no quadro, não na ficha.

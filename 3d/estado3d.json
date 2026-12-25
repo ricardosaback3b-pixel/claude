@@ -1323,14 +1323,16 @@
    "titulo": "O Rei do Cristal Verde",
    "data": "2026-12-25",
    "hora": "14:00",
-   "status": "aprovado",
+   "status": "publicado",
    "video": "videos/especiais/rei-cristal-verde.mp4",
    "video_tiktok": "videos/especiais/rei-cristal-verde-tiktok.mp4",
    "capa": "videos/especiais/rei-cristal-verde-capa.jpg",
    "legenda": "👑💚 O REI DO CRISTAL VERDE\nQuatro heróis invadiram o reino do Téo… e mesmo assim, foi pra ele que fizeram um funeral.\nVocê teria feito o mesmo que ele? 👇\n#historiacurta #animacao3d #herois",
    "duracao": 71.8,
    "codigo": "3d/src/eps/Rei.tsx (ReiEdit) + 3d/ep_rei/",
-   "obs": "pedido e aprovado pelo dono no chat (22/12/2026: 'Muito bom'); publicado por tarefa própria em 25/12 14:00"
+   "obs": "pedido e aprovado pelo dono no chat (22/12/2026: 'Muito bom'); publicado por tarefa própria em 25/12 14:00",
+   "media_id": "18419870959091152",
+   "publicado_em": "2026-12-25T14:03:00-03:00"
   },
   {
    "slug": "heroina-de-uma-noite",

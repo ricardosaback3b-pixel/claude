@@ -9,3 +9,4 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 ## Lições
 - 22/12/2026 · Busca de chaves no histórico travou no clone parcial. → Clone completo em pasta temporária e só os arquivos do site.
 - 22/12/2026 · Site estático também falha: biblioteca externa e aparelho sem 3D. → Testar os dois.
+- 25/12/2026 · Jogo de teste não dava para ganhar (nasciam 16 estrelas, meta 20) e recomeçava com os pontos antigos. → Contar o máximo possível de pontos e sempre jogar a 2ª partida.

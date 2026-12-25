@@ -66,6 +66,22 @@ Antes de cada roteiro novo do Téo 3D, a ideia é discutida de verdade: cada um 
 - Nível amarelo: sem o estrategista; o diretor cola a ideia da fila e começa no passo 2.
 - Passou de 25 minutos ou um agente falhou: o diretor decide com o que houver e segue. A reunião nunca atrasa o post.
 
+## 3c. Método El Gato na equipe (dono, 25/12/2026)
+As skills `el-gato` e `chefe-de-equipe` valem para jogo, site, app e tarefa complexa pedida na conversa. Aqui, os papéis delas são vagas que já existem; ninguém é criado:
+
+| Papel | Vídeo | Jogo, site ou app |
+|---|---|---|
+| Ideias | reunião de pauta (3b) ou ficha | criador-de-sites |
+| Pesquisa do que já existe pronto | estrategista | criador-de-sites |
+| Execução | roteirista, sonoplasta, produtores, capista | criador-de-sites |
+| Juiz e advogado do diabo | revisor | auditor-de-sites, sem saber o que foi feito |
+| Cobrança | diretor | diretor |
+| RH | `tools/rh.py` (6b) | não há |
+
+- **Conflito com as skills:** nota, limite de voltas, RH e passagem são os deste arquivo.
+- **Sessão agendada não espera o dono:** onde a skill manda deixar a pessoa escolher, vale a ficha, a fila ou a decisão do diretor. Onde manda pedir ok para apagar, não apague: remarque ou deixe para o resumo.
+- **"modo El Gato":** o dono escreve isso quando o resultado está ruim. O diretor diz em uma frase o que errou, relê o pedido, devolve à vaga que errou pedindo um caminho DIFERENTE, e o juiz confere de novo.
+
 ## 4. As notas
 Quem recebe avalia ANTES de usar. Cinco perguntas, 0 a 2 cada. 2 só com prova (o segundo, o quadro, a frase). Na dúvida, a nota menor.
 
@@ -76,8 +92,9 @@ Quem recebe avalia ANTES de usar. Cinco perguntas, 0 a 2 cada. 2 só com prova (
 | Som | produtor | transcrição igual ao roteiro? · voz certa de cada um? · tempos batem? · volume e música no lugar? · pausas boas, sem buraco? |
 | Vídeo | capista | 1º quadro se entende sem som? · rostos e corpos certos? · objeto citado aparece inteiro? · ritmo sem parar? · texto legível, sem cobrir nada? |
 | Tudo pronto | revisor | clareza do começo · imagem · som e fala · história e final · capa, título e legenda iguais entre si |
+| Jogo, site ou app | auditor-de-sites | entendi em 5 s, sem explicação? · dá para ir até o fim (ganhar e perder, ou comprar e chamar)? · toque e tela de celular funcionam? · seguro e sem erro escondido? · dá vontade de continuar? |
 
-Defeito grave (não se entende, rosto quebrado, fala trocada, número falso, título ou data errada, cópia, sem som) = nota máxima 4, por melhor que seja o resto.
+Defeito grave (não se entende, rosto quebrado, fala trocada, número falso, título ou data errada, cópia, sem som; em jogo, site ou app: não abre, trava, não dá para terminar ou é inseguro) = nota máxima 4, por melhor que seja o resto.
 O revisor "passaria o dedo" nos 3 primeiros segundos = nota máxima 6: volta só a abertura, uma vez, dentro dos limites abaixo. Não é defeito grave e nunca atrasa o post. O veredito vai no papel de passagem. (dono, 25/12/2026)
 Existem outras notas (nota viral 0–10 e Viral Predictor 0–100). Elas continuam sendo registradas e servem para achar o ponto fraco da abertura; onde um texto antigo disser "8+ aprova", quem aprova agora é a nota da equipe, 7 ou mais.
 O revisor da Fábrica 3 começa do zero: lê da ficha, com `python3 -c`, só historia, parte, formato, status e o caminho do vídeo; roteiro, `qc` e notas, só depois de escrever a primeira impressão.
@@ -89,7 +106,7 @@ O revisor da Fábrica 3 começa do zero: lê da ficha, com `python3 -c`, só his
 4. A mesma pessoa que avaliou confere só o que mudou e dá a nota nova.
 5. Erro de uma etapa mais antiga volta para ela, e só o que depende dela é refeito.
 
-Limite: 1 volta por etapa e 2 no vídeo inteiro. Acabou o limite ou o tempo: fica a melhor versão, sem defeito grave, e o resumo diz a nota e o que faltou. Com defeito grave, vale o "sempre resolva" da tarefa: simplifique o trecho até ficar certo.
+Limite: 1 volta por etapa e 2 no trabalho inteiro. Acabou o limite ou o tempo: fica a melhor versão, sem defeito grave, e o resumo diz a nota e o que faltou. Com defeito grave, vale o "sempre resolva" da tarefa: simplifique o trecho até ficar certo.
 De 7 para cima: segue. Sugestão pequena vai anotada, não volta.
 
 ### Hora de parar as voltas

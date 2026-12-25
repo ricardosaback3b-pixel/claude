@@ -36,6 +36,8 @@ São sempre as mesmas 17 vagas. Chame pelo nome da vaga; nunca invente um agente
 | Responder comentários | comentarios |
 | Prédio Claude | predio |
 | Site | criador-de-sites → auditor-de-sites → criador-de-sites |
+| Jogo ou app | criador-de-sites (ideias; o dono escolhe) → criador-de-sites (versão mínima) → auditor-de-sites (joga) → criador-de-sites |
+| "modo El Gato" | quem errou, por um caminho diferente → o juiz dele (`EQUIPE.md`, 3c) |
 | Trade | trader |
 
 No conto, na civilização e na parte final de série, o motor 2D grava as vozes sozinho: chame o sonoplasta só se alguma fala sair errada.

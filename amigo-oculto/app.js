@@ -182,7 +182,7 @@ function suspense() {
   $('resultado').scrollIntoView({ block: 'start' });
   if (calmo) return fim();
   $('entregas').hidden = true;
-  $('sorteando').replaceChildren($('presente').firstElementChild.cloneNode(true));
+  $('sorteando').replaceChildren(...est.links.slice(0, 12).map(() => el('i')));
   $('sorteando').hidden = false;
   $('titulo-resultado').textContent = 'Sorteando…';
   setTimeout(fim, 2000);
@@ -210,9 +210,9 @@ function mostrarPresente(d) {
   $('organizar').hidden = true;
   $('abrir').hidden = false;
   $('revelado').hidden = true;
-  $('presente').hidden = !d;
+  $('bilhete').hidden = !d;
   $('presente').disabled = false;
-  $('presente').classList.remove('aberto');
+  $('bilhete').classList.remove('aberto');
   $('chamada').hidden = false;
   scrollTo(0, 0);
   if (!d) {
@@ -221,25 +221,24 @@ function mostrarPresente(d) {
     return;
   }
   $('saudacao').textContent = `Oi, ${d.de}!${d.grupo ? ` Este é o amigo oculto: ${d.grupo}.` : ''}`;
-  $('chamada').textContent = 'Toque no presente';
+  $('chamada').textContent = 'Toque no papelzinho';
+  $('para').textContent = d.de;
   $('presente').onclick = () => {
-    $('presente').classList.add('aberto');
+    $('bilhete').classList.add('aberto');
     $('presente').disabled = true;
-    setTimeout(() => {
-      $('chamada').hidden = true;
-      $('nome').textContent = d.para;
-      const quando = /^\d{4}-\d{2}-\d{2}$/.test(d.data) ? new Date(`${d.data}T12:00`).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' }) : '';
-      const itens = [['Data', quando], ['Valor máximo', d.valor && `R$ ${d.valor.replace(/^R\$\s*/i, '')}`], ['Recado', d.recado]].filter(([, v]) => v);
-      $('detalhes').replaceChildren(...itens.map(([t, v]) => el('div', {}, el('dt', { textContent: t }), el('dd', { textContent: v }))));
-      $('revelado').hidden = false;
-      $('nome').focus({ preventScroll: true });
-      if (!calmo) confete();
-    }, calmo ? 0 : 450);
+    $('chamada').hidden = true;
+    $('nome').textContent = d.para;
+    const quando = /^\d{4}-\d{2}-\d{2}$/.test(d.data) ? new Date(`${d.data}T12:00`).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' }) : '';
+    const itens = [['Data', quando], ['Valor máximo', d.valor && `R$ ${d.valor.replace(/^R\$\s*/i, '')}`], ['Recado', d.recado]].filter(([, v]) => v);
+    $('detalhes').replaceChildren(...itens.map(([t, v]) => el('div', {}, el('dt', { textContent: t }), el('dd', { textContent: v }))));
+    $('revelado').hidden = false;
+    $('revelado').focus({ preventScroll: true });
+    if (!calmo) setTimeout(confete, 700);
   };
 }
 
 function confete() {
-  const cores = ['#ffe3b0', '#2f8a61', '#fff4df', '#e2574c'];
+  const cores = ['#ffffff', '#cf2a1e', '#1d2b94', '#ffffff'];
   for (let i = 0; i < 60; i++) {
     const c = el('i', { className: 'confete' });
     c.style.background = cores[i % 4];
@@ -259,5 +258,12 @@ function rota() {
   if (codigo) mostrarPresente(decodificar(codigo));
   else mostrarOrganizar();
 }
+$('abertura').onclick = () => document.documentElement.classList.add('visto');
+new IntersectionObserver(([v], o) => {
+  if (!v.isIntersecting) return;
+  v.target.classList.add('toca');
+  o.disconnect();
+}).observe(document.querySelector('footer .ricochete'));
+
 addEventListener('hashchange', rota);
 rota();

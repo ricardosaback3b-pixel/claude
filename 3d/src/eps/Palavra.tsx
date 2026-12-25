@@ -473,7 +473,7 @@ const Festa: React.FC<{ t: number; on: number; stageTilt?: number; crowd?: boole
       <IBox size={[0.3, 4.6, 0.3]} color="#333" position={[-3, 2.9, -1.2]} ink={0.03} />
       <IBox size={[0.3, 4.6, 0.3]} color="#333" position={[3, 2.9, -1.2]} ink={0.03} />
       <IBox size={[6.6, 0.3, 0.3]} color="#333" position={[0, 5.2, -1.2]} ink={0.03} />
-      <Label p={[0, 4.4, -1.0]} txt="FESTA DOS PODERES" bg="#ff5fb0" s={[5.6, 1.1]} size={62} />
+      <Label p={[0, 4.4, -1.0]} txt="FESTA DOS PODERES" bg="#ff5fb0" s={[5.6, 1.1]} size={42} />
       {[-2.2, -0.7, 0.7, 2.2].map((x, i) => (
         <mesh key={x} position={[x, 5.0, -0.9]}>
           <sphereGeometry args={[0.22, 12, 10]} />
@@ -582,7 +582,7 @@ function shotAt(t: number, m: number): Shot {
   }
   if (t < L[2]) {
     const lt = t - W(1, 11);
-    return { kind: "3d", cam: glide(lt, 1.8, [-3, 3.2, 15.5], [-2, 3.0, 14], [-3, 1.4, 10], [-3, 1.4, 10], 42), node: <><Town mood="day" t={t} /><Hammock p={[-3, 0, 10]} /><P look={CELIA} pos={[-3.6, 1.3, 10]} rotY={0.3} expr="smug" armR={-2.6} /><Aura p={[-3.6, 1.3, 10]} c={C.agua} t={t} /><Plants p={[2.5, 0, 9.4]} /><Cloud p={[2.5, 4.6, 9.6]} t={t} /></> };
+    return { kind: "3d", cam: glide(lt, 1.8, [-2.4, 3.4, 17.2], [-1.8, 3.3, 16.6], [-2.2, 2.6, 10], [-2.2, 2.6, 10], 54), node: <><Town mood="day" t={t} /><Hammock p={[-3, 0, 10]} /><P look={CELIA} pos={[-3.6, 1.3, 10]} rotY={0.3} expr="smug" armR={-2.6} /><Aura p={[-3.6, 1.3, 10]} c={C.agua} t={t} /><Plants p={[2.5, 0, 9.4]} /><Cloud p={[2.5, 4.6, 9.6]} t={t} /></> };
   }
   // ---------- 2: Osmar, vrum
   const OSM = V3(-2, 0, 6);
@@ -624,7 +624,7 @@ function shotAt(t: number, m: number): Shot {
   if (t < W(4, 11)) {
     const lt = t - W(4, 7);
     const y = Math.sin(smooth(lt, 0, 1.3) * Math.PI * 0.5) * 8.6;
-    return { kind: "3d", cam: glide(lt, 1.6, [-1, 2.4, 16], [-1, 6, 15], [-3.3, 3 + y * 0.6, -4], [-3.3, 3 + y * 0.8, -4], 50), node: <><Town mood="day" t={t} /><P look={BIA} pos={[-3.3, y, -4]} expr="happy" armR={-2.8} armL={-2.8} /><Aura p={[-3.3, y, -4]} c={C.pula} t={t} /><Label p={[0.8, 2.4 + y * 0.8, -4]} txt="3 ANDARES" bg={C.pula} s={[2.8, 0.8]} size={84} /></> };
+    return { kind: "3d", cam: glide(lt, 1.6, [-1, 2.4, 16], [-1, 6, 15], [-3.3, 3 + y * 0.6, -4], [-3.3, 3 + y * 0.8, -4], 50), node: <><Town mood="day" t={t} /><P look={BIA} pos={[-3.3, y, -4]} expr="happy" armR={-2.8} armL={-2.8} /><Aura p={[-3.3, y, -4]} c={C.pula} t={t} /><Label p={[0.8, 2.4 + y * 0.8, -4]} txt="3 ANDARES" bg={C.pula} s={[2.8, 0.8]} size={68} /></> };
   }
   if (t < L[5]) {
     const lt = t - W(4, 11);
@@ -637,7 +637,7 @@ function shotAt(t: number, m: number): Shot {
   }
   if (t < W(5, 8)) {
     const lt = t - W(5, 2);
-    return { kind: "3d", cam: cu(lt, 1.8, T0, 0.35, 3.0, 3.1, 36, 0.03), node: <><Town mood="day" t={t} walkers={3} /><P look={TEO} pos={T0} rotY={0.3} expr="neutral" mouth={say(5)} /><Bubble p={[0.95, 4.0, 0.4]} s={0.62} word="???" c={C.nao} /></> };
+    return { kind: "3d", cam: cu(lt, 1.8, T0, 0.35, 3.0, 3.1, 36, 0.03), node: <><Town mood="day" t={t} walkers={3} /><P look={TEO} pos={T0} rotY={0.3} expr="neutral" mouth={say(5)} /><Bubble p={[1.15, 3.7, 0.4]} s={0.62} word="???" c={C.nao} /></> };
   }
   if (t < L[6]) {
     const lt = t - W(5, 8);
@@ -699,7 +699,7 @@ function shotAt(t: number, m: number): Shot {
   const NES = V3(2, 0, 6.6);
   if (t < W(15, 9)) {
     const lt = t - L[15];
-    return { kind: "3d", cam: glide(lt, 2, [10, 4, 16], [8, 3.6, 14.5], [2, 3, -4], [2, 3, -5], 46), node: <><Town mood="day" t={t} walkers={2} /><P look={NESTOR} pos={[2, 0, -3.6]} expr="angry" /><Label p={[2, 4.3, -5.9]} txt="SILÊNCIO!" bg="#6a6a72" s={[3.4, 0.9]} size={96} /></> };
+    return { kind: "3d", cam: glide(lt, 2, [10, 4, 16], [8, 3.6, 14.5], [2, 3, -4], [2, 3, -5], 46), node: <><Town mood="day" t={t} walkers={2} /><P look={NESTOR} pos={[2, 0, -3.6]} expr="angry" /><Label p={[2, 4.3, -5.9]} txt="SILÊNCIO!" bg="#6a6a72" s={[3.4, 0.9]} size={78} /></> };
   }
   if (t < L[16]) {
     const lt = t - W(15, 9);
@@ -757,7 +757,7 @@ function shotAt(t: number, m: number): Shot {
   }
   if (t < L[23]) {
     const lt = t - W(22, 6);
-    return { kind: "3d", tint: "rgba(30,30,50,0.2)", cam: glide(lt, 1.6, [SCHOOL_X + 3, 0.8, 7], [SCHOOL_X + 3, 1.2, 6], [SCHOOL_X, 8, -5], [SCHOOL_X, 8.4, -5], 50, 0.06), node: <>{fest(t, 0, { lights: 0, crowd: false, balloon: false })}<P look={BIA} pos={BIA_HANG} expr="shocked" armR={-3.0} armL={-3.0} /><Label p={[SCHOOL_X + 3.2, 6, -5.2]} txt="3 ANDARES" bg={C.pula} s={[2.8, 0.8]} size={84} /></> };
+    return { kind: "3d", tint: "rgba(30,30,50,0.2)", cam: glide(lt, 1.6, [SCHOOL_X + 3, 0.8, 7], [SCHOOL_X + 3, 1.2, 6], [SCHOOL_X, 8, -5], [SCHOOL_X, 8.4, -5], 50, 0.06), node: <>{fest(t, 0, { lights: 0, crowd: false, balloon: false })}<P look={BIA} pos={BIA_HANG} expr="shocked" armR={-3.0} armL={-3.0} /><Label p={[SCHOOL_X + 3.2, 6, -5.2]} txt="3 ANDARES" bg={C.pula} s={[2.8, 0.8]} size={68} /></> };
   }
   if (t < L[24]) {
     const lt = t - L[23];
@@ -767,12 +767,12 @@ function shotAt(t: number, m: number): Shot {
   if (t < W(24, 7)) {
     const lt = t - L[24];
     const O = V3(-1, 0, 1);
-    return { kind: "3d", tint: "rgba(30,30,50,0.2)", cam: cu(lt, 2, O, 0.2, 3.2, 3.1, 36), node: <>{fest(t, 0, { lights: 0, crowd: false })}<P look={OSMAR} pos={O} expr={lt > 1.2 ? "worried" : "determined"} armR={-1.6} armL={-1.6} sweat={lt > 1.2} /><Label p={[0.6, 4.6, 1.4]} txt="NADA" bg={C.nao} s={[2, 0.8]} /></> };
+    return { kind: "3d", tint: "rgba(30,30,50,0.2)", cam: cu(lt, 2, O, 0.2, 3.2, 3.1, 36), node: <>{fest(t, 0, { lights: 0, crowd: false })}<P look={OSMAR} pos={O} expr={lt > 1.2 ? "worried" : "determined"} armR={-1.6} armL={-1.6} sweat={lt > 1.2} /><Label p={[0.6, 4.05, 1.4]} txt="NADA" bg={C.nao} s={[2, 0.8]} /></> };
   }
   if (t < L[25]) {
     const lt = t - W(24, 7);
     const O = V3(2, 0, 1);
-    return { kind: "3d", tint: "rgba(30,30,50,0.2)", cam: cu(lt, 2, O, -0.2, 3.2, 3.1, 36), node: <>{fest(t, 0, { lights: 0, crowd: false })}<P look={CELIA} pos={O} expr={lt > 1 ? "worried" : "determined"} armR={-2.8} armL={-2.8} /><Label p={[3.4, 4.6, 1.4]} txt="NADA" bg={C.nao} s={[2, 0.8]} /></> };
+    return { kind: "3d", tint: "rgba(30,30,50,0.2)", cam: cu(lt, 2, O, -0.2, 3.2, 3.1, 36), node: <>{fest(t, 0, { lights: 0, crowd: false })}<P look={CELIA} pos={O} expr={lt > 1 ? "worried" : "determined"} armR={-2.8} armL={-2.8} /><Label p={[3.4, 4.05, 1.4]} txt="NADA" bg={C.nao} s={[2, 0.8]} /></> };
   }
   // ---------- 25-28: o caderninho, a promessa
   if (t < L[26]) {
@@ -874,7 +874,7 @@ function shotAt(t: number, m: number): Shot {
   }
   if (t < W(42, 4)) {
     const lt = t - L[42];
-    return { kind: "3d", cam: glide(lt, 1.6, [-2.5, 3.6, -4], [-2.5, 3.4, -3], [-2.5, 2.8, 3.6], [-2.5, 2.8, 3.6], 50), node: <>{fest(t, 1)}<P look={NESTOR} pos={NF} rotY={Math.PI + Math.sin(lt * 2) * 0.5} expr="worried" /></> };
+    return { kind: "3d", cam: glide(lt, 1.6, [-2.5, 3.6, -4], [-2.5, 3.4, -3], [-2.5, 2.8, 3.6], [-2.5, 2.8, 3.6], 50), node: <>{fest(t, 1, { hide: [2] })}<P look={NESTOR} pos={NF} rotY={Math.PI + Math.sin(lt * 2) * 0.5} expr="worried" /></> };
   }
   if (t < L[43]) {
     const lt = t - W(42, 4);
@@ -921,8 +921,8 @@ function shotAt(t: number, m: number): Shot {
 }
 
 // ================= 2D: página do caderninho =================
-const Page: React.FC<{ open: number; t: number }> = ({ open, t }) => {
-  const z = 1 + t * 0.025;
+const Page: React.FC<{ open: number; t: number; wide?: boolean }> = ({ open, t, wide }) => {
+  const z = (wide ? 0.8 : 1) * (1 + t * 0.025);
   const taped = open < 1.5;
   const rip = Math.max(0, Math.min(1, open - 1));
   return (
@@ -936,15 +936,15 @@ const Page: React.FC<{ open: number; t: number }> = ({ open, t }) => {
             <div style={{ fontFamily: "Montserrat", fontWeight: 900, fontSize: 92, color: "#c0392b", textAlign: "center", lineHeight: 1.1 }}>SÓ EM<br />EMERGÊNCIA</div>
           </div>
         )}
-        {open === 0.5 && <div style={{ position: "absolute", bottom: 70, width: "100%", textAlign: "center", fontFamily: "Poppins", fontWeight: 800, fontSize: 64, color: "#c0392b" }}>🤞 PROMETO NÃO ABRIR</div>}
+        {open === 0.5 && <div style={{ position: "absolute", ...(wide ? { top: 180 } : { bottom: 70 }), width: "100%", textAlign: "center", fontFamily: "Poppins", fontWeight: 800, fontSize: 64, color: "#c0392b" }}>🤞 PROMETO NÃO ABRIR</div>}
       </div>
     </AbsoluteFill>
   );
 };
-const EndCard: React.FC<{ t: number }> = ({ t }) => (
+const EndCard: React.FC<{ t: number; wide?: boolean }> = ({ t, wide }) => (
   <AbsoluteFill style={{ background: "#f2b632", alignItems: "center", justifyContent: "center", opacity: smooth(t, 0, 0.25) }}>
     <div style={{ fontFamily: "Montserrat", fontWeight: 900, fontSize: 84, color: "#1f2f6b", textAlign: "center", transform: `scale(${1 + 0.04 * t})` }}>
-      @mundoemhistorias
+      {wide ? "MUNDO EM HISTÓRIAS" : "@mundoemhistorias"}
       <div style={{ fontFamily: "Poppins", fontWeight: 700, fontSize: 48, marginTop: 30 }}>Nessa cidade... nada é normal.</div>
     </div>
   </AbsoluteFill>
@@ -976,7 +976,7 @@ const groups = (() => {
 const HOT = /cidade|primeira|palavra|bebê|poder|célia|água|quarenta|rede|osmar|vrum|vinte|dedo|caio|mais|dez|batata|bia|pula|três|pipa|eu\?|ninguém|nunca|caderninho|fita|emergência|prometer|luz|filho|precisar|estranha|bolo|sim|lâmpada|sozinha|dia|nestor|não|festa|brilhando|balão|cinza|apagaram|cima|nenhum|telhado|andares|aguentando|nada|caderninho|prometido|caindo|arranquei|acende|apaga|gritei|ouro|volta|praça|sozinho|dançar|pergunta|quero|juntas|brabo|abraçou|certa|ouvir/i;
 const POWER: Record<string, string> = { SIM: C.sim, DOURADO: C.sim, SALTO: C.pula, ROSA: C.pula, TURBO: C.vrum, LARANJA: C.vrum, CHUVA: C.agua, AZUL: C.agua, "NÃO": "#c8c8d4" };
 const POWER_LINES = [19, 31, 33, 34, 35, 37, 38, 43];
-const Caption: React.FC<{ t: number }> = ({ t }) => {
+const Caption: React.FC<{ t: number; wide?: boolean }> = ({ t, wide }) => {
   const g = groups.find((x) => t >= x.s && t < x.e);
   if (!g) return null;
   const clean = (w: string) => w.replace(/[,.:!?]+$/, "").toUpperCase();
@@ -984,8 +984,8 @@ const Caption: React.FC<{ t: number }> = ({ t }) => {
   const pop = 1 + (power ? 0.3 : 0.14) * (1 - smooth(t, g.s, g.s + 0.12));
   const hotIdx = g.words.findIndex((w) => HOT.test(w.w));
   return (
-    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", top: 640, padding: "0 60px" }}>
-      <div style={{ textAlign: "center", fontFamily: "Montserrat", fontWeight: 900, fontSize: power ? 150 : 96, lineHeight: 1.05, textTransform: "uppercase", WebkitTextStroke: "16px #000", paintOrder: "stroke fill", transform: `scale(${pop})`, textShadow: "0 8px 0 rgba(0,0,0,0.45)" }}>
+    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", top: wide ? 385 : 640, padding: "0 60px" }}>
+      <div style={{ textAlign: "center", fontFamily: "Montserrat", fontWeight: 900, fontSize: wide ? (power ? 124 : 84) : power ? 150 : 96, lineHeight: 1.05, textTransform: "uppercase", WebkitTextStroke: "16px #000", paintOrder: "stroke fill", transform: `scale(${pop})`, textShadow: "0 8px 0 rgba(0,0,0,0.45)" }}>
         {g.words.map((w, i) => (
           <span key={i} style={{ color: power && POWER[clean(w.w)] ? POWER[clean(w.w)] : i === hotIdx ? "#ffd400" : "white" }}>
             {w.w.replace(/[,.:]+$/, "")}{" "}
@@ -1000,6 +1000,7 @@ const Caption: React.FC<{ t: number }> = ({ t }) => {
 export const Palavra: React.FC = () => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
+  const wide = width > height;
   const t = frame / 30;
   const mouth = (amp as number[])[frame] ?? 0;
   const shot = shotAt(t, mouth);
@@ -1011,8 +1012,8 @@ export const Palavra: React.FC = () => {
         {shot.node}
       </ThreeCanvas>
     );
-  else if (shot.kind === "page") body = <Page open={shot.open} t={shot.t} />;
-  else body = <EndCard t={shot.t} />;
+  else if (shot.kind === "page") body = <Page open={shot.open} t={shot.t} wide={wide} />;
+  else body = <EndCard t={shot.t} wide={wide} />;
   const s3 = shot.kind === "3d" ? shot : null;
   return (
     <AbsoluteFill style={{ background: "black" }}>
@@ -1020,8 +1021,30 @@ export const Palavra: React.FC = () => {
       {s3?.tint && <AbsoluteFill style={{ background: s3.tint }} />}
       {s3?.glow && <AbsoluteFill style={{ background: `radial-gradient(ellipse at center, transparent 35%, ${s3.glow} 100%)` }} />}
       {shot.kind !== "end" && <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, transparent 60%, rgba(0,0,0,0.35) 100%)" }} />}
-      {shot.kind !== "end" && <Caption t={t} />}
+      {shot.kind !== "end" && <Caption t={t} wide={wide} />}
       {s3?.flash ? <AbsoluteFill style={{ background: `rgba(255,255,255,${Math.min(1, s3.flash)})` }} /> : null}
+    </AbsoluteFill>
+  );
+};
+
+// capa horizontal (YouTube/Bilibili)
+export const PalavraHCapa: React.FC = () => {
+  const t = 86;
+  return (
+    <AbsoluteFill>
+      <ThreeCanvas width={1920} height={1080} gl={{ antialias: true, preserveDrawingBuffer: true }}>
+        <CamRig cam={{ pos: [1.7, 3.0, 7.4], look: [2.2, 2.75, 0], fov: 40, roll: 0.03 }} />
+        {fest(t, 1, { crowd: false, balloon: false })}
+        <Wave p={[0, 0, 1.4]} c={C.sim} r={5.5} o={0.55} />
+        <Char look={TEO} pos={[0, 0, 1.4]} rotY={0.15} expr="happy" mouth={0.8} armR={-2.8} armL={-2.8} />
+        <Aura p={[0, 0, 1.4]} c={C.sim} t={t} s={1.2} />
+      </ThreeCanvas>
+      <AbsoluteFill style={{ background: "linear-gradient(90deg, transparent 40%, rgba(12,16,48,0.88) 62%)" }} />
+      <div style={{ position: "absolute", right: 50, top: 0, height: "100%", width: 960, display: "flex", flexDirection: "column", justifyContent: "center", textAlign: "center", fontFamily: "Montserrat", fontWeight: 900, color: "white", lineHeight: 1.02, WebkitTextStroke: "22px #000", paintOrder: "stroke fill" }}>
+        <div style={{ fontSize: 118 }}>SUA 1ª PALAVRA</div>
+        <div style={{ fontSize: 118 }}>DECIDE O SEU</div>
+        <div style={{ fontSize: 232, color: "#ffd21f" }}>PODER</div>
+      </div>
     </AbsoluteFill>
   );
 };

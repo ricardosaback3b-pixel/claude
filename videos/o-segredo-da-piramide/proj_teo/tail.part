@@ -1,0 +1,102 @@
+teo.position.set(TEO_X, TEO_G, TEO_Z);
+const POSES = [
+  [0, 'abre', 'feliz'], [T0(1), 'aponta', 'desconf'], [T0(2), 'vibra', 'feliz'], [T0(3), 'soco', 'decidido'], [T0(4), 'aponta', 'feliz'],
+  [T0(6) + 1.0, 'cabeca', 'chocado'], [T0(7), 'aponta', 'feliz'], [T0(8) + .9, 'cabeca', 'chocado'], [T0(9), 'aponta', 'feliz'],
+  [T0(10), 'pensa', 'desconf'], [T0(11), 'aponta', 'feliz'], [T0(12) + 1.4, 'aponta', 'decidido'], [T0(13), 'pensa', 'desconf'], [T0(14), 'vibra', 'feliz'], [T0(15), 'acena', 'feliz'],
+];
+const POSE = {
+  neutro: [0, -.08, 0, .08], acena: [0, -.1, 0, 2.55], aponta: [0, -.08, -1.45, .15], abre: [-.3, -1.15, -.3, 1.15],
+  soco: [0, -.1, -3.0, .1], cabeca: [-2.5, .6, -2.5, -.6], pensa: [0, -.08, -2.1, -.55], vibra: [0, -2.75, 0, 2.75],
+};
+let lastFace = '';
+function updateTeo(T, camPos) {
+  let k = 0; for (let i = 0; i < POSES.length; i++) if (T >= POSES[i][0]) k = i;
+  const [p0, pose, expr] = POSES[k], prev = POSES[Math.max(0, k - 1)][1];
+  const bl = smooth(p0, p0 + .22, T);
+  const A = POSE[pose], B = POSE[k ? prev : pose];
+  const v = (i) => lerp(B[i], A[i], bl);
+  let wav = 0; if (pose === 'acena') wav = .35 * Math.sin(T * 11);
+  let jump = 0; if (pose === 'vibra' || pose === 'soco') jump = Math.max(0, Math.sin((T - p0) * 9)) * .18;
+  armL.rotation.set(v(0), 0, v(1)); armR.rotation.set(v(2), 0, v(3) + wav);
+  const f = Math.floor(T * 30), talk = MOUTH[f] || 0;
+  const key = expr + (expr === 'chocado' ? 0 : talk);
+  if (key !== lastFace) { mFace.map = FACES[key]; mFace.needsUpdate = true; lastFace = key; }
+  body.position.y = .72 + .012 * Math.sin(T * 3.1);
+  head.rotation.x = talk ? .05 * Math.sin(T * 17) : 0;
+  head.rotation.z = .06 * Math.sin(T * 1.7);
+  teo.position.y = TEO_G + jump;
+  teo.rotation.y = Math.atan2(camPos.x - TEO_X, camPos.z - TEO_Z);
+}
+// ------------------------------------------------------------ câmera em planos (cortes secos)
+const TH = 1.6 * S;
+const TF = [TEO_X + .2, TH - .15, TEO_Z];
+const SH = [   // [t0, az0, az1, el0, el1, d0, d1, alvo0, alvo1]
+  [0.0, 18, 38, 5, 20, 5.2, 44, TF, [-1, 5, 0]],
+  [T0(1) - .02, 28, 40, 9, 12, 9.5, 8.2, [TEO_X + 1.2, 1.3, TEO_Z], null],
+  [T0(2) - .02, -22, -8, 4, 28, 24, 30, [0, 1.2, 1], [0, 7, 0]],
+  [T0(3) - .02, 40, 62, 24, 26, 40, 38, [0, 3, 0], null],
+  [T0(4) - .02, -78, -66, 12, 16, 22, 19, [RX + 1, .8, -2], [RX + 2, .8, 2]],
+  [T0(5) - .02, -48, -36, 24, 26, 13, 10.5, [-18, .6, 2.5], null],
+  [T0(6) - .02, -100, -84, 10, 13, 16, 13, [RX, 1, -5], null],
+  [T0(6) + 1.0, 12, 22, 7, 9, 6.6, 5.6, TF, null],
+  [T0(7) - .02, 62, 74, 22, 18, 17, 13.5, [SX - 3, .9, 0], null],
+  [T0(8) - .02, 28, 34, 13, 11, 10.5, 9, [SX - 2.5, .8, 0], null],
+  [T0(8) + .9, -6, 6, 6, 8, 6.4, 5.6, TF, null],
+  [T0(9) - .02, 122, 100, 24, 28, 31, 33, [11, 2.2, 0], null],
+  [T0(10) - .02, 64, 56, 14, 11, 13, 7.5, [SX - 2.4, .9, 0], null],
+  [T0(11) - .02, 0, 0, 2, 4, 22, 17.5, [0, 4.1, -40.5], null],
+  [T0(11) + 1.3, 48, 40, 15, 13, 9.5, 8, [SX - 2.6, .9, 0], null],
+  [T0(12) - .02, 34, 66, 18, 14, 14, 13, [SX - 3, 1, 0], [SX - 6.5, 1, 0]],
+  [T0(12) + 1.4, 16, 6, 7, 8, 6.4, 5.6, TF, null],
+  [T0(13) - .02, -34, 26, 16, 22, 42, 40, [0, 4, 0], null],
+  [T0(14) - .02, 30, 40, 22, 23, 38, 37, [0, 4, 0], null],
+  [T0(15) - .02, -42, -58, 7, 13, 6.5, 15, TF, [-7, 3, 4]],
+];
+function shotAt(t) { let k = 0; for (let i = 0; i < SH.length; i++) if (t >= SH[i][0]) k = i; const s = SH[k], t1 = k + 1 < SH.length ? SH[k + 1][0] : DUR; return { s, p: clamp((t - s[0]) / (t1 - s[0]), 0, 1) }; }
+const shakeAt = (t) => { let a = 0; for (const [t0, amp, k] of [[T_SLAM, .4, 10], [T0(8) + .95, .22, 7], [T0(1) + .25, .18, 9]]) { const d = t - t0; if (d > 0) a += amp * Math.exp(-d * k); } return a; };
+const C_TOP = new THREE.Color(0x4f8fef), C_HOR = new THREE.Color(0xcfe0f5), S_TOP = new THREE.Color(0x5a63b0), S_HOR = new THREE.Color(0xffb36b);
+const tc1 = new THREE.Color(), tc2 = new THREE.Color();
+window.renderAt = function renderAt(t, T) {
+  t = clamp(t, 0, DUR);
+  for (const b of blocks) build[b.type].setMatrixAt(b.i, blockMatrix(b, t));
+  for (const k in build) build[k].instanceMatrix.needsUpdate = true;
+  const ss = smooth(T0(10) - .1, T0(10) + .3, t) * .85;
+  tc1.copy(C_TOP).lerp(S_TOP, ss * .6); tc2.copy(C_HOR).lerp(S_HOR, ss * .75);
+  sky.material.uniforms.top.value.copy(tc1); sky.material.uniforms.hor.value.copy(tc2);
+  scene.fog.color.copy(tc2); scene.background.copy(tc2);
+  hemi.intensity = 2.05 * (1 - .3 * ss); sun.intensity = 1.55 * (1 - .15 * ss);
+  sun.color.setHex(0xfff3df).lerp(new THREE.Color(0xffa860), ss);
+  sun.position.set(lerp(-22, -38, ss), lerp(46, 26, ss), 30);
+  MAT.tura.emissiveIntensity = .35 * smooth(T_SLAM, T_SLAM + .3, t);
+  wTex.offset.y = t * .25;
+  drawPainting(t);
+  nearPalms.forEach((m) => { m.visible = !(t >= T0(4) - .03 && t < T0(5) - .02); });
+  updateWorkers(t);
+  for (let i = 0; i < NDUST; i++) {
+    let set = false;
+    for (const [t0, P] of DUSTS) {
+      const ad = t - t0, d = dust[i];
+      if (ad < 0 || ad > d.life) continue;
+      const k = 5, hd = d.v * (1 - Math.exp(-k * ad)) / k, y = P.y + d.y0 + d.u * ad - 2.6 * ad * ad, s = d.s * (1 - Math.pow(ad / d.life, 1.8));
+      q4.setFromEuler(e4.set(d.spin * ad, d.spin * ad * .7, 0));
+      dustMesh.setMatrixAt(i, m4.compose(v4.set(P.x + Math.cos(d.a) * (hd + d.r0), Math.max(.1, y), P.z + Math.sin(d.a) * (hd + d.r0)), q4, s4.set(s, s, s))); set = true; break;
+    }
+    if (!set) dustMesh.setMatrixAt(i, ZERO);
+  }
+  dustMesh.instanceMatrix.needsUpdate = true;
+  clouds.position.set(t * 1.7, 0, 0);
+  const { s, p } = shotAt(t); const e = easeIO(p);
+  const az = lerp(s[1], s[2], e) * D2R, el = lerp(s[3], s[4], e) * D2R, dist = lerp(s[5], s[6], e);
+  const a0 = s[7], a1 = s[8] || s[7];
+  const tg = [lerp(a0[0], a1[0], e), lerp(a0[1], a1[1], e), lerp(a0[2], a1[2], e)];
+  const sh = shakeAt(t), sx = sh * Math.sin(t * 71), sy = sh * Math.cos(t * 83);
+  camera.position.set(tg[0] + dist * Math.cos(el) * Math.sin(az) + sx, tg[1] + dist * Math.sin(el) + sy, tg[2] + dist * Math.cos(el) * Math.cos(az));
+  camera.lookAt(tg[0] + sx * .6, tg[1] + sy * .6, tg[2]);
+  updateTeo(t, camera.position);
+  camera.updateMatrixWorld();
+  sky.position.copy(camera.position);
+  renderer.render(scene, camera);
+  return true;
+};
+window.__ready = true;
+</script></body></html>

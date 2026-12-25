@@ -1,7 +1,7 @@
 {
  "data": "2026-12-25",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "criado_em": "2026-12-25T01:03:12Z",
  "horario": "11:52",
  "historia": "o-segredo-da-piramide",
@@ -122,14 +122,15 @@
  "comentario_destaque": null,
  "faixa_final": false,
  "v14": "formato novo: V14 não listada para Especial; sem balão",
- "contexto_antes_do_pedido": "ok, sem pedido; só o convite a seguir no último plano",
+ "contexto_antes_do_pedido": "ok: sem pedido; só \"Me segue pra próxima construção!\" no último plano (34,0 s de 36,9 s)",
  "notas": {
   "ideia": 7,
   "ideia_por": "roteirista",
   "ideia_ponto_fraco": "'água' surpreende menos que 'arroz' (teoria conhecida) e nada pessoal em jogo para o Téo; compensar com o trenó TRAVANDO na areia seca e DESLIZANDO na molhada, barra de força caindo para 50%",
   "roteiro": null,
   "video": null,
-  "final": null
+  "final": null,
+  "video_por": "produção 25/12 08:52"
  },
  "pre_roteiro": {
   "planos": [
@@ -248,6 +249,32 @@
   },
   "palavras": 124
  },
- "problemas": [],
- "versoes": {}
+ "problemas": [
+  "Trocas de fala por pronúncia do Piper (conferidas no faster-whisper): \"Pedra de longe vinha\" → \"Pedras de longe vinham\"; \"Assuã\" escrito \"Assuan\" só para a voz (etiqueta e legenda dizem ASSUÃ); \"num trenó, com cordas\" → \"num trenó de madeira, com cordas\"; \"o trenó trava\" → \"o trenó... trava\"; \"É a água!\" → \"É água!\" (Piper engolia o \"a\"); \"Segue o perfil\" → \"Me segue\" (saía \"Sai do perfil\").",
+  "Duração 36,9 s (alvo da ficha 43–46 s): a voz do Téo a 0,88 sai mais rápida; dentro dos 30–45 s do Especial. Mantidos os 16 trechos e as 124 palavras (com as trocas de pronúncia acima).",
+  "Rebobinar do plano 8 (\"trava\") não foi feito: o monte de areia fica até o re-gancho (\"Mas e a areia que trava?\") e some quando a água molha a areia, para a cena fazer sentido.",
+  "Ficha traz \"final\": true, mas é especial de uma parte só; tratado como especial (sem Parte N/FINAL).",
+  "Fundo: fala de Assuã sem distância (900 km tirado pelo estrategista por ter só 1 fonte)."
+ ],
+ "versoes": {
+  "unica": {
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-segredo-da-piramide/o-segredo-da-piramide.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-segredo-da-piramide/capa.jpg",
+   "video_path": "videos/o-segredo-da-piramide/o-segredo-da-piramide.mp4",
+   "capa_path": "videos/o-segredo-da-piramide/capa.jpg",
+   "legenda": "Como levaram blocos de 2,5 toneladas até a Grande Pirâmide? 🏜️🧱\nO Segredo da Pirâmide\n\nUma pintura no túmulo de Djehutihotep mostra um homem jogando água na areia na frente do trenó. Em 2014, físicos da Universidade de Amsterdã testaram: areia molhada na medida certa corta pela metade a força para puxar. E quem puxava eram trabalhadores pagos, não escravos.\n\nManda pra quem acha que a pirâmide foi feita por mágica 😄\n\nSegue @mundoemhistorias pra próxima construção em estilo blocos 🔔\n\n#curiosidades #egito #estiloblocos",
+   "duracao": 36.9,
+   "roteiro": "Essa é a Grande Pirâmide do Egito!\nComo arrastaram pedras de duas toneladas e meia até aqui?\nCento e quarenta e seis metros, dois milhões e trezentos mil blocos!\nBora construir do zero!\nPedras de longe vinham de barco, pelo Nilo.\nO calcário de Tura cobria tudo por fora.\nE o granito vinha de Assuan, bem lá no sul!\nEm terra, o bloco ia num trenó de madeira, com cordas.\nMas, na areia seca, o trenó... trava!\nPra subir, provavelmente uma rampa, com cordas e postes.\nMas e a areia que trava?\nNum túmulo, um homem pintado joga água na frente do trenó.\nAreia molhada na medida certa: metade da força pra puxar!\nO segredo da pirâmide?\nÉ água!\nMe segue pra próxima construção!",
+   "skill": "minecraft",
+   "planos": 20,
+   "palavras": 124,
+   "voz": "Téo: Piper faber --length-scale 0.88 (conferida no faster-whisper, linha a linha)",
+   "musica": "piano do dono (tools/musica_fundo.py)",
+   "resolucao": "1080x1920 30 fps (cena renderizada em 720x1280 com swiftshader e ampliada)",
+   "projeto": "videos/o-segredo-da-piramide/proj_teo/"
+  }
+ },
+ "produzido_em": "2026-12-25T12:40:00Z",
+ "regras_virais": "formato novo (especial): regras de séries não se aplicam. Abertura com o nome falado e escrito em 0,0 s (\"Essa é a Grande Pirâmide do Egito!\" + GRANDE PIRÂMIDE), Téo em close em 0,0 s e no final; pergunta-choque com etiqueta ≈2,5 T; contador 146 M e 2.300.000 BLOCOS; rebobinar; cartões amarelos com ding (CALCÁRIO DE TURA, GRANITO DE ASSUÃ, TRENÓ, RAMPA, AREIA MOLHADA = MENOS ATRITO); fracasso TRAVOU! com tremida e tóin; re-gancho \"?\" com luz de fim de tarde; barra FORÇA PRA PUXAR 100%→50%; payoff ÁGUA! com o último bloco e poeira; convite a seguir.",
+ "estilo_v1_v7": "não se aplica (formato novo especial); V1/V4 usados por gosto: cada fato vira etiqueta/objeto na mesma cena"
 }

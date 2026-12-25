@@ -1,7 +1,7 @@
 {
  "data": "2026-12-25",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-25T01:03:12Z",
  "horario": "11:52",
  "historia": "o-segredo-da-piramide",
@@ -315,5 +315,14 @@
    "e_final_envio": 1
   },
   "motivo": "Abre com o Téo em close + GRANDE PIRÂMIDE + fala em 0,0 s e a pergunta com número (2,5 t) aos 2 s; corte/etiqueta a cada 1–2 s com cada fato virando objeto; pergunta aberta respondida só no payoff ÁGUA!. Final perde 1 ponto: 'água' é teoria conhecida e surpreende menos."
+ },
+ "publicado": {
+  "versao": "unica",
+  "media_id": "17916146025310326",
+  "story_id": "18084740807475626",
+  "comentario_id": "18121642388043879",
+  "em": "2026-12-25T11:5x-03:00",
+  "placar": null,
+  "tiktok": "sem (creditos.json > sem_tiktok)"
  }
 }

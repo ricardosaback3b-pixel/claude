@@ -78,6 +78,7 @@ Quem recebe avalia ANTES de usar. Cinco perguntas, 0 a 2 cada. 2 só com prova (
 | Tudo pronto | revisor | clareza do começo · imagem · som e fala · história e final · capa, título e legenda iguais entre si |
 
 Defeito grave (não se entende, rosto quebrado, fala trocada, número falso, título ou data errada, cópia, sem som) = nota máxima 4, por melhor que seja o resto.
+O revisor "passaria o dedo" nos 3 primeiros segundos = nota máxima 6: volta só a abertura, uma vez, dentro dos limites abaixo. Não é defeito grave e nunca atrasa o post. O veredito vai no papel de passagem. (dono, 25/12/2026)
 Existem outras notas (nota viral 0–10 e Viral Predictor 0–100). Elas continuam sendo registradas e servem para achar o ponto fraco da abertura; onde um texto antigo disser "8+ aprova", quem aprova agora é a nota da equipe, 7 ou mais.
 O revisor da Fábrica 3 começa do zero: lê da ficha, com `python3 -c`, só historia, parte, formato, status e o caminho do vídeo; roteiro, `qc` e notas, só depois de escrever a primeira impressão.
 
@@ -102,7 +103,7 @@ A Fábrica 1 já abre esse papel na véspera, um por ficha (`1452-passagem.md`, 
 
 ## 6. Aprender
 - Cada um anota no próprio caderno o que muda o próximo trabalho (no máximo 1 ou 2 linhas por vez). Agente que só lê devolve a linha, e o coordenador grava.
-- Fechamento da noite: depois de analisar, o analista leva a lição ao caderno de quem pode usá-la (começo fraco: roteirista; objeto que não se entendeu: produtor; capa: capista). Só com número que prova, no máximo 3 por noite. Compare também a nota final do revisor com o resultado real e corrija a régua dele. No 3º dia de cada vídeo, o analista faz a leitura que fecha o resultado (regra 8 do manual dele): bom vira 3 começos novos em histórias diferentes; fraco vira uma lição curta. É na mesma sessão, sem chamar agente a mais.
+- Fechamento da noite: depois de analisar, o analista leva a lição ao caderno de quem pode usá-la (começo fraco: roteirista; objeto que não se entendeu: produtor; capa: capista). Só com número que prova, no máximo 3 por noite. Compare também a nota final do revisor com o resultado real e corrija a régua dele. Compare do mesmo jeito o "ficaria/passaria" dele com o pulo real do vídeo. No 3º dia de cada vídeo, o analista faz a leitura que fecha o resultado (regra 8 do manual dele): bom vira 3 começos novos em histórias diferentes; fraco vira uma lição curta. É na mesma sessão, sem chamar agente a mais.
 - O espião guarda o que achou em `pesquisa/ACHADOS.md`, na seção certa. Na Pesquisa de sábado, isso é além do que a tarefa manda, e o envio ao GitHub é a cada achado. Dali, o estrategista e o roteirista recebem sozinhos.
 - Vídeo teste (quinta e sábado, 17:52): o estrategista define a pergunta na véspera, e o analista responde no Fechamento, em `pesquisa/TESTES.md`. Regra em AGENTE.md, seção "Vídeo teste".
 - Correção nova do dono entra no caderno do especialista, em "O que o dono já decidiu", com a data. Essa parte nunca é apagada.

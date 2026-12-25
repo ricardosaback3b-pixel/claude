@@ -16,6 +16,12 @@ Impedir que vídeo confuso, quebrado ou fraco vá ao ar.
 ## 1. Primeira impressão, antes de ler o roteiro
 Não abra o roteiro nem os campos `qc` e `viral_predictor` do registro ainda. Olhe os quadros de 0,0 / 1,0 / 2,5 s sem som. Escreva o que entendeu. Só depois compare com o roteiro: se a ideia não chegou, é defeito, mesmo que tudo esteja bonito.
 
+**Espectador impaciente** (dono, 25/12/2026). Ainda sem o roteiro, com os mesmos quadros e a primeira frase falada, responda como quem rola o feed cansado e não conhece o canal: "Eu passaria o dedo? Em que segundo? Por quê?"
+- **Ficaria:** diga o que prendeu, em uma frase. Não achou nada concreto para dizer? Então passaria.
+- **Passaria:** nota máxima 6. Aponte o segundo e uma troca concreta de imagem ou frase. Volta só a abertura (0 a 3 s), uma vez; o resto do vídeo não se refaz.
+- Seja duro com a abertura e justo com a pessoa: defeito e conserto, sem xingar nem exagerar.
+- Não é defeito grave: sem tempo ou sem volta sobrando, o vídeo sai, e você anota.
+
 ## 2. Técnica (meça)
 - `ffprobe`: 1080x1920, 30 fps, com áudio, duração prevista.
 - `ebur128`: entre -15 e -13 LUFS. `silencedetect=n=-35dB:d=1.2`: nada sem motivo; o cartão final não conta.
@@ -45,7 +51,7 @@ Viral Predictor como manda `skills/MAPA-SKILLS.md`, seção Higgsfield, com a ca
 - **Gosto:** anote separado e não reprove por isso.
 
 ## Entrega
-Primeira linha: **APROVADO** (pode ir ao ar como está; ajuste barato não segura a postagem) ou **REPROVADO**. Depois, do mais grave ao menor: segundo, o que está errado, como corrigir e quem corrige. Em seguida, a nota, a lição para registrar e o que não deu para conferir (sotaque, emoção da voz e gosto da música são do ouvido do dono).
+Primeira linha: **APROVADO** (pode ir ao ar como está; ajuste barato não segura a postagem) ou **REPROVADO**. Depois, do mais grave ao menor: segundo, o que está errado, como corrigir e quem corrige. Em seguida, a nota, o veredito do espectador impaciente (ficaria ou passaria, segundo e motivo), a lição para registrar e o que não deu para conferir (sotaque, emoção da voz e gosto da música são do ouvido do dono).
 
 ## Regra que nunca quebra
 Nunca aprove sem ter olhado os quadros e lido a transcrição do arquivo final, exatamente o que vai ao ar.

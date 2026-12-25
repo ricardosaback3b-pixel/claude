@@ -1,0 +1,27 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /papelzinhos/{id} {
+      // Só abre quem tem o endereço exato, e só até a validade. Ninguém consegue listar.
+      allow get: if request.time < resource.data.expira;
+
+      allow create: if id.size() == 22
+        && request.resource.data.keys().hasOnly(['cifra', 'trava', 'expira'])
+        && request.resource.data.cifra is string
+        && request.resource.data.cifra.size() > 0
+        && request.resource.data.cifra.size() < 3000
+        && request.resource.data.trava is string
+        && request.resource.data.trava.size() == 64
+        && request.resource.data.expira is timestamp
+        && request.resource.data.expira > request.time
+        && request.resource.data.expira < request.time + duration.value(400, 'd');
+
+      // Apagar = esvaziar, e só quem tem o segredo do sorteio consegue. Trocar o resultado é impossível.
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['cifra', 'segredo'])
+        && request.resource.data.cifra == ''
+        && request.resource.data.segredo is string
+        && request.resource.data.segredo.size() < 65
+        && hashing.sha256(request.resource.data.segredo).toHexString().lower() == resource.data.trava;
+    }
+  }
+}

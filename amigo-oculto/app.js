@@ -1,4 +1,5 @@
-import { montarPesos, sortear, codificar, decodificar } from './sorteio.js';
+import { montarPesos, sortear, codificar, decodificar, conferir } from './sorteio.js';
+import { TEM_BANCO, guardar, apagar, buscar } from './banco.js';
 
 const $ = (id) => document.getElementById(id);
 const CHAVE = 'amigo-oculto';
@@ -154,14 +155,12 @@ $('mais-regra').onclick = () => {
 };
 for (const c of CAMPOS) $('form').elements[c].oninput = (e) => { est[c] = e.target.value; salvar(); };
 $('limpar').onclick = () => {
-  if (!confirm(feitos.length ? 'Apagar esta lista e também os sorteios já feitos neste aparelho?' : 'Apagar todos os nomes e detalhes deste aparelho?')) return;
+  if (!confirm('Limpar os nomes e detalhes desta folha?')) return;
   est = novo();
-  feitos = [];
-  salvarFeitos();
   mostrarOrganizar();
 };
 
-$('form').onsubmit = (e) => {
+$('form').onsubmit = async (e) => {
   e.preventDefault();
   $('erro').textContent = '';
   $('form').querySelectorAll('[aria-invalid]').forEach((n) => n.removeAttribute('aria-invalid'));
@@ -185,11 +184,22 @@ $('form').onsubmit = (e) => {
   const tirou = sortear(montarPesos(pessoas, est.regras));
   if (!tirou) return falhar('Com essas duplas o sorteio não fecha. Troque alguma de "Nunca" para "Menos chance".');
 
-  est.links = pessoas.map((p, i) => ({
-    nome: p.nome.trim(),
-    enviado: false,
-    codigo: codificar([p.nome.trim(), pessoas[tirou[i]].nome.trim(), ...CAMPOS.map((c) => est[c].trim())]),
-  }));
+  const papeis = pessoas.map((p, i) => [p.nome.trim(), pessoas[tirou[i]].nome.trim(), ...CAMPOS.map((c) => est[c].trim())]);
+  let codigos = papeis.map(codificar);
+  if (TEM_BANCO) {
+    // Trava a folha: o que está na tela precisa ser o que foi sorteado.
+    $('form').inert = true;
+    $('sortear').textContent = 'Guardando…';
+    try {
+      ({ codigos, segredo: est.segredo } = await guardar(papeis, est.data));
+    } catch {
+      return falhar('Não deu para guardar o sorteio. Confira a internet e toque em Sortear de novo.');
+    } finally {
+      $('form').inert = false;
+      $('sortear').textContent = 'Sortear';
+    }
+  }
+  est.links = papeis.map(([nome], i) => ({ nome, enviado: false, codigo: codigos[i] }));
   salvar();
   mostrarOrganizar();
   suspense();
@@ -242,11 +252,35 @@ function suspense() {
   setTimeout(fim, 2000);
 }
 
-$('refazer').onclick = () => {
-  if (!confirm('Um novo sorteio cria links novos. Os que você já enviou continuam mostrando o resultado antigo, então será preciso enviar todos de novo. Continuar?')) return;
+// Desfaz o sorteio aberto. Se ele está no banco, os links já enviados param de abrir.
+async function desfazer(pergunta) {
+  const noBanco = !!est.segredo;
+  const aviso = noBanco ? 'Os links que você já enviou param de funcionar na hora.' : 'Este sorteio é da versão antiga do site: os links já enviados vão continuar abrindo.';
+  if (!confirm(`${pergunta} ${aviso}`)) return false;
+  $('erro-links').textContent = '';
+  if (noBanco) {
+    $('resultado').inert = true;
+    try {
+      await apagar(est.links.map((l) => l.codigo), est.segredo);
+    } catch {
+      $('erro-links').textContent = 'Não deu para apagar. Confira a internet e tente de novo. Os links ainda funcionam.';
+      return false;
+    } finally {
+      $('resultado').inert = false;
+    }
+  }
   est.links = null;
-  salvar();
+  delete est.segredo;
+  return true;
+}
+$('refazer').onclick = async () => {
+  if (await desfazer('Mudar a lista e sortear de novo?')) mostrarOrganizar();
+};
+$('apagar').onclick = async () => {
+  if (!await desfazer('Apagar este sorteio?')) return;
+  est = novo();
   mostrarOrganizar();
+  scrollTo(0, 0);
 };
 
 function mostrarOrganizar() {
@@ -261,7 +295,7 @@ function mostrarOrganizar() {
 }
 
 // ---------- quem recebeu o link ----------
-function mostrarPresente(d) {
+function mostrarPresente(d, titulo = 'Este link não abriu', texto = 'O link pode ter sido cortado na hora de copiar. Peça para quem organizou enviar de novo.') {
   $('organizar').hidden = true;
   $('abrir').hidden = false;
   $('revelado').hidden = true;
@@ -271,8 +305,8 @@ function mostrarPresente(d) {
   $('chamada').hidden = false;
   scrollTo(0, 0);
   if (!d) {
-    $('saudacao').textContent = 'O link pode ter sido cortado na hora de copiar. Peça para quem organizou enviar de novo.';
-    $('chamada').textContent = 'Este link não abriu';
+    $('saudacao').textContent = texto;
+    $('chamada').textContent = titulo;
     return;
   }
   $('saudacao').textContent = `Oi, ${d.de}!${d.grupo ? ` Este é o amigo oculto: ${d.grupo}.` : ''}`;
@@ -308,9 +342,24 @@ function confete() {
   }
 }
 
+async function abrirDoBanco(codigo) {
+  mostrarPresente(null, 'Buscando seu papelzinho…', '');
+  let json;
+  try {
+    json = await buscar(codigo);
+  } catch {
+    json = null;
+  }
+  if (location.hash.slice(1) !== codigo) return; // já foi para outra tela
+  if (json === null) mostrarPresente(null, 'Não deu para buscar', 'Confira a internet e abra o link de novo.');
+  else if (!json) mostrarPresente(null, 'Este papelzinho não existe mais', 'Quem organizou apagou o sorteio, ou o prazo dele acabou.');
+  else mostrarPresente(conferir(json));
+}
+
 function rota() {
   const codigo = location.hash.slice(1);
-  if (codigo) mostrarPresente(decodificar(codigo));
+  if (codigo.includes('.')) abrirDoBanco(codigo);
+  else if (codigo) mostrarPresente(decodificar(codigo));
   else mostrarOrganizar();
 }
 $('abertura').onclick = () => document.documentElement.classList.add('visto');

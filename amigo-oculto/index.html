@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sorteio de amigo oculto online e grátis, com link no WhatsApp</title>
 <meta name="description" content="Faça o sorteio do amigo oculto (amigo secreto) grátis e sem cadastro. Cada pessoa recebe um link secreto no WhatsApp para ver quem tirou.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src https://firestore.googleapis.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0d4430">
 <link rel="canonical" href="https://ricardosaback3b-pixel.github.io/claude/amigo-oculto/">
@@ -63,8 +63,8 @@
     </div>
 
     <p id="erro" class="erro" role="alert"></p>
-    <button class="forte">Sortear</button>
-    <button type="button" id="limpar" class="texto">Apagar tudo e começar do zero</button>
+    <button id="sortear" class="forte">Sortear</button>
+    <button type="button" id="limpar" class="texto">Limpar esta folha</button>
   </form>
 
   <section id="resultado" class="resultado" hidden>
@@ -75,7 +75,9 @@
       <p id="placar" class="placar" role="status"></p>
       <ol id="links" class="bilhetes"></ol>
       <button type="button" id="refazer" class="leve">Mudar a lista e sortear de novo</button>
-      <p class="outro"><a href="./?novo">Fazer outro sorteio, sem apagar este</a></p>
+      <p class="outro"><a href="./?novo">Fazer outro sorteio</a></p>
+      <button type="button" id="apagar" class="texto apagar">Apagar este sorteio</button>
+      <p id="erro-links" class="erro" role="alert"></p>
     </div>
   </section>
 
@@ -83,7 +85,9 @@
     <h2>Como funciona o sorteio</h2>
     <p>Coloque pelo menos 4 nomes, sempre em número par, e toque em Sortear. Ninguém tira a si mesmo, e cada link mostra só uma pessoa.</p>
     <h3>Os dados ficam guardados onde?</h3>
-    <p>Só no seu aparelho, para você não perder o sorteio se fechar a página. O site não tem banco de dados.</p>
+    <p>A sua lista fica no seu aparelho. O resultado de cada pessoa fica no nosso banco de dados, embaralhado com uma senha que só existe no link dela.</p>
+    <h3>Dá para apagar?</h3>
+    <p>Sim. Abra o sorteio, toque em Apagar este sorteio e os links param de funcionar na hora. Se você não apagar, eles param sozinhos 30 dias depois do encontro, ou em 180 dias se não houver data.</p>
     <h3>Quem organiza consegue espiar?</h3>
     <p>Consegue, se abrir o link de outra pessoa. O site não mostra os nomes, mas quem envia tem todos os links na mão.</p>
     <h3>Perdi meu link. E agora?</h3>

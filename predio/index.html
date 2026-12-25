@@ -16,7 +16,7 @@
   #bar{display:flex;gap:6px;align-items:center}
   .btn{pointer-events:auto;background:var(--panel);border:1px solid #2b3240;color:#ddd;border-radius:10px;padding:8px 11px;font-size:13px;font-weight:600;cursor:pointer;backdrop-filter:blur(6px)}
   .btn.on{border-color:var(--gold);color:#d9ffec;background:rgba(10,54,38,.9)}
-  #menuBtn{margin-left:auto}
+  #convBtn{margin-left:auto}
   #floorTag{pointer-events:none;align-self:flex-start;background:var(--panel);border:1px solid #2b3240;border-radius:10px;padding:6px 10px;font-size:12px}
   #floorTag b{color:var(--gold)}
   #menu{position:fixed;top:92px;right:10px;width:250px;background:var(--panel);border:1px solid #2b3240;border-radius:14px;padding:8px;display:none;backdrop-filter:blur(8px)}
@@ -42,6 +42,16 @@
   #live{pointer-events:none;align-self:flex-start;display:flex;gap:6px;align-items:center;background:var(--panel);border:1px solid #2b3240;border-radius:10px;padding:5px 9px;font-size:11px;max-width:calc(100vw - 20px)}
   #live .dot{flex:none}
   #live span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #sheetBody{max-height:62vh;display:flex;flex-direction:column}
+  #conversa{overflow-y:auto;overscroll-behavior:contain;padding-right:4px;touch-action:pan-y}
+  #sheet{z-index:2}#sheet .st{align-self:flex-start}
+  #conversa h4{margin:12px 0 8px;font-size:14px;color:var(--gold)}
+  #conversa .cv{max-width:88%;margin:0 0 8px;padding:8px 11px;border-radius:4px 12px 12px 12px;background:#1a2622;font-size:13.5px;line-height:1.4}
+  #conversa .cv.dir{margin-left:auto;border-radius:12px 4px 12px 12px;background:#0f4a34}
+  #conversa b{font-size:12px}#conversa time{font-size:11px;opacity:.65;margin-left:8px}
+  #conversa p{margin:3px 0 0}#conversa ul{margin:4px 0 0;padding-left:18px}#conversa a,.cvazio a{color:var(--gold)}
+  .cvazio{font-size:13.5px;line-height:1.45}
+  .verconv{align-self:flex-start;margin-top:10px}
   #loading{position:fixed;inset:0;display:grid;place-items:center;background:#0d1117;font-size:14px;color:var(--gold)}
   .bigui>body>*:not(canvas){zoom:var(--uiz,1)}
   .bigui #live{max-width:calc(100vw / var(--uiz,1) - 24px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -56,7 +66,8 @@
     <button class="btn on" data-mode="predio">▦ Prédio</button>
     <button class="btn" data-mode="corte">◈ Corte 3D</button>
     <button class="btn" data-mode="passeio">↗ Passeio</button>
-    <button class="btn" id="menuBtn">≡</button>
+    <button class="btn" id="convBtn" aria-label="Conversa dos agentes" title="Conversa dos agentes">💬</button>
+    <button class="btn" id="menuBtn" aria-label="Andares">≡</button>
   </div>
   <div id="floorTag"></div>
   <div id="live"><i class="dot"></i><span id="liveTxt">Conectando às suas tarefas…</span></div>
@@ -1312,9 +1323,56 @@ function openSheet(a){
   ${a.trigs&&a.trigs.length?`<div class="row"><span>Tarefa:</span> ${esc(a.trigs.map(t=>t.name.replace(/ @mundoemhistorias/,'')).join(' · '))}</div>`:''}
   ${stepsOf(a)?`<div class="row"><span>Passos da tarefa:</span> ${esc(stepsOf(a).join(' → '))}</div>`:''}
   ${lr&&lr.session_id?`<div class="row"><a href="https://claude.ai/code" target="_blank" rel="noopener" style="color:#3fe0a0">Abrir as sessões das tarefas ↗</a></div>`:''}
-  <div class="row"><span>Modelo:</span> ${esc(a.trigs&&a.trigs[0]&&a.trigs[0].derived_state&&a.trigs[0].derived_state.model?a.trigs[0].derived_state.model.replace('claude-','').replace(/-/g,' '):a.modelo)}</div>`;
+  <div class="row"><span>Modelo:</span> ${esc(a.trigs&&a.trigs[0]&&a.trigs[0].derived_state&&a.trigs[0].derived_state.model?a.trigs[0].derived_state.model.replace('claude-','').replace(/-/g,' '):a.modelo)}</div>${a.nome==='Diretor'?'<button class="btn verconv" onclick="document.getElementById(\'convBtn\').click()">💬 Ver a conversa</button>':''}`;
   sheet.classList.add('show');
 }
+/* ================= CONVERSA REAL DOS AGENTES =================
+   A equipe grava uma linha por etapa em fabrica/<data>/<hora>-passagem.md. Aqui a linha técnica vira fala simples.
+   Só sai o que esta tradução reconhece: caminhos, contas, créditos e regras nunca aparecem. */
+const QUEM=[[/produtor-3d/i,'Produtor 3D'],[/revisor|Fábrica 3|Controle de qualidade/i,'Revisor'],[/publicador|Fábrica 4/i,'Publicador'],[/roteirista/i,'Roteirista'],[/sonoplasta/i,'Sonoplasta'],[/produtor-2d|Fábrica 2|Conto/i,'Produtor 2D'],[/capista/i,'Capista'],[/estrategista|Fábrica 1/i,'Estrategista'],[/diretor/i,'Diretor']];
+const nomesDe=s=>s.split('+').map(x=>(QUEM.find(([r])=>r.test(x))||[])[1]).filter(Boolean);
+function limparItens(s,sep){return s.replace(/\([^)]*\)/g,'').split(sep).map(x=>x
+    .replace(/(\S+)\s*-?\d+\s*LUFS/g,'volume: $1').replace(/~?#[0-9a-f]{6}/gi,'').replace(/(?:\s(?:e|aos?|em)|[\s,/])*\s\d[\d,]*(?:[–-]\d[\d,]*)?(?:\s*(?:e|\/)\s*\d[\d,]*(?:[–-]\d[\d,]*)?)*\s*s\b/g,'')
+    .replace(/1º quadro/g,'primeira imagem com').replace(/no cartão/g,'na tela final').replace(/cartão/g,'tela final').replace(/\+/g,' e ').replace(/\s+/g,' ').trim())
+  .filter(x=>x.length>3&&x.length<90&&!/cr[ée]dito|token|elevenlabs|windsor|metricool|regra|predictor|\.(md|json|tsx?|mp4|py|wav)|[_`{}\\]/i.test(x)).slice(0,6);}
+function traduzPassagem(txt,titulo){
+  const L=[];for(const l of txt.split('\n')){const m=l.match(/^- (\d\d)\/(\d\d) (\d\d):(\d\d)(Z?) · ([^·]+) · (.*)$/);if(!m)continue;const n=nomesDe(m[6]);if(!n.length)continue;
+    const ano=spDate().slice(0,4),ts=Date.parse(`${ano}-${m[2]}-${m[1]}T${m[3]}:${m[4]}:00${m[5]?'Z':'-03:00'}`);L.push({n,ts:ts>Date.now()+864e5?ts-365*864e5:ts,s:m[7]});}
+  const comDiretor=L.some(l=>l.n[0]==='Diretor'),out=[],num=(s,r)=>(s.match(r)||[])[1];
+  L.forEach((l,i)=>{const {s}=l,q=l.n[0],px=L[i+1]&&L[i+1].n,prox=px&&px.join(' e '),seg=num(s,/([\d,]+) s\b/),cenas=num(s,/(\d+) (?:planos|cenas)/),det=[cenas&&cenas+' cenas',seg&&seg+' segundos'].filter(Boolean).join(', ');
+    const nota=num(s,/equipe (\d+)/)||num(s,/nota (?:recebida |viral )?(\d+)/);let t='Terminei a minha parte.',itens=[];
+    const hora=q==='Diretor'&&L[i+1]?Math.min(l.ts,L[i+1].ts):l.ts;const fala=(quem,texto,itens=[],nomes=[quem])=>out.push({quem,nomes,ts:hora,texto,itens});
+    if(q==='Diretor'){fala(q,`Vamos começar${titulo?` “${titulo}”`:' o vídeo de hoje'}.${prox?` ${prox}, é com você.`:''}`);return;}
+    if(q==='Estrategista'){const c=num(s,/escolhid[oa] "([^"]+)"/);t='Conferi o calendário'+(c?` e escolhi a próxima história: “${c}”.`:' e separei as ideias do dia.');}
+    else if(q==='Roteirista'){const p=[...s.matchAll(/(\d+) palavras/g)].map(x=>x[1]);t=/\d{4}\.json.*\d{4}\.json/.test(s)?'Os roteiros do dia estão prontos.':'O roteiro está pronto'+(p.length?`: ${p[0]} palavras.`:'.');}
+    else if(q==='Sonoplasta')t='As vozes, a música e os efeitos estão prontos'+(seg?`: ${seg} segundos.`:'.');
+    else if(q==='Capista')t='A capa e a legenda estão prontas.';
+    else if(q==='Publicador')t='O vídeo foi para as redes.';
+    else if(q==='Revisor'){if(/reprovad/i.test(s)){t=`Reprovei${nota?`, nota ${nota} de 10`:''}. Tem que arrumar:`;itens=limparItens(s.split(' · ').find(x=>x.includes(';'))||'',';');if(!itens.length)t=t.replace(' Tem que arrumar:',' Precisa voltar.');}
+      else if(/aprovad/i.test(s)){const c=num(s,/(\d+) cenas corrigidas/);t=(c?`Corrigi ${c} cenas. `:'')+`Aprovado${nota?` com nota ${nota} de 10`:''}!`;}else t='Revisei o vídeo.';}
+    else if(/volta \d+ feita/i.test(s)){t='Arrumei o que o Revisor pediu:';itens=limparItens(s.replace(/^.*?feita:?/,'').split('→')[0],/[,;]/);if(!itens.length)t='Arrumei o que o Revisor pediu.';}
+    else if(/^Produtor/.test(q))t='O vídeo está montado'+(det?`: ${det}.`:'.');
+    fala(q,(comDiretor?'Diretor, '+t[0].toLowerCase()+t.slice(1):t),itens,l.n);
+    if(!comDiretor)return;
+    const rep=/reprovad/i.test(s),apr=q==='Revisor'&&!rep&&/aprovad/i.test(s);
+    if(rep)fala('Diretor',prox?`${prox}, ${px.length>1?'arrumem e me devolvam':'arrume e me devolva'}.`:'Precisa voltar para arrumar.');
+    else if(apr)fala('Diretor','Ótimo. Pode ir para o Publicador.');
+    else fala('Diretor',(nota?`Ficou com nota ${nota} de 10. `:'Certo. ')+(prox?`${prox}, agora é com você.`:'Pode seguir.'));});
+  return out;
+}
+function htmlConversa(){
+  const C=LIVE.conversa;
+  if(!C)return `<p class="cvazio">${LIVE.semArquivos?'A conversa aparece na versão pública do prédio: <a href="https://ricardosaback3b-pixel.github.io/claude/predio/" target="_blank" rel="noopener">abrir</a>':'Lendo a conversa…'}</p>`;
+  if(!C.length)return '<p class="cvazio">Ninguém trocou trabalho ainda hoje. Quando um vídeo começar a ser feito, a conversa aparece aqui.</p>';
+  const h=ts=>spFmt(new Date(ts).toISOString());
+  return C.map(c=>`<h4>${esc(c.titulo)}</h4>`+c.falas.map(m=>`<div class="cv${m.quem==='Diretor'?' dir':''}"><b>${m.nomes.map(n=>ICONE[n]+' '+esc(n)).join(' + ')}</b><time>${h(m.ts)}</time><p>${esc(m.texto)}</p>${m.itens.length?`<ul>${m.itens.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`:''}</div>`).join('')).join('');
+}
+function abreConversa(){
+  const C=LIVE.conversa||[],u=C.length?Math.max(...C.flatMap(c=>c.falas.map(m=>m.ts))):0,agora=u&&Date.now()-u<30*6e4;
+  body.innerHTML=`<h3>Conversa dos agentes</h3><div class="st"><span class="dot ${agora?'on':''}"></span>${agora?'Acontecendo agora':u?'Última mensagem: '+spFmt(new Date(u).toISOString()):'Sem conversa no momento'}</div><div id="conversa" tabindex="0">${htmlConversa()}</div>`;
+  sheet.classList.add('show');const el=document.getElementById('conversa');el.scrollTop=el.scrollHeight;
+}
+document.getElementById('convBtn').onclick=()=>{menu.style.display='none';abreConversa();};
 function closeSheet(){sheet.classList.remove('show');}
 document.getElementById('close').onclick=closeSheet;
 
@@ -1442,9 +1500,11 @@ const CARTA_MAT=new THREE.SpriteMaterial({map:canvasTex(256,176,(g,w,h)=>{g.clea
 let CARTA=null,cartaAt=0,REUNIAO=null;const FILA=[];
 // Dentro da tarefa a ordem é a da equipe e a hora de cada passagem é estimada pelo tempo; no fim da tarefa a hora é a real.
 function passagens(){
-  const out=[],now=Date.now();
+  const out=[],now=Date.now(),hoje=(LIVE.conversa||[]).filter(c=>c.dia===spDate());
+  // com a conversa gravada, a cartinha sai na hora real e com a fala real
+  for(const c of hoje){const f=c.falas.filter((m,i)=>m.quem!=='Diretor'||!i);f.forEach((m,i)=>{const px=f[i+1];if(px&&now-px.ts<20*6e4)out.push([c.id+px.ts+m.quem,m.quem,px.quem,null,null,m.texto.replace(/^Diretor, /,'')]);});}
   for(const t of LIVE.trig||[]){const x=tarefaDe(t),r=t.last_run;if(!x||!r||!r.fired_at)continue;const q=quemFaz(x);
-    if(running(t)&&q.length>1){const dur=(x.turnos?x.turnos[0].dur:30)*6e4,k=Math.min(q.length-1,Math.floor((now-Date.parse(r.fired_at))/dur*q.length));
+    if(running(t)&&q.length>1){if(hoje.some(c=>now-c.falas[c.falas.length-1].ts<2*36e5))continue;const dur=(x.turnos?x.turnos[0].dur:30)*6e4,k=Math.min(q.length-1,Math.floor((now-Date.parse(r.fired_at))/dur*q.length));
       if(k>0)out.push([t.name+r.fired_at+k,q[k-1],q[k]]);}
     else if(r.finished_at&&x.passa&&!/FAIL/.test(r.status||'')&&now-Date.parse(r.finished_at)<20*6e4)out.push([t.name+r.finished_at,q[q.length-1],x.passa,x,t]);}
   return out;
@@ -1474,7 +1534,7 @@ function tickCarta(t){
     const A=lugar(de),B=lugar(pra),pts=[A];if(p[1]==='Diretor'||p[2]==='Diretor')pts.push(PORTA);else pts.push(A.clone().lerp(B,.5).setY(2.9));pts.push(B);
     const s=new THREE.Sprite(CARTA_MAT);s.scale.set(1.1,.76,1);s.renderOrder=11;canalFg().add(s);
     CARTA={s,pra,t0:t,dur:Math.max(3,A.distanceTo(B)/4),c:new THREE.CatmullRomCurve3(pts)};
-    if(noAndar(de))say(de,'Vai pro próximo: '+p[2]+' 📨');
+    if(noAndar(de))say(de,p[5]?p[5].slice(0,74):'Vai pro próximo: '+p[2]+' 📨',p[5]?5:3.2);
   }
   const C=CARTA,k=Math.min(1,(t-C.t0)/C.dur);C.s.position.copy(C.c.getPoint(k*k*(3-2*k)));C.s.position.y+=Math.sin(t*5)*.08;CARTA_MAT.rotation=Math.sin(t*4)*.28;
   if(k>=1){canalFg().remove(C.s);if(noAndar(C.pra))say(C.pra,'Chegou! 📬 Deixa comigo');CARTA=null;cartaAt=t+2;}
@@ -1704,6 +1764,17 @@ async function startLive(){
           const tit=tp&&tp.titulo?tp.titulo+(m&&SE[day]?' · Parte '+m[1]+(tot?'/'+tot:''):''):(fromB?fromB.titulo:(e3&&e3.titulo)||base.titulo);
           prods.push(Object.assign({},base,{titulo:tit,data:day,post:'21:52'}));}
         for(const s of (e3&&e3.especiais)||[])if(s.data>=today&&s.hora)prods.push({tipo:'3d',data:s.data,post:s.hora,titulo:s.titulo,cenario:'cidade',elenco:[TEO_LOOK],falas:[]});}
+      // conversa real entre os agentes: a de hoje; se ainda não houver, a de ontem
+      {const txt=async p=>{for(const u of [RAW+p+'?t='+Date.now(),'../'+p]){try{const r=await fetch(u,{cache:'no-store'});if(r.ok)return await r.text();if(r.status===404)return '';}catch(e){}}return '';};
+        const vistas=new Set();let C=[];
+        for(const day of [today,addDay(today,-1)]){const T=await Promise.all([...SLOTS,'2152'].map(async s=>[s,await txt(`fabrica/${day}/${s}-passagem.md`)]));
+          for(const [s,x] of T){if(!x)continue;const post=s.slice(0,2)+':'+s.slice(2),e=prods.find(e=>e.data===day&&e.post===post);
+            // o estrategista e o roteirista gravam a mesma linha em mais de um papel: mostra uma vez só
+            const novo=x.split('\n').filter(l=>!/^- /.test(l)||(!vistas.has(l)&&vistas.add(l))).join('\n'),falas=traduzPassagem(novo,e?e.titulo:'');
+            if(falas.length)C.push({id:day+s,dia:day,titulo:(e?e.titulo:'Vídeo das '+post)+(day===today?'':' · ontem'),falas});}
+          if(C.length)break;}
+        C.sort((a,b)=>a.falas[a.falas.length-1].ts-b.falas[b.falas.length-1].ts);
+        const mudou=JSON.stringify(C)!==JSON.stringify(LIVE.conversa);LIVE.conversa=C;if(mudou&&document.getElementById('conversa')&&sheet.classList.contains('show'))abreConversa();}
       if(prods.length){BOARD.producoes=prods;BOARD.atualizado=today;LIVE.boardLive=true;}
       // turnos pela agenda + arquivos (nomes no formato das tarefas)
       const T=[];const now=Date.now();

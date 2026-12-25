@@ -106,15 +106,15 @@ function shotAt(t: number, m: number): Shot {
     const tp: [number, number, number] = [NX / 2 - 1.05, 0, 1.08];
     return <>
       {sala({ omit: ["f", "c"], doors: { r: 1 }, beyond: { r: "#c89a6a" } })}
-      <Sala t={t} p={[NX, slide, 0]} n={52} cuco={false} omit={["f", "c"]} doors={{ l: 1 }} lamp lampC="#ffc070" />
-      <C look={TEO_R6} pos={tp} rotY={PI / 2} expr={teoExpr} idle={t} armR={-1.1 - 0.4 * smooth(lt, 0, 1)} armL={-0.4} />
-      <Nina pos={[NX - 0.7, slide, 0.6]} rotY={-PI / 2 + 0.7} expr="shocked" idle={t} armR={-1.5} armL={-0.7} />
+      <Sala t={t} p={[NX, slide, 0]} n={52} cuco={false} omit={["f", "c"]} doors={{ l: 0 }} lamp lampC="#ffc070" />
+      <C look={TEO_R6} pos={tp} rotY={0.75} expr={teoExpr} idle={t} armR={-1.3} armL={-0.4} />
+      <Nina pos={[NX - 1.6, slide, -0.2]} rotY={-0.5} expr="shocked" idle={t} armR={-0.3} armL={-1.25} />
+      {(() => { const hl = handLocal([0, 0, 0], -0.5, -1.25, -1); return <B s={[0.42, 0.46, 0.34]} p={[NX - 1.6 + hl[0] * 0.72, slide + hl[1] * 0.72, -0.2 + hl[2] * 0.72]} r={[0, -0.5, 0]} c="#b9774f" cast={false} />; })()}
       {key([NX / 2, 2.5, 0], 0.65, [-3, 6, 8])}
     </>;
   };
-  add(L[1], (lt) => ({ sky: STEEL, fog: [40, 120], cam: glide(lt, 1.4, [NX / 2 - 0.6, 4.4, 17.5], [NX / 2 - 0.2, 4.6, 16.6], [NX / 2 + 0.3, 3.6, 0], [NX / 2 + 0.3, 4.0, 0], 48), node: duasSalas(lt, 0.8 + (t - L[1]) * 1.6) }));
+  add(L[1], (lt) => ({ sky: STEEL, fog: [40, 120], cam: glide(lt, 1.8, [NX / 2, 4.4, 14.5], [NX / 2, 5.4, 13.8], [NX / 2, 3.6, 0], [NX / 2, 4.6, 0], 46), node: duasSalas(lt, 0.8 + (t - L[1]) * 1.6) }));
   // close na Nina, pompons, subindo
-  add(W(1, 5), (lt) => { const sl = 0.8 + (t - L[1]) * 1.6; return { sky: STEEL, fog: [40, 120], cam: { pos: [NX - 0.2, sl + 2.9 + lt * 0.3, 6.4 - lt * 0.3], look: [NX - 0.7, sl + 2.3 + lt * 0.3, 0.6], fov: 38 }, node: duasSalas(lt, sl) }; });
   // close do Téo assustado
   add(W(1, 9), (lt) => ({ sky: STEEL, fog: [40, 120], cam: cu(lt, 1.0, [0.6, 0, 0.6], 0.25, 1.05, 3.25, 34, shake(t, W(1, 9), 0.03)), node: <>{sala({ omit: ["f", "c"] })}<C look={TEO_R6} pos={[0.6, 0, 0.6]} rotY={0.45} expr="shocked" idle={t} armR={-1.3} armL={-0.5} />{key([0.6, 3.2, 0.6], 0.7, [-2, 2, 5])}</> }));
 
@@ -200,7 +200,7 @@ function shotAt(t: number, m: number): Shot {
   // ---------- 19: INVENTOR — "Até que enfim alguém escutou!" (close rindo)
   add(L[19] - 0.25, (lt) => ({ sky: EXIT, fog: [40, 120], cam: cu(lt, 1.0, INV, 0.25, 0.95, 3.25, 34), node: <><Sala100 t={t} /><Inventor pos={INV} rotY={0.2} expr="happy" mouth={say(19)} idle={t} armR={-1.5} armL={-0.3} bob={0.03 * Math.abs(Math.sin(t * 9))} />{key([INV[0], 3.3, INV[2]], 0.55, [2, 2, 5])}</> }));
   // ---------- 20: girava o cubo como um quebra-cabeça (maquete encaixa, RESOLVIDO) → cubo gigante alinha
-  add(L[20], (lt) => ({ sky: EXIT, fog: [40, 120], cam: glide(lt, 1.2, [1.6, 2.9, 3.4], [1.6, 2.8, 2.8], [1.6, 1.8, -3.6], [1.6, 1.75, -3.6], 46), node: <><Sala100 t={t} spin={3} maq={{ rot: (1 - smooth(lt, 0.2, 0.9)) * 1.3, solved: lt > 0.95 ? 1 : 0 }} paper={{ txt: "RESOLVIDO", k: smooth(lt, 0.3, 1.1) }} /><Inventor pos={INV} rotY={0.6} expr="happy" idle={t} armR={-1.3} armL={-0.3} turn={0.4 * Math.sin(t * 6)} />{key([2.4, 2.2, -3], 0.55, [-1, 3, 5])}</> }));
+  add(L[20], (lt) => ({ sky: EXIT, fog: [40, 120], cam: glide(lt, 1.2, [1.25, 2.9, 4.9], [1.25, 2.8, 4.5], [1.25, 1.8, -3.6], [1.25, 1.75, -3.6], 46), node: <><Sala100 t={t} spin={3} maq={{ rot: (1 - smooth(lt, 0.2, 0.9)) * 1.3, solved: lt > 0.95 ? 1 : 0 }} paper={{ txt: "RESOLVIDO", k: smooth(lt, 0.3, 1.1) }} /><Inventor pos={INV} rotY={0.6} expr="happy" idle={t} armR={-1.3} armL={-0.3} turn={0.4 * Math.sin(t * 6)} />{key([2.4, 2.2, -3], 0.55, [-1, 3, 5])}</> }));
   add(W(20, 6), (lt) => ({ sky: MIST, fog: [70, 230], cam: glide(lt, 1.4, [58, 30, 70], [54, 22, 72], [0, 2, 0], [0, 0, 0], 40), node: cubo((1 - smooth(lt, 0.1, 0.6)) * 1.1, (1 - smooth(lt, 0.4, 0.9)) * -0.8) }));
 
   // ---------- 21: a saída dava num parque (a parede sobe) → o inventor ganhou dois ajudantes
@@ -233,7 +233,7 @@ function shotAt(t: number, m: number): Shot {
   for (const s of list) if (t >= s[0]) cur = s;
   return { ...cur[1](t - cur[0]), kind: "3d" } as S3;
 }
-void handLocal; void Mug; void LAURO; void Maquete; void Cuco; void Paper; void CN; void CP;
+void Mug; void LAURO; void Maquete; void Cuco; void Paper; void CN; void CP;
 
 const EndCard: React.FC<{ t: number }> = ({ t }) => (
   <AbsoluteFill style={{ background: "#0e1428", alignItems: "center", justifyContent: "flex-start", paddingTop: 420, opacity: smooth(t, 0, 0.2) }}>

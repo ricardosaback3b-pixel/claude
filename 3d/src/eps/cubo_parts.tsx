@@ -232,7 +232,8 @@ export const paperTex = (txt: string, k: number, col = "#1a8a3a", title = "") =>
   g.strokeStyle = "rgba(90,120,200,0.35)"; g.lineWidth = 2; for (let y = 60; y < 384; y += 44) { g.beginPath(); g.moveTo(0, y); g.lineTo(512, y); g.stroke(); }
   if (title) { g.fillStyle = "#333"; g.font = "700 46px serif"; g.textAlign = "center"; g.fillText(title, 256, 50); }
   const n = Math.round(txt.length * Math.min(1, k));
-  g.fillStyle = col; g.font = "900 96px Montserrat, sans-serif"; g.textAlign = "center"; g.textBaseline = "middle";
+  let fs = 96; g.font = `900 ${fs}px Montserrat, sans-serif`; while (g.measureText(txt).width > 470 && fs > 30) { fs -= 4; g.font = `900 ${fs}px Montserrat, sans-serif`; }
+  g.fillStyle = col; g.textAlign = "center"; g.textBaseline = "middle";
   g.fillText(txt.slice(0, n), 256, 220);
 });
 export const Paper: React.FC<{ p: [number, number, number]; txt: string; k: number; col?: string; title?: string; s?: number }> = ({ p, txt, k, col, title, s = 1 }) => (

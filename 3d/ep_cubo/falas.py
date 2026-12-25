@@ -11,7 +11,7 @@ FALAS = [
  ("teo", "Todos tapam os ouvidos. Menos a Nina: ela canta.", 0.3),                                          # r4b
  ("teo", "As paredes são de aço, e a saída nunca para no lugar.", 0.3),                              # r5
  ("teo", "Portinha trocada leva pra sala da segunda-feira de manhã: o seu Lauro pegou seis horas de fila.", 0.3),  # r6
- ("teo", "A sala da Nina subiu. Abri a portinha de cima.", 0.3),                                     # r7
+ ("teo", "A sala da Nina subiu. Eu abri a portinha de cima.", 0.3),                                     # r7
  ("teo", "Caí na segunda-feira. Na frente de todos.", 0.3),                                         # r8
  ("teo", "Saí faltando um minuto. O cuco tocou.", 0.05),                                            # r9
  ("cuco", "♪", 0.1),

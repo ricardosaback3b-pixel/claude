@@ -1586,14 +1586,14 @@ function passagens(){
 const noAndar=ag=>ag.parent===canalFg();
 function lugar(ag){return (noAndar(ag)?ag.position:ag.userData.seat).clone().setY(1.5);}
 /* quem fecha uma tarefa vai até a sala do Diretor, senta e conta como foi; depois o Diretor manda a cartinha para o próximo */
-function tickReuniao(t){
+function tickReuniao(dt){
   const R=REUNIAO;if(!R)return;const v=byName(R.de),d=byName('Diretor');
   if(!R.conv){
     if(v.parent===canalFg()&&v.userData.state==='lchill'&&v.position.distanceTo(CADEIRA)<.3&&d.userData.state==='seat'&&!v.userData.conv&&!d.userData.conv){
       const r=R.t.last_run,e=R.x.fase&&entryFor(R.x.tipo),pp=proximosPosts()[0],m=minsOf(r);
       R.conv=startConv(v,d,[[v,`Diretor, terminei ${spFmt(r.finished_at).split(' ')[1]}${m?', levou '+m+' min':''} ✔`],[v,e?`Foi "${e.titulo}"`:tvChat()||'Tarefa concluída'],
         [d,pp?`Boa! O próximo post é ${spFmt(new Date(pp.st).toISOString())}`:'Boa! Tudo certo'],[d,`Vou passar pro ${R.x.depois} 📨`]],{secs:4});
-    }else if(t<R.ate)return;
+    }else if((R.falta-=dt)>0)return; // conta o tempo de caminhada, não o do relógio: em celular lento eles andam mais devagar
   }
   if(R.conv&&CONVS.includes(R.conv))return;
   FILA.push([R.t.name+'depois','Diretor',R.x.depois]);REUNIAO=null;refreshStatuses();
@@ -1603,7 +1603,7 @@ function tickCarta(t){
   if(!CARTA){
     if(t<cartaAt)return;cartaAt=t+1;
     const p=FILA.shift()||(!REUNIAO&&passagens().find(p=>!DELIVERED[p[0]]));if(!p)return;DELIVERED[p[0]]=1;
-    if(p[2]==='Diretor'){REUNIAO={de:p[1],x:p[3],t:p[4],ate:t+240};refreshStatuses();return;}
+    if(p[2]==='Diretor'){REUNIAO={de:p[1],x:p[3],t:p[4],falta:180};refreshStatuses();return;}
     const de=byName(p[1]),pra=byName(p[2]);if(!de||!pra)return;
     const A=lugar(de),B=lugar(pra),pts=[A];if(p[1]==='Diretor'||p[2]==='Diretor')pts.push(PORTA);else pts.push(A.clone().lerp(B,.5).setY(2.9));pts.push(B);
     const s=new THREE.Sprite(CARTA_MAT);s.scale.set(1.1,.76,1);s.renderOrder=11;canalFg().add(s);
@@ -1657,7 +1657,7 @@ function updateAgents(dt,t){
     if(u.bubble){if(u.bubble.parent!==ag.parent)ag.parent.add(u.bubble);u.bubble.position.set(ag.position.x,(u.pose==='type'||u.pose==='sofa')?2.75:3.05,ag.position.z);u.bubble.visible=(ag.parent.visible&&mode!=='predio')||ag.parent===CAB.g;
       if(clock.elapsedTime>u.bubbleUntil){u.bubble.parent&&u.bubble.parent.remove(u.bubble);u.bubble.material.map.dispose();u.bubble=null;}}
   }
-  if(!firstPass){socialTick(t,dt);tickConvs(t);tickReuniao(t);tickCarta(t);}
+  if(!firstPass){socialTick(t,dt);tickConvs(t);tickReuniao(dt);tickCarta(t);}
   firstPass=false;
 }
 /* ================= MONITORES COM DADOS REAIS ================= */

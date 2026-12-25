@@ -72,7 +72,15 @@ export const LIMITES = [40, 40, 40, 10, 20, 200]; // de, para, grupo, data, valo
 export function decodificar(texto) {
   try {
     const bin = atob(texto.replace(/-/g, '+').replace(/_/g, '/'));
-    const d = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))));
+    return conferir(new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))));
+  } catch {
+    return null;
+  }
+}
+
+export function conferir(json) {
+  try {
+    const d = JSON.parse(json);
     const ok = Array.isArray(d) && d.length === 6 && d[0] && d[1]
       && d.every((v, i) => typeof v === 'string' && v.length <= LIMITES[i]);
     if (!ok) return null;

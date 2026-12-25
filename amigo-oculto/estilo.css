@@ -23,6 +23,9 @@ a{color:inherit;text-underline-offset:3px}
 .feitos h2{font-size:1.1875rem}
 .feitos ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .feitos .leve{margin:0;overflow-wrap:anywhere}
+.resultado .apagar{color:inherit;margin:0;padding:10px 0;min-height:44px}
+.resultado .erro{background:var(--papel);padding:12px 14px;margin-top:8px}
+[inert]{opacity:.55}
 .outro a{display:inline-block;padding:12px 0}
 
 /* folha arrancada do caderno: furos em cima, margem vermelha à esquerda */

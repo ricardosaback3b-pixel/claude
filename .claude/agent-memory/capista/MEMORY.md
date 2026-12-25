@@ -16,3 +16,4 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - 01/12/2026 · Capa da estreia ficou cortada na grade do perfil. → Tudo na faixa central; conferir em 270x360.
 - 20/12/2026 · O EM BREVE tinha nome diferente do vídeo e o Téo antigo. → Nome da série em tudo e cena real da parte anterior.
 - 24/12/2026 · Capa da parte final: cartaz3d.py capa com --parte "3/3" já escreve "PARTE 3 · FINAL" sozinho. → Usar N/N na última parte, sem mexer na ferramenta.
+- 25/12/2026 · Capa de vídeo único no molde do Huss: não havia script; criei 3d/ep_cubo/capa.py (Montserrat peso 900, caixa #161747). Caixa até y 1672 encostava no corte 270x360. → Reusar o script; caixa termina em y 1640.

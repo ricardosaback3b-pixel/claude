@@ -3,3 +3,4 @@
 - 25/12 15:55 · roteirista · 3d/historias/cubo-das-salas.md (208 palavras, ~65 s; Nina, inventor e seu Lauro novos) · nota que deu à ideia 8/10 · sem volta
 - 25/12 16:10 · sonoplasta · 3d/ep_cubo/, src/eps/cubo_timing.json, cubo_amp.json, out/cubo_final.wav (69,3 s, -14,0 LUFS; gancho ElevenLabs 71 créditos; cuco original 3d/audio/cubo-cuco.wav; vozes nina/inventor registradas) · nota que deu ao roteiro 8,5/10 · sem volta
 - 25/12 16:23 · produtor-3d · videos/teo3d/cubo-das-salas.mp4 (42 planos, 69,3 s; src/eps/Cubo.tsx + cubo_parts.tsx; elenco Nina/inventor/seu Lauro) · nota que deu ao som 8/10 · sem volta · leves: mão da Nina pequena no 1º quadro, carimbo LIBERADO pouco visível
+- 25/12 16:26 · capista · videos/teo3d/cubo-das-salas-capa.jpg + -legenda.txt (3d/ep_cubo/capa.py) · nota que deu ao vídeo 8/10 · sem volta · leves: 37,5 s '♪ = MAPA' fonte serifada sob o contador; 47 s chave cortada sem o inventor

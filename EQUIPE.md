@@ -22,7 +22,7 @@ Dono, 23/12/2026: "Faça o que acha melhor para viralizar. O agente certo tem to
 | Fábrica 3 · Controle de qualidade | revisor | quem errou, só se der nota abaixo de 7 | o da ficha |
 | Fábrica 4 · Publicar e as outras "Publicar" | publicador | ninguém | – |
 | Conto · Produzir | diretor | roteirista → produtor-2d → revisor | conto |
-| Téo 3D · Produzir | diretor | roteirista → sonoplasta → produtor-3d → capista → revisor | teo3d (ou heroi) |
+| Téo 3D · Produzir | diretor | reunião de pauta (seção 3b) → roteirista → sonoplasta → produtor-3d → capista → revisor | teo3d (ou heroi) |
 | Téo Explica · Produzir | diretor | igual ao Téo 3D; ver "Modo enxuto" | explica |
 | Vlog do Prédio | diretor até aprovar; depois publicador | igual ao Téo 3D; ver "Modo enxuto" | vlog |
 | Responder comentários | comentarios | ninguém | – |
@@ -49,6 +49,22 @@ Ferramenta Agent, subagent_type com o nome do agente. Se o nome não aparecer na
 - "Rode python3 tools/regras.py <agente> <formato> e leia até o fim o arquivo que ele indicar. Dê nota ao que recebeu, faça a sua parte, não publique e não mexa em tarefas. Responda em até 150 palavras."
 Téo 3D: a história de hoje é a de `titulo_por_data[hoje]` e `serie_especial`; `historia_atual` só vale se não houver. Roteiro que já está pronto e travado: o roteirista só confere e ajusta palavra.
 Um por vez, run_in_background false. Foi para segundo plano mesmo assim? Espere com sleep de até 4 min. Nunca encerre com agente trabalhando. Render demorado: quem renderiza espera; o diretor não fica perguntando.
+
+## 3b. Reunião de pauta do Téo 3D (dono, 24/12/2026)
+Antes de cada roteiro novo do Téo 3D, a ideia é discutida de verdade: cada um lê o que os outros disseram e responde. É UMA rodada, conduzida pelo diretor, em `fabrica/<data>/2152-reuniao.md`.
+
+**Não faça** se esse arquivo já tiver "DECISÃO" (use a decisão), se o roteiro já estiver pronto e travado, ou se o nível em `creditos.json` for vermelho.
+
+1. **Estrategista** apresenta a ideia do dia (até 120 palavras): regra, o que o Téo pode perder, 1º quadro, virada, final e o ponto mais fraco dela.
+2. **Analista** lê o arquivo e aponta de 1 a 3 riscos (até 120 palavras), cada um com número e fonte de `APRENDIZADOS.md`. Sem número, escreve "palpite". Não busca dados novos.
+3. **Roteirista** responde a cada risco (até 150 palavras): aceita e muda, ou recusa e diz por quê. Fecha com as 3 primeiras frases. É o MESMO agente que depois escreve o roteiro (SendMessage), para não começar do zero.
+4. **Diretor** escreve "DECISÃO": o que fica, o que muda e quem convenceu quem. O roteiro obedece a ela.
+
+- Cada fala vai para o arquivo com o nome de quem falou, sem o diretor reescrever. Concordar só por educação não vale: "sem risco" precisa de prova.
+- A reunião melhora a história; não troca título, data, elenco nem história que já saíram em cartaz. Se a ideia não tiver conserto, o diretor escolhe a próxima da fila só se o cartaz ainda não saiu.
+- Para gastar pouco, na reunião o estrategista e o analista leem só o próprio manual, o próprio caderno, a ideia do dia e as seções "O que funciona" e "O que não funciona" de `APRENDIZADOS.md`; não rodam o `tools/regras.py`. O roteirista roda, porque vai escrever em seguida.
+- Nível amarelo: sem o estrategista; o diretor cola a ideia da fila e começa no passo 2.
+- Passou de 25 minutos ou um agente falhou: o diretor decide com o que houver e segue. A reunião nunca atrasa o post.
 
 ## 4. As notas
 Quem recebe avalia ANTES de usar. Cinco perguntas, 0 a 2 cada. 2 só com prova (o segundo, o quadro, a frase). Na dúvida, a nota menor.

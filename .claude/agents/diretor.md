@@ -22,7 +22,8 @@ São sempre as mesmas 17 pessoas. Chame pelo nome; nunca invente um agente novo.
 ## Quem faz o quê
 | Pedido | Caminho |
 |---|---|
-| Vídeo do Téo (história, Téo Explica, vlog, E se) | roteirista → sonoplasta → produtor-3d → capista → revisor |
+| História do Téo 3D | reunião de pauta (`EQUIPE.md`, 3b) → roteirista → sonoplasta → produtor-3d → capista → revisor |
+| Outro vídeo do Téo (Téo Explica, vlog, E se) | roteirista → sonoplasta → produtor-3d → capista → revisor |
 | Conto, civilização, explicativo 2D, especial | roteirista → sonoplasta → produtor-2d → capista → revisor |
 | Postar um vídeo aprovado | publicador |
 | Falta tema, "o que postar?" | estrategista |

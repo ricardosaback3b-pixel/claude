@@ -320,6 +320,14 @@
    "parte": 5,
    "media_id": "18176296696463695",
    "obs": "final; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-24T17:52:00-03:00",
+   "slug": "e-se-buraco-ate-o-outro-lado",
+   "parte": 1,
+   "media_id": "18122694017584124",
+   "tipo": "e_se",
+   "obs": "teste: E se com o Téo (Modelo 2); registrado pelo Fechamento"
   }
  ],
  "ultimo_estilo": "cartela",

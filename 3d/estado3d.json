@@ -727,12 +727,14 @@
    "media_id": "17964758730260446",
    "postado_em": "2026-12-24T21:55:00-03:00",
    "tiktok": {
-    "id": null,
+    "id": "7723040941723913492",
     "metricool_id": 485010208,
-    "status": "agendado",
+    "status": "publicado",
     "privacidade": "publico",
     "postado_em": "2026-12-24T22:01:00-03:00",
-    "video": "videos/teo3d/toque-de-silencio-p3-tiktok.mp4"
+    "video": "videos/teo3d/toque-de-silencio-p3-tiktok.mp4",
+    "url": "https://www.tiktok.com/@mundo.em.historias1/video/7723040941723913492",
+    "obs": "fechamento 24/12: confirmado publicado pelo Metricool"
    },
    "youtube": {
     "status": "pendente",
@@ -1340,7 +1342,11 @@
    "publicado_em": "2026-12-24T14:04-03:00",
    "tiktok": {
     "metricool_id": 481825024,
-    "status": "PUBLISHING"
+    "status": "publicado",
+    "id": "7722919292378860821",
+    "privacidade": "publico",
+    "url": "https://www.tiktok.com/@mundo.em.historias1/video/7722919292378860821",
+    "obs": "fechamento 24/12: confirmado publicado pelo Metricool"
    }
   },
   {

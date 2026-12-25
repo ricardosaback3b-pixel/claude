@@ -11,7 +11,7 @@ Vale para todos os kits de `skills/` (zach-d-films, minecraft, low-poly, kurzges
 
 Legenda: ✅ funcionou NA CONTA nesta categoria · ❌ não funcionou nesta categoria · ⚖️ neutro ou misto · 🧪 sem dado ainda nesta categoria (vem de referência ou de outra categoria: usar como TESTE e medir) · — não se aplica.
 Regra de uso: aplique os ✅ da categoria; nunca use os ❌ dela; no máximo 2 itens 🧪 por vídeo, registrados na ficha em "testes" para a análise da noite medir. Um ✅ de uma categoria NÃO vale automaticamente para outra: lá ele é 🧪 até ter dado.
-Dados até 23/12/2026, 23:23 (APRENDIZADOS.md; Windsor com leituras pausadas desde 21/12: reels do Instagram pelo Metricool até 22/12; TikTok do Metricool parado em 21/12). A análise da noite atualiza esta tabela por categoria.
+Dados até 24/12/2026, 23:23 (APRENDIZADOS.md; Windsor com leituras pausadas desde 21/12: reels do Instagram pelo Metricool até 23/12; TikTok do Metricool parado em 21/12). A análise da noite atualiza esta tabela por categoria.
 
 | Técnica | Téo 3D (história) | Séries 2D (partes) | Conto | Civilização 2D | E se / Explicativo 2D / Especial | Téo Explica |
 |---|---|---|---|---|---|---|
@@ -20,9 +20,9 @@ Dados até 23/12/2026, 23:23 (APRENDIZADOS.md; Windsor com leituras pausadas des
 | Gancho de 2 frases / 3 s+ | 🧪 | ❌ (Apagão P2: pulo 63%, o pior) | 🧪 | 🧪 | 🧪 | 🧪 |
 | Bordão/som-assinatura em 0,0 s | ⚖️ (HUSS!: menor pulo, 20,8%, mas tempo médio 42 s; Poço 24h: pulo 27,7%, 316 views, sem ganho) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
 | Tema leve x poderes | ⚖️ (rendem igual; a premissa + Téo é o que segura) | — | ✅ leve | — | — | — |
-| Duração acima de ~105 s | ❌ (não aumenta o tempo assistido; teto ~60 s) | — | ⚖️ (conto de ~96 s foi bem) | 🧪 | — | ⚖️ (elevador 144 s: 125 views, 9% assistido, n=1) |
+| Duração acima de ~105 s | ❌ (não aumenta o tempo assistido; teto ~60 s) | — | ⚖️ (A Festa ~96 s 665 x Piano 110 s 188 e Bilhetes 89 s 117, pulo 50,9%: os 2 contos mais recentes caíram com e sem duração longa; n=4, não é só a duração) | 🧪 | — | ⚖️ (elevador 144 s: 125 views, 9% assistido, n=1) |
 | Vídeo curto de ~55–70 s | ✅ n=4 (Cidade P1 65 s: 1.538, 76% assistido; P2 66 s: 1.367, 66%; P3 58 s: 864, 89%; Toque P1 57,7 s: 1.716 (24h+), pulo 23,5% x 45–55% dos de 100–130 s) | — | — | — | — | ⚖️ (avião 51 s: 252, 37% assistido; airbag 47,8 s: 137, pulo 42,6%, 19% assistido — curto não basta) |
-| Série curta do Téo (Parte N/3, um dia após o outro) | ⚖️ (P1 1.542 → P2 1.371 → P3 864: queda de 44% até a final, contra ~85% das séries 2D; Toque de Silêncio P1 1.716 → P2 762 (−56%, pulo 30,4%, 48% de 63,3 s); a queda P1→P2 varia de −11% a −56%; P3 (24/12) a medir) | — | — | — | — | — |
+| Série curta do Téo (Parte N/3, um dia após o outro) | ⚖️ (P1 1.542 → P2 1.371 → P3 864: queda de 44% até a final, contra ~85% das séries 2D; Toque de Silêncio P1 1.716 → P2 809 com ~48h (−53%, pulo 30,3%, 47% de 63,3 s); a queda P1→P2 varia de −11% a −56%; P3 (publicada 24/12) a medir em 26/12) | — | — | — | — | — |
 | Modelo 2 (filme tenso, luz de cinema, CharR6) | ⚖️ (Toque P1 1.716 e Trem 1.505 na mediana ou acima x Poço 322 → depende da história, n=3) | — | — | — | — | — |
 | Mundo que não faz sentido / furo óbvio sem resposta | ❌ (Poço da Luz 322 x Trem 1.505 no mesmo Modelo 2) | 🧪 | — | ❌ (regra criada por isso) | — | — |
 | Pergunta no meio do vídeo | ⚖️ (Poço 24h: pulo 27,7%, 0 comentários, n=1) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |

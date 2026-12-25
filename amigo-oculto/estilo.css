@@ -4,7 +4,7 @@
 *{box-sizing:border-box;margin:0}
 [hidden]{display:none!important}
 body{background:var(--vinho);color:var(--papel);font:400 1.0625rem/1.5 Figtree,system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
-h1,.nome,.mistura,.forte{font-family:Bagel,Figtree,sans-serif;font-weight:400}
+h1,.nome,.forte{font-family:Bagel,Figtree,sans-serif;font-weight:400}
 h1{font-size:clamp(4rem,21vw,7.5rem);line-height:1.02;color:var(--mel)}
 a{color:inherit;text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--verde);outline-offset:2px}
@@ -57,7 +57,7 @@ button:active,.zap:active{transform:scale(.97)}
 .placar{font-weight:700}
 .erro{color:#a50f26;font-weight:600;margin-top:24px}
 .erro:empty{display:none}
-.mistura{font-size:clamp(2.25rem,11vw,4rem);line-height:1.1;text-align:center;padding:56px 0;overflow-wrap:anywhere;color:var(--vinho)}
+.roleta{display:block;width:min(100%,400px);aspect-ratio:1;margin:18px auto 6px}
 
 .ajuda{max-width:36em}
 .ajuda h2{font-size:1.375rem;margin-bottom:8px}
@@ -88,6 +88,11 @@ dd{font-weight:600;overflow-wrap:anywhere}
 .legal h1{font-size:clamp(2.5rem,10vw,4rem)}
 .legal h2{font-size:1.25rem;margin:26px 0 6px}
 .legal ul{padding-left:1.2em}
+
+.assinatura{display:flex;align-items:flex-end;justify-content:center;gap:10px;margin-bottom:8px}
+.ricochete{width:150px;overflow:visible}
+.ricochete .bola{animation:quique 1.6s linear .4s backwards}
+@keyframes quique{0%{transform:translate(386.9px,-39.9px)}19%{transform:translate(304.2px,-14.1px)}32%{transform:translate(251.3px,-43.9px)}45%{transform:translate(198.4px,-23.0px)}58%{transform:translate(142.8px,-43.9px)}73%{transform:translate(91.3px,1.4px)}86%{transform:translate(48.6px,-39.9px)}100%{transform:translate(0.0px,0.0px)}}
 
 @media (min-width:560px){
   .papel{padding:32px}

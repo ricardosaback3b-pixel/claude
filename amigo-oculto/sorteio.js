@@ -82,12 +82,3 @@ export function decodificar(texto) {
     return null;
   }
 }
-
-// '' = sem número (o WhatsApp deixa escolher o contato); null = número inválido.
-export function telefone(texto) {
-  const n = texto.replace(/\D/g, '').replace(/^0+/, '');
-  if (!n) return '';
-  if (texto.trim().startsWith('+')) return n.length >= 8 && n.length <= 15 ? n : null;
-  if (n.length === 10 || n.length === 11) return '55' + n;
-  return n.startsWith('55') && (n.length === 12 || n.length === 13) ? n : null;
-}

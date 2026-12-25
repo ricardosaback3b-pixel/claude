@@ -1,4 +1,4 @@
-import { montarPesos, sortear, codificar, decodificar, telefone } from './sorteio.js';
+import { montarPesos, sortear, codificar, decodificar } from './sorteio.js';
 
 const $ = (id) => document.getElementById(id);
 const CHAVE = 'amigo-oculto';
@@ -14,7 +14,7 @@ function el(tag, props = {}, ...filhos) {
 const rotulo = (n, texto) => (n.setAttribute('aria-label', texto), n);
 
 // ---------- estado, guardado só neste aparelho ----------
-const novo = () => ({ prox: 3, pessoas: [0, 1, 2].map((id) => ({ id, nome: '', fone: '' })), regras: [], grupo: '', data: '', valor: '', recado: '', links: null });
+const novo = () => ({ prox: 3, pessoas: [0, 1, 2].map((id) => ({ id, nome: '' })), regras: [], grupo: '', data: '', valor: '', recado: '', links: null });
 let est = novo();
 try {
   est = JSON.parse(localStorage.getItem(CHAVE)) || est;
@@ -34,8 +34,6 @@ function desenharPessoas() {
       if (i + 1 < est.pessoas.length) $('pessoas').querySelectorAll('.nome-p')[i + 1].focus();
       else adicionar();
     };
-    const fone = rotulo(el('input', { className: 'fone', type: 'tel', value: p.fone, maxLength: 20, placeholder: 'DDD + WhatsApp', autocomplete: 'off' }), `WhatsApp da pessoa ${i + 1}, opcional`);
-    fone.oninput = () => { p.fone = fone.value; salvar(); };
     const tirar = rotulo(el('button', { type: 'button', className: 'tirar', textContent: '×' }), `Remover pessoa ${i + 1}`);
     tirar.onclick = () => {
       est.pessoas.splice(i, 1);
@@ -43,14 +41,14 @@ function desenharPessoas() {
       mudou();
       ($('pessoas').querySelectorAll('.nome-p')[Math.max(0, i - 1)] || $('mais')).focus();
     };
-    return el('li', { className: 'pessoa' }, nome, fone, tirar);
+    return el('li', { className: 'pessoa' }, nome, tirar);
   }));
   $('mais').disabled = est.pessoas.length >= MAX;
 }
 
 function adicionar() {
   if (est.pessoas.length >= MAX) return;
-  est.pessoas.push({ id: est.prox++, nome: '', fone: '' });
+  est.pessoas.push({ id: est.prox++, nome: '' });
   mudou();
   $('pessoas').lastElementChild.querySelector('input').focus();
 }
@@ -117,15 +115,12 @@ $('form').onsubmit = (e) => {
   $('form').querySelectorAll('[aria-invalid]').forEach((n) => n.removeAttribute('aria-invalid'));
 
   const nomes = [...$('pessoas').querySelectorAll('.nome-p')];
-  const fones = [...$('pessoas').querySelectorAll('.fone')];
   const vistos = new Set();
   for (const [i, p] of est.pessoas.entries()) {
     const n = p.nome.trim().toLowerCase();
-    if (!n && !p.fone.trim()) continue;
-    if (!n) return falhar(`Falta o nome da pessoa ${i + 1}.`, nomes[i]);
+    if (!n) continue;
     if (vistos.has(n)) return falhar(`Há dois nomes iguais: ${p.nome.trim()}. Use um apelido ou sobrenome para diferenciar.`, nomes[i]);
     vistos.add(n);
-    if (telefone(p.fone) === null) return falhar(`O WhatsApp de ${p.nome.trim()} parece incompleto. Use DDD e número.`, fones[i]);
   }
   const pessoas = est.pessoas.filter((p) => p.nome.trim());
   if (pessoas.length < 3) return falhar('Coloque pelo menos 3 pessoas para sortear.', nomes.find((n) => !n.value.trim()) || $('mais'));
@@ -138,7 +133,6 @@ $('form').onsubmit = (e) => {
 
   est.links = pessoas.map((p, i) => ({
     nome: p.nome.trim(),
-    fone: telefone(p.fone),
     enviado: false,
     codigo: codificar([p.nome.trim(), pessoas[tirou[i]].nome.trim(), ...CAMPOS.map((c) => est[c].trim())]),
   }));
@@ -155,7 +149,7 @@ function desenharLinks() {
     const url = `${base}#${l.codigo}`;
     const grupo = est.grupo.trim();
     const msg = `Oi, ${l.nome}! O sorteio do amigo oculto${grupo ? ` (${grupo})` : ''} saiu. Abra seu link secreto para ver quem você tirou:\n\n${url}\n\nNão encaminhe para ninguém!`;
-    const zap = rotulo(el('a', { className: 'zap', target: '_blank', rel: 'noopener noreferrer', textContent: l.enviado ? 'Enviar de novo' : 'Enviar no WhatsApp', href: `https://wa.me/${l.fone}?text=${encodeURIComponent(msg)}` }), `Enviar no WhatsApp o link de ${l.nome}`);
+    const zap = rotulo(el('a', { className: 'zap', target: '_blank', rel: 'noopener noreferrer', textContent: l.enviado ? 'Enviar de novo' : 'Enviar no WhatsApp', href: `https://wa.me/?text=${encodeURIComponent(msg)}` }), `Enviar no WhatsApp o link de ${l.nome}`);
     const marcar = () => { l.enviado = true; salvar(); li.classList.add('enviado'); selo.textContent = 'Enviado'; zap.textContent = 'Enviar de novo'; placar(); };
     zap.onclick = () => setTimeout(marcar);
     const copiar = rotulo(el('button', { type: 'button', className: 'leve', textContent: 'Copiar link' }), `Copiar o link de ${l.nome}`);

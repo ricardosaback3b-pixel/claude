@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { montarPesos, sortear, codificar, decodificar, telefone } from './sorteio.js';
+import { montarPesos, sortear, codificar, decodificar } from './sorteio.js';
 
 const gente = (n) => Array.from({ length: n }, (_, id) => ({ id }));
 const valido = (t, pesos) => new Set(t).size === pesos.length && t.every((j, i) => pesos[i][j] > 0);
@@ -35,8 +35,4 @@ const d = ['João', 'Conceição 🎁', 'Família', '2026-12-31', '50', 'Olá'];
 assert.equal(decodificar(codificar(d)).para, d[1]);
 for (const ruim of ['', 'abc', '%%%', codificar({}), codificar(['a']), codificar(['a', 'b', '', '', '', 'x'.repeat(201)])]) assert.equal(decodificar(ruim), null);
 
-assert.equal(telefone('(11) 98765-4321'), '5511987654321');
-assert.equal(telefone('+351 912 345 678'), '351912345678');
-assert.equal(telefone(''), '');
-assert.equal(telefone('9876'), null);
 console.log('ok');

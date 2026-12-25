@@ -22,8 +22,6 @@ a{color:inherit;text-underline-offset:3px}
 .tiras:empty{display:none}
 .tiras li{display:grid;gap:8px;align-items:center;padding:12px 0;border-bottom:2px dashed var(--corte)}
 .pessoa{grid-template-columns:1fr 44px}
-.pessoa .fone{grid-column:1}
-.pessoa .tirar{grid-column:2;grid-row:1}
 .regra{grid-template-columns:1fr 44px}
 .regra>*{grid-column:1}
 .regra .tirar{grid-column:2;grid-row:1}
@@ -99,9 +97,6 @@ dd{font-weight:600;overflow-wrap:anywhere}
 
 @media (min-width:560px){
   .papel{padding:32px}
-  .pessoa{grid-template-columns:1fr 190px 44px}
-  .pessoa .fone{grid-column:2}
-  .pessoa .tirar{grid-column:3}
   .campos{grid-template-columns:2fr 1fr 1fr}
   .largo{grid-column:1/-1}
 }

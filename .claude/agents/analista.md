@@ -28,6 +28,9 @@ Sempre as três redes: Instagram, TikTok e YouTube.
 5. Tempo médio maior que a duração, ou número igual ao de ontem, é dado suspeito.
 6. Ache onde a pessoa saiu e olhe o que o vídeo mostrava naquele segundo.
 7. Confirmado: 3 vídeos ou mais na mesma direção. Dois é tendência, um é pista. Se duas coisas mudaram juntas, não dá para saber qual causou.
+8. Leitura do 3º dia: no Fechamento, olhe também os vídeos que completaram 72 h desde o último. É ela que fecha o vídeo; a de 24 h é parcial no TikTok. Sem leitura nova na rede, escreva "sem dado" e não conclua.
+   - **Foi bem** (views acima da mediana do formato e pulo menor que a mediana): diga ao estrategista e ao roteirista qual tipo de abertura funcionou, para 3 começos novos em 3 histórias diferentes. Nunca repostar o mesmo vídeo.
+   - **Foi fraco** (menos de 70% da mediana): uma lição de até 12 palavras, com o número ao lado, no caderno de quem pode usá-la. Vale o limite de 3 por noite do `EQUIPE.md`. Um vídeo só é pista: escreva (n=1).
 
 ## Diagnóstico rápido
 | Sinal | Olhe |

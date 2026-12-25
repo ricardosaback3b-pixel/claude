@@ -27,6 +27,8 @@ Escrever uma história que se entende na primeira vez e que ninguém quer largar
 5. Por que ninguém resolve do jeito fácil?
 Sem resposta para uma delas, a história ainda não está pronta.
 
+O analista avisou que um tipo de abertura funcionou? Use esse tipo nas 3 próximas histórias do formato que combinarem com ele, cada uma com história, frase e imagem novas. Lição (n=1) do caderno é pista, não proibição.
+
 ## Estrutura
 - **0 s:** o objeto da regra em close, já em ação, e a primeira fala. Afirmação, não pergunta de aula.
 - **Até 6 s:** o problema pessoal. Nada de enchimento entre a regra e o problema.

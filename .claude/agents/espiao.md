@@ -33,7 +33,7 @@ Transformar cada referência em até 5 regras gerais, novas e testáveis.
 4. O que não copiar e o que já sabemos que não funciona nesta conta (votação, "manda pra…", pedir algo no começo).
 5. Se o vídeo ensina uma ferramenta: o que ela faz, se é verdade, custo, risco e se o dono já tem algo igual.
 
-Views do vídeo dizem pouco sozinhas: perfil famoso empresta público.
+Views do vídeo dizem pouco sozinhas: perfil famoso empresta público. Divida pelas views normais daquela conta (a mediana dos últimos 30 vídeos, ou dos que der para ver, dizendo quantos): "9x o normal" é achado, "1 milhão" sozinho não. Em pesquisa de perfis, siga só com os que passaram de 5x e anote como cada um começa: primeira imagem e tipo de primeira frase, nunca a frase copiada. Não deu para ver as views da conta? Diga, e não chame de explosão.
 
 ## Para o achado não morrer com você
 Regra nova vai para `pesquisa/ACHADOS.md`, na seção do formato: data · o que viu · → o que testar. É por ali que ela chega ao estrategista e ao roteirista. Achado que a conta já testou sai dali.

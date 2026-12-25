@@ -1,0 +1,2 @@
+- 24/12 21:55 · estrategista (Fábrica 1) · tema do especial em blocos com o Téo: Grande Pirâmide (payoff "água."), 9 buscas/leituras, fatos com 2 fontes · ficha fabrica/2026-12-25/1152.json
+- 24/12 22:00 · roteirista · pré-roteiro 16 planos, 124 palavras, ~45 s · nota da ideia 7/10 (ponto fraco: "água" é teoria conhecida e nada pessoal em jogo; compensar com o trenó travando/deslizando e a barra de força caindo a 50%) · estrategista tirou "80 t" e "900 km" (1 fonte só) · sem volta

@@ -57,7 +57,10 @@ button:active,.zap:active{transform:scale(.97)}
 .placar{font-weight:700}
 .erro{color:#a50f26;font-weight:600;margin-top:24px}
 .erro:empty{display:none}
-.roleta{display:block;width:min(100%,400px);aspect-ratio:1;margin:18px auto 6px}
+.sorteando{width:min(60%,210px);margin:36px auto 24px}
+.sorteando .caixa path:first-child{fill:var(--vinho)}
+.sorteando rect{fill:#a3283a}
+.sorteando svg{display:block;width:100%;overflow:visible;animation:chama .9s ease-in-out infinite;transform-origin:50% 100%}
 
 .ajuda{max-width:36em}
 .ajuda h2{font-size:1.375rem;margin-bottom:8px}

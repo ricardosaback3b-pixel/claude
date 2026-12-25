@@ -1,4 +1,4 @@
-import { montarPesos, sortear, codificar, decodificar, telefone, aleatorio, embaralhar } from './sorteio.js';
+import { montarPesos, sortear, codificar, decodificar, telefone } from './sorteio.js';
 
 const $ = (id) => document.getElementById(id);
 const CHAVE = 'amigo-oculto';
@@ -144,7 +144,7 @@ $('form').onsubmit = (e) => {
   }));
   salvar();
   mostrarOrganizar();
-  misturar(pessoas.map((p) => p.nome.trim()));
+  suspense();
 };
 
 // ---------- links ----------
@@ -177,9 +177,10 @@ const placar = () => {
   $('placar').textContent = n === est.links.length ? 'Todos os links foram enviados.' : `${n} de ${est.links.length} enviados`;
 };
 
-function misturar(nomes) {
+// Nenhum nome aparece aqui, para ninguém achar que viu o resultado.
+function suspense() {
   const fim = () => {
-    $('roleta').hidden = true;
+    $('sorteando').hidden = true;
     $('entregas').hidden = false;
     $('titulo-resultado').textContent = 'Sorteio feito!';
     $('titulo-resultado').focus({ preventScroll: true });
@@ -187,89 +188,10 @@ function misturar(nomes) {
   $('resultado').scrollIntoView({ block: 'start' });
   if (calmo) return fim();
   $('entregas').hidden = true;
-  $('roleta').hidden = false;
+  $('sorteando').replaceChildren($('presente').firstElementChild.cloneNode(true));
+  $('sorteando').hidden = false;
   $('titulo-resultado').textContent = 'Sorteando…';
-  girar(embaralhar(nomes));
-  setTimeout(fim, DURACAO);
-}
-
-// A roleta é só o show: o resultado já saiu antes e nunca aparece aqui.
-const DURACAO = 3600;
-function girar(nomes) {
-  const tela = $('roleta');
-  const lado = tela.clientWidth;
-  const dpr = devicePixelRatio || 1;
-  tela.width = tela.height = lado * dpr;
-  const c = tela.getContext('2d');
-  c.scale(dpr, dpr);
-  c.translate(lado / 2, lado / 2);
-  c.textAlign = 'right';
-  c.textBaseline = 'middle';
-  const R = lado / 2 - 4;
-  const bola = lado / 26;
-  const fatia = (2 * Math.PI) / nomes.length;
-  const letra = Math.max(9, Math.min(19, R * fatia * 0.55));
-  c.font = `${letra}px Bagel, sans-serif`;
-  const textos = nomes.map((n) => {
-    let t = n;
-    while (t && c.measureText(t).width > R * 0.62) t = t.slice(0, -1);
-    return t;
-  });
-  const cores = ['#7a1220', '#1f6b4a', '#b0402f'];
-  const cor = (i) => cores[i === nomes.length - 1 && nomes.length % 3 === 1 ? 1 : i % 3];
-  const batida = Array(nomes.length).fill(-1e9);
-  const rumo = aleatorio() * 2 * Math.PI;
-  let [x, y] = [0, 0];
-  let [vx, vy] = [Math.cos(rumo), Math.sin(rumo)];
-  const rastro = [];
-  const inicio = performance.now();
-  let antes = inicio;
-
-  const quadro = (agora) => {
-    const t = Math.min(1, (agora - inicio) / DURACAO);
-    const giro = 14 * (1 - (1 - t) ** 3);
-    const passo = (Math.min(40, agora - antes) / 1000) * lado * (2.6 - 1.9 * t);
-    antes = agora;
-    x += vx * passo;
-    y += vy * passo;
-    const dist = Math.hypot(x, y);
-    const borda = R - bola;
-    if (dist > borda) {
-      const [nx, ny] = [x / dist, y / dist];
-      [x, y] = [nx * borda, ny * borda];
-      // Volta para dentro com um desvio sorteado, para o caminho nunca se repetir.
-      const volta = Math.atan2(-ny, -nx) + (aleatorio() - 0.5) * 1.7;
-      [vx, vy] = [Math.cos(volta), Math.sin(volta)];
-      const ang = (Math.atan2(ny, nx) - giro) % (2 * Math.PI);
-      batida[Math.floor(((ang + 2 * Math.PI) % (2 * Math.PI)) / fatia) % nomes.length] = agora;
-    }
-    rastro.push([x, y]);
-    if (rastro.length > 14) rastro.shift();
-
-    c.clearRect(-lado, -lado, 2 * lado, 2 * lado);
-    textos.forEach((nome, i) => {
-      const acesa = agora - batida[i] < 260;
-      c.save();
-      c.rotate(giro + i * fatia);
-      c.beginPath();
-      c.moveTo(0, 0);
-      c.arc(0, 0, acesa ? R + 3 : R, 0, fatia);
-      c.fillStyle = acesa ? '#ffb52e' : cor(i);
-      c.fill();
-      c.rotate(fatia / 2);
-      c.fillStyle = acesa ? '#3a0d14' : '#fff4df';
-      c.fillText(nome, R - 12, 0);
-      c.restore();
-    });
-    rastro.forEach(([a, b], i) => {
-      c.beginPath();
-      c.arc(a, b, (bola * (i + 1)) / rastro.length, 0, 2 * Math.PI);
-      c.fillStyle = i === rastro.length - 1 ? '#fffcf5' : `rgb(255 181 46 / ${i / 24})`;
-      c.fill();
-    });
-    if (t < 1 && !tela.hidden) requestAnimationFrame(quadro);
-  };
-  requestAnimationFrame(quadro);
+  setTimeout(fim, 2000);
 }
 
 $('refazer').onclick = () => {

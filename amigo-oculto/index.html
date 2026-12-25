@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorteio de amigo oculto online e grátis, com link no WhatsApp</title>
+<meta name="description" content="Faça o sorteio do amigo oculto (amigo secreto) grátis e sem cadastro. Cada pessoa recebe um link secreto no WhatsApp para ver quem tirou.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#7a1220">
+<link rel="canonical" href="https://ricardosaback3b-pixel.github.io/claude/amigo-oculto/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Amigo Oculto">
+<meta property="og:description" content="Toque para abrir. O sorteio do amigo oculto está aqui.">
+<meta property="og:url" content="https://ricardosaback3b-pixel.github.io/claude/amigo-oculto/">
+<meta property="og:image" content="https://ricardosaback3b-pixel.github.io/claude/amigo-oculto/previa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Presente vermelho e verde com o título Amigo Oculto">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/bagel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Amigo Oculto","url":"https://ricardosaback3b-pixel.github.io/claude/amigo-oculto/","applicationCategory":"UtilitiesApplication","operatingSystem":"Qualquer navegador","inLanguage":"pt-BR","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}
+</script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+
+<main id="organizar" class="palco">
+  <header class="topo">
+    <h1>Amigo<br>Oculto</h1>
+    <p>Sorteie aqui e mande no WhatsApp um link secreto para cada pessoa. É grátis e sem cadastro.</p>
+  </header>
+
+  <form id="form" class="papel" novalidate>
+    <h2>Quem vai participar?</h2>
+    <p class="dica">O WhatsApp é opcional. Sem ele, você escolhe o contato na hora de enviar.</p>
+    <ol id="pessoas" class="tiras"></ol>
+    <button type="button" id="mais" class="leve">Adicionar pessoa</button>
+
+    <h2>Quem deve tirar quem</h2>
+    <p class="dica">Opcional. <strong>Menos chance</strong> ainda pode acontecer, mas é cerca de 4 vezes mais raro. <strong>Não pode</strong> nunca acontece. Só você vê estas escolhas.</p>
+    <ul id="regras" class="tiras"></ul>
+    <button type="button" id="mais-regra" class="leve">Adicionar combinação</button>
+
+    <h2>Detalhes do encontro</h2>
+    <p class="dica">Opcional. Aparecem para todos junto com o nome sorteado.</p>
+    <div class="campos">
+      <label>Nome do grupo <input name="grupo" maxlength="40" autocomplete="off" placeholder="Família Silva"></label>
+      <label>Data <input name="data" type="date"></label>
+      <label>Valor máximo (R$) <input name="valor" maxlength="20" inputmode="decimal" autocomplete="off" placeholder="50"></label>
+      <label class="largo">Recado <textarea name="recado" maxlength="200" rows="2" placeholder="Levar o presente embrulhado e sem nome"></textarea></label>
+    </div>
+
+    <p id="erro" class="erro" role="alert"></p>
+    <button class="forte">Sortear</button>
+    <button type="button" id="limpar" class="texto">Apagar tudo e começar do zero</button>
+  </form>
+
+  <section id="resultado" class="papel" hidden>
+    <h2 tabindex="-1" id="titulo-resultado">Sorteio feito!</h2>
+    <p id="mistura" class="mistura" aria-hidden="true" hidden></p>
+    <div id="entregas">
+      <p class="dica">Envie a cada pessoa o link dela. Os nomes sorteados não aparecem aqui, então não abra o link dos outros.</p>
+      <p id="placar" class="placar" role="status"></p>
+      <ol id="links" class="tiras"></ol>
+      <button type="button" id="refazer" class="leve">Mudar a lista e sortear de novo</button>
+    </div>
+  </section>
+
+  <section class="ajuda">
+    <h2>Como funciona o sorteio</h2>
+    <p>Coloque pelo menos 3 nomes e toque em Sortear. Ninguém tira a si mesmo, e cada link mostra só uma pessoa.</p>
+    <h3>Os dados ficam guardados onde?</h3>
+    <p>Só no seu aparelho, para você não perder o sorteio se fechar a página. O site não tem banco de dados.</p>
+    <h3>Quem organiza consegue espiar?</h3>
+    <p>Consegue, se abrir o link de outra pessoa. O site não mostra os nomes, mas quem envia tem todos os links na mão.</p>
+    <h3>Perdi meu link. E agora?</h3>
+    <p>Peça para quem organizou enviar de novo pelo mesmo aparelho. Não é preciso refazer o sorteio.</p>
+  </section>
+</main>
+
+<main id="abrir" class="palco abrir" hidden>
+  <p id="saudacao" class="saudacao"></p>
+  <h1 id="chamada">Toque no presente</h1>
+  <button type="button" id="presente" class="presente" aria-label="Abrir o presente e ver quem você tirou">
+    <svg viewBox="0 0 240 230" aria-hidden="true">
+      <g class="caixa"><path fill="#fff4df" d="M32 98h176v112a10 10 0 0 1-10 10H42a10 10 0 0 1-10-10z"/><path fill="#1f6b4a" d="M102 98h36v122h-36z"/></g>
+      <g class="tampa"><path fill="none" stroke="#2f8a61" stroke-width="13" stroke-linejoin="round" d="M120 60C96 8 50 12 56 38c4 18 38 22 64 22zm0 0c24-52 70-48 64-22-4 18-38 22-64 22z"/><rect x="20" y="60" width="200" height="42" rx="9" fill="#ffe3b0"/><path fill="#2f8a61" d="M102 60h36v42h-36z"/></g>
+    </svg>
+  </button>
+  <div id="revelado" class="papel revelado" hidden>
+    <p>Você tirou</p>
+    <p id="nome" class="nome" tabindex="-1"></p>
+    <dl id="detalhes"></dl>
+    <p class="dica">Guarde segredo e não encaminhe este link.</p>
+  </div>
+  <p class="rodape-link"><a href="./">Fazer um sorteio para o meu grupo</a></p>
+</main>
+
+<noscript><p class="papel">Este site precisa de JavaScript para fazer o sorteio.</p></noscript>
+<footer><a href="privacidade.html">Privacidade e termos de uso</a></footer>
+</body>
+</html>

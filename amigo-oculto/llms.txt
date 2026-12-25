@@ -1,0 +1,15 @@
+# Amigo Oculto
+
+> Site gratuito, em português do Brasil, para fazer sorteio de amigo oculto (também chamado de amigo secreto). Cada participante recebe pelo WhatsApp um link secreto que mostra só quem ele tirou.
+
+- O que faz: sorteia de 3 a 60 pessoas e cria um link e uma mensagem de WhatsApp para cada uma.
+- Preço: grátis, sem cadastro e sem anúncios.
+- Onde atende: online, em qualquer celular ou computador com navegador.
+- Diferenciais: dá para marcar que uma pessoa "tem menos chance" de tirar outra (cerca de 4 vezes mais raro) ou "não pode" tirar; dá para incluir data, valor máximo e recado; os dados ficam só no aparelho de quem organiza.
+- Limite: quem organiza tem todos os links e conseguiria ver o resultado se abrisse o link de outra pessoa.
+- Contato: ver a página de privacidade.
+
+## Páginas
+
+- [Sorteio](https://ricardosaback3b-pixel.github.io/claude/amigo-oculto/): criar o sorteio e enviar os links
+- [Privacidade e termos](https://ricardosaback3b-pixel.github.io/claude/amigo-oculto/privacidade.html): como os dados são tratados

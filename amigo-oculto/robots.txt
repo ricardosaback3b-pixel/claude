@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ricardosaback3b-pixel.github.io/claude/amigo-oculto/sitemap.xml

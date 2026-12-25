@@ -1,11 +1,23 @@
 {
- "at": "2026-12-24T15:53:57Z",
+ "at": "2026-12-25T00:51:00Z",
  "triggers": [
   {
-   "name": "A Heroína de Uma Noite · Publicar no Instagram (quinta 24/12, 14h)",
+   "name": "Primeira Palavra horizontal no YouTube",
    "enabled": true,
    "cron_expression": "",
-   "next_run_at": "2026-12-24T17:00:00Z"
+   "next_run_at": "2026-12-30T12:00:00Z"
+  },
+  {
+   "name": "Motor em Chamas · Publicar no TikTok (segunda 4/1, 11h)",
+   "enabled": true,
+   "cron_expression": "",
+   "next_run_at": "2027-01-04T14:00:00Z"
+  },
+  {
+   "name": "Motor em Chamas · Publicar no Instagram (segunda 28/12, 11h)",
+   "enabled": true,
+   "cron_expression": "",
+   "next_run_at": "2026-12-28T14:00:00Z"
   },
   {
    "name": "Rei do Cristal Verde · Publicar no Instagram (sexta 25/12, 14h)",
@@ -17,10 +29,10 @@
    "name": "Morning brief",
    "enabled": true,
    "cron_expression": "39 11 * * *",
-   "next_run_at": "2026-12-24T11:39:00Z",
+   "next_run_at": "2026-12-25T11:39:00Z",
    "last_run": {
-    "fired_at": "2026-12-23T07:39:27Z",
-    "finished_at": "2026-12-23T07:46:29Z",
+    "fired_at": "2026-12-24T07:39:24Z",
+    "finished_at": "2026-12-24T07:45:22Z",
     "status": "SUCCEEDED"
    }
   },
@@ -28,10 +40,10 @@
    "name": "Heartbeat",
    "enabled": true,
    "cron_expression": "9 11,17,23 * * *",
-   "next_run_at": "2026-12-24T11:09:00Z",
+   "next_run_at": "2026-12-25T11:09:00Z",
    "last_run": {
-    "fired_at": "2026-12-23T23:09:33Z",
-    "finished_at": "2026-12-23T23:11:27Z",
+    "fired_at": "2026-12-24T23:09:28Z",
+    "finished_at": "2026-12-24T23:11:21Z",
     "status": "SUCCEEDED"
    }
   },
@@ -58,24 +70,13 @@
    }
   },
   {
-   "name": "Conto · Produzir e revisar (v2) @mundoemhistorias",
-   "enabled": true,
-   "cron_expression": "CRON_TZ=America/Sao_Paulo 23 9 * * 3,6",
-   "next_run_at": "2026-12-26T12:23:00Z",
-   "last_run": {
-    "fired_at": "2026-12-23T12:23:43Z",
-    "finished_at": "2026-12-23T12:46:31Z",
-    "status": "SUCCEEDED"
-   }
-  },
-  {
    "name": "Fechamento da noite (fiscalizar + insights) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 23 23 * * *",
-   "next_run_at": "2026-12-24T02:23:00Z",
+   "next_run_at": "2026-12-25T02:23:00Z",
    "last_run": {
-    "fired_at": "2026-12-23T02:23:21Z",
-    "finished_at": "2026-12-23T02:27:19Z",
+    "fired_at": "2026-12-24T02:23:30Z",
+    "finished_at": "2026-12-24T02:27:53Z",
     "status": "SUCCEEDED"
    }
   },
@@ -91,24 +92,35 @@
    }
   },
   {
-   "name": "Téo 3D · Produzir história @mundoemhistorias",
+   "name": "Responder comentários @mundoemhistorias",
    "enabled": true,
-   "cron_expression": "CRON_TZ=America/Sao_Paulo 23 15 * * 0,1,2,4,5",
-   "next_run_at": "2026-12-24T18:23:00Z",
+   "cron_expression": "CRON_TZ=America/Sao_Paulo 35 13,19,23 * * *",
+   "next_run_at": "2026-12-25T02:35:00Z",
    "last_run": {
-    "fired_at": "2026-12-22T18:23:28Z",
-    "finished_at": "2026-12-22T20:00:07Z",
+    "fired_at": "2026-12-24T22:35:19Z",
+    "finished_at": "2026-12-24T22:38:45Z",
     "status": "SUCCEEDED"
    }
   },
   {
-   "name": "Responder comentários @mundoemhistorias",
+   "name": "Conto · Produzir e revisar (v2) @mundoemhistorias",
    "enabled": true,
-   "cron_expression": "CRON_TZ=America/Sao_Paulo 35 13,19,23 * * *",
-   "next_run_at": "2026-12-24T02:35:00Z",
+   "cron_expression": "CRON_TZ=America/Sao_Paulo 23 9 * * 3,6",
+   "next_run_at": "2026-12-26T12:23:00Z",
    "last_run": {
-    "fired_at": "2026-12-23T22:35:19Z",
-    "finished_at": "2026-12-23T22:36:32Z",
+    "fired_at": "2026-12-23T12:23:43Z",
+    "finished_at": "2026-12-23T12:46:31Z",
+    "status": "SUCCEEDED"
+   }
+  },
+  {
+   "name": "Téo 3D · Produzir história @mundoemhistorias",
+   "enabled": true,
+   "cron_expression": "CRON_TZ=America/Sao_Paulo 23 15 * * 0,1,2,4,5",
+   "next_run_at": "2026-12-25T18:23:00Z",
+   "last_run": {
+    "fired_at": "2026-12-24T18:23:15Z",
+    "finished_at": "2026-12-24T20:09:58Z",
     "status": "SUCCEEDED"
    }
   },
@@ -116,10 +128,10 @@
    "name": "Fábrica 4 · Publicar histórias @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 11,17 * * 0,3-6",
-   "next_run_at": "2026-12-24T14:52:00Z",
+   "next_run_at": "2026-12-25T14:52:00Z",
    "last_run": {
-    "fired_at": "2026-12-23T20:52:19Z",
-    "finished_at": "2026-12-23T20:55:21Z",
+    "fired_at": "2026-12-24T20:52:34Z",
+    "finished_at": "2026-12-24T20:57:40Z",
     "status": "SUCCEEDED"
    }
   },
@@ -127,10 +139,10 @@
    "name": "Fábrica 3 · Controle de qualidade @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 22 10,16 * * 0,3-6",
-   "next_run_at": "2026-12-24T13:22:00Z",
+   "next_run_at": "2026-12-25T13:22:00Z",
    "last_run": {
-    "fired_at": "2026-12-23T19:22:25Z",
-    "finished_at": "2026-12-23T19:36:19Z",
+    "fired_at": "2026-12-24T19:22:26Z",
+    "finished_at": "2026-12-24T19:31:44Z",
     "status": "SUCCEEDED"
    }
   },
@@ -138,10 +150,10 @@
    "name": "Fábrica 2 · Produzir vídeos @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 52 8,14 * * 0,3-6",
-   "next_run_at": "2026-12-24T11:52:00Z",
+   "next_run_at": "2026-12-25T11:52:00Z",
    "last_run": {
-    "fired_at": "2026-12-23T17:52:30Z",
-    "finished_at": "2026-12-23T18:05:57Z",
+    "fired_at": "2026-12-24T17:52:25Z",
+    "finished_at": "2026-12-24T18:17:18Z",
     "status": "SUCCEEDED"
    }
   },
@@ -149,10 +161,10 @@
    "name": "Fábrica 1 · Planejar cronograma @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 47 21 * * *",
-   "next_run_at": "2026-12-24T00:50:38Z",
+   "next_run_at": "2026-12-25T00:50:38Z",
    "last_run": {
-    "fired_at": "2026-12-23T00:50:52Z",
-    "finished_at": "2026-12-23T01:01:31Z",
+    "fired_at": "2026-12-24T00:50:57Z",
+    "finished_at": "2026-12-24T00:56:17Z",
     "status": "SUCCEEDED"
    }
   },
@@ -160,10 +172,10 @@
    "name": "Fábrica 1b · Em breve (stories) @mundoemhistorias",
    "enabled": true,
    "cron_expression": "CRON_TZ=America/Sao_Paulo 17 7 * * 0-5",
-   "next_run_at": "2026-12-24T10:18:21Z",
+   "next_run_at": "2026-12-25T10:18:21Z",
    "last_run": {
-    "fired_at": "2026-12-23T10:18:38Z",
-    "finished_at": "2026-12-23T10:20:17Z",
+    "fired_at": "2026-12-24T10:18:38Z",
+    "finished_at": "2026-12-24T10:20:35Z",
     "status": "SUCCEEDED"
    }
   }

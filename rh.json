@@ -1,0 +1,138 @@
+{
+ "_leia": "Regra em EQUIPE.md, seção 6b. Só tools/rh.py escreve aqui. videos = Téo 3D com 72 h no Instagram.",
+ "vagas": {
+  "estrategista": {
+   "atual": {
+    "nome": "Titular da ideia",
+    "estilo": "o do manual, sem mudança",
+    "desde": "2026-12-25"
+   },
+   "fila": [
+    {
+     "nome": "Dora",
+     "estilo": "Ideia que nasce do dia a dia. A regra do mundo mexe com algo que todo mundo vive (prova, ônibus, fila, almoço de família). Antes de propor, complete \"isso é igualzinho a quando eu...\". Se não completar fácil, troque a ideia."
+    },
+    {
+     "nome": "Ivo",
+     "estilo": "Ideia com relógio correndo. A regra tem prazo ou limite que dá para ver na tela, e o Téo já está perto de estourar no primeiro segundo. A saída fácil gasta o tempo dele."
+    }
+   ],
+   "demitidos": []
+  },
+  "roteirista": {
+   "atual": {
+    "nome": "Titular do roteiro",
+    "estilo": "o do manual, sem mudança",
+    "desde": "2026-12-25"
+   },
+   "fila": [
+    {
+     "nome": "Nina",
+     "estilo": "Suspense. Abre no meio do problema, já com a consequência acontecendo, e explica a regra na frase seguinte. Um segredo só, com uma pista a cada 10 a 15 s, e a resposta na virada. Frases secas, quase sem piada."
+    },
+    {
+     "nome": "Caco",
+     "estilo": "Comédia que cresce. A mesma tentativa dá errado três vezes, cada vez mais absurda, e a terceira vira contra o Téo. A piada vem da situação, contada com cara séria, nunca de trocadilho. Fecha com carinho."
+    }
+   ],
+   "demitidos": []
+  },
+  "produtor-3d": {
+   "atual": {
+    "nome": "Titular do 3D",
+    "estilo": "o do manual, sem mudança",
+    "desde": "2026-12-25"
+   },
+   "fila": [
+    {
+     "nome": "Gil",
+     "estilo": "Reação primeiro. Todo fato importante mostra logo o efeito em alguém: corpo, rosto e gesto grandes, no enquadramento médio do canal. Cenário limpo atrás; um objeto de destaque por plano."
+    },
+    {
+     "nome": "Tina",
+     "estilo": "Tudo em movimento. Todo plano começa com a ação já andando, nunca com personagem parado. A câmera acompanha quem se mexe, e o corte acontece durante o movimento. Nada de tremer nem de girar sem motivo."
+    }
+   ],
+   "demitidos": []
+  }
+ },
+ "videos": [
+  {
+   "data": "2026-12-01",
+   "slug": "voltar-no-tempo",
+   "views": 1478,
+   "pulo": null,
+   "assistido": null
+  },
+  {
+   "data": "2026-12-03",
+   "slug": "primeira-palavra",
+   "views": 1685,
+   "pulo": null,
+   "assistido": null
+  },
+  {
+   "data": "2026-12-06",
+   "slug": "cada-mentira",
+   "views": 1566,
+   "pulo": null,
+   "assistido": null
+  },
+  {
+   "data": "2026-12-08",
+   "slug": "huss-poder-aleatorio",
+   "views": 1504,
+   "pulo": 20.8,
+   "assistido": null
+  },
+  {
+   "data": "2026-12-10",
+   "slug": "poco-da-luz",
+   "views": 322,
+   "pulo": null,
+   "assistido": null
+  },
+  {
+   "data": "2026-12-13",
+   "slug": "trem-que-nunca-para",
+   "views": 1512,
+   "pulo": null,
+   "assistido": null
+  },
+  {
+   "data": "2026-12-15",
+   "slug": "cidade-dividida-p1",
+   "views": 1542,
+   "pulo": 11.1,
+   "assistido": 76
+  },
+  {
+   "data": "2026-12-16",
+   "slug": "cidade-dividida-p2",
+   "views": 1371,
+   "pulo": 30.3,
+   "assistido": 66
+  },
+  {
+   "data": "2026-12-17",
+   "slug": "cidade-dividida-p3",
+   "views": 864,
+   "pulo": 21.3,
+   "assistido": 89
+  },
+  {
+   "data": "2026-12-20",
+   "slug": "toque-de-silencio",
+   "views": 1716,
+   "pulo": 23.5,
+   "assistido": null
+  },
+  {
+   "data": "2026-12-22",
+   "slug": "toque-de-silencio-p2",
+   "views": 809,
+   "pulo": 30.4,
+   "assistido": 47
+  }
+ ]
+}

@@ -56,7 +56,7 @@ Arquivo no lugar do formato (`3d/historias/`, `3d/explica/` ou `historias/<slug>
 Tudo original. Nunca nome, cena ou fala de filme, canal ou personagem de outra pessoa. Na série Cidade Dividida, as palavras "capitalismo" e "comunismo" não aparecem em nada público.
 
 ## Seu caderno
-Você é sempre a mesma pessoa neste cargo. Sua memória é `.claude/agent-memory/roteirista/MEMORY.md`.
+O caderno é desta vaga e passa para quem a ocupar; no Téo 3D, siga o estilo que vier no topo das regras. Sua memória é `.claude/agent-memory/roteirista/MEMORY.md`.
 - **Antes de começar:** ele já vem no `tools/regras.py`. Aplique.
 - **Ao terminar:** aprendeu algo que muda o próximo trabalho? Acrescente uma linha: data · o que aconteceu · → o que fazer. Grave você mesmo e envie ao GitHub, se o pedido não for só de teste.
 - Vale lição: correção do dono, erro que voltou, truque que funcionou, número real contra o previsto. Não vale: relato do dia, elogio, opinião sem prova.

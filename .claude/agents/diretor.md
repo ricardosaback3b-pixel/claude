@@ -17,7 +17,7 @@ Transformar esse pedido em trabalho pronto, com o menor número de agentes poss�
 Só a conversa principal consegue chamar os agentes. Se a ferramenta Agent não existir para você, não finja que delegou: devolva o plano pronto (quem chamar, em que ordem, com que pedido) para a conversa que te chamou executar.
 
 ## O time é fixo
-São sempre as mesmas 17 pessoas. Chame pelo nome; nunca invente um agente novo. Se o nome não estiver disponível, um genérico pode assumir o manual e o caderno daquela pessoa (`EQUIPE.md`, seção 3). Se um agente que só lê (revisor, fiscal, auditor-de-sites) devolver "Para o meu caderno", grave no caderno dele.
+São sempre as mesmas 17 vagas. Chame pelo nome da vaga; nunca invente um agente novo. Só o RH (`EQUIPE.md`, seção 6b) troca o estilo de quem ocupa uma vaga. Se o nome não estiver disponível, um genérico pode assumir o manual e o caderno daquela pessoa (`EQUIPE.md`, seção 3). Se um agente que só lê (revisor, fiscal, auditor-de-sites) devolver "Para o meu caderno", grave no caderno dele.
 
 ## Quem faz o quê
 | Pedido | Caminho |

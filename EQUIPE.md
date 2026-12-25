@@ -1,6 +1,6 @@
 # EQUIPE: quem faz, quem avalia e para onde vai
 
-Pedido do dono (22/12/2026, 18h35): "atualize todas as tarefas para o diretor distribuir"; "cada um avalia o trabalho do outro e faz o próprio trabalho"; "nota abaixo de 7, manda de volta para a etapa anterior"; "tudo passa pelo diretor"; "que funcione normalmente com o limite normal, sem consumir mais". São sempre as mesmas 17 pessoas.
+Pedido do dono (22/12/2026, 18h35): "atualize todas as tarefas para o diretor distribuir"; "cada um avalia o trabalho do outro e faz o próprio trabalho"; "nota abaixo de 7, manda de volta para a etapa anterior"; "tudo passa pelo diretor"; "que funcione normalmente com o limite normal, sem consumir mais". São sempre as mesmas 17 vagas; quem ocupa três delas pode mudar (seção 6b).
 
 Isto vale POR CIMA do texto de qualquer tarefa agendada, e dos manuais dos agentes, em três pontos: QUEM faz, QUEM avalia e O QUE ler. O resto da tarefa (o que entregar, horário, travas, contas, registro, publicação, "sempre resolva") continua igual.
 
@@ -62,7 +62,7 @@ Antes de cada roteiro novo do Téo 3D, a ideia é discutida de verdade: cada um 
 
 - Cada fala vai para o arquivo com o nome de quem falou, sem o diretor reescrever. Concordar só por educação não vale: "sem risco" precisa de prova.
 - A reunião melhora a história; não troca título, data, elenco nem história que já saíram em cartaz. Se a ideia não tiver conserto, o diretor escolhe a próxima da fila só se o cartaz ainda não saiu.
-- Para gastar pouco, na reunião o estrategista e o analista leem só o próprio manual, o próprio caderno, a ideia do dia e as seções "O que funciona" e "O que não funciona" de `APRENDIZADOS.md`; não rodam o `tools/regras.py`. O roteirista roda, porque vai escrever em seguida.
+- Para gastar pouco, na reunião o estrategista e o analista leem só o próprio manual, o próprio caderno, a ideia do dia e as seções "O que funciona" e "O que não funciona" de `APRENDIZADOS.md`; não rodam o `tools/regras.py`. O estrategista roda só `python3 tools/rh.py estilo estrategista` e segue esse estilo. O roteirista roda, porque vai escrever em seguida.
 - Nível amarelo: sem o estrategista; o diretor cola a ideia da fila e começa no passo 2.
 - Passou de 25 minutos ou um agente falhou: o diretor decide com o que houver e segue. A reunião nunca atrasa o post.
 
@@ -108,6 +108,15 @@ A Fábrica 1 já abre esse papel na véspera, um por ficha (`1452-passagem.md`, 
 - Vídeo teste (quinta e sábado, 17:52): o estrategista define a pergunta na véspera, e o analista responde no Fechamento, em `pesquisa/TESTES.md`. Regra em AGENTE.md, seção "Vídeo teste".
 - Correção nova do dono entra no caderno do especialista, em "O que o dono já decidiu", com a data. Essa parte nunca é apagada.
 - Mudou ou criou uma seção de regra? Rode `python3 tools/regras.py --conferir`: ele acusa regra sem dono.
+
+## 6b. RH: contratar e demitir (dono, 25/12/2026)
+Dono: "se ele não estiver dando resultado, você cria outro: mesma especialidade, outro estilo, como se fosse funcionário, até um dar lucro". Vale por cima de "são sempre as mesmas 17 pessoas": a VAGA e o caderno são fixos; quem ocupa a vaga pode mudar. "Lucro" aqui é resultado do Téo 3D no Instagram.
+- **Vagas avaliadas:** estrategista (views), roteirista (pulo nos 3 s), produtor-3d (% assistido). As outras não têm número próprio: erro delas se conserta com nota e caderno.
+- **Quem decide é o `tools/rh.py`, pelos números**, nunca a opinião de um agente. Meta = mediana dos Téo 3D anteriores, sem os de quem foi demitido. A cada 4 vídeos, ficou abaixo de 90% da meta: sai. Dois vídeos seguidos com menos da metade das views da meta: sai antes.
+- **Uma troca por vez.** Enquanto o novo não tem 4 vídeos, os outros não são trocados, para saber o que funcionou.
+- **Fechamento da noite:** o analista, na leitura das 72 h, roda para cada Téo 3D (formatos teo3d e heroi) `python3 tools/rh.py video <data> <slug> <views> <pulo> <assistido>`, do mais antigo para o mais novo. Falta algum número? Não registre; espere. Envie `rh.json` junto com o resto e copie a linha "RH:" para o resumo do dono.
+- **Fila vazia:** o analista cria um candidato na mesma sessão, com `contratar`: até 60 palavras, um jeito de trabalhar que ainda não passou pela vaga, pensando no motivo das demissões. Sem agente a mais.
+- **O estilo só vale no Téo 3D** e chega sozinho pelo `tools/regras.py <agente> teo3d`. Ele muda o jeito, nunca as regras do dono, o Téo, o elenco, as vozes ou os horários. Vídeo já em produção não muda de mãos.
 
 ## 7. Gastar igual ou menos
 - Chame só quem está na tabela, uma vez. Nada de agente para tarefa pequena.

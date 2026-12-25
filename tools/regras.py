@@ -3,7 +3,8 @@
 Uso: python3 tools/regras.py <agente> [formato ...]   formatos: teo3d explica vlog ese heroi conto civilizacao explicativo especial serie
      python3 tools/regras.py --conferir            acusa seção de regra sem dono ou nome que mudou
 As regras continuam nos arquivos originais; aqui só se diz de quem é cada seção."""
-import os, re, subprocess, sys, tempfile
+import json, os, re, subprocess, sys, tempfile
+import rh
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D3 = {'teo3d', 'explica', 'vlog', 'ese', 'heroi'}; KIT = {'explicativo', 'especial'}; M2 = {'conto', 'civilizacao', 'serie'}
 D2 = KIT | M2; TODOS = D3 | D2
@@ -97,6 +98,7 @@ if __name__ == '__main__':
     if fs - TODOS: sys.exit('formato desconhecido: ' + ' '.join(fs - TODOS) + ' · use ' + ' '.join(sorted(TODOS)))
     o = [ler(f'.claude/agent-memory/{ag}/MEMORY.md'),
          '# REGRAS DA SUA ÁREA' + (' · ' + ' + '.join(sorted(fs)) if fs else '') + '\nRegra com data mais nova vale por cima da antiga.\n']
+    if ag in rh.MEDIDA and fs & {'teo3d', 'heroi'}: o.insert(0, rh.estilo(json.loads(ler('rh.json')), ag))
     for arq in ARQS:
         for tit, txt in secoes(arq):
             if any(a == arq and bate(tit, c) and ag in ags and (not fs or fs & f) for a, c, ags, f in MAPA):

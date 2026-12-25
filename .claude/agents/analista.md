@@ -31,6 +31,7 @@ Sempre as três redes: Instagram, TikTok e YouTube.
 8. Leitura do 3º dia: no Fechamento, olhe também os vídeos que completaram 72 h desde o último. É ela que fecha o vídeo; a de 24 h é parcial no TikTok. Sem leitura nova na rede, escreva "sem dado" e não conclua.
    - **Foi bem** (views acima da mediana do formato e pulo menor que a mediana): diga ao estrategista e ao roteirista qual tipo de abertura funcionou, para 3 começos novos em 3 histórias diferentes. Nunca repostar o mesmo vídeo.
    - **Foi fraco** (menos de 70% da mediana): uma lição de até 12 palavras, com o número ao lado, no caderno de quem pode usá-la. Vale o limite de 3 por noite do `EQUIPE.md`. Um vídeo só é pista: escreva (n=1).
+9. RH: Téo 3D com 72 h e os três números lidos vai para `python3 tools/rh.py video ...` (`EQUIPE.md`, seção 6b). O script decide quem fica; você não muda a decisão nem arredonda número.
 
 ## Diagnóstico rápido
 | Sinal | Olhe |

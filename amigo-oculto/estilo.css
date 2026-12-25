@@ -135,13 +135,15 @@ dd{font:600 1.125rem/1.35 var(--mao);overflow-wrap:anywhere}
 .ricochete polyline{fill:none;stroke:var(--bola);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:.1 8}
 .bola{fill:var(--bola)}
 .toca .bola{animation:quique 1.7s linear .2s backwards}
-.abertura{position:fixed;inset:0;z-index:9;background:#0a3323;color:#fff;display:grid;place-content:center;justify-items:center;gap:34px;cursor:pointer;animation:fecha .55s 2.05s cubic-bezier(.6,0,.8,.4) forwards}
-.abertura p{font:500 1.5rem/1 var(--mao)}
-.abertura .ricochete{--bola:#4be08a;width:min(76vw,460px)}
+.abertura{--w:min(58vw,330px);--bx:calc(50% - var(--w)*.3678);--by:calc(58% + var(--w)*.1223);position:fixed;inset:0;z-index:9;background:#0a3323;color:#fff;text-align:center;cursor:pointer;animation:fecha .55s 2.05s cubic-bezier(.6,0,.8,.4) forwards}
+.abertura>*{position:absolute;left:0;right:0;margin:auto}
+.abertura .site{bottom:calc(42% + 76px);font:800 clamp(4.4rem,24vw,8rem)/.98 Titulo,var(--mao)}
+.abertura .by{bottom:calc(42% + 22px);font:500 1.5rem/1 var(--mao)}
+.abertura .ricochete{--bola:#4be08a;top:58%;width:var(--w)}
 .visto .abertura{display:none}
+.topo .sob-titulo{justify-content:flex-start;margin:2px 0 0 8px;font:500 1.125rem/1 var(--mao)}
 /* a tela fecha em cima da bolinha */
 @keyframes fecha{from{clip-path:circle(150% at var(--bx) var(--by))}99%{clip-path:circle(0 at var(--bx) var(--by))}to{clip-path:circle(0);visibility:hidden}}
-.abertura{--bx:calc(50% - min(76vw,460px)*.3678);--by:calc(50% + 29px - min(76vw,460px)*.0135)}
 @keyframes quique{0.00%{transform:translate(429.1px,-85.4px)}2.30%{transform:translate(416.6px,-84.7px)}4.60%{transform:translate(404.1px,-82.5px)}6.90%{transform:translate(391.6px,-79.0px)}9.20%{transform:translate(379.1px,-74.0px)}11.50%{transform:translate(366.6px,-67.6px)}13.80%{transform:translate(354.2px,-59.7px)}16.10%{transform:translate(341.7px,-50.5px)}18.40%{transform:translate(329.2px,-39.8px)}20.70%{transform:translate(316.7px,-27.6px)}23.00%{transform:translate(304.2px,-14.1px)}25.54%{transform:translate(293.6px,-23.6px)}28.07%{transform:translate(283.0px,-31.2px)}30.61%{transform:translate(272.5px,-36.9px)}33.14%{transform:translate(261.9px,-40.7px)}35.68%{transform:translate(251.3px,-42.5px)}38.21%{transform:translate(240.7px,-42.5px)}40.74%{transform:translate(230.1px,-40.5px)}43.28%{transform:translate(219.6px,-36.6px)}45.81%{transform:translate(209.0px,-30.8px)}48.35%{transform:translate(198.4px,-23.0px)}51.10%{transform:translate(187.7px,-29.2px)}53.84%{transform:translate(177.0px,-33.5px)}56.59%{transform:translate(166.3px,-35.8px)}59.34%{transform:translate(155.6px,-36.3px)}62.09%{transform:translate(144.8px,-34.8px)}64.83%{transform:translate(134.1px,-31.4px)}67.58%{transform:translate(123.4px,-26.1px)}70.33%{transform:translate(112.7px,-18.8px)}73.07%{transform:translate(102.0px,-9.7px)}75.82%{transform:translate(91.3px,1.4px)}78.24%{transform:translate(82.2px,-13.1px)}80.66%{transform:translate(73.0px,-24.5px)}83.07%{transform:translate(63.9px,-32.6px)}85.49%{transform:translate(54.8px,-37.6px)}87.91%{transform:translate(45.6px,-39.3px)}90.33%{transform:translate(36.5px,-37.8px)}92.75%{transform:translate(27.4px,-33.2px)}95.16%{transform:translate(18.3px,-25.3px)}97.58%{transform:translate(9.1px,-14.3px)}to{transform:none}}
 
 @media (min-width:560px){

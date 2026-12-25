@@ -14,7 +14,7 @@ function el(tag, props = {}, ...filhos) {
 const rotulo = (n, texto) => (n.setAttribute('aria-label', texto), n);
 
 // ---------- estado, guardado só neste aparelho ----------
-const novo = () => ({ prox: 3, pessoas: [0, 1, 2].map((id) => ({ id, nome: '' })), regras: [], grupo: '', data: '', valor: '', recado: '', links: null });
+const novo = () => ({ prox: 4, pessoas: [0, 1, 2, 3].map((id) => ({ id, nome: '' })), regras: [], grupo: '', data: '', valor: '', recado: '', links: null });
 let est = novo();
 try {
   est = JSON.parse(localStorage.getItem(CHAVE)) || est;
@@ -175,7 +175,9 @@ $('form').onsubmit = (e) => {
     vistos.add(n);
   }
   const pessoas = est.pessoas.filter((p) => p.nome.trim());
-  if (pessoas.length < 3) return falhar('Coloque pelo menos 3 pessoas para sortear.', nomes.find((n) => !n.value.trim()) || $('mais'));
+  const vazio = nomes.find((n) => !n.value.trim()) || $('mais');
+  if (pessoas.length < 4) return falhar('Coloque pelo menos 4 pessoas para sortear.', vazio);
+  if (pessoas.length % 2) return falhar(`O sorteio precisa de um número par de pessoas. Agora são ${pessoas.length}: adicione ou tire uma.`, vazio);
   const ids = new Set(pessoas.map((p) => p.id));
   if (est.regras.some((r) => !ids.has(r.a) || !ids.has(r.b))) return falhar('Falta escolher alguém em uma dupla. Complete ou remova a dupla.');
   if (est.regras.some((r) => r.a === r.b)) return falhar('Uma dupla está com a mesma pessoa duas vezes. Troque uma delas.');

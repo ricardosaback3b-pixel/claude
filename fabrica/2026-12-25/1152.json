@@ -1,7 +1,7 @@
 {
  "data": "2026-12-25",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-25T01:03:12Z",
  "horario": "11:52",
  "historia": "o-segredo-da-piramide",
@@ -122,15 +122,15 @@
  "comentario_destaque": null,
  "faixa_final": false,
  "v14": "formato novo: V14 não listada para Especial; sem balão",
- "contexto_antes_do_pedido": "ok: sem pedido; só \"Me segue pra próxima construção!\" no último plano (34,0 s de 36,9 s)",
+ "contexto_antes_do_pedido": "ok, sem pedido; só convite a seguir em 34,0 s de 36,9 s",
  "notas": {
   "ideia": 7,
   "ideia_por": "roteirista",
   "ideia_ponto_fraco": "'água' surpreende menos que 'arroz' (teoria conhecida) e nada pessoal em jogo para o Téo; compensar com o trenó TRAVANDO na areia seca e DESLIZANDO na molhada, barra de força caindo para 50%",
   "roteiro": null,
-  "video": null,
+  "video": 9,
   "final": null,
-  "video_por": "produção 25/12 08:52"
+  "video_por": "controle de qualidade 25/12 10:22"
  },
  "pre_roteiro": {
   "planos": [
@@ -276,5 +276,44 @@
  },
  "produzido_em": "2026-12-25T12:40:00Z",
  "regras_virais": "formato novo (especial): regras de séries não se aplicam. Abertura com o nome falado e escrito em 0,0 s (\"Essa é a Grande Pirâmide do Egito!\" + GRANDE PIRÂMIDE), Téo em close em 0,0 s e no final; pergunta-choque com etiqueta ≈2,5 T; contador 146 M e 2.300.000 BLOCOS; rebobinar; cartões amarelos com ding (CALCÁRIO DE TURA, GRANITO DE ASSUÃ, TRENÓ, RAMPA, AREIA MOLHADA = MENOS ATRITO); fracasso TRAVOU! com tremida e tóin; re-gancho \"?\" com luz de fim de tarde; barra FORÇA PRA PUXAR 100%→50%; payoff ÁGUA! com o último bloco e poeira; convite a seguir.",
- "estilo_v1_v7": "não se aplica (formato novo especial); V1/V4 usados por gosto: cada fato vira etiqueta/objeto na mesma cena"
+ "estilo_v1_v7": "V1 ok (cada fato vira etiqueta/objeto na mesma cena); V3 ok (TRAVOU!, ÁGUA!); V4 ok (2,5 T, 2.300.000 BLOCOS, −50%); V2, V5, V6, V7 não se aplicam (especial de uma parte, sem prazo nem votação)",
+ "controle_qualidade": {
+  "feito_em": "2026-12-25T13:40:00Z",
+  "resultado": "aprovado sem correções",
+  "checado": [
+   "formato novo (especial blocos com o Téo): regras de séries (relógio, ANTERIORMENTE, votação, V2/V5–V7) não se aplicam, conforme AGENTE.md > Formatos novos",
+   "ficha x vídeo: O Segredo da Pirâmide, parte única, 11:52 de sex 25/12 bate com estado.json > calendário; sem cartaz EM BREVE (pulado pelo formato)",
+   "Téo em blocos (fabrica/kits/teo_blocos.js, mesmo visual) em close em 0,0 s e no final (34–36,9 s); boca mexe; poses abre/pensa/cabeca/vibra/acena",
+   "nome falado ('Essa é a Grande Pirâmide do Egito!') e escrito (GRANDE PIRÂMIDE, Poppins Bold) desde 0,03 s",
+   "legendas/etiquetas/cartões em Poppins Bold, legíveis; nada de fonte pixel; nada preto ou piscando",
+   "ritmo: troca de plano/etiqueta a cada 1–2 s; 5 construções (pronta→rebobinar, barco/Nilo, trenó, rampa, areia molhada); fracasso TRAVOU! e re-gancho ?",
+   "áudio: 36,87 s, 1080x1920 30 fps, -14,9 LUFS, sem silêncios >0,8 s; voz do Téo (Piper faber 0.88); transcrição faster-whisper small+medium bate com o roteiro (Assuan soa \"a Suam\", aceitável)",
+   "fatos conferidos contra a tabela de pesquisa/fontes: 146 m, 2.300.000 blocos, ≈2,5 t, calcário de Tura de barco pelo Nilo, granito de Assuã, trenó, rampa de Hatnub 2018 ≈4.500 anos (dito como provavelmente), pintura de Djehutihotep, −50% de força com areia molhada (Bonn 2014)",
+   "legenda: linha 1 = pergunta-gancho, 'Manda pra quem...', 3 hashtags, 'estilo blocos' (sem 'Minecraft'), convite a seguir sem data",
+   "links raw do vídeo e da capa: 200; checar_catalogos ok; preparar.py não se aplica (kit minecraft, sem roteiro do motor 2D)"
+  ]
+ },
+ "anteriormente_ok": "não se aplica (parte única)",
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "referencia_25_11_ok": {
+  "R1": "não se aplica (formato especial: abre com Téo + nome GRANDE)",
+  "R2": "ok",
+  "R3": "ok (câmera sempre em movimento; tremida no fracasso)",
+  "R4": "não se aplica",
+  "R5": "não se aplica (sem votação)",
+  "R6": "ok para o formato (30–45 s: 36,9 s)",
+  "R7": "não se aplica",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a_parada_do_dedo": 2,
+   "b_gancho": 2,
+   "c_ritmo": 2,
+   "d_curiosidade": 2,
+   "e_final_envio": 1
+  },
+  "motivo": "Abre com o Téo em close + GRANDE PIRÂMIDE + fala em 0,0 s e a pergunta com número (2,5 t) aos 2 s; corte/etiqueta a cada 1–2 s com cada fato virando objeto; pergunta aberta respondida só no payoff ÁGUA!. Final perde 1 ponto: 'água' é teoria conhecida e surpreende menos."
+ }
 }

@@ -797,7 +797,30 @@
    "visual": "cabeça R6 pequena pele #c98a5c, olhos fechados (dormindo), bochecha rosada, touca vermelha #d8302a com faixa e pompom brancos, fonezinho amarelo #ffd400 com luz verde",
    "voz": "sem fala"
   },
-  "pant7_10": "PANT7–PANT10 em src/eps/toque3_parts.tsx: VIZ3, VIZ4, VIZ1, VIZ2 com pantufas (#f4a0c0, #a0d0f4, #a0f4c8, #f4e0a0)"
+  "pant7_10": "PANT7–PANT10 em src/eps/toque3_parts.tsx: VIZ3, VIZ4, VIZ1, VIZ2 com pantufas (#f4a0c0, #a0d0f4, #a0f4c8, #f4e0a0)",
+  "nina": {
+   "modelo": "2",
+   "onde": "NINA + Nina em src/eps/cubo_parts.tsx",
+   "visual": "R6 em escala 0,72, pele #b9774f (igual ao Téo), dois pompons de cabelo crespo preto #1a1010 com elásticos amarelos #ffd400, jardineira jeans azul-claro #6fa8dc (alças e bolso) sobre camiseta listrada vermelha #d8302a e branca #f4f0e8, tênis branco",
+   "voz": "vozes > nina",
+   "papel": "irmã caçula do Téo",
+   "estreia": "cubo-das-salas (25/12/2026)"
+  },
+  "inventor_cubo": {
+   "modelo": "2",
+   "onde": "INVENTOR + Inventor em src/eps/cubo_parts.tsx",
+   "visual": "R6, pele #e3b48f, careca em cima com cabelo branco arrepiado dos lados #e8e8ec, óculos redondos de aro dourado com lupa extra no olho direito, macacão verde-musgo #4a6a3a com bolsos e zíper, cinto marrom #5a3a22, botas marrons, chave de corda de latão #c8a040 maior que ele",
+   "voz": "vozes > inventor",
+   "papel": "velhinho que gira o cubo (sem nome falado)",
+   "estreia": "cubo-das-salas (25/12/2026)"
+  },
+  "seu_lauro": {
+   "modelo": "2",
+   "onde": "LAURO em src/eps/cubo_parts.tsx",
+   "visual": "R6, pele #c98a5c, cabelo grisalho #8a8a90 curto e bigode, roupão azul-marinho #22305a com faixa #3a4a8a sobre pijama listrado, chinelo marrom, caneca de café na mão",
+   "voz": "sem fala",
+   "estreia": "cubo-das-salas (25/12/2026)"
+  }
  },
  "em_breve": [
   {

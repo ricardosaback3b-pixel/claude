@@ -7,7 +7,7 @@
 - Onde atende: online, em qualquer celular ou computador com navegador.
 - Diferenciais: dá para escolher duplas que têm menos chance de se tirar (cerca de 4 vezes mais raro) ou que nunca se tiram; dá para incluir data, valor máximo e recado; os resultados ficam cifrados no banco de dados e quem organiza pode apagar o sorteio, o que desativa os links na hora.
 - Limite: quem organiza tem todos os links e conseguiria ver o resultado se abrisse o link de outra pessoa.
-- Contato: ver a página de privacidade.
+- Contato: Ricochete, ricardo.saback.3b@gmail.com
 
 ## Páginas
 

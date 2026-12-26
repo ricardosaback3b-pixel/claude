@@ -939,8 +939,9 @@
    },
    "2027-01-02": {
     "11:52": {
-     "historia": "e_se",
-     "parte": 1
+     "historia": "civilizacao",
+     "parte": 1,
+     "obs": "era E se; voltou para civilização (1 E se por semana, AGENTE.md; decisão de 26/12, autorizada pelo dono)"
     },
     "14:52": {
      "historia": "conto",
@@ -960,8 +961,9 @@
      "obs": "estilo especial da semana (Minecraft ou low-poly)"
     },
     "17:52": {
-     "historia": "e_se",
-     "parte": 1
+     "historia": "civilizacao",
+     "parte": 1,
+     "obs": "era E se; voltou para civilização (1 E se por semana, AGENTE.md; decisão de 26/12, autorizada pelo dono)"
     },
     "21:52": {
      "historia": "teo-3d",

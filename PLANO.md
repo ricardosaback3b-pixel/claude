@@ -34,11 +34,11 @@ Estação 1 (Planejamento), feito em 25/12 ~21:50 (Brasília).
 - 2026-12-31 21:52: teo-3d
 - 2027-01-01 11:52: civilizacao
 - 2027-01-01 21:52: teo-3d
-- 2027-01-02 11:52: e_se
+- 2027-01-02 11:52: civilizacao (era E se; 1 E se por semana)
 - 2027-01-02 14:52: conto
 - 2027-01-02 17:52: civilizacao · teste
 - 2027-01-03 11:52: especial
-- 2027-01-03 17:52: e_se
+- 2027-01-03 17:52: civilizacao (era E se; 1 E se por semana)
 - 2027-01-03 21:52: teo-3d
 - 2027-01-04 21:52: teo-3d
 - 2027-01-05 21:52: teo-3d

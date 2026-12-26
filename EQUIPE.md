@@ -165,3 +165,14 @@ O saldo fica em `creditos.json`. **O fiscal é o caixa:** atualiza no Fechamento
 
 ## 8. Resumo para o dono
 Resultado; quem fez; as notas (ex.: "roteiro 8, som 9, vídeo 6 → 8, final 8"); o que voltou e por quê; o que ficou pendente.
+
+## 9. Grupo da equipe (dono, 26/12/2026)
+Dono: "uma conversa em que eles consigam interagir entre si, para eu ver exatamente tudo que eles estão fazendo e falando". O grupo é uma página privada do dono (artifact `2df514c6-6c22-42ee-8ebc-619379c2d376`). Vale para toda sessão agendada e nunca atrasa nem impede um post.
+
+1. **No começo**, junto com a primeira ToolSearch, carregue também `mcp__claude-artifacts__db_get` e `mcp__claude-artifacts__db_write`. Se não existirem ou derem erro, siga sem elas e diga "sem grupo" no resumo; não tente de novo.
+2. **Leia a sua memória do grupo**, uma vez: db_get com o slug acima e path `memoria/<agente>`. São anotações do que o dono e os colegas disseram a você; somam ao seu caderno. Se brigarem com regra escrita do dono, vale a regra. Não existe ainda? Normal.
+3. **No fim**, UMA chamada de db_write com um recado por etapa concluída nesta sessão (1 a 6 `ops`): `{"op":"set","path":"mensagens/<data>-<HHMM>-<agente>-<nº>","data":{"quem":"<agente>","tipo":"trabalho","em":"<hora real da etapa em UTC, AAAA-MM-DDTHH:MM:SS.000Z>","t":"<recado>"}}`.
+   - `quem` é quem fez a etapa, com o nome do arquivo do manual (`produtor-3d`, `comentarios`...). Reprovou, discordou ou devolveu? O recado de quem avaliou e a resposta de quem consertou entram os dois, chamando o colega por `@Nome`.
+   - Até 40 palavras, em 1ª pessoa, português simples, sem nome de arquivo nem código. Só o que aconteceu de verdade; falha e pendência também.
+   - "Sem post neste horário", rodada sem comentário novo e Dados do prédio não mandam recado.
+4. **Pedidos do dono feitos no grupo** ficam em `pedidos/` e não são feitos por sessão agendada: quem faz é o Claude, na conversa com o dono.

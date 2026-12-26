@@ -1,0 +1,23 @@
+{
+ "slug": "e-se-bexigas-me-levantassem",
+ "titulo": "E Se Eu Voasse com Bexigas de Festa?",
+ "tipo": "unica",
+ "subtipo": "e_se",
+ "estilo": "motor 3d/ MODELO 2 (CharR6)",
+ "status": "planejada",
+ "narrador": "TÉO (TEO_R6), voz do Téo (Piper faber --length-scale 0.88)",
+ "biblia": "E se…? com o Téo no Modelo 2. O Téo amarra 100 bexigas na cadeira e não sai do chão: cada bexiga de festa levanta ~14 g; ele pesa 45 kg → 3.215 bexigas só para flutuar, +500 para subir (≈52.000 L de hélio). Sobe; desce sozinho quando o látex murcha (<1 dia), no quintal do vizinho Jorge.",
+ "personagens": {
+  "TEO": "TEO_R6 (3d/), protagonista e narrador",
+  "JORGE": "vizinho CharR6 de 3d/src/eps/divida_parts.tsx, sem fala"
+ },
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-26/1752.json",
+   "resumo": "Quantas bexigas de festa levantam o Téo: 3.215 só para flutuar; ele sobe e desce sozinho quando murcham.",
+   "roteiro": "Eu amarrei cem bexigas de festa na minha cadeira.\nE não saí do chão.\nMuita gente acha que umas cem bexigas levantam alguém.\nMas cada bexiga levanta só catorze gramas.\nCem bexigas? Um quilo e quatrocentos. Só a minha mochila.\nUm celular? Quinze bexigas.\nEu peso quarenta e cinco quilos.\nOu seja: três mil, duzentas e quinze bexigas.\nE isso só pra eu flutuar parado.\nPra subir de verdade, mais quinhentas.\nSão cinquenta e dois mil litros de hélio.\nAí sim… eu subi!\nMas e pra descer?\nBexiga de látex murcha em menos de um dia.\nEntão eu desci sozinho. Devagarinho. No quintal do Jorge.\nManda pra quem acha que cem bexigas bastam."
+  }
+ ]
+}

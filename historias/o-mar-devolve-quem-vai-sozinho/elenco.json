@@ -1,0 +1,41 @@
+{
+ "slug": "o-mar-devolve-quem-vai-sozinho",
+ "titulo": "O Mar Devolve Quem Vai Sozinho",
+ "estilo": "andar",
+ "narrador": "DANI",
+ "status": "planejada",
+ "personagens": {
+  "DANI": {
+   "nome": "Dani",
+   "sprite": "andar_garota_loira",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "ZEFA": {
+   "nome": "Vó Zefa",
+   "sprite": "andar_idosa",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.94,
+   "speed": 0.9
+  },
+  "BENE": {
+   "nome": "Seu Bené",
+   "sprite": "andar_pai",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.97,
+   "speed": 0.94
+  },
+  "AURELIO": {
+   "nome": "Seu Aurélio",
+   "sprite": "andar_cientista",
+   "escuro": null,
+   "voz": "piper:jeff",
+   "pitch": 0.96,
+   "speed": 0.95
+  }
+ }
+}

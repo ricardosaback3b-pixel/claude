@@ -1,0 +1,754 @@
+{
+ "slug": "os-47-audios-do-vo",
+ "titulo": "Os 47 Áudios do Vô",
+ "tipo": "unica",
+ "genero": "conto leve de família (comédia + emoção), final feliz",
+ "status": "planejada",
+ "estilo": "cartela",
+ "narrador": "LARI",
+ "biblia": "Conto de uma parte só (regra do dono 30/11). Vô Osvaldo manda 47 áudios de 0 s no grupo da família às 6h03 (e 52 no dia seguinte); a neta Lari corre até ele e acha o vô de gravata com uma folha riscada 14 vezes. Faltam 5 dias para as bodas de ouro (31/12). Ele quer mandar um recado à Vó Dirce como fez em 1976, quando pediu uma música para 'a moça da padaria' no rádio da cidade; o dedo solta o botão. Lari ensina; ele grava 4:12 e manda sem querer no grupo da família inteira, onde a vó está. A vó responde com 9 s: guardou a fita do rádio até hoje. No réveillon a fita toca à meia-noite e os dois dançam. Hoje ele manda um áudio por dia, nenhum de 0 s.",
+ "personagens": {
+  "LARI": {
+   "nome": "Lari",
+   "sprite": "garota_moletom_roxo",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "OSVALDO": {
+   "nome": "Vô Osvaldo",
+   "sprite": "vovo",
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.94,
+   "speed": 0.9
+  },
+  "DIRCE": {
+   "nome": "Vó Dirce",
+   "sprite": "vovozinha",
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.93,
+   "speed": 0.9
+  }
+ },
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-26/1452.json",
+   "resumo": "Vô manda 47 áudios de zero segundos tentando gravar um recado para as bodas de ouro; a neta ensina, o áudio vai para o grupo inteiro e a vó revela que guardou a fita do rádio de 1976.",
+   "script": {
+    "cover_text": "Os 47 Áudios do Vô",
+    "faixa": "OS 47 ÁUDIOS DO VÔ",
+    "banner": {
+     "remetente": "GRUPO DA FAMÍLIA · 06:03",
+     "titulo": "47 ÁUDIOS NOVOS",
+     "instrucao": "Todos de 0 segundos.",
+     "cor": [
+      30,
+      120,
+      70
+     ]
+    },
+    "caption": "História curta com final feliz: meu vô mandou 47 áudios de zero segundos às 6h03. 📱👴\nTinha um motivo. E a vó guardava um segredo de 1976.\n\nManda pra quem tem um vô assim 💛\n\n#historiacurta #finalfeliz #vovo",
+    "scenes": [
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "hora": "amanhecer"
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "LARI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LARI",
+        "texto": "Às seis e três, meu vô mandou *quarenta e sete áudios*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "06:03 · 47 ÁUDIOS",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "hora": "amanhecer",
+       "seed": 2
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "VÔ OSVALDO · 06:03",
+       "lines": [
+        "▶ 0:00",
+        "▶ 0:00",
+        "▶ 0:00",
+        "!+44 áudios de 0:00"
+       ]
+      },
+      "text": "Todos de *zero segundos*."
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "hora": "amanhecer",
+       "seed": 3
+      },
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "GRUPO DA FAMÍLIA",
+       "lines": [
+        "Tia Cris: ELE CAIU???",
+        "Mãe: pai, atende!",
+        "!Visualizado 06:04 · sem resposta"
+       ]
+      },
+      "text": "A tia Cris achou que ele *tinha caído*."
+     },
+     {
+      "bg": "rua_amanhecer",
+      "bg_params": {
+       "sign": "RUA DAS ACÁCIAS"
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "LARI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "06:11 · 3 QUADRAS DE PIJAMA",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Corri as *três quadras* de pijama e chinelo."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "amanhecer",
+       "seed": 1,
+       "texto": "1976 ♥"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "OSVALDO",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "06:14 · DE GRAVATA",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "E achei o vô na sala. *De gravata*. Às seis da manhã."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "amanhecer",
+       "seed": 2,
+       "texto": "1976 ♥"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "OSVALDO",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "OSVALDO",
+        "texto": "Tá tudo bem! *Volta pra cama*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "amanhecer",
+       "seed": 3,
+       "texto": "1976 ♥"
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "bilhete",
+       "lines": [
+        "Dirce,",
+        "!cinquenta anos (riscado)",
+        "!meu amor (riscado)",
+        "rascunho nº 14"
+       ]
+      },
+      "text": "Na mão dele, uma folha *riscada catorze vezes*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "amanhecer",
+       "seed": 4,
+       "texto": "1976 ♥"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "LARI",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LARI",
+        "texto": "Vô… *o que é isso*?"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "amanhecer",
+       "seed": 5,
+       "texto": "1976 ♥"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "OSVALDO",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "OSVALDO",
+        "texto": "Nada! *Lista do mercado*."
+       }
+      ]
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "hora": "amanhecer",
+       "seed": 5
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "VÔ OSVALDO · 06:01",
+       "lines": [
+        "Dia seguinte",
+        "!52 áudios · todos 0:00"
+       ]
+      },
+      "text": "No dia seguinte: *cinquenta e dois*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia"
+      },
+      "cam": "in",
+      "prop": {
+       "type": "lista",
+       "title": "31/12 · BODAS DE OURO",
+       "lines": [
+        "Osvaldo ♥ Dirce",
+        "50 anos",
+        "Festa 20h · quintal",
+        "!FALTAM 5 DIAS"
+       ]
+      },
+      "text": "Aí eu vi o calendário: *bodas de ouro*, dia trinta e um."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 6,
+       "texto": "1976 ♥"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "OSVALDO",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "OSVALDO",
+        "texto": "Eu queria mandar *um recado pra ela*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 7,
+       "texto": "1976 ♥"
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "OSVALDO",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "LARI",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "OSVALDO",
+        "texto": "Igual no rádio, *em setenta e seis*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 8,
+       "texto": "1976 ♥"
+      },
+      "cam": "in",
+      "prop": {
+       "type": "carta",
+       "title": "RÁDIO DA CIDADE · 1976",
+       "lines": [
+        "Pedido de música",
+        "Para: a moça da padaria",
+        "De: Osvaldo"
+       ]
+      },
+      "text": "Ele pediu uma música pra ela *no rádio da cidade*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 9,
+       "texto": "1976 ♥"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "LARI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LARI",
+        "texto": "E ela ouviu?"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 10,
+       "texto": "1976 ♥"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "OSVALDO",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "OSVALDO",
+        "texto": "Casou comigo, *não casou*?"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 11,
+       "texto": "1976 ♥"
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "SEGURE PARA GRAVAR 🎤",
+       "lines": [
+        "!dedo soltou em 0,3 s",
+        "!áudio: 0:00"
+       ]
+      },
+      "text": "O problema: o dedo dele *soltava o botão* antes de falar."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 12,
+       "texto": "1976 ♥"
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "LARI",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "OSVALDO",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "AULA 1 · SEGURA O BOTÃO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "Então eu virei *professora de áudio*. Aula um: segura o botão."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 13,
+       "texto": "1976 ♥"
+      },
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "GRAVANDO… 0:12",
+       "lines": [
+        "🔴 segura, vô!"
+       ]
+      },
+      "text": "Doze segundos."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 14,
+       "texto": "1976 ♥"
+      },
+      "cam": "pan_l",
+      "prop": {
+       "type": "celular",
+       "title": "GRAVANDO… 1:40",
+       "lines": [
+        "🔴 não solta!"
+       ]
+      },
+      "text": "Um minuto e quarenta."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 15,
+       "texto": "1976 ♥"
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "GRAVADO ✔ 4:12",
+       "lines": [
+        "Pra Dirce · 50 anos"
+       ]
+      },
+      "text": "Quatro minutos e doze. Ele chorou no meio. *Perfeito*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 16,
+       "texto": "1976 ♥"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "OSVALDO",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "text": "Aí ele apertou *enviar*…"
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 17,
+       "texto": "1976 ♥"
+      },
+      "cam": "shake",
+      "martelo": true,
+      "prop": {
+       "type": "celular",
+       "title": "!ENVIADO PARA:",
+       "lines": [
+        "!GRUPO DA FAMÍLIA (23)"
+       ]
+      },
+      "text": "…no grupo. *Da família inteira*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 18,
+       "texto": "1976 ♥"
+      },
+      "cam": "zoom_tremido",
+      "chars": [
+       {
+        "ref": "LARI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LARI",
+        "texto": "Vô! *A vó tá no grupo*!"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 19,
+       "texto": "1976 ♥"
+      },
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "GRUPO DA FAMÍLIA",
+       "lines": [
+        "Tia Cris: 😭😭😭",
+        "Mãe: chorando no trabalho",
+        "Vó Dirce está gravando áudio…"
+       ]
+      },
+      "text": "Ninguém respirou. *A vó tava gravando*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 20,
+       "texto": "1976 ♥"
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "VÓ DIRCE · ▶ 0:09",
+       "lines": [
+        "áudio novo"
+       ]
+      },
+      "text": "Nove segundos."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 4
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "DIRCE",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DIRCE",
+        "texto": "Osvaldo, eu guardei a fita do rádio. *Até hoje*."
+       }
+      ]
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 6
+      },
+      "cam": "in",
+      "prop": {
+       "type": "placa",
+       "title": "FITA · RÁDIO 1976 · GAVETA DA DIRCE"
+      },
+      "text": "Cinquenta anos com a fita *na gaveta das meias*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "QUINTAL · 31/12",
+       "hora": "noite",
+       "seed": 2
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "OSVALDO",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "DIRCE",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "31/12 · 00:00",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "No dia trinta e um, a fita tocou *à meia-noite*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "QUINTAL · 31/12",
+       "hora": "noite",
+       "seed": 4
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "OSVALDO",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "DIRCE",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "text": "E os dois dançaram *a música de setenta e seis*."
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "hora": "amanhecer",
+       "seed": 7
+      },
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "VÔ OSVALDO → VÓ DIRCE",
+       "lines": [
+        "▶ 1:12 · bom dia, moça da padaria",
+        "▶ 0:58",
+        "▶ 2:03"
+       ]
+      },
+      "text": "Hoje ele manda um áudio por dia pra ela. *Nenhum de zero segundos*."
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "hora": "amanhecer",
+       "seed": 8
+      },
+      "cam": "zoom_rosto",
+      "hook": true,
+      "final_feliz": true,
+      "chars": [
+       {
+        "ref": "LARI",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LARI",
+        "texto": "Manda pra quem tem um vô assim."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

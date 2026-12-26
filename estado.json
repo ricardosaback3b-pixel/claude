@@ -402,6 +402,12 @@
    "resumo": "Novata no 1º emprego acha toda manhã um bilhete com dica no avental; é do cozinheiro rabugento, que aprendeu o truque com a mãe dela 25 anos atrás; efetivada na véspera de Natal.",
    "media_id": "17968820601250781",
    "publicado_em": "2026-12-23T14:55:20-03:00"
+  },
+  {
+   "slug": "os-47-audios-do-vo",
+   "titulo": "Os 47 Áudios do Vô",
+   "data": "2026-12-26",
+   "resumo": "Vô manda 47 áudios de 0 s tentando gravar recado para as bodas de ouro; a neta ensina, o áudio vai pro grupo inteiro e a vó revela que guardou a fita do rádio de 1976."
   }
  ],
  "cronograma_semanal": {
@@ -831,19 +837,28 @@
    },
    "2026-12-26": {
     "11:52": {
-     "historia": "civilizacao",
-     "parte": 1
+     "historia": "o-mar-devolve-quem-vai-sozinho",
+     "parte": 1,
+     "titulo": "O Mar Devolve Quem Vai Sozinho",
+     "subtipo": "civilizacao",
+     "ficha": "fabrica/2026-12-26/1152.json"
     },
     "14:52": {
-     "historia": "conto",
+     "historia": "os-47-audios-do-vo",
      "parte": 1,
-     "obs": "conto (criado na véspera)"
+     "obs": "conto (criado na véspera)",
+     "titulo": "Os 47 Áudios do Vô",
+     "ficha": "fabrica/2026-12-26/1452.json"
     },
     "17:52": {
-     "historia": "e_se",
+     "historia": "e-se-bexigas-me-levantassem",
      "parte": 1,
      "teste": true,
-     "obs": "E se…? com o Téo (no lugar do explicativo sem o Téo; dono, 23/12)"
+     "obs": "E se…? com o Téo · VÍDEO TESTE: 1ª fala em afirmação no lugar da pergunta",
+     "titulo": "E Se Eu Voasse com Bexigas de Festa?",
+     "subtipo": "e_se",
+     "skill": "motor 3d/ Modelo 2 (TEO_R6)",
+     "ficha": "fabrica/2026-12-26/1752.json"
     }
    },
    "2026-12-27": {
@@ -1067,7 +1082,7 @@
    "pedido": "dono, 22/12/2026: \"2 vezes por semana poste um vídeo teste\""
   }
  },
- "obs_estilo": "4/12: Apagão às 21h07 (estreia 5/12) usa 'cartela'; o conto A Carta da Quarta Série (5/12) usa 'andar'; a próxima história nova (Trancado no Shopping, 11/12) usa 'cartela'. · 10/12: Trancado no Shopping criado em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'.",
+ "obs_estilo": "4/12: Apagão às 21h07 (estreia 5/12) usa 'cartela'; o conto A Carta da Quarta Série (5/12) usa 'andar'; a próxima história nova (Trancado no Shopping, 11/12) usa 'cartela'. · 10/12: Trancado no Shopping criado em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'. · 25/12: civilização de 26/12 em 'andar' e conto de 26/12 em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'.",
  "civilizacoes": [
   {
    "slug": "ninguem-sai-do-hotel-estrela",
@@ -1077,6 +1092,14 @@
    "estilo": "andar",
    "regra": "Nesse hotel, só sai quem recebe uma ligação de alguém de fora perguntando por você.",
    "media_id": "18132003997892157"
+  },
+  {
+   "slug": "o-mar-devolve-quem-vai-sozinho",
+   "titulo": "O Mar Devolve Quem Vai Sozinho",
+   "data": "2026-12-26",
+   "horario": "11:52",
+   "estilo": "andar",
+   "regra": "Nessa ilha, o mar devolve quem tenta ir embora (só quem vai sozinho, desde 1931)."
   }
  ],
  "formatos": {
@@ -1096,6 +1119,14 @@
     "horario": "17:52",
     "skill": "motor 3d/ Modelo 2 (TEO_R6)",
     "tema": "cavar até o outro lado da Terra (antípoda no mar, Kola 12.262 m, núcleo 5.200 °C, queda 38 min)"
+   },
+   {
+    "slug": "e-se-bexigas-me-levantassem",
+    "titulo": "E Se Eu Voasse com Bexigas de Festa?",
+    "data": "2026-12-26",
+    "horario": "17:52",
+    "skill": "motor 3d/ Modelo 2 (TEO_R6)",
+    "tema": "quantas bexigas de hélio levantam uma pessoa (14 g cada; 45 kg → 3.215; látex murcha em <1 dia)"
    }
   ],
   "explicativo": [],

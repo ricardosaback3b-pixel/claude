@@ -1,0 +1,217 @@
+{
+ "data": "2026-12-26",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "criado_em": "2026-12-26T01:01:34Z",
+ "criado_por": "Fábrica 1 · Planejamento (25/12 21:47)",
+ "parte": 1,
+ "votacao": false,
+ "tipo": "unica",
+ "versao_padrao": "unica",
+ "final": false,
+ "problemas": [],
+ "horario": "17:52",
+ "historia": "e-se-bexigas-me-levantassem",
+ "titulo": "E Se Eu Voasse com Bexigas de Festa?",
+ "subtipo": "e_se",
+ "skill": "motor 3d/ MODELO 2 (TEO_R6, como a Cidade Dividida e o E se do buraco) + remotion-best-practices",
+ "em_breve": {
+  "pulado": "formato de uma parte só: sem cartaz EM BREVE; o story NOVO! sai na publicação"
+ },
+ "instrucoes_estacoes": "FORMATO NOVO (e_se): Produção, Controle de qualidade e Publicação seguem a seção 'Formatos novos dos horários 2D' do AGENTE.md POR CIMA dos textos das tarefas — inclusive 'E se…? com o Téo no MODELO 2' (motor 3d/, TEO_R6 protagonista e narrador, voz do Téo Piper faber --length-scale 0.88; Téo visível nos 2 primeiros segundos e no final; NUNCA makeHuman nem cabeças brancas). VÍDEO TESTE (seção 'Vídeo teste'): sem nenhum aviso de teste no vídeo, capa ou legenda; o publicador confere seguidores (reel_teste só com 200+).",
+ "observacao": "Reaproveite 3d/src/eps/EseBuraco.tsx (quintal, HUD, Jorge, cartão final) e divida_parts.tsx. Adereços novos simples: cadeira de praia, bexigas (esferas coloridas com fio), mochila, celular, balança de banheiro, cilindros de gás, mangueira. Folha de stills antes do render (2 olhos e 1 boca), limpar_quadros.py. Piano do dono (abertura 2,5 s, depois ~26 dB abaixo). Legenda de 1–2 palavras Poppins Bold maiúsculas, palavra-chave amarela. Transcreva com faster-whisper; números na TELA exatos (14 g, 1,4 kg, 15, 45 kg, 3.215, 3.715, 52.000 L).",
+ "duracao_alvo": "36–40 s (E se 30–45 s), 16 planos, 113 palavras",
+ "regra_explicada_antes": "a 1ª frase já mostra a ação (100 bexigas na cadeira); o mito em 4,2 s, a virada 'Mas… 14 gramas' em 6,8 s; nada de jargão (só 'hélio' e 'látex', mostrados na imagem).",
+ "algo_em_jogo_para_o_teo": "o Téo está na cadeira de verdade, com o vizinho rindo; ele sobe e precisa descer; pousa no quintal do Jorge.",
+ "fontes": [
+  {
+   "fato": "hélio levanta ~1 g por litro; bexiga de festa de 30 cm ≈ 14 L ≈ 14 g; 50 kg ≈ 3.571 bexigas + ~500 para subir",
+   "url": "https://science.howstuffworks.com/transport/flight/modern/question185.htm"
+  },
+  {
+   "fato": "mesma conta (~14 g por bexiga; ~4.000 para 50 kg) confirmada por outra fonte",
+   "url": "https://www.sciencefocus.com/science/how-many-helium-balloons-would-it-take-to-make-me-float"
+  },
+  {
+   "fato": "bexiga de látex com hélio perde a força em menos de um dia (~12–24 h, 'um dia ou dois' no máximo)",
+   "url": "https://science.howstuffworks.com/question10.htm"
+  },
+  {
+   "fato": "tempo de flutuação de bexiga de látex 11\" sem tratamento ~12–24 h",
+   "url": "https://www.balloon-decoration-guide.com/duration-of-helium-balloon.html"
+  },
+  {
+   "fato": "contas próprias: 100×14 g = 1,4 kg; 200 g/14 = 14,3 → 15; 45.000/14 = 3.214,3 → 3.215; 3.715×14 L = 52.010 L ≈ 52.000 L",
+   "url": "cálculo"
+  }
+ ],
+ "pesquisa": [
+  {
+   "termo": "hélio",
+   "o_que_faz": "gás mais leve que o ar que empurra a bexiga para cima",
+   "numero": "~1 g por litro",
+   "fonte_1": "HowStuffWorks",
+   "fonte_2": "BBC Science Focus"
+  },
+  {
+   "termo": "bexiga de látex",
+   "o_que_faz": "deixa o hélio escapar pelos poros",
+   "numero": "~12–24 h flutuando",
+   "fonte_1": "HowStuffWorks (question10)",
+   "fonte_2": "Balloon Decoration Guide"
+  }
+ ],
+ "estrutura_viral": "afirmação do Téo em 0,0 s (100 bexigas, cadeira, texto GRANDE) → 'não saí do chão' → 'muita gente acha' → 'Mas… 14 g' → escada 1,4 kg (mochila) → 15 (celular) → 45 kg → 3.215 (V8) → +500 → 52.000 L → sobe (câmera lenta) → re-gancho 'e pra descer?' → murcha em <1 dia → desce devagarinho no quintal do Jorge (martelos) → Manda pra quem…",
+ "nota_viral_plano": {
+  "parada_do_dedo": 2,
+  "pergunta_clara": 2,
+  "virada_mas": 2,
+  "escalada": 2,
+  "resposta_final": 2
+ },
+ "teste": {
+  "pergunta": "No E se…? com o Téo, abrir com uma AFIRMAÇÃO em 1ª pessoa (o Téo já fazendo a coisa) prende mais que abrir com a pergunta 'E se…?'?",
+  "o_que_muda": "só a 1ª fala: 'Eu amarrei cem bexigas de festa na minha cadeira.' (afirmação, ~9 palavras) no lugar de 'E se eu ___?'. Estilo (Modelo 2, Téo, HUD), duração (~38 s), estrutura e legenda iguais ao E se do buraco.",
+  "de_onde_vem": "pesquisa/ACHADOS.md, Ganchos 13/12: em 1.467 ganchos de Shorts com 1 mi+, os maiores usam menos pergunta (16% x 33%)",
+  "comparar_com": "E se do buraco (24/12, 31,3 s, abriu com pergunta) — números ainda a medir em 26/12; e E se da moeda (281 views, pulo 33,9%, 44% assistido)",
+  "medida": "pulo até 3 s no Instagram com 24 h (TikTok 48 h)",
+  "deu_certo_se": "pulo até 3 s menor que o do E se do buraco (e abaixo de 33,9%)"
+ },
+ "reel_teste": null,
+ "testes": [
+  "VÍDEO TESTE da semana: 1ª fala em afirmação no lugar da pergunta 🧪"
+ ],
+ "comentario_destaque": null,
+ "faixa_final": false,
+ "v14": "formato novo: V14 não listada para E se; sem balão",
+ "contexto_antes_do_pedido": "sem pedido de interação; só 'Manda pra quem…' na última fala",
+ "legenda": "Eu amarrei 100 bexigas de festa na cadeira… e não saí do chão. 🎈🪑\nQuantas bexigas levantam uma pessoa de verdade? O Téo fez a conta, subiu… e descobriu o problema de descer.\n\nManda pra quem acha que 100 bexigas bastam 😂\n\n#ese #curiosidades #animacao3d",
+ "capa": {
+  "texto": "QUANTAS BEXIGAS ME LEVANTAM?",
+  "imagem": "o Téo na cadeira de praia subindo com um cacho enorme de bexigas coloridas, cidade pequena embaixo; tudo na faixa central 1080x1440"
+ },
+ "pre_roteiro": {
+  "narrador": "TÉO (TEO_R6), 1ª pessoa, voz do Téo: Piper faber --length-scale 0.88",
+  "personagens": {
+   "TÉO": "TEO_R6 (moletom amarelo, calça azul, topete preto)",
+   "JORGE": "vizinho CharR6 de 3d/src/eps/divida_parts.tsx (camisa xadrez vermelha), sem fala"
+  },
+  "cenarios": [
+   "quintal ensolarado da cidade do Modelo 2 (muro baixo, grama)",
+   "céu acima da cidade (cidade pequena embaixo)",
+   "quintal do Jorge"
+  ],
+  "planos": [
+   {
+    "t": "0,0–2,6 s",
+    "fala": "Eu amarrei cem bexigas de festa na minha cadeira.",
+    "imagem": "GANCHO (TESTE: afirmação em 1ª pessoa, sem pergunta): em 0,0 s o TÉO (TEO_R6) sentado numa cadeira de praia no quintal ensolarado da cidade do Modelo 2, olhando para a câmera, 100 bexigas coloridas amarradas no encosto balançando. Texto GRANDE '100 BEXIGAS = VOO?' com pop. HUD no topo 'BEXIGAS 100 · ALTURA 0 m'. Push-in leve.",
+    "hud": "BEXIGAS 100 · ALTURA 0 m",
+    "legenda": "100 / BEXIGAS"
+   },
+   {
+    "t": "2,6–4,2 s",
+    "fala": "E não saí do chão.",
+    "imagem": "close: a cadeira dá um pulinho de 2 cm e cai de volta (POF + poeira); vizinho JORGE (CharR6 de divida_parts.tsx, camisa xadrez vermelha) debruçado no muro rindo",
+    "hud": "ALTURA 0 m",
+    "legenda": "NADA"
+   },
+   {
+    "t": "4,2–6,8 s",
+    "fala": "Muita gente acha que umas cem bexigas levantam alguém.",
+    "imagem": "plano aberto do quintal; etiqueta vermelha 'MITO' entra com pop sobre o cacho de bexigas",
+    "legenda": "MITO"
+   },
+   {
+    "t": "6,8–9,4 s",
+    "fala": "Mas cada bexiga levanta só catorze gramas.",
+    "imagem": "'Mas…': whip para UMA bexiga sozinha levantando uma etiqueta pendurada; contador gira até '14 g' (V8, tic)",
+    "hud": "1 BEXIGA = 14 g",
+    "legenda": "14 / GRAMAS"
+   },
+   {
+    "t": "9,4–12,0 s",
+    "fala": "Cem bexigas? Um quilo e quatrocentos. Só a minha mochila.",
+    "imagem": "as 100 bexigas soltas da cadeira levantam só a mochila do Téo, que sobe devagar; etiqueta '100 = 1,4 kg'",
+    "hud": "100 → 1,4 kg",
+    "legenda": "SÓ A / MOCHILA"
+   },
+   {
+    "t": "12,0–14,0 s",
+    "fala": "Um celular? Quinze bexigas.",
+    "imagem": "escada de exemplos (V12): celular flutuando com 15 bexigas; etiqueta '200 g = 15'",
+    "hud": "200 g → 15",
+    "legenda": "15"
+   },
+   {
+    "t": "14,0–16,2 s",
+    "fala": "Eu peso quarenta e cinco quilos.",
+    "imagem": "o Téo em cima de uma balança de banheiro no quintal; visor gira até '45 kg' (tic)",
+    "hud": "TÉO 45 kg",
+    "legenda": "45 / QUILOS"
+   },
+   {
+    "t": "16,2–19,4 s",
+    "fala": "Ou seja: três mil, duzentas e quinze bexigas.",
+    "imagem": "odômetro grande gira até '3.215' (V8); montanha de bexigas cobre o quintal inteiro; Jorge some atrás delas; câmera recua",
+    "hud": "BEXIGAS 3.215",
+    "legenda": "3.215"
+   },
+   {
+    "t": "19,4–21,6 s",
+    "fala": "E isso só pra eu flutuar parado.",
+    "imagem": "o Téo pairando 10 cm acima da cadeira, imóvel, braços abertos; etiqueta 'EQUILÍBRIO'",
+    "hud": "ALTURA 0,1 m",
+    "legenda": "PARADO"
+   },
+   {
+    "t": "21,6–23,6 s",
+    "fala": "Pra subir de verdade, mais quinhentas.",
+    "imagem": "mais 500 bexigas entram de lado com pop em sequência; HUD sobe ▲ 3.715",
+    "hud": "BEXIGAS 3.715 ▲",
+    "legenda": "+500"
+   },
+   {
+    "t": "23,6–26,0 s",
+    "fala": "São cinquenta e dois mil litros de hélio.",
+    "imagem": "pilha de cilindros de gás no quintal; etiqueta amarela '52.000 L DE HÉLIO'",
+    "hud": "HÉLIO 52.000 L",
+    "legenda": "52 MIL / LITROS"
+   },
+   {
+    "t": "26,0–28,4 s",
+    "fala": "Aí sim… eu subi!",
+    "imagem": "câmera lenta + flash: a cadeira decola, o Téo vibra; a cidade do Modelo 2 vai ficando pequena embaixo; tarja pequena 'NÃO TENTE ISSO EM CASA'",
+    "hud": "ALTURA ▲ 120 m",
+    "legenda": "SUBI!"
+   },
+   {
+    "t": "28,4–30,0 s",
+    "fala": "Mas e pra descer?",
+    "imagem": "re-gancho: close no rosto do Téo lá no alto, olhando para baixo, preocupado; vento",
+    "legenda": "E PRA / DESCER?"
+   },
+   {
+    "t": "30,0–33,0 s",
+    "fala": "Bexiga de látex murcha em menos de um dia.",
+    "imagem": "timelapse: relógio no canto girando (V8) e as bexigas encolhendo uma a uma; etiqueta 'LÁTEX: ~12–24 h'",
+    "hud": "ALTURA ▼",
+    "legenda": "MURCHA"
+   },
+   {
+    "t": "33,0–36,0 s",
+    "fala": "Então eu desci sozinho. Devagarinho. No quintal do Jorge.",
+    "imagem": "frases-martelo, uma por corte: a cadeira pousa leve no quintal do vizinho; Jorge com a mangueira na mão, boquiaberto; o Téo acena sorrindo",
+    "hud": "ALTURA 0 m",
+    "legenda": "DEVAGARINHO / NO JORGE"
+   },
+   {
+    "t": "36,0–38,5 s",
+    "fala": "Manda pra quem acha que cem bexigas bastam.",
+    "imagem": "o Téo de pé na cadeira, uma bexiga murcha na mão, piscando para a câmera; cartão final @mundoemhistorias",
+    "legenda": "MANDA PRA / ELE"
+   }
+  ],
+  "roteiro": "Eu amarrei cem bexigas de festa na minha cadeira.\nE não saí do chão.\nMuita gente acha que umas cem bexigas levantam alguém.\nMas cada bexiga levanta só catorze gramas.\nCem bexigas? Um quilo e quatrocentos. Só a minha mochila.\nUm celular? Quinze bexigas.\nEu peso quarenta e cinco quilos.\nOu seja: três mil, duzentas e quinze bexigas.\nE isso só pra eu flutuar parado.\nPra subir de verdade, mais quinhentas.\nSão cinquenta e dois mil litros de hélio.\nAí sim… eu subi!\nMas e pra descer?\nBexiga de látex murcha em menos de um dia.\nEntão eu desci sozinho. Devagarinho. No quintal do Jorge.\nManda pra quem acha que cem bexigas bastam."
+ }
+}

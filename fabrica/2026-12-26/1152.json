@@ -1,0 +1,91 @@
+{
+ "data": "2026-12-26",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "criado_em": "2026-12-26T01:01:34Z",
+ "criado_por": "Fábrica 1 · Planejamento (25/12 21:47)",
+ "parte": 1,
+ "votacao": false,
+ "tipo": "unica",
+ "versao_padrao": "unica",
+ "final": false,
+ "problemas": [],
+ "horario": "11:52",
+ "historia": "o-mar-devolve-quem-vai-sozinho",
+ "titulo": "O Mar Devolve Quem Vai Sozinho",
+ "subtipo": "civilizacao",
+ "estilo": "andar",
+ "em_breve": {
+  "pulado": "civilização: sem cartaz EM BREVE (o cartaz é de parte); o story ESTREOU! sai na publicação"
+ },
+ "instrucoes_estacoes": "CIVILIZAÇÃO de uma parte só: Produção, Controle de qualidade e Publicação seguem a seção 'Histórias de civilização de uma parte só' do AGENTE.md POR CIMA dos textos das tarefas (60–90 s; capa só com o título, sem Parte N; sem ANTERIORMENTE, votação ou chamada para a próxima parte; story ESTREOU!/NOVA HISTÓRIA!)",
+ "regra_do_mundo": "Nessa ilha, o mar devolve quem tenta ir embora (na verdade: só quem vai sozinho).",
+ "regras_civilizacao": {
+  "1_furo_obvio": "'Por que ninguém entra no barco do mercado?' — perguntado na cena 6 (~14 s) e mostrado logo antes nas cenas 3–5 (jangada e caiaque devolvidos, barco que vai e ninguém vai); a regra impede: a onda devolve o barco ao píer com quem é da ilha (cenas 8–10). Primeiro sinal da regra na imagem em 0,0 s (banner MARÉ SUBINDO).",
+  "2_saida_obvia_falha": "Dani se esconde nas caixas de banana do barco das 12h00; a 50 m o mar levanta e o barco volta ao píer (cenas 8–10, ~20–26 s, 1ª metade).",
+  "3_virada_explica_o_mundo": "O faroleiro mostra o diário de 1931: um pescador saiu sozinho e ficou 3 dias perdido; desde então o mar devolve só quem vai SOZINHO. Todo mundo fugia escondido, sozinho, por isso voltava (cenas 12–16). Quem controla e por quê: o pedido do farol, para ninguém se perder.",
+  "4_final_feliz": "Dani vai com a Vó Zefa (70 anos sem sair), o mar fica calmo, ela é aprovada com a vó na 1ª fila e a ilha passa a sair de dois em dois. Sem cliffhanger."
+ },
+ "contexto_antes_do_pedido": "sem pedido de interação; só 'Manda pra quem você levaria junto' na última cena",
+ "duracao_alvo": "75–85 s, 25 cenas, 209 palavras",
+ "elenco": {
+  "DANI": "andar_garota_loira · kokoro:pf_dora 1.06/1.04",
+  "ZEFA": "andar_idosa · kokoro:pf_dora 0.94/0.9",
+  "BENE": "andar_pai · kokoro:pm_santa 0.97/0.94",
+  "AURELIO": "andar_cientista · piper:jeff 0.96/0.95"
+ },
+ "relogio_na_tela": [
+  "11:48 (celular)",
+  "12:00 (etiqueta)",
+  "12:03 FALTAM 4h57",
+  "14:10",
+  "16:41",
+  "16:58",
+  "17:40 (resultado)"
+ ],
+ "cena_celular_papel": [
+  "cena 2 celular da audição",
+  "cena 14 diário do farol 1931",
+  "cena 23 resultado APROVADA"
+ ],
+ "estilo_v1_v7": "V1: cada fato vira objeto/etiqueta (celular da audição, placas do caiaque e do barco, etiqueta da onda 50 m, diário 1931, placa CONTINENTE 16:41, resultado); V3: martelos 'Barco de volta. No píer.' / 'Sozinho.' / 'Aprovada.'; V4: caixas de banana, sanfona, vó 70 anos sem sair; V2/V5–V7 não se aplicam.",
+ "regras_virais": "1ª frase = regra do mundo + o problema pessoal (audição às 17h) em ~4 s; 2 exemplos rápidos + o barco do mercado antes da tentativa; R1 banner 'MARÉ SUBINDO' em 0,0 s com o rosto da Dani; R2 falas de 2–6 palavras; R4 o perigo (a onda) atinge a Dani, visível.",
+ "cenarios": "praia (ILHA DA MARÉ, guarda-sol vermelho; dia → tarde), sotao (dentro do farol, janela redonda, tarde), cozinha (casa da vó), estrada (placa CONTINENTE · 16:41), teatro (AUDIÇÕES, cortina vinho).",
+ "legenda": "Nessa ilha, o mar devolve quem tenta ir embora. E a minha audição era às 17h, do outro lado. 🌊🪗\nUma história completa: o barco do mercado, o diário do farol de 1931 e a única regra que ninguém tinha entendido.\n\nManda pra quem você levaria junto 💛\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #finalfeliz",
+ "capa": {
+  "texto": "O Mar Devolve Quem Vai Sozinho",
+  "imagem": "cena 1: Dani em close na praia, banner MARÉ SUBINDO, mar ao fundo"
+ },
+ "comentario_destaque": null,
+ "faixa_final": true,
+ "pre_roteiro": {
+  "historia_json": "historias/o-mar-devolve-quem-vai-sozinho/historia.json (script completo, 25 cenas)",
+  "falas": [
+   "Nessa ilha, *o mar devolve quem tenta ir embora*.",
+   "E a minha audição de sanfona é *hoje, às cinco*. Do outro lado do mar.",
+   "Seu Bené tentou de jangada. *Voltou antes do almoço*.",
+   "A Lúcia tentou de caiaque. *Três vezes*.",
+   "O barco do mercado chega toda terça ao meio-dia. *Ele vai. A gente fica*.",
+   "Por que ninguém *entra nesse barco*?",
+   "Entra. *Aí você vê*.",
+   "Eu me escondi entre as caixas de banana. Ninguém me viu.",
+   "Cinquenta metros… e o mar *levantou*.",
+   "Barco de volta. *No píer*.",
+   "Faltam cinco horas.",
+   "Só uma pessoa entende esse mar: *o faroleiro, Seu Aurélio*.",
+   "O mar não prende. *Ele protege*.",
+   "Em 1931, um pescador saiu sozinho *e se perdeu*.",
+   "Sozinho. *A regra era sozinho*.",
+   "Todo mundo foge escondido. *Por isso volta*.",
+   "Corri pra vó Zefa. *Setenta anos sem sair da ilha*.",
+   "Vó… *vem comigo*?",
+   "Achei que você *nunca ia pedir*.",
+   "Duas no barco. Cinquenta metros, cem, duzentos… *O mar ficou quietinho*.",
+   "Chegamos às *quatro e quarenta e um*.",
+   "Toquei a sanfona com a vó *na primeira fila*.",
+   "*Aprovada*.",
+   "Agora a ilha inteira sai às terças. *De dois em dois*. Até o Seu Bené.",
+   "Nessa ilha, o mar devolve quem vai sozinho. *Eu fui com a minha vó*. / Manda pra quem você levaria junto."
+  ]
+ }
+}

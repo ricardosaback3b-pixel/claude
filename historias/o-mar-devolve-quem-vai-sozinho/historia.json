@@ -1,0 +1,816 @@
+{
+ "slug": "o-mar-devolve-quem-vai-sozinho",
+ "titulo": "O Mar Devolve Quem Vai Sozinho",
+ "tipo": "unica",
+ "subtipo": "civilizacao",
+ "genero": "civilização de uma parte só (entender/fugir), mistério leve com final feliz",
+ "status": "planejada",
+ "estilo": "andar",
+ "narrador": "DANI",
+ "biblia": "Civilização de uma parte só (regra do dono 11/12). REGRA: nessa ilha o mar devolve quem tenta ir embora: jangada, caiaque e até o barco do mercado (que chega toda terça) voltam empurrados por uma onda até o píer. Dani (adolescente) tem audição de sanfona no conservatório do continente hoje às 17h, presencial. Exemplos: Seu Bené (jangada, voltou antes do almoço), Lúcia (caiaque, 3 vezes). FURO ÓBVIO (por que ninguém entra no barco do mercado?) respondido em ~8 s: Dani se esconde nas caixas de banana às 12h00 e a onda devolve o barco ao píer a 50 m. VIRADA (quem controla e por quê): o faroleiro Seu Aurélio mostra o diário do farol de 1931: um pescador saiu sozinho na neblina e ficou 3 dias perdido; desde então o mar devolve só quem vai SOZINHO, para ninguém se perder. Todo mundo sempre fugiu escondido, sozinho, por isso voltava. FINAL FELIZ: Dani pede à Vó Zefa (70 anos sem sair da ilha) para ir junto; o mar fica calmo (14h10), chegam às 16h41, Dani toca com a vó na 1ª fila e é aprovada; agora a ilha sai às terças, de dois em dois. Frase final: 'Nessa ilha, o mar devolve quem vai sozinho. Eu fui com a minha vó.'",
+ "personagens": {
+  "DANI": {
+   "nome": "Dani",
+   "sprite": "andar_garota_loira",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "ZEFA": {
+   "nome": "Vó Zefa",
+   "sprite": "andar_idosa",
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.94,
+   "speed": 0.9
+  },
+  "BENE": {
+   "nome": "Seu Bené",
+   "sprite": "andar_pai",
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.97,
+   "speed": 0.94
+  },
+  "AURELIO": {
+   "nome": "Seu Aurélio",
+   "sprite": "andar_cientista",
+   "voz": "piper:jeff",
+   "pitch": 0.96,
+   "speed": 0.95
+  }
+ },
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-26/1152.json",
+   "resumo": "Dani não consegue sair da ilha onde o mar devolve quem parte; descobre no diário do farol que a regra é só para quem vai sozinho e vai à audição com a vó.",
+   "script": {
+    "cover_text": "O Mar Devolve Quem Vai Sozinho",
+    "faixa": "O MAR DEVOLVE QUEM VAI SOZINHO",
+    "banner": {
+     "remetente": "FAROL DA ILHA · 11:48",
+     "titulo": "MARÉ SUBINDO",
+     "instrucao": "Volte para o píer.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "caption": "Nessa ilha, o mar devolve quem tenta ir embora. E a minha audição era às 17h, do outro lado. 🌊🪗\nUma história completa: o barco do mercado, o diário do farol de 1931 e a única regra que ninguém tinha entendido.\n\nManda pra quem você levaria junto 💛\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #finalfeliz",
+    "scenes": [
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "dia",
+       "seed": 1,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "DANI",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DANI",
+        "texto": "Nessa ilha, *o mar devolve quem tenta ir embora*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "ILHA DA MARÉ · NINGUÉM SAI",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "dia",
+       "seed": 2,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "11:48 · AUDIÇÃO DE SANFONA",
+       "lines": [
+        "Conservatório do continente",
+        "Hoje, 17h · presencial",
+        "!Não aceita atraso"
+       ]
+      },
+      "text": "E a minha audição de sanfona é *hoje, às cinco*. Do outro lado do mar."
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "dia",
+       "seed": 3,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "BENE",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SEU BENÉ · JANGADA · DEVOLVIDO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Seu Bené tentou de jangada. *Voltou antes do almoço*."
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "dia",
+       "seed": 4,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "pan_l",
+      "prop": {
+       "type": "placa",
+       "title": "CAIAQUE DA LÚCIA · DEVOLVIDO 3x"
+      },
+      "text": "A Lúcia tentou de caiaque. *Três vezes*."
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "dia",
+       "seed": 5,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "in",
+      "prop": {
+       "type": "placa",
+       "title": "BARCO DO MERCADO · TERÇA 12h00"
+      },
+      "text": "O barco do mercado chega toda terça ao meio-dia. *Ele vai. A gente fica*."
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "dia",
+       "seed": 6,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "DANI",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "BARCO SAI 12h00",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DANI",
+        "texto": "Por que ninguém *entra nesse barco*?"
+       }
+      ]
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "dia",
+       "seed": 7,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "BENE",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BENE",
+        "texto": "Entra. *Aí você vê*."
+       }
+      ]
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "dia",
+       "seed": 8,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "DANI",
+        "x": 0.5,
+        "scale": 1.1,
+        "enquadramento": "corpo",
+        "eyes": "arregalado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "12:00 · ESCONDIDA NAS BANANAS",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Eu me escondi entre as caixas de banana. Ninguém me viu."
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "dia",
+       "seed": 9,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "tint": [
+       60,
+       90,
+       160
+      ],
+      "etiquetas": [
+       {
+        "texto": "ONDA · 50 m DO PÍER",
+        "x": 615,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Cinquenta metros… e o mar *levantou*."
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "dia",
+       "seed": 10,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "shake",
+      "tensao": true,
+      "martelo": true,
+      "chars": [
+       {
+        "ref": "DANI",
+        "x": 0.5,
+        "scale": 1.1,
+        "enquadramento": "corpo",
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "DEVOLVIDA · PÍER",
+        "x": 615,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Barco de volta. *No píer*."
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "dia",
+       "seed": 11,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "DANI",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "12:03 · FALTAM 4h57",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DANI",
+        "texto": "Faltam cinco horas."
+       }
+      ]
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 2
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "AURELIO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "FAROL · SEU AURÉLIO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "Só uma pessoa entende esse mar: *o faroleiro, Seu Aurélio*."
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 4
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "AURELIO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "neutro"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "AURELIO",
+        "texto": "O mar não prende. *Ele protege*."
+       }
+      ]
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 6
+      },
+      "cam": "in",
+      "prop": {
+       "type": "carta",
+       "title": "DIÁRIO DO FAROL · 1931",
+       "lines": [
+        "Pescador saiu sozinho na neblina.",
+        "!Ficou 3 dias perdido.",
+        "Pedi ao mar: ninguém sai sozinho."
+       ]
+      },
+      "text": "Em 1931, um pescador saiu sozinho *e se perdeu*."
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 8
+      },
+      "cam": "zoom_forte",
+      "martelo": true,
+      "chars": [
+       {
+        "ref": "DANI",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SOZINHO",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Sozinho. *A regra era sozinho*."
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 10
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "AURELIO",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "AURELIO",
+        "texto": "Todo mundo foge escondido. *Por isso volta*."
+       }
+      ]
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "tarde"
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "ZEFA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VÓ ZEFA · 70 ANOS SEM SAIR",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Corri pra vó Zefa. *Setenta anos sem sair da ilha*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "DANI",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DANI",
+        "texto": "Vó… *vem comigo*?"
+       }
+      ]
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "tarde",
+       "seed": 5
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "ZEFA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "ZEFA",
+        "texto": "Achei que você *nunca ia pedir*."
+       }
+      ]
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "tarde",
+       "seed": 12,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "DANI",
+        "x": 0.21
+       },
+       {
+        "ref": "ZEFA",
+        "x": 0.67
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "14:10 · MAR CALMO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "Duas no barco. Cinquenta metros, cem, duzentos… *O mar ficou quietinho*."
+     },
+     {
+      "bg": "estrada",
+      "bg_params": {
+       "texto": "CONTINENTE · 16:41",
+       "hora": "tarde"
+      },
+      "cam": "pan_r",
+      "prop": {
+       "type": "placa",
+       "title": "CONTINENTE · 16:41"
+      },
+      "text": "Chegamos às *quatro e quarenta e um*."
+     },
+     {
+      "bg": "teatro",
+      "bg_params": {
+       "texto": "AUDIÇÕES",
+       "cor": [
+        150,
+        30,
+        50
+       ]
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "DANI",
+        "x": 0.21
+       },
+       {
+        "ref": "ZEFA",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "16:58 · VÓ NA 1ª FILA",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Toquei a sanfona com a vó *na primeira fila*."
+     },
+     {
+      "bg": "teatro",
+      "bg_params": {
+       "texto": "AUDIÇÕES",
+       "cor": [
+        150,
+        30,
+        50
+       ],
+       "seed": 3
+      },
+      "cam": "zoom_forte",
+      "martelo": true,
+      "prop": {
+       "type": "celular",
+       "title": "RESULTADO · 17:40",
+       "lines": [
+        "Dani · sanfona",
+        "APROVADA ✔"
+       ]
+      },
+      "text": "*Aprovada*."
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "tarde",
+       "seed": 13,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "DANI",
+        "x": 0.21,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "BENE",
+        "x": 0.67,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TERÇAS · SAÍDA EM DUPLA",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "Agora a ilha inteira sai às terças. *De dois em dois*. Até o Seu Bené."
+     },
+     {
+      "bg": "praia",
+      "bg_params": {
+       "texto": "ILHA DA MARÉ",
+       "hora": "tarde",
+       "seed": 14,
+       "cor": [
+        230,
+        80,
+        60
+       ]
+      },
+      "cam": "zoom_rosto",
+      "hook": true,
+      "final_feliz": true,
+      "chars": [
+       {
+        "ref": "DANI",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DANI",
+        "texto": "Nessa ilha, o mar devolve quem vai sozinho. *Eu fui com a minha vó*."
+       },
+       {
+        "voz": "DANI",
+        "texto": "Manda pra quem você levaria junto."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -15,7 +15,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 
 ## A Luz do Quiosque (`a-luz-do-quiosque`) — estilo `None`, 
 
-## A Ponte Caída (`a-ponte-caida`) — estilo `cartela`, ENCERRADA (P5 FINAL publicada 23/12)
+## A Ponte Caída (`a-ponte-caida`) — estilo `cartela`, encerrada
 - **Rafa** (RAFA): desenho `fotografo`, voz `piper:cadu` pitch 1.0 speed 1.0
 - **Dona Célia** (CELIA): desenho `vovozinha`, voz `kokoro:pf_dora` pitch 0.88 speed 0.9
 - **Júnior** (JUNIOR): desenho `garoto_gorro_preto`, voz `kokoro:pm_alex` pitch 1.12 speed 1.06
@@ -33,9 +33,9 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Prefeito** (PREFEITO): desenho `prefeito`, voz `kokoro:pm_santa` pitch 0.92 speed 0.9
 - **Policial** (POLICIAL): desenho `policial`, voz `piper:jeff` pitch 0.97 speed 1.0
 
+## E Se Eu Voasse com Bexigas de Festa? (`e-se-bexigas-me-levantassem`) — estilo `motor 3d/ MODELO 2 (CharR6)`, planejada
+
 ## E Se Eu Cavasse até o Outro Lado da Terra? (`e-se-buraco-ate-o-outro-lado`) — estilo `motor 3d/ MODELO 2 (CharR6)`, planejada
-- **Téo** (TÉO): `TEO_R6` (3d/src/CharR6.tsx), voz `piper:faber --length-scale 0.88` (voz fixa do E se)
-- **Vizinho** (VIZINHO): `JORGE` (3d/src/eps/divida_parts.tsx), sem fala
 
 ## E Se Você Soltasse uma Moeda do Arranha-Céu? (`e-se-moeda-do-arranha-ceu`) — estilo `zach-d-films (3D cartoon em código)`, publicada
 
@@ -65,6 +65,12 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Marcos** (MARCOS): desenho `andar_cozinheiro`, voz `piper:cadu` pitch 1.0 speed 1.0
 - **Seu Juca** (JUCA): desenho `andar_vizinho`, voz `kokoro:pm_santa` pitch 0.95 speed 0.92
 
+## O Mar Devolve Quem Vai Sozinho (`o-mar-devolve-quem-vai-sozinho`) — estilo `andar`, planejada
+- **Dani** (DANI): desenho `andar_garota_loira`, voz `kokoro:pf_dora` pitch 1.06 speed 1.04
+- **Vó Zefa** (ZEFA): desenho `andar_idosa`, voz `kokoro:pf_dora` pitch 0.94 speed 0.9
+- **Seu Bené** (BENE): desenho `andar_pai`, voz `kokoro:pm_santa` pitch 0.97 speed 0.94
+- **Seu Aurélio** (AURELIO): desenho `andar_cientista`, voz `piper:jeff` pitch 0.96 speed 0.95
+
 ## O Piano das 22h07 (`o-piano-das-22h07`) — estilo `andar`, publicada
 - **Mel** (MEL): desenho `andar_estudante_ana`, voz `kokoro:pf_dora` pitch 1.06 speed 1.04
 - **Dona Celeste** (CELESTE): desenho `andar_idosa`, voz `kokoro:pf_dora` pitch 0.95 speed 0.9
@@ -72,6 +78,8 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Seu Valter** (VALTER): desenho `andar_empresario`, voz `kokoro:pm_santa` pitch 0.99 speed 1.0
 
 ## O Segredo da Muralha (`o-segredo-da-muralha`) — estilo `minecraft (blocos em código)`, publicada
+
+## O Segredo da Pirâmide (`o-segredo-da-piramide`) — estilo `construção em blocos em código (skills/minecraft) com o Téo em blocos`, planejada
 
 ## O Sombra da Sala 12 (`o-sombra-da-sala-12`) — estilo `andar`, concluida
 - **Teo** (TEO): desenho `andar_menino`, voz `kokoro:pm_alex` pitch 1.12 speed 1.04
@@ -86,6 +94,11 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Dr. Paulo** (PAULO): desenho `andar_cientista`, voz `kokoro:pm_alex` pitch 0.98 speed 1.0
 - **Bia** (BIA): desenho `andar_garota_loira`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
 - **Operador** (TONICO): desenho `andar_idoso`, voz `kokoro:pm_santa` pitch 0.94 speed 0.9
+
+## Os 47 Áudios do Vô (`os-47-audios-do-vo`) — estilo `cartela`, planejada
+- **Lari** (LARI): desenho `garota_moletom_roxo`, voz `kokoro:pf_dora` pitch 1.06 speed 1.04
+- **Vô Osvaldo** (OSVALDO): desenho `vovo`, voz `kokoro:pm_santa` pitch 0.94 speed 0.9
+- **Vó Dirce** (DIRCE): desenho `vovozinha`, voz `kokoro:pf_dora` pitch 0.93 speed 0.9
 
 ## Os Bilhetes no Avental (`os-bilhetes-no-avental`) — estilo `cartela`, publicada
 - **Duda** (DUDA): desenho `garota_bone`, voz `kokoro:pf_dora` pitch 1.05 speed 1.04

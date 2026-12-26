@@ -1,0 +1,33 @@
+{
+ "slug": "os-47-audios-do-vo",
+ "titulo": "Os 47 Áudios do Vô",
+ "estilo": "cartela",
+ "narrador": "LARI",
+ "status": "planejada",
+ "personagens": {
+  "LARI": {
+   "nome": "Lari",
+   "sprite": "garota_moletom_roxo",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "OSVALDO": {
+   "nome": "Vô Osvaldo",
+   "sprite": "vovo",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.94,
+   "speed": 0.9
+  },
+  "DIRCE": {
+   "nome": "Vó Dirce",
+   "sprite": "vovozinha",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.93,
+   "speed": 0.9
+  }
+ }
+}

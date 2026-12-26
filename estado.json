@@ -850,7 +850,9 @@
      "parte": 1,
      "titulo": "O Mar Devolve Quem Vai Sozinho",
      "subtipo": "civilizacao",
-     "ficha": "fabrica/2026-12-26/1152.json"
+     "ficha": "fabrica/2026-12-26/1152.json",
+     "publicado": true,
+     "media_id": "18107411237414295"
     },
     "14:52": {
      "historia": "os-47-audios-do-vo",

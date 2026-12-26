@@ -1,7 +1,7 @@
 {
  "data": "2026-12-26",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-26T01:01:34Z",
  "criado_por": "Fábrica 1 · Planejamento (25/12 21:47)",
  "parte": 1,
@@ -157,5 +157,14 @@
    "links raw do vídeo e da capa: 200"
   ],
   "correcao": "re-render com tools/sobreposicoes.py + comentario_destaque.py final 2.5 74.9; mesma história, falas, vozes e personagens"
+ },
+ "versao_escolhida": "unica",
+ "publicado": {
+  "media_id": "18107411237414295",
+  "story_id": "18041128970677411",
+  "comentario_id": "18083621546427829",
+  "em": "2026-12-26T11:58-03:00",
+  "placar": null,
+  "origem": "video pronto da fábrica"
  }
 }

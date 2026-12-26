@@ -651,12 +651,14 @@
         "capa": "sem_permissao"
       },
       "tiktok": {
-        "id": "7722296923075594247",
+        "id": "7722297511670598933",
         "metricool_id": 481547388,
         "status": "publicado",
         "privacidade": "publico",
         "postado_em": "2026-12-22T21:58-03:00",
-        "video": "videos/teo3d/toque-de-silencio-p2-tiktok.mp4"
+        "video": "videos/teo3d/toque-de-silencio-p2-tiktok.mp4",
+        "url": "https://www.tiktok.com/@mundo.em.historias1/video/7722297511670598933",
+        "obs": "fechamento 25/12: id corrigido pelo Metricool (o registrado 7722296923075594247 não aparece na conta); publicado 22/12 21:58"
       },
       "story_estreou": "18426672133085124"
     },
@@ -1412,8 +1414,12 @@
       "publicado_em": "2026-12-25T14:03:00-03:00",
       "tiktok": {
         "metricool_id": 481069233,
-        "status": "publicando",
-        "obs": "às 14:06 de 25/12 o Metricool ainda mostrava PUBLISHING, sem erro; não reagendar sem conferir"
+        "status": "publicado",
+        "obs": "fechamento 25/12: confirmado publicado pelo Metricool (22 views às 23:30)",
+        "id": "7723289287990545672",
+        "privacidade": "publico",
+        "postado_em": "2026-12-25T14:06:59-03:00",
+        "url": "https://www.tiktok.com/@mundo.em.historias1/video/7723289287990545672"
       }
     },
     {

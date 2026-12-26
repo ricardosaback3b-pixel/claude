@@ -141,7 +141,7 @@ def final_png(W=1080, H=1920):
     d = ImageDraw.Draw(lay)
     f = _font(ANTON, 64)
     linhas = ["O COMENTÁRIO MAIS CURTIDO", "VIRA O PRÓXIMO VÍDEO"]
-    x0, x1, y0 = 70, W - 70, 1380
+    x0, x1, y0 = 70, W - 70, int(os.environ.get("FAIXA_Y", 1380))  # FAIXA_Y: sobe/desce a faixa se cobrir a legenda
     h = 82 + len(linhas) * 78 + 40
     d.rounded_rectangle([x0, y0, x1, y0 + h], 40, fill=(18, 18, 18, 240), outline=(255, 214, 0), width=6)
     _icone(d, W // 2 - 30, y0 + 22, 60, (255, 214, 0))

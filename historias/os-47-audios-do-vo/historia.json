@@ -3,7 +3,7 @@
  "titulo": "Os 47 Áudios do Vô",
  "tipo": "unica",
  "genero": "conto leve de família (comédia + emoção), final feliz",
- "status": "planejada",
+ "status": "produzida",
  "estilo": "cartela",
  "narrador": "LARI",
  "biblia": "Conto de uma parte só (regra do dono 30/11). Vô Osvaldo manda 47 áudios de 0 s no grupo da família às 6h03 (e 52 no dia seguinte); a neta Lari corre até ele e acha o vô de gravata com uma folha riscada 14 vezes. Faltam 5 dias para as bodas de ouro (31/12). Ele quer mandar um recado à Vó Dirce como fez em 1976, quando pediu uma música para 'a moça da padaria' no rádio da cidade; o dedo solta o botão. Lari ensina; ele grava 4:12 e manda sem querer no grupo da família inteira, onde a vó está. A vó responde com 9 s: guardou a fita do rádio até hoje. No réveillon a fita toca à meia-noite e os dois dançam. Hoje ele manda um áudio por dia, nenhum de 0 s.",
@@ -33,7 +33,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "planejada",
+   "status": "aprovada",
    "ficha": "fabrica/2026-12-26/1452.json",
    "resumo": "Vô manda 47 áudios de zero segundos tentando gravar um recado para as bodas de ouro; a neta ensina, o áudio vai para o grupo inteiro e a vó revela que guardou a fita do rádio de 1976.",
    "script": {
@@ -126,7 +126,7 @@
      {
       "bg": "rua_amanhecer",
       "bg_params": {
-       "sign": "RUA DAS ACÁCIAS"
+       "sign": "R. ACÁCIAS"
       },
       "cam": "pan_r",
       "chars": [
@@ -156,7 +156,7 @@
       "bg_params": {
        "hora": "amanhecer",
        "seed": 1,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "in",
       "chars": [
@@ -185,7 +185,7 @@
       "bg_params": {
        "hora": "amanhecer",
        "seed": 2,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -207,15 +207,15 @@
       "bg_params": {
        "hora": "amanhecer",
        "seed": 3,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "zoom_forte",
       "prop": {
        "type": "bilhete",
        "lines": [
         "Dirce,",
-        "!cinquenta anos (riscado)",
-        "!meu amor (riscado)",
+        "~cinquenta anos",
+        "~meu amor",
         "rascunho nº 14"
        ]
       },
@@ -226,7 +226,7 @@
       "bg_params": {
        "hora": "amanhecer",
        "seed": 4,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -248,7 +248,7 @@
       "bg_params": {
        "hora": "amanhecer",
        "seed": 5,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -292,7 +292,7 @@
        "type": "lista",
        "title": "31/12 · BODAS DE OURO",
        "lines": [
-        "Osvaldo ♥ Dirce",
+        "Osvaldo e Dirce",
         "50 anos",
         "Festa 20h · quintal",
         "!FALTAM 5 DIAS"
@@ -305,7 +305,7 @@
       "bg_params": {
        "hora": "dia",
        "seed": 6,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -327,7 +327,7 @@
       "bg_params": {
        "hora": "dia",
        "seed": 7,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "pan_r",
       "chars": [
@@ -354,7 +354,7 @@
       "bg_params": {
        "hora": "dia",
        "seed": 8,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "in",
       "prop": {
@@ -373,7 +373,7 @@
       "bg_params": {
        "hora": "dia",
        "seed": 9,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -396,7 +396,7 @@
       "bg_params": {
        "hora": "dia",
        "seed": 10,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -418,12 +418,12 @@
       "bg_params": {
        "hora": "dia",
        "seed": 11,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "zoom_forte",
       "prop": {
        "type": "celular",
-       "title": "SEGURE PARA GRAVAR 🎤",
+       "title": "SEGURE PARA GRAVAR",
        "lines": [
         "!dedo soltou em 0,3 s",
         "!áudio: 0:00"
@@ -436,7 +436,7 @@
       "bg_params": {
        "hora": "dia",
        "seed": 12,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "pan_l",
       "chars": [
@@ -470,14 +470,14 @@
       "bg_params": {
        "hora": "dia",
        "seed": 13,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "in",
       "prop": {
        "type": "celular",
        "title": "GRAVANDO… 0:12",
        "lines": [
-        "🔴 segura, vô!"
+        "!segura, vô!"
        ]
       },
       "text": "Doze segundos."
@@ -487,14 +487,14 @@
       "bg_params": {
        "hora": "dia",
        "seed": 14,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "pan_l",
       "prop": {
        "type": "celular",
        "title": "GRAVANDO… 1:40",
        "lines": [
-        "🔴 não solta!"
+        "!não solta!"
        ]
       },
       "text": "Um minuto e quarenta."
@@ -504,12 +504,12 @@
       "bg_params": {
        "hora": "dia",
        "seed": 15,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "zoom_forte",
       "prop": {
        "type": "celular",
-       "title": "GRAVADO ✔ 4:12",
+       "title": "GRAVADO · 4:12",
        "lines": [
         "Pra Dirce · 50 anos"
        ]
@@ -520,8 +520,82 @@
       "bg": "sala_estar",
       "bg_params": {
        "hora": "dia",
+       "seed": 21,
+       "texto": "1976"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "OSVALDO",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "OSVALDO",
+        "texto": "E se ela achar *bobagem*, Lari?"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "50 ANOS · 1 ÁUDIO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         40,
+         40
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 22,
+       "texto": "1976"
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "LARI",
+        "x": 0.3,
+        "scale": 0.95
+       },
+       {
+        "ref": "OSVALDO",
+        "x": 0.72,
+        "scale": 0.95
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LARI",
+        "texto": "Vô, ela casou com você. *Manda*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "DEDO NO BOTÃO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
        "seed": 16,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -532,20 +606,32 @@
         "mouth": "o"
        }
       ],
-      "text": "Aí ele apertou *enviar*…"
+      "text": "Aí ele apertou *enviar*…",
+      "etiquetas": [
+       {
+        "texto": "ENVIAR",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ]
      },
      {
       "bg": "sala_estar",
       "bg_params": {
        "hora": "dia",
        "seed": 17,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "shake",
       "martelo": true,
       "prop": {
        "type": "celular",
-       "title": "!ENVIADO PARA:",
+       "title": "ENVIADO PARA:",
        "lines": [
         "!GRUPO DA FAMÍLIA (23)"
        ]
@@ -557,7 +643,7 @@
       "bg_params": {
        "hora": "dia",
        "seed": 18,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "zoom_tremido",
       "chars": [
@@ -580,14 +666,14 @@
       "bg_params": {
        "hora": "dia",
        "seed": 19,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "in",
       "prop": {
        "type": "celular",
        "title": "GRUPO DA FAMÍLIA",
        "lines": [
-        "Tia Cris: 😭😭😭",
+        "Tia Cris: CHORANDO AQUI",
         "Mãe: chorando no trabalho",
         "Vó Dirce está gravando áudio…"
        ]
@@ -599,7 +685,7 @@
       "bg_params": {
        "hora": "dia",
        "seed": 20,
-       "texto": "1976 ♥"
+       "texto": "1976"
       },
       "cam": "zoom_forte",
       "prop": {
@@ -642,9 +728,27 @@
       "cam": "in",
       "prop": {
        "type": "placa",
-       "title": "FITA · RÁDIO 1976 · GAVETA DA DIRCE"
+       "title": "FITA DE 1976"
       },
       "text": "Cinquenta anos com a fita *na gaveta das meias*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "dia",
+       "seed": 9
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "celular",
+       "title": "GRUPO DA FAMÍLIA",
+       "lines": [
+        "Tia Cris: VAI TER FESTA!",
+        "Mãe: eu levo o rádio",
+        "!31/12 · 20h · quintal"
+       ]
+      },
+      "text": "E o grupo inteiro *virou festa*."
      },
      {
       "bg": "praca",
@@ -747,8 +851,33 @@
        }
       ]
      }
-    ]
+    ],
+    "etiquetas_fixas": true,
+    "final": true
    }
   }
- ]
+ ],
+ "personagens_travados": {
+  "LARI": {
+   "nome": "Lari",
+   "sprite": "garota_moletom_roxo",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "OSVALDO": {
+   "nome": "Vô Osvaldo",
+   "sprite": "vovo",
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.94,
+   "speed": 0.9
+  },
+  "DIRCE": {
+   "nome": "Vó Dirce",
+   "sprite": "vovozinha",
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.93,
+   "speed": 0.9
+  }
+ }
 }

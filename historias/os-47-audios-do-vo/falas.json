@@ -25,5 +25,183 @@
    "speed": 0.9
   }
  },
- "partes": {}
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "LARI",
+    "texto": "Às seis e três, meu vô mandou *quarenta e sete áudios*."
+   },
+   {
+    "cena": 2,
+    "personagem": "LARI",
+    "texto": "Todos de *zero segundos*."
+   },
+   {
+    "cena": 3,
+    "personagem": "LARI",
+    "texto": "A tia Cris achou que ele *tinha caído*."
+   },
+   {
+    "cena": 4,
+    "personagem": "LARI",
+    "texto": "Corri as *três quadras* de pijama e chinelo."
+   },
+   {
+    "cena": 5,
+    "personagem": "LARI",
+    "texto": "E achei o vô na sala. *De gravata*. Às seis da manhã."
+   },
+   {
+    "cena": 6,
+    "personagem": "OSVALDO",
+    "texto": "Tá tudo bem! *Volta pra cama*."
+   },
+   {
+    "cena": 7,
+    "personagem": "LARI",
+    "texto": "Na mão dele, uma folha *riscada catorze vezes*."
+   },
+   {
+    "cena": 8,
+    "personagem": "LARI",
+    "texto": "Vô… *o que é isso*?"
+   },
+   {
+    "cena": 9,
+    "personagem": "OSVALDO",
+    "texto": "Nada! *Lista do mercado*."
+   },
+   {
+    "cena": 10,
+    "personagem": "LARI",
+    "texto": "No dia seguinte: *cinquenta e dois*."
+   },
+   {
+    "cena": 11,
+    "personagem": "LARI",
+    "texto": "Aí eu vi o calendário: *bodas de ouro*, dia trinta e um."
+   },
+   {
+    "cena": 12,
+    "personagem": "OSVALDO",
+    "texto": "Eu queria mandar *um recado pra ela*."
+   },
+   {
+    "cena": 13,
+    "personagem": "OSVALDO",
+    "texto": "Igual no rádio, *em setenta e seis*."
+   },
+   {
+    "cena": 14,
+    "personagem": "LARI",
+    "texto": "Ele pediu uma música pra ela *no rádio da cidade*."
+   },
+   {
+    "cena": 15,
+    "personagem": "LARI",
+    "texto": "E ela ouviu?"
+   },
+   {
+    "cena": 16,
+    "personagem": "OSVALDO",
+    "texto": "Casou comigo, *não casou*?"
+   },
+   {
+    "cena": 17,
+    "personagem": "LARI",
+    "texto": "O problema: o dedo dele *soltava o botão* antes de falar."
+   },
+   {
+    "cena": 18,
+    "personagem": "LARI",
+    "texto": "Então eu virei *professora de áudio*. Aula um: segura o botão."
+   },
+   {
+    "cena": 19,
+    "personagem": "LARI",
+    "texto": "Doze segundos."
+   },
+   {
+    "cena": 20,
+    "personagem": "LARI",
+    "texto": "Um minuto e quarenta."
+   },
+   {
+    "cena": 21,
+    "personagem": "LARI",
+    "texto": "Quatro minutos e doze. Ele chorou no meio. *Perfeito*."
+   },
+   {
+    "cena": 22,
+    "personagem": "OSVALDO",
+    "texto": "E se ela achar *bobagem*, Lari?"
+   },
+   {
+    "cena": 23,
+    "personagem": "LARI",
+    "texto": "Vô, ela casou com você. *Manda*."
+   },
+   {
+    "cena": 24,
+    "personagem": "LARI",
+    "texto": "Aí ele apertou *enviar*…"
+   },
+   {
+    "cena": 25,
+    "personagem": "LARI",
+    "texto": "…no grupo. *Da família inteira*."
+   },
+   {
+    "cena": 26,
+    "personagem": "LARI",
+    "texto": "Vô! *A vó tá no grupo*!"
+   },
+   {
+    "cena": 27,
+    "personagem": "LARI",
+    "texto": "Ninguém respirou. *A vó tava gravando*."
+   },
+   {
+    "cena": 28,
+    "personagem": "LARI",
+    "texto": "Nove segundos."
+   },
+   {
+    "cena": 29,
+    "personagem": "DIRCE",
+    "texto": "Osvaldo, eu guardei a fita do rádio. *Até hoje*."
+   },
+   {
+    "cena": 30,
+    "personagem": "LARI",
+    "texto": "Cinquenta anos com a fita *na gaveta das meias*."
+   },
+   {
+    "cena": 31,
+    "personagem": "LARI",
+    "texto": "E o grupo inteiro *virou festa*."
+   },
+   {
+    "cena": 32,
+    "personagem": "LARI",
+    "texto": "No dia trinta e um, a fita tocou *à meia-noite*."
+   },
+   {
+    "cena": 33,
+    "personagem": "LARI",
+    "texto": "E os dois dançaram *a música de setenta e seis*."
+   },
+   {
+    "cena": 34,
+    "personagem": "LARI",
+    "texto": "Hoje ele manda um áudio por dia pra ela. *Nenhum de zero segundos*."
+   },
+   {
+    "cena": 35,
+    "personagem": "LARI",
+    "texto": "Manda pra quem tem um vô assim."
+   }
+  ]
+ }
 }

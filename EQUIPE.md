@@ -165,13 +165,3 @@ O saldo fica em `creditos.json`. **O fiscal é o caixa:** atualiza no Fechamento
 
 ## 8. Resumo para o dono
 Resultado; quem fez; as notas (ex.: "roteiro 8, som 9, vídeo 6 → 8, final 8"); o que voltou e por quê; o que ficou pendente.
-
-## 9. Conversa do dia (dono, 26/12/2026)
-Dono: "Eu quero ver a conversa diária deles, quando eles passam. Pode mandar sem traduzir. A comunicação dos agentes entre si durante o dia, não falando comigo." Vale para toda sessão agendada; nunca atrasa nem impede um post.
-
-O que um agente escreve para outro fica guardado inteiro em `fabrica/<data>/conversa.md`, só acrescentando no fim, com `HH:MM · de → para` numa linha e o texto original embaixo:
-- **Pedido e resposta:** o que o diretor (ou quem coordena) mandou para o agente e o que o agente respondeu, colados sem resumir, traduzir nem corrigir. Reprovação, discordância e conserto entram igual.
-- **Entre sessões (fábrica 2D):** antes de encerrar, quem termina escreve o recado para o próximo (estrategista → produtor-2d → revisor → publicador): o que entregou, o que ficou fraco, o que conferir. O próximo lê e responde ali mesmo antes de começar.
-- Só conversa que aconteceu. Fez tudo sozinho, sem agente separado? Escreva isso em uma linha; nunca invente a fala de um colega.
-- Não escreva para o dono nem explique termo. Nada de senha, chave ou dado de pagamento: o repositório é público.
-- Vai junto no commit que a sessão já faz. "Sem post neste horário" e rodada sem comentário novo não escrevem nada.

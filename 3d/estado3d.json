@@ -775,7 +775,21 @@
         "voltas": "1 (revisor 6 -> 8: rosto da Nina coberto 5-7,8 s, 'Abrei' 28,6 s, legenda, RESOLVIDO cortado)"
       },
       "media_id": "17970162438233308",
-      "postado_em": "2026-12-25T21:56:00-03:00"
+      "postado_em": "2026-12-25T21:56:00-03:00",
+      "youtube": {
+        "id": "8gDeB70z5Nw",
+        "url": "https://www.youtube.com/watch?v=8gDeB70z5Nw",
+        "status": "publicado",
+        "postado_em": "2026-12-25T21:58:00-03:00"
+      },
+      "tiktok": {
+        "id": null,
+        "metricool_id": 486206260,
+        "status": "agendado",
+        "privacidade": "publico",
+        "postado_em": "2026-12-25T21:59:00-03:00",
+        "video": "videos/teo3d/cubo-das-salas-tiktok.mp4"
+      }
     }
   ],
   "vozes": {

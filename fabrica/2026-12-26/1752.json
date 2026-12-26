@@ -1,7 +1,7 @@
 {
  "data": "2026-12-26",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-26T01:01:34Z",
  "criado_por": "Fábrica 1 · Planejamento (25/12 21:47)",
  "parte": 1,
@@ -82,7 +82,7 @@
   "medida": "pulo até 3 s no Instagram com 24 h (TikTok 48 h)",
   "deu_certo_se": "pulo até 3 s menor que o do E se do buraco (e abaixo de 33,9%)"
  },
- "reel_teste": null,
+ "reel_teste": false,
  "testes": [
   "VÍDEO TESTE da semana: 1ª fala em afirmação no lugar da pergunta 🧪"
  ],
@@ -268,5 +268,10 @@
    "resposta_final": 2
   },
   "motivo": "gancho com afirmação + texto grande + Téo em 0,0 s; 'Mas… 14 gramas' em ~6 s; escalada clara com HUD, mas 2 etiquetas ficam cobertas pela legenda (-1); final surpreendente (desce no quintal do Jorge) + 'Manda pra quem…'"
- }
+ },
+ "versao_escolhida": "unica",
+ "media_id": "17927590086459097",
+ "publicado_em": "2026-12-26T18:05-03:00",
+ "seguidores_ig": 26,
+ "placar": "não se aplica (uma parte, sem votação)"
 }

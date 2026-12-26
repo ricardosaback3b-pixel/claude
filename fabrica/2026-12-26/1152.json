@@ -1,7 +1,7 @@
 {
  "data": "2026-12-26",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-26T01:01:34Z",
  "criado_por": "Fábrica 1 · Planejamento (25/12 21:47)",
  "parte": 1,
@@ -26,7 +26,7 @@
   "3_virada_explica_o_mundo": "O faroleiro mostra o diário de 1931: um pescador saiu sozinho e ficou 3 dias perdido; desde então o mar devolve só quem vai SOZINHO. Todo mundo fugia escondido, sozinho, por isso voltava (cenas 12–16). Quem controla e por quê: o pedido do farol, para ninguém se perder.",
   "4_final_feliz": "Dani vai com a Vó Zefa (70 anos sem sair), o mar fica calmo, ela é aprovada com a vó na 1ª fila e a ilha passa a sair de dois em dois. Sem cliffhanger."
  },
- "contexto_antes_do_pedido": "sem pedido de interação; só \"Manda pra quem você levaria junto\" na última cena (~73 s de 78 s)",
+ "contexto_antes_do_pedido": "ok, sem pedido de interação; só \"Manda pra quem você levaria junto\" na última fala (~73 s de 78 s). Rodízio: bate com o calendário (sáb 26/12 11:52 = civilização), sem \"amanhã\"/\"24h\".",
  "duracao_alvo": "75–85 s, 25 cenas, 209 palavras",
  "elenco": {
   "DANI": "andar_garota_loira · kokoro:pf_dora 1.06/1.04",
@@ -48,7 +48,15 @@
   "cena 14 diário do farol 1931",
   "cena 23 resultado APROVADA"
  ],
- "estilo_v1_v7": "V1: cada fato vira objeto/etiqueta (celular da audição, placas do caiaque e do barco, etiqueta da onda 50 m, diário 1931, placa CONTINENTE 16:41, resultado); V3: martelos 'Barco de volta. No píer.' / 'Sozinho.' / 'Aprovada.'; V4: caixas de banana, sanfona, vó 70 anos sem sair; V2/V5–V7 não se aplicam. | Produção: aplicado (etiquetas fixas por cima do quadro em todas as cenas citadas, banner MARÉ SUBINDO em 0,0 s; placas encurtadas para caber: \"DEVOLVIDO 3x\"+etiqueta CAIAQUE DA LÚCIA, \"TERÇA · 12h00\"+etiqueta BARCO DO MERCADO; etiquetas das cenas 1, 6 e 15 descidas para não cobrir a boca).",
+ "estilo_v1_v7": {
+  "V1": "corrigido: as cenas 4, 5, 8, 9, 10 e 20 só tinham etiqueta sobre praia vazia; agora mostram o caiaque da Lúcia, o barco do mercado no mar, o barco no píer com as caixas de banana, a onda levantando o barco e o barco devolvido ao píer (parâmetros novos e opcionais em cenarios.py > praia: pier, caiaque, barco, caixas)",
+  "V2": "não se aplica",
+  "V3": "ok (Barco de volta. No píer. / Sozinho. / Aprovada.)",
+  "V4": "ok (caixas de banana, sanfona, 70 anos sem sair)",
+  "V5": "não se aplica",
+  "V6": "não se aplica",
+  "V7": "não se aplica"
+ },
  "regras_virais": "1ª frase = regra do mundo + o problema pessoal (audição às 17h) em ~4 s; 2 exemplos rápidos + o barco do mercado antes da tentativa; R1 banner 'MARÉ SUBINDO' em 0,0 s com o rosto da Dani; R2 falas de 2–6 palavras; R4 o perigo (a onda) atinge a Dani, visível. | Produção: renderizado com tools/sobreposicoes.py (banner R1 + etiquetas); roteiro do Planejamento mantido (25 cenas, 77,96 s).",
  "cenarios": "praia (ILHA DA MARÉ, guarda-sol vermelho; dia → tarde), sotao (dentro do farol, janela redonda, tarde), cozinha (casa da vó), estrada (placa CONTINENTE · 16:41), teatro (AUDIÇÕES, cortina vinho).",
  "legenda": "Nessa ilha, o mar devolve quem tenta ir embora. E a minha audição era às 17h, do outro lado. 🌊🪗\nUma história completa: o barco do mercado, o diário do farol de 1931 e a única regra que ninguém tinha entendido.\n\nManda pra quem você levaria junto 💛\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #finalfeliz",
@@ -100,5 +108,54 @@
    "roteiro": "Nessa ilha, o mar devolve quem tenta ir embora. E a minha audição de sanfona é hoje, às cinco. Do outro lado do mar. Seu Bené tentou de jangada. Voltou antes do almoço. A Lúcia tentou de caiaque. Três vezes. O barco do mercado chega toda terça ao meio-dia. Ele vai. A gente fica. Por que ninguém entra nesse barco? Entra. Aí você vê. Eu me escondi entre as caixas de banana. Ninguém me viu. Cinquenta metros… e o mar levantou. Barco de volta. No píer. Faltam cinco horas. Só uma pessoa entende esse mar: o faroleiro, Seu Aurélio. O mar não prende. Ele protege. Em 1931, um pescador saiu sozinho e se perdeu. Sozinho. A regra era sozinho. Todo mundo foge escondido. Por isso volta. Corri pra vó Zefa. Setenta anos sem sair da ilha. Vó… vem comigo? Achei que você nunca ia pedir. Duas no barco. Cinquenta metros, cem, duzentos… O mar ficou quietinho. Chegamos às quatro e quarenta e um. Toquei a sanfona com a vó na primeira fila. Aprovada. Agora a ilha inteira sai às terças. De dois em dois. Até o Seu Bené. Nessa ilha, o mar devolve quem vai sozinho. Eu fui com a minha vó. Manda pra quem você levaria junto."
   }
  },
- "faixa_final_obs": "faixa \"O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO\" de 72,4 s a 74,9 s (antes do cartão FIM); cobre a legenda escrita da última frase, a fala continua"
+ "faixa_final_obs": "faixa \"O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO\" de 72,4 s a 74,9 s (antes do cartão FIM); cobre a legenda escrita da última frase, a fala continua",
+ "aprovado_em": "2026-12-26T13:40:00Z",
+ "aprovado_por": "Fábrica 3 · Controle de qualidade (26/12 10:22)",
+ "resultado_cedo_ok": "não se aplica (civilização, sem META)",
+ "anteriormente_ok": "não se aplica (civilização de uma parte só)",
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (11:48, 12h00, 12:03 FALTAM 4h57, 14:10, 16:41, 16:58)",
+  "5": "ok (celular da audição, diário 1931, resultado)",
+  "6": "não se aplica (civilização: virada do diário + final feliz)",
+  "7": "não se aplica (civilização)",
+  "8": "ok (linha 1 = regra do mundo; \"Manda pra quem você levaria junto\")",
+  "9": "ok (banner MARÉ SUBINDO + rosto da Dani em 0,0 s; sem faixas de votação)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "corrigido (cena 9: a onda agora aparece levantando o barco onde a Dani está, etiqueta \"DANI NO BARCO · ONDA 50 m\")",
+  "R5": "não se aplica",
+  "R6": "ok (78 s, dentro dos 60–90 s da civilização)",
+  "R7": "não se aplica",
+  "R8": "ok"
+ },
+ "travas_civilizacao_ok": "ok: 1 furo óbvio (~14 s, cenas 3–6), 2 saída óbvia falha (cenas 8–10, ~20–26 s), 3 virada do diário de 1931 explica o mundo, 4 final feliz fechado sem cliffhanger",
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a": 2,
+   "b": 2,
+   "c": 1,
+   "d": 2,
+   "e": 2
+  },
+  "motivo": "antes da correção: 8 (c=1, V1 fraco: barco, caiaque e onda só como etiqueta em praia vazia). Depois: abertura com banner + rosto + fala em 0,0 s, gancho com regra do mundo + audição às 5, relógio visível em 6 cenas, virada do diário + final feliz + Manda pra quem. c fica 1 pela sequência de 5 cenas no farol com planos parecidos."
+ },
+ "qc": {
+  "checado": [
+   "ficha x vídeo (história, parte 1, personagens e vozes do elenco)",
+   "capa com o título sem Parte N (cena de capa não mudou)",
+   "folha de quadros do vídeo todo",
+   "duração 77,96 s, áudio presente, sem silêncios > 1,2 s",
+   "faixa final V14 de 72,4 a 74,9 s, antes do FIM",
+   "preparar.py e checar_catalogos sem erros",
+   "links raw do vídeo e da capa: 200"
+  ],
+  "correcao": "re-render com tools/sobreposicoes.py + comentario_destaque.py final 2.5 74.9; mesma história, falas, vozes e personagens"
+ }
 }

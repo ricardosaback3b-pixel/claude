@@ -174,7 +174,8 @@
         230,
         80,
         60
-       ]
+       ],
+       "caiaque": true
       },
       "cam": "pan_l",
       "prop": {
@@ -205,7 +206,8 @@
         230,
         80,
         60
-       ]
+       ],
+       "barco": "mar"
       },
       "cam": "in",
       "prop": {
@@ -307,7 +309,10 @@
         230,
         80,
         60
-       ]
+       ],
+       "barco": "pier",
+       "pier": true,
+       "caixas": true
       },
       "cam": "shake",
       "tensao": true,
@@ -344,7 +349,8 @@
         230,
         80,
         60
-       ]
+       ],
+       "barco": "onda"
       },
       "cam": "zoom_forte",
       "tensao": true,
@@ -355,9 +361,9 @@
       ],
       "etiquetas": [
        {
-        "texto": "ONDA · 50 m DO PÍER",
+        "texto": "DANI NO BARCO · ONDA 50 m",
         "x": 615,
-        "y": 900,
+        "y": 1600,
         "cor": [
          200,
          20,
@@ -377,7 +383,9 @@
         230,
         80,
         60
-       ]
+       ],
+       "barco": "pier",
+       "pier": true
       },
       "cam": "shake",
       "tensao": true,
@@ -660,7 +668,8 @@
         230,
         80,
         60
-       ]
+       ],
+       "barco": "mar"
       },
       "cam": "out",
       "chars": [

@@ -636,9 +636,56 @@ def praia(p):
     cor = _p(p, "cor", (230, 60, 60))
     d.polygon([(E.BW - 260, 1300), (E.BW - 120, 1000), (E.BW + 20, 1300)], fill=cor)  # guarda-sol
     d.line([E.BW - 120, 1000, E.BW - 120, 1600], fill=(80, 60, 40), width=10)
+    _praia_extras(d, p, mar)
     if p.get("texto"):
         txt(d, (E.BW // 2, 1980), p["texto"], E.BW - 300, 100, (120, 80, 50))
     return img
+
+
+def _barco(d, cx, base, esc=1.0, ang=0.0, caixas=False):
+    """Barco de madeira com cabine (opcional: caixas de banana no convés)."""
+    def r(x, y):
+        a = math.radians(ang)
+        x, y = x * esc, y * esc
+        return (cx + x * math.cos(a) - y * math.sin(a), base + x * math.sin(a) + y * math.cos(a))
+    d.polygon([r(-300, -90), r(300, -90), r(230, 40), r(-230, 40)], fill=(150, 70, 40), outline=(40, 25, 15))
+    d.polygon([r(-300, -90), r(300, -90), r(290, -60), r(-290, -60)], fill=(240, 240, 235))
+    d.polygon([r(40, -90), r(220, -90), r(220, -260), r(40, -260)], fill=(245, 245, 240), outline=(40, 40, 40))
+    d.polygon([r(70, -230), r(190, -230), r(190, -160), r(70, -160)], fill=(120, 190, 230))
+    d.polygon([r(30, -270), r(230, -270), r(230, -250), r(30, -250)], fill=(30, 90, 200))
+    if caixas:
+        for i, (x0, y0) in enumerate([(-260, -90), (-160, -90), (-60, -90), (-210, -160), (-110, -160)]):
+            d.polygon([r(x0, y0), r(x0 + 95, y0), r(x0 + 95, y0 - 70), r(x0, y0 - 70)], fill=(200, 150, 80), outline=(90, 60, 30))
+            d.polygon([r(x0 + 15, y0 - 45), r(x0 + 80, y0 - 45), r(x0 + 80, y0 - 25), r(x0 + 15, y0 - 25)], fill=(250, 210, 40))
+
+
+def _praia_extras(d, p, mar):
+    """Extras opcionais da praia (desligados por padrão): pier, caiaque, barco, caixas, onda."""
+    if p.get("pier"):
+        d.polygon([(E.BW // 2 - 90, 1470), (E.BW // 2 + 90, 1460), (E.BW // 2 + 60, 1080), (E.BW // 2 - 60, 1080)], fill=(150, 105, 60), outline=(70, 45, 25))
+        for y in range(1100, 1460, 45):
+            d.line([E.BW // 2 - 85, y, E.BW // 2 + 85, y], fill=(110, 75, 40), width=4)
+    if p.get("caiaque"):
+        cx, y = E.BW // 2 + 60, 1250
+        d.ellipse([cx - 230, y - 35, cx + 230, y + 35], fill=(245, 130, 30), outline=(90, 40, 10), width=4)
+        d.ellipse([cx - 60, y - 22, cx + 60, y + 10], fill=(60, 40, 30))
+        d.line([cx - 200, y - 120, cx + 200, y + 60], fill=(70, 50, 30), width=10)
+    b = p.get("barco")
+    if b == "mar":
+        _barco(d, E.BW // 2, 1300, 0.9, caixas=p.get("caixas", False))
+    elif b == "pier":
+        _barco(d, E.BW // 2 + 330, 1340, 0.75, caixas=p.get("caixas", False))
+    elif b == "onda":
+        d.polygon([(0, 1450), (0, 900), (250, 640), (560, 520), (860, 560), (1060, 700), (1120, 860), (980, 800),
+                   (900, 900), (E.BW, 1050), (E.BW, 1450)], fill=sh(mar, 0.8))
+        d.polygon([(560, 520), (860, 560), (1060, 700), (1120, 860), (980, 800), (900, 700), (720, 600)], fill=(235, 245, 250))
+        for k in range(6):
+            d.arc([150 + k * 140, 900 + k * 30, 420 + k * 140, 1100 + k * 30], 200, 340, fill=(235, 245, 250), width=8)
+        _barco(d, 430, 980, 0.8, ang=-18, caixas=True)
+    if p.get("caixas") and b not in ("mar", "pier", "onda"):
+        for x0, y0 in [(150, 1720), (250, 1720), (200, 1640), (870, 1720), (970, 1720), (920, 1640)]:
+            d.rectangle([x0, y0 - 80, x0 + 100, y0], fill=(200, 150, 80), outline=(90, 60, 30), width=4)
+            d.rectangle([x0 + 15, y0 - 55, x0 + 85, y0 - 30], fill=(250, 210, 40))
 
 
 def praca(p):

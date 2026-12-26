@@ -748,7 +748,7 @@
       "data": "2026-12-25",
       "modelo": "2",
       "formato": "teo3d",
-      "status": "aprovado",
+      "status": "publicado",
       "video": "videos/teo3d/cubo-das-salas.mp4",
       "capa": "videos/teo3d/cubo-das-salas-capa.jpg",
       "legenda": "Nessa cidade, as salas trocam de lugar a cada hora, com a gente dentro 🔄\nVocê ia tapar os ouvidos ou cantar junto com o cuco? 🎶\n#historiacurta #animacao3d #nessacidade",
@@ -773,7 +773,9 @@
         "nota_equipe": 8,
         "viral_predictor": 70,
         "voltas": "1 (revisor 6 -> 8: rosto da Nina coberto 5-7,8 s, 'Abrei' 28,6 s, legenda, RESOLVIDO cortado)"
-      }
+      },
+      "media_id": "17970162438233308",
+      "postado_em": "2026-12-25T21:56:00-03:00"
     }
   ],
   "vozes": {

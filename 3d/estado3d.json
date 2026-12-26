@@ -1,15 +1,9 @@
 {
   "_equipe": "LEIA PRIMEIRO (dono, 22/12/2026): esta sessão é um especialista fixo da equipe. Veja quem é você em EQUIPE.md, seção 1; leia .claude/agents/<agente>.md e rode python3 tools/regras.py <agente>. Prova de que fez isso: comece a mensagem do commit com o seu nome entre colchetes, ex.: [publicador] ou [comentarios]. O texto da tarefa continua valendo. DIAS NOVOS DO TÉO 3D (dono, 23/12/2026: \"Faça o que acha melhor para viralizar. O agente certo tem toda a autorização para mudar o que precisa. Requisito: tem que ter o Téo\"): SEGUNDA, terça, quinta, SEXTA e domingo, 21:52. Segunda e sexta são dias normais de Téo 3D (produzir 15:23, publicar 21:52, nas 3 redes), mesmo onde o texto da tarefa ainda diz só \"terça, quinta e domingo\". O Téo Explica e o vlog do Prédio estão pausados. CRÉDITOS (dono, 23/12/2026): antes de produzir ou agendar TikTok, leia creditos.json e siga EQUIPE.md, seção 7. Em dezembro só resta 1 vaga de TikTok, reservada para o Toque de Silêncio P3 (24/12); de 25 a 31/12, publique só no Instagram e no YouTube.",
   "formato": "historia_completa: 55 a 70 s, final feliz (desde 25/12/2026; antes 90-150 s). Partes de série: ver serie_especial.",
-  "historia_atual": "cubo-das-salas",
+  "historia_atual": "cidade-sem-cor",
   "titulo": "Nessa cidade, as salas trocam de lugar",
   "fila_historias": [
-    {
-      "slug": "cubo-das-salas",
-      "modelo": "2",
-      "ideia_de": "Cubo",
-      "doc": "3d/historias/fila/filmes-modelo2.md"
-    },
     {
       "slug": "cidade-sem-cor",
       "modelo": "2",
@@ -101,6 +95,12 @@
       "titulo": "Nessa cidade, o silêncio tinha um segredo",
       "premissa": "Toque de Silêncio, parte final: o segredo do galpão revelado",
       "data": "2026-12-24"
+    },
+    {
+      "slug": "cubo-das-salas",
+      "titulo": "Nessa cidade, as salas trocam de lugar",
+      "premissa": "Cidade em que as salas trocam de lugar a cada hora, com Téo e Nina dentro",
+      "data": "2026-12-25"
     }
   ],
   "episodios": [
@@ -780,16 +780,18 @@
         "id": "8gDeB70z5Nw",
         "url": "https://www.youtube.com/watch?v=8gDeB70z5Nw",
         "status": "publicado",
-        "postado_em": "2026-12-25T21:58:00-03:00"
+        "postado_em": "2026-12-25T21:58:00-03:00",
+        "capa": "sem_permissao"
       },
       "tiktok": {
         "id": null,
         "metricool_id": 486206260,
-        "status": "agendado",
+        "status": "pendente",
         "privacidade": "publico",
-        "postado_em": "2026-12-25T21:59:00-03:00",
-        "video": "videos/teo3d/cubo-das-salas-tiktok.mp4"
-      }
+        "video": "videos/teo3d/cubo-das-salas-tiktok.mp4",
+        "motivo": "Metricool: limite da conta (20 posts/mês) atingido; Windsor tiktok_organic sem escopo de publicação de vídeo (reconectar em onboard.windsor.ai/app/tiktok_organic_v2)"
+      },
+      "story_estreou": "17988788492900067"
     }
   ],
   "vozes": {

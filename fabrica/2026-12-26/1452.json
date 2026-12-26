@@ -1,7 +1,7 @@
 {
  "data": "2026-12-26",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-26T01:01:34Z",
  "criado_por": "Fábrica 1 · Planejamento (25/12 21:47)",
  "parte": 1,
@@ -108,5 +108,7 @@
   "falas": "transcrição faster-whisper bate com o roteiro (35 falas, só trocas de reconhecimento tipo vô→voo)",
   "coerencia": "começo leve (áudios de 0 s, nada triste), meio engraçado (aula de áudio, envio no grupo), virada feliz (a vó guardou a fita), fim fechado + \"Manda pra quem tem um vô assim\"; sem votação, sem Parte N, capa só com o título",
   "rodadas": 2
- }
+ },
+ "media_id": "18114094154189786",
+ "publicado_em": "2026-12-26T14:5x BRT"
 }

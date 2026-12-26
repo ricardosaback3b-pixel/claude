@@ -1,7 +1,7 @@
 {
  "data": "2026-12-26",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "criado_em": "2026-12-26T01:01:34Z",
  "criado_por": "Fábrica 1 · Planejamento (25/12 21:47)",
  "parte": 1,
@@ -9,7 +9,12 @@
  "tipo": "unica",
  "versao_padrao": "unica",
  "final": false,
- "problemas": [],
+ "problemas": [
+  "Produção: SEM AGENTE SEPARADO (a própria sessão fez voz, som, render e capa como produtor-3d). 18 planos, 39,3 s (36,7 s de fala + cartão final), 119 palavras.",
+  "Produção: o Piper engole o \"g\" de \"bexiga\"; usei a grafia \"bechiga\" só para a voz (legenda continua \"bexiga\"). Na transcrição do faster-whisper \"bexiga\" ainda sai às vezes como \"mexida/bexilha\"; números todos certos (14, 1,4 kg, 15, 45 kg, 3.215, 500, 52 mil). QC: ouvir as linhas 1, 3, 5, 6 e 8.",
+  "Produção: duas trocas mínimas de palavra para a voz sair limpa: \"Uma bexiga de látex murcha…\" e \"Bem devagarinho.\"",
+  "Produção: limpar_quadros.py: 0 quadros em faixas. Pequenos defeitos aceitos: etiqueta \"100 = 1,4 kg\" encosta na borda esquerda num trecho; na cena da balança o visor pequeno do chão fica meio cortado (o painel grande ao lado mostra 45 kg)."
+ ],
  "horario": "17:52",
  "historia": "e-se-bexigas-me-levantassem",
  "titulo": "E Se Eu Voasse com Bexigas de Festa?",
@@ -84,7 +89,7 @@
  "comentario_destaque": null,
  "faixa_final": false,
  "v14": "formato novo: V14 não listada para E se; sem balão",
- "contexto_antes_do_pedido": "sem pedido de interação; só 'Manda pra quem…' na última fala",
+ "contexto_antes_do_pedido": "sem pedido de interação; só \"Manda pra quem…\" na última fala (35,6 s de 39,3 s)",
  "legenda": "Eu amarrei 100 bexigas de festa na cadeira… e não saí do chão. 🎈🪑\nQuantas bexigas levantam uma pessoa de verdade? O Téo fez a conta, subiu… e descobriu o problema de descer.\n\nManda pra quem acha que 100 bexigas bastam 😂\n\n#ese #curiosidades #animacao3d",
  "capa": {
   "texto": "QUANTAS BEXIGAS ME LEVANTAM?",
@@ -213,5 +218,20 @@
    }
   ],
   "roteiro": "Eu amarrei cem bexigas de festa na minha cadeira.\nE não saí do chão.\nMuita gente acha que umas cem bexigas levantam alguém.\nMas cada bexiga levanta só catorze gramas.\nCem bexigas? Um quilo e quatrocentos. Só a minha mochila.\nUm celular? Quinze bexigas.\nEu peso quarenta e cinco quilos.\nOu seja: três mil, duzentas e quinze bexigas.\nE isso só pra eu flutuar parado.\nPra subir de verdade, mais quinhentas.\nSão cinquenta e dois mil litros de hélio.\nAí sim… eu subi!\nMas e pra descer?\nBexiga de látex murcha em menos de um dia.\nEntão eu desci sozinho. Devagarinho. No quintal do Jorge.\nManda pra quem acha que cem bexigas bastam."
- }
+ },
+ "produzido_em": "2026-12-26T15:35-03:00",
+ "versoes": {
+  "unica": {
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/e-se-bexigas-me-levantassem/e-se-bexigas-me-levantassem.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/e-se-bexigas-me-levantassem/capa.jpg",
+   "legenda": "Eu amarrei 100 bexigas de festa na cadeira… e não saí do chão. 🎈🪑\nQuantas bexigas levantam uma pessoa de verdade? O Téo fez a conta, subiu… e descobriu o problema de descer.\n\nManda pra quem acha que 100 bexigas bastam 😂\n\n#ese #curiosidades #animacao3d",
+   "duracao": 39.3,
+   "roteiro": "Eu amarrei cem bexigas de festa na minha cadeira.\nE não saí do chão.\nMuita gente acha que umas cem bexigas levantam alguém.\nMas cada bexiga levanta só catorze gramas.\nCem bexigas? Um quilo e quatrocentos. Só a minha mochila.\nUm celular? Quinze bexigas.\nEu peso quarenta e cinco quilos.\nOu seja: três mil, duzentas e quinze bexigas.\nE isso só pra eu flutuar parado.\nPra subir de verdade, mais quinhentas.\nSão cinquenta e dois mil litros de hélio.\nAí sim... eu subi!\nMas e pra descer?\nUma bexiga de látex murcha em menos de um dia.\nEntão eu desci sozinho. Bem devagarinho. No quintal do Jorge.\nManda pra quem acha que cem bexigas bastam.",
+   "skill": "motor 3d/ MODELO 2 (TEO_R6) · 3d/src/eps/EseBexigas.tsx",
+   "planos": 18,
+   "palavras": 115
+  }
+ },
+ "regras_virais": "formato novo e_se: regras de séries não se aplicam; gancho em afirmação (teste) com texto GRANDE \"100 BEXIGAS = VOO?\" em 0,0 s, Téo visível em 0–2 s e no fim, HUD com números que mudam, etiquetas (MITO, 14 g, 100 = 1,4 kg, 200 g = 15, 45 kg, EQUILÍBRIO, +500, 52.000 L DE HÉLIO, LÁTEX ~12–24 h, JORGE), relógio do timelapse, tarja NÃO TENTE ISSO EM CASA, legenda de 1 palavra com números em algarismos, final \"Manda pra quem…\"",
+ "estilo_v1_v7": "não se aplica (formato novo e_se); V1 usado: cada número vira objeto/etiqueta na tela"
 }

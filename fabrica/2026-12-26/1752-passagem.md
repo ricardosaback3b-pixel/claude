@@ -1,0 +1,1 @@
+- 26/12 15:35 · Produção (Fábrica 2) · E se bexigas: Modelo 2 TEO_R6, 18 planos, 39,3 s; ficha produzido

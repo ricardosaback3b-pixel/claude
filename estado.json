@@ -336,6 +336,14 @@
    "media_id": "17916146025310326",
    "tipo": "especial",
    "obs": "blocos com o Téo; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-26T14:52:00-03:00",
+   "slug": "os-47-audios-do-vo",
+   "parte": 1,
+   "media_id": "18114094154189786",
+   "tipo": "conto",
+   "obs": "conto publicado; story NOVA HISTÓRIA 18027787868723105"
   }
  ],
  "ultimo_estilo": "cartela",
@@ -415,7 +423,8 @@
    "slug": "os-47-audios-do-vo",
    "titulo": "Os 47 Áudios do Vô",
    "data": "2026-12-26",
-   "resumo": "Vô manda 47 áudios de 0 s tentando gravar recado para as bodas de ouro; a neta ensina, o áudio vai pro grupo inteiro e a vó revela que guardou a fita do rádio de 1976."
+   "resumo": "Vô manda 47 áudios de 0 s tentando gravar recado para as bodas de ouro; a neta ensina, o áudio vai pro grupo inteiro e a vó revela que guardou a fita do rádio de 1976.",
+   "media_id": "18114094154189786"
   }
  ],
  "cronograma_semanal": {

@@ -33,7 +33,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "aprovada",
+   "status": "publicado",
    "ficha": "fabrica/2026-12-26/1452.json",
    "resumo": "Vô manda 47 áudios de zero segundos tentando gravar um recado para as bodas de ouro; a neta ensina, o áudio vai para o grupo inteiro e a vó revela que guardou a fita do rádio de 1976.",
    "script": {
@@ -854,7 +854,8 @@
     ],
     "etiquetas_fixas": true,
     "final": true
-   }
+   },
+   "media_id": "18114094154189786"
   }
  ],
  "personagens_travados": {

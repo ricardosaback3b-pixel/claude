@@ -33,5 +33,138 @@
    "speed": 0.95
   }
  },
- "partes": {}
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "DANI",
+    "texto": "Nessa ilha, *o mar devolve quem tenta ir embora*."
+   },
+   {
+    "cena": 2,
+    "personagem": "DANI",
+    "texto": "E a minha audição de sanfona é *hoje, às cinco*. Do outro lado do mar."
+   },
+   {
+    "cena": 3,
+    "personagem": "DANI",
+    "texto": "Seu Bené tentou de jangada. *Voltou antes do almoço*."
+   },
+   {
+    "cena": 4,
+    "personagem": "DANI",
+    "texto": "A Lúcia tentou de caiaque. *Três vezes*."
+   },
+   {
+    "cena": 5,
+    "personagem": "DANI",
+    "texto": "O barco do mercado chega toda terça ao meio-dia. *Ele vai. A gente fica*."
+   },
+   {
+    "cena": 6,
+    "personagem": "DANI",
+    "texto": "Por que ninguém *entra nesse barco*?"
+   },
+   {
+    "cena": 7,
+    "personagem": "BENE",
+    "texto": "Entra. *Aí você vê*."
+   },
+   {
+    "cena": 8,
+    "personagem": "DANI",
+    "texto": "Eu me escondi entre as caixas de banana. Ninguém me viu."
+   },
+   {
+    "cena": 9,
+    "personagem": "DANI",
+    "texto": "Cinquenta metros… e o mar *levantou*."
+   },
+   {
+    "cena": 10,
+    "personagem": "DANI",
+    "texto": "Barco de volta. *No píer*."
+   },
+   {
+    "cena": 11,
+    "personagem": "DANI",
+    "texto": "Faltam cinco horas."
+   },
+   {
+    "cena": 12,
+    "personagem": "DANI",
+    "texto": "Só uma pessoa entende esse mar: *o faroleiro, Seu Aurélio*."
+   },
+   {
+    "cena": 13,
+    "personagem": "AURELIO",
+    "texto": "O mar não prende. *Ele protege*."
+   },
+   {
+    "cena": 14,
+    "personagem": "DANI",
+    "texto": "Em 1931, um pescador saiu sozinho *e se perdeu*."
+   },
+   {
+    "cena": 15,
+    "personagem": "DANI",
+    "texto": "Sozinho. *A regra era sozinho*."
+   },
+   {
+    "cena": 16,
+    "personagem": "AURELIO",
+    "texto": "Todo mundo foge escondido. *Por isso volta*."
+   },
+   {
+    "cena": 17,
+    "personagem": "DANI",
+    "texto": "Corri pra vó Zefa. *Setenta anos sem sair da ilha*."
+   },
+   {
+    "cena": 18,
+    "personagem": "DANI",
+    "texto": "Vó… *vem comigo*?"
+   },
+   {
+    "cena": 19,
+    "personagem": "ZEFA",
+    "texto": "Achei que você *nunca ia pedir*."
+   },
+   {
+    "cena": 20,
+    "personagem": "DANI",
+    "texto": "Duas no barco. Cinquenta metros, cem, duzentos… *O mar ficou quietinho*."
+   },
+   {
+    "cena": 21,
+    "personagem": "DANI",
+    "texto": "Chegamos às *quatro e quarenta e um*."
+   },
+   {
+    "cena": 22,
+    "personagem": "DANI",
+    "texto": "Toquei a sanfona com a vó *na primeira fila*."
+   },
+   {
+    "cena": 23,
+    "personagem": "DANI",
+    "texto": "*Aprovada*."
+   },
+   {
+    "cena": 24,
+    "personagem": "DANI",
+    "texto": "Agora a ilha inteira sai às terças. *De dois em dois*. Até o Seu Bené."
+   },
+   {
+    "cena": 25,
+    "personagem": "DANI",
+    "texto": "Nessa ilha, o mar devolve quem vai sozinho. *Eu fui com a minha vó*."
+   },
+   {
+    "cena": 25,
+    "personagem": "DANI",
+    "texto": "Manda pra quem você levaria junto."
+   }
+  ]
+ }
 }

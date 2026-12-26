@@ -95,7 +95,7 @@
        {
         "texto": "ILHA DA MARÉ · NINGUÉM SAI",
         "x": 615,
-        "y": 1560,
+        "y": 1950,
         "cor": [
          200,
          20,
@@ -179,9 +179,21 @@
       "cam": "pan_l",
       "prop": {
        "type": "placa",
-       "title": "CAIAQUE DA LÚCIA · DEVOLVIDO 3x"
+       "title": "DEVOLVIDO 3x"
       },
-      "text": "A Lúcia tentou de caiaque. *Três vezes*."
+      "text": "A Lúcia tentou de caiaque. *Três vezes*.",
+      "etiquetas": [
+       {
+        "texto": "CAIAQUE DA LÚCIA",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ]
      },
      {
       "bg": "praia",
@@ -198,9 +210,21 @@
       "cam": "in",
       "prop": {
        "type": "placa",
-       "title": "BARCO DO MERCADO · TERÇA 12h00"
+       "title": "TERÇA · 12h00"
       },
-      "text": "O barco do mercado chega toda terça ao meio-dia. *Ele vai. A gente fica*."
+      "text": "O barco do mercado chega toda terça ao meio-dia. *Ele vai. A gente fica*.",
+      "etiquetas": [
+       {
+        "texto": "BARCO DO MERCADO",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ]
      },
      {
       "bg": "praia",
@@ -229,7 +253,7 @@
        {
         "texto": "BARCO SAI 12h00",
         "x": 615,
-        "y": 1560,
+        "y": 1950,
         "cor": [
          200,
          20,
@@ -518,7 +542,7 @@
        {
         "texto": "SOZINHO",
         "x": 615,
-        "y": 1560,
+        "y": 1950,
         "cor": [
          200,
          20,
@@ -809,8 +833,39 @@
        }
       ]
      }
-    ]
+    ],
+    "etiquetas_fixas": true
    }
   }
- ]
+ ],
+ "personagens_travados": {
+  "DANI": {
+   "nome": "Dani",
+   "sprite": "andar_garota_loira",
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.06,
+   "speed": 1.04
+  },
+  "ZEFA": {
+   "nome": "Vó Zefa",
+   "sprite": "andar_idosa",
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.94,
+   "speed": 0.9
+  },
+  "BENE": {
+   "nome": "Seu Bené",
+   "sprite": "andar_pai",
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.97,
+   "speed": 0.94
+  },
+  "AURELIO": {
+   "nome": "Seu Aurélio",
+   "sprite": "andar_cientista",
+   "voz": "piper:jeff",
+   "pitch": 0.96,
+   "speed": 0.95
+  }
+ }
 }

@@ -1,7 +1,7 @@
 {
  "data": "2026-12-26",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "criado_em": "2026-12-26T01:01:34Z",
  "criado_por": "Fábrica 1 · Planejamento (25/12 21:47)",
  "parte": 1,
@@ -26,7 +26,7 @@
   "3_virada_explica_o_mundo": "O faroleiro mostra o diário de 1931: um pescador saiu sozinho e ficou 3 dias perdido; desde então o mar devolve só quem vai SOZINHO. Todo mundo fugia escondido, sozinho, por isso voltava (cenas 12–16). Quem controla e por quê: o pedido do farol, para ninguém se perder.",
   "4_final_feliz": "Dani vai com a Vó Zefa (70 anos sem sair), o mar fica calmo, ela é aprovada com a vó na 1ª fila e a ilha passa a sair de dois em dois. Sem cliffhanger."
  },
- "contexto_antes_do_pedido": "sem pedido de interação; só 'Manda pra quem você levaria junto' na última cena",
+ "contexto_antes_do_pedido": "sem pedido de interação; só \"Manda pra quem você levaria junto\" na última cena (~73 s de 78 s)",
  "duracao_alvo": "75–85 s, 25 cenas, 209 palavras",
  "elenco": {
   "DANI": "andar_garota_loira · kokoro:pf_dora 1.06/1.04",
@@ -48,8 +48,8 @@
   "cena 14 diário do farol 1931",
   "cena 23 resultado APROVADA"
  ],
- "estilo_v1_v7": "V1: cada fato vira objeto/etiqueta (celular da audição, placas do caiaque e do barco, etiqueta da onda 50 m, diário 1931, placa CONTINENTE 16:41, resultado); V3: martelos 'Barco de volta. No píer.' / 'Sozinho.' / 'Aprovada.'; V4: caixas de banana, sanfona, vó 70 anos sem sair; V2/V5–V7 não se aplicam.",
- "regras_virais": "1ª frase = regra do mundo + o problema pessoal (audição às 17h) em ~4 s; 2 exemplos rápidos + o barco do mercado antes da tentativa; R1 banner 'MARÉ SUBINDO' em 0,0 s com o rosto da Dani; R2 falas de 2–6 palavras; R4 o perigo (a onda) atinge a Dani, visível.",
+ "estilo_v1_v7": "V1: cada fato vira objeto/etiqueta (celular da audição, placas do caiaque e do barco, etiqueta da onda 50 m, diário 1931, placa CONTINENTE 16:41, resultado); V3: martelos 'Barco de volta. No píer.' / 'Sozinho.' / 'Aprovada.'; V4: caixas de banana, sanfona, vó 70 anos sem sair; V2/V5–V7 não se aplicam. | Produção: aplicado (etiquetas fixas por cima do quadro em todas as cenas citadas, banner MARÉ SUBINDO em 0,0 s; placas encurtadas para caber: \"DEVOLVIDO 3x\"+etiqueta CAIAQUE DA LÚCIA, \"TERÇA · 12h00\"+etiqueta BARCO DO MERCADO; etiquetas das cenas 1, 6 e 15 descidas para não cobrir a boca).",
+ "regras_virais": "1ª frase = regra do mundo + o problema pessoal (audição às 17h) em ~4 s; 2 exemplos rápidos + o barco do mercado antes da tentativa; R1 banner 'MARÉ SUBINDO' em 0,0 s com o rosto da Dani; R2 falas de 2–6 palavras; R4 o perigo (a onda) atinge a Dani, visível. | Produção: renderizado com tools/sobreposicoes.py (banner R1 + etiquetas); roteiro do Planejamento mantido (25 cenas, 77,96 s).",
  "cenarios": "praia (ILHA DA MARÉ, guarda-sol vermelho; dia → tarde), sotao (dentro do farol, janela redonda, tarde), cozinha (casa da vó), estrada (placa CONTINENTE · 16:41), teatro (AUDIÇÕES, cortina vinho).",
  "legenda": "Nessa ilha, o mar devolve quem tenta ir embora. E a minha audição era às 17h, do outro lado. 🌊🪗\nUma história completa: o barco do mercado, o diário do farol de 1931 e a única regra que ninguém tinha entendido.\n\nManda pra quem você levaria junto 💛\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #finalfeliz",
  "capa": {
@@ -87,5 +87,18 @@
    "Agora a ilha inteira sai às terças. *De dois em dois*. Até o Seu Bené.",
    "Nessa ilha, o mar devolve quem vai sozinho. *Eu fui com a minha vó*. / Manda pra quem você levaria junto."
   ]
- }
+ },
+ "produzido_em": "2026-12-26T12:20:00Z",
+ "produzido_por": "Fábrica 2 · Produção (26/12 08:52)",
+ "versoes": {
+  "unica": {
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-mar-devolve-quem-vai-sozinho/parte1.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-mar-devolve-quem-vai-sozinho/capa1.jpg",
+   "legenda": "Nessa ilha, o mar devolve quem tenta ir embora. E a minha audição era às 17h, do outro lado. 🌊🪗\nUma história completa: o barco do mercado, o diário do farol de 1931 e a única regra que ninguém tinha entendido.\n\nManda pra quem você levaria junto 💛\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #finalfeliz",
+   "duracao": 77.96,
+   "cenas": 25,
+   "roteiro": "Nessa ilha, o mar devolve quem tenta ir embora. E a minha audição de sanfona é hoje, às cinco. Do outro lado do mar. Seu Bené tentou de jangada. Voltou antes do almoço. A Lúcia tentou de caiaque. Três vezes. O barco do mercado chega toda terça ao meio-dia. Ele vai. A gente fica. Por que ninguém entra nesse barco? Entra. Aí você vê. Eu me escondi entre as caixas de banana. Ninguém me viu. Cinquenta metros… e o mar levantou. Barco de volta. No píer. Faltam cinco horas. Só uma pessoa entende esse mar: o faroleiro, Seu Aurélio. O mar não prende. Ele protege. Em 1931, um pescador saiu sozinho e se perdeu. Sozinho. A regra era sozinho. Todo mundo foge escondido. Por isso volta. Corri pra vó Zefa. Setenta anos sem sair da ilha. Vó… vem comigo? Achei que você nunca ia pedir. Duas no barco. Cinquenta metros, cem, duzentos… O mar ficou quietinho. Chegamos às quatro e quarenta e um. Toquei a sanfona com a vó na primeira fila. Aprovada. Agora a ilha inteira sai às terças. De dois em dois. Até o Seu Bené. Nessa ilha, o mar devolve quem vai sozinho. Eu fui com a minha vó. Manda pra quem você levaria junto."
+  }
+ },
+ "faixa_final_obs": "faixa \"O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO\" de 72,4 s a 74,9 s (antes do cartão FIM); cobre a legenda escrita da última frase, a fala continua"
 }

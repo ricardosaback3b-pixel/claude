@@ -878,7 +878,9 @@
      "titulo": "E Se Eu Voasse com Bexigas de Festa?",
      "subtipo": "e_se",
      "skill": "motor 3d/ Modelo 2 (TEO_R6)",
-     "ficha": "fabrica/2026-12-26/1752.json"
+     "ficha": "fabrica/2026-12-26/1752.json",
+     "publicado": true,
+     "media_id": "17927590086459097"
     }
    },
    "2026-12-27": {

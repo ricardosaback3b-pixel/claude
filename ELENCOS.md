@@ -79,7 +79,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 
 ## O Segredo da Muralha (`o-segredo-da-muralha`) — estilo `minecraft (blocos em código)`, publicada
 
-## O Segredo da Pirâmide (`o-segredo-da-piramide`) — estilo `construção em blocos em código (skills/minecraft) com o Téo em blocos`, planejada
+## O Segredo da Pirâmide (`o-segredo-da-piramide`) — estilo `construção em blocos em código (skills/minecraft) com o Téo em blocos`, concluida
 
 ## O Sombra da Sala 12 (`o-sombra-da-sala-12`) — estilo `andar`, concluida
 - **Teo** (TEO): desenho `andar_menino`, voz `kokoro:pm_alex` pitch 1.12 speed 1.04

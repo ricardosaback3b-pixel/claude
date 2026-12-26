@@ -4,7 +4,7 @@
  "tipo": "unica",
  "subtipo": "especial",
  "skill": "minecraft",
- "status": "planejada",
+ "status": "concluida",
  "estilo": "construção em blocos em código (skills/minecraft) com o Téo em blocos",
  "tema": "como os blocos chegavam à Grande Pirâmide de Gizé: barco, trenó, rampa e areia molhada (metade da força)",
  "personagens": {
@@ -16,7 +16,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "planejada",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-25/1152.json",
    "planos": [
     {
@@ -99,7 +99,9 @@
      "fala": "Segue o perfil pra próxima construção!",
      "imagem": "Téo pose 'acena' na frente da pirâmide pronta; texto pequeno '@mundoemhistorias'; o vídeo acaba logo depois da fala"
     }
-   ]
+   ],
+   "media_id": "17916146025310326",
+   "data": "2026-12-25"
   }
  ],
  "publicado": true,

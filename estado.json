@@ -328,6 +328,14 @@
    "media_id": "18122694017584124",
    "tipo": "e_se",
    "obs": "teste: E se com o Téo (Modelo 2); registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-25T11:52:00-03:00",
+   "slug": "o-segredo-da-piramide",
+   "parte": 1,
+   "media_id": "17916146025310326",
+   "tipo": "especial",
+   "obs": "blocos com o Téo; registrado pelo Fechamento"
   }
  ],
  "ultimo_estilo": "cartela",
@@ -827,7 +835,8 @@
      "obs": "CONSTRUÇÃO EM BLOCOS com o Téo narrando e aparecendo (no lugar do explicativo sem o Téo; dono, 23/12)",
      "titulo": "O Segredo da Pirâmide",
      "subtipo": "especial",
-     "ficha": "fabrica/2026-12-25/1152.json"
+     "ficha": "fabrica/2026-12-25/1152.json",
+     "publicado": true
     },
     "21:52": {
      "historia": "teo-3d",

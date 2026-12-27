@@ -1,0 +1,80 @@
+[
+ {
+  "i": 0,
+  "texto": "Esse ano, o Pipoca viu os fogos pela primeira vez!",
+  "s": 0,
+  "e": 2.497
+ },
+ {
+  "i": 1,
+  "texto": "No ano passado, à meia-noite, veio o primeiro estouro.",
+  "s": 2.657,
+  "e": 5.464
+ },
+ {
+  "i": 2,
+  "texto": "E ele fugiu.",
+  "s": 5.584,
+  "e": 6.149
+ },
+ {
+  "i": 3,
+  "texto": "Três quadras.",
+  "s": 6.349,
+  "e": 7.057
+ },
+ {
+  "i": 4,
+  "texto": "Eu e o Caio procuramos até as duas da manhã.",
+  "s": 7.307,
+  "e": 9.223
+ },
+ {
+  "i": 5,
+  "texto": "Eu que vi primeiro: debaixo de um carro, tremendo.",
+  "s": 9.383,
+  "e": 11.613
+ },
+ {
+  "i": 6,
+  "texto": "Um cachorro escuta muito mais que a gente. Pra ele, cada estouro é um susto enorme.",
+  "s": 11.963,
+  "e": 16.028
+ },
+ {
+  "i": 7,
+  "texto": "Aí eu tive uma ideia: um bilhete.",
+  "s": 16.328,
+  "e": 17.768
+ },
+ {
+  "i": 8,
+  "texto": "A gente bateu de porta em porta, em trinta e duas casas!",
+  "s": 18.018,
+  "e": 20.88
+ },
+ {
+  "i": 9,
+  "texto": "Nessa virada, a rua inteira trocou o estouro por fogos de luz.",
+  "s": 21.68,
+  "e": 24.602
+ },
+ {
+  "i": 10,
+  "texto": "À meia-noite, o céu acendeu.",
+  "s": 24.762,
+  "e": 26.417
+ },
+ {
+  "i": 11,
+  "texto": "E ficou quietinho.",
+  "s": 26.717,
+  "e": 27.47
+ },
+ {
+  "i": 12,
+  "texto": "O Pipoca nem piscou. Ficou olhando, do colo do Caio.",
+  "s": 28.07,
+  "e": 31.053
+ }
+]

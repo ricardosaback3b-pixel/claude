@@ -60,6 +60,9 @@ function shotAt(t: number, m: number): Shot {
   };
   const potC = (pp: V3, s = 0.75): V3 => [pp[0], pp[1] + 0.5 * s, pp[2]];
   const ruaDia = (extra?: React.ReactNode) => <><Rua />{sunAt([0, 0, 0])}{extra}</>;
+  // luz de dia suave para os planos coloridos do fim (pele do Téo fiel à ficha #b9774f)
+  const softDay = (at: V3) => <><Sun at={at} i={1.1} hemi={["#fff6ea", "#a89a88", 1.6]} /><directionalLight position={[at[0] + 6, at[1] + 8, at[2] + 30]} intensity={1.5} color="#fff4e8" /></>;
+  const ruaDia2 = (extra?: React.ReactNode) => <><Rua />{softDay([0, 0, 0])}{extra}</>;
   const ruaNoite = (extra?: React.ReactNode, lit?: (i: number) => number) => <><Rua night={1} lit={lit ?? ((i) => (i % 5 === 1 || i === 101 ? 1 : 0))} />{moonAt([0, 0, 8])}<hemisphereLight args={["#8a9ad8", "#3a3040", 0.6]} />{extra}</>;
   const floraHead = (p: V3, s = 0.9): V3 => [p[0], p[1] + 3.45 * s, p[2]];
 
@@ -313,24 +316,24 @@ function shotAt(t: number, m: number): Shot {
 
   // ================= 22: a Flora se mudou com o cabelo mais laranja da estrada (dia, colorido)
   const truck = (z: number) => <CaminhaoM p={[1.6, 0, z]} boxes={false} flora={<Flora pos={[-0.95, -0.15, 3.3]} rotY={-PI / 2} expr="happy" idle={t} armR={-2.8 + 0.3 * Math.sin(t * 10)} armL={-0.2} />} />;
-  add(L[21], (lt) => ({ sky: DAY, fog: [40, 220], col: { k: 1 }, cam: glide(lt, 1.0, [-3.6, 3.2, 16], [-3.4, 3.2, 15.2], [0.4, 2.8, 6], [0.4, 2.8, 8], 46), node: ruaDia(<>{truck(2 + (t - L[21]) * 3.2)}
+  add(L[21], (lt) => ({ sky: DAY, fog: [40, 220], col: { k: 1 }, cam: glide(lt, 1.0, [-3.6, 3.2, 16], [-3.4, 3.2, 15.2], [0.4, 2.8, 6], [0.4, 2.8, 8], 46), node: ruaDia2(<>{truck(2 + (t - L[21]) * 3.2)}
     <C look={TEO_R6} pos={[-5.0, 0, 12]} rotY={1.7} expr="happy" idle={t} armR={-2.8 + 0.3 * Math.sin(t * 9)} armL={-0.2} /><Cracha pos={[-5.0, 0, 12]} rotY={1.7} />
     <Jairo pos={[-5.4, 0, 15.2]} rotY={1.9} expr="happy" idle={t} armR={-2.8 + 0.3 * Math.sin(t * 9 + 1)} armL={-0.2} />
   </>) }));
-  add(W(21, 6), (lt) => { const z = 4 + (t - L[21]) * 3.2; const fh: V3 = [1.6 - 0.95, 3.0, z + 3.3]; return { sky: DAY, fog: [40, 220], col: { k: 1 }, cam: { pos: [fh[0] - 4.4, fh[1] + 0.3, fh[2] + 1.2], look: [fh[0], fh[1] - 0.1, fh[2]], fov: 36 }, node: ruaDia(<>{truck(z)}{key(fh, 0.8, [3, 2, 2])}</>) }; });
+  add(W(21, 6), (lt) => { const z = 4 + (t - L[21]) * 3.2; const fh: V3 = [1.6 - 0.95, 3.0, z + 3.3]; return { sky: DAY, fog: [40, 220], col: { k: 1 }, cam: { pos: [fh[0] - 4.4, fh[1] + 0.3, fh[2] + 1.2], look: [fh[0], fh[1] - 0.1, fh[2]], fov: 36 }, node: ruaDia2(<>{truck(z)}</>) }; });
   const TW: V3 = [-4.0, 0, 15.6];
-  add(W(21, 8), (lt) => ({ sky: DAY, fog: [40, 220], col: { k: 1 }, cam: glide(lt, 1.2, [1.8, 3.1, 24.5], [1.5, 3.1, 23.6], [-4.4, 2.6, 17.4], [-4.4, 2.6, 17.4], 42), node: ruaDia(<>
+  add(W(21, 8), (lt) => ({ sky: DAY, fog: [40, 220], col: { k: 1 }, cam: glide(lt, 1.2, [1.8, 3.1, 24.5], [1.5, 3.1, 23.6], [-4.4, 2.6, 17.4], [-4.4, 2.6, 17.4], 42), node: ruaDia2(<>
     <C look={TEO_R6} pos={TW} rotY={1.0} expr="happy" idle={t} armR={-2.8 + 0.3 * Math.sin(t * 9)} armL={-0.2} /><Cracha pos={TW} rotY={1.0} />
     <Jairo pos={[-4.6, 0, 18.9]} rotY={1.1} expr="happy" idle={t} armR={-2.8 + 0.3 * Math.sin(t * 9 + 1)} armL={-0.2} />
-    {key([-4.8, 3, 17], 0.8, [3, 3, 5])}
+    
   </>) }));
 
   // ================= 23: nessa cidade, ninguém enxergava as cores. Faltava abrir junto.
-  const pracaDia = (kids?: React.ReactNode) => <><Praca t={t} lamps={0} />{sunAt([PX, 0, 0], 2.4)}{kids}</>;
+  const pracaDia = (kids?: React.ReactNode) => <><Praca t={t} lamps={0} />{softDay([PX, 0, 0])}{kids}</>;
   const finalNode = <>{roda([1, 4])}<Pote p={POT_F} t={t} s={1.2} open={1} on={0.8} /><Bilhete p={[PX + 0.9, 2.2, 0.7]} r={[-0.2, 0.6, 0]} s={0.55} k={1} /></>;
   add(L[22], (lt) => ({ sky: DAY, fog: [40, 220], col: { k: 1 }, cam: glide(lt, 1.4, [PX + 4.5, 3.2, 9.5], [PX + 3.6, 3.4, 8.4], [PX, 2.0, 0], [PX, 2.1, 0], 46), node: pracaDia(<>{finalNode}<C look={TEO_R6} pos={[PX + 1.6, 0, 2.6]} rotY={0.6} expr="happy" idle={t} armR={-0.3} armL={-0.2} /><Cracha pos={[PX + 1.6, 0, 2.6]} rotY={0.6} /></>) }));
   const TF: V3 = [PX + 1.6, 0, 2.6];
-  add(W(22, 4), (lt) => ({ sky: DAY, fog: [40, 220], col: { k: 1 }, cam: cu(lt, 1.0, TF, 0.6, 1.45, 2.8, 34), node: pracaDia(<>{finalNode}<C look={TEO_R6} pos={TF} rotY={0.6} expr="happy" idle={t} armR={-0.3} armL={-0.2} /><Cracha pos={TF} rotY={0.6} />{key([TF[0], 3, TF[2]], 0.85, [2, 2, 5])}</>) }));
+  add(W(22, 4), (lt) => ({ sky: DAY, fog: [40, 220], col: { k: 1 }, cam: cu(lt, 1.0, TF, 0.6, 1.45, 2.8, 34), node: pracaDia(<>{finalNode}<C look={TEO_R6} pos={TF} rotY={0.6} expr="happy" idle={t} armR={-0.3} armL={-0.2} /><Cracha pos={TF} rotY={0.6} /></>) }));
   add(W(22, 6), (lt) => ({ sky: DAY, fog: [50, 260], col: { k: 1 }, cam: glide(lt, 1.5, [PX + 2.5, 3.0, 10], [PX + 3.5, 10, 18], [PX, 2.2, 0], [PX, 1.5, -6], 46), node: pracaDia(<>{finalNode}<C look={TEO_R6} pos={TF} rotY={0.6} expr="happy" idle={t} armR={-2.8 + 0.3 * Math.sin(t * 9)} armL={-0.2} /><Cracha pos={TF} rotY={0.6} /><Flora pos={[PX - 1.8, 0, 2.8]} rotY={-0.5} expr="happy" idle={t} /><Jairo pos={[PX + 3.4, 0, 0.2]} rotY={1.2} expr="happy" idle={t} /></>) }));
 
   if (t >= END_AT) return { kind: "end", t: t - END_AT };

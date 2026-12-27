@@ -800,22 +800,29 @@
       "titulo": "Nessa cidade, ninguém enxerga as cores",
       "data": "2026-12-27",
       "modelo": "2",
-      "formato": "teo3d",
-      "status": "produzido",
+      "status": "aprovado",
       "video": "videos/teo3d/cidade-sem-cor.mp4",
-      "quadro_limpo": "videos/teo3d/cidade-sem-cor-limpo.png",
-      "composicao": "Cor (src/eps/Cor.tsx + cor_parts.tsx)",
-      "duracao": 64.36,
-      "planos": 56,
+      "capa": "videos/teo3d/cidade-sem-cor-capa.jpg",
+      "legenda": "Nessa cidade, ninguém enxerga as cores 🎨\nVocê abria o pote sozinho ou chamava a rua toda? 🫙\n#historiacurta #animacao3d #nessacidade",
+      "duracao": 64.4,
+      "gancho": "Nessa cidade, ninguém enxerga as cores: elas ficam presas neste pote.",
+      "gancho_voz": "Piper Téo (ElevenLabs recusou: fila grátis ocupada, sem cobrança)",
+      "viral_predictor": 74,
       "faixa_final": true,
-      "skills": [
-        "video-making"
-      ],
-      "nota_som": 9,
-      "producao": {
-        "cinza": "camada backdrop-filter grayscale com furos em volta do pote/cabelo; ponto de vista do Téo com lente 'OS OLHOS DO GUARDIÃO'",
-        "flash_virada": "36,52 s (protegido 36,3-36,9 no limpar_quadros)",
-        "quadros_piscando_consertados": 0
+      "qc": {
+        "referencias_ok": true,
+        "nota_viral": 8,
+        "estilo_ok": true,
+        "imagem": "ok; rosto do Téo cortado no 0,0 s (gosto)",
+        "personagens": "Téo igual à ficha no vídeo e na capa (volta 1); Flora e Jairo ok",
+        "vozes": "ok; 'Jairo' ouvido como 'gyro'",
+        "narracao": "bate com o roteiro",
+        "musica": "-14,3 LUFS; piano depois de 4,5 s ~-43 LUFS (medido pelo sonoplasta)",
+        "quadros_piscando_consertados": true,
+        "problemas": [],
+        "nota_equipe": 8,
+        "viral_predictor": 74,
+        "volta_1": "pele do Téo 56–61 s, placa GUARDIÕESES, capa com Téo escuro"
       }
     }
   ],

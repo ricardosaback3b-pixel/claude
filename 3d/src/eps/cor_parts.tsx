@@ -256,9 +256,9 @@ export const Espelho: React.FC<{ p: V3; r?: V3; s?: number }> = ({ p, r = [0, 0,
 );
 
 // quadro com as fotos dos guardiões antigos (cada um segurando o pote sozinho)
-const guardTex = () => canvasTex("guardioes", 1024, 512, (g) => {
+const guardTex = () => canvasTex("guardioes2", 1024, 512, (g) => {
   g.fillStyle = "#3a2a1a"; g.fillRect(0, 0, 1024, 512);
-  g.fillStyle = "#f4e8c8"; g.font = "900 44px serif"; g.textAlign = "center"; g.fillText("GUARDIÕES DO POTE", 512, 52);
+  g.fillStyle = "#f4e8c8"; g.font = "900 42px Montserrat, Arial, sans-serif"; g.textAlign = "center"; g.fillText("GUARDIÕES DO POTE", 512, 52);
   const sk = ["#f0c8a8", "#a8693f", "#e3b48f", "#7a4a2e", "#d9a07a", "#c98a5c"], tp = ["#5a6a8a", "#8a3a3a", "#3a6a4a", "#6a5a8a", "#8a7a3a", "#3a5a7a"];
   for (let i = 0; i < 6; i++) {
     const x = 30 + (i % 3) * 330, y = 80 + Math.floor(i / 3) * 215;
@@ -267,7 +267,7 @@ const guardTex = () => canvasTex("guardioes", 1024, 512, (g) => {
     g.fillStyle = sk[i]; g.fillRect(x + 118, y + 35, 64, 60); // cabeça
     g.fillStyle = "#111"; g.fillRect(x + 132, y + 58, 8, 8); g.fillRect(x + 160, y + 58, 8, 8); g.fillRect(x + 136, y + 80, 28, 4); // sério
     g.fillStyle = "#cfe8f0"; g.fillRect(x + 130, y + 115, 40, 46); g.fillStyle = "#c8a040"; g.fillRect(x + 128, y + 108, 44, 10); // pote
-    g.fillStyle = "#3a2a1a"; g.font = "700 30px serif"; g.fillText(String(2020 + i), x + 150, y + 192);
+    g.fillStyle = "#3a2a1a"; g.font = "900 28px Montserrat, Arial, sans-serif"; g.textAlign = "center"; g.fillText(String(2020 + i), x + 150, y + 190);
   }
 });
 export const Guardioes: React.FC<{ p: V3; rotY?: number; s?: number }> = ({ p, rotY = 0, s = 1 }) => (

@@ -6,3 +6,5 @@
 - 27/12 16:38 · produtor-3d · videos/teo3d/cidade-sem-cor.mp4 (56 planos, 64,4 s; src/eps/Cor.tsx + cor_parts.tsx; elenco Flora/seu Jairo) · nota que deu ao som 9/10 · sem volta · leves: mãos na tampa 41/45 s, tinta 15,5 s lavada, céu 50 s escuro, espelho ausente fala 2
 - 27/12 16:40 · capista · videos/teo3d/cidade-sem-cor-capa.jpg + -legenda.txt · nota que deu ao vídeo 7/10 · sem volta · leves: pele clara do Téo 60–61 s, quadros escuros 34 s e 46–50 s, placa GUARDIÕES cortada 20/38 s
 - 27/12 16:43 · revisor · REPROVADO: equipe 4/10 (defeito grave), viral 8/10, predictor 74 · 56–61 s pele/cabelo do Téo trocam (claro/escuro) e capa com Téo escuro; placa 'GUARDIÕESES' e anos '2021021' em 20 s/38 s · volta 1 → produtor-3d (planos 56–61 s + placa, re-render só dos trechos + remux) e capista (capa)
+- 27/12 16:55 · produtor-3d + capista · volta 1 feita: luz suave nos planos finais (pele ~#b07045), placa corrigida, capa refeita, remux -14, limpeza 0
+- 27/12 16:55 · revisor · APROVADO na volta 1: equipe 8/10, viral 8/10, predictor 74 · leve: rosto do Téo cortado em 0,0 s · episódio aprovado em 3d/estado3d.json

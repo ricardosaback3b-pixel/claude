@@ -11,6 +11,7 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - Shorts também têm capa. (16/12)
 - Frases curtas e grandes nos stories. (22/11)
 - Cartaz EM BREVE do Téo 3D também na segunda e na sexta. (23/12)
+- Cartaz EM BREVE também para especiais e "E se…?", com a capa real aprovada. Conto e civilização ficam sem. (27/12)
 
 ## Lições
 - 01/12/2026 · Capa da estreia ficou cortada na grade do perfil. → Tudo na faixa central; conferir em 270x360.

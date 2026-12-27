@@ -3,3 +3,4 @@
 - 27/12 15:45 · estrategista 8/10, analista 7/10, roteirista 8/10 · reunião com DECISÃO em fabrica/2026-12-27/2152-reuniao.md
 - 27/12 15:50 · roteirista · 3d/historias/cidade-sem-cor.md (216 palavras, ~67 s; Flora e seu Jairo novos) · nota que deu à ideia 8/10 · sem volta
 - 27/12 16:10 · sonoplasta · 3d/ep_cor/, src/eps/cor_timing.json, cor_amp.json, out/cor_final.wav (64,4 s, -14,0 LUFS; ElevenLabs falhou 'fila grátis ocupada', sem cobrança, gancho na voz do Téo; vozes flora/jairo registradas) · nota que deu ao roteiro 8/10 · sem volta
+- 27/12 16:38 · produtor-3d · videos/teo3d/cidade-sem-cor.mp4 (56 planos, 64,4 s; src/eps/Cor.tsx + cor_parts.tsx; elenco Flora/seu Jairo) · nota que deu ao som 9/10 · sem volta · leves: mãos na tampa 41/45 s, tinta 15,5 s lavada, céu 50 s escuro, espelho ausente fala 2

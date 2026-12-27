@@ -794,6 +794,29 @@
         "motivo": "Metricool: limite da conta (20 posts/mês) atingido; Windsor tiktok_organic sem escopo de publicação de vídeo (reconectar em onboard.windsor.ai/app/tiktok_organic_v2)"
       },
       "story_estreou": "17988788492900067"
+    },
+    {
+      "historia": "cidade-sem-cor",
+      "titulo": "Nessa cidade, ninguém enxerga as cores",
+      "data": "2026-12-27",
+      "modelo": "2",
+      "formato": "teo3d",
+      "status": "produzido",
+      "video": "videos/teo3d/cidade-sem-cor.mp4",
+      "quadro_limpo": "videos/teo3d/cidade-sem-cor-limpo.png",
+      "composicao": "Cor (src/eps/Cor.tsx + cor_parts.tsx)",
+      "duracao": 64.36,
+      "planos": 56,
+      "faixa_final": true,
+      "skills": [
+        "video-making"
+      ],
+      "nota_som": 9,
+      "producao": {
+        "cinza": "camada backdrop-filter grayscale com furos em volta do pote/cabelo; ponto de vista do Téo com lente 'OS OLHOS DO GUARDIÃO'",
+        "flash_virada": "36,52 s (protegido 36,3-36,9 no limpar_quadros)",
+        "quadros_piscando_consertados": 0
+      }
     }
   ],
   "vozes": {
@@ -875,6 +898,22 @@
       "visual": "R6, pele #c98a5c, cabelo grisalho #8a8a90 curto e bigode, roupão azul-marinho #22305a com faixa #3a4a8a sobre pijama listrado, chinelo marrom, caneca de café na mão",
       "voz": "sem fala",
       "estreia": "cubo-das-salas (25/12/2026)"
+    },
+    "flora": {
+      "modelo": "2",
+      "onde": "FLORA + Flora em src/eps/cor_parts.tsx",
+      "visual": "R6 em escala 0,9; pele #e8b896 com sardas no nariz; cabelo LARANJA cheio e cacheado em mechas de 3 tons (#ff7a1a, #e85d0a, #ffa04a) com franja e presilha branca de lado; jaqueta jeans #4a6a9a com zíper e bolsos sobre camiseta branca na gola; saia cinza #8a8a90; tênis branco",
+      "voz": "vozes > flora",
+      "papel": "melhor amiga do Téo",
+      "estreia": "cidade-sem-cor (27/12/2026)"
+    },
+    "seu_jairo": {
+      "modelo": "2",
+      "onde": "JAIRO / JAIRO_PIJ + Jairo em src/eps/cor_parts.tsx",
+      "visual": "R6; pele #c98a5c; careca com cabelo branco dos lados #e8e8ec e bigode branco grosso; camisa azul-clara #8ab8d8 com suspensório marrom #6a3a22; bermuda #a89a7a; meias até a canela, a esquerda ROXA #7a3ab8 e a direita branca; chinelo claro; brocha na mão. À noite: pijama listrado #9ab0d8 e touca de dormir azul #5a6ab8 com pompom branco",
+      "voz": "vozes > jairo",
+      "papel": "vizinho engraçado (meia roxa há 31 anos)",
+      "estreia": "cidade-sem-cor (27/12/2026)"
     }
   },
   "em_breve": [

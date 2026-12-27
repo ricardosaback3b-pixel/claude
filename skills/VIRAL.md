@@ -11,7 +11,7 @@ Vale para todos os kits de `skills/` (zach-d-films, minecraft, low-poly, kurzges
 
 Legenda: ✅ funcionou NA CONTA nesta categoria · ❌ não funcionou nesta categoria · ⚖️ neutro ou misto · 🧪 sem dado ainda nesta categoria (vem de referência ou de outra categoria: usar como TESTE e medir) · — não se aplica.
 Regra de uso: aplique os ✅ da categoria; nunca use os ❌ dela; no máximo 2 itens 🧪 por vídeo, registrados na ficha em "testes" para a análise da noite medir. Um ✅ de uma categoria NÃO vale automaticamente para outra: lá ele é 🧪 até ter dado.
-Dados até 25/12/2026, 23:23 (APRENDIZADOS.md; Windsor com leituras pausadas desde 21/12: reels do Instagram e TikTok (só views/interações) pelo Metricool, até 24/12). A análise da noite atualiza esta tabela por categoria.
+Dados até 26/12/2026, 23:23 (APRENDIZADOS.md; Windsor voltou a ler em 26/12 com o plano Basic: reels do Instagram e TikTok com retenção). A análise da noite atualiza esta tabela por categoria.
 
 | Técnica | Téo 3D (história) | Séries 2D (partes) | Conto | Civilização 2D | E se / Explicativo 2D / Especial | Téo Explica |
 |---|---|---|---|---|---|---|
@@ -21,9 +21,9 @@ Dados até 25/12/2026, 23:23 (APRENDIZADOS.md; Windsor com leituras pausadas des
 | Bordão/som-assinatura em 0,0 s | ⚖️ (HUSS!: menor pulo, 20,8%, mas tempo médio 42 s; Poço 24h: pulo 27,7%, 316 views, sem ganho) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
 | Tema leve x poderes | ⚖️ (rendem igual; a premissa + Téo é o que segura) | — | ✅ leve | — | — | — |
 | Duração acima de ~105 s | ❌ (não aumenta o tempo assistido; teto ~60 s) | — | ⚖️ (A Festa ~96 s 665 x Piano 110 s 188 e Bilhetes 89 s 117, pulo 50,9%: os 2 contos mais recentes caíram com e sem duração longa; n=4, não é só a duração) | 🧪 | — | ⚖️ (elevador 144 s: 125 views, 9% assistido, n=1) |
-| Vídeo curto de ~55–70 s | ✅ n=4 (Cidade P1 65 s: 1.538, 76% assistido; P2 66 s: 1.367, 66%; P3 58 s: 864, 89%; Toque P1 57,7 s: 1.716 (24h+), pulo 23,5% x 45–55% dos de 100–130 s) | — | — | — | — | ⚖️ (avião 51 s: 252, 37% assistido; airbag 47,8 s: 137, pulo 42,6%, 19% assistido — curto não basta) |
+| Vídeo curto de ~55–70 s | ✅ n=5 (Cidade P1 65 s: 1.538, 76% assistido; P2 66 s: 1.367, 66%; P3 58 s: 864, 89%; Toque P1 57,7 s: 1.719; Cubo das Salas 69,3 s (história completa, 25h): 1.540, pulo 22,1%, 45% assistido) | — | — | — | — | ⚖️ (avião 51 s: 252, 37% assistido; airbag 47,8 s: 137, pulo 42,6%, 19% assistido — curto não basta) |
 | Série curta do Téo (Parte N/3, um dia após o outro) | ❌ (25/12: 4 de 4 partes 2+ abaixo da mediana do Téo ~1.500; Cidade 1.542 → 1.371 → 865; Toque 1.719 → 810 → 624; a P3 fica com 40–56% da P1) | — | — | — | — | — |
-| Modelo 2 (filme tenso, luz de cinema, CharR6) | ⚖️ (Toque P1 1.716 e Trem 1.505 na mediana ou acima x Poço 322 → depende da história, n=3) | — | — | — | — | — |
+| Modelo 2 (filme tenso, luz de cinema, CharR6) | ✅ quando a história faz sentido (3 de 4 na mediana ~1.510 ou acima: Toque P1 1.719, Cubo 1.540, Trem 1.513; exceção Poço 322) | — | — | — | — | — |
 | Mundo que não faz sentido / furo óbvio sem resposta | ❌ (Poço da Luz 322 x Trem 1.505 no mesmo Modelo 2) | 🧪 | — | ❌ (regra criada por isso) | — | — |
 | Pergunta no meio do vídeo | ⚖️ (Poço 24h: pulo 27,7%, 0 comentários, n=1) | 🧪 | 🧪 | 🧪 | 🧪 | 🧪 |
 | Re-gancho aos 40–45 s | ⚖️ (Trem 24h: 53,5 s de 120 s = 45%, não passou do teto de ~58 s; n=1) | — | 🧪 | ⚖️ (Hotel Estrela 24h: 29,8 s de 87 s = 34%, n=1) | 🧪 | 🧪 |
@@ -40,13 +40,13 @@ Dados até 25/12/2026, 23:23 (APRENDIZADOS.md; Windsor com leituras pausadas des
 | Hashtags/palavras de busca na legenda | 🧪 | ⚖️ (sem ganho, n=1) | 🧪 | 🧪 | 🧪 | 🧪 |
 | Regra/premissa explicada antes do problema (R1–R4) | 🧪 | — | ⚖️ n=1 abaixo (Piano 24h: 187 views x mediana dos contos 469; pulo 27%, só 26% de 110 s assistido — a duração pesou mais) | 🧪 | 🧪 (E se moeda 24h: 280 views, pulo 34,1%, 44% assistido; 1º E se, sem mediana da categoria; ~2x a mediana 2D) | 🧪 |
 | Explicação leiga → termo técnico → "Mas…" + rebobinar | — | — | — | — | 🧪 (referências do dono) | 🧪 (referências do dono) |
-| Construção bloco por bloco (Minecraft) | — | — | — | — | ✅ n=1 (Muralha 1.191–1.329 views, ~9x a mediana 2D; pulo 18,9–25,3%) | — |
+| Construção bloco por bloco (Minecraft) | — | — | — | — | ✅ n=3 (Muralha 1.195 / 1.340, pulo 19–26%; Pirâmide numa SEXTA 11:52: 1.211, pulo 28,8%, 38% de 36,9 s → o formato não depende do domingo) | — |
 | Especial de domingo em low-poly (história curta + fato real na legenda) | — | — | — | — | ✅ n=1 low-poly (A Luz do Quiosque 24h+: 1.446 views, ~11x a mediana 2D, pulo 29%); especial de domingo ✅ n=3 com a Muralha (1.194 / 1.338) | — |
 | Formato Muralha no Téo Explica (40–60 s, fato chocante em 0,0 s) | — | — | — | — | — | ⚖️ n=2 (avião 252, pulo 29% x airbag 137, pulo 42,6%; os 3 Téo Explica ficaram em 127–252, ~10x abaixo da Muralha do domingo) |
 | Bastidores / tour / vlog do Prédio | — | — | — | — | ❌ (24h+: tour 189, pulo 43%; vlog 14/12 132, pulo 42,7%) | — |
 | Vlog = história do Téo no prédio (V0, segunda 12:52) | — | — | — | — | ⚖️ n=1 (21/12 voz de esquilo: 160 views, pulo 35,9%, 14,2 s de 61 s = 23% x bastidores 134–220; melhorou o pulo, não o alcance) | — |
-| Téo narrando/aparecendo em vídeo de outro formato | ✅ | 🧪 | 🧪 | 🧪 | ⚖️ (Muralha COM o Téo 1.329 x SEM 1.191, ~1,1x; E se COM o Téo 433 x E se moeda sem o Téo 281, ~1,5x, retenção igual 39–44%) | ✅ (formato) |
-| Herói-edit do Téo (especial curto de herói, 60–75 s) | — | — | — | — | ✅ n=1 (Heroína de Uma Noite, qui 14:04: 1.388 views, ~10x a mediana 2D, pulo 31,5%, 39% de 66,9 s, 53 curtidas; Rei do Cristal Verde 25/12 a medir) | — |
+| Téo narrando/aparecendo em vídeo de outro formato | ✅ | 🧪 | 🧪 | 🧪 | ✅ no E se n=1 com diferença grande (Buraco com o Téo: 1.076 com 48h, distribuição tardia de 433 → 1.076, x E se moeda sem o Téo 282 = 3,8x); ⚖️ no especial (Muralha COM 1.340 x SEM 1.195) | ✅ (formato) |
+| Herói-edit do Téo (especial curto de herói, 60–75 s) | — | — | — | — | ⚖️ n=2 (Heroína 66,9 s: 1.392, pulo 31,4%; Rei do Cristal Verde 71,8 s, premissa confusa "funeral": 748, pulo 42,4%, 28% assistido; vale só com premissa clara de 1 frase) | — |
 | TikTok: 1º quadro com regra escrita + movimento | 🧪 (perde ~50% até 3 s; mudança em teste) | — | — | — | — | ⚖️ (elevador: 58% em 3 s, o melhor do TikTok; conta nova, n=1) |
 
 ## 1. Os 3 primeiros segundos (onde a conta mais perde gente)

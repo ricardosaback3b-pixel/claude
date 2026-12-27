@@ -1,0 +1,102 @@
+{
+ "data": "2026-12-27",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "criado_em": "2026-12-27T00:58:48Z",
+ "criado_por": "Planejamento 26/12 21:47",
+ "parte": 1,
+ "votacao": false,
+ "tipo": "unica",
+ "versao_padrao": "unica",
+ "final": true,
+ "problemas": [],
+ "horario": "17:52",
+ "historia": "a-cidade-do-relogio-parado",
+ "titulo": "A Cidade do Relógio Parado",
+ "subtipo": "civilizacao",
+ "estilo": "cartela (chibi do dono; as 2 civilizações anteriores foram no estilo andar)",
+ "em_breve": {
+  "pulado": "civilização: sem cartaz EM BREVE (o cartaz é de parte); o story ESTREOU! sai na publicação"
+ },
+ "instrucoes_estacoes": "CIVILIZAÇÃO de uma parte só: Produção, Controle de qualidade e Publicação seguem a seção 'Histórias de civilização de uma parte só' do AGENTE.md POR CIMA dos textos das tarefas (60–90 s; capa só com o título, sem Parte N; sem ANTERIORMENTE, votação ou chamada para a próxima parte; story ESTREOU!/NOVA HISTÓRIA!)",
+ "regra_do_mundo": "Nessa cidade, a única ponte só desce com a badalada da meia-noite do relógio da praça, e o relógio parou em 1986.",
+ "regras_civilizacao": {
+  "1_furo_obvio": "'Por que ninguém sobe e conserta o relógio?' — respondido nas cenas 3–4 (~6–10 s): placa 'TORRE FECHADA DESDE 1986' + etiqueta 'CRUUU · TODA NOITE, 23h'; todo mundo acha a torre assombrada. Outros furos mostrados com número: tirolesa 'MÁX 5 kg' (por isso ninguém sai por ela; só pizza) e cartas de estilingue. A regra aparece na imagem em 0,0 s (banner PONTE LEVANTADA + etiqueta RELÓGIO PARADO 03:15).",
+  "2_saida_obvia_falha": "Malu (41 kg) entra no cesto da tirolesa de 5 kg; no 1º metro o cesto 'beija o chão' (cenas 9–10, ~22–28 s, 1ª metade). Sem perigo: ainda em cima da margem.",
+  "3_virada_explica_o_mundo": "O relojoeiro Seu Ademar (87), quem sabe mais: 'Não é fantasma, é pombo.' Diário da torre de 1902: a badalada puxa a corrente da ponte (1 vez por dia, para os barcos passarem) e a engrenagem precisa de limpeza todo mês; em 86 ele quebrou o joelho e ninguém mais limpou — um ninho de pombo travou o relógio e o CRUUU é dos pombos (cenas 12–15). Responde quem controla (o relógio), por que existe (barcos) e por que ninguém consertou (medo do 'fantasma').",
+  "4_final_feliz": "Malu sobe os 112 degraus, muda os 3 pombos para um pombal na janela (ninguém machucado), tira o último graveto, DOOONG à meia-noite, a ponte desce, a cidade inteira atravessa, bolo de 80 velas e o 1º abraço na Vó Dita ('Você tem o meu nariz'). Agora a ponte desce toda meia-noite. Sem cliffhanger."
+ },
+ "contexto_antes_do_pedido": "não se aplica (civilização: sem pedido; só 'Manda pra quem...' na última fala)",
+ "duracao_alvo": "60–90 s; 25 cenas curtas; 207 palavras",
+ "elenco": {
+  "MALU": "menina_laco_vermelho · kokoro:pf_dora 1.08/1.04 (narradora)",
+  "ADEMAR": "professor · kokoro:pm_santa 0.92/0.9",
+  "DITA": "vovozinha · kokoro:pf_dora 0.93/0.9",
+  "CARTEIRO": "homem_uniforme_azul · kokoro:pm_santa 1.0/0.98 (sem fala)"
+ },
+ "personagens_novos": "todos novos nesta história, vozes registradas em historias/a-cidade-do-relogio-parado/elenco.json e ELENCOS.md (rodado tools/preparar.py: ok)",
+ "relogio_na_tela": "cenas 1 (03:15 parado), 8 (18:20 · FALTAM 5h40), 11 (19:00 · FALTAM 5h), 16 (21:30), 19 (23:52), 20 (23:59), 21 (00:00)",
+ "cena_celular_papel": "cena 2 (celular da Vó Dita: 80 anos à meia-noite), cena 7 (foto da feira de 1986), cena 14 (diário da torre 1902), cena 23 (bilhete 80 VELAS)",
+ "estilo_v1_v7": {
+  "V1": "ok: cada fato vira etiqueta/objeto (placa da torre, tirolesa 5 kg, estilingue 80 m, 41 kg x 5 kg, diário 1902, 112 degraus, ninho, 23:59, 1ª badalada)",
+  "V2": "não se aplica",
+  "V3": "ok: 'Um metro… e o cesto beijou o chão.' / 'Tic. Tac.' / 'DOOONG. Meia-noite.'",
+  "V4": "ok: pizza de tirolesa, cartas de estilingue, 'Você tem o meu nariz'",
+  "V5": "não se aplica",
+  "V6": "não se aplica",
+  "V7": "não se aplica"
+ },
+ "regras_virais": "1ª frase = regra do mundo; 2ª = problema pessoal com prazo (meia-noite); exemplos rápidos (torre, CRUUU, pizza, carteiro) antes da tentativa; R1 banner em 0,0 s (SINO DA PRAÇA · 18:00 / PONTE LEVANTADA / Próxima descida: meia-noite.) com o rosto da Malu; falas curtas; câmera sempre em movimento, tremida nas cenas de tensão; humor leve (pizza, estilingue, 'beijou o chão', pombos)",
+ "cenarios": "praca (PRAÇA DO RELÓGIO, tarde → noite), rio (PONTE DA BADALADA, tarde → noite), sala_estar (foto 1986), mercadinho como RELOJOARIA ADEMAR (noite), sotao como alto da torre (noite, luz apagada na subida)",
+ "legenda": "Nessa cidade, a ponte só desce quando o relógio bate meia-noite. E ele parou em 1986. 🕛🌉\nUma história completa: a tirolesa de 5 kg, o CRUUU da torre e a vó do outro lado do rio fazendo 80 anos.\n\nManda pra quem você atravessaria uma ponte pra abraçar 💛\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #finalfeliz",
+ "capa": {
+  "texto": "A Cidade do Relógio Parado",
+  "cena": "cena 1 (Malu em close com o banner PONTE LEVANTADA na praça do relógio)"
+ },
+ "comentario_destaque": null,
+ "faixa_final": false,
+ "pre_roteiro": {
+  "historia_json": "historias/a-cidade-do-relogio-parado/historia.json (script completo, 25 cenas)",
+  "banner": {
+   "remetente": "SINO DA PRAÇA · 18:00",
+   "titulo": "PONTE LEVANTADA",
+   "instrucao": "Próxima descida: meia-noite.",
+   "cor": [
+    200,
+    20,
+    40
+   ]
+  },
+  "falas": [
+   "MALU: Nessa cidade, a ponte só desce quando o relógio *bate meia-noite*.",
+   "NARRAÇÃO (MALU): E a minha vó Dita faz *oitenta anos* hoje. Do outro lado do rio.",
+   "NARRAÇÃO (MALU): Só que o relógio parou em 1986. E *ninguém sobe na torre*.",
+   "NARRAÇÃO (MALU): Porque toda noite, lá de cima, vem um *CRUUU*.",
+   "NARRAÇÃO (MALU): Então a cidade se vira. A pizza chega *de tirolesa*.",
+   "NARRAÇÃO (MALU): O carteiro joga as cartas *de estilingue*.",
+   "NARRAÇÃO (MALU): A vó saiu pra uma feira em 1986. *Bem no dia em que ele parou*.",
+   "MALU: Hoje eu *vou atravessar*.",
+   "NARRAÇÃO (MALU): Entrei no cesto da tirolesa.",
+   "NARRAÇÃO (MALU): Um metro… e o cesto *beijou o chão*.",
+   "MALU: Faltam cinco horas.",
+   "NARRAÇÃO (MALU): Só um homem entende aquele relógio: *Seu Ademar*.",
+   "ADEMAR: Não é fantasma, menina. *É pombo*.",
+   "NARRAÇÃO (MALU): A badalada puxa a corrente da ponte. *Desde 1902*.",
+   "ADEMAR: Em 86 eu quebrei o joelho. *Ninguém mais limpou*.",
+   "MALU: Me dá *a chave*.",
+   "NARRAÇÃO (MALU): Cento e doze degraus. *CRUUU*.",
+   "NARRAÇÃO (MALU): Era um ninho. *Quarenta anos de gravetos* na engrenagem.",
+   "NARRAÇÃO (MALU): Mudei os pombos pra uma caixinha na janela. *Tirei o último graveto*.",
+   "NARRAÇÃO (MALU): Tic. *Tac*.",
+   "NARRAÇÃO (MALU): DOOONG. *Meia-noite*.",
+   "NARRAÇÃO (MALU): A ponte desceu. *A cidade inteira atravessou*.",
+   "NARRAÇÃO (MALU): E do outro lado, tinha um bolo com *oitenta velas*.",
+   "DITA: Você veio. *Você tem o meu nariz*.",
+   "MALU: Nessa cidade, a ponte desce à meia-noite. *Agora, toda meia-noite*.",
+   "MALU: Manda pra quem você atravessaria uma ponte pra abraçar."
+  ],
+  "final": "fechado e feliz"
+ },
+ "teste": null,
+ "versoes": {}
+}

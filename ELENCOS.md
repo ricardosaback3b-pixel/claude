@@ -7,6 +7,12 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Júlia** (JULIA): desenho `andar_medica`, voz `kokoro:mix:pf_dora*0.85+pm_alex*0.15` pitch 1.0 speed 1.0
 - **Seu Tonho** (TONHO): desenho `andar_pai`, voz `piper:faber` pitch 0.97 speed 0.95
 
+## A Cidade do Relógio Parado (`a-cidade-do-relogio-parado`) — estilo `cartela`, planejada
+- **Malu** (MALU): desenho `menina_laco_vermelho`, voz `kokoro:pf_dora` pitch 1.08 speed 1.04
+- **Seu Ademar** (ADEMAR): desenho `professor`, voz `kokoro:pm_santa` pitch 0.92 speed 0.9
+- **Vó Dita** (DITA): desenho `vovozinha`, voz `kokoro:pf_dora` pitch 0.93 speed 0.9
+- **Seu Zé, o carteiro** (CARTEIRO): desenho `homem_uniforme_azul`, voz `kokoro:pm_santa` pitch 1.0 speed 0.98
+
 ## A Festa Que Todo Mundo Estragou (`a-festa-que-todo-mundo-estragou`) — estilo `cartela`, planejada
 - **Nina** (NINA): desenho `menina_laco_amarelo`, voz `kokoro:pf_dora` pitch 1.08 speed 1.05
 - **Pai** (PAI): desenho `homem_camisa_verde`, voz `kokoro:pm_alex` pitch 1.0 speed 1.0
@@ -33,7 +39,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Prefeito** (PREFEITO): desenho `prefeito`, voz `kokoro:pm_santa` pitch 0.92 speed 0.9
 - **Policial** (POLICIAL): desenho `policial`, voz `piper:jeff` pitch 0.97 speed 1.0
 
-## E Se Eu Voasse com Bexigas de Festa? (`e-se-bexigas-me-levantassem`) — estilo `motor 3d/ MODELO 2 (CharR6)`, planejada
+## E Se Eu Voasse com Bexigas de Festa? (`e-se-bexigas-me-levantassem`) — estilo `motor 3d/ MODELO 2 (CharR6)`, publicada
 
 ## E Se Eu Cavasse até o Outro Lado da Terra? (`e-se-buraco-ate-o-outro-lado`) — estilo `motor 3d/ MODELO 2 (CharR6)`, planejada
 
@@ -95,7 +101,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Bia** (BIA): desenho `andar_garota_loira`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
 - **Operador** (TONICO): desenho `andar_idoso`, voz `kokoro:pm_santa` pitch 0.94 speed 0.9
 
-## Os 47 Áudios do Vô (`os-47-audios-do-vo`) — estilo `cartela`, planejada
+## Os 47 Áudios do Vô (`os-47-audios-do-vo`) — estilo `cartela`, produzida
 - **Lari** (LARI): desenho `garota_moletom_roxo`, voz `kokoro:pf_dora` pitch 1.06 speed 1.04
 - **Vô Osvaldo** (OSVALDO): desenho `vovo`, voz `kokoro:pm_santa` pitch 0.94 speed 0.9
 - **Vó Dirce** (DIRCE): desenho `vovozinha`, voz `kokoro:pf_dora` pitch 0.93 speed 0.9

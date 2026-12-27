@@ -1,0 +1,170 @@
+{
+ "vozes": {
+  "MALU": {
+   "nome": "Malu",
+   "sprite": "menina_laco_vermelho",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.04
+  },
+  "ADEMAR": {
+   "nome": "Seu Ademar",
+   "sprite": "professor",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.92,
+   "speed": 0.9
+  },
+  "DITA": {
+   "nome": "Vó Dita",
+   "sprite": "vovozinha",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.93,
+   "speed": 0.9
+  },
+  "CARTEIRO": {
+   "nome": "Seu Zé, o carteiro",
+   "sprite": "homem_uniforme_azul",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 1.0,
+   "speed": 0.98
+  }
+ },
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "MALU",
+    "texto": "Nessa cidade, a ponte só desce quando o relógio *bate meia-noite*."
+   },
+   {
+    "cena": 2,
+    "personagem": "MALU",
+    "texto": "E a minha vó Dita faz *oitenta anos* hoje. Do outro lado do rio."
+   },
+   {
+    "cena": 3,
+    "personagem": "MALU",
+    "texto": "Só que o relógio parou em 1986. E *ninguém sobe na torre*."
+   },
+   {
+    "cena": 4,
+    "personagem": "MALU",
+    "texto": "Porque toda noite, lá de cima, vem um *CRUUU*."
+   },
+   {
+    "cena": 5,
+    "personagem": "MALU",
+    "texto": "Então a cidade se vira. A pizza chega *de tirolesa*."
+   },
+   {
+    "cena": 6,
+    "personagem": "MALU",
+    "texto": "O carteiro joga as cartas *de estilingue*."
+   },
+   {
+    "cena": 7,
+    "personagem": "MALU",
+    "texto": "A vó saiu pra uma feira em 1986. *Bem no dia em que ele parou*."
+   },
+   {
+    "cena": 8,
+    "personagem": "MALU",
+    "texto": "Hoje eu *vou atravessar*."
+   },
+   {
+    "cena": 9,
+    "personagem": "MALU",
+    "texto": "Entrei no cesto da tirolesa."
+   },
+   {
+    "cena": 10,
+    "personagem": "MALU",
+    "texto": "Um metro… e o cesto *beijou o chão*."
+   },
+   {
+    "cena": 11,
+    "personagem": "MALU",
+    "texto": "Faltam cinco horas."
+   },
+   {
+    "cena": 12,
+    "personagem": "MALU",
+    "texto": "Só um homem entende aquele relógio: *Seu Ademar*."
+   },
+   {
+    "cena": 13,
+    "personagem": "ADEMAR",
+    "texto": "Não é fantasma, menina. *É pombo*."
+   },
+   {
+    "cena": 14,
+    "personagem": "MALU",
+    "texto": "A badalada puxa a corrente da ponte. *Desde 1902*."
+   },
+   {
+    "cena": 15,
+    "personagem": "ADEMAR",
+    "texto": "Em 86 eu quebrei o joelho. *Ninguém mais limpou*."
+   },
+   {
+    "cena": 16,
+    "personagem": "MALU",
+    "texto": "Me dá *a chave*."
+   },
+   {
+    "cena": 17,
+    "personagem": "MALU",
+    "texto": "Cento e doze degraus. *CRUUU*."
+   },
+   {
+    "cena": 18,
+    "personagem": "MALU",
+    "texto": "Era um ninho. *Quarenta anos de gravetos* na engrenagem."
+   },
+   {
+    "cena": 19,
+    "personagem": "MALU",
+    "texto": "Mudei os pombos pra uma caixinha na janela. *Tirei o último graveto*."
+   },
+   {
+    "cena": 20,
+    "personagem": "MALU",
+    "texto": "Tic. *Tac*."
+   },
+   {
+    "cena": 21,
+    "personagem": "MALU",
+    "texto": "DOOONG. *Meia-noite*."
+   },
+   {
+    "cena": 22,
+    "personagem": "MALU",
+    "texto": "A ponte desceu. *A cidade inteira atravessou*."
+   },
+   {
+    "cena": 23,
+    "personagem": "MALU",
+    "texto": "E do outro lado, tinha um bolo com *oitenta velas*."
+   },
+   {
+    "cena": 24,
+    "personagem": "DITA",
+    "texto": "Você veio. *Você tem o meu nariz*."
+   },
+   {
+    "cena": 25,
+    "personagem": "MALU",
+    "texto": "Nessa cidade, a ponte desce à meia-noite. *Agora, toda meia-noite*."
+   },
+   {
+    "cena": 25,
+    "personagem": "MALU",
+    "texto": "Manda pra quem você atravessaria uma ponte pra abraçar."
+   }
+  ]
+ }
+}

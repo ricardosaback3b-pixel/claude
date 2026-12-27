@@ -1,0 +1,813 @@
+{
+ "slug": "a-cidade-do-relogio-parado",
+ "titulo": "A Cidade do Relógio Parado",
+ "tipo": "unica",
+ "subtipo": "civilizacao",
+ "genero": "civilização de uma parte só (entender/fugir), mistério leve e engraçado com final feliz",
+ "status": "planejada",
+ "estilo": "cartela",
+ "narrador": "MALU",
+ "biblia": "Civilização de uma parte só (regra do dono 11/12). REGRA: nessa cidade-ilha a única ponte (levadiça, 1902) só desce com a badalada da meia-noite do relógio da praça; o relógio parou às 3h15 de 1986 e a ponte nunca mais desceu. A cidade se vira: pizza pela tirolesa (máx. 5 kg), cartas de estilingue. FURO ÓBVIO (por que ninguém sobe e conserta o relógio?) respondido em ~6–9 s: a torre está interditada e 'geme' toda noite (CRUUU), todos acham que é assombrada. Malu (menina, laço vermelho) quer abraçar pela 1ª vez a Vó Dita, que saiu pra uma feira no dia em que o relógio parou e faz 80 anos à meia-noite, do outro lado. SAÍDA ÓBVIA FALHA: tirolesa (41 kg num cesto de 5 kg: o cesto desce até o chão no 1º metro). VIRADA: o relojoeiro Seu Ademar (87) explica: não é fantasma, é pombo; o diário da torre (1902) diz que a badalada puxa a corrente da ponte e a engrenagem precisa de limpeza todo mês; em 86 ele quebrou o joelho e ninguém mais limpou. FINAL FELIZ: Malu sobe os 112 degraus, acha o ninho (40 anos de gravetos), muda os 3 pombos para uma caixinha na janela, o relógio volta (23:59), DOOONG à meia-noite, a ponte desce, a cidade inteira atravessa, bolo de 80 velas, 1º abraço ('Você tem o meu nariz'). Frase final: 'Nessa cidade, a ponte desce à meia-noite. Agora, toda meia-noite.'",
+ "personagens": {
+  "MALU": {
+   "nome": "Malu",
+   "sprite": "menina_laco_vermelho",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.04
+  },
+  "ADEMAR": {
+   "nome": "Seu Ademar",
+   "sprite": "professor",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.92,
+   "speed": 0.9
+  },
+  "DITA": {
+   "nome": "Vó Dita",
+   "sprite": "vovozinha",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.93,
+   "speed": 0.9
+  },
+  "CARTEIRO": {
+   "nome": "Seu Zé, o carteiro",
+   "sprite": "homem_uniforme_azul",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 1.0,
+   "speed": 0.98
+  }
+ },
+ "personagens_travados": {
+  "MALU": {
+   "nome": "Malu",
+   "sprite": "menina_laco_vermelho",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.04
+  },
+  "ADEMAR": {
+   "nome": "Seu Ademar",
+   "sprite": "professor",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.92,
+   "speed": 0.9
+  },
+  "DITA": {
+   "nome": "Vó Dita",
+   "sprite": "vovozinha",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.93,
+   "speed": 0.9
+  },
+  "CARTEIRO": {
+   "nome": "Seu Zé, o carteiro",
+   "sprite": "homem_uniforme_azul",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 1.0,
+   "speed": 0.98
+  }
+ },
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-27/1752.json",
+   "resumo": "Malu vive na cidade onde a ponte só desce na badalada da meia-noite de um relógio parado desde 1986; descobre que o 'fantasma' da torre é um ninho de pombo na engrenagem, conserta e abraça a vó do outro lado.",
+   "script": {
+    "cover_text": "A Cidade do Relógio Parado",
+    "faixa": "A CIDADE DO RELÓGIO PARADO",
+    "banner": {
+     "remetente": "SINO DA PRAÇA · 18:00",
+     "titulo": "PONTE LEVANTADA",
+     "instrucao": "Próxima descida: meia-noite.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "caption": "Nessa cidade, a ponte só desce quando o relógio bate meia-noite. E ele parou em 1986. 🕛🌉\nUma história completa: a tirolesa de 5 kg, o CRUUU da torre e a vó do outro lado do rio fazendo 80 anos.\n\nManda pra quem você atravessaria uma ponte pra abraçar 💛\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #finalfeliz",
+    "scenes": [
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DO RELÓGIO",
+       "hora": "tarde",
+       "seed": 1
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "MALU",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "o",
+        "eyes": "arregalado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MALU",
+        "texto": "Nessa cidade, a ponte só desce quando o relógio *bate meia-noite*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "RELÓGIO DA PRAÇA · PARADO 03:15",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DO RELÓGIO",
+       "hora": "tarde",
+       "seed": 2
+      },
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "VÓ DITA · 18:04",
+       "lines": [
+        "Faço 80 anos à meia-noite",
+        "Do outro lado do rio",
+        "!Ponte levantada"
+       ]
+      },
+      "text": "E a minha vó Dita faz *oitenta anos* hoje. Do outro lado do rio."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DO RELÓGIO",
+       "hora": "tarde",
+       "seed": 3
+      },
+      "cam": "pan_r",
+      "etiquetas": [
+       {
+        "texto": "TORRE INTERDITADA · 1986",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "prop": {
+       "type": "placa",
+       "title": "TORRE FECHADA DESDE 1986"
+      },
+      "text": "Só que o relógio parou em 1986. E *ninguém sobe na torre*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DO RELÓGIO",
+       "hora": "noite",
+       "seed": 4
+      },
+      "cam": "zoom_forte",
+      "tensao": true,
+      "tint": [
+       60,
+       60,
+       120
+      ],
+      "etiquetas": [
+       {
+        "texto": "CRUUU · TODA NOITE, 23h",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Porque toda noite, lá de cima, vem um *CRUUU*."
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "texto": "PONTE DA BADALADA",
+       "hora": "tarde",
+       "seed": 1
+      },
+      "cam": "pan_l",
+      "prop": {
+       "type": "placa",
+       "title": "TIROLESA · MÁX 5 kg"
+      },
+      "etiquetas": [
+       {
+        "texto": "PIZZA VIA TIROLESA",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "Então a cidade se vira. A pizza chega *de tirolesa*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DO RELÓGIO",
+       "hora": "tarde",
+       "seed": 5
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "CARTEIRO",
+        "x": 0.5,
+        "scale": 0.95,
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CARTAS · ESTILINGUE · 80 m",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "O carteiro joga as cartas *de estilingue*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "FEIRA DO RIO 1986",
+       "seed": 1
+      },
+      "cam": "in",
+      "prop": {
+       "type": "carta",
+       "title": "FOTO · FEIRA DO RIO · 1986",
+       "lines": [
+        "Dita saiu às 3h00",
+        "!O relógio parou às 3h15",
+        "A ponte não desceu mais"
+       ],
+       "grande": true
+      },
+      "text": "A vó saiu pra uma feira em 1986. *Bem no dia em que ele parou*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DO RELÓGIO",
+       "hora": "tarde",
+       "seed": 6
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MALU",
+        "x": 0.5,
+        "scale": 0.95,
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "18:20 · FALTAM 5h40",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MALU",
+        "texto": "Hoje eu *vou atravessar*."
+       }
+      ]
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "texto": "PONTE DA BADALADA",
+       "hora": "tarde",
+       "seed": 2
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "MALU",
+        "x": 0.5,
+        "scale": 1.05,
+        "enquadramento": "corpo",
+        "eyes": "arregalado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "MALU 41 kg · CESTO MÁX 5 kg",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Entrei no cesto da tirolesa."
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "texto": "PONTE DA BADALADA",
+       "hora": "tarde",
+       "seed": 3
+      },
+      "cam": "shake",
+      "tensao": true,
+      "martelo": true,
+      "chars": [
+       {
+        "ref": "MALU",
+        "x": 0.5,
+        "scale": 1.05,
+        "enquadramento": "corpo",
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "1 METRO · CESTO NO CHÃO",
+        "x": 615,
+        "y": 900,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Um metro… e o cesto *beijou o chão*."
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "texto": "PONTE DA BADALADA",
+       "hora": "tarde",
+       "seed": 4
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MALU",
+        "x": 0.5,
+        "scale": 0.95,
+        "brows": "preocupado",
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "19:00 · FALTAM 5h",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MALU",
+        "texto": "Faltam cinco horas."
+       }
+      ]
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "RELOJOARIA ADEMAR",
+       "hora": "noite",
+       "seed": 1
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "ADEMAR",
+        "x": 0.5,
+        "scale": 0.95,
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "RELOJOEIRO · 87 ANOS",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "Só um homem entende aquele relógio: *Seu Ademar*."
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "RELOJOARIA ADEMAR",
+       "hora": "noite",
+       "seed": 2
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "ADEMAR",
+        "x": 0.5,
+        "scale": 0.95,
+        "brows": "neutro",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "ADEMAR",
+        "texto": "Não é fantasma, menina. *É pombo*."
+       }
+      ]
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "RELOJOARIA ADEMAR",
+       "hora": "noite",
+       "seed": 3
+      },
+      "cam": "in",
+      "prop": {
+       "type": "carta",
+       "title": "DIÁRIO DA TORRE · 1902",
+       "lines": [
+        "A badalada da meia-noite desce a ponte.",
+        "Uma vez por dia, pros barcos passarem.",
+        "!Engrenagem: limpar todo mês."
+       ],
+       "grande": true
+      },
+      "text": "A badalada puxa a corrente da ponte. *Desde 1902*."
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "RELOJOARIA ADEMAR",
+       "hora": "noite",
+       "seed": 4
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "ADEMAR",
+        "x": 0.5,
+        "scale": 0.95,
+        "brows": "preocupado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "ÚLTIMA LIMPEZA: 1986",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "ADEMAR",
+        "texto": "Em 86 eu quebrei o joelho. *Ninguém mais limpou*."
+       }
+      ]
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "RELOJOARIA ADEMAR",
+       "hora": "noite",
+       "seed": 5
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "MALU",
+        "x": 0.5,
+        "scale": 0.95,
+        "brows": "bravo"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "21:30 · CHAVE DA TORRE",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MALU",
+        "texto": "Me dá *a chave*."
+       }
+      ]
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 1
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "MALU",
+        "x": 0.5,
+        "scale": 1.05,
+        "enquadramento": "corpo",
+        "eyes": "arregalado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "112 DEGRAUS · CRUUU",
+        "x": 615,
+        "y": 600,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Cento e doze degraus. *CRUUU*."
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 2
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "placa",
+       "title": "NINHO NA ENGRENAGEM"
+      },
+      "etiquetas": [
+       {
+        "texto": "3 POMBOS · 40 ANOS DE GRAVETOS",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "Era um ninho. *Quarenta anos de gravetos* na engrenagem."
+     },
+     {
+      "bg": "sotao",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 3
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "MALU",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "23:52 · POMBAL NOVO NA JANELA",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "Mudei os pombos pra uma caixinha na janela. *Tirei o último graveto*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DO RELÓGIO",
+       "hora": "noite",
+       "seed": 7
+      },
+      "cam": "zoom_forte",
+      "martelo": true,
+      "etiquetas": [
+       {
+        "texto": "23:59",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Tic. *Tac*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DO RELÓGIO",
+       "hora": "noite",
+       "seed": 8
+      },
+      "cam": "shake",
+      "martelo": true,
+      "etiquetas": [
+       {
+        "texto": "00:00 · 1ª BADALADA EM 40 ANOS",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "DOOONG. *Meia-noite*."
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "texto": "PONTE DA BADALADA",
+       "hora": "noite",
+       "seed": 5
+      },
+      "cam": "pan_r",
+      "etiquetas": [
+       {
+        "texto": "PONTE ABAIXADA · CIDADE INTEIRA",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "A ponte desceu. *A cidade inteira atravessou*."
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "texto": "PONTE DA BADALADA",
+       "hora": "noite",
+       "seed": 6
+      },
+      "cam": "in",
+      "prop": {
+       "type": "bilhete",
+       "title": "80 VELAS",
+       "lines": [
+        "Parabéns, vó Dita!",
+        "!Primeiro abraço"
+       ]
+      },
+      "text": "E do outro lado, tinha um bolo com *oitenta velas*."
+     },
+     {
+      "bg": "rio",
+      "bg_params": {
+       "texto": "PONTE DA BADALADA",
+       "hora": "noite",
+       "seed": 7
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "DITA",
+        "x": 0.32,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "MALU",
+        "x": 0.68,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "DITA",
+        "texto": "Você veio. *Você tem o meu nariz*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DO RELÓGIO",
+       "hora": "noite",
+       "seed": 9
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "MALU",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PONTE: TODA MEIA-NOITE",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "MALU",
+        "texto": "Nessa cidade, a ponte desce à meia-noite. *Agora, toda meia-noite*."
+       },
+       {
+        "voz": "MALU",
+        "texto": "Manda pra quem você atravessaria uma ponte pra abraçar."
+       }
+      ],
+      "final_feliz": true
+     }
+    ]
+   }
+  }
+ ]
+}

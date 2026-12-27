@@ -1,0 +1,168 @@
+{
+ "data": "2026-12-27",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "criado_em": "2026-12-27T00:58:48Z",
+ "criado_por": "Planejamento 26/12 21:47",
+ "horario": "11:52",
+ "historia": "a-virada-do-pipoca",
+ "titulo": "A Virada do Pipoca",
+ "parte": 1,
+ "votacao": false,
+ "tipo": "unica",
+ "subtipo": "especial",
+ "skill": "low-poly",
+ "final": true,
+ "versao_padrao": "unica",
+ "em_breve": {
+  "pulado": "formato de uma parte só: sem cartaz EM BREVE; o story NOVO! sai na publicação"
+ },
+ "instrucoes_estacoes": "FORMATO NOVO (especial): Produção, Controle de qualidade e Publicação seguem a seção 'Formatos novos dos horários 2D' do AGENTE.md POR CIMA dos textos das tarefas",
+ "observacao": "ESPECIAL LOW-POLY de domingo (alternância: Pirâmide Minecraft sex 25/12 → low-poly hoje → Minecraft qui 31/12). Micro-história original, leve e no tema da semana do Réveillon, com fato real na legenda (recomendação de APRENDIZADOS: 'história curta de uma parte com fato real na legenda'). Mesma estrutura que deu 1.446 na Luz do Quiosque: abrir com a imagem do final + texto do salto de tempo, erro concreto, gesto de uma criança, salto '1 ANO DEPOIS', final emocionante. Cena própria (rua de casas e janela à noite) em videos/a-virada-do-pipoca/proj/; NUNCA a cena de exemplo do kit (cachorro na estação/neve). Modelo de projeto: videos/a-luz-do-quiosque/proj/.",
+ "duracao_alvo": "30–45 s (Especial low-poly); ~95 palavras, 14 planos, corte a cada ~2–2,5 s",
+ "voz": "kokoro:pm_santa via tts.py, speed ~1.06 (como na Luz do Quiosque); transcrever com faster-whisper e conferir",
+ "musica": "piano do dono via tools/musica_fundo.py (abertura média 2,5 s, depois baixinho); 1 estouro ABAFADO no plano 3 (sem som estridente, ~14 dB abaixo da voz) e silêncio de efeitos no plano 13 ('ficou quietinho'); 'ding' no cartão 1 ANO DEPOIS",
+ "estilo_visual": "padrão low-poly registrado em estado.json > formatos > elenco > especial: sem apresentador na tela, legendas amarelas Inter Bold com contorno preto em 2–3 palavras minúsculas; gancho/cartões Inter Bold branco+amarelo; noite com céu escuro e fogos coloridos",
+ "pre_roteiro": {
+  "roteiro": "Esse ano, o Pipoca viu os fogos pela primeira vez. No ano passado, à meia-noite, o primeiro estouro fez ele fugir. Três quadras. Debaixo de um carro. Tremendo. O Caio, de nove anos, achou ele às duas da manhã. Pela plaquinha com o telefone. Cachorro escuta sons que a gente nem percebe. O estouro dói. Então o Caio bateu de porta em porta. Trinta e duas casas. Com um bilhete. Nessa virada, a rua inteira trocou o estouro por fogos de luz. À meia-noite, o céu acendeu. E ficou quietinho. O Pipoca nem piscou. Ficou olhando. Do colo do Caio.",
+  "planos": [
+   {
+    "n": 1,
+    "t": "0,0–2,6 s",
+    "fala": "Esse ano, o Pipoca viu os fogos pela primeira vez.",
+    "imagem": "GANCHO: janela de apartamento à noite, Pipoca (vira-lata caramelo) no colo do Caio olhando o céu cheio de fogos coloridos SEM fumaça de estouro; câmera aproximando devagar. Texto GRANDE Inter Bold branco+amarelo em 0,0 s: 'ESSE ANO ELE VIU OS FOGOS' (pop back.out). É a imagem do final (como na Luz do Quiosque)."
+   },
+   {
+    "n": 2,
+    "t": "",
+    "fala": "No ano passado, à meia-noite,",
+    "imagem": "Cartão rápido '1 ANO ANTES' + rua de casas baixas à noite, relógio de rua marcando 00:00; etiqueta '00:00 · VIRADA'."
+   },
+   {
+    "n": 3,
+    "t": "",
+    "fala": "o primeiro estouro fez ele fugir.",
+    "imagem": "Clarão branco + tremida forte (impacto em câmera lenta 0,3 s), Pipoca dispara pela calçada; etiqueta vermelha 'BUM!'. Som de estouro abafado (nada estridente)."
+   },
+   {
+    "n": 4,
+    "t": "",
+    "fala": "Três quadras.",
+    "imagem": "Câmera do alto seguindo o Pipoca; contador de quadras 1 → 2 → 3 (etiqueta '3 QUADRAS')."
+   },
+   {
+    "n": 5,
+    "t": "",
+    "fala": "Debaixo de um carro. Tremendo.",
+    "imagem": "Close baixo: Pipoca encolhido sob um carro estacionado, orelhas para trás, tremendo (wobble do kit). Frase-martelo."
+   },
+   {
+    "n": 6,
+    "t": "",
+    "fala": "O Caio, de nove anos, achou ele às duas da manhã.",
+    "imagem": "Lanterna do celular do Caio iluminando o carro; etiqueta '02:00'."
+   },
+   {
+    "n": 7,
+    "t": "",
+    "fala": "Pela plaquinha com o telefone.",
+    "imagem": "Close da coleira: plaquinha em forma de osso com 'PIPOCA · LIGUE PRO CAIO' (sem número real). Etiqueta 'PLAQUINHA'."
+   },
+   {
+    "n": 8,
+    "t": "",
+    "fala": "Cachorro escuta sons que a gente nem percebe. O estouro dói.",
+    "imagem": "Corte lateral simples da orelha do Pipoca com ondas sonoras grandes entrando (desenho do kit), etiqueta 'OUVIDO DE CACHORRO > O NOSSO'."
+   },
+   {
+    "n": 9,
+    "t": "",
+    "fala": "Então o Caio bateu de porta em porta.",
+    "imagem": "Dia; Caio tocando a campainha de uma casa, Pipoca do lado; câmera em pan."
+   },
+   {
+    "n": 10,
+    "t": "",
+    "fala": "Trinta e duas casas. Com um bilhete.",
+    "imagem": "Montagem rápida de 3 portas com contador '12 · 23 · 32 CASAS'; bilhete legível em 1 s: 'VIRADA SEM ESTOURO? 🐶 Fogos de luz!' (V1/V4)."
+   },
+   {
+    "n": 11,
+    "t": "",
+    "fala": "Nessa virada, a rua inteira trocou o estouro por fogos de luz.",
+    "imagem": "Cartão '1 ANO DEPOIS' + vizinhos na calçada segurando caixinhas com etiqueta 'FOGOS DE LUZ · SEM ESTOURO'."
+   },
+   {
+    "n": 12,
+    "t": "",
+    "fala": "À meia-noite, o céu acendeu.",
+    "imagem": "00:00 no relógio de rua; o céu se enche de cores (flores de fogos low-poly), câmera subindo."
+   },
+   {
+    "n": 13,
+    "t": "",
+    "fala": "E ficou quietinho.",
+    "imagem": "Mesmas cores, som cai para só o piano; etiqueta '0 ESTOUROS'. Frase-martelo."
+   },
+   {
+    "n": 14,
+    "t": "",
+    "fala": "O Pipoca nem piscou. Ficou olhando. Do colo do Caio.",
+    "imagem": "Volta à janela do gancho, close do Pipoca com o reflexo colorido nos olhos, rabo abanando; Caio sorrindo. Fim fechado (final feliz)."
+   }
+  ],
+  "texto_gancho_0s": "ESSE ANO ELE VIU OS FOGOS",
+  "frases_martelo": [
+   "Três quadras.",
+   "Debaixo de um carro. Tremendo.",
+   "E ficou quietinho."
+  ],
+  "detalhes_concretos_V4": [
+   "plaquinha em forma de osso 'LIGUE PRO CAIO'",
+   "32 casas com o bilhete 'VIRADA SEM ESTOURO?'",
+   "0 ESTOUROS"
+  ],
+  "final": "fechado e feliz: o Pipoca vê os fogos sem medo, do colo do Caio"
+ },
+ "fontes": [
+  {
+   "fato": "cães ouvem frequências e intensidades que humanos não percebem; por isso o estouro dos fogos assusta e pode fazer o animal fugir",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2021-12/entenda-por-que-fogos-de-artificio-assustam-cachorros-e-gatos"
+  },
+  {
+   "fato": "audição dos cães e medo de fogos",
+   "url": "https://catracalivre.com.br/noticias/audicao-dos-caes-revela-por-que-fogos-causam-tanto-medo"
+  },
+  {
+   "fato": "Lei municipal de São Paulo 16.897/2018 proíbe fogos com estampido (efeito só visual permitido)",
+   "url": "https://www.saopaulo.sp.leg.br/iah/fulltext/leis/L16897.pdf"
+  },
+  {
+   "fato": "STF julgou constitucional a lei paulistana que proíbe fogos ruidosos",
+   "url": "https://noticias.stf.jus.br/?p=52646"
+  }
+ ],
+ "nota_fatos": "No vídeo só vai o fato genérico ('cachorro escuta sons que a gente nem percebe'); a lei de SP fica só na legenda. 'Fogos de luz' = fogos de efeito visual sem estampido. Nada de número de telefone real na plaquinha.",
+ "legenda": "Esse ano, o Pipoca viu os fogos pela primeira vez. 🐶🎆\n\nNa virada passada, o primeiro estouro fez ele fugir três quadras. O Caio achou ele pela plaquinha da coleira e convenceu a rua inteira a trocar o estouro por fogos de luz.\n\nO ouvido do cachorro capta sons que a gente nem escuta, por isso o estouro assusta tanto. Em São Paulo, fogos com estampido são proibidos por lei desde 2018; os de efeito só visual continuam liberados.\n\nManda pra quem tem um Pipoca em casa 💛\nSegue @mundoemhistorias pra mais histórias assim.\n\n#cachorro #anonovo #lowpoly",
+ "capa_texto": "A VIRADA DO PIPOCA / esse ano ele viu os fogos",
+ "capa": "cena do gancho (Pipoca no colo do Caio na janela, céu colorido) com o título na faixa central 1080x1440",
+ "regras_virais": "formato novo: regras de séries não se aplicam; gancho de 1 frase em 0,0 s com texto grande e movimento, corte a cada ~2 s, etiqueta com fato na imagem (V1), frases-martelo (V3), detalhes concretos (V4)",
+ "estilo_v1_v7": {
+  "V1": "ok (etiquetas 00:00, BUM!, 3 QUADRAS, 02:00, plaquinha, 32 CASAS, bilhete, 0 ESTOUROS)",
+  "V2": "não se aplica",
+  "V3": "ok",
+  "V4": "ok",
+  "V5": "não se aplica",
+  "V6": "não se aplica",
+  "V7": "não se aplica"
+ },
+ "contexto_antes_do_pedido": "ok, sem pedido no vídeo (só a história); convite a seguir só na legenda",
+ "anteriormente": "não se aplica (uma parte só)",
+ "v14": "formato novo: sem balão",
+ "comentario_destaque": null,
+ "faixa_final": false,
+ "seguranca": "tudo leve: nenhum animal machucado; o estouro aparece como clarão abafado; sem fogos apontados para ninguém",
+ "teste": null,
+ "problemas": [],
+ "versoes": {}
+}

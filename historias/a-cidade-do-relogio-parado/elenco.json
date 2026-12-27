@@ -1,0 +1,41 @@
+{
+ "slug": "a-cidade-do-relogio-parado",
+ "titulo": "A Cidade do Relógio Parado",
+ "estilo": "cartela",
+ "narrador": "MALU",
+ "status": "planejada",
+ "personagens": {
+  "MALU": {
+   "nome": "Malu",
+   "sprite": "menina_laco_vermelho",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.04
+  },
+  "ADEMAR": {
+   "nome": "Seu Ademar",
+   "sprite": "professor",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.92,
+   "speed": 0.9
+  },
+  "DITA": {
+   "nome": "Vó Dita",
+   "sprite": "vovozinha",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.93,
+   "speed": 0.9
+  },
+  "CARTEIRO": {
+   "nome": "Seu Zé, o carteiro",
+   "sprite": "homem_uniforme_azul",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 1.0,
+   "speed": 0.98
+  }
+ }
+}

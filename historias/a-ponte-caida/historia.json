@@ -2312,5 +2312,6 @@
  },
  "arco_seguinte": "Série encerrada na P5 FINAL (qua 23/12 17:52; remarcada de sáb 19/12, que não saiu). P6 apagada (dono 11/12: parte final rápida).",
  "parte_final": 5,
- "partes_publicadas": null
+ "partes_publicadas": null,
+ "encerrada": true
 }

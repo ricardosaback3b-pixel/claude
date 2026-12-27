@@ -1,1233 +1,1235 @@
 {
-  "horarios": "9h, 12h, 15h, 18h, 21h (America/Campo_Grande)",
-  "vez": 0,
-  "ativas": [],
-  "historico": [
-    {
-      "quando": "2026-11-21T16:30:59Z",
-      "slug": "cidade-sirene",
-      "parte": 1,
-      "media_id": "18139054078658808"
-    },
-    {
-      "quando": "2026-11-21T19:45:47Z",
-      "slug": "elevador",
-      "parte": 1,
-      "media_id": "18125470915985816"
-    },
-    {
-      "quando": "2026-11-21T23:57:51Z",
-      "slug": "cidade-sirene",
-      "parte": 2,
-      "media_id": "17961883587257936"
-    },
-    {
-      "quando": "2026-11-22T13:55:28Z",
-      "slug": "elevador",
-      "parte": 2,
-      "media_id": "18094501607231847"
-    },
-    {
-      "quando": "2026-11-22T18:59:34Z",
-      "slug": "ultimo-onibus",
-      "parte": 1,
-      "media_id": "18116734688138689"
-    },
-    {
-      "quando": "2026-11-22T21:57:00Z",
-      "slug": "cidade-sirene",
-      "parte": 3,
-      "media_id": "18276159127306573"
-    },
-    {
-      "quando": "2026-11-23T00:59:07Z",
-      "slug": "o-sombra-da-sala-12",
-      "parte": 1,
-      "media_id": "18405150862204741"
-    },
-    {
-      "quando": "2026-11-23T13:03:29Z",
-      "slug": "a-ponte-caida",
-      "parte": 1,
-      "media_id": "18029895026874855"
-    },
-    {
-      "quando": "2026-11-23T15:55:29Z",
-      "slug": "ultimo-onibus",
-      "parte": 2,
-      "media_id": "18088148606330324"
-    },
-    {
-      "quando": "2026-11-23T18:55:21Z",
-      "slug": "elevador",
-      "parte": 3,
-      "media_id": "18137593846679833"
-    },
-    {
-      "quando": "2026-11-23T21:55:10Z",
-      "slug": "cidade-sirene",
-      "parte": 4,
-      "media_id": "18133967224835332"
-    },
-    {
-      "quando": "2026-11-24T00:55:08Z",
-      "slug": "o-sombra-da-sala-12",
-      "parte": 2,
-      "media_id": "17917481604551583"
-    },
-    {
-      "quando": "2026-11-24T15:55:12Z",
-      "slug": "elevador",
-      "parte": 4,
-      "media_id": "18077993924592764"
-    },
-    {
-      "quando": "2026-11-24T21:55:03Z",
-      "slug": "cidade-sirene",
-      "parte": 5,
-      "media_id": "18038856656667788"
-    },
-    {
-      "quando": "2026-11-25T00:55:24Z",
-      "slug": "o-sombra-da-sala-12",
-      "parte": 3,
-      "media_id": "17935027599167844"
-    },
-    {
-      "quando": "2026-11-25T15:56:00Z",
-      "slug": "elevador",
-      "parte": 5,
-      "media_id": "18114810845142582"
-    },
-    {
-      "quando": "2026-11-29T15:57:00Z",
-      "slug": "elevador",
-      "parte": 6,
-      "media_id": "17960350320273540"
-    },
-    {
-      "quando": "2026-11-29T21:56:00Z",
-      "slug": "cidade-sirene",
-      "parte": 6,
-      "media_id": "18112814675191229"
-    },
-    {
-      "quando": "2026-11-29T23:54:51Z",
-      "slug": "o-sombra-da-sala-12",
-      "parte": 4,
-      "media_id": "17962813467014894"
-    },
-    {
-      "quando": "2026-11-30T14:55:56Z",
-      "slug": "o-teleferico-parou",
-      "parte": 1,
-      "media_id": "17881107978650741"
-    },
-    {
-      "quando": "2026-11-30T20:55:25Z",
-      "slug": "linda-ate-sabado",
-      "parte": 1,
-      "media_id": "18005615283033018"
-    },
-    {
-      "quando": "2026-11-30T23:55:06Z",
-      "slug": "o-sombra-da-sala-12",
-      "parte": 5,
-      "media_id": "17932645605180210"
-    },
-    {
-      "quando": "2026-12-01T20:54:53Z",
-      "slug": "o-sombra-da-sala-12",
-      "parte": 6,
-      "media_id": "18119561831019659"
-    },
-    {
-      "quando": "2026-12-02T20:55:23Z",
-      "slug": "linda-ate-sabado",
-      "parte": 2,
-      "media_id": "17882062263651442"
-    },
-    {
-      "quando": "2026-12-03T20:54:50Z",
-      "slug": "a-ponte-caida",
-      "parte": 2,
-      "media_id": "18116469566338247"
-    },
-    {
-      "quando": "2026-12-04T14:56:00Z",
-      "slug": "o-teleferico-parou",
-      "parte": 2,
-      "media_id": "18067660823789678"
-    },
-    {
-      "quando": "2026-12-04T20:54:25Z",
-      "slug": "ultimo-onibus",
-      "parte": 3,
-      "media_id": "18116597633520594"
-    },
-    {
-      "quando": "2026-12-05T14:56:22Z",
-      "slug": "apagao-as-21h07",
-      "parte": 1,
-      "media_id": "18399066250165107"
-    },
-    {
-      "quando": "2026-12-05T20:54:32Z",
-      "slug": "linda-ate-sabado",
-      "parte": 3,
-      "media_id": "18608377957067792"
-    },
-    {
-      "quando": "2026-12-06T14:54:23Z",
-      "slug": "a-ponte-caida",
-      "parte": 3,
-      "media_id": "18091807280319824"
-    },
-    {
-      "quando": "2026-12-06T20:54:49Z",
-      "slug": "o-teleferico-parou",
-      "parte": 3,
-      "media_id": "17966563632252605"
-    },
-    {
-      "quando": "2026-12-07T20:55:27Z",
-      "slug": "ultimo-onibus",
-      "parte": 4,
-      "media_id": "18121723417802587"
-    },
-    {
-      "quando": "2026-12-09T17:53:00Z",
-      "slug": "a-carta-da-quarta-serie",
-      "parte": 1,
-      "media_id": "18345766528276688",
-      "tipo": "conto"
-    },
-    {
-      "quando": "2026-12-09T20:54:04Z",
-      "slug": "apagao-as-21h07",
-      "parte": 2,
-      "media_id": "18125955181944397"
-    },
-    {
-      "quando": "2026-12-10T20:55:08Z",
-      "slug": "linda-ate-sabado",
-      "parte": 4,
-      "media_id": "17956060872049058"
-    },
-    {
-      "quando": "2026-12-11T14:55:12.326329Z",
-      "slug": "a-ponte-caida",
-      "parte": 4,
-      "media_id": "18657162016052208"
-    },
-    {
-      "quando": "2026-12-11T20:55:18.115140Z",
-      "slug": "trancado-no-shopping",
-      "parte": 1,
-      "media_id": "18083338700724999"
-    },
-    {
-      "quando": "2026-12-12T14:54:56Z",
-      "slug": "ninguem-sai-do-hotel-estrela",
-      "parte": 1,
-      "media_id": "18132003997892157",
-      "tipo": "civilizacao",
-      "obs": "registrado pelo Fechamento"
-    },
-    {
-      "quando": "2026-12-12T17:55:19Z",
-      "slug": "a-festa-que-todo-mundo-estragou",
-      "parte": 1,
-      "media_id": "18101806028406759",
-      "tipo": "conto"
-    },
-    {
-      "quando": "2026-12-12T20:55:00Z",
-      "slug": "o-teleferico-parou",
-      "parte": 4,
-      "media_id": "18141848101645635",
-      "obs": "final; registrado pelo Fechamento"
-    },
-    {
-      "quando": "2026-12-13T14:54:39Z",
-      "slug": "o-segredo-da-muralha",
-      "parte": 1,
-      "media_id": "17885734734631315",
-      "tipo": "especial"
-    },
-    {
-      "quando": "2026-12-13T20:55:00Z",
-      "slug": "ultimo-onibus",
-      "parte": 5,
-      "media_id": "18204273196390495",
-      "obs": "final; registrado pelo Fechamento"
-    },
-    {
-      "quando": "2026-12-16T17:55:15Z",
-      "slug": "o-piano-das-22h07",
-      "parte": 1,
-      "media_id": "18222135067345507",
-      "tipo": "conto",
-      "story_media_id": "18381483556214123"
-    },
-    {
-      "quando": "2026-12-16T20:55:00Z",
-      "slug": "e-se-moeda-do-arranha-ceu",
-      "parte": 1,
-      "media_id": "18131116930915149",
-      "tipo": "e_se",
-      "obs": "registrado pelo Fechamento"
-    },
-    {
-      "quando": "2026-12-17T20:54:34Z",
-      "slug": "apagao-as-21h07",
-      "parte": 3,
-      "media_id": "18114681125264268",
-      "obs": "final; registrado pelo Fechamento"
-    },
-    {
-      "quando": "2026-12-18T14:52:00Z",
-      "slug": "linda-ate-sabado",
-      "parte": 5,
-      "media_id": "18161823223597268",
-      "obs": "final; registrado pelo Fechamento"
-    },
-    {
-      "quando": "2026-12-20T14:54:17Z",
-      "slug": "a-luz-do-quiosque",
-      "parte": 1,
-      "media_id": "18034153892692429",
-      "tipo": "especial",
-      "obs": "registrado pelo Fechamento"
-    },
-    {
-      "quando": "2026-12-20T20:54:19Z",
-      "slug": "trancado-no-shopping",
-      "parte": 2,
-      "media_id": "18124432607096435",
-      "obs": "final; registrado pelo Fechamento"
-    },
-    {
-      "quando": "2026-12-23T14:55:20-03:00",
-      "slug": "os-bilhetes-no-avental",
-      "parte": 1,
-      "media_id": "17968820601250781",
-      "obs": "conto (final); story NOVA HISTÓRIA 18007990881030838"
-    },
-    {
-      "quando": "2026-12-23T17:54:00-03:00",
-      "slug": "a-ponte-caida",
-      "parte": 5,
-      "media_id": "18176296696463695",
-      "obs": "final; registrado pelo Fechamento"
-    },
-    {
-      "quando": "2026-12-24T17:52:00-03:00",
-      "slug": "e-se-buraco-ate-o-outro-lado",
-      "parte": 1,
-      "media_id": "18122694017584124",
-      "tipo": "e_se",
-      "obs": "teste: E se com o Téo (Modelo 2); registrado pelo Fechamento"
-    },
-    {
-      "quando": "2026-12-25T11:52:00-03:00",
-      "slug": "o-segredo-da-piramide",
-      "parte": 1,
-      "media_id": "17916146025310326",
-      "tipo": "especial",
-      "obs": "blocos com o Téo; registrado pelo Fechamento"
-    },
-    {
-      "quando": "2026-12-26T11:58:00-03:00",
-      "slug": "o-mar-devolve-quem-vai-sozinho",
-      "parte": 1,
-      "media_id": "18107411237414295",
-      "tipo": "civilizacao",
-      "obs": "registrado pelo Fechamento"
-    },
-    {
-      "quando": "2026-12-26T14:52:00-03:00",
-      "slug": "os-47-audios-do-vo",
-      "parte": 1,
-      "media_id": "18114094154189786",
-      "tipo": "conto",
-      "obs": "conto publicado; story NOVA HISTÓRIA 18027787868723105"
-    },
-    {
-      "quando": "2026-12-26T18:05:00-03:00",
-      "slug": "e-se-bexigas-me-levantassem",
-      "parte": 1,
-      "media_id": "17927590086459097",
-      "tipo": "e_se",
-      "obs": "teste: 1ª fala em afirmação; registrado pelo Fechamento"
-    }
-  ],
-  "ultimo_estilo": "cartela",
-  "concluidas": [
-    "cidade-sirene",
-    "elevador",
-    "o-sombra-da-sala-12",
-    "ultimo-onibus",
-    "o-teleferico-parou",
-    "apagao-as-21h07",
-    "linda-ate-sabado",
-    "trancado-no-shopping"
-  ],
-  "fila_novas": [
-    {
-      "slug": "o-teleferico-parou",
-      "titulo": "O Teleférico Parou",
-      "estreou": "2026-11-30"
-    },
-    {
-      "slug": "apagao-as-21h07",
-      "titulo": "Apagão às 21h07",
-      "estreou": "2026-12-05",
-      "obs": "bíblia/elenco criados em 4/12 21:47; P1 sáb 5/12 11:52"
-    },
-    {
-      "slug": "trancado-no-shopping",
-      "titulo": "Trancado no Shopping",
-      "estreou": "2026-12-11",
-      "obs": "bíblia/elenco criados em 10/12 21:47; P1 sex 11/12 17:52 (planejada)"
-    }
-  ],
-  "semana_economica": "substituída pelo cronograma_semanal de 30/11 22h",
-  "contos": [
-    {
-      "slug": "o-bolo-da-vo-nena",
-      "titulo": "O Bolo da Vó Nena",
-      "data": "2026-12-02",
-      "resumo": "Neta derruba o bolo dos 80 anos da vó 2 h antes da festa; o prédio ajuda e o menino que a vó alimentava há 20 anos chega com um bolo feito com a receita dela."
-    },
-    {
-      "slug": "a-carta-da-quarta-serie",
-      "titulo": "A Carta da Quarta Série",
-      "data": "2026-12-09",
-      "resumo": "Enfermeira acha a carta da 4ª série que marca reencontro com a melhor amiga para 9/12 15h no banco do coreto; o banco sumiu na obra, o pipoqueiro aponta o banco novo e a amiga veio de Recife com a outra metade da carta.",
-      "obs": "remarcado de 5/12 (não saiu) pelo dono",
-      "media_id": "18345766528276688",
-      "publicado_em": "2026-12-09T17:53Z",
-      "story": "17981638937932269"
-    },
-    {
-      "slug": "a-festa-que-todo-mundo-estragou",
-      "titulo": "A Festa Que Todo Mundo Estragou",
-      "data": "2026-12-12",
-      "resumo": "Nina descobre a própria festa surpresa 3h antes, ajuda a esconder e surpreende o pai: 5 anos da adoção no mesmo dia.",
-      "media_id": "18101806028406759",
-      "publicado_em": "2026-12-12T17:55:19Z",
-      "story_media_id": "17907126774372801"
-    },
-    {
-      "slug": "o-piano-das-22h07",
-      "titulo": "O Piano das 22h07",
-      "data": "2026-12-16",
-      "resumo": "Mel procura quem toca piano às 22h07 antes da votação que vai proibir; é Dona Celeste (aprendeu aos 79), que assinou contra si mesma; o prédio vota 27 x 18 e ela toca no hall.",
-      "media_id": "18222135067345507",
-      "publicado": "2026-12-16T17:55:15Z"
-    },
-    {
-      "slug": "os-bilhetes-no-avental",
-      "titulo": "Os Bilhetes no Avental",
-      "data": "2026-12-23",
-      "resumo": "Novata no 1º emprego acha toda manhã um bilhete com dica no avental; é do cozinheiro rabugento, que aprendeu o truque com a mãe dela 25 anos atrás; efetivada na véspera de Natal.",
-      "media_id": "17968820601250781",
-      "publicado_em": "2026-12-23T14:55:20-03:00"
-    },
-    {
-      "slug": "os-47-audios-do-vo",
-      "titulo": "Os 47 Áudios do Vô",
-      "data": "2026-12-26",
-      "resumo": "Vô manda 47 áudios de 0 s tentando gravar recado para as bodas de ouro; a neta ensina, o áudio vai pro grupo inteiro e a vó revela que guardou a fita do rádio de 1976.",
-      "media_id": "18114094154189786"
-    }
-  ],
-  "cronograma_semanal": {
-    "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12) · 7/12 21:47: plano de ter 8/12 = só Téo 3D 21:52 (sem ficha 2D) · 8/12 21:47: plano de qua 9/12 (conto A Carta da Quarta Série conferido; Apagão P2: a voz vai atrás da Cida, regra nº 4) · 9/12 21:47: plano de qui 10/12 (Linda P4: Davi entra, o bolo do casamento é a receita da Tati; VERDADE x FESTA; P3 0 votos → padrão A) · 10/12 21:47: plano de sex 11/12 (Ponte P4 CONFIA x RIO, P3 0 votos → padrão AMARRA; ESTREIA Trancado no Shopping P1 ESCADA x DUTO, estilo cartela) · 11/12 12h (dono): metade dos horários 2D vira HISTÓRIA DE CIVILIZAÇÃO de uma parte só (entender a civilização ou fugir dela), alternando com as séries a partir de sáb 12/12; nenhuma série nova em partes; séries terminam até 2027-01-08 · 11/12 12h40 (dono): SEGUNDA 17:52 vira TÉO EXPLICA (vídeo explicativo 3D semanal, fora da fábrica) a partir de 14/12; segunda sem post 2D; calendário refeito · 13/12 21:47: plano de seg 14/12 = só TÉO EXPLICA 3D 17:52 (fora da fábrica; sem post 2D e sem ficha); calendário vai até 11/1 (não precisou estender) · 14/12 21:47: plano de ter 15/12 = só Téo 3D 21:52 (fora da fábrica; sem post 2D e sem ficha); calendário vai até seg 11/1 (não precisou estender); 'ativas' atualizado pelo calendário (Teleférico → concluídas) · 15/12 21:47: plano de qua 16/12 = conto 14:52 'O Piano das 22h07' (andar) + 1º E se…? 17:52 'moeda do arranha-céu' (zach-d-films); calendário vai até seg 11/1 (não precisou estender) · 16/12 21:50: plano de qui 17/12 (Apagão P3 FINAL: Seu Lauro mandou o aviso e conhece o Eco do Solar; lanternas às 23h07; amanhecer no pátio; P4–P6 apagadas) · 17/12 21:50: plano de sex 18/12 (Linda P5 FINAL 11:52: P4 sem votos → VERDADE; a Vanessa fala primeiro no microfone, convite para sócia da Confeitaria T&V, META BATIDA com Rose/Kel/Davi; P6 apagada; saldo real R$ 14); 17:52 = Téo Explica (fora da fábrica); calendário vai até seg 11/1 (não precisou estender) · 20/12 21:47: plano de seg 21/12 = só Vlog do Prédio 12:52 + TÉO EXPLICA 3D 17:52 (fora da fábrica; sem post 2D e sem ficha). Sáb 19/12 NÃO SAIU (planejamento de 18/12 não rodou: sem fichas) → Ponte P5 FINAL remarcada para qua 23/12 17:52 e o rodízio civilizacao/e_se/explicativo andou 1 horário (especial de domingo fixo); Linda e Trancado saem de ativas (encerradas 18/12 e 20/12); calendário vai até seg 11/1 · 22/12 21:50: plano de qua 23/12 (conto 14:52 'Os Bilhetes no Avental', cartela; Ponte P5 FINAL 17:52: P4 0 votos → CONFIA → Final A, P6 apagada); calendário vai até seg 11/1 (não precisou estender) · 23/12 21:50: plano de qui 24/12 = E se…? 17:52 'E Se Eu Cavasse até o Outro Lado da Terra?' (Téo no Modelo 2; vídeo teste: estreia do estilo novo) + Téo 3D 21:52 (fora da fábrica); calendário vai até seg 11/1 (não precisou estender) · 24/12 21:50: plano de sex 25/12 = Especial em blocos com o Téo 11:52 'O Segredo da Pirâmide' (payoff 'água.') + Téo 3D 21:52 (fora da fábrica); dom 27/12 11:52 especial marcado low-poly (para não repetir blocos em 2 dias); calendário vai até seg 11/1 (não precisou estender)",
-    "posts": {
-      "seg": [
-        "21:52 Téo 3D (fora da fábrica) desde 28/12; sem post 2D e sem ficha"
-      ],
-      "ter": [
-        "21:52 Téo 3D (fora da fábrica) a partir de 8/12; sem post 2D"
-      ],
-      "qua": [
-        "14:52 conto",
-        "17:52 série 2D"
-      ],
-      "qui": [
-        "17:52 série 2D",
-        "21:52 Téo 3D (fora da fábrica)"
-      ],
-      "sex": [
-        "11:52 2D",
-        "21:52 Téo 3D (fora da fábrica) desde 25/12; sem ficha 1752"
-      ],
-      "sab": [
-        "11:52 série 2D",
-        "14:52 conto",
-        "17:52 série 2D"
-      ],
-      "dom": [
-        "11:52 série 2D",
-        "17:52 série 2D",
-        "21:52 Téo 3D (fora da fábrica)"
-      ]
-    },
-    "regra": "Horário de Brasília; nunca 08:52 nem 20:52. Séries 2D em RODÍZIO: nunca a mesma série em 2 posts 2D seguidos nem 2 vezes no mesmo dia. Estreias espalhadas (~1 a cada 6 dias); finais nunca vários no mesmo dia. Parte que falhar vai para o próximo post livre e o rodízio anda (atualizar 'calendario'). ANTERIORMENTE obrigatório nas partes 2+; chamada final 'Segue pra não perder a Parte N+1' (nunca 'em até 24h'/'amanhã' sem o calendário confirmar). Linda termina na P6 (19/12). TERÇA VIRA 3D (dono, 2/12; antecipado pelo dono em 7/12 para valer já): a partir de ter 8/12 nenhuma terça tem post 2D nem ficha (17:52 sai; entra Téo 3D 21:52, feito fora da fábrica pelas tarefas 'Téo 3D · Produzir/Publicar'); Téo sai 3x/semana (ter, qui, dom 21:52); as séries 2D continuam em rodízio nos outros horários; nunca planejar 2D na terça. Téo 3D: sem ficha, sem personagens nem nome 'Téo' no 2D. CIVILIZAÇÃO (dono, 11/12): a partir de 12/12 os horários 2D alternam 1 história de civilização de uma parte só ('historia': 'civilizacao' no calendário) e 1 parte de série; quando as séries acabarem, todo horário 2D vira civilização. SEGUNDA VIRA TÉO EXPLICA (dono, 11/12): a partir de seg 14/12 nenhuma segunda tem post 2D nem ficha; às 17:52 sai o explicativo 3D do Téo (tarefas próprias). SEXTA 17:52 TAMBÉM VIRA TÉO EXPLICA (dono, 13/12): a partir de sex 18/12 a sexta tem só 1 post 2D (11:52, ficha 1152); 17:52 = Téo Explica 3D, sem ficha. MUDANÇA DE 23/12/2026, vale por cima do que está antes (dono, 23/12/2026: \"Faça o que acha melhor para viralizar. O agente certo tem toda a autorização para mudar o que precisa. Requisito: tem que ter o Téo\"): segunda e sexta 21:52 = Téo 3D; Téo Explica e vlog pausados; nada de \"explicativo\" sem o Téo: use construção em blocos com o Téo (\"especial\", skill minecraft) ou E se com o Téo.",
-    "por_que": "Insights até 30/11: Partes 1 rendem 1.4–1.6 mil views e partes 2+ 129–315 → estreias espalhadas; alcance de não seguidores ~0 em dia sem post → todo dia tem post; público quase todo de não seguidores e horário não explicou desempenho → distância entre partes pesa pouco com ANTERIORMENTE; finais sem alcance extra → finais espalhados.",
-    "ativas": [],
-    "estreias_futuras": [],
-    "aviso_fila": "Resolvido em 11/12 (dono): não há mais séries novas em partes. Os horários 2D alternam HISTÓRIA DE CIVILIZAÇÃO de uma parte só (criada pelo Planejamento na véspera, AGENTE.md > 'Histórias de civilização') e as séries em andamento até elas terminarem; depois, todos os horários 2D viram civilização.",
-    "calendario": {
-      "2026-12-02": {
-        "14:52": {
-          "historia": "o-bolo-da-vo-nena",
-          "parte": 1,
-          "obs": "conto (criado na véspera)",
-          "publicado": true
-        },
-        "17:52": {
-          "historia": "linda-ate-sabado",
-          "parte": 2,
-          "publicado": true
-        }
-      },
-      "2026-12-03": {
-        "17:52": {
-          "historia": "a-ponte-caida",
-          "parte": 2,
-          "obs": "retomada",
-          "ficha": "fabrica/2026-12-03/1752.json",
-          "publicado": true,
-          "media_id": "18116469566338247"
-        }
-      },
-      "2026-12-04": {
-        "11:52": {
-          "historia": "o-teleferico-parou",
-          "parte": 2,
-          "ficha": "fabrica/2026-12-04/1152.json",
-          "obs": "ficha de 1/12 revisada em 3/12 (V1–V6)",
-          "publicado": true,
-          "media_id": "18067660823789678"
-        },
-        "17:52": {
-          "historia": "ultimo-onibus",
-          "parte": 3,
-          "obs": "retomada",
-          "ficha": "fabrica/2026-12-04/1752.json",
-          "produzido": true,
-          "publicado": true,
-          "media_id": "18116597633520594"
-        }
-      },
-      "2026-12-05": {
-        "11:52": {
-          "historia": "apagao-as-21h07",
-          "parte": 1,
-          "obs": "ESTREIA",
-          "ficha": "fabrica/2026-12-05/1152.json",
-          "publicado": true,
-          "media_id": "18399066250165107"
-        },
-        "14:52": {
-          "historia": "a-carta-da-quarta-serie",
-          "parte": 1,
-          "obs": "conto remarcado pelo dono para qua 9/12 14:52 (não saiu em 5/12)",
-          "ficha": "fabrica/2026-12-05/1452.json",
-          "remarcado": "2026-12-09 14:52"
-        },
-        "17:52": {
-          "historia": "linda-ate-sabado",
-          "parte": 3,
-          "ficha": "fabrica/2026-12-05/1752.json",
-          "obs": "votação por palavra (V7)",
-          "publicado": true,
-          "media_id": "18608377957067792"
-        }
-      },
-      "2026-12-06": {
-        "11:52": {
-          "historia": "a-ponte-caida",
-          "parte": 3,
-          "ficha": "fabrica/2026-12-06/1152.json",
-          "obs": "votação por palavra AMARRA x SOBE",
-          "publicado": true,
-          "media_id": "18091807280319824"
-        },
-        "17:52": {
-          "historia": "o-teleferico-parou",
-          "parte": 3,
-          "ficha": "fabrica/2026-12-06/1752.json",
-          "obs": "votação por palavra RÁDIO x LUZ",
-          "publicado": true,
-          "media_id": "17966563632252605"
-        }
-      },
-      "2026-12-07": {
-        "17:52": {
-          "historia": "ultimo-onibus",
-          "parte": 4,
-          "ficha": "fabrica/2026-12-07/1752.json",
-          "obs": "revelação do motorista (Lia mais velha)",
-          "publicado": true,
-          "media_id": "18121723417802587"
-        }
-      },
-      "2026-12-08": {
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica); sem post 2D"
-        }
-      },
-      "2026-12-09": {
-        "14:52": {
-          "historia": "a-carta-da-quarta-serie",
-          "parte": 1,
-          "obs": "conto remarcado de 5/12 (dono); ficha conferida em 8/12 (datas 9/12 ok)",
-          "ficha": "fabrica/2026-12-09/1452.json",
-          "publicado": true,
-          "media_id": "18345766528276688"
-        },
-        "17:52": {
-          "historia": "apagao-as-21h07",
-          "parte": 2,
-          "ficha": "fabrica/2026-12-09/1752.json",
-          "obs": "retomada (a voz vai atrás da Cida; regra nº 4)",
-          "publicado": true,
-          "media_id": "18125955181944397"
-        }
-      },
-      "2026-12-10": {
-        "17:52": {
-          "historia": "linda-ate-sabado",
-          "parte": 4,
-          "ficha": "fabrica/2026-12-10/1752.json",
-          "obs": "Davi entra; bolo do casamento = receita da Tati; votação por palavra VERDADE x FESTA",
-          "publicado": true,
-          "media_id": "17956060872049058"
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica)"
-        }
-      },
-      "2026-12-11": {
-        "11:52": {
-          "historia": "a-ponte-caida",
-          "parte": 4,
-          "ficha": "fabrica/2026-12-11/1152.json",
-          "obs": "votação por palavra CONFIA x RIO (padrão A = AMARRA da P3)",
-          "publicado": true,
-          "media_id": "18657162016052208"
-        },
-        "17:52": {
-          "historia": "trancado-no-shopping",
-          "parte": 1,
-          "obs": "ESTREIA · votação por palavra ESCADA x DUTO",
-          "ficha": "fabrica/2026-12-11/1752.json",
-          "publicado": true,
-          "media_id": "18083338700724999"
-        }
-      },
-      "2026-12-12": {
-        "11:52": {
-          "historia": "ninguem-sai-do-hotel-estrela",
-          "parte": 1,
-          "obs": "CIVILIZAÇÃO (criada na véspera): hotel onde só sai quem recebe ligação",
-          "ficha": "fabrica/2026-12-12/1152.json",
-          "subtipo": "civilizacao",
-          "publicado": true,
-          "media_id": "18132003997892157"
-        },
-        "14:52": {
-          "historia": "a-festa-que-todo-mundo-estragou",
-          "parte": 1,
-          "obs": "conto (criado na véspera)",
-          "ficha": "fabrica/2026-12-12/1452.json",
-          "publicado": true
-        },
-        "17:52": {
-          "historia": "o-teleferico-parou",
-          "parte": 4,
-          "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
-          "final": true,
-          "ficha": "fabrica/2026-12-12/1752.json",
-          "versao_padrao": "A (0 votos na P3)",
-          "publicado": true,
-          "media_id": "18141848101645635"
-        }
-      },
-      "2026-12-13": {
-        "11:52": {
-          "historia": "o-segredo-da-muralha",
-          "parte": 1,
-          "obs": "ESPECIAL Minecraft (criado na véspera): o segredo da Grande Muralha (cal + arroz)",
-          "subtipo": "especial",
-          "skill": "minecraft",
-          "ficha": "fabrica/2026-12-13/1152.json",
-          "publicado": true,
-          "media_id": "17885734734631315"
-        },
-        "17:52": {
-          "historia": "ultimo-onibus",
-          "parte": 5,
-          "obs": "PARTE FINAL RÁPIDA (dono 11/12): menina = Lia aos 8; a verdade antes da última parada; final feliz da bíblia",
-          "final": true,
-          "ficha": "fabrica/2026-12-13/1752.json",
-          "publicado": true,
-          "media_id": "18204273196390495"
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica)"
-        }
-      },
-      "2026-12-14": {
-        "17:52": {
-          "historia": "teo-explica",
-          "parte": null,
-          "obs": "TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha"
-        }
-      },
-      "2026-12-15": {
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica); sem post 2D"
-        }
-      },
-      "2026-12-16": {
-        "14:52": {
-          "historia": "conto",
-          "parte": 1,
-          "obs": "conto (criado na véspera)",
-          "publicado": true,
-          "media_id": "18222135067345507"
-        },
-        "17:52": {
-          "historia": "e_se",
-          "parte": 1,
-          "publicado": true,
-          "media_id": "18131116930915149"
-        }
-      },
-      "2026-12-17": {
-        "17:52": {
-          "historia": "apagao-as-21h07",
-          "parte": 3,
-          "obs": "PARTE FINAL RÁPIDA (dono 11/12): P3 FINAL com final feliz; P4–P6 condensadas (planejada 16/12)",
-          "final": true,
-          "ficha": "fabrica/2026-12-17/1752.json",
-          "publicado": true,
-          "media_id": "18114681125264268"
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica)"
-        }
-      },
-      "2026-12-18": {
-        "11:52": {
-          "historia": "linda-ate-sabado",
-          "parte": 5,
-          "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz) · movida de 17:52 para 11:52 (dono 13/12: sexta 17:52 vira Téo Explica)",
-          "final": true,
-          "ficha": "fabrica/2026-12-18/1152.json",
-          "publicado": true,
-          "media_id": "18161823223597268"
-        },
-        "17:52": {
-          "historia": "teo-explica",
-          "parte": null,
-          "obs": "TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha"
-        }
-      },
-      "2026-12-19": {
-        "11:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "nao_publicado": true,
-          "obs": "NÃO SAIU: o planejamento de 18/12 à noite não rodou (sem fichas em fabrica/2026-12-19)"
-        },
-        "14:52": {
-          "historia": "conto",
-          "parte": 1,
-          "obs": "conto (criado na véspera) · NÃO SAIU: o planejamento de 18/12 à noite não rodou (sem fichas em fabrica/2026-12-19)",
-          "nao_publicado": true
-        },
-        "17:52": {
-          "historia": "a-ponte-caida",
-          "parte": 5,
-          "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz) · NÃO SAIU: o planejamento de 18/12 à noite não rodou (sem fichas em fabrica/2026-12-19)",
-          "final": true,
-          "nao_publicado": true
-        }
-      },
-      "2026-12-20": {
-        "11:52": {
-          "historia": "a-luz-do-quiosque",
-          "parte": 1,
-          "obs": "estilo especial da semana: LOW-POLY (alternância; 13/12 foi Minecraft)",
-          "ficha": "fabrica/2026-12-20/1152.json",
-          "subtipo": "especial",
-          "skill": "low-poly",
-          "publicado": true,
-          "media_id": "18034153892692429"
-        },
-        "17:52": {
-          "historia": "trancado-no-shopping",
-          "parte": 2,
-          "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
-          "final": true,
-          "ficha": "fabrica/2026-12-20/1752.json",
-          "produzido": true,
-          "publicado": true,
-          "media_id": "18124432607096435"
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica)"
-        }
-      },
-      "2026-12-21": {
-        "17:52": {
-          "historia": "teo-explica",
-          "parte": null,
-          "obs": "TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha"
-        }
-      },
-      "2026-12-22": {
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica); sem post 2D · conferido no plano de 21/12 (nenhuma ficha)"
-        }
-      },
-      "2026-12-23": {
-        "14:52": {
-          "historia": "os-bilhetes-no-avental",
-          "parte": 1,
-          "obs": "conto (criado na véspera 22/12): primeiro emprego / gentileza que volta",
-          "titulo": "Os Bilhetes no Avental",
-          "ficha": "fabrica/2026-12-23/1452.json",
-          "publicado": true,
-          "media_id": "17968820601250781"
-        },
-        "17:52": {
-          "historia": "a-ponte-caida",
-          "parte": 5,
-          "final": true,
-          "obs": "PARTE FINAL RÁPIDA remarcada (não saiu em sáb 19/12 17:52: sem ficha); vai para o próximo horário 2D livre e o rodízio anda (plano de 20/12 21:47)",
-          "ficha": "fabrica/2026-12-23/1752.json",
-          "publicado": true,
-          "media_id": "18176296696463695"
-        }
-      },
-      "2026-12-24": {
-        "17:52": {
-          "historia": "e-se-buraco-ate-o-outro-lado",
-          "parte": 1,
-          "teste": true,
-          "titulo": "E Se Eu Cavasse até o Outro Lado da Terra?",
-          "subtipo": "e_se",
-          "skill": "motor 3d/ Modelo 2 (TEO_R6)",
-          "ficha": "fabrica/2026-12-24/1752.json",
-          "obs": "VÍDEO TESTE: estreia do E se com o Téo no Modelo 2",
-          "publicado": true,
-          "media_id": "18122694017584124"
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica)"
-        }
-      },
-      "2026-12-25": {
-        "11:52": {
-          "historia": "o-segredo-da-piramide",
-          "parte": 1,
-          "skill": "minecraft",
-          "obs": "CONSTRUÇÃO EM BLOCOS com o Téo narrando e aparecendo (no lugar do explicativo sem o Téo; dono, 23/12)",
-          "titulo": "O Segredo da Pirâmide",
-          "subtipo": "especial",
-          "ficha": "fabrica/2026-12-25/1152.json",
-          "publicado": true
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
-        }
-      },
-      "2026-12-26": {
-        "11:52": {
-          "historia": "o-mar-devolve-quem-vai-sozinho",
-          "parte": 1,
-          "titulo": "O Mar Devolve Quem Vai Sozinho",
-          "subtipo": "civilizacao",
-          "ficha": "fabrica/2026-12-26/1152.json",
-          "publicado": true,
-          "media_id": "18107411237414295"
-        },
-        "14:52": {
-          "historia": "os-47-audios-do-vo",
-          "parte": 1,
-          "obs": "conto (criado na véspera)",
-          "titulo": "Os 47 Áudios do Vô",
-          "ficha": "fabrica/2026-12-26/1452.json",
-          "publicado": true,
-          "media_id": "18114094154189786"
-        },
-        "17:52": {
-          "historia": "e-se-bexigas-me-levantassem",
-          "parte": 1,
-          "teste": true,
-          "obs": "E se…? com o Téo · VÍDEO TESTE: 1ª fala em afirmação no lugar da pergunta",
-          "titulo": "E Se Eu Voasse com Bexigas de Festa?",
-          "subtipo": "e_se",
-          "skill": "motor 3d/ Modelo 2 (TEO_R6)",
-          "ficha": "fabrica/2026-12-26/1752.json",
-          "publicado": true,
-          "media_id": "17927590086459097"
-        }
-      },
-      "2026-12-27": {
-        "11:52": {
-          "historia": "a-virada-do-pipoca",
-          "parte": 1,
-          "obs": "especial de domingo: low-poly (o Minecraft já saiu sex 25/12; alternância; Luz do Quiosque low-poly 1.446)",
-          "skill": "low-poly",
-          "titulo": "A Virada do Pipoca",
-          "subtipo": "especial",
-          "ficha": "fabrica/2026-12-27/1152.json",
-          "publicado": true,
-          "media_id": "18018298427767119"
-        },
-        "17:52": {
-          "historia": "a-cidade-do-relogio-parado",
-          "parte": 1,
-          "titulo": "A Cidade do Relógio Parado",
-          "subtipo": "civilizacao",
-          "ficha": "fabrica/2026-12-27/1752.json"
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica)"
-        }
-      },
-      "2026-12-28": {
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
-        }
-      },
-      "2026-12-29": {
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica); sem post 2D"
-        }
-      },
-      "2026-12-30": {
-        "14:52": {
-          "historia": "conto",
-          "parte": 1,
-          "obs": "conto (criado na véspera)"
-        },
-        "17:52": {
-          "historia": "e_se",
-          "parte": 1
-        }
-      },
-      "2026-12-31": {
-        "17:52": {
-          "historia": "especial",
-          "parte": 1,
-          "teste": true,
-          "skill": "minecraft",
-          "obs": "CONSTRUÇÃO EM BLOCOS com o Téo narrando e aparecendo (no lugar do explicativo sem o Téo; dono, 23/12)"
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica)"
-        }
-      },
-      "2027-01-01": {
-        "11:52": {
-          "historia": "civilizacao",
-          "parte": 1
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
-        }
-      },
-      "2027-01-02": {
-        "11:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "era E se; voltou para civilização (1 E se por semana, AGENTE.md; decisão de 26/12, autorizada pelo dono)"
-        },
-        "14:52": {
-          "historia": "conto",
-          "parte": 1,
-          "obs": "conto (criado na véspera)"
-        },
-        "17:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "teste": true
-        }
-      },
-      "2027-01-03": {
-        "11:52": {
-          "historia": "especial",
-          "parte": 1,
-          "obs": "estilo especial da semana (Minecraft ou low-poly)"
-        },
-        "17:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "obs": "era E se; voltou para civilização (1 E se por semana, AGENTE.md; decisão de 26/12, autorizada pelo dono)"
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica)"
-        }
-      },
-      "2027-01-04": {
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
-        }
-      },
-      "2027-01-05": {
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica); sem post 2D"
-        }
-      },
-      "2027-01-06": {
-        "14:52": {
-          "historia": "conto",
-          "parte": 1,
-          "obs": "conto (criado na véspera)"
-        },
-        "17:52": {
-          "historia": "especial",
-          "parte": 1,
-          "skill": "minecraft",
-          "obs": "CONSTRUÇÃO EM BLOCOS com o Téo narrando e aparecendo (no lugar do explicativo sem o Téo; dono, 23/12)"
-        }
-      },
-      "2027-01-07": {
-        "17:52": {
-          "historia": "civilizacao",
-          "parte": 1,
-          "teste": true
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica)"
-        }
-      },
-      "2027-01-08": {
-        "11:52": {
-          "historia": "e_se",
-          "parte": 1
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
-        }
-      },
-      "2027-01-09": {
-        "11:52": {
-          "historia": "especial",
-          "parte": 1,
-          "skill": "minecraft",
-          "obs": "CONSTRUÇÃO EM BLOCOS com o Téo narrando e aparecendo (no lugar do explicativo sem o Téo; dono, 23/12)"
-        },
-        "14:52": {
-          "historia": "conto",
-          "parte": 1,
-          "obs": "conto (criado na véspera)"
-        },
-        "17:52": {
-          "historia": "e_se",
-          "parte": 1,
-          "teste": true
-        }
-      },
-      "2027-01-10": {
-        "11:52": {
-          "historia": "especial",
-          "parte": 1,
-          "obs": "estilo especial da semana (Minecraft ou low-poly)"
-        },
-        "17:52": {
-          "historia": "e_se",
-          "parte": 1,
-          "obs": "E se…? com o Téo (no lugar do explicativo sem o Téo; dono, 23/12)"
-        },
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica)"
-        }
-      },
-      "2027-01-11": {
-        "21:52": {
-          "historia": "teo-3d",
-          "parte": null,
-          "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
-        }
-      }
-    },
-    "series_encerrando": {
-      "o-teleferico-parou": "2026-12-12 17:52 parte 4 (FINAL)",
-      "ultimo-onibus": "2026-12-13 17:52 parte 5 (FINAL)",
-      "apagao-as-21h07": "2026-12-17 17:52 parte 3 (FINAL)",
-      "linda-ate-sabado": "2026-12-18 17:52 parte 5 (FINAL)",
-      "a-ponte-caida": "2026-12-23 17:52 parte 5 (FINAL) (remarcada; era 19/12)",
-      "trancado-no-shopping": "2026-12-20 17:52 parte 2 (FINAL)"
-    },
-    "formatos_2d": {
-      "definido_em": "2026-12-11",
-      "regra": "AGENTE.md > Formatos novos dos horários 2D",
-      "rodizio": [
-        "civilizacao",
-        "e_se",
-        "especial em blocos com o Téo"
-      ],
-      "especial": "domingo 11:52 (Minecraft ou low-poly)"
-    },
-    "ativas_obs": "todas terminam na parte FINAL marcada no calendário (series_encerrando); depois saem de ativas",
-    "video_teste": {
-      "dias": [
-        "qui 17:52",
-        "sáb 17:52"
-      ],
-      "regra": "AGENTE.md > Vídeo teste",
-      "desde": "2026-12-24",
-      "pedido": "dono, 22/12/2026: \"2 vezes por semana poste um vídeo teste\""
-    }
+ "horarios": "9h, 12h, 15h, 18h, 21h (America/Campo_Grande)",
+ "vez": 0,
+ "ativas": [],
+ "historico": [
+  {
+   "quando": "2026-11-21T16:30:59Z",
+   "slug": "cidade-sirene",
+   "parte": 1,
+   "media_id": "18139054078658808"
   },
-  "obs_estilo": "4/12: Apagão às 21h07 (estreia 5/12) usa 'cartela'; o conto A Carta da Quarta Série (5/12) usa 'andar'; a próxima história nova (Trancado no Shopping, 11/12) usa 'cartela'. · 10/12: Trancado no Shopping criado em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'. · 25/12: civilização de 26/12 em 'andar' e conto de 26/12 em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'.",
-  "civilizacoes": [
-    {
-      "slug": "ninguem-sai-do-hotel-estrela",
-      "titulo": "Ninguém Sai do Hotel Estrela",
-      "data": "2026-12-12",
-      "horario": "11:52",
-      "estilo": "andar",
-      "regra": "Nesse hotel, só sai quem recebe uma ligação de alguém de fora perguntando por você.",
-      "media_id": "18132003997892157"
-    },
-    {
-      "slug": "o-mar-devolve-quem-vai-sozinho",
-      "titulo": "O Mar Devolve Quem Vai Sozinho",
-      "data": "2026-12-26",
-      "horario": "11:52",
-      "estilo": "andar",
-      "regra": "Nessa ilha, o mar devolve quem tenta ir embora (só quem vai sozinho, desde 1931)."
-    },
-    {
-      "slug": "a-cidade-do-relogio-parado",
-      "titulo": "A Cidade do Relógio Parado",
-      "data": "2026-12-27",
-      "horario": "17:52",
-      "regra": "Nessa cidade, a ponte só desce com a badalada da meia-noite, e o relógio da praça parou em 1986 (ninho de pombo na engrenagem)."
-    }
-  ],
-  "formatos": {
-    "e_se": [
-      {
-        "slug": "e-se-moeda-do-arranha-ceu",
-        "titulo": "E Se Você Soltasse uma Moeda do Arranha-Céu?",
-        "data": "2026-12-16",
-        "horario": "17:52",
-        "skill": "zach-d-films",
-        "tema": "velocidade terminal (moeda solta de arranha-céu, gota, paraquedista)"
-      },
-      {
-        "slug": "e-se-buraco-ate-o-outro-lado",
-        "titulo": "E Se Eu Cavasse até o Outro Lado da Terra?",
-        "data": "2026-12-24",
-        "horario": "17:52",
-        "skill": "motor 3d/ Modelo 2 (TEO_R6)",
-        "tema": "cavar até o outro lado da Terra (antípoda no mar, Kola 12.262 m, núcleo 5.200 °C, queda 38 min)"
-      },
-      {
-        "slug": "e-se-bexigas-me-levantassem",
-        "titulo": "E Se Eu Voasse com Bexigas de Festa?",
-        "data": "2026-12-26",
-        "horario": "17:52",
-        "skill": "motor 3d/ Modelo 2 (TEO_R6)",
-        "tema": "quantas bexigas de hélio levantam uma pessoa (14 g cada; 45 kg → 3.215; látex murcha em <1 dia)"
-      }
-    ],
-    "explicativo": [],
-    "especial": [
-      {
-        "slug": "o-segredo-da-muralha",
-        "titulo": "O Segredo da Muralha",
-        "data": "2026-12-13",
-        "horario": "11:52",
-        "skill": "minecraft",
-        "tema": "argamassa de cal com arroz grudento da Grande Muralha"
-      },
-      {
-        "slug": "a-luz-do-quiosque",
-        "titulo": "A Luz do Quiosque",
-        "data": "2026-12-20",
-        "horario": "11:52",
-        "skill": "low-poly",
-        "tema": "filhote de tartaruga desorientado pela luz do quiosque; 25 anos depois volta à mesma praia"
-      },
-      {
-        "slug": "o-segredo-da-piramide",
-        "titulo": "O Segredo da Pirâmide",
-        "data": "2026-12-25",
-        "horario": "11:52",
-        "skill": "minecraft",
-        "tema": "Grande Pirâmide de Gizé: blocos de ~2,5 t levados de barco, trenó e rampa; areia molhada corta pela metade a força (Univ. de Amsterdã 2014; pintura de Djehutihotep)"
-      },
-      {
-        "slug": "a-virada-do-pipoca",
-        "titulo": "A Virada do Pipoca",
-        "data": "2026-12-27",
-        "horario": "11:52",
-        "skill": "low-poly",
-        "tema": "cachorro foge do estouro na virada; o menino convence a rua a usar fogos de luz sem estampido (fato: audição canina; lei SP 16.897/2018)"
-      }
-    ],
-    "vozes": {
-      "e_se": "voz do Téo: piper faber --length-scale 0.88 (desde 16/12/2026)",
-      "explicativo": "kokoro:pf_dora",
-      "especial": "voz do Téo: piper faber --length-scale 0.88 (low-poly desde 27/12/2026)"
-    },
-    "elenco": {
-      "especial": "Minecraft: o Téo em blocos narra (fabrica/kits/teo_blocos.js). Low-poly (desde 20/12/2026, 'A Luz do Quiosque'): desde 27/12/2026 (dono) o TÉO de fabrica/kits/teo_blocos.js participa da história, aparece nos 2 primeiros segundos e no final, e narra com a voz dele; os outros personagens próprios de cada história em caixas low-poly do kit; legendas amarelas Inter Bold com contorno preto em 2–3 palavras minúsculas, texto do gancho/cartões em Inter Bold branco+amarelo; praia/cenário noturno com lua. Repetir esse padrão em todo low-poly.",
-      "e_se": "desde 16/12/2026 (dono, print da Cidade Dividida: \"Quero nesse estilo\"): motor 3d/ MODELO 2, TEO_R6 protagonista e narrador; outras pessoas = elenco CharR6; PROIBIDO o makeHuman do zach-d-films. Ver AGENTE.md > \"E se…? com o Téo no MODELO 2\"."
-    },
-    "proximo_especial": "minecraft (qui 31/12 17:52); domingo 3/1 11:52: low-poly ou minecraft conforme alternância (último low-poly 27/12)"
+  {
+   "quando": "2026-11-21T19:45:47Z",
+   "slug": "elevador",
+   "parte": 1,
+   "media_id": "18125470915985816"
+  },
+  {
+   "quando": "2026-11-21T23:57:51Z",
+   "slug": "cidade-sirene",
+   "parte": 2,
+   "media_id": "17961883587257936"
+  },
+  {
+   "quando": "2026-11-22T13:55:28Z",
+   "slug": "elevador",
+   "parte": 2,
+   "media_id": "18094501607231847"
+  },
+  {
+   "quando": "2026-11-22T18:59:34Z",
+   "slug": "ultimo-onibus",
+   "parte": 1,
+   "media_id": "18116734688138689"
+  },
+  {
+   "quando": "2026-11-22T21:57:00Z",
+   "slug": "cidade-sirene",
+   "parte": 3,
+   "media_id": "18276159127306573"
+  },
+  {
+   "quando": "2026-11-23T00:59:07Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 1,
+   "media_id": "18405150862204741"
+  },
+  {
+   "quando": "2026-11-23T13:03:29Z",
+   "slug": "a-ponte-caida",
+   "parte": 1,
+   "media_id": "18029895026874855"
+  },
+  {
+   "quando": "2026-11-23T15:55:29Z",
+   "slug": "ultimo-onibus",
+   "parte": 2,
+   "media_id": "18088148606330324"
+  },
+  {
+   "quando": "2026-11-23T18:55:21Z",
+   "slug": "elevador",
+   "parte": 3,
+   "media_id": "18137593846679833"
+  },
+  {
+   "quando": "2026-11-23T21:55:10Z",
+   "slug": "cidade-sirene",
+   "parte": 4,
+   "media_id": "18133967224835332"
+  },
+  {
+   "quando": "2026-11-24T00:55:08Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 2,
+   "media_id": "17917481604551583"
+  },
+  {
+   "quando": "2026-11-24T15:55:12Z",
+   "slug": "elevador",
+   "parte": 4,
+   "media_id": "18077993924592764"
+  },
+  {
+   "quando": "2026-11-24T21:55:03Z",
+   "slug": "cidade-sirene",
+   "parte": 5,
+   "media_id": "18038856656667788"
+  },
+  {
+   "quando": "2026-11-25T00:55:24Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 3,
+   "media_id": "17935027599167844"
+  },
+  {
+   "quando": "2026-11-25T15:56:00Z",
+   "slug": "elevador",
+   "parte": 5,
+   "media_id": "18114810845142582"
+  },
+  {
+   "quando": "2026-11-29T15:57:00Z",
+   "slug": "elevador",
+   "parte": 6,
+   "media_id": "17960350320273540"
+  },
+  {
+   "quando": "2026-11-29T21:56:00Z",
+   "slug": "cidade-sirene",
+   "parte": 6,
+   "media_id": "18112814675191229"
+  },
+  {
+   "quando": "2026-11-29T23:54:51Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 4,
+   "media_id": "17962813467014894"
+  },
+  {
+   "quando": "2026-11-30T14:55:56Z",
+   "slug": "o-teleferico-parou",
+   "parte": 1,
+   "media_id": "17881107978650741"
+  },
+  {
+   "quando": "2026-11-30T20:55:25Z",
+   "slug": "linda-ate-sabado",
+   "parte": 1,
+   "media_id": "18005615283033018"
+  },
+  {
+   "quando": "2026-11-30T23:55:06Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 5,
+   "media_id": "17932645605180210"
+  },
+  {
+   "quando": "2026-12-01T20:54:53Z",
+   "slug": "o-sombra-da-sala-12",
+   "parte": 6,
+   "media_id": "18119561831019659"
+  },
+  {
+   "quando": "2026-12-02T20:55:23Z",
+   "slug": "linda-ate-sabado",
+   "parte": 2,
+   "media_id": "17882062263651442"
+  },
+  {
+   "quando": "2026-12-03T20:54:50Z",
+   "slug": "a-ponte-caida",
+   "parte": 2,
+   "media_id": "18116469566338247"
+  },
+  {
+   "quando": "2026-12-04T14:56:00Z",
+   "slug": "o-teleferico-parou",
+   "parte": 2,
+   "media_id": "18067660823789678"
+  },
+  {
+   "quando": "2026-12-04T20:54:25Z",
+   "slug": "ultimo-onibus",
+   "parte": 3,
+   "media_id": "18116597633520594"
+  },
+  {
+   "quando": "2026-12-05T14:56:22Z",
+   "slug": "apagao-as-21h07",
+   "parte": 1,
+   "media_id": "18399066250165107"
+  },
+  {
+   "quando": "2026-12-05T20:54:32Z",
+   "slug": "linda-ate-sabado",
+   "parte": 3,
+   "media_id": "18608377957067792"
+  },
+  {
+   "quando": "2026-12-06T14:54:23Z",
+   "slug": "a-ponte-caida",
+   "parte": 3,
+   "media_id": "18091807280319824"
+  },
+  {
+   "quando": "2026-12-06T20:54:49Z",
+   "slug": "o-teleferico-parou",
+   "parte": 3,
+   "media_id": "17966563632252605"
+  },
+  {
+   "quando": "2026-12-07T20:55:27Z",
+   "slug": "ultimo-onibus",
+   "parte": 4,
+   "media_id": "18121723417802587"
+  },
+  {
+   "quando": "2026-12-09T17:53:00Z",
+   "slug": "a-carta-da-quarta-serie",
+   "parte": 1,
+   "media_id": "18345766528276688",
+   "tipo": "conto"
+  },
+  {
+   "quando": "2026-12-09T20:54:04Z",
+   "slug": "apagao-as-21h07",
+   "parte": 2,
+   "media_id": "18125955181944397"
+  },
+  {
+   "quando": "2026-12-10T20:55:08Z",
+   "slug": "linda-ate-sabado",
+   "parte": 4,
+   "media_id": "17956060872049058"
+  },
+  {
+   "quando": "2026-12-11T14:55:12.326329Z",
+   "slug": "a-ponte-caida",
+   "parte": 4,
+   "media_id": "18657162016052208"
+  },
+  {
+   "quando": "2026-12-11T20:55:18.115140Z",
+   "slug": "trancado-no-shopping",
+   "parte": 1,
+   "media_id": "18083338700724999"
+  },
+  {
+   "quando": "2026-12-12T14:54:56Z",
+   "slug": "ninguem-sai-do-hotel-estrela",
+   "parte": 1,
+   "media_id": "18132003997892157",
+   "tipo": "civilizacao",
+   "obs": "registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-12T17:55:19Z",
+   "slug": "a-festa-que-todo-mundo-estragou",
+   "parte": 1,
+   "media_id": "18101806028406759",
+   "tipo": "conto"
+  },
+  {
+   "quando": "2026-12-12T20:55:00Z",
+   "slug": "o-teleferico-parou",
+   "parte": 4,
+   "media_id": "18141848101645635",
+   "obs": "final; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-13T14:54:39Z",
+   "slug": "o-segredo-da-muralha",
+   "parte": 1,
+   "media_id": "17885734734631315",
+   "tipo": "especial"
+  },
+  {
+   "quando": "2026-12-13T20:55:00Z",
+   "slug": "ultimo-onibus",
+   "parte": 5,
+   "media_id": "18204273196390495",
+   "obs": "final; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-16T17:55:15Z",
+   "slug": "o-piano-das-22h07",
+   "parte": 1,
+   "media_id": "18222135067345507",
+   "tipo": "conto",
+   "story_media_id": "18381483556214123"
+  },
+  {
+   "quando": "2026-12-16T20:55:00Z",
+   "slug": "e-se-moeda-do-arranha-ceu",
+   "parte": 1,
+   "media_id": "18131116930915149",
+   "tipo": "e_se",
+   "obs": "registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-17T20:54:34Z",
+   "slug": "apagao-as-21h07",
+   "parte": 3,
+   "media_id": "18114681125264268",
+   "obs": "final; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-18T14:52:00Z",
+   "slug": "linda-ate-sabado",
+   "parte": 5,
+   "media_id": "18161823223597268",
+   "obs": "final; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-20T14:54:17Z",
+   "slug": "a-luz-do-quiosque",
+   "parte": 1,
+   "media_id": "18034153892692429",
+   "tipo": "especial",
+   "obs": "registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-20T20:54:19Z",
+   "slug": "trancado-no-shopping",
+   "parte": 2,
+   "media_id": "18124432607096435",
+   "obs": "final; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-23T14:55:20-03:00",
+   "slug": "os-bilhetes-no-avental",
+   "parte": 1,
+   "media_id": "17968820601250781",
+   "obs": "conto (final); story NOVA HISTÓRIA 18007990881030838"
+  },
+  {
+   "quando": "2026-12-23T17:54:00-03:00",
+   "slug": "a-ponte-caida",
+   "parte": 5,
+   "media_id": "18176296696463695",
+   "obs": "final; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-24T17:52:00-03:00",
+   "slug": "e-se-buraco-ate-o-outro-lado",
+   "parte": 1,
+   "media_id": "18122694017584124",
+   "tipo": "e_se",
+   "obs": "teste: E se com o Téo (Modelo 2); registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-25T11:52:00-03:00",
+   "slug": "o-segredo-da-piramide",
+   "parte": 1,
+   "media_id": "17916146025310326",
+   "tipo": "especial",
+   "obs": "blocos com o Téo; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-26T11:58:00-03:00",
+   "slug": "o-mar-devolve-quem-vai-sozinho",
+   "parte": 1,
+   "media_id": "18107411237414295",
+   "tipo": "civilizacao",
+   "obs": "registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-26T14:52:00-03:00",
+   "slug": "os-47-audios-do-vo",
+   "parte": 1,
+   "media_id": "18114094154189786",
+   "tipo": "conto",
+   "obs": "conto publicado; story NOVA HISTÓRIA 18027787868723105"
+  },
+  {
+   "quando": "2026-12-26T18:05:00-03:00",
+   "slug": "e-se-bexigas-me-levantassem",
+   "parte": 1,
+   "media_id": "17927590086459097",
+   "tipo": "e_se",
+   "obs": "teste: 1ª fala em afirmação; registrado pelo Fechamento"
   }
+ ],
+ "ultimo_estilo": "cartela",
+ "concluidas": [
+  "cidade-sirene",
+  "elevador",
+  "o-sombra-da-sala-12",
+  "ultimo-onibus",
+  "o-teleferico-parou",
+  "apagao-as-21h07",
+  "linda-ate-sabado",
+  "trancado-no-shopping"
+ ],
+ "fila_novas": [
+  {
+   "slug": "o-teleferico-parou",
+   "titulo": "O Teleférico Parou",
+   "estreou": "2026-11-30"
+  },
+  {
+   "slug": "apagao-as-21h07",
+   "titulo": "Apagão às 21h07",
+   "estreou": "2026-12-05",
+   "obs": "bíblia/elenco criados em 4/12 21:47; P1 sáb 5/12 11:52"
+  },
+  {
+   "slug": "trancado-no-shopping",
+   "titulo": "Trancado no Shopping",
+   "estreou": "2026-12-11",
+   "obs": "bíblia/elenco criados em 10/12 21:47; P1 sex 11/12 17:52 (planejada)"
+  }
+ ],
+ "semana_economica": "substituída pelo cronograma_semanal de 30/11 22h",
+ "contos": [
+  {
+   "slug": "o-bolo-da-vo-nena",
+   "titulo": "O Bolo da Vó Nena",
+   "data": "2026-12-02",
+   "resumo": "Neta derruba o bolo dos 80 anos da vó 2 h antes da festa; o prédio ajuda e o menino que a vó alimentava há 20 anos chega com um bolo feito com a receita dela."
+  },
+  {
+   "slug": "a-carta-da-quarta-serie",
+   "titulo": "A Carta da Quarta Série",
+   "data": "2026-12-09",
+   "resumo": "Enfermeira acha a carta da 4ª série que marca reencontro com a melhor amiga para 9/12 15h no banco do coreto; o banco sumiu na obra, o pipoqueiro aponta o banco novo e a amiga veio de Recife com a outra metade da carta.",
+   "obs": "remarcado de 5/12 (não saiu) pelo dono",
+   "media_id": "18345766528276688",
+   "publicado_em": "2026-12-09T17:53Z",
+   "story": "17981638937932269"
+  },
+  {
+   "slug": "a-festa-que-todo-mundo-estragou",
+   "titulo": "A Festa Que Todo Mundo Estragou",
+   "data": "2026-12-12",
+   "resumo": "Nina descobre a própria festa surpresa 3h antes, ajuda a esconder e surpreende o pai: 5 anos da adoção no mesmo dia.",
+   "media_id": "18101806028406759",
+   "publicado_em": "2026-12-12T17:55:19Z",
+   "story_media_id": "17907126774372801"
+  },
+  {
+   "slug": "o-piano-das-22h07",
+   "titulo": "O Piano das 22h07",
+   "data": "2026-12-16",
+   "resumo": "Mel procura quem toca piano às 22h07 antes da votação que vai proibir; é Dona Celeste (aprendeu aos 79), que assinou contra si mesma; o prédio vota 27 x 18 e ela toca no hall.",
+   "media_id": "18222135067345507",
+   "publicado": "2026-12-16T17:55:15Z"
+  },
+  {
+   "slug": "os-bilhetes-no-avental",
+   "titulo": "Os Bilhetes no Avental",
+   "data": "2026-12-23",
+   "resumo": "Novata no 1º emprego acha toda manhã um bilhete com dica no avental; é do cozinheiro rabugento, que aprendeu o truque com a mãe dela 25 anos atrás; efetivada na véspera de Natal.",
+   "media_id": "17968820601250781",
+   "publicado_em": "2026-12-23T14:55:20-03:00"
+  },
+  {
+   "slug": "os-47-audios-do-vo",
+   "titulo": "Os 47 Áudios do Vô",
+   "data": "2026-12-26",
+   "resumo": "Vô manda 47 áudios de 0 s tentando gravar recado para as bodas de ouro; a neta ensina, o áudio vai pro grupo inteiro e a vó revela que guardou a fita do rádio de 1976.",
+   "media_id": "18114094154189786"
+  }
+ ],
+ "cronograma_semanal": {
+  "definido_em": "2026-12-01 21:47 (pedidos do dono em 1/12: rodízio variado; seg/ter 1 post, qua/qui/sex 2, sáb/dom 3) · 2/12 21:47: terça vira Téo 3D a partir de 22/12 · 3/12 21:47: plano de sex 4/12 (Teleférico P2 revisada, Ônibus P3) · 4/12 21:47: plano de sáb 5/12 (Apagão P1 estreia, conto A Carta da Quarta Série, Linda P3 com votação por palavra) · 5/12 21:47: plano de dom 6/12 (Ponte P3 AMARRA x SOBE, Teleférico P3 RÁDIO x LUZ) · 6/12 21:47: plano de seg 7/12 (Ônibus P4: Bia sem memória, Parada 4, motorista = Lia 40 anos depois) · 7/12 12h (dono): terça vira Téo 3D já a partir de 8/12; calendário 2D refeito sem as terças (rodízio igual, termina sáb 26/12) · 7/12 21:47: plano de ter 8/12 = só Téo 3D 21:52 (sem ficha 2D) · 8/12 21:47: plano de qua 9/12 (conto A Carta da Quarta Série conferido; Apagão P2: a voz vai atrás da Cida, regra nº 4) · 9/12 21:47: plano de qui 10/12 (Linda P4: Davi entra, o bolo do casamento é a receita da Tati; VERDADE x FESTA; P3 0 votos → padrão A) · 10/12 21:47: plano de sex 11/12 (Ponte P4 CONFIA x RIO, P3 0 votos → padrão AMARRA; ESTREIA Trancado no Shopping P1 ESCADA x DUTO, estilo cartela) · 11/12 12h (dono): metade dos horários 2D vira HISTÓRIA DE CIVILIZAÇÃO de uma parte só (entender a civilização ou fugir dela), alternando com as séries a partir de sáb 12/12; nenhuma série nova em partes; séries terminam até 2027-01-08 · 11/12 12h40 (dono): SEGUNDA 17:52 vira TÉO EXPLICA (vídeo explicativo 3D semanal, fora da fábrica) a partir de 14/12; segunda sem post 2D; calendário refeito · 13/12 21:47: plano de seg 14/12 = só TÉO EXPLICA 3D 17:52 (fora da fábrica; sem post 2D e sem ficha); calendário vai até 11/1 (não precisou estender) · 14/12 21:47: plano de ter 15/12 = só Téo 3D 21:52 (fora da fábrica; sem post 2D e sem ficha); calendário vai até seg 11/1 (não precisou estender); 'ativas' atualizado pelo calendário (Teleférico → concluídas) · 15/12 21:47: plano de qua 16/12 = conto 14:52 'O Piano das 22h07' (andar) + 1º E se…? 17:52 'moeda do arranha-céu' (zach-d-films); calendário vai até seg 11/1 (não precisou estender) · 16/12 21:50: plano de qui 17/12 (Apagão P3 FINAL: Seu Lauro mandou o aviso e conhece o Eco do Solar; lanternas às 23h07; amanhecer no pátio; P4–P6 apagadas) · 17/12 21:50: plano de sex 18/12 (Linda P5 FINAL 11:52: P4 sem votos → VERDADE; a Vanessa fala primeiro no microfone, convite para sócia da Confeitaria T&V, META BATIDA com Rose/Kel/Davi; P6 apagada; saldo real R$ 14); 17:52 = Téo Explica (fora da fábrica); calendário vai até seg 11/1 (não precisou estender) · 20/12 21:47: plano de seg 21/12 = só Vlog do Prédio 12:52 + TÉO EXPLICA 3D 17:52 (fora da fábrica; sem post 2D e sem ficha). Sáb 19/12 NÃO SAIU (planejamento de 18/12 não rodou: sem fichas) → Ponte P5 FINAL remarcada para qua 23/12 17:52 e o rodízio civilizacao/e_se/explicativo andou 1 horário (especial de domingo fixo); Linda e Trancado saem de ativas (encerradas 18/12 e 20/12); calendário vai até seg 11/1 · 22/12 21:50: plano de qua 23/12 (conto 14:52 'Os Bilhetes no Avental', cartela; Ponte P5 FINAL 17:52: P4 0 votos → CONFIA → Final A, P6 apagada); calendário vai até seg 11/1 (não precisou estender) · 23/12 21:50: plano de qui 24/12 = E se…? 17:52 'E Se Eu Cavasse até o Outro Lado da Terra?' (Téo no Modelo 2; vídeo teste: estreia do estilo novo) + Téo 3D 21:52 (fora da fábrica); calendário vai até seg 11/1 (não precisou estender) · 24/12 21:50: plano de sex 25/12 = Especial em blocos com o Téo 11:52 'O Segredo da Pirâmide' (payoff 'água.') + Téo 3D 21:52 (fora da fábrica); dom 27/12 11:52 especial marcado low-poly (para não repetir blocos em 2 dias); calendário vai até seg 11/1 (não precisou estender)",
+  "posts": {
+   "seg": [
+    "21:52 Téo 3D (fora da fábrica) desde 28/12; sem post 2D e sem ficha"
+   ],
+   "ter": [
+    "21:52 Téo 3D (fora da fábrica) a partir de 8/12; sem post 2D"
+   ],
+   "qua": [
+    "14:52 conto",
+    "17:52 série 2D"
+   ],
+   "qui": [
+    "17:52 série 2D",
+    "21:52 Téo 3D (fora da fábrica)"
+   ],
+   "sex": [
+    "11:52 2D",
+    "21:52 Téo 3D (fora da fábrica) desde 25/12; sem ficha 1752"
+   ],
+   "sab": [
+    "11:52 série 2D",
+    "14:52 conto",
+    "17:52 série 2D"
+   ],
+   "dom": [
+    "11:52 série 2D",
+    "17:52 série 2D",
+    "21:52 Téo 3D (fora da fábrica)"
+   ]
+  },
+  "regra": "Horário de Brasília; nunca 08:52 nem 20:52. Séries 2D em RODÍZIO: nunca a mesma série em 2 posts 2D seguidos nem 2 vezes no mesmo dia. Estreias espalhadas (~1 a cada 6 dias); finais nunca vários no mesmo dia. Parte que falhar vai para o próximo post livre e o rodízio anda (atualizar 'calendario'). ANTERIORMENTE obrigatório nas partes 2+; chamada final 'Segue pra não perder a Parte N+1' (nunca 'em até 24h'/'amanhã' sem o calendário confirmar). Linda termina na P6 (19/12). TERÇA VIRA 3D (dono, 2/12; antecipado pelo dono em 7/12 para valer já): a partir de ter 8/12 nenhuma terça tem post 2D nem ficha (17:52 sai; entra Téo 3D 21:52, feito fora da fábrica pelas tarefas 'Téo 3D · Produzir/Publicar'); Téo sai 3x/semana (ter, qui, dom 21:52); as séries 2D continuam em rodízio nos outros horários; nunca planejar 2D na terça. Téo 3D: sem ficha, sem personagens nem nome 'Téo' no 2D. CIVILIZAÇÃO (dono, 11/12): a partir de 12/12 os horários 2D alternam 1 história de civilização de uma parte só ('historia': 'civilizacao' no calendário) e 1 parte de série; quando as séries acabarem, todo horário 2D vira civilização. SEGUNDA VIRA TÉO EXPLICA (dono, 11/12): a partir de seg 14/12 nenhuma segunda tem post 2D nem ficha; às 17:52 sai o explicativo 3D do Téo (tarefas próprias). SEXTA 17:52 TAMBÉM VIRA TÉO EXPLICA (dono, 13/12): a partir de sex 18/12 a sexta tem só 1 post 2D (11:52, ficha 1152); 17:52 = Téo Explica 3D, sem ficha. MUDANÇA DE 23/12/2026, vale por cima do que está antes (dono, 23/12/2026: \"Faça o que acha melhor para viralizar. O agente certo tem toda a autorização para mudar o que precisa. Requisito: tem que ter o Téo\"): segunda e sexta 21:52 = Téo 3D; Téo Explica e vlog pausados; nada de \"explicativo\" sem o Téo: use construção em blocos com o Téo (\"especial\", skill minecraft) ou E se com o Téo.",
+  "por_que": "Insights até 30/11: Partes 1 rendem 1.4–1.6 mil views e partes 2+ 129–315 → estreias espalhadas; alcance de não seguidores ~0 em dia sem post → todo dia tem post; público quase todo de não seguidores e horário não explicou desempenho → distância entre partes pesa pouco com ANTERIORMENTE; finais sem alcance extra → finais espalhados.",
+  "ativas": [],
+  "estreias_futuras": [],
+  "aviso_fila": "Resolvido em 11/12 (dono): não há mais séries novas em partes. Os horários 2D alternam HISTÓRIA DE CIVILIZAÇÃO de uma parte só (criada pelo Planejamento na véspera, AGENTE.md > 'Histórias de civilização') e as séries em andamento até elas terminarem; depois, todos os horários 2D viram civilização.",
+  "calendario": {
+   "2026-12-02": {
+    "14:52": {
+     "historia": "o-bolo-da-vo-nena",
+     "parte": 1,
+     "obs": "conto (criado na véspera)",
+     "publicado": true
+    },
+    "17:52": {
+     "historia": "linda-ate-sabado",
+     "parte": 2,
+     "publicado": true
+    }
+   },
+   "2026-12-03": {
+    "17:52": {
+     "historia": "a-ponte-caida",
+     "parte": 2,
+     "obs": "retomada",
+     "ficha": "fabrica/2026-12-03/1752.json",
+     "publicado": true,
+     "media_id": "18116469566338247"
+    }
+   },
+   "2026-12-04": {
+    "11:52": {
+     "historia": "o-teleferico-parou",
+     "parte": 2,
+     "ficha": "fabrica/2026-12-04/1152.json",
+     "obs": "ficha de 1/12 revisada em 3/12 (V1–V6)",
+     "publicado": true,
+     "media_id": "18067660823789678"
+    },
+    "17:52": {
+     "historia": "ultimo-onibus",
+     "parte": 3,
+     "obs": "retomada",
+     "ficha": "fabrica/2026-12-04/1752.json",
+     "produzido": true,
+     "publicado": true,
+     "media_id": "18116597633520594"
+    }
+   },
+   "2026-12-05": {
+    "11:52": {
+     "historia": "apagao-as-21h07",
+     "parte": 1,
+     "obs": "ESTREIA",
+     "ficha": "fabrica/2026-12-05/1152.json",
+     "publicado": true,
+     "media_id": "18399066250165107"
+    },
+    "14:52": {
+     "historia": "a-carta-da-quarta-serie",
+     "parte": 1,
+     "obs": "conto remarcado pelo dono para qua 9/12 14:52 (não saiu em 5/12)",
+     "ficha": "fabrica/2026-12-05/1452.json",
+     "remarcado": "2026-12-09 14:52"
+    },
+    "17:52": {
+     "historia": "linda-ate-sabado",
+     "parte": 3,
+     "ficha": "fabrica/2026-12-05/1752.json",
+     "obs": "votação por palavra (V7)",
+     "publicado": true,
+     "media_id": "18608377957067792"
+    }
+   },
+   "2026-12-06": {
+    "11:52": {
+     "historia": "a-ponte-caida",
+     "parte": 3,
+     "ficha": "fabrica/2026-12-06/1152.json",
+     "obs": "votação por palavra AMARRA x SOBE",
+     "publicado": true,
+     "media_id": "18091807280319824"
+    },
+    "17:52": {
+     "historia": "o-teleferico-parou",
+     "parte": 3,
+     "ficha": "fabrica/2026-12-06/1752.json",
+     "obs": "votação por palavra RÁDIO x LUZ",
+     "publicado": true,
+     "media_id": "17966563632252605"
+    }
+   },
+   "2026-12-07": {
+    "17:52": {
+     "historia": "ultimo-onibus",
+     "parte": 4,
+     "ficha": "fabrica/2026-12-07/1752.json",
+     "obs": "revelação do motorista (Lia mais velha)",
+     "publicado": true,
+     "media_id": "18121723417802587"
+    }
+   },
+   "2026-12-08": {
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); sem post 2D"
+    }
+   },
+   "2026-12-09": {
+    "14:52": {
+     "historia": "a-carta-da-quarta-serie",
+     "parte": 1,
+     "obs": "conto remarcado de 5/12 (dono); ficha conferida em 8/12 (datas 9/12 ok)",
+     "ficha": "fabrica/2026-12-09/1452.json",
+     "publicado": true,
+     "media_id": "18345766528276688"
+    },
+    "17:52": {
+     "historia": "apagao-as-21h07",
+     "parte": 2,
+     "ficha": "fabrica/2026-12-09/1752.json",
+     "obs": "retomada (a voz vai atrás da Cida; regra nº 4)",
+     "publicado": true,
+     "media_id": "18125955181944397"
+    }
+   },
+   "2026-12-10": {
+    "17:52": {
+     "historia": "linda-ate-sabado",
+     "parte": 4,
+     "ficha": "fabrica/2026-12-10/1752.json",
+     "obs": "Davi entra; bolo do casamento = receita da Tati; votação por palavra VERDADE x FESTA",
+     "publicado": true,
+     "media_id": "17956060872049058"
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica)"
+    }
+   },
+   "2026-12-11": {
+    "11:52": {
+     "historia": "a-ponte-caida",
+     "parte": 4,
+     "ficha": "fabrica/2026-12-11/1152.json",
+     "obs": "votação por palavra CONFIA x RIO (padrão A = AMARRA da P3)",
+     "publicado": true,
+     "media_id": "18657162016052208"
+    },
+    "17:52": {
+     "historia": "trancado-no-shopping",
+     "parte": 1,
+     "obs": "ESTREIA · votação por palavra ESCADA x DUTO",
+     "ficha": "fabrica/2026-12-11/1752.json",
+     "publicado": true,
+     "media_id": "18083338700724999"
+    }
+   },
+   "2026-12-12": {
+    "11:52": {
+     "historia": "ninguem-sai-do-hotel-estrela",
+     "parte": 1,
+     "obs": "CIVILIZAÇÃO (criada na véspera): hotel onde só sai quem recebe ligação",
+     "ficha": "fabrica/2026-12-12/1152.json",
+     "subtipo": "civilizacao",
+     "publicado": true,
+     "media_id": "18132003997892157"
+    },
+    "14:52": {
+     "historia": "a-festa-que-todo-mundo-estragou",
+     "parte": 1,
+     "obs": "conto (criado na véspera)",
+     "ficha": "fabrica/2026-12-12/1452.json",
+     "publicado": true
+    },
+    "17:52": {
+     "historia": "o-teleferico-parou",
+     "parte": 4,
+     "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
+     "final": true,
+     "ficha": "fabrica/2026-12-12/1752.json",
+     "versao_padrao": "A (0 votos na P3)",
+     "publicado": true,
+     "media_id": "18141848101645635"
+    }
+   },
+   "2026-12-13": {
+    "11:52": {
+     "historia": "o-segredo-da-muralha",
+     "parte": 1,
+     "obs": "ESPECIAL Minecraft (criado na véspera): o segredo da Grande Muralha (cal + arroz)",
+     "subtipo": "especial",
+     "skill": "minecraft",
+     "ficha": "fabrica/2026-12-13/1152.json",
+     "publicado": true,
+     "media_id": "17885734734631315"
+    },
+    "17:52": {
+     "historia": "ultimo-onibus",
+     "parte": 5,
+     "obs": "PARTE FINAL RÁPIDA (dono 11/12): menina = Lia aos 8; a verdade antes da última parada; final feliz da bíblia",
+     "final": true,
+     "ficha": "fabrica/2026-12-13/1752.json",
+     "publicado": true,
+     "media_id": "18204273196390495"
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica)"
+    }
+   },
+   "2026-12-14": {
+    "17:52": {
+     "historia": "teo-explica",
+     "parte": null,
+     "obs": "TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha"
+    }
+   },
+   "2026-12-15": {
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); sem post 2D"
+    }
+   },
+   "2026-12-16": {
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)",
+     "publicado": true,
+     "media_id": "18222135067345507"
+    },
+    "17:52": {
+     "historia": "e_se",
+     "parte": 1,
+     "publicado": true,
+     "media_id": "18131116930915149"
+    }
+   },
+   "2026-12-17": {
+    "17:52": {
+     "historia": "apagao-as-21h07",
+     "parte": 3,
+     "obs": "PARTE FINAL RÁPIDA (dono 11/12): P3 FINAL com final feliz; P4–P6 condensadas (planejada 16/12)",
+     "final": true,
+     "ficha": "fabrica/2026-12-17/1752.json",
+     "publicado": true,
+     "media_id": "18114681125264268"
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica)"
+    }
+   },
+   "2026-12-18": {
+    "11:52": {
+     "historia": "linda-ate-sabado",
+     "parte": 5,
+     "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz) · movida de 17:52 para 11:52 (dono 13/12: sexta 17:52 vira Téo Explica)",
+     "final": true,
+     "ficha": "fabrica/2026-12-18/1152.json",
+     "publicado": true,
+     "media_id": "18161823223597268"
+    },
+    "17:52": {
+     "historia": "teo-explica",
+     "parte": null,
+     "obs": "TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha"
+    }
+   },
+   "2026-12-19": {
+    "11:52": {
+     "historia": "civilizacao",
+     "parte": 1,
+     "nao_publicado": true,
+     "obs": "NÃO SAIU: o planejamento de 18/12 à noite não rodou (sem fichas em fabrica/2026-12-19)"
+    },
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera) · NÃO SAIU: o planejamento de 18/12 à noite não rodou (sem fichas em fabrica/2026-12-19)",
+     "nao_publicado": true
+    },
+    "17:52": {
+     "historia": "a-ponte-caida",
+     "parte": 5,
+     "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz) · NÃO SAIU: o planejamento de 18/12 à noite não rodou (sem fichas em fabrica/2026-12-19)",
+     "final": true,
+     "nao_publicado": true
+    }
+   },
+   "2026-12-20": {
+    "11:52": {
+     "historia": "a-luz-do-quiosque",
+     "parte": 1,
+     "obs": "estilo especial da semana: LOW-POLY (alternância; 13/12 foi Minecraft)",
+     "ficha": "fabrica/2026-12-20/1152.json",
+     "subtipo": "especial",
+     "skill": "low-poly",
+     "publicado": true,
+     "media_id": "18034153892692429"
+    },
+    "17:52": {
+     "historia": "trancado-no-shopping",
+     "parte": 2,
+     "obs": "PARTE FINAL RÁPIDA (dono 11/12: encerrar a série nesta parte com final feliz)",
+     "final": true,
+     "ficha": "fabrica/2026-12-20/1752.json",
+     "produzido": true,
+     "publicado": true,
+     "media_id": "18124432607096435"
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica)"
+    }
+   },
+   "2026-12-21": {
+    "17:52": {
+     "historia": "teo-explica",
+     "parte": null,
+     "obs": "TÉO EXPLICA 3D (fora da fábrica, tarefas 'Téo Explica · Produzir/Publicar'); SEM post 2D e SEM ficha"
+    }
+   },
+   "2026-12-22": {
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); sem post 2D · conferido no plano de 21/12 (nenhuma ficha)"
+    }
+   },
+   "2026-12-23": {
+    "14:52": {
+     "historia": "os-bilhetes-no-avental",
+     "parte": 1,
+     "obs": "conto (criado na véspera 22/12): primeiro emprego / gentileza que volta",
+     "titulo": "Os Bilhetes no Avental",
+     "ficha": "fabrica/2026-12-23/1452.json",
+     "publicado": true,
+     "media_id": "17968820601250781"
+    },
+    "17:52": {
+     "historia": "a-ponte-caida",
+     "parte": 5,
+     "final": true,
+     "obs": "PARTE FINAL RÁPIDA remarcada (não saiu em sáb 19/12 17:52: sem ficha); vai para o próximo horário 2D livre e o rodízio anda (plano de 20/12 21:47)",
+     "ficha": "fabrica/2026-12-23/1752.json",
+     "publicado": true,
+     "media_id": "18176296696463695"
+    }
+   },
+   "2026-12-24": {
+    "17:52": {
+     "historia": "e-se-buraco-ate-o-outro-lado",
+     "parte": 1,
+     "teste": true,
+     "titulo": "E Se Eu Cavasse até o Outro Lado da Terra?",
+     "subtipo": "e_se",
+     "skill": "motor 3d/ Modelo 2 (TEO_R6)",
+     "ficha": "fabrica/2026-12-24/1752.json",
+     "obs": "VÍDEO TESTE: estreia do E se com o Téo no Modelo 2",
+     "publicado": true,
+     "media_id": "18122694017584124"
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica)"
+    }
+   },
+   "2026-12-25": {
+    "11:52": {
+     "historia": "o-segredo-da-piramide",
+     "parte": 1,
+     "skill": "minecraft",
+     "obs": "CONSTRUÇÃO EM BLOCOS com o Téo narrando e aparecendo (no lugar do explicativo sem o Téo; dono, 23/12)",
+     "titulo": "O Segredo da Pirâmide",
+     "subtipo": "especial",
+     "ficha": "fabrica/2026-12-25/1152.json",
+     "publicado": true
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
+    }
+   },
+   "2026-12-26": {
+    "11:52": {
+     "historia": "o-mar-devolve-quem-vai-sozinho",
+     "parte": 1,
+     "titulo": "O Mar Devolve Quem Vai Sozinho",
+     "subtipo": "civilizacao",
+     "ficha": "fabrica/2026-12-26/1152.json",
+     "publicado": true,
+     "media_id": "18107411237414295"
+    },
+    "14:52": {
+     "historia": "os-47-audios-do-vo",
+     "parte": 1,
+     "obs": "conto (criado na véspera)",
+     "titulo": "Os 47 Áudios do Vô",
+     "ficha": "fabrica/2026-12-26/1452.json",
+     "publicado": true,
+     "media_id": "18114094154189786"
+    },
+    "17:52": {
+     "historia": "e-se-bexigas-me-levantassem",
+     "parte": 1,
+     "teste": true,
+     "obs": "E se…? com o Téo · VÍDEO TESTE: 1ª fala em afirmação no lugar da pergunta",
+     "titulo": "E Se Eu Voasse com Bexigas de Festa?",
+     "subtipo": "e_se",
+     "skill": "motor 3d/ Modelo 2 (TEO_R6)",
+     "ficha": "fabrica/2026-12-26/1752.json",
+     "publicado": true,
+     "media_id": "17927590086459097"
+    }
+   },
+   "2026-12-27": {
+    "11:52": {
+     "historia": "a-virada-do-pipoca",
+     "parte": 1,
+     "obs": "especial de domingo: low-poly (o Minecraft já saiu sex 25/12; alternância; Luz do Quiosque low-poly 1.446)",
+     "skill": "low-poly",
+     "titulo": "A Virada do Pipoca",
+     "subtipo": "especial",
+     "ficha": "fabrica/2026-12-27/1152.json",
+     "publicado": true,
+     "media_id": "18018298427767119"
+    },
+    "17:52": {
+     "historia": "a-cidade-do-relogio-parado",
+     "parte": 1,
+     "titulo": "A Cidade do Relógio Parado",
+     "subtipo": "civilizacao",
+     "ficha": "fabrica/2026-12-27/1752.json",
+     "publicado": true,
+     "media_id": "18136870747684723"
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica)"
+    }
+   },
+   "2026-12-28": {
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
+    }
+   },
+   "2026-12-29": {
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); sem post 2D"
+    }
+   },
+   "2026-12-30": {
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
+    },
+    "17:52": {
+     "historia": "e_se",
+     "parte": 1
+    }
+   },
+   "2026-12-31": {
+    "17:52": {
+     "historia": "especial",
+     "parte": 1,
+     "teste": true,
+     "skill": "minecraft",
+     "obs": "CONSTRUÇÃO EM BLOCOS com o Téo narrando e aparecendo (no lugar do explicativo sem o Téo; dono, 23/12)"
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica)"
+    }
+   },
+   "2027-01-01": {
+    "11:52": {
+     "historia": "civilizacao",
+     "parte": 1
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
+    }
+   },
+   "2027-01-02": {
+    "11:52": {
+     "historia": "civilizacao",
+     "parte": 1,
+     "obs": "era E se; voltou para civilização (1 E se por semana, AGENTE.md; decisão de 26/12, autorizada pelo dono)"
+    },
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
+    },
+    "17:52": {
+     "historia": "civilizacao",
+     "parte": 1,
+     "teste": true
+    }
+   },
+   "2027-01-03": {
+    "11:52": {
+     "historia": "especial",
+     "parte": 1,
+     "obs": "estilo especial da semana (Minecraft ou low-poly)"
+    },
+    "17:52": {
+     "historia": "civilizacao",
+     "parte": 1,
+     "obs": "era E se; voltou para civilização (1 E se por semana, AGENTE.md; decisão de 26/12, autorizada pelo dono)"
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica)"
+    }
+   },
+   "2027-01-04": {
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
+    }
+   },
+   "2027-01-05": {
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); sem post 2D"
+    }
+   },
+   "2027-01-06": {
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
+    },
+    "17:52": {
+     "historia": "especial",
+     "parte": 1,
+     "skill": "minecraft",
+     "obs": "CONSTRUÇÃO EM BLOCOS com o Téo narrando e aparecendo (no lugar do explicativo sem o Téo; dono, 23/12)"
+    }
+   },
+   "2027-01-07": {
+    "17:52": {
+     "historia": "civilizacao",
+     "parte": 1,
+     "teste": true
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica)"
+    }
+   },
+   "2027-01-08": {
+    "11:52": {
+     "historia": "e_se",
+     "parte": 1
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
+    }
+   },
+   "2027-01-09": {
+    "11:52": {
+     "historia": "especial",
+     "parte": 1,
+     "skill": "minecraft",
+     "obs": "CONSTRUÇÃO EM BLOCOS com o Téo narrando e aparecendo (no lugar do explicativo sem o Téo; dono, 23/12)"
+    },
+    "14:52": {
+     "historia": "conto",
+     "parte": 1,
+     "obs": "conto (criado na véspera)"
+    },
+    "17:52": {
+     "historia": "e_se",
+     "parte": 1,
+     "teste": true
+    }
+   },
+   "2027-01-10": {
+    "11:52": {
+     "historia": "especial",
+     "parte": 1,
+     "obs": "estilo especial da semana (Minecraft ou low-poly)"
+    },
+    "17:52": {
+     "historia": "e_se",
+     "parte": 1,
+     "obs": "E se…? com o Téo (no lugar do explicativo sem o Téo; dono, 23/12)"
+    },
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica)"
+    }
+   },
+   "2027-01-11": {
+    "21:52": {
+     "historia": "teo-3d",
+     "parte": null,
+     "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
+    }
+   }
+  },
+  "series_encerrando": {
+   "o-teleferico-parou": "2026-12-12 17:52 parte 4 (FINAL)",
+   "ultimo-onibus": "2026-12-13 17:52 parte 5 (FINAL)",
+   "apagao-as-21h07": "2026-12-17 17:52 parte 3 (FINAL)",
+   "linda-ate-sabado": "2026-12-18 17:52 parte 5 (FINAL)",
+   "a-ponte-caida": "2026-12-23 17:52 parte 5 (FINAL) (remarcada; era 19/12)",
+   "trancado-no-shopping": "2026-12-20 17:52 parte 2 (FINAL)"
+  },
+  "formatos_2d": {
+   "definido_em": "2026-12-11",
+   "regra": "AGENTE.md > Formatos novos dos horários 2D",
+   "rodizio": [
+    "civilizacao",
+    "e_se",
+    "especial em blocos com o Téo"
+   ],
+   "especial": "domingo 11:52 (Minecraft ou low-poly)"
+  },
+  "ativas_obs": "todas terminam na parte FINAL marcada no calendário (series_encerrando); depois saem de ativas",
+  "video_teste": {
+   "dias": [
+    "qui 17:52",
+    "sáb 17:52"
+   ],
+   "regra": "AGENTE.md > Vídeo teste",
+   "desde": "2026-12-24",
+   "pedido": "dono, 22/12/2026: \"2 vezes por semana poste um vídeo teste\""
+  }
+ },
+ "obs_estilo": "4/12: Apagão às 21h07 (estreia 5/12) usa 'cartela'; o conto A Carta da Quarta Série (5/12) usa 'andar'; a próxima história nova (Trancado no Shopping, 11/12) usa 'cartela'. · 10/12: Trancado no Shopping criado em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'. · 25/12: civilização de 26/12 em 'andar' e conto de 26/12 em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'.",
+ "civilizacoes": [
+  {
+   "slug": "ninguem-sai-do-hotel-estrela",
+   "titulo": "Ninguém Sai do Hotel Estrela",
+   "data": "2026-12-12",
+   "horario": "11:52",
+   "estilo": "andar",
+   "regra": "Nesse hotel, só sai quem recebe uma ligação de alguém de fora perguntando por você.",
+   "media_id": "18132003997892157"
+  },
+  {
+   "slug": "o-mar-devolve-quem-vai-sozinho",
+   "titulo": "O Mar Devolve Quem Vai Sozinho",
+   "data": "2026-12-26",
+   "horario": "11:52",
+   "estilo": "andar",
+   "regra": "Nessa ilha, o mar devolve quem tenta ir embora (só quem vai sozinho, desde 1931)."
+  },
+  {
+   "slug": "a-cidade-do-relogio-parado",
+   "titulo": "A Cidade do Relógio Parado",
+   "data": "2026-12-27",
+   "horario": "17:52",
+   "regra": "Nessa cidade, a ponte só desce com a badalada da meia-noite, e o relógio da praça parou em 1986 (ninho de pombo na engrenagem)."
+  }
+ ],
+ "formatos": {
+  "e_se": [
+   {
+    "slug": "e-se-moeda-do-arranha-ceu",
+    "titulo": "E Se Você Soltasse uma Moeda do Arranha-Céu?",
+    "data": "2026-12-16",
+    "horario": "17:52",
+    "skill": "zach-d-films",
+    "tema": "velocidade terminal (moeda solta de arranha-céu, gota, paraquedista)"
+   },
+   {
+    "slug": "e-se-buraco-ate-o-outro-lado",
+    "titulo": "E Se Eu Cavasse até o Outro Lado da Terra?",
+    "data": "2026-12-24",
+    "horario": "17:52",
+    "skill": "motor 3d/ Modelo 2 (TEO_R6)",
+    "tema": "cavar até o outro lado da Terra (antípoda no mar, Kola 12.262 m, núcleo 5.200 °C, queda 38 min)"
+   },
+   {
+    "slug": "e-se-bexigas-me-levantassem",
+    "titulo": "E Se Eu Voasse com Bexigas de Festa?",
+    "data": "2026-12-26",
+    "horario": "17:52",
+    "skill": "motor 3d/ Modelo 2 (TEO_R6)",
+    "tema": "quantas bexigas de hélio levantam uma pessoa (14 g cada; 45 kg → 3.215; látex murcha em <1 dia)"
+   }
+  ],
+  "explicativo": [],
+  "especial": [
+   {
+    "slug": "o-segredo-da-muralha",
+    "titulo": "O Segredo da Muralha",
+    "data": "2026-12-13",
+    "horario": "11:52",
+    "skill": "minecraft",
+    "tema": "argamassa de cal com arroz grudento da Grande Muralha"
+   },
+   {
+    "slug": "a-luz-do-quiosque",
+    "titulo": "A Luz do Quiosque",
+    "data": "2026-12-20",
+    "horario": "11:52",
+    "skill": "low-poly",
+    "tema": "filhote de tartaruga desorientado pela luz do quiosque; 25 anos depois volta à mesma praia"
+   },
+   {
+    "slug": "o-segredo-da-piramide",
+    "titulo": "O Segredo da Pirâmide",
+    "data": "2026-12-25",
+    "horario": "11:52",
+    "skill": "minecraft",
+    "tema": "Grande Pirâmide de Gizé: blocos de ~2,5 t levados de barco, trenó e rampa; areia molhada corta pela metade a força (Univ. de Amsterdã 2014; pintura de Djehutihotep)"
+   },
+   {
+    "slug": "a-virada-do-pipoca",
+    "titulo": "A Virada do Pipoca",
+    "data": "2026-12-27",
+    "horario": "11:52",
+    "skill": "low-poly",
+    "tema": "cachorro foge do estouro na virada; o menino convence a rua a usar fogos de luz sem estampido (fato: audição canina; lei SP 16.897/2018)"
+   }
+  ],
+  "vozes": {
+   "e_se": "voz do Téo: piper faber --length-scale 0.88 (desde 16/12/2026)",
+   "explicativo": "kokoro:pf_dora",
+   "especial": "voz do Téo: piper faber --length-scale 0.88 (low-poly desde 27/12/2026)"
+  },
+  "elenco": {
+   "especial": "Minecraft: o Téo em blocos narra (fabrica/kits/teo_blocos.js). Low-poly (desde 20/12/2026, 'A Luz do Quiosque'): desde 27/12/2026 (dono) o TÉO de fabrica/kits/teo_blocos.js participa da história, aparece nos 2 primeiros segundos e no final, e narra com a voz dele; os outros personagens próprios de cada história em caixas low-poly do kit; legendas amarelas Inter Bold com contorno preto em 2–3 palavras minúsculas, texto do gancho/cartões em Inter Bold branco+amarelo; praia/cenário noturno com lua. Repetir esse padrão em todo low-poly.",
+   "e_se": "desde 16/12/2026 (dono, print da Cidade Dividida: \"Quero nesse estilo\"): motor 3d/ MODELO 2, TEO_R6 protagonista e narrador; outras pessoas = elenco CharR6; PROIBIDO o makeHuman do zach-d-films. Ver AGENTE.md > \"E se…? com o Téo no MODELO 2\"."
+  },
+  "proximo_especial": "minecraft (qui 31/12 17:52); domingo 3/1 11:52: low-poly ou minecraft conforme alternância (último low-poly 27/12)"
+ }
 }

@@ -1,7 +1,7 @@
 {
  "data": "2026-12-27",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-27T00:58:48Z",
  "criado_por": "Planejamento 26/12 21:47",
  "parte": 1,
@@ -256,5 +256,9 @@
   "R8": "ok"
  },
  "anteriormente_ok": "não se aplica",
- "resultado_cedo_ok": "não se aplica"
+ "resultado_cedo_ok": "não se aplica",
+ "versao_escolhida": "unica",
+ "media_id": "18136870747684723",
+ "publicado_em": "2026-12-27T20:55:00Z",
+ "placar": null
 }

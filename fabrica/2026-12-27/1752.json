@@ -1,7 +1,7 @@
 {
  "data": "2026-12-27",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-27T00:58:48Z",
  "criado_por": "Planejamento 26/12 21:47",
  "parte": 1,
@@ -32,7 +32,7 @@
   "3_virada_explica_o_mundo": "O relojoeiro Seu Ademar (87), quem sabe mais: 'Não é fantasma, é pombo.' Diário da torre de 1902: a badalada puxa a corrente da ponte (1 vez por dia, para os barcos passarem) e a engrenagem precisa de limpeza todo mês; em 86 ele quebrou o joelho e ninguém mais limpou — um ninho de pombo travou o relógio e o CRUUU é dos pombos (cenas 12–15). Responde quem controla (o relógio), por que existe (barcos) e por que ninguém consertou (medo do 'fantasma').",
   "4_final_feliz": "Malu sobe os 112 degraus, muda os 3 pombos para um pombal na janela (ninguém machucado), tira o último graveto, DOOONG à meia-noite, a ponte desce, a cidade inteira atravessa, bolo de 80 velas e o 1º abraço na Vó Dita ('Você tem o meu nariz'). Agora a ponte desce toda meia-noite. Sem cliffhanger."
  },
- "contexto_antes_do_pedido": "não se aplica (civilização: sem pedido; só 'Manda pra quem...' na última fala)",
+ "contexto_antes_do_pedido": "não se aplica (civilização, sem pedido; só \"Manda pra quem...\" na última fala, 79 s de 81,6 s)",
  "duracao_alvo": "60–90 s; 25 cenas curtas; 207 palavras",
  "elenco": {
   "MALU": "menina_laco_vermelho · kokoro:pf_dora 1.08/1.04 (narradora)",
@@ -147,5 +147,114 @@
  },
  "produzido_em": "2026-12-27T18:10:00Z",
  "produzido_por": "Produção 27/12 14:52",
- "anteriormente": false
+ "anteriormente": false,
+ "qc": {
+  "revisado_em": "2026-12-27T19:45:00Z",
+  "revisado_por": "Controle de qualidade 27/12 16:22",
+  "corrigido": [
+   "Relojoaria do Seu Ademar (cenas 12–16) era o mercadinho com prateleiras de produtos coloridos e o letreiro batia no selo do topo: criado o modo relojoaria=true em cenarios.py > mercadinho (parede de madeira cheia de relógios de parede + balcão) e letreiro_y (0 = sem letreiro); a etiqueta RELOJOEIRO · 87 ANOS identifica o lugar.",
+   "Cena 22 \"A cidade inteira atravessou\" mostrava a ponte vazia: entram o carteiro e o Seu Ademar atravessando (personagens da própria história).",
+   "Cena final tinha 2 falas no mesmo plano parado (~8 s): dividida em 25 (praça, regra fechada) e 26 (Malu e Vó Dita na ponte, etiqueta 80 VELAS · 1º ABRAÇO, \"Manda pra quem...\").",
+   "Re-renderizado com tools/sobreposicoes.py; mesma história, personagens, vozes e falas."
+  ],
+  "contexto_antes_do_pedido": "não se aplica (civilização, sem pedido; só \"Manda pra quem...\" na última fala, 79 s de 81,6 s)",
+  "rodizio": "ok: 17:52 de domingo = civilização; legenda e falas sem \"amanhã\"/\"24h\"/Parte 2",
+  "anteriormente_ok": "não se aplica (civilização de uma parte só)",
+  "resultado_cedo_ok": "não se aplica (não é META)",
+  "travas_civilizacao": {
+   "1_furo_obvio": "ok (TORRE FECHADA · 1986 + SUBIDA PROIBIDA + CRUUU · TODA NOITE 23H em ~6–10 s)",
+   "2_saida_obvia_falha": "ok (cesto 5 kg x Malu 41 kg beija o chão, ~24 s)",
+   "3_virada": "ok (Seu Ademar: é pombo; diário 1902; última limpeza 1986)",
+   "4_final_feliz": "ok (DOOONG, ponte desce, 80 velas, abraço)"
+  },
+  "estilo_v1_v7": {
+   "V1": "ok (objeto/etiqueta a cada 1–2 cenas)",
+   "V2": "não se aplica",
+   "V3": "ok (Tic. Tac. / DOOONG. Meia-noite.)",
+   "V4": "ok (pizza de tirolesa, estilingue 80 m, você tem o meu nariz)",
+   "V5": "não se aplica",
+   "V6": "não se aplica",
+   "V7": "não se aplica"
+  },
+  "regras_virais_ok": {
+   "1": "ok",
+   "2": "ok",
+   "3": "ok",
+   "4": "ok (03:15 → 18:20 → 19:00 → 21:30 → 23:52 → 23:59 → 00:00)",
+   "5": "ok (celular da Vó Dita, foto 1986, diário 1902, bilhete 80 velas)",
+   "6": "ok (virada pelo Seu Ademar, que sabe mais)",
+   "7": "não se aplica (civilização)",
+   "8": "ok",
+   "9": "ok (rosto + banner em 0,0 s)"
+  },
+  "referencia_25_11_ok": {
+   "R1": "ok",
+   "R2": "ok",
+   "R3": "ok",
+   "R4": "ok",
+   "R5": "não se aplica",
+   "R6": "ok (civilização 60–90 s: 81,6 s)",
+   "R7": "não se aplica",
+   "R8": "ok"
+  },
+  "nota_viral": {
+   "nota": 8,
+   "itens": {
+    "a": 2,
+    "b": 2,
+    "c": 1,
+    "d": 2,
+    "e": 1
+   },
+   "motivo": "a) banner PONTE LEVANTADA + rosto em close + fala em 0,0 s; b) regra do mundo + vó fazendo 80 anos à meia-noite; c) V1 cumprido mas 3–15 s tem frases de clima/exemplo e 2 cenas seguidas do mesmo plano (tirolesa, foto) → 1; d) pergunta clara (como atravessar?) + relógio na tela; e) virada e final feliz fortes, \"Manda pra quem...\" presente, mas momento de envio genérico → 1. Antes da correção: 7 (c=1, e=0 pelo final de 8 s parado)."
+  },
+  "cenarios": "praça com torre do relógio, rio, sala, relojoaria (agora com parede de relógios), torre por dentro, ponte com gente atravessando; 0 fundos escuros",
+  "ritmo": "26 cenas, 81,6 s, troca de plano a cada corte; zoom/tremida na tensão",
+  "imagem": "personagens == personagens_travados; 1 boca e 2 olhos; textos legíveis; capa com o título, sem Parte N",
+  "audio": "81,6 s, com áudio, 0 silêncios > 1,2 s, vozes do elenco (pf_dora/pm_santa)",
+  "tecnica": "checar_catalogos ok; preparar ok (rodado no render); links raw conferidos após o push"
+ },
+ "estilo_v1_v7_qc": {
+  "V1": "ok (objeto/etiqueta a cada 1–2 cenas)",
+  "V2": "não se aplica",
+  "V3": "ok (Tic. Tac. / DOOONG. Meia-noite.)",
+  "V4": "ok (pizza de tirolesa, estilingue 80 m, você tem o meu nariz)",
+  "V5": "não se aplica",
+  "V6": "não se aplica",
+  "V7": "não se aplica"
+ },
+ "nota_viral": {
+  "nota": 8,
+  "itens": {
+   "a": 2,
+   "b": 2,
+   "c": 1,
+   "d": 2,
+   "e": 1
+  },
+  "motivo": "a) banner PONTE LEVANTADA + rosto em close + fala em 0,0 s; b) regra do mundo + vó fazendo 80 anos à meia-noite; c) V1 cumprido mas 3–15 s tem frases de clima/exemplo e 2 cenas seguidas do mesmo plano (tirolesa, foto) → 1; d) pergunta clara (como atravessar?) + relógio na tela; e) virada e final feliz fortes, \"Manda pra quem...\" presente, mas momento de envio genérico → 1. Antes da correção: 7 (c=1, e=0 pelo final de 8 s parado)."
+ },
+ "regras_virais_ok": {
+  "1": "ok",
+  "2": "ok",
+  "3": "ok",
+  "4": "ok (03:15 → 18:20 → 19:00 → 21:30 → 23:52 → 23:59 → 00:00)",
+  "5": "ok (celular da Vó Dita, foto 1986, diário 1902, bilhete 80 velas)",
+  "6": "ok (virada pelo Seu Ademar, que sabe mais)",
+  "7": "não se aplica (civilização)",
+  "8": "ok",
+  "9": "ok (rosto + banner em 0,0 s)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "ok",
+  "R2": "ok",
+  "R3": "ok",
+  "R4": "ok",
+  "R5": "não se aplica",
+  "R6": "ok (civilização 60–90 s: 81,6 s)",
+  "R7": "não se aplica",
+  "R8": "ok"
+ },
+ "anteriormente_ok": "não se aplica",
+ "resultado_cedo_ok": "não se aplica"
 }

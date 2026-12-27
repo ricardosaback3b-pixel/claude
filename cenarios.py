@@ -345,9 +345,28 @@ def mercadinho(p):
     img = sala(_sem_cor(p), (220, 225, 230), (190, 195, 200))
     d = ImageDraw.Draw(img)
     cor = _p(p, "cor", (220, 40, 40))
-    d.rectangle([0, 120, E.BW, 300], fill=cor)
-    txt(d, (E.BW // 2, 210), p.get("texto", "MERCADINHO"), E.BW - 160, 110, (255, 255, 255), 6)
+    ly = int(p.get("letreiro_y", 210))  # letreiro_y: desce o letreiro para não ficar atrás do selo do topo
+    if ly > 0:  # letreiro_y <= 0: sem letreiro (quando o selo do topo cobriria a placa)
+        d.rectangle([0, ly - 90, E.BW, ly + 90], fill=cor)
+        txt(d, (E.BW // 2, ly), p.get("texto", "MERCADINHO"), E.BW - 160, 110, (255, 255, 255), 6)
     rng = random.Random(p.get("seed", 7))
+    if p.get("relojoaria"):  # relojoaria = true: paredes cheias de relógios em vez de prateleiras de mercado
+        topo = ly + 90 if ly > 0 else 0
+        d.rectangle([0, topo, E.BW, 1450], fill=(120, 80, 50))
+        for k in range(0, E.BW, 90):
+            d.line([k, topo, k, 1450], fill=(105, 68, 42), width=4)
+        y0 = max(330, topo + 140)
+        for row, cy in enumerate(range(y0, 1330, 230)):
+            cx = 110 + (row % 2) * 60
+            while cx < E.BW - 90:
+                r = rng.randint(55, 85)
+                hh = rng.randint(0, 11); mm = rng.choice([0, 5, 15, 20, 30, 40, 45, 50])
+                relogio_parede(img, cx, cy, r, f"{hh}:{mm}")
+                cx += 2 * r + rng.randint(50, 90)
+        d = ImageDraw.Draw(img)
+        d.rectangle([0, 1380, E.BW, 1460], fill=(80, 50, 30))  # balcão
+        E.glow(img, (E.BW // 2, 700), 450, (255, 220, 160), 70)
+        return img
     for sx in (60, 640):
         d.rectangle([sx, 420, sx + 530, 1430], fill=(160, 165, 170))
         for sy in range(470, 1400, 190):

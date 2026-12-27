@@ -438,7 +438,9 @@
       "bg_params": {
        "texto": "RELOJOARIA ADEMAR",
        "hora": "noite",
-       "seed": 1
+       "seed": 1,
+       "relojoaria": true,
+       "letreiro_y": 0
       },
       "cam": "pan_r",
       "chars": [
@@ -468,7 +470,9 @@
       "bg_params": {
        "texto": "RELOJOARIA ADEMAR",
        "hora": "noite",
-       "seed": 2
+       "seed": 2,
+       "relojoaria": true,
+       "letreiro_y": 0
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -492,7 +496,9 @@
       "bg_params": {
        "texto": "RELOJOARIA ADEMAR",
        "hora": "noite",
-       "seed": 3
+       "seed": 3,
+       "relojoaria": true,
+       "letreiro_y": 0
       },
       "cam": "in",
       "prop": {
@@ -512,7 +518,9 @@
       "bg_params": {
        "texto": "RELOJOARIA ADEMAR",
        "hora": "noite",
-       "seed": 4
+       "seed": 4,
+       "relojoaria": true,
+       "letreiro_y": 0
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -547,7 +555,9 @@
       "bg_params": {
        "texto": "RELOJOARIA ADEMAR",
        "hora": "noite",
-       "seed": 5
+       "seed": 5,
+       "relojoaria": true,
+       "letreiro_y": 0
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -735,7 +745,20 @@
         ]
        }
       ],
-      "text": "A ponte desceu. *A cidade inteira atravessou*."
+      "text": "A ponte desceu. *A cidade inteira atravessou*.",
+      "chars": [
+       {
+        "ref": "CARTEIRO",
+        "x": 0.36,
+        "scale": 0.7
+       },
+       {
+        "ref": "ADEMAR",
+        "x": 0.64,
+        "scale": 0.7,
+        "mouth": "sorriso"
+       }
+      ]
      },
      {
       "bg": "rio",
@@ -818,7 +841,44 @@
        {
         "voz": "MALU",
         "texto": "Nessa cidade, a ponte desce à meia-noite. *Agora, toda meia-noite*."
+       }
+      ]
+     },
+     {
+      "bg": "ponte",
+      "bg_params": {
+       "texto": "PONTE DA BADALADA",
+       "hora": "noite",
+       "seed": 8
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "DITA",
+        "x": 0.32,
+        "scale": 0.85,
+        "mouth": "sorriso"
        },
+       {
+        "ref": "MALU",
+        "x": 0.68,
+        "scale": 0.85,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "80 VELAS · 1º ABRAÇO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "linhas": [
        {
         "voz": "MALU",
         "texto": "Manda pra quem você atravessaria uma ponte pra abraçar."

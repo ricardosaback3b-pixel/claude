@@ -79,7 +79,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "planejada",
+   "status": "produzida",
    "ficha": "fabrica/2026-12-27/1752.json",
    "resumo": "Malu vive na cidade onde a ponte só desce na badalada da meia-noite de um relógio parado desde 1986; descobre que o 'fantasma' da torre é um ninho de pombo na engrenagem, conserta e abraça a vó do outro lado.",
    "script": {
@@ -102,7 +102,9 @@
       "bg_params": {
        "texto": "PRAÇA DO RELÓGIO",
        "hora": "tarde",
-       "seed": 1
+       "seed": 1,
+       "relogio": true,
+       "relogio_hora": "03:15"
       },
       "cam": "zoom_tremido",
       "hook": true,
@@ -140,7 +142,9 @@
       "bg_params": {
        "texto": "PRAÇA DO RELÓGIO",
        "hora": "tarde",
-       "seed": 2
+       "seed": 2,
+       "relogio": true,
+       "relogio_hora": "03:15"
       },
       "cam": "in",
       "prop": {
@@ -159,14 +163,16 @@
       "bg_params": {
        "texto": "PRAÇA DO RELÓGIO",
        "hora": "tarde",
-       "seed": 3
+       "seed": 3,
+       "relogio": true,
+       "relogio_hora": "03:15"
       },
-      "cam": "pan_r",
+      "cam": "pan_l",
       "etiquetas": [
        {
-        "texto": "TORRE INTERDITADA · 1986",
+        "texto": "SUBIDA PROIBIDA",
         "x": 615,
-        "y": 640,
+        "y": 1560,
         "cor": [
          200,
          20,
@@ -176,7 +182,7 @@
       ],
       "prop": {
        "type": "placa",
-       "title": "TORRE FECHADA DESDE 1986"
+       "title": "TORRE FECHADA · 1986"
       },
       "text": "Só que o relógio parou em 1986. E *ninguém sobe na torre*."
      },
@@ -185,7 +191,9 @@
       "bg_params": {
        "texto": "PRAÇA DO RELÓGIO",
        "hora": "noite",
-       "seed": 4
+       "seed": 4,
+       "relogio": true,
+       "relogio_hora": "03:15"
       },
       "cam": "zoom_forte",
       "tensao": true,
@@ -239,7 +247,9 @@
       "bg_params": {
        "texto": "PRAÇA DO RELÓGIO",
        "hora": "tarde",
-       "seed": 5
+       "seed": 5,
+       "relogio": true,
+       "relogio_hora": "03:15"
       },
       "cam": "pan_r",
       "chars": [
@@ -289,7 +299,9 @@
       "bg_params": {
        "texto": "PRAÇA DO RELÓGIO",
        "hora": "tarde",
-       "seed": 6
+       "seed": 6,
+       "relogio": true,
+       "relogio_hora": "03:15"
       },
       "cam": "zoom_rosto",
       "chars": [
@@ -566,11 +578,11 @@
       ]
      },
      {
-      "bg": "sotao",
+      "bg": "torre_dentro",
       "bg_params": {
        "hora": "noite",
-       "luz": "apagada",
-       "seed": 1
+       "seed": 1,
+       "relogio_hora": "03:15"
       },
       "cam": "shake",
       "tensao": true,
@@ -598,15 +610,16 @@
       "text": "Cento e doze degraus. *CRUUU*."
      },
      {
-      "bg": "sotao",
+      "bg": "torre_dentro",
       "bg_params": {
        "hora": "noite",
-       "seed": 2
+       "seed": 2,
+       "relogio_hora": "03:15"
       },
-      "cam": "zoom_forte",
+      "cam": "in",
       "prop": {
        "type": "placa",
-       "title": "NINHO NA ENGRENAGEM"
+       "title": "NINHO NO RELÓGIO"
       },
       "etiquetas": [
        {
@@ -623,10 +636,11 @@
       "text": "Era um ninho. *Quarenta anos de gravetos* na engrenagem."
      },
      {
-      "bg": "sotao",
+      "bg": "torre_dentro",
       "bg_params": {
        "hora": "noite",
-       "seed": 3
+       "seed": 3,
+       "relogio_hora": "23:52"
       },
       "cam": "in",
       "chars": [
@@ -656,7 +670,9 @@
       "bg_params": {
        "texto": "PRAÇA DO RELÓGIO",
        "hora": "noite",
-       "seed": 7
+       "seed": 7,
+       "relogio": true,
+       "relogio_hora": "23:59"
       },
       "cam": "zoom_forte",
       "martelo": true,
@@ -679,7 +695,9 @@
       "bg_params": {
        "texto": "PRAÇA DO RELÓGIO",
        "hora": "noite",
-       "seed": 8
+       "seed": 8,
+       "relogio": true,
+       "relogio_hora": "00:00"
       },
       "cam": "shake",
       "martelo": true,
@@ -698,7 +716,7 @@
       "text": "DOOONG. *Meia-noite*."
      },
      {
-      "bg": "rio",
+      "bg": "ponte",
       "bg_params": {
        "texto": "PONTE DA BADALADA",
        "hora": "noite",
@@ -771,7 +789,9 @@
       "bg_params": {
        "texto": "PRAÇA DO RELÓGIO",
        "hora": "noite",
-       "seed": 9
+       "seed": 9,
+       "relogio": true,
+       "relogio_hora": "00:05"
       },
       "cam": "in",
       "chars": [
@@ -806,7 +826,8 @@
       ],
       "final_feliz": true
      }
-    ]
+    ],
+    "etiquetas_fixas": true
    }
   }
  ]

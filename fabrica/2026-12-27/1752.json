@@ -1,7 +1,7 @@
 {
  "data": "2026-12-27",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "criado_em": "2026-12-27T00:58:48Z",
  "criado_por": "Planejamento 26/12 21:47",
  "parte": 1,
@@ -9,7 +9,13 @@
  "tipo": "unica",
  "versao_padrao": "unica",
  "final": true,
- "problemas": [],
+ "problemas": [
+  "Corrigido na Produção: boca da Malu (menina_laco_vermelho, sprite novo) saía fora do rosto e duplicada no 1º render; posição da boca ajustada em assets/personagens/rostos.json (100.5,108.5) e conferida na folha de rostos (1 boca, 2 olhos).",
+  "Corrigido na Produção: o render_part.py não desenha banner/etiquetas; vídeo renderizado com tools/sobreposicoes.py + script.etiquetas_fixas.",
+  "Cenários melhorados sem mudar história: praça com a torre do relógio (relogio_hora), alto da torre trocado de sotao para torre_dentro (mostrador + engrenagens), cena 22 \"A ponte desceu\" agora mostra a ponte; placas encurtadas para não cortar (TORRE FECHADA · 1986 / NINHO NO RELÓGIO).",
+  "Aviso leve: a ficha tem \"final\": true (herdado), mas é civilização de uma parte só; segui a seção de civilização.",
+  "V14: comentario_destaque null e faixa_final false no planejamento; não apliquei a faixa final (a regra V14 cita conto, parte de série e Téo 3D)."
+ ],
  "horario": "17:52",
  "historia": "a-cidade-do-relogio-parado",
  "titulo": "A Cidade do Relógio Parado",
@@ -44,9 +50,10 @@
   "V4": "ok: pizza de tirolesa, cartas de estilingue, 'Você tem o meu nariz'",
   "V5": "não se aplica",
   "V6": "não se aplica",
-  "V7": "não se aplica"
+  "V7": "não se aplica",
+  "producao": "V1 etiquetas agora renderizadas por cima do quadro final (etiquetas_fixas); V3 e V4 mantidos; V2, V5–V7 não se aplicam (civilização)"
  },
- "regras_virais": "1ª frase = regra do mundo; 2ª = problema pessoal com prazo (meia-noite); exemplos rápidos (torre, CRUUU, pizza, carteiro) antes da tentativa; R1 banner em 0,0 s (SINO DA PRAÇA · 18:00 / PONTE LEVANTADA / Próxima descida: meia-noite.) com o rosto da Malu; falas curtas; câmera sempre em movimento, tremida nas cenas de tensão; humor leve (pizza, estilingue, 'beijou o chão', pombos)",
+ "regras_virais": "1ª frase = regra do mundo; 2ª = problema pessoal com prazo (meia-noite); exemplos rápidos (torre, CRUUU, pizza, carteiro) antes da tentativa; R1 banner em 0,0 s (SINO DA PRAÇA · 18:00 / PONTE LEVANTADA / Próxima descida: meia-noite.) com o rosto da Malu; falas curtas; câmera sempre em movimento, tremida nas cenas de tensão; humor leve (pizza, estilingue, 'beijou o chão', pombos) | Produção: R1 banner PONTE LEVANTADA em 0,0 s com o rosto da Malu; R3 câmera sempre em movimento (tremida em 4, 10, 17, 21); relógio na tela também no próprio relógio da torre da praça (03:15 parado → 23:59 → 00:00) e no mostrador por dentro da torre (torre_dentro).",
  "cenarios": "praca (PRAÇA DO RELÓGIO, tarde → noite), rio (PONTE DA BADALADA, tarde → noite), sala_estar (foto 1986), mercadinho como RELOJOARIA ADEMAR (noite), sotao como alto da torre (noite, luz apagada na subida)",
  "legenda": "Nessa cidade, a ponte só desce quando o relógio bate meia-noite. E ele parou em 1986. 🕛🌉\nUma história completa: a tirolesa de 5 kg, o CRUUU da torre e a vó do outro lado do rio fazendo 80 anos.\n\nManda pra quem você atravessaria uma ponte pra abraçar 💛\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #finalfeliz",
  "capa": {
@@ -98,5 +105,47 @@
   "final": "fechado e feliz"
  },
  "teste": null,
- "versoes": {}
+ "versoes": {
+  "unica": {
+   "video": "videos/a-cidade-do-relogio-parado/parte1.mp4",
+   "capa": "videos/a-cidade-do-relogio-parado/capa1.jpg",
+   "video_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-cidade-do-relogio-parado/parte1.mp4",
+   "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/a-cidade-do-relogio-parado/capa1.jpg",
+   "legenda": "Nessa cidade, a ponte só desce quando o relógio bate meia-noite. E ele parou em 1986. 🕛🌉\nUma história completa: a tirolesa de 5 kg, o CRUUU da torre e a vó do outro lado do rio fazendo 80 anos.\n\nManda pra quem você atravessaria uma ponte pra abraçar 💛\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #finalfeliz",
+   "duracao": 81.5,
+   "cenas": 25,
+   "roteiro": [
+    "MALU: Nessa cidade, a ponte só desce quando o relógio bate meia-noite.",
+    "NARRAÇÃO (MALU): E a minha vó Dita faz oitenta anos hoje. Do outro lado do rio.",
+    "NARRAÇÃO (MALU): Só que o relógio parou em 1986. E ninguém sobe na torre.",
+    "NARRAÇÃO (MALU): Porque toda noite, lá de cima, vem um CRUUU.",
+    "NARRAÇÃO (MALU): Então a cidade se vira. A pizza chega de tirolesa.",
+    "NARRAÇÃO (MALU): O carteiro joga as cartas de estilingue.",
+    "NARRAÇÃO (MALU): A vó saiu pra uma feira em 1986. Bem no dia em que ele parou.",
+    "MALU: Hoje eu vou atravessar.",
+    "NARRAÇÃO (MALU): Entrei no cesto da tirolesa.",
+    "NARRAÇÃO (MALU): Um metro… e o cesto beijou o chão.",
+    "MALU: Faltam cinco horas.",
+    "NARRAÇÃO (MALU): Só um homem entende aquele relógio: Seu Ademar.",
+    "ADEMAR: Não é fantasma, menina. É pombo.",
+    "NARRAÇÃO (MALU): A badalada puxa a corrente da ponte. Desde 1902.",
+    "ADEMAR: Em 86 eu quebrei o joelho. Ninguém mais limpou.",
+    "MALU: Me dá a chave.",
+    "NARRAÇÃO (MALU): Cento e doze degraus. CRUUU.",
+    "NARRAÇÃO (MALU): Era um ninho. Quarenta anos de gravetos na engrenagem.",
+    "NARRAÇÃO (MALU): Mudei os pombos pra uma caixinha na janela. Tirei o último graveto.",
+    "NARRAÇÃO (MALU): Tic. Tac.",
+    "NARRAÇÃO (MALU): DOOONG. Meia-noite.",
+    "NARRAÇÃO (MALU): A ponte desceu. A cidade inteira atravessou.",
+    "NARRAÇÃO (MALU): E do outro lado, tinha um bolo com oitenta velas.",
+    "DITA: Você veio. Você tem o meu nariz.",
+    "MALU: Nessa cidade, a ponte desce à meia-noite. Agora, toda meia-noite.",
+    "MALU: Manda pra quem você atravessaria uma ponte pra abraçar."
+   ],
+   "motor": "tools/sobreposicoes.py (motor 2D + banner R1 + etiquetas fixas V1)"
+  }
+ },
+ "produzido_em": "2026-12-27T18:10:00Z",
+ "produzido_por": "Produção 27/12 14:52",
+ "anteriormente": false
 }

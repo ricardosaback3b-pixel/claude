@@ -1,7 +1,7 @@
 {
  "data": "2026-12-27",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-27T00:58:48Z",
  "criado_por": "Planejamento 26/12 21:47",
  "horario": "11:52",
@@ -148,15 +148,15 @@
  "capa": "cena do gancho (Pipoca no colo do Caio na janela, céu colorido) com o título na faixa central 1080x1440",
  "regras_virais": "formato novo: regras de séries não se aplicam; gancho de 1 frase em 0,0 s com texto grande e movimento, corte a cada ~2 s, etiqueta com fato na imagem (V1), frases-martelo (V3), detalhes concretos (V4) | Produção: gancho em 0,0 s com texto ESSE ANO ELE VIU OS FOGOS + imagem do final em movimento; 16 planos (~2,2 s cada); etiquetas na imagem 00:00 · VIRADA, BUM!, 1→3 QUADRAS, 02:00, PLAQUINHA + PIPOCA · LIGUE PRO CAIO, OUVIDO DE CACHORRO > O NOSSO, 12·23·32 CASAS, bilhete VIRADA SEM ESTOURO?, FOGOS DE LUZ · SEM ESTOURO, 00:00, 0 ESTOUROS; cartões 1 ANO ANTES / 1 ANO DEPOIS",
  "estilo_v1_v7": {
-  "V1": "aplicado (etiquetas e bilhete acima, um objeto novo a cada 1–2 planos)",
-  "V2": "não se aplica",
-  "V3": "aplicado (Três quadras. / Debaixo de um carro. Tremendo. / E ficou quietinho.)",
-  "V4": "aplicado (plaquinha da coleira, 32 casas, bilhete)",
+  "V1": "ok (objeto/etiqueta nova a cada 1–2 planos)",
+  "V2": "não se aplica (especial, sem série)",
+  "V3": "ok (Três quadras. / Tremendo. / E ficou quietinho.)",
+  "V4": "ok (plaquinha, 32 casas, bilhete)",
   "V5": "não se aplica",
   "V6": "não se aplica",
   "V7": "não se aplica"
  },
- "contexto_antes_do_pedido": "não se aplica: vídeo sem pedido (só a história); convite a seguir só na legenda",
+ "contexto_antes_do_pedido": "ok: vídeo sem pedido (34,6 s só de história); convite a seguir só na legenda",
  "anteriormente": "não se aplica (uma parte só)",
  "v14": "formato novo: sem balão",
  "comentario_destaque": null,
@@ -193,5 +193,45 @@
   "video": "1080x1920, 30 fps, 34,6 s, render HyperFrames 4 min",
   "cena": "cena própria: rua de casas baixas à noite, sobrado do Caio com varanda, relógio de rua 00:00, carros, fogos de luz em pontos coloridos; dia na cena das portas",
   "capa": "quadro do gancho (Pipoca e Caio na varanda, céu com fogos) + título A VIRADA / DO PIPOCA na faixa central (só o título)"
+ },
+ "aprovado_em": "2026-12-27T13:40:00Z",
+ "aprovado_por": "Controle de qualidade 27/12 10:22",
+ "controle_qualidade": {
+  "checado": [
+   "ficha x vídeo (história, título, formato especial low-poly, uma parte)",
+   "folha de quadros do vídeo inteiro + quadros 0/0,2/0,5/1,5/3/6/10/15 s",
+   "transcrição faster-whisper = roteiro (só 'ficou o quietinho' na transcrição, fala soa certa)",
+   "voz kokoro:pm_santa (fixa do Especial)",
+   "piano + estouro abafado; silencedetect sem silêncio longo",
+   "-14,9 LUFS; 1080x1920 30 fps; 34,6 s (alvo 30–45)",
+   "16 planos, corte a cada ~2 s, câmera em movimento",
+   "etiquetas legíveis: 00:00, BUM!, 02:00, plaquinha PIPOCA LIGUE CAIO, OUVIDO DE CACHORRO > O NOSSO, 12/23/32 CASAS, bilhete, 1 ANO ANTES/DEPOIS, FOGOS DE LUZ · SEM ESTOURO, 0 ESTOUROS",
+   "fatos contra as fontes (audição do cão genérica no vídeo; lei de SP 16.897/2018 só na legenda)",
+   "capa só com o título, dentro da faixa central",
+   "legenda: linha 1 gancho, 'Manda pra quem...', 3 hashtags",
+   "links raw do vídeo e da capa: 200",
+   "checar_catalogos sem erro",
+   "sem Parte N/votação/ANTERIORMENTE (formato novo)",
+   "nada pesado: nenhum animal machucado"
+  ],
+  "observacoes": [
+   "Texto do gancho entra com pop em ~0,2 s (quadro 0,0 sem texto); fala começa em 0,0 s. Aceito (capa cobre o 1º quadro), ponto menor no item a.",
+   "Plano final: Pipoca sentado ao lado do Caio na varanda, não exatamente no colo como diz a narração; diferença leve, não refeito."
+  ]
+ },
+ "anteriormente_ok": "não se aplica (uma parte só)",
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "regras_virais_ok": "formato novo: regras de séries não se aplicam; gancho em 0,0 s ok, corte ~2 s ok, etiquetas ok",
+ "referencia_25_11_ok": "não se aplica (formato especial; regras de séries não valem)",
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "a_parada_do_dedo": 1,
+   "b_gancho": 2,
+   "c_ritmo": 2,
+   "d_curiosidade": 2,
+   "e_final_envio": 2
+  },
+  "motivo": "Imagem do final + 'ESSE ANO ELE VIU OS FOGOS' com fala em 0,0 s (texto entra em ~0,2 s: 1 ponto); gancho concreto e emocional; corte ~2 s com objeto novo (V1); pergunta implícita 'como ele passou a ver os fogos?' com relógio 00:00/02:00 na tela; final emocionante + 'Manda pra quem tem um Pipoca em casa'."
  }
 }

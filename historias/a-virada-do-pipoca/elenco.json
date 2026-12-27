@@ -1,8 +1,12 @@
 {
  "slug": "a-virada-do-pipoca",
  "titulo": "A Virada do Pipoca",
- "estilo": null,
- "narrador": null,
- "status": null,
- "personagens": {}
+ "estilo": "low-poly (skills/low-poly), cena própria em videos/a-virada-do-pipoca/proj/cena.html",
+ "narrador": "fora de cena, kokoro:pm_santa speed 1.06",
+ "status": "produzido",
+ "personagens": {
+  "Pipoca": "vira-lata caramelo (0xd08a3c) em caixas low-poly, focinho e barriga creme, orelhas caídas marrom-escuras, coleira vermelha com plaquinha dourada 'PIPOCA / LIGUE CAIO'",
+  "Caio": "menino de 9 anos, pele morena, cabelo preto curto, camiseta verde, bermuda azul, tênis brancos; sorri no final",
+  "vizinhos": "4 adultos (camisetas vermelha, azul, laranja e roxa) segurando caixinhas amarelas de fogos de luz"
+ }
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T00:48:59Z",
+ "at": "2026-12-27T15:48:10Z",
  "triggers": [
   {
    "name": "Motor em Chamas · Publicar no TikTok (segunda 4/1, 11h)",
@@ -456,23 +456,28 @@
   },
   {
    "ts": "2026-12-26T20:55:02+00:00",
-   "views": 454,
+   "views": 1205,
    "cap": "Eu amarrei 100 bexigas de festa na cadeira… e não saí do chão. 🎈🪑"
   },
   {
    "ts": "2026-12-26T17:55:48+00:00",
-   "views": 1191,
+   "views": 1211,
    "cap": "História curta com final feliz: meu vô mandou 47 áudios de zero segundos às 6h03. 📱👴"
   },
   {
    "ts": "2026-12-26T14:56:48+00:00",
-   "views": 39,
+   "views": 58,
    "cap": "Nessa ilha, o mar devolve quem tenta ir embora. E a minha audição era às 17h, do outro lado. 🌊🪗"
   },
   {
    "ts": "2026-12-26T00:56:00+00:00",
    "views": 1540,
    "cap": "Nessa cidade, as salas trocam de lugar a cada hora, com a gente dentro 🔄"
+  },
+  {
+   "ts": "2026-12-27T14:57:19+00:00",
+   "views": 134,
+   "cap": "Esse ano, o Pipoca viu os fogos pela primeira vez. 🐶🎆"
   }
  ],
  "tt": [
@@ -546,13 +551,13 @@
    "ts": "2026-12-18T01:02:40Z",
    "views": 166,
    "dur": 58.339,
-   "avg": 10.61
+   "avg": 7.86
   },
   {
    "ts": "2026-12-21T20:58:29Z",
-   "views": 380,
+   "views": 738,
    "dur": 47.863,
-   "avg": 12.28
+   "avg": 12.18
   },
   {
    "ts": "2026-12-21T15:55:23Z",
@@ -586,9 +591,9 @@
   },
   {
    "ts": "2026-12-25T01:03:17Z",
-   "views": 292,
+   "views": 293,
    "dur": 60.834,
-   "avg": 12.37
+   "avg": 12.36
   }
  ]
 }

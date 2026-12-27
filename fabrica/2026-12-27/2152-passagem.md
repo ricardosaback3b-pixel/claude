@@ -1,0 +1,2 @@
+# Passagem · Téo 3D 27/12/2026 21:52 · cidade-sem-cor · "Nessa cidade, ninguém enxerga as cores" (Modelo 2, domingo)
+- 27/12 15:30 · diretor · abriu a passagem; história e título travados em titulo_por_data/em_breve (cartaz 7:21); modelo_por_data = 2; créditos Claude verde (equipe completa); formato história de uma parte 55–70 s (EQUIPE 0); fila Modelo 2 com 5 histórias (não precisa buscar filmes novos)

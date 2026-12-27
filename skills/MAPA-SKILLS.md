@@ -72,7 +72,7 @@ Este arquivo MANDA por cima de qualquer lista de skills/kits mais antiga (AGENTE
 | Explicativo 2D | `kurzgesagt` (ciência, espaço, natureza) · `stick-figure` (dia a dia, corpo, dinheiro, história) · `explainroo` (como funciona, diagramas) · `minecraft` (construção de coisas quadradas) | alterne como já está no AGENTE.md |
 | Explicativo com números, gráficos, física ou passo a passo de cálculo | `manim-video` | quando o tema for mais de conta/gráfico do que de objeto |
 | Explicativo "por dentro de um objeto" | `lemo-opuscar`, estilo Exploded Teardown | quando o tema for desmontar um aparelho/objeto peça por peça |
-| Especial (domingo 11:52) | `minecraft` · `low-poly` · `cartoon-3d-short` | alterne os três |
+| Especial (domingo 11:52) | `minecraft` · `low-poly` · `cartoon-3d-short` | alterne os três, sempre com o Téo (dono, 27/12/2026) |
 | Téo 3D (Modelos 1 e 2), Téo Explica, Vlog | motor `3d/` + `remotion-best-practices` | sempre |
 | Vídeos de blocos com o Téo | `minecraft` com o Téo em blocos | regra "Téo nos vídeos de blocos" do AGENTE.md |
 | Análise de referência que o dono manda | `rea-video` (+ `agent-reach` para link) | sempre; virar regra geral, nunca copiar |

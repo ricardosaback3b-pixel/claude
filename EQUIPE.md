@@ -11,6 +11,7 @@ Dono, 23/12/2026: "Faça o que acha melhor para viralizar. O agente certo tem to
 - **História de uma parte: 55 a 70 s**, final feliz, 1 ou 2 exemplos de moradores. O revisor não reprova por ser menor que 90 s. O analista compara com as de 100 a 130 s depois de 4 vídeos.
 - **Segunda = comédia (Modelo 1); sexta = tensa ou de herói (Modelo 2)**, para não cansar. O dono pode trocar.
 - **Explicativo sem o Téo saiu do rodízio.** No lugar: construção em blocos com o Téo (`especial`, skill minecraft) ou E se com o Téo. Contos e civilizações seguem como estão.
+- **Especial de domingo em low-poly também tem o Téo** (dono, 27/12/2026, sobre "A Virada do Pipoca": "não apareceu o Téo"). Ele aparece nos 2 primeiros segundos, participa da história e narra. Especial sem o Téo na folha de quadros: o revisor reprova. Detalhes: AGENTE.md, "Especial (domingo 11:52)".
 - **TikTok:** o Metricool grátis aceita 20 posts por mês. Se recusar por limite, registre "tiktok": {"status": "pendente", "motivo": "limite do mês"}, avise o dono e siga; Instagram e YouTube saem normalmente.
 
 ## 1. Ache a sua tarefa

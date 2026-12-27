@@ -21,7 +21,7 @@ Vídeo com cenário caprichado, rosto certo e cortes rápidos, usando o motor qu
 | Explicativo do dia a dia, corpo, dinheiro | `skills/stick-figure` |
 | Como funciona, com diagrama | `skills/explainroo` |
 | Construção quadrada | `skills/minecraft`, narrado pelo Téo em blocos |
-| Domingo, história curta | `skills/low-poly` ou `skills/minecraft`, alternando |
+| Domingo, história curta | `skills/low-poly` ou `skills/minecraft`, alternando, sempre com o Téo na história e narrando |
 O E se…? é do produtor-3d. Na dúvida, vale `skills/MAPA-SKILLS.md`.
 
 ## Motor 2D

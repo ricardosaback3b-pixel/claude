@@ -907,7 +907,9 @@
           "skill": "low-poly",
           "titulo": "A Virada do Pipoca",
           "subtipo": "especial",
-          "ficha": "fabrica/2026-12-27/1152.json"
+          "ficha": "fabrica/2026-12-27/1152.json",
+          "publicado": true,
+          "media_id": "18018298427767119"
         },
         "17:52": {
           "historia": "a-cidade-do-relogio-parado",

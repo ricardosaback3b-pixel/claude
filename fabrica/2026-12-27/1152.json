@@ -1,7 +1,7 @@
 {
  "data": "2026-12-27",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-27T00:58:48Z",
  "criado_por": "Planejamento 26/12 21:47",
  "horario": "11:52",
@@ -233,5 +233,14 @@
    "e_final_envio": 2
   },
   "motivo": "Imagem do final + 'ESSE ANO ELE VIU OS FOGOS' com fala em 0,0 s (texto entra em ~0,2 s: 1 ponto); gancho concreto e emocional; corte ~2 s com objeto novo (V1); pergunta implícita 'como ele passou a ver os fogos?' com relógio 00:00/02:00 na tela; final emocionante + 'Manda pra quem tem um Pipoca em casa'."
+ },
+ "publicado": {
+  "versao": "unica",
+  "media_id": "18018298427767119",
+  "primeiro_comentario_id": "18365467879216024",
+  "story_id": "18031085921937990",
+  "quando": "2026-12-27 11:5x (Brasília)",
+  "placar": null,
+  "reel_teste": false
  }
 }

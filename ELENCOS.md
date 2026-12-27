@@ -73,7 +73,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Marcos** (MARCOS): desenho `andar_cozinheiro`, voz `piper:cadu` pitch 1.0 speed 1.0
 - **Seu Juca** (JUCA): desenho `andar_vizinho`, voz `kokoro:pm_santa` pitch 0.95 speed 0.92
 
-## O Mar Devolve Quem Vai Sozinho (`o-mar-devolve-quem-vai-sozinho`) — estilo `andar`, planejada
+## O Mar Devolve Quem Vai Sozinho (`o-mar-devolve-quem-vai-sozinho`) — estilo `andar`, publicada
 - **Dani** (DANI): desenho `andar_garota_loira`, voz `kokoro:pf_dora` pitch 1.06 speed 1.04
 - **Vó Zefa** (ZEFA): desenho `andar_idosa`, voz `kokoro:pf_dora` pitch 0.94 speed 0.9
 - **Seu Bené** (BENE): desenho `andar_pai`, voz `kokoro:pm_santa` pitch 0.97 speed 0.94
@@ -103,7 +103,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Bia** (BIA): desenho `andar_garota_loira`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
 - **Operador** (TONICO): desenho `andar_idoso`, voz `kokoro:pm_santa` pitch 0.94 speed 0.9
 
-## Os 47 Áudios do Vô (`os-47-audios-do-vo`) — estilo `cartela`, produzida
+## Os 47 Áudios do Vô (`os-47-audios-do-vo`) — estilo `cartela`, publicada
 - **Lari** (LARI): desenho `garota_moletom_roxo`, voz `kokoro:pf_dora` pitch 1.06 speed 1.04
 - **Vô Osvaldo** (OSVALDO): desenho `vovo`, voz `kokoro:pm_santa` pitch 0.94 speed 0.9
 - **Vó Dirce** (DIRCE): desenho `vovozinha`, voz `kokoro:pf_dora` pitch 0.93 speed 0.9

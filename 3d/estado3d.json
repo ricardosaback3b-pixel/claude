@@ -843,6 +843,21 @@
         "capa": "pendente_cota"
       },
       "story_estreou": "18137003908871591"
+    },
+    {
+      "historia": "espirro-que-troca",
+      "titulo": "Nessa cidade, todo espirro te troca de lugar",
+      "data": "2026-12-28",
+      "modelo": "1",
+      "status": "produzido",
+      "video": "videos/teo3d/espirro-que-troca.mp4",
+      "quadro_limpo": "videos/teo3d/espirro-que-troca-limpo.png",
+      "composicao": "Espirro (src/eps/Espirro.tsx; quadro limpo: EspirroLimpo)",
+      "duracao": 67.0,
+      "planos": 58,
+      "nota_som": 8,
+      "quadros_piscando_consertados": true,
+      "limpar_proteger": "0.32-0.82,29.89-30.39,31.23-31.73,32.40-32.90,41.48-41.98,53.21-53.71,33.76-36.56,44.70-46.30"
     }
   ],
   "vozes": {
@@ -940,6 +955,14 @@
       "voz": "vozes > jairo",
       "papel": "vizinho engraçado (meia roxa há 31 anos)",
       "estreia": "cidade-sem-cor (27/12/2026)"
+    },
+    "lili_m1": {
+      "modelo": "1",
+      "def": "LILI em src/eps/Espirro.tsx (Char de Scene.tsx, escala 0,72): pele #b9774f, coque #2b1a12, collant rosa #e86a9a, saia de tule #f8d0e0 (skirt), sapatilha #f8d0e0, cílios"
+    },
+    "zeze_m1": {
+      "modelo": "1",
+      "def": "ZEZE em src/eps/Espirro.tsx (Char de Scene.tsx): pele #e3b48f, cardigã lilás #8a6ab8, calça #5a4a6a, avental #d8c8a8, coque branco #e4e4ea, cílios, nariz vermelho de gripe #e0444a (redNose), pantufas rosa #f4a6c0 (shoes); cachecol #e85d3a só no flashback (ZEZE_M)"
     }
   },
   "em_breve": [

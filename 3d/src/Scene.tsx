@@ -101,6 +101,10 @@ export type Look = {
   cap?: string;
   lash?: boolean;
   glasses?: boolean;
+  shoes?: string;
+  skirt?: string;
+  scarf?: string;
+  redNose?: string;
 };
 export const TEO: Look = { skin: "#b9774f", shirt: "#f2b632", pants: "#2f4f8f", hair: "#2b1a12", kind: "teo" };
 export const BENTO: Look = { skin: "#e0ae86", shirt: "#7a4b2a", pants: "#4b4b55", hair: "#d9d9d9", kind: "bento" };
@@ -123,7 +127,10 @@ export const Char: React.FC<{
   tears?: boolean;
   badge?: string;
   scale?: number;
-}> = ({ look, pos, rotY = 0, expr = "neutral", mouth = 0, sweat, walk = null, armR = 0, armL = 0, silhouette, bob = 0, blank, erase = 0, tears, badge, scale = 1 }) => {
+  sit?: number;
+  nose?: number;
+  noseWob?: number;
+}> = ({ look, pos, rotY = 0, expr = "neutral", mouth = 0, sweat, walk = null, armR = 0, armL = 0, silhouette, bob = 0, blank, erase = 0, tears, badge, scale = 1, sit = 0, nose = 0, noseWob = 0 }) => {
   const sw = walk === null ? 0 : Math.sin(walk) * 0.6;
   const yb = (walk === null ? 0 : Math.abs(Math.sin(walk)) * 0.06) + bob;
   const m = (c: string) => (silhouette ? toon("#05060a") : undefined) ?? toon(c);
@@ -133,14 +140,16 @@ export const Char: React.FC<{
   return (
     <group position={[pos[0], pos[1] + yb, pos[2]]} rotation={[0, rotY, 0]} scale={scale}>
       {/* legs */}
-      <group position={[-0.28, 1.2, 0]} rotation={[sw, 0, 0]}>
+      <group position={[-0.28, 1.2, 0]} rotation={[sw - sit * Math.PI / 2, 0, 0]}>
         <B size={[0.52, 1.2, 0.58]} c={look.pants} position={[0, -0.6, 0]} />
-        <B size={[0.56, 0.22, 0.68]} c="#1d1d22" position={[0, -1.1, 0.06]} />
+        <B size={[0.56, 0.22, 0.68]} c={look.shoes ?? "#1d1d22"} position={[0, -1.1, 0.06]} />
       </group>
-      <group position={[0.28, 1.2, 0]} rotation={[-sw, 0, 0]}>
+      <group position={[0.28, 1.2, 0]} rotation={[-sw - sit * Math.PI / 2, 0, 0]}>
         <B size={[0.52, 1.2, 0.58]} c={look.pants} position={[0, -0.6, 0]} />
-        <B size={[0.56, 0.22, 0.68]} c="#1d1d22" position={[0, -1.1, 0.06]} />
+        <B size={[0.56, 0.22, 0.68]} c={look.shoes ?? "#1d1d22"} position={[0, -1.1, 0.06]} />
       </group>
+      {look.skirt && <B size={[1.7, 0.34, 1.2]} c={look.skirt} position={[0, 1.22, 0]} r={0.15} ink={0.03} />}
+      {look.scarf && <B size={[1.24, 0.3, 0.74]} c={look.scarf} position={[0, 2.46, 0.02]} r={0.12} ink={0.03} />}
       {/* torso */}
       <B size={[1.18, 1.28, 0.62]} c={look.shirt} position={[0, 1.84, 0]} r={0.12} />
       {look.kind === "bento" && <B size={[0.5, 1.0, 0.05]} c="#efe4cf" position={[0, 1.95, 0.31]} ink={0.02} />}
@@ -192,6 +201,9 @@ export const Char: React.FC<{
             <planeGeometry args={[1.0, Math.min(1, erase) * 1.02]} />
             <meshToonMaterial color={look.skin} gradientMap={gradient()} />
           </mesh>
+        )}
+        {(nose > 0 || look.redNose) && !blank && !silhouette && (
+          <B size={[0.2 * Math.max(1, nose), 0.15 * Math.max(1, nose), 0.12 + 0.08 * Math.max(0, nose - 1)]} c={look.redNose ?? "#d9785f"} position={[noseWob, -0.1, 0.56 + 0.04 * Math.max(0, nose - 1)]} r={0.05} ink={0.02} />
         )}
         {look.glasses && !blank && (
           <group position={[0, 0.07, 0.56]}>

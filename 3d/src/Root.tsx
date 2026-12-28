@@ -28,11 +28,14 @@ import { Predio, PREDIO_FRAMES, PredioCapa } from "./eps/Predio";
 import { Vlog20261221, VLOG1221_FRAMES, Vlog20261221Capa } from "./eps/Vlog20261221";
 import { Elevador, ELEVADOR_FRAMES, ElevadorCapa } from "./eps/Elevador";
 import { ExplicaAviao, AVIAO_FRAMES, ExplicaAviaoCapa } from "./eps/ExplicaAviao";
+import { Espirro, EspirroLimpo, ESPIRRO_FRAMES } from "./eps/Espirro";
 import { ExplicaAirbag, AIRBAG_FRAMES, ExplicaAirbagCapa } from "./eps/ExplicaAirbag";
 export const Root: React.FC = () => (
   <>
   <Composition id="Mascote" component={Mascote} durationInFrames={1} fps={30} width={1920} height={1080} />
   <Composition id="Relogio" component={Relogio} durationInFrames={1622} fps={30} width={1080} height={1920} />
+  <Composition id="Espirro" component={Espirro} durationInFrames={ESPIRRO_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="EspirroLimpo" component={EspirroLimpo} durationInFrames={ESPIRRO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Rosto" component={Rosto} durationInFrames={ROSTO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Palavra" component={Palavra} durationInFrames={PALAVRA_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="PalavraH" component={Palavra} durationInFrames={PALAVRA_FRAMES} fps={30} width={1920} height={1080} />

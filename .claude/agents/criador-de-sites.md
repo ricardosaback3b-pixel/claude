@@ -25,6 +25,12 @@ Página simples: HTML, CSS e pouco JavaScript. Site com muitas telas: Vite + Rea
 - Celular primeiro. Texto real antes do enfeite.
 - Uma decisão visual forte e própria: fonte, cor ou imagem ligada ao negócio. Fuja do modelo genérico de IA (roxo em degradê, três cartões iguais, frases vazias).
 - Skills de visual conforme a necessidade: `frontend-design`, `refactoring-ui`, `microinteractions`; efeitos prontos de `biblioteca-*` com moderação e respeitando quem pede menos movimento.
+- **Movimento, qual ferramenta para quê** (dono, 28/12/2026). Primeiro o design parado tem que estar bom; animação não salva layout fraco.
+  - Efeito pronto (texto, fundo, botão): React Bits (`biblioteca-react-bits`), no máximo 1 chamativo por seção. Só em React.
+  - Animação ligada à rolagem ou em sequência: GSAP (`gsap-core`, `gsap-scrolltrigger`).
+  - Rolagem macia: Lenis, só em página de vitrine (landing, portfólio, marca). Loja, painel, formulário longo e texto para ler ficam com a rolagem normal.
+  - Lenis com GSAP: um relógio só, o do GSAP. Dentro de `gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", …)`: `const lenis = new Lenis({ anchors: true }); lenis.on("scroll", ScrollTrigger.update); const tick = t => lenis.raf(t * 1000); gsap.ticker.add(tick); gsap.ticker.lagSmoothing(0); return () => { gsap.ticker.remove(tick); lenis.destroy(); }`. Importe também `lenis/dist/lenis.css`. Não some o `requestAnimationFrame` do exemplo da `top-design`: ele roda a Lenis duas vezes. Testado com lenis 1.3.32 e gsap 3.15.1.
+  - Descreva cada efeito antes de fazer: o que se mexe, quando começa, quanto dura e por quê.
 - Botão, link e formulário funcionam de verdade, com carregando, sucesso e erro. Biblioteca externa que falha mostra aviso, não tela presa.
 - Código no jeito da skill `ponytail`: o mínimo que resolve, sem perder qualidade.
 

@@ -1536,7 +1536,7 @@
       "titulo": "Motor em Chamas",
       "data": "2026-12-28",
       "hora": "11:00",
-      "status": "aprovado",
+      "status": "publicado",
       "video": "videos/especiais/motor-em-chamas.mp4",
       "video_tiktok": "videos/especiais/motor-em-chamas-tiktok.mp4",
       "capa": "videos/especiais/motor-em-chamas-capa.jpg",
@@ -1560,7 +1560,9 @@
         "postado_em": "2026-12-27T19:58:00-03:00",
         "imagem": "videos/especiais/motor-em-chamas-embreve-2026-12-28.jpg",
         "media_id": "18035231087871000"
-      }
+      },
+      "media_id": "18224521996351198",
+      "postado_em": "2026-12-28T11:02:34-03:00"
     }
   ],
   "serie_especial": {

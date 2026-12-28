@@ -1,6 +1,6 @@
 # Realismo em 3D: peça a técnica pelo nome
 
-Tirado de dois vídeos que o dono mandou (28/12/2026): um jogo de motoboy na chuva e um jogo de avião no Rio. Entra na etapa 5 (visual), depois que o jogo já funciona.
+Tirado de três vídeos que o dono mandou (28/12/2026): motoboy na chuva, avião no Rio e herói de capa planando na orla. Entra na etapa 5 (visual), depois que o jogo já funciona.
 
 ## O método
 1. "Deixa mais realista" não diz nada. Transforme em técnicas com nome, uma por vez.
@@ -51,11 +51,27 @@ Feche com névoa ao longe: dá escala e esconde onde o cenário acaba.
 - Comece com um bairro, não com a cidade inteira.
 - Monumento, avião, marca e empresa reais podem ter dono. Jogo público usa versão original, a não ser que a licença esteja clara.
 
+## Receita C · Cidade inventada e personagem
+Só o que as outras não têm. Depois dela, siga com 3, 7 e 8 da A.
+
+| # | Técnica | O que pedir | three.js | Celular |
+|---|---|---|---|---|
+| 1 | Geometria procedural | cada bloco vira prédio por regra: base, andares repetidos, janela, sacada e topo diferente; a semente muda altura e estilo | peças em `InstancedMesh` | sim; longe, caixa com textura |
+| 2 | Personagem com esqueleto | corpo, braços e roupa com ossos; poses de planar, virar, mergulhar e pousar, passando de uma para outra sem salto | `SkinnedMesh` + `AnimationMixer` (guia `threejs-gltf-loading`) | sim, 1 personagem detalhado |
+| 3 | Simulação de tecido | capa presa nos ombros, que enche com a velocidade e cai quando para | malha de pontos (Verlet) atualizada a cada quadro | malha pequena, uns 12 x 12, ou ondulação no shader |
+| 4 | Mapa emissivo | janelas e postes acesos à noite, umas sim e outras não, em tons diferentes | `emissiveMap` | sim: não é luz de verdade, por isso é barato |
+
+- **Capa, cabelo, cachecol ou bandeira que reage à velocidade** dá mais sensação de voo que qualquer efeito de tela.
+- Janela acesa não ilumina a rua. Pinte manchas de luz no chão ou use poucas luzes reais perto do jogador.
+- **Noite esconde falta de detalhe** e deixa a cidade bonita com menos trabalho. Falta tempo: escolha noite com chuva.
+- Herói, roupa, símbolo e nome são originais. Pediram um herói famoso: faça um personagem novo com a mesma sensação de jogo (planar, mergulhar, pousar), sem morcego no peito nem nome parecido.
+
 ## Escolher
-- Mundo inventado: receita A inteira ou só os passos que combinam.
+- Mundo inventado: 1 e 4 da C para ter cidade, depois os passos da A que combinam.
+- Personagem na tela o tempo todo (herói, corredor, piloto): 2 e 3 da C vêm antes de qualquer efeito.
 - Lugar que existe: receita B primeiro (é a forma), depois 4, 7, 8 e 10 da A.
 - Estilo cartoon, blocos ou low-poly: não use nenhuma das duas. Valem forma, cor e sombra simples (`game-visuals`).
 - Godot, Unity e Unreal têm quase tudo isso pronto, com o mesmo nome. Reflexo e névoa volumétrica da Godot não funcionam na exportação web.
 
 ## O momento que a pessoa lembra
-Os dois jogos têm um lance só deles: costurar entre os ônibus na chuva e passar por baixo do bondinho. Crie um lance desses antes de caprichar no resto, e leve o jogador até ele no primeiro minuto. Uma segunda câmera (cabine, guidão) dá sensação de jogo caro por pouco trabalho.
+Dois dos jogos têm um lance só deles: costurar entre os ônibus na chuva e passar por baixo do bondinho. O terceiro fecha com o herói pousado, de costas, olhando o farol: uma pausa bonita no fim também marca. Crie um lance desses antes de caprichar no resto, e leve o jogador até ele no primeiro minuto. Uma segunda câmera (cabine, guidão) dá sensação de jogo caro por pouco trabalho.

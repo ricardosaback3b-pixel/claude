@@ -7,3 +7,5 @@
 - 28/12 16:40 · capista · videos/teo3d/espirro-que-troca-capa.jpg + -legenda.txt · nota que deu ao vídeo 7/10 · sem volta · leves: rosto do Téo em corpo verde 20–21 s, vó não aparece 35–37 s, Caio fora do volante 2–3 s, POF encosta no contador 21,5/44 s
 - 28/12 16:50 · revisor · REPROVADO: equipe 6/10, viral 8/10, predictor 70 · pele do Téo muda entre planos (40–41 s, 52,3–52,9 s, 56–64 s; ficha #b9774f) · volta 1 → produtor-3d (só esses planos + remux). Não voltam: 'Volta, Téo' 36,5 s (leve); 'Manda pra quem' fica (pedido fixo da tarefa); sem -tiktok hoje (creditos.json: 28/12 sem TikTok)
 - 28/12 17:15 · produtor-3d · volta 1 feita: pele do Téo fixa (flatSkin opcional no Scene.tsx), re-render 8–67 s, pele 182,113,75 em 16 planos, remux -14,2, limpeza 0; quadro limpo refeito → capa volta ao capista
+- 28/12 17:35 · capista · capa refeita com o quadro novo (pele 184,119,79)
+- 28/12 17:40 · revisor · APROVADO na volta 1: equipe 8/10, viral 8/10, predictor 70 · leves: 'Volta, Téo' 36,5 s; Téo entra só em ~7 s · episódio aprovado em 3d/estado3d.json

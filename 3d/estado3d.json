@@ -849,7 +849,7 @@
       "titulo": "Nessa cidade, todo espirro te troca de lugar",
       "data": "2026-12-28",
       "modelo": "1",
-      "status": "produzido",
+      "status": "aprovado",
       "video": "videos/teo3d/espirro-que-troca.mp4",
       "quadro_limpo": "videos/teo3d/espirro-que-troca-limpo.png",
       "composicao": "Espirro (src/eps/Espirro.tsx; quadro limpo: EspirroLimpo)",
@@ -858,7 +858,31 @@
       "nota_som": 8,
       "quadros_piscando_consertados": true,
       "limpar_proteger": "0.32-0.82,29.89-30.39,31.23-31.73,32.40-32.90,41.48-41.98,53.21-53.71,33.76-36.56,44.70-46.30",
-      "volta_1": "pele do Téo fixa #b9774f (TEO_F flatSkin); 8–65 s re-renderizados; pele medida 182,113,75 em 16 planos"
+      "volta_1": "pele do Téo fixa #b9774f (TEO_F flatSkin); 8–65 s re-renderizados; pele medida 182,113,75 em 16 planos",
+      "capa": "videos/teo3d/espirro-que-troca-capa.jpg",
+      "legenda": "Nessa cidade, todo espirro te troca de lugar com a última pessoa em quem você encostou. 🤧\nManda pra quem espirra e nem pede desculpa.\n\n#historiacurta #animacao3d #nessacidade",
+      "gancho": "Nessa cidade, todo espirro te troca de lugar.",
+      "gancho_voz": "Piper Téo (ElevenLabs recusou: fila grátis ocupada, sem cobrança)",
+      "viral_predictor": 70,
+      "qc": {
+        "referencias_ok": true,
+        "nota_viral": 8,
+        "estilo_ok": true,
+        "imagem": "ok; pele do Téo fixa 182,113,75 em todos os planos (volta 1), capa 184,119,79; 2 quadros de passagem pelo preto em 65,0 s antes do cartão final",
+        "personagens": "ok, 1 boca e 2 olhos; Lili e vó Zezé em versão Char (modelo 1) novas",
+        "vozes": "batem com o roteiro; 'Volta, Téo' 36,5 s pouco claro (leve)",
+        "narracao": "ok, 67,0 s, -14,1 LUFS",
+        "musica": "piano do dono conforme regra (abertura 2,5 s/14 dB, -44 depois)",
+        "quadros_piscando_consertados": true,
+        "problemas": [
+          "leve: 'Volta, Téo' 36,5 s",
+          "leve: Téo só aparece a partir de ~7 s (abre com o Caio)"
+        ],
+        "nota_equipe": 8,
+        "viral_predictor": 70,
+        "volta_1": "pele do Téo mudava de cor entre planos (40–64 s) e capa"
+      },
+      "skills": "video-making, remotion-best-practices"
     }
   ],
   "vozes": {

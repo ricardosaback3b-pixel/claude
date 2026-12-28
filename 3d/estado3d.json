@@ -800,7 +800,7 @@
       "titulo": "Nessa cidade, ninguém enxerga as cores",
       "data": "2026-12-27",
       "modelo": "2",
-      "status": "aprovado",
+      "status": "publicado",
       "video": "videos/teo3d/cidade-sem-cor.mp4",
       "capa": "videos/teo3d/cidade-sem-cor-capa.jpg",
       "legenda": "Nessa cidade, ninguém enxerga as cores 🎨\nVocê abria o pote sozinho ou chamava a rua toda? 🫙\n#historiacurta #animacao3d #nessacidade",
@@ -823,7 +823,9 @@
         "nota_equipe": 8,
         "viral_predictor": 74,
         "volta_1": "pele do Téo 56–61 s, placa GUARDIÕESES, capa com Téo escuro"
-      }
+      },
+      "media_id": "18122589917105470",
+      "publicado_em": "2026-12-27T21:55-03:00"
     }
   ],
   "vozes": {

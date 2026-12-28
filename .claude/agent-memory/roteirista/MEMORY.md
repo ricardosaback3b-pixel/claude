@@ -19,8 +19,9 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 
 ## Lições
 - 14/12/2026 · "A nota decide o vagão": o dono não entendeu que nota era. → Escrever a palavra inteira e dizer quando a regra muda.
-- 20/12/2026 · Explicação antes do problema atrasou o gancho. → Problema pessoal até 6 s; enchimento, nunca antes.
+- 20/12/2026 · Explicação antes do problema atrasou o gancho; 28/12 o exemplo do morador antes do problema o empurrou para ~12 s. → Problema pessoal até 6 s (~19 palavras); enchimento e morador, nunca antes. (n=2)
 - 22/12/2026 · "Menos um fio" não deixava claro se era bom ou ruim. → Dizer o resultado na fala: "Errei, perdi um fio".
 - 22/12/2026 · "Pra sempre" que se desfaz com uma frase vira furo. → Atribuir a crença a alguém, mas sem citar objeto que ainda não apareceu: "a placa diz" confundiu o revisor; "pra sempre, dizem" resolve.
 - 22/12/2026 · No exemplo do morador, só se entendeu na frase seguinte que a corda dele tinha arrebentado. → Dizer a consequência na mesma frase do exemplo.
 - 22/12/2026 · Parte final 2D: "fecho + Fim. + convite" não cabe em 12 palavras e gasta 2 das 22 cenas. → Reservar as 2 últimas cenas desde o começo; o fecho repete uma fala da Parte 1.
+- 28/12/2026 · Regra de troca vai e volta: com 3 espirros seguidos, o Téo terminava no lugar errado para a virada (cada troca inverte). → Antes de escrever, contar as trocas até a cena final.

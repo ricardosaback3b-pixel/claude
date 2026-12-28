@@ -21,7 +21,7 @@ description: "Use ao criar, melhorar, consertar ou testar um jogo (navegador, ce
 | 2. Regra do jogo | o guia do gênero (abaixo) | está escrito o que faz, como ganha, como perde e por que joga de novo |
 | 3. Versão mínima | o guia da tecnologia + `input-systems` se o controle for mais que um toque | dá para ganhar, perder e recomeçar no celular |
 | 4. Ficar gostoso | `game-feel`; depois `level-design` se tiver fases | cada ação tem resposta na tela e o erro parece justo |
-| 5. Visual e som | `game-visuals`; `create-game-assets` só para criar arquivos de arte; `audio-design` para som | tudo parece do mesmo jogo |
+| 5. Visual e som | `game-visuals`; `create-game-assets` só para criar arquivos de arte; `audio-design` para som. 3D realista: `realismo.md` primeiro | tudo parece do mesmo jogo |
 | 6. Melhorar jogando | `game-loop`, no esforço **Quick Play** | até 3 rodadas, ou antes se não houver o que melhorar |
 | 7. Testar e entregar | `web-game-playtest` | jogou do começo ao fim em 390 px com toque, sem erro no console. Em Unity, Unreal e Roblox, o teste é no editor (`motores.md`) |
 
@@ -61,6 +61,7 @@ O padrão é jogo de navegador, que abre por link no celular. **Pediu Godot, Uni
 | salvar progresso ou recorde | `save-systems` |
 | fase chata ou injusta | `level-design` |
 | jogo feio ou sem unidade | `game-visuals` |
+| "deixa mais realista", 3D com cara de maquete | `realismo.md` (na pasta desta skill) |
 
 ## Quando o guia e as regras da pessoa brigam
 Valem as regras da pessoa:

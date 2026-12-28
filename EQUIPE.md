@@ -95,6 +95,7 @@ Todo jogo usa a skill `fazer-jogo` (cópia em `skills/fazer-jogo/`). Ela tem 73 
 | Voltou com defeito | criador-de-sites | tabela "Problema → guia" da `fazer-jogo` |
 
 - **Motor:** o dono disse qual, use esse; não disse, navegador. Godot, Unity, Unreal ou Roblox: leia a seção dele em `skills/fazer-jogo/motores.md`. Godot dá para fazer e testar inteiro na nuvem. Unity, Unreal e Roblox precisam do editor no computador do dono: avise antes de começar e chame de "não testado" o que não rodou no editor.
+- **3D realista:** receita em `skills/fazer-jogo/realismo.md`, uma técnica por vez, com foto antes e depois. Só depois que o jogo funciona. O auditor confere se roda liso no celular.
 - Guia se abre ANTES de fazer a parte, no máximo 2 por etapa; nunca todos.
 - Mais de 3 rodadas, só se o dono pedir. As rodadas são do criador, antes da entrega; as voltas da seção 4 são do auditor, depois.
 - Não vale para vídeo: "Minecraft" e "low-poly" do canal continuam nas skills de vídeo.

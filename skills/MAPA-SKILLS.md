@@ -93,6 +93,7 @@ Personagens dos kits novos (`historias-3d-curtas`, `cartoon-3d-short`, `lemo-opu
 
 ## Jogos
 - Jogo novo, melhoria, conserto ou teste: `fazer-jogo` (`skills/fazer-jogo/SKILL.md`), junto com `chefe-de-equipe`, `el-gato` e `ponytail`. Quando consultar cada guia: `EQUIPE.md`, seção 3d. (dono, 28/12/2026)
+- Godot, Unity, Unreal e Roblox: seção do motor em `skills/fazer-jogo/motores.md`. (dono, 28/12/2026)
 - Abra só o guia da etapa em `skills/fazer-jogo/guias/<nome>/GUIA.md`, antes de programar, no máximo 2 por etapa.
 
 ## Skills que NÃO entram na fábrica de vídeos (e por quê)

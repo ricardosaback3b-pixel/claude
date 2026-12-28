@@ -1,6 +1,6 @@
 ---
 name: fazer-jogo
-description: "Use ao criar, melhorar, consertar ou testar um jogo (navegador, celular, 2D, 3D): diz qual dos 30 guias técnicos abrir em cada etapa. Junto com el-gato e chefe-de-equipe. Não use para site, vídeo ou app comum."
+description: "Use ao criar, melhorar, consertar ou testar um jogo (navegador, celular, 2D, 3D, Godot, Unity, Unreal, Roblox): diz qual dos 73 guias técnicos abrir em cada etapa. Junto com el-gato e chefe-de-equipe. Não use para site, vídeo ou app comum."
 ---
 
 # Fazer jogo
@@ -23,18 +23,16 @@ description: "Use ao criar, melhorar, consertar ou testar um jogo (navegador, ce
 | 4. Ficar gostoso | `game-feel`; depois `level-design` se tiver fases | cada ação tem resposta na tela e o erro parece justo |
 | 5. Visual e som | `game-visuals`; `create-game-assets` só para criar arquivos de arte; `audio-design` para som | tudo parece do mesmo jogo |
 | 6. Melhorar jogando | `game-loop`, no esforço **Quick Play** | até 3 rodadas, ou antes se não houver o que melhorar |
-| 7. Testar e entregar | `web-game-playtest` | jogou do começo ao fim em 390 px com toque, sem erro no console |
+| 7. Testar e entregar | `web-game-playtest` | jogou do começo ao fim em 390 px com toque, sem erro no console. Em Unity, Unreal e Roblox, o teste é no editor (`motores.md`) |
 
 ## Tecnologia
-O padrão é jogo de navegador, que abre por link no celular.
+O padrão é jogo de navegador, que abre por link no celular. **Pediu Godot, Unity, Unreal ou Roblox, ou o projeto já é de um deles:** leia só a seção desse motor em `motores.md`; as etapas acima continuam iguais, trocando o guia da tecnologia pelo do motor.
 
 | Jogo | Usar | Guia |
 |---|---|---|
 | Simples (um toque, quebra-cabeça, cartas) | um arquivo HTML com Canvas | nenhum |
 | 2D com fases, inimigos e física | Phaser | `phaser-core`; colisão e pulo: `phaser-arcade-physics` |
 | 3D | three.js | `threejs-scene-setup`; luz e material: `threejs-materials-lighting`; modelo pronto: `threejs-gltf-loading` |
-
-Projeto que já existe continua no motor e na versão dele.
 
 ## Gênero
 | Jogo de | Guia |
@@ -71,7 +69,7 @@ Valem as regras da pessoa:
 - Se houver `EQUIPE.md`, quem faz, quem julga e a nota são os de lá.
 
 ## Fora daqui
-Godot, Unity, Unreal, Roblox e outros motores não vieram: o jogo só abre depois de instalar ou exportar. Se a pessoa pedir um deles, pegue só aquele guia em github.com/gamedev-skills/awesome-gamedev-agent-skills, com o SkillSpector antes.
+Bevy, Defold, LÖVE, pygame e Ebitengine não vieram. Se a pessoa pedir um deles, pegue só aquele guia em github.com/gamedev-skills/awesome-gamedev-agent-skills, com o SkillSpector antes.
 
 ## Origem
-Guias copiados sem mudança no texto (só `SKILL.md` virou `GUIA.md`) de gamedev-skills/awesome-gamedev-agent-skills, commit 07bce98, licença Apache 2.0 (`LICENSE` e `NOTICE`). SkillSpector em 28/12/2026: nenhum código malicioso.
+Guias copiados sem mudança no texto (só `SKILL.md` virou `GUIA.md` e saíram os `agents/openai.yaml`) de gamedev-skills/awesome-gamedev-agent-skills, commit 07bce98, licença Apache 2.0 (`LICENSE` e `NOTICE`). SkillSpector em 28/12/2026: nenhum código malicioso.

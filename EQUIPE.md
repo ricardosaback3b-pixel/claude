@@ -84,16 +84,17 @@ As skills `el-gato` e `chefe-de-equipe` valem para jogo, site, app e tarefa comp
 - **"modo El Gato":** o dono escreve isso quando o resultado está ruim. O diretor diz em uma frase o que errou, relê o pedido, devolve à vaga que errou pedindo um caminho DIFERENTE, e o juiz confere de novo.
 
 ## 3d. Jogo: quando consultar e qual skill usar (dono, 28/12/2026)
-Todo jogo usa a skill `fazer-jogo` (cópia em `skills/fazer-jogo/`). Ela tem 30 guias técnicos e as tabelas que dizem qual abrir por etapa, gênero e problema.
+Todo jogo usa a skill `fazer-jogo` (cópia em `skills/fazer-jogo/`). Ela tem 73 guias técnicos e as tabelas que dizem qual abrir por etapa, gênero e problema. Serve para navegador, Godot, Unity, Unreal e Roblox.
 
 | Momento | Quem | Consulta |
 |---|---|---|
 | Ideias | criador-de-sites | `el-gato`, nenhum guia |
 | Antes de programar cada parte | criador-de-sites | `fazer-jogo` → 1 guia da técnica e, se faltar, 1 do gênero |
 | Jogo já funciona | criador-de-sites | guia `game-loop`, no máximo 3 rodadas (Quick Play) |
-| Julgar | auditor-de-sites | guia `web-game-playtest`, só depois de jogar sem ler nada |
+| Julgar | auditor-de-sites | guia `web-game-playtest`, só depois de jogar sem ler nada (Unity, Unreal e Roblox: o teste do editor) |
 | Voltou com defeito | criador-de-sites | tabela "Problema → guia" da `fazer-jogo` |
 
+- **Motor:** o dono disse qual, use esse; não disse, navegador. Godot, Unity, Unreal ou Roblox: leia a seção dele em `skills/fazer-jogo/motores.md`. Godot dá para fazer e testar inteiro na nuvem. Unity, Unreal e Roblox precisam do editor no computador do dono: avise antes de começar e chame de "não testado" o que não rodou no editor.
 - Guia se abre ANTES de fazer a parte, no máximo 2 por etapa; nunca todos.
 - Mais de 3 rodadas, só se o dono pedir. As rodadas são do criador, antes da entrega; as voltas da seção 4 são do auditor, depois.
 - Não vale para vídeo: "Minecraft" e "low-poly" do canal continuam nas skills de vídeo.

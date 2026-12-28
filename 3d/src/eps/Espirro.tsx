@@ -343,6 +343,7 @@ const Confetti: React.FC<{ p: [number, number, number]; lt: number; n?: number; 
 
 // ================= ESPIRRO: elenco (Modelo 1) =================
 type V = [number, number, number];
+const TEO_F: Look = { ...TEO, flatSkin: true }; // pele fixa #b9774f em toda luz (volta 1 do revisor)
 const LILI: Look = { skin: "#b9774f", shirt: "#e86a9a", pants: "#e86a9a", hair: "#2b1a12", kind: "npc", style: "bun", lash: true, skirt: "#f8d0e0", shoes: "#f8d0e0" };
 const ZEZE: Look = { skin: "#e3b48f", shirt: "#8a6ab8", pants: "#5a4a6a", hair: "#e4e4ea", kind: "npc", style: "bun", lash: true, apron: "#d8c8a8", redNose: "#e0444a", shoes: "#f4a6c0" };
 const ZEZE_M: Look = { ...ZEZE, scarf: "#e85d3a" };
@@ -1036,7 +1037,7 @@ function shotAt(t: number, m: number, f: number): Shot {
   const teatro = (extra?: Partial<React.ComponentProps<typeof Teatro>>) => <Teatro t={t} {...extra} />;
   const teoSeat = (o: Partial<React.ComponentProps<typeof Char>> = {}, lean = 0) => (
     <Lean p={TS} lean={-lean}>
-      <P look={TEO} pos={[0, 0, 0]} sit={1} rotY={Math.PI} expr="smile" {...o} />
+      <P look={TEO_F} pos={[0, 0, 0]} sit={1} rotY={Math.PI} expr="smile" {...o} />
     </Lean>
   );
   const voSeat = (o: Partial<React.ComponentProps<typeof Char>> = {}) => <P look={ZEZE} pos={TS} sit={1} rotY={Math.PI} expr="shocked" {...o} />;
@@ -1045,7 +1046,7 @@ function shotAt(t: number, m: number, f: number): Shot {
   const teoSofa = (o: Partial<React.ComponentProps<typeof Char>> = {}, lean = 0, manta = true) => (
     <>
       <Lean p={SOF_T} lean={lean}>
-        <P look={TEO} pos={[0, 0, 0]} sit={1} rotY={0.15} expr="shocked" {...o} />
+        <P look={TEO_F} pos={[0, 0, 0]} sit={1} rotY={0.15} expr="shocked" {...o} />
       </Lean>
       {manta && <MantaHead pos={[SOF_T[0], SOF_T[1], SOF_T[2]]} rotY={0.15} />}
     </>
@@ -1192,7 +1193,7 @@ function shotAt(t: number, m: number, f: number): Shot {
       <>
         {town()}
         <P look={ZEZE_M} pos={VD} rotY={1.2} expr="happy" armR={-1.5} armL={-1.5} />
-        <P look={TEO} pos={[TD[0], 0.15 + Math.abs(Math.sin(t * 5)) * 0.25, TD[2]]} rotY={-1.4} expr="happy" armR={-1.4} armL={-1.4} />
+        <P look={TEO_F} pos={[TD[0], 0.15 + Math.abs(Math.sin(t * 5)) * 0.25, TD[2]]} rotY={-1.4} expr="happy" armR={-1.4} armL={-1.4} />
         <Bolo p={[-4.9, 0, -4.0]} s={0.9} />
         <IBox size={[0.9, 0.9, 0.9]} color="#a8703c" position={[-4.9, -0.45, -4.0]} ink={0.03} />
       </>
@@ -1207,7 +1208,7 @@ function shotAt(t: number, m: number, f: number): Shot {
       <>
         {town()}
         <P look={ZEZE_M} pos={VD} rotY={0.9} expr="happy" armR={-1.5} armL={-1.5} />
-        <P look={TEO} pos={[TD[0], 0.3, TD[2]]} rotY={-1.4} expr="happy" armR={-1.4} armL={-1.4} />
+        <P look={TEO_F} pos={[TD[0], 0.3, TD[2]]} rotY={-1.4} expr="happy" armR={-1.4} armL={-1.4} />
         <Tag p={[VD[0] + 0.4, 4.35 + Math.sin(t * 8) * 0.05, VD[2] + 0.6]} lines={["ÚLTIMO TOQUE ▼"]} bg="#ff5fb0" s={[1.8, 0.42]} rot={[0, 0.7, 0]} />
       </>
     ),

@@ -857,7 +857,8 @@
       "planos": 58,
       "nota_som": 8,
       "quadros_piscando_consertados": true,
-      "limpar_proteger": "0.32-0.82,29.89-30.39,31.23-31.73,32.40-32.90,41.48-41.98,53.21-53.71,33.76-36.56,44.70-46.30"
+      "limpar_proteger": "0.32-0.82,29.89-30.39,31.23-31.73,32.40-32.90,41.48-41.98,53.21-53.71,33.76-36.56,44.70-46.30",
+      "volta_1": "pele do Téo fixa #b9774f (TEO_F flatSkin); 8–65 s re-renderizados; pele medida 182,113,75 em 16 planos"
     }
   ],
   "vozes": {

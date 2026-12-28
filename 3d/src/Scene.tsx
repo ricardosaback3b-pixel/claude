@@ -20,6 +20,11 @@ export const toon = (color: string, emissive = "#000000") => {
   if (!matCache.has(k)) matCache.set(k, new THREE.MeshToonMaterial({ color, gradientMap: gradient(), emissive }));
   return matCache.get(k)!;
 };
+const flatCache = new Map<string, THREE.Material>();
+const flat = (color: string) => {
+  if (!flatCache.has(color)) flatCache.set(color, new THREE.MeshBasicMaterial({ color, toneMapped: false }));
+  return flatCache.get(color)!;
+};
 const inkMat = new THREE.MeshBasicMaterial({ color: "#120a10", side: THREE.BackSide });
 const geoCache = new Map<string, THREE.BufferGeometry>();
 const rbox = (w: number, h: number, d: number, r = 0.08) => {
@@ -105,6 +110,7 @@ export type Look = {
   skirt?: string;
   scarf?: string;
   redNose?: string;
+  flatSkin?: boolean;
 };
 export const TEO: Look = { skin: "#b9774f", shirt: "#f2b632", pants: "#2f4f8f", hair: "#2b1a12", kind: "teo" };
 export const BENTO: Look = { skin: "#e0ae86", shirt: "#7a4b2a", pants: "#4b4b55", hair: "#d9d9d9", kind: "bento" };
@@ -133,7 +139,7 @@ export const Char: React.FC<{
 }> = ({ look, pos, rotY = 0, expr = "neutral", mouth = 0, sweat, walk = null, armR = 0, armL = 0, silhouette, bob = 0, blank, erase = 0, tears, badge, scale = 1, sit = 0, nose = 0, noseWob = 0 }) => {
   const sw = walk === null ? 0 : Math.sin(walk) * 0.6;
   const yb = (walk === null ? 0 : Math.abs(Math.sin(walk)) * 0.06) + bob;
-  const m = (c: string) => (silhouette ? toon("#05060a") : undefined) ?? toon(c);
+  const m = (c: string) => (silhouette ? toon("#05060a") : undefined) ?? (look.flatSkin && c === look.skin ? flat(c) : toon(c));
   const q = (v: number) => Math.round(v * 4) / 4;
   const face = faceTex(look.kind + (look.lash ? "L" : ""), expr, { mustache: look.kind === "bento" || look.mustache, sweat, mouthOpen: q(mouth), old: look.kind === "bento", tears, lash: look.lash });
   const B = (p: Omit<React.ComponentProps<typeof IBox>, "mat"> & { c: string }) => <IBox {...p} color={p.c} mat={m(p.c)} />;

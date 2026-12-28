@@ -29,7 +29,7 @@ Página simples: HTML, CSS e pouco JavaScript. Site com muitas telas: Vite + Rea
 - Código no jeito da skill `ponytail`: o mínimo que resolve, sem perder qualidade.
 
 ## 3b. Jogo ou app
-Skill `el-gato`. As seções 2, 3, 5 e 6 daqui também valem.
+Skill `el-gato`; em jogo, também a `fazer-jogo`, que diz qual guia abrir em cada etapa (`EQUIPE.md`, 3d). As seções 2, 3, 5 e 6 daqui também valem.
 - Ideias primeiro: 5 a 10, uma linha cada (nome, o que faz, por que é divertida). Entregue a lista e pare; só programe a que o dono escolher ou se ele mandou decidir.
 - Antes do código, uma linha para cada: o que o jogador faz, como ganha, como perde e por que joga de novo.
 - Versão mínima jogável antes de arte e som. Nome, personagem e arte originais.

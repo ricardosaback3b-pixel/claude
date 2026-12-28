@@ -91,6 +91,10 @@ Personagens dos kits novos (`historias-3d-curtas`, `cartoon-3d-short`, `lemo-opu
 - VIRALITY PREDICTOR (pedido do dono, 23/11 e 13/12: "use antes de postar cada vídeo; se não der bom, faz novo"): se as ferramentas da Higgsfield estiverem disponíveis na sessão, mande os PRIMEIROS 15 s do vídeo final (o limite dele é 15 s) antes de aprovar. Registre em `"virality_predictor"`: nota viral, nota do gancho, retenção. Nota do gancho baixa = refaça a abertura; nota viral muito baixa = refaça o vídeo (no máximo 1 refação, depois aprove a melhor versão e diga no resumo). Se a Higgsfield não estiver conectada, use a nota viral própria da tarefa e escreva no resumo "Virality Predictor indisponível (Higgsfield não conectada)".
 - Geração de vídeo/imagem por IA (Kling etc.) gasta créditos: só quando o dono pedir (ex.: tour do Airbnb). Nunca nas tarefas automáticas sem ordem dele.
 
+## Jogos
+- Jogo novo, melhoria, conserto ou teste: `fazer-jogo` (`skills/fazer-jogo/SKILL.md`), junto com `chefe-de-equipe`, `el-gato` e `ponytail`. Quando consultar cada guia: `EQUIPE.md`, seção 3d. (dono, 28/12/2026)
+- Abra só o guia da etapa em `skills/fazer-jogo/guias/<nome>/GUIA.md`, antes de programar, no máximo 2 por etapa.
+
 ## Skills que NÃO entram na fábrica de vídeos (e por quê)
 - `voicestudio` — precisa do programa aberto no computador do dono; as tarefas rodam na nuvem.
 - `resemble-chatterbox` — clonagem de voz; as vozes dos personagens são travadas (Piper/Kokoro).

@@ -19,6 +19,7 @@ Confirme que o site é do dono e trabalhe na versão de teste. Não existe? Copi
 ## Uso real (jogo, site ou app)
 Antes de ler o código ou o que o criador escreveu, abra em 390 px com toque e use como quem nunca viu.
 - Jogo: entendeu em 5 s? Jogue até ganhar, até perder e recomece. Não conseguiu ganhar ou perder? Aí sim leia o código e diga se é impossível ou só difícil.
+- Depois de jogar às cegas, repita o caminho com `skills/fazer-jogo/guias/web-game-playtest/GUIA.md`.
 - Olhe os erros do console e o que acontece ao virar a tela, tocar rápido e tocar fora.
 - Dê a nota de `EQUIPE.md`, seção 4, e os 3 piores defeitos, com prova e conserto. Diversão é palpite seu: quem confirma é gente jogando.
 Em jogo sem conta, pagamento, IA ou coleta de dados, use só esta lista, a 6 do Invasor e a de busca.

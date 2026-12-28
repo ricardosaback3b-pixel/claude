@@ -49,6 +49,7 @@ MAPA = [
  *[('skills/MAPA-SKILLS.md', x, {'diretor'}, TODOS) for x in ('Conto ·', 'Téo 3D', 'Téo Explica ·', 'Vlog do', 'Fechamento', 'Pesquisa')],
  ('skills/MAPA-SKILLS.md', 'Por tipo', {est, p2, p3}, TODOS),
  ('skills/MAPA-SKILLS.md', 'Higgsfield', {rev}, TODOS), ('skills/MAPA-SKILLS.md', 'Skills que NÃO', {'diretor', 'espiao'}, TODOS),
+ ('skills/MAPA-SKILLS.md', 'Jogos', {'diretor', 'criador-de-sites', 'auditor-de-sites'}, set()),
  ('skills/viral-predictor/APRENDIZADOS.md', '', {rev}, TODOS), ('skills/viral-predictor/APRENDIZADOS.md', 'Erros que', {rot, p3, p2, rev}, TODOS), ('skills/viral-predictor/APRENDIZADOS.md', 'O que deu nota alta', {rot, est, rev}, TODOS),
  ('skills/viral-predictor/APRENDIZADOS.md', 'Calibração', {rev, ana, est}, TODOS), ('skills/viral-predictor/APRENDIZADOS.md', 'Registro', {ana}, TODOS),
  ('pesquisa/ACHADOS.md', '', {'espiao', est, rot}, TODOS), ('pesquisa/ACHADOS.md', 'Ganchos', {'espiao', est, rot}, TODOS), ('pesquisa/ACHADOS.md', 'Téo 3D', {'espiao', est, rot}, D3),

@@ -11,7 +11,9 @@
    "data": "2026-12-27",
    "horario": "11:52",
    "ficha": "fabrica/2026-12-27/1152.json",
-   "status": "planejada"
+   "status": "publicada",
+   "media_id": "18018298427767119",
+   "publicado_em": "2026-12-27T11:52-03:00"
   }
  ],
  "personagens": {

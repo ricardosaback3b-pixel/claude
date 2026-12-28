@@ -4,7 +4,7 @@
  "tipo": "unica",
  "subtipo": "civilizacao",
  "genero": "civilização de uma parte só (entender/fugir), mistério leve e engraçado com final feliz",
- "status": "planejada",
+ "status": "publicada",
  "estilo": "cartela",
  "narrador": "MALU",
  "biblia": "Civilização de uma parte só (regra do dono 11/12). REGRA: nessa cidade-ilha a única ponte (levadiça, 1902) só desce com a badalada da meia-noite do relógio da praça; o relógio parou às 3h15 de 1986 e a ponte nunca mais desceu. A cidade se vira: pizza pela tirolesa (máx. 5 kg), cartas de estilingue. FURO ÓBVIO (por que ninguém sobe e conserta o relógio?) respondido em ~6–9 s: a torre está interditada e 'geme' toda noite (CRUUU), todos acham que é assombrada. Malu (menina, laço vermelho) quer abraçar pela 1ª vez a Vó Dita, que saiu pra uma feira no dia em que o relógio parou e faz 80 anos à meia-noite, do outro lado. SAÍDA ÓBVIA FALHA: tirolesa (41 kg num cesto de 5 kg: o cesto desce até o chão no 1º metro). VIRADA: o relojoeiro Seu Ademar (87) explica: não é fantasma, é pombo; o diário da torre (1902) diz que a badalada puxa a corrente da ponte e a engrenagem precisa de limpeza todo mês; em 86 ele quebrou o joelho e ninguém mais limpou. FINAL FELIZ: Malu sobe os 112 degraus, acha o ninho (40 anos de gravetos), muda os 3 pombos para uma caixinha na janela, o relógio volta (23:59), DOOONG à meia-noite, a ponte desce, a cidade inteira atravessa, bolo de 80 velas, 1º abraço ('Você tem o meu nariz'). Frase final: 'Nessa cidade, a ponte desce à meia-noite. Agora, toda meia-noite.'",
@@ -79,7 +79,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "produzida",
+   "status": "publicada",
    "ficha": "fabrica/2026-12-27/1752.json",
    "resumo": "Malu vive na cidade onde a ponte só desce na badalada da meia-noite de um relógio parado desde 1986; descobre que o 'fantasma' da torre é um ninho de pombo na engrenagem, conserta e abraça a vó do outro lado.",
    "script": {
@@ -888,7 +888,9 @@
      }
     ],
     "etiquetas_fixas": true
-   }
+   },
+   "media_id": "18136870747684723",
+   "publicado_em": "2026-12-27T17:55-03:00"
   }
  ]
 }

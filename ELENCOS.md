@@ -7,7 +7,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Júlia** (JULIA): desenho `andar_medica`, voz `kokoro:mix:pf_dora*0.85+pm_alex*0.15` pitch 1.0 speed 1.0
 - **Seu Tonho** (TONHO): desenho `andar_pai`, voz `piper:faber` pitch 0.97 speed 0.95
 
-## A Cidade do Relógio Parado (`a-cidade-do-relogio-parado`) — estilo `cartela`, planejada
+## A Cidade do Relógio Parado (`a-cidade-do-relogio-parado`) — estilo `cartela`, publicada
 - **Malu** (MALU): desenho `menina_laco_vermelho`, voz `kokoro:pf_dora` pitch 1.08 speed 1.04
 - **Seu Ademar** (ADEMAR): desenho `professor`, voz `kokoro:pm_santa` pitch 0.92 speed 0.9
 - **Vó Dita** (DITA): desenho `vovozinha`, voz `kokoro:pf_dora` pitch 0.93 speed 0.9

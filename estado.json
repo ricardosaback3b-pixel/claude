@@ -360,6 +360,22 @@
    "media_id": "17927590086459097",
    "tipo": "e_se",
    "obs": "teste: 1ª fala em afirmação; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-27T11:52:00-03:00",
+   "slug": "a-virada-do-pipoca",
+   "parte": 1,
+   "media_id": "18018298427767119",
+   "tipo": "especial",
+   "obs": "low-poly sem o Téo; story 18031085921937990; registrado pelo Fechamento"
+  },
+  {
+   "quando": "2026-12-27T17:55:00-03:00",
+   "slug": "a-cidade-do-relogio-parado",
+   "parte": 1,
+   "media_id": "18136870747684723",
+   "tipo": "civilizacao",
+   "obs": "registrado pelo Fechamento"
   }
  ],
  "ultimo_estilo": "cartela",

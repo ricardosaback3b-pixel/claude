@@ -47,7 +47,7 @@ Feche com névoa ao longe: dá escala e esconde onde o cenário acaba.
 | Altura das copas no mundo | mapa global de copas de 1 m |
 
 - Confira a licença de cada camada antes de usar e escreva o crédito na tela de créditos. OpenStreetMap e Overture (prédios) são ODbL: crédito obrigatório. Nunca copie imagem do Google Maps ou do Google Earth.
-- A nuvem pode não alcançar esses sites. Não baixou: peça o arquivo ao dono, com o link e o nome da camada. Nunca invente relevo e chame de real.
+- Em 28/12/2026 a nuvem abriu data.rio, GeoSampa e Overture; a API Overpass, do OpenStreetMap, não respondeu. Não baixou: peça o arquivo ao dono, com o link e o nome da camada. Nunca invente relevo e chame de real.
 - Comece com um bairro, não com a cidade inteira.
 - Monumento, avião, marca e empresa reais podem ter dono. Jogo público usa versão original, a não ser que a licença esteja clara.
 

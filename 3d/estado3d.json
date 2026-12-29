@@ -932,7 +932,11 @@
   "inventor": "Piper faber 0.88 + ffmpeg asetrate=22050*0.89,aresample=22050,atempo=1.07,vibrato=f=6.5:d=0.14 (velhinho inventor do cubo, 25/12)",
   "cuco_cubo": "SOM-ASSINATURA original: 3d/audio/cubo-cuco.wav (6 sininhos laranja-verde-azul-roxo-vermelho-amarelo + cu-cu de madeira, 1,85 s), gerado em ep_cubo/som.py",
   "flora": "Piper faber 0.88 + ffmpeg asetrate=22050*1.14,aresample=22050,atempo=0.9,highpass=f=160,equalizer=f=2200:t=q:w=1.2:g=3 (melhor amiga do Téo, Cidade sem cor 27/12; \"Téo\" no começo da fala sai curto e o whisper não pega)",
-  "jairo": "Piper faber 0.88 + ffmpeg asetrate=22050*0.84,aresample=22050,atempo=1.15,equalizer=f=160:t=q:w=1:g=3,lowpass=f=5200 (seu Jairo, vizinho de bigode, Cidade sem cor 27/12; a mais grave do elenco)"
+  "jairo": "Piper faber 0.88 + ffmpeg asetrate=22050*0.84,aresample=22050,atempo=1.15,equalizer=f=160:t=q:w=1:g=3,lowpass=f=5200 (seu Jairo, vizinho de bigode, Cidade sem cor 27/12; a mais grave do elenco)",
+  "vo_dita": "= zeze: Piper faber 0.88 + ffmpeg asetrate=22050*1.1,aresample=22050,atempo=0.86,vibrato=f=5:d=0.1 (vó Dita, Vila da cerca 29/12; \"Lá-lá-lá!\" escrito \"Lá, lá, lá!\" no Piper)",
+  "seu_abilio": "= vicente: Piper faber 0.88 + ffmpeg asetrate=22050*0.92,aresample=22050,atempo=1.06,vibrato=f=4:d=0.06 (ancião, Vila da cerca 29/12; \"Toma\" no começo vira \"Como\" -> \"Tome\")",
+  "sino_vila": "SOM-ASSINATURA original: 3d/audio/vila-sino-plem.wav (sino de bronze sintetizado, PLÉM, 2,4 s), gerado em ep_vila/sons.py",
+  "assobio_vila": "SOM-ASSINATURA original: 3d/audio/vila-assobio.wav (fiu-fiu sintetizado, sol5->ré6 duas vezes, 0,45 s), gerado em ep_vila/sons.py"
  },
  "elenco": {
   "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",

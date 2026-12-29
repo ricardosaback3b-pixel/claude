@@ -1,0 +1,3 @@
+# Passagem · Téo 3D 29/12/2026 21:52 · vila-da-cerca · "Nessa cidade, quem atravessa perde a voz" (Modelo 2, terça)
+- 29/12 15:30 · diretor · abriu a passagem; história e título travados em titulo_por_data (cartaz EM BREVE 7:57); sem modelo_por_data hoje → Modelo 2 pela fila (história tensa, ideia de "A Vila"); créditos Claude verde (equipe completa); formato história de uma parte 55–70 s (EQUIPE 0); ideia em 3d/historias/fila/filmes-modelo2.md (item 7); fila do Modelo 2 fica com 3 depois desta (sem busca de filmes novos)
+- 29/12 15:45 · estrategista 8/10, analista 7/10, roteirista 7/10 · reunião com DECISÃO em fabrica/2026-12-29/2152-reuniao.md

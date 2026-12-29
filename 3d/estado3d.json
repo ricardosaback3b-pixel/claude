@@ -2,7 +2,7 @@
  "_equipe": "LEIA PRIMEIRO (dono, 22/12/2026): esta sessão é um especialista fixo da equipe. Veja quem é você em EQUIPE.md, seção 1; leia .claude/agents/<agente>.md e rode python3 tools/regras.py <agente>. Prova de que fez isso: comece a mensagem do commit com o seu nome entre colchetes, ex.: [publicador] ou [comentarios]. O texto da tarefa continua valendo. DIAS NOVOS DO TÉO 3D (dono, 23/12/2026: \"Faça o que acha melhor para viralizar. O agente certo tem toda a autorização para mudar o que precisa. Requisito: tem que ter o Téo\"): SEGUNDA, terça, quinta, SEXTA e domingo, 21:52. Segunda e sexta são dias normais de Téo 3D (produzir 15:23, publicar 21:52, nas 3 redes), mesmo onde o texto da tarefa ainda diz só \"terça, quinta e domingo\". O Téo Explica e o vlog do Prédio estão pausados. CRÉDITOS (dono, 23/12/2026): antes de produzir ou agendar TikTok, leia creditos.json e siga EQUIPE.md, seção 7. Em dezembro só resta 1 vaga de TikTok, reservada para o Toque de Silêncio P3 (24/12); de 25 a 31/12, publique só no Instagram e no YouTube.",
  "formato": "historia_completa: 55 a 70 s, final feliz (desde 25/12/2026; antes 90-150 s). Partes de série: ver serie_especial.",
  "historia_atual": "vila-da-cerca",
- "titulo": "Nessa cidade, todo espirro te troca de lugar",
+ "titulo": "Nessa cidade, quem atravessa perde a voz",
  "fila_historias": [
   {
    "slug": "vila-da-cerca",
@@ -1232,6 +1232,11 @@
   "2026-12-27": {
    "slug": "cidade-sem-cor",
    "titulo": "Nessa cidade, ninguém enxerga as cores"
+  },
+  "2026-12-29": {
+   "slug": "vila-da-cerca",
+   "titulo": "Nessa cidade, quem atravessa perde a voz",
+   "travado": "escolhido e travado na estação EM BREVE de 29/12 (7h57), a partir da linha de vila-da-cerca na fila (filmes-modelo2.md); roteiro ainda não escrito; não mudar"
   }
  },
  "regra_titulo_travado": "Dono 10/12/2026: o cartaz EM BREVE do Téo 3D NUNCA sai só com 'NOVA HISTÓRIA DO TÉO'; tem que ter o título da história. O título de cada dia fica em titulo_por_data[AAAA-MM-DD] = {slug, titulo}. Quem chegar primeiro (o cartaz EM BREVE de manhã) escolhe a história (historia_atual se ainda não publicada; senão a 1ª de fila_historias, respeitando modelo_por_data) e escreve o título 'Nessa cidade, ...' (até ~45 caracteres, sem nome de filme). Depois disso a história e o título ficam TRAVADOS: a produção das 15:23 usa exatamente esse slug e esse título na capa, na legenda e no vídeo.",

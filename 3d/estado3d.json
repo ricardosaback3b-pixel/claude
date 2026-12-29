@@ -908,6 +908,24 @@
     "capa": "pendente_cota"
    },
    "story_estreou": "17963439390282801"
+  },
+  {
+   "historia": "vila-da-cerca",
+   "titulo": "Nessa cidade, quem atravessa perde a voz",
+   "data": "2026-12-29",
+   "modelo": "2",
+   "status": "produzido",
+   "video": "videos/teo3d/vila-da-cerca.mp4",
+   "quadro_limpo": "videos/teo3d/vila-da-cerca_capa_limpo.png",
+   "composicao": "Vila (src/eps/Vila.tsx; quadro limpo: VilaLimpo)",
+   "duracao": 69.62,
+   "planos": 50,
+   "nota_som": 9,
+   "lufs": -14.3,
+   "quadros_piscando_consertados": true,
+   "limpar_proteger": "24.6-25.0,45.9-46.5",
+   "pele_teo": "flatSkin no CharR6; medida 182-185,115-119,76-79 (ficha #b9774f)",
+   "render_min": 18
   }
  ],
  "vozes": {

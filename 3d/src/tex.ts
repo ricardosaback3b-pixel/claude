@@ -1,6 +1,6 @@
 import * as THREE from "three";
 
-export type Expr = "neutral" | "determined" | "shocked" | "worried" | "smile" | "angry" | "talk" | "smug" | "happy" | "cry";
+export type Expr = "neutral" | "determined" | "shocked" | "worried" | "smile" | "angry" | "talk" | "smug" | "happy" | "cry" | "whistle";
 
 const mk = (w: number, h: number) => {
   const c = document.createElement("canvas");
@@ -137,6 +137,17 @@ export function drawFace(
       ctx.moveTo(x, my - 20);
       ctx.lineTo(x, my + 22 + open * 20);
     }
+    ctx.stroke();
+  } else if (expr === "whistle") {
+    // biquinho de assobio (29/12/2026, vila-da-cerca)
+    ctx.beginPath();
+    ctx.ellipse(262, my + 6, 26, 28, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    ctx.lineWidth = 8;
+    ctx.beginPath();
+    ctx.arc(232, my + 6, 16, Math.PI * 0.6, Math.PI * 1.4);
+    ctx.arc(292, my + 6, 16, -Math.PI * 0.4, Math.PI * 0.4);
     ctx.stroke();
   } else {
     // neutral/determined/talk

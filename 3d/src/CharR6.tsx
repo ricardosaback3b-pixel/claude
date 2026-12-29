@@ -57,6 +57,8 @@ const glowMat = () => {
   _glow = new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false });
   return _glow;
 };
+const flatM = new Map<string, THREE.Material>();
+const flatSkinMat = (c: string) => { if (!flatM.has(c)) flatM.set(c, new THREE.MeshBasicMaterial({ color: c, toneMapped: false })); return flatM.get(c)!; };
 const dk = (c: string, k: number) => "#" + new THREE.Color(c).multiplyScalar(k).getHexString();
 // ---------- texturas da roupa (frente) ----------
 const texCache = new Map<string, THREE.CanvasTexture>();
@@ -227,7 +229,9 @@ const HeadLamp: React.FC<{ y: number; z: number; on: boolean; beam?: boolean }> 
     </group>
   );
 };
-export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rotY?: number; expr?: Expr; mouth?: number; armR?: number; armL?: number; walk?: number | null; scale?: number; bob?: number; lamp?: boolean; idle?: number; beam?: boolean; sit?: number; headTilt?: number }> = ({ look: L, pos, rotY = 0, expr = "neutral", mouth = 0, armR = 0, armL = 0, walk = null, scale = 1, bob = 0, lamp = true, idle = 0, beam = true, sit = 0, headTilt = 0 }) => {
+export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rotY?: number; expr?: Expr; mouth?: number; armR?: number; armL?: number; walk?: number | null; scale?: number; bob?: number; lamp?: boolean; idle?: number; beam?: boolean; sit?: number; headTilt?: number; flatSkin?: boolean }> = ({ look: L, pos, rotY = 0, expr = "neutral", mouth = 0, armR = 0, armL = 0, walk = null, scale = 1, bob = 0, lamp = true, idle = 0, beam = true, sit = 0, headTilt = 0, flatSkin = false }) => {
+  // flatSkin (29/12/2026, lição do Espirro): pele com cor fixa da ficha em qualquer luz
+  const skinM = flatSkin ? flatSkinMat(L.skin) : plast(L.skin, 0.45);
   // movimento fluido: pernas em seno, braços com atraso de fase e "ease" (mais tempo nas pontas), corpo sobe/desce e balança
   const sw = walk === null ? 0 : Math.sin(walk) * 0.55;
   const ease = (x: number) => Math.sign(x) * Math.pow(Math.abs(x), 0.8);
@@ -270,7 +274,7 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
               <Box s={[AW, LO, U]} c={L.top} p={[0, -LO / 2, 0]} front={lowerTex(L)} r={0.04} />
               <group position={[0, -LO - GAP, 0]} rotation={[bend * 0.2, 0, 0]}>
                 <mesh geometry={rb(AW - 0.06, GAP * 2, U - 0.06, 0.008)} material={plast(dk(L.skin, 0.5), 0.9)} position={[0, GAP, 0]} />
-                <mesh geometry={rb(AW - 0.01, HD, U - 0.01, 0.07)} material={plast(L.skin, 0.45)} position={[0, -HD / 2, 0]} />
+                <mesh geometry={rb(AW - 0.01, HD, U - 0.01, 0.07)} material={skinM} position={[0, -HD / 2, 0]} />
               </group>
             </group>
           </group>
@@ -279,7 +283,7 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
       {L.cape && <mesh geometry={rb(2 * U + 0.1, 3.3 * U, 0.08, 0.03)} material={plast(L.cape, 0.7)} position={[0, 2.45 * U, -U / 2 - 0.07]} rotation={[0.06 + (walk === null ? 0 : Math.abs(Math.sin(walk)) * 0.12), 0, 0]} />}
       {/* cabeça arredondada */}
       <group position={[0, 4 * U + H / 2 + 0.02, 0]} rotation={[headTilt, 0, -sway * 1.4]}>
-        <mesh geometry={rb(H, H, H, 0.26)} material={plast(L.skin, 0.45)} />
+        <mesh geometry={rb(H, H, H, 0.26)} material={skinM} />
         <mesh position={[0, -0.02, H / 2 + 0.004]}><planeGeometry args={[H * 0.9, H * 0.9]} /><meshBasicMaterial map={face} transparent toneMapped={false} /></mesh>
         {L.beard && <mesh geometry={rb(H * 0.7, H * 0.32, 0.12, 0.05)} material={plast(L.beard, 0.8)} position={[0, -H * 0.3, H / 2 + 0.03]} />}
         {L.glasses && [-1, 1].map((sd) => <mesh key={sd} geometry={rb(H * 0.27, H * 0.17, 0.06, 0.03)} material={plast(L.glasses!, 0.15)} position={[sd * H * 0.15, H * 0.034, H / 2 + 0.035]} />)}

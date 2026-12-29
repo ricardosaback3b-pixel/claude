@@ -884,7 +884,15 @@
    },
    "skills": "video-making, remotion-best-practices",
    "media_id": "18124148263993285",
-   "publicado_em": "2026-12-28T21:55:00-03:00"
+   "publicado_em": "2026-12-28T21:55:00-03:00",
+   "tiktok": {
+    "id": null,
+    "via": "windsor",
+    "status": "publicado",
+    "privacidade": "a_conferir",
+    "postado_em": "2026-12-28T21:58:00-03:00",
+    "video": "videos/teo3d/espirro-que-troca-tiktok.mp4"
+   }
   }
  ],
  "vozes": {

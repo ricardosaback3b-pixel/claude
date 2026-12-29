@@ -1013,6 +1013,29 @@
   "zeze_m1": {
    "modelo": "1",
    "def": "ZEZE em src/eps/Espirro.tsx (Char de Scene.tsx): pele #e3b48f, cardigã lilás #8a6ab8, calça #5a4a6a, avental #d8c8a8, coque branco #e4e4ea, cílios, nariz vermelho de gripe #e0444a (redNose), pantufas rosa #f4a6c0 (shoes); cachecol #e85d3a só no flashback (ZEZE_M)"
+  },
+  "vo_dita": {
+   "modelo": "2",
+   "onde": "base ZEZE R6 em 3d/src/eps/Poco.tsx, recolorida",
+   "visual": "R6, pele #8d5a3b, cabelo branco #e4e4ea em coque com lápis atravessado, cardigã mostarda #c8962a com botões, avental verde-oliva #6a7a3a, saia marrom #5a3a2a, óculos redondos, xale de crochê",
+   "voz": "vozes > zeze (só canta \"Lá-lá-lá!\")",
+   "papel": "avó do Téo, canta com ele toda noite",
+   "estreia": "vila-da-cerca (29/12/2026)"
+  },
+  "seu_abilio": {
+   "modelo": "2",
+   "onde": "base VICENTE R6 em 3d/src/eps/trem_parts.tsx, recolorido",
+   "visual": "R6, pele #e0b090, cabelo e barba brancos, pijama xadrez vinho #7a2a3a, cachecol cinza, chinelo, lanterna na mão; sem quepe nem crachá",
+   "voz": "vozes > vicente",
+   "papel": "ancião da vila da cerca",
+   "estreia": "vila-da-cerca (29/12/2026)"
+  },
+  "seu_juca": {
+   "modelo": "2",
+   "onde": "base VIZ1 R6 em 3d/src/eps/Poco.tsx",
+   "visual": "R6, vizinho da vila, camisa xadrez, boina",
+   "voz": "sem fala, só assobio (som original do sonoplasta)",
+   "estreia": "vila-da-cerca (29/12/2026)"
   }
  },
  "em_breve": [

@@ -1,6 +1,6 @@
-# PLANO — 28/12/2026 (segunda-feira)
+# PLANO — 29/12/2026 (terça-feira)
 
-Estação 1 (Planejamento), feito em 27/12 ~21:55 (Brasília).
+Estação 1 (Planejamento), feito em 28/12 ~21:52 (Brasília).
 
 ## Cronograma do dia
 
@@ -8,19 +8,17 @@ Estação 1 (Planejamento), feito em 27/12 ~21:55 (Brasília).
 |---|---|---|---|---|
 | 21:52 | Téo 3D (fora da fábrica) | — | — | — |
 
-Segunda sem post 2D e sem ficha (estado.json > cronograma_semanal > posts > seg; mudança do dono de 23/12). Sem conto (conto só qua/sáb).
+Terça: só Téo 3D às 21:52. Sem post 2D, sem conto e sem ficha (estado.json > cronograma_semanal > posts > ter).
 
 ## O que mudou nesta noite
-- Nenhuma ficha criada (segunda: só Téo 3D às 21:52).
-- Ontem saíram as duas 2D de domingo: A Virada do Pipoca (especial low-poly) e A Cidade do Relógio Parado (civilização), ambas publicadas.
-- Nenhuma série em andamento (todas encerradas; A Ponte Caída foi a última, 23/12).
-- Apagadas as fichas de fabrica/2026-12-20 (mais de 7 dias).
-- Calendário vai até seg 11/1 (15 dias à frente); não precisou estender.
+- Nenhuma ficha criada (terça: só Téo 3D).
+- Nenhuma série em andamento (todas encerradas; a última foi A Ponte Caída, 23/12).
+- Nenhuma ficha com mais de 7 dias para apagar (a mais antiga é de 23/12).
+- Calendário vai até seg 11/1 (14 dias à frente); não precisou estender. Na noite de ter 29/12 faltarão 13 dias: estender com o rodízio civilizacao → e_se → explicativo (especial no domingo 11:52).
 - Próximo trabalho da estação 1: na noite de ter 29/12, conto (14:52) e E se (17:52) de qua 30/12.
 
 ## Calendário (estado.json > cronograma_semanal > calendario)
 
-- 2026-12-28 21:52: teo-3d
 - 2026-12-29 21:52: teo-3d
 - 2026-12-30 14:52: conto
 - 2026-12-30 17:52: e_se

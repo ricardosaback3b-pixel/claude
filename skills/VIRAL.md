@@ -11,7 +11,7 @@ Vale para todos os kits de `skills/` (zach-d-films, minecraft, low-poly, kurzges
 
 Legenda: ✅ funcionou NA CONTA nesta categoria · ❌ não funcionou nesta categoria · ⚖️ neutro ou misto · 🧪 sem dado ainda nesta categoria (vem de referência ou de outra categoria: usar como TESTE e medir) · — não se aplica.
 Regra de uso: aplique os ✅ da categoria; nunca use os ❌ dela; no máximo 2 itens 🧪 por vídeo, registrados na ficha em "testes" para a análise da noite medir. Um ✅ de uma categoria NÃO vale automaticamente para outra: lá ele é 🧪 até ter dado.
-Dados até 27/12/2026, 23:23 (APRENDIZADOS.md; Windsor com o plano Basic: reels do Instagram e TikTok com retenção). A análise da noite atualiza esta tabela por categoria.
+Dados até 28/12/2026, 23:23 (APRENDIZADOS.md; Windsor com o plano Basic: reels do Instagram e TikTok com retenção). A análise da noite atualiza esta tabela por categoria.
 
 | Técnica | Téo 3D (história) | Séries 2D (partes) | Conto | Civilização 2D | E se / Explicativo 2D / Especial | Téo Explica |
 |---|---|---|---|---|---|---|
@@ -29,6 +29,7 @@ Dados até 27/12/2026, 23:23 (APRENDIZADOS.md; Windsor com o plano Basic: reels 
 | Re-gancho aos 40–45 s | ⚖️ (Trem 24h: 53,5 s de 120 s = 45%, não passou do teto de ~58 s; n=1) | — | 🧪 | ⚖️ (Hotel Estrela 24h: 29,8 s de 87 s = 34%, n=1) | 🧪 | 🧪 |
 | Final em loop | ⚖️ (neutro) | — | 🧪 | 🧪 | 🧪 | 🧪 |
 | Mistério pessoal/família | 🧪 | ✅ (Último Ônibus: menor pulo das séries) | ✅ (A Carta 470; 47 Áudios do Vô 1.211, pulo 30,2%) | 🧪 | — | — |
+| Abrir com o resultado/final em 0,0 s (imagem + frase do resultado) | 🧪 | — | 🧪 | 🧪 | ✅ n=1 (Pipoca "ESSE ANO ELE VIU OS FOGOS": 1.566, a maior da categoria) | — |
 | Gancho com número estranho + hora ("47 áudios de zero segundos às 6h03") | 🧪 | — | ✅ n=1 (47 Áudios 1.211 x mediana dos contos ~330; Piano 189 e Bilhetes 119 sem isso) | 🧪 | 🧪 | — |
 | Votação A/B ou por palavra | — | ❌ (0–4 votos) | — | — | — | — |
 | Parte 2+ abrindo com a regra/fato novo em 0,0 s (sem recap) | ❌ n=3 (Toque P2 sem recap: pulo 30,3% x 23,5% da P1; Toque P3 "MIL PESSOAS. ZERO SOM.": pulo 35,4%, 624 views; só a Cidade P3 melhorou o pulo, 21,3%) | 🧪 | — | — | — | — |
@@ -36,19 +37,19 @@ Dados até 27/12/2026, 23:23 (APRENDIZADOS.md; Windsor com o plano Basic: reels 
 | Pedido de curtida/saldo no começo | — | ❌ (Linda P1: 117 views) | — | — | — | — |
 | Abrir com cenário parado | 🧪 | ❌ (Teleférico: pulo 41–53%) | 🧪 | 🧪 | 🧪 | 🧪 |
 | Partes 2+ de série | — | ❌ (84–316 views; finais sem bump: Linda P5 FINAL 125, Shopping P2 FINAL 139; séries encerradas) | — | — | — | — |
-| História completa numa parte só | ✅ | — | ✅ (A Carta 469; A Festa 660; mediana 2D ~130) | ⚖️ n=3 (Hotel Estrela 665 x O Mar Devolve 59 com 48h, pulo 45% x Relógio Parado 142 parcial, pulo 42,6%; os de 78–82 s não seguram) | ✅ (formato) | 🧪 |
+| História completa numa parte só | ✅ | — | ✅ (A Carta 469; A Festa 660; mediana 2D ~130) | ❌ n=3, 2 abaixo (28/12: Relógio Parado 24h+ 163, pulo 45,6%, 10% de 81,6 s assistido; O Mar Devolve 59, pulo 45%; só o Hotel Estrela 665, pulo 26%; os de 78–82 s não seguram — próxima ≤60 s) | ✅ (formato) | 🧪 |
 | "Manda pra quem…"/pedido de envio | ❌ (quase 0 envios) | ❌ | ❌ | 🧪 | 🧪 | 🧪 |
 | Hashtags/palavras de busca na legenda | 🧪 | ⚖️ (sem ganho, n=1) | 🧪 | 🧪 | 🧪 | 🧪 |
 | Regra/premissa explicada antes do problema (R1–R4) | 🧪 | — | ⚖️ n=1 abaixo (Piano 24h: 187 views x mediana dos contos 469; pulo 27%, só 26% de 110 s assistido — a duração pesou mais) | 🧪 | 🧪 (E se moeda 24h: 280 views, pulo 34,1%, 44% assistido; 1º E se, sem mediana da categoria; ~2x a mediana 2D) | 🧪 |
 | Explicação leiga → termo técnico → "Mas…" + rebobinar | — | — | — | — | 🧪 (referências do dono) | 🧪 (referências do dono) |
 | Construção bloco por bloco (Minecraft) | — | — | — | — | ✅ n=3 (Muralha 1.195 / 1.340, pulo 19–26%; Pirâmide numa SEXTA 11:52: 1.211, pulo 28,8%, 38% de 36,9 s → o formato não depende do domingo) | — |
-| Especial de domingo em low-poly (história curta + fato real na legenda) | — | — | — | — | ✅ n=1 low-poly (A Luz do Quiosque 24h+: 1.446 views, ~11x a mediana 2D, pulo 29%); especial de domingo ✅ n=3 com a Muralha (1.194 / 1.338) | — |
+| Especial curto com fato real (low-poly, blocos ou 3D realista; história curta + fato na legenda) | — | — | — | — | ✅ n=6, qualquer dia (Pipoca low-poly SEM o Téo 24h+: 1.566, pulo 31,1%; Luz do Quiosque 1.447, pulo 29%; Muralha 1.340/1.195; Pirâmide sexta 1.211; Motor em Chamas avião 3D segunda ~9h: 1.442, pulo 43,8%) | — |
 | Formato Muralha no Téo Explica (40–60 s, fato chocante em 0,0 s) | — | — | — | — | — | ⚖️ n=2 (avião 252, pulo 29% x airbag 137, pulo 42,6%; os 3 Téo Explica ficaram em 127–252, ~10x abaixo da Muralha do domingo) |
 | Bastidores / tour / vlog do Prédio | — | — | — | — | ❌ (24h+: tour 189, pulo 43%; vlog 14/12 132, pulo 42,7%) | — |
 | Vlog = história do Téo no prédio (V0, segunda 12:52) | — | — | — | — | ⚖️ n=1 (21/12 voz de esquilo: 160 views, pulo 35,9%, 14,2 s de 61 s = 23% x bastidores 134–220; melhorou o pulo, não o alcance) | — |
-| Téo narrando/aparecendo em vídeo de outro formato | ✅ | 🧪 | 🧪 | 🧪 | ✅ no E se n=2 com diferença grande (Buraco com o Téo 1.076 e Bexigas com o Téo 1.211, pulo 31,6% e 37,3%, x E se moeda sem o Téo 282 = ~4x); ⚖️ no especial (Muralha COM 1.340 x SEM 1.195) | ✅ (formato) |
+| Téo narrando/aparecendo em vídeo de outro formato | ✅ | 🧪 | 🧪 | 🧪 | ✅ no E se n=2 com diferença grande (Buraco com o Téo 1.076 e Bexigas com o Téo 1.211, pulo 31,6% e 37,3%, x E se moeda sem o Téo 282 = ~4x); ⚖️ no especial (Muralha COM 1.340 x SEM 1.195; Pipoca SEM 1.566 > Luz COM 1.447: o Téo não é o que puxa no especial) | ✅ (formato) |
 | Herói-edit do Téo (especial curto de herói, 60–75 s) | — | — | — | — | ⚖️ n=2 (Heroína 66,9 s: 1.392, pulo 31,4%; Rei do Cristal Verde 71,8 s, premissa confusa "funeral": 748, pulo 42,4%, 28% assistido; vale só com premissa clara de 1 frase) | — |
-| TikTok: 1º quadro com regra escrita + movimento | 🧪 (perde ~50% até 3 s; mudança em teste) | — | — | — | — | ⚖️ (elevador: 58% em 3 s, o melhor do TikTok; conta nova, n=1) |
+| TikTok: 1º quadro com regra escrita + movimento | 🧪 (perde 40–55% entre 1 e 3 s; Cidade Sem Cor segurou 57% em 3 s e 31% assistido, parcial <48h) | — | — | — | — | ⚖️ (elevador: 58% em 3 s, o melhor do TikTok; conta nova, n=1) |
 
 ## 1. Os 3 primeiros segundos (onde a conta mais perde gente)
 - Fala começa em 0,0 s. Nada de tela vazia, cartão escuro ou clima.

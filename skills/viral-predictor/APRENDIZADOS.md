@@ -30,6 +30,8 @@ Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por se
 - 17/12 (24h): Piano nota 64 → 187 views, abaixo da mediana dos contos (469); a nota subestimou o peso da duração (110 s, 26% assistido): em conto 2D, duração acima de ~100 s deveria derrubar mais a nota.
 - 22/12 (~26h): Téo Explica airbag nota 73 → 137 views, pulo 42,6%, 19% assistido (abaixo do avião, 252). 2º erro PARA CIMA no Téo Explica (avião 72 → 252). Régua: Téo Explica sem personagem em jogo nunca acima de ~55, e explosão/clarão no 1º quadro não compensa a falta de problema pessoal. Vlog-história 21/12 nota 66 → 160 views (pulo 35,9%): a nota também passou do real; vlog no prédio limitar a ~55 até passar de 500 views.
 
+- 28/12 (24h): Téo 3D Cidade Sem Cor nota 74 → 1.367 views, pulo 30,1%, 45% assistido: 9% abaixo da mediana do Téo (~1.510). Erro leve para cima; régua mantida (Téo 3D história completa de 55–70 s fica em 1.370–1.720; nota 70–75 é coerente).
+
 ## Registro
 - 15/12 · Téo 3D série especial · Cidade dividida P1/3 · 52 · timing_factor (parte de série) · abertura refeita: cidade de longe sem a linha → rolo pintando a linha amarela em close em 0,0 s · 45 → 52 · 24h: 1.538 views, pulo 17,2%, 76% assistido
 - 16/12 · conto 2D · O Piano das 22h07 · 64 · duração 110 s (retenção) · sem refação (gancho pessoal com prazo 'FALTAM 21h' e rosto em 0,0 s seguraram a nota) · 24h: 187 views (abaixo da mediana dos contos, 469), pulo 27,0%, 28,8 s de 110 s = 26%

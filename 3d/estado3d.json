@@ -1649,6 +1649,20 @@
    },
    "media_id": "18224521996351198",
    "publicado_em": "2026-12-28T11:02:34-03:00"
+  },
+  {
+   "slug": "o-outro-ceu",
+   "titulo": "O Outro Céu",
+   "data": "2026-12-31",
+   "hora": "10:00",
+   "status": "aprovado",
+   "aprovado_por": "dono (29/12, revisou na conversa e mandou postar; horário decidido por mim a pedido dele)",
+   "video": "videos/especiais/o-outro-ceu.mp4",
+   "capa": "videos/especiais/o-outro-ceu-capa.jpg",
+   "duracao": 54.96,
+   "modelo": "filme em pixel feito no chat (Blender), sem nenhum texto na tela",
+   "legenda": "O céu dele caiu. E tinha outro Téo do outro lado. 🌍\nO que você faria se encontrasse você mesmo em outro mundo?\n🎵 \"The End of the World\"\n#historia #animacao3d #curtametragem",
+   "obs": "sem rótulo de IA (não é ultrarrealista); sem cartaz EM BREVE; posta no Instagram e no TikTok"
   }
  ],
  "serie_especial": {

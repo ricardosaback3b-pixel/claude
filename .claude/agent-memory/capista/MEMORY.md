@@ -19,3 +19,4 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - 24/12/2026 · Capa da parte final: cartaz3d.py capa com --parte "3/3" já escreve "PARTE 3 · FINAL" sozinho. → Usar N/N na última parte, sem mexer na ferramenta.
 - 25/12/2026 · Capa de vídeo único no molde do Huss: não havia script; criei 3d/ep_cubo/capa.py (Montserrat peso 900, caixa #161747). Caixa até y 1672 encostava no corte 270x360. → Reusar o script; caixa termina em y 1640.
 - 28/12/2026 · Quadro limpo com o rosto até y 1200 ficava sob a caixa (começa em 1090). → Subir o quadro ~120 px antes da caixa (3d/ep_espirro/capa.py) e conferir o queixo.
+- 29/12/2026 · Quadro limpo em plano médio deixava o Téo pequeno. → Ampliar 1,3x no rosto + objeto da regra (3d/ep_vila/capa.py) e pôr a onomatopeia do vídeo (PLÉM!) no objeto.

@@ -1,7 +1,7 @@
 {
  "_equipe": "LEIA PRIMEIRO (dono, 22/12/2026): esta sessão é um especialista fixo da equipe. Veja quem é você em EQUIPE.md, seção 1; leia .claude/agents/<agente>.md e rode python3 tools/regras.py <agente>. Prova de que fez isso: comece a mensagem do commit com o seu nome entre colchetes, ex.: [publicador] ou [comentarios]. O texto da tarefa continua valendo. DIAS NOVOS DO TÉO 3D (dono, 23/12/2026: \"Faça o que acha melhor para viralizar. O agente certo tem toda a autorização para mudar o que precisa. Requisito: tem que ter o Téo\"): SEGUNDA, terça, quinta, SEXTA e domingo, 21:52. Segunda e sexta são dias normais de Téo 3D (produzir 15:23, publicar 21:52, nas 3 redes), mesmo onde o texto da tarefa ainda diz só \"terça, quinta e domingo\". O Téo Explica e o vlog do Prédio estão pausados. CRÉDITOS (dono, 23/12/2026): antes de produzir ou agendar TikTok, leia creditos.json e siga EQUIPE.md, seção 7. Em dezembro só resta 1 vaga de TikTok, reservada para o Toque de Silêncio P3 (24/12); de 25 a 31/12, publique só no Instagram e no YouTube.",
  "formato": "historia_completa: 55 a 70 s, final feliz (desde 25/12/2026; antes 90-150 s). Partes de série: ver serie_especial.",
- "historia_atual": "espirro-que-troca",
+ "historia_atual": "vila-da-cerca",
  "titulo": "Nessa cidade, todo espirro te troca de lugar",
  "fila_historias": [
   {
@@ -101,6 +101,12 @@
    "titulo": "Nessa cidade, ninguém enxerga as cores",
    "premissa": "Cidade em que as cores ficam presas num pote e ninguém as enxerga",
    "data": "2026-12-27"
+  },
+  {
+   "slug": "espirro-que-troca",
+   "titulo": "Nessa cidade, todo espirro te troca de lugar",
+   "premissa": "Nessa cidade, todo espirro te troca de lugar.",
+   "data": "2026-12-28"
   }
  ],
  "episodios": [
@@ -886,19 +892,22 @@
    "media_id": "18124148263993285",
    "publicado_em": "2026-12-28T21:55:00-03:00",
    "tiktok": {
-    "id": null,
+    "id": "7724523642951929109",
     "via": "windsor",
     "status": "publicado",
-    "privacidade": "a_conferir",
+    "privacidade": "publico",
     "postado_em": "2026-12-28T21:58:00-03:00",
-    "video": "videos/teo3d/espirro-que-troca-tiktok.mp4"
+    "video": "videos/teo3d/espirro-que-troca-tiktok.mp4",
+    "url": "https://www.tiktok.com/@mundo.em.historias1/video/7724523642951929109"
    },
    "youtube": {
     "id": "2qQ-QFmzrQk",
     "url": "https://www.youtube.com/watch?v=2qQ-QFmzrQk",
     "status": "publicado",
-    "postado_em": "2026-12-28T21:59:00-03:00"
-   }
+    "postado_em": "2026-12-28T21:59:00-03:00",
+    "capa": "pendente_cota"
+   },
+   "story_estreou": "17963439390282801"
   }
  ],
  "vozes": {

@@ -914,7 +914,7 @@
    "titulo": "Nessa cidade, quem atravessa perde a voz",
    "data": "2026-12-29",
    "modelo": "2",
-   "status": "produzido",
+   "status": "aprovado",
    "video": "videos/teo3d/vila-da-cerca.mp4",
    "quadro_limpo": "videos/teo3d/vila-da-cerca_capa_limpo.png",
    "composicao": "Vila (src/eps/Vila.tsx; quadro limpo: VilaLimpo)",
@@ -925,7 +925,43 @@
    "quadros_piscando_consertados": true,
    "limpar_proteger": "24.6-25.0,45.9-46.5",
    "pele_teo": "flatSkin no CharR6; medida 182-185,115-119,76-79 (ficha #b9774f)",
-   "render_min": 18
+   "render_min": 18,
+   "capa": "videos/teo3d/vila-da-cerca-capa.jpg",
+   "legenda": "videos/teo3d/vila-da-cerca-legenda.txt",
+   "qc": {
+    "referencias_ok": true,
+    "nota_viral": 8,
+    "estilo_ok": true,
+    "imagem": "ffprobe 1080x1920 30 fps, áudio mono 96 kHz; folha 1 quadro/2 s + abertura conferidas; sem quadro preto/faixas; 0,0 s Téo + sino + postes, texto QUEM PASSA PERDE A VOZ a partir de 0,3 s; capa legível",
+    "personagens": "Téo, vó Dita, seu Abílio, seu Juca e anciãos: 2 olhos e 1 boca (barba nos anciãos) em todos os closes; pele do Téo 183,115,77 aos 56 s (ficha #b9774f)",
+    "vozes": "whisper small+medium bate com o roteiro; 'chá' (51,8 s) soa 'Char' e 'ganhou' soa 'danhou' nos dois modelos (pronúncia do Piper)",
+    "narracao": "24 falas na ordem do roteiro; 1ª frase em 0,0 s; problema pessoal 3,3 s; final feliz fecha a regra",
+    "musica": "piano do canal; -14,3 LUFS integrado; único silêncio >1,2 s é o cartão final 68,1-69,6 s",
+    "quadros_piscando_consertados": true,
+    "problemas": [
+     "27,6-28,6 s: mão do seu Abílio gigante cobre a caneca (a caneca entra na mão) — afastar câmera (produtor)",
+     "51,8 s: 'chá' pronunciado como 'Char' — trocar grafia no Piper (sonoplasta)",
+     "legenda tem 'Manda pra quem...' (❌ no Téo 3D) — tirar a linha (capista)",
+     "viral_predictor: 72 (fator mais fraco shareability 55); Virality Predictor Higgsfield indisponível (não conectada)"
+    ]
+   },
+   "viral_predictor_revisor": {
+    "viral_probability": 72,
+    "fatores": {
+     "hook_strength": 75,
+     "novelty_score": 72,
+     "emotional_resonance": 70,
+     "visual_appeal": 75,
+     "timing_factor": 75,
+     "first_3_seconds": 70,
+     "comment_potential": 65,
+     "shareability": 55,
+     "completion_rate_estimate": 72,
+     "music_trend_fit": 50
+    },
+    "fator_mais_fraco": "shareability",
+    "refeito": false
+   }
   }
  ],
  "vozes": {

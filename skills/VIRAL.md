@@ -11,7 +11,7 @@ Vale para todos os kits de `skills/` (zach-d-films, minecraft, low-poly, kurzges
 
 Legenda: ✅ funcionou NA CONTA nesta categoria · ❌ não funcionou nesta categoria · ⚖️ neutro ou misto · 🧪 sem dado ainda nesta categoria (vem de referência ou de outra categoria: usar como TESTE e medir) · — não se aplica.
 Regra de uso: aplique os ✅ da categoria; nunca use os ❌ dela; no máximo 2 itens 🧪 por vídeo, registrados na ficha em "testes" para a análise da noite medir. Um ✅ de uma categoria NÃO vale automaticamente para outra: lá ele é 🧪 até ter dado.
-Dados até 28/12/2026, 23:23 (APRENDIZADOS.md; Windsor com o plano Basic: reels do Instagram e TikTok com retenção). A análise da noite atualiza esta tabela por categoria.
+Dados até 29/12/2026, 23:23 (APRENDIZADOS.md; Windsor com o plano Basic: reels do Instagram e TikTok com retenção). A análise da noite atualiza esta tabela por categoria.
 
 | Técnica | Téo 3D (história) | Séries 2D (partes) | Conto | Civilização 2D | E se / Explicativo 2D / Especial | Téo Explica |
 |---|---|---|---|---|---|---|
@@ -22,6 +22,7 @@ Dados até 28/12/2026, 23:23 (APRENDIZADOS.md; Windsor com o plano Basic: reels 
 | Tema leve x poderes | ⚖️ (rendem igual; a premissa + Téo é o que segura) | — | ✅ leve | — | — | — |
 | Duração acima de ~105 s | ❌ (não aumenta o tempo assistido; teto ~60 s) | — | ⚖️ (A Festa ~96 s 665 x Piano 110 s 188 e Bilhetes 89 s 117, pulo 50,9%: os 2 contos mais recentes caíram com e sem duração longa; n=4, não é só a duração) | 🧪 | — | ⚖️ (elevador 144 s: 125 views, 9% assistido, n=1) |
 | Vídeo curto de ~55–70 s | ✅ n=5 (Cidade P1 65 s: 1.538, 76% assistido; P2 66 s: 1.367, 66%; P3 58 s: 864, 89%; Toque P1 57,7 s: 1.719; Cubo das Salas 69,3 s (história completa, 25h): 1.540, pulo 22,1%, 45% assistido) | — | — | — | — | ⚖️ (avião 51 s: 252, 37% assistido; airbag 47,8 s: 137, pulo 42,6%, 19% assistido — curto não basta) |
+| Teto rápido do Téo 3D (entrega quase tudo em ~2h; envios 0–1) | ⚖️ n=3 (29/12: Cidade Sem Cor 1.368, Espirro 1.377 — 1.350 em 1,5h e +2% em 22h —, Vila 1.352 em 1h40, todos ~9% abaixo da mediana 1.513 com pulo bom 24–30%: o que falta é envio; testar momento "isso é a cara de alguém" dentro da história) | — | — | — | — | — |
 | Série curta do Téo (Parte N/3, um dia após o outro) | ❌ (25/12: 4 de 4 partes 2+ abaixo da mediana do Téo ~1.500; Cidade 1.542 → 1.371 → 865; Toque 1.719 → 810 → 624; a P3 fica com 40–56% da P1) | — | — | — | — | — |
 | Modelo 2 (filme tenso, luz de cinema, CharR6) | ✅ quando a história faz sentido (3 de 4 na mediana ~1.510 ou acima: Toque P1 1.719, Cubo 1.540, Trem 1.513; exceção Poço 322) | — | — | — | — | — |
 | Mundo que não faz sentido / furo óbvio sem resposta | ❌ (Poço da Luz 322 x Trem 1.505 no mesmo Modelo 2) | 🧪 | — | ❌ (regra criada por isso) | — | — |
@@ -39,11 +40,11 @@ Dados até 28/12/2026, 23:23 (APRENDIZADOS.md; Windsor com o plano Basic: reels 
 | Partes 2+ de série | — | ❌ (84–316 views; finais sem bump: Linda P5 FINAL 125, Shopping P2 FINAL 139; séries encerradas) | — | — | — | — |
 | História completa numa parte só | ✅ | — | ✅ (A Carta 469; A Festa 660; mediana 2D ~130) | ❌ n=3, 2 abaixo (28/12: Relógio Parado 24h+ 163, pulo 45,6%, 10% de 81,6 s assistido; O Mar Devolve 59, pulo 45%; só o Hotel Estrela 665, pulo 26%; os de 78–82 s não seguram — próxima ≤60 s) | ✅ (formato) | 🧪 |
 | "Manda pra quem…"/pedido de envio | ❌ (quase 0 envios) | ❌ | ❌ | 🧪 | 🧪 | 🧪 |
-| Hashtags/palavras de busca na legenda | 🧪 | ⚖️ (sem ganho, n=1) | 🧪 | 🧪 | 🧪 | 🧪 |
+| Hashtags/palavras de busca na legenda | 🧪 (teste qui 31/12: 2ª linha de palavras de busca no IG + 8–12 hashtags no TikTok) | ⚖️ (sem ganho, n=1) | 🧪 | 🧪 | 🧪 | 🧪 |
 | Regra/premissa explicada antes do problema (R1–R4) | 🧪 | — | ⚖️ n=1 abaixo (Piano 24h: 187 views x mediana dos contos 469; pulo 27%, só 26% de 110 s assistido — a duração pesou mais) | 🧪 | 🧪 (E se moeda 24h: 280 views, pulo 34,1%, 44% assistido; 1º E se, sem mediana da categoria; ~2x a mediana 2D) | 🧪 |
 | Explicação leiga → termo técnico → "Mas…" + rebobinar | — | — | — | — | 🧪 (referências do dono) | 🧪 (referências do dono) |
 | Construção bloco por bloco (Minecraft) | — | — | — | — | ✅ n=3 (Muralha 1.195 / 1.340, pulo 19–26%; Pirâmide numa SEXTA 11:52: 1.211, pulo 28,8%, 38% de 36,9 s → o formato não depende do domingo) | — |
-| Especial curto com fato real (low-poly, blocos ou 3D realista; história curta + fato na legenda) | — | — | — | — | ✅ n=6, qualquer dia (Pipoca low-poly SEM o Téo 24h+: 1.566, pulo 31,1%; Luz do Quiosque 1.447, pulo 29%; Muralha 1.340/1.195; Pirâmide sexta 1.211; Motor em Chamas avião 3D segunda ~9h: 1.442, pulo 43,8%) | — |
+| Especial curto com fato real (low-poly, blocos ou 3D realista; história curta + fato na legenda) | — | — | — | — | ✅ n=7, qualquer dia (Motor em Chamas avião 3D realista COM rótulo de IA, segunda 11h, 24h+: 1.626 = o maior da categoria, mesmo com pulo 43,8%; Pipoca low-poly SEM o Téo: 1.567; Luz do Quiosque 1.447; Muralha 1.340/1.195; Pirâmide sexta 1.211). Realista feito com IA: sempre com rótulo (Instagram tira da recomendação os sem rótulo desde dez/2026) | — |
 | Formato Muralha no Téo Explica (40–60 s, fato chocante em 0,0 s) | — | — | — | — | — | ⚖️ n=2 (avião 252, pulo 29% x airbag 137, pulo 42,6%; os 3 Téo Explica ficaram em 127–252, ~10x abaixo da Muralha do domingo) |
 | Bastidores / tour / vlog do Prédio | — | — | — | — | ❌ (24h+: tour 189, pulo 43%; vlog 14/12 132, pulo 42,7%) | — |
 | Vlog = história do Téo no prédio (V0, segunda 12:52) | — | — | — | — | ⚖️ n=1 (21/12 voz de esquilo: 160 views, pulo 35,9%, 14,2 s de 61 s = 23% x bastidores 134–220; melhorou o pulo, não o alcance) | — |

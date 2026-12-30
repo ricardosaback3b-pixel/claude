@@ -1,7 +1,7 @@
 {
  "data": "2026-12-30",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-30T00:56:00Z",
  "criado_por": "Fábrica 1 · Planejamento (29/12 21:47) · estrategista",
  "parte": 1,
@@ -229,7 +229,7 @@
  },
  "notas": {
   "roteiro": null,
-  "video": null,
+  "video": 9,
   "final": null
  },
  "versoes": {
@@ -244,7 +244,49 @@
  },
  "produzido_em": "2026-12-30T15:25-03:00",
  "regras_virais": "não se aplicam as de série; E se: afirmação do Téo + texto grande VIRADA PRA SEMPRE? + relógio 23:59:59 em 0,0 s; MITO em 2 s; Mas… 1.670 km/h em 4,4 s (contador girando, = A TERRA GIRANDO); escalada HUD TÉO x MEIA-NOITE 900 ▼ → 2.180 ▲ → 2003; re-gancho \"Mas existe um atalho\" em 15,5 s com troca de cor; 150 km / 24 h / 45 min / 1/1 riscado → 31/12 (V10) / ~25 h; 2ª virada fecha a abertura; Manda pra quem.",
- "estilo_v1_v7": "não se aplica (formato E se; seção Formatos novos); V8 contador, V10 escrita ao vivo aplicados",
- "contexto_antes_do_pedido": "ok, sem pedido de interação; só 'Manda pra quem…' em 32,8 s de 37,7 s",
- "anteriormente": false
+ "estilo_v1_v7": {
+  "V1": "ok (todo fato vira HUD/etiqueta/objeto: globo, placa APOSENTADO 2003, mapa 150 km, calendários 1/1 e 31/12, barra ~25 h)",
+  "V2": "não se aplica (E se; o HUD de números cumpre o papel)",
+  "V3": "ok (Ficou pra trás. / Aposentado em 2003. / Mas duas vezes, dá!)",
+  "V4": "ok (teia/placa APOSENTADO, Jorge Zzz, 1/1 riscado)",
+  "V5": "não se aplica",
+  "V6": "não se aplica",
+  "V7": "não se aplica"
+ },
+ "contexto_antes_do_pedido": "ok, pedido ('Manda pra quem...') em 33,6 s de 37,7 s; sem pedido de curtida/saldo; E se não tem 'Parte N+1'",
+ "anteriormente": false,
+ "controle_qualidade": {
+  "quando": "2026-12-30 16:40 (Brasília)",
+  "por": "Fábrica 3 · Controle de qualidade",
+  "checado": [
+   "ficha e calendário batem: e-se-perseguisse-a-meia-noite, parte 1, 17:52, subtipo e_se (estado.json > calendario)",
+   "folha de quadros 1 fps do vídeo inteiro: Téo (TEO_R6, chapéu de festa) em 0,0 s e no final; Jorge (CharR6 camisa xadrez) igual nas cenas; 2 olhos e 1 boca; nada piscando nem preto; nenhum makeHuman/cabeça branca",
+   "texto GRANDE 'VIRADA PRA SEMPRE?' + relógio 23:59:59 + fala em 0,0 s",
+   "números na tela conferidos com as fontes da ficha: 1.670 km/h, 900, 2.180, 2003, 150 km, 24 h, 45 min, ~25 h, KIRITIMATI 1º / SAMOA AMERICANA ÚLTIMA",
+   "áudio: 37,7 s, -14,8 LUFS, sem silêncio > 0,8 s (-40 dB); voz do Téo; transcrição faster-whisper bate com o roteiro",
+   "capa 1080x1920 com o título na faixa central; links raw do vídeo e da capa = 200",
+   "legenda: linha 1 = gancho, 'Manda pra quem...', 3 hashtags, sem 'Parte'",
+   "checar_catalogos sem erro"
+  ],
+  "defeitos_menores_aceitos": [
+   "etiqueta 150 km encosta na legenda ~1 s",
+   "relógio 00:00 parcialmente atrás do braço do Téo na 2ª virada (~31 s)",
+   "Jorge de olhos abertos no 'cochilo' (o Zzz faz a piada)"
+  ]
+ },
+ "anteriormente_ok": "não se aplica (formato E se, parte única)",
+ "resultado_cedo_ok": "não se aplica",
+ "regras_virais_ok": "formato E se: regras de séries (relógio, votação, ANTERIORMENTE, parte seguinte) não se aplicam (AGENTE.md > Ficha dos formatos novos); gancho, ritmo (17 planos em 37,7 s), final e 'Manda pra quem' ok",
+ "referencia_25_11_ok": "não se aplica (E se segue a nota do formato)",
+ "nota_viral": {
+  "nota": 9,
+  "itens": {
+   "parada_do_dedo": 2,
+   "pergunta_clara": 2,
+   "virada_mas": 2,
+   "escalada": 2,
+   "resposta_final": 1
+  },
+  "motivo": "Téo + 'VIRADA PRA SEMPRE?' + relógio e fala em 0,0 s; 'Mas' com 1.670 km/h aos ~4,5 s; escalada 900 ▼ → 2.180 ▲ → 2003 → atalho Samoa; final fecha o 'pra sempre' ('duas vezes, dá'). Meio ponto a menos no final: o 'Manda pra quem...' vem colado na resposta, sem um momento visual de 'isso é a cara de alguém'."
+ }
 }

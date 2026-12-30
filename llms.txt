@@ -1,0 +1,11 @@
+# Take One: Vida de Videomaker
+
+> Jogo brasileiro de simulação da carreira de um videomaker, em 3D, que abre direto no navegador.
+
+- Endereço: https://takeone-vdv.vercel.app/
+- Situação: em construção. No ar hoje: a tela inicial em 3D, uma orla que muda conforme a hora local (amanhecer, dia, fim de tarde, anoitecer e noite).
+- Planejado: começar com um celular, gravar imóveis para corretores, comprar tripé e drone, montar portfólio, postar na rede social do jogo, negociar trabalhos e contratar equipe.
+- Preço: grátis, sem cadastro.
+- Aparelhos: feito principalmente para computador; também abre no celular.
+- Idioma: português do Brasil.
+- Feito por: Ricochete (Instagram @ricochetedev).

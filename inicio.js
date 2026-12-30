@@ -1,0 +1,139 @@
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { criarCena, horaDe } from './cena.js';
+
+const $ = id => document.getElementById(id), guardado = k => { try { return localStorage.getItem('takeone_' + k); } catch { return null; } }, guardar = (k, v) => { try { localStorage.setItem('takeone_' + k, v); } catch {} };
+const parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+$('continuar').hidden = !guardado('carreira'); // a etapa da carreira grava 'carreira' e troca o que este botão abre
+
+// menu: funciona mesmo se o 3D não abrir
+document.querySelectorAll('[data-abre]').forEach(b => b.onclick = () => $(b.dataset.abre).showModal());
+document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => e.target === d && d.close()));
+const paisagem = v => ['menu', 'rodape', 'veu'].forEach(i => { $(i).classList.toggle('some', v); $(i).inert = v; });
+$('ver').onclick = e => { e.stopPropagation(); paisagem(true); };
+let pronto = false; // na abertura, nada responde
+addEventListener('click', () => pronto && paisagem(false));
+addEventListener('keydown', e => {
+  if (!pronto) return;
+  if ($('menu').inert) return paisagem(false);
+  if (document.querySelector('dialog[open]') || !/^Arrow(Up|Down)$/.test(e.key)) return;
+  const l = [...document.querySelectorAll('nav button:not([hidden])')], i = l.indexOf(document.activeElement);
+  l[(i + (e.key === 'ArrowDown' ? 1 : i < 0 ? 0 : -1) + l.length) % l.length].focus(); e.preventDefault();
+});
+// tela cheia: o F11 do navegador não pode ser desfeito pela página, só avisado
+const comF11 = matchMedia('(display-mode: fullscreen)'), raiz = document.documentElement; let sumir;
+const avisar = t => { $('dica').textContent = t; $('dica').hidden = false; clearTimeout(sumir); sumir = setTimeout(() => $('dica').hidden = true, 9000); };
+const rotulo = () => { $('cheia').textContent = document.fullscreenElement || comF11.matches ? 'Sair da tela cheia' : 'Tela cheia'; $('dica').hidden = true; };
+document.addEventListener('fullscreenchange', rotulo); comF11.addEventListener('change', rotulo); rotulo();
+$('cheia').hidden = !raiz.requestFullscreen && matchMedia('(pointer:coarse)').matches; // iPhone não tem tela cheia
+$('cheia').onclick = async () => {
+  try {
+    if (document.fullscreenElement) await document.exitFullscreen();
+    else if (comF11.matches) avisar('Para sair, aperte F11 de novo. No Mac, Control + Command + F.');
+    else await raiz.requestFullscreen();
+  } catch { avisar(matchMedia('(pointer:coarse)').matches ? 'O aplicativo bloqueia a tela cheia aqui. O jogo continua normal nesta tela.' : 'Aqui dentro a tela cheia é bloqueada. Aperte F11 para entrar e F11 de novo para sair.'); }
+};
+
+// som do mar feito na hora: ruído filtrado que sobe e desce como onda
+let audio, volume;
+$('som').oninput = () => {
+  if (!audio) {
+    audio = new AudioContext(); volume = audio.createGain(); volume.gain.value = 0; volume.connect(audio.destination);
+    const b = audio.createBuffer(1, audio.sampleRate * 6, audio.sampleRate), d = b.getChannelData(0); let u = 0;
+    for (let i = 0; i < d.length; i++) d[i] = u = (u + .03 * (Math.random() * 2 - 1)) / 1.02; for (let i = 0; i < d.length; i++) d[i] *= 4;
+    for (const [freq, ritmo, peso] of [[420, .09, .7], [1500, .13, .35]]) {
+      const s = audio.createBufferSource(), f = audio.createBiquadFilter(), g = audio.createGain(), o = audio.createOscillator(), og = audio.createGain();
+      s.buffer = b; s.loop = true; s.playbackRate.value = freq > 1000 ? 1.7 : 1; f.type = 'lowpass'; f.frequency.value = freq; g.gain.value = peso; o.frequency.value = ritmo; og.gain.value = peso * .6;
+      o.connect(og).connect(g.gain); s.connect(f).connect(g).connect(volume); s.start(); o.start();
+    }
+  }
+  audio.resume(); volume.gain.setTargetAtTime($('som').value / 100, audio.currentTime, .15);
+};
+
+// a logo da abertura voa até o lugar dela no menu e a cidade aparece atrás
+async function revelar() {
+  $('barra').style.transform = 'none';
+  if (!parado) {
+    await new Promise(f => setTimeout(f, 250));
+    const a = $('logo').getBoundingClientRect(), b = document.querySelector('#menu h1').getBoundingClientRect(), la = $('logo').querySelector('span').lastElementChild.getBoundingClientRect().right - a.left, lb = document.querySelector('#menu h1 span').lastElementChild.getBoundingClientRect().right - b.left;
+    const some = (id, o) => $(id).animate({ opacity: [1, 0], ...o }, { duration: 420, easing: 'ease-in', fill: 'forwards' });
+    some('claquete', { transform: ['none', 'translateY(-60px) rotate(-24deg)'] }); some('trilho'); some('aviso');
+    $('fundo').animate({ opacity: [1, 0] }, { duration: 1300, delay: 150, easing: 'ease-in-out', fill: 'forwards' });
+    await $('logo').animate({ transform: ['none', `translate(${b.left - a.left}px,${b.top - a.top}px) scale(${lb / la})`] }, { duration: 1050, delay: 150, easing: 'cubic-bezier(.65,0,.2,1)', fill: 'forwards' }).finished;
+  }
+  document.body.classList.replace('antes', 'chega'); $('menu').inert = false; pronto = true;
+  setTimeout(() => $('carga').remove(), parado ? 0 : 450); $('carga').style.pointerEvents = 'none'; $('logo').style.visibility = 'hidden';
+}
+
+async function iniciar() {
+  const r = new THREE.WebGLRenderer({ antialias: false, powerPreference: 'high-performance' });
+  r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = .95; r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap;
+  document.body.prepend(r.domElement);
+
+  const nomes = ['areia', 'areia_n', 'asfalto', 'asfalto_n', 'piso', 'piso_n', 'mata', 'mata_n', 'mar_n', 'ruido'], T = {}; let prontos = 0;
+  await Promise.all(nomes.map(async n => {
+    const t = await new THREE.TextureLoader().loadAsync(`assets/${n}.jpg`);
+    t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = r.capabilities.getMaxAnisotropy();
+    if (!/_n$|ruido/.test(n)) t.colorSpace = THREE.SRGBColorSpace;
+    T[n] = t; $('barra').style.transform = `scaleX(${++prontos / nomes.length * .8})`;
+  }));
+  await window.abertura; $('aviso').textContent = 'Levantando os prédios'; await new Promise(f => setTimeout(f, 60));
+  const carregarCeu = async n => { const t = await new THREE.TextureLoader().loadAsync(`assets/ceu_${n}.jpg`); t.wrapS = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; return t; };
+  const cena = criarCena(T, r, carregarCeu), cam = new THREE.PerspectiveCamera(42, 1, 1, 12000);
+  // hora do dia: segue o relógio do aparelho, ou a que a pessoa escolher
+  const sh = $('hora'); sh.value = guardado('hora') ?? 'relogio'; if (!sh.value) sh.value = 'relogio';
+  const acertarHora = seg => cena.userData.mudar(sh.value === 'relogio' ? horaDe(new Date()) : sh.value, seg).catch(console.error);
+  await acertarHora(0); sh.onchange = () => { guardar('hora', sh.value); acertarHora(parado ? 0 : 7); }; setInterval(() => acertarHora(parado ? 0 : 20), 15000);
+
+  const comp = new EffectComposer(r, new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: 4 }));
+  const ao = new GTAOPass(cena, cam, 4, 4); ao.updateGtaoMaterial({ radius: 2.6, distanceExponent: 1.4, thickness: 2.5, scale: 1.25, samples: 12, distanceFallOff: 1 }); ao.blendIntensity = .95;
+  // folha recortada e vidro não entram no cálculo do sombreado de contato
+  const antes = ao.render.bind(ao), F = cena.userData.folhagem; ao.render = (...a) => { F.forEach(o => o.visible = false); antes(...a); F.forEach(o => o.visible = true); };
+  const brilho = new UnrealBloomPass(new THREE.Vector2(4, 4), .22, .7, 1.25);
+  const filme = new ShaderPass({ uniforms: { tDiffuse: { value: null }, t: { value: 0 } }, vertexShader: 'varying vec2 u; void main(){ u=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+    fragmentShader: `varying vec2 u; uniform sampler2D tDiffuse; uniform float t;
+    void main(){ vec3 c=texture2D(tDiffuse,u).rgb; float l=dot(c,vec3(.3,.59,.11));
+      c=mix(vec3(l),c,.96); c=mix(c,c*c*(3.-2.*c),.22); c+=mix(vec3(-.008,.002,.014),vec3(.016,.004,-.014),smoothstep(.1,.8,l));
+      c*=1.-.32*pow(length((u-.5)*vec2(1.05,.95))*1.3,2.6);
+      c+=(fract(sin(dot(gl_FragCoord.xy+t,vec2(12.9898,78.233)))*43758.5453)-.5)*.022; gl_FragColor=vec4(c,1.); }` });
+  comp.addPass(new RenderPass(cena, cam)); comp.addPass(ao); comp.addPass(brilho); comp.addPass(new OutputPass()); comp.addPass(filme);
+
+  const inicial = matchMedia('(pointer:coarse)').matches ? 1 : 2; let nivel = inicial; // celular começa na média
+  const medir = () => {
+    const w = innerWidth, h = innerHeight; r.setPixelRatio(Math.min(devicePixelRatio, [.75, 1, 1.5][nivel])); r.setSize(w, h, false);
+    comp.setPixelRatio(r.getPixelRatio()); comp.setSize(w, h); ao.enabled = nivel === 2; brilho.enabled = nivel > 0;
+    cam.aspect = w / h; cam.fov = w < h ? 62 : 42; cam.updateProjectionMatrix();
+  };
+  const q = $('qualidade'); q.value = guardado('qualidade') ?? 'auto'; if (!q.value) q.value = 'auto';
+  if (q.value !== 'auto') nivel = +q.value;
+  q.onchange = () => { guardar('qualidade', q.value); nivel = q.value === 'auto' ? inicial : +q.value; quadros = 0; medir(); };
+  addEventListener('resize', medir); medir();
+
+  const mouse = { x: 0, y: 0, a: 0, b: 0 }; addEventListener('pointermove', e => { mouse.x = e.clientX / innerWidth - .5; mouse.y = e.clientY / innerHeight - .5; });
+  const alvo = new THREE.Vector3(), { sin } = Math;
+  function voo(t) { // drone: avanço lento de ida e volta + respiro da mão + mouse
+    const k = .5 - .5 * Math.cos(t * .045); mouse.a += (mouse.x - mouse.a) * .04; mouse.b += (mouse.y - mouse.b) * .04;
+    cam.position.set(4 + 14 * k + sin(t * .37) * .5, 41 + 9 * k + sin(t * .53) * .35, 178 - 78 * k);
+    alvo.set(26 - 22 * k + mouse.a * 26 + sin(t * .29) * .8, 17 + 6 * k - mouse.b * 12 + sin(t * .41) * .5, -110 - 78 * k); cam.lookAt(alvo);
+  }
+  let t = 0, ultimo = 0, quadros = 0, soma = 0;
+  const quadro = agora => {
+    const real = (agora - ultimo) / 1000, dt = Math.min(real, .05); ultimo = agora; if (!parado) t += dt;
+    voo(t); cena.userData.passo(parado ? 0 : dt, t); filme.uniforms.t.value = t % 10; comp.render();
+    // automática: se em 45 quadros a média passar de 30 ms, desce um nível
+    if (q.value === 'auto' && real < .5 && ++quadros > 15) { soma += real; if (quadros === 60) { if (soma / 45 > .030 && nivel) { nivel--; medir(); } quadros = 0; soma = 0; } }
+  };
+  $('barra').style.transform = 'scaleX(.92)'; await new Promise(f => setTimeout(f, 60));
+  r.setRenderTarget(comp.renderTarget1); await r.compileAsync(cena, cam); r.setRenderTarget(null); // compila sem congelar a abertura
+  voo(0); cena.userData.passo(0, 0); comp.render();
+  if (location.hash === '#teste') r.info.autoReset = false, window.teste = { THREE, voo, cena, comp, cam, r, medir, nivel: v => { nivel = v; medir(); }, foto: t => { voo(t); cena.userData.passo(.01, t); comp.render(); } };
+  else r.setAnimationLoop(quadro);
+  await revelar();
+}
+iniciar().catch(async e => { console.error(e); await window.abertura; revelar(); document.body.style.background = 'linear-gradient(#39536b,#e0a56b)'; });

@@ -1,7 +1,7 @@
 {
  "data": "2026-12-30",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "aprovado",
  "criado_em": "2026-12-30T00:56:00Z",
  "criado_por": "Fábrica 1 · Planejamento (29/12 21:47) · estrategista",
  "parte": 1,
@@ -9,7 +9,14 @@
  "tipo": "unica",
  "versao_padrao": "unica",
  "final": false,
- "problemas": [],
+ "problemas": [
+  "cenarios.py não tinha pisca-pisca: tools/sobreposicoes.py ganhou cena.luzes (lâmpadas coloridas com brilho no beiral/parapeito da laje e no telhado/cerca da casa, texto em matriz de lâmpadas 'OI CAIO', modo 'piscar' = 3 piscadas e apaga, avião com luzes piscando cruzando o céu); usado nas cenas 5, 6, 8, 9, 18, 28–31 e 34",
+  "'✈' das etiquetas virava quadradinho na fonte: trocado por texto ('ROTA DO AEROPORTO ↑', '23:41 · AVIÃO · VOO 1083')",
+  "cenas 28/30 com zoom_forte jogavam o OI CAIO pra baixo da faixa do topo e a 29 com zoom no rosto escondia o avião: câmera 'in'; cena 34 Lia em plano médio para não cobrir as letras; cena 31 'out' (estava igual à 30); OI CAIO tirado da 31 (o celular cobria)",
+  "V1: +etiquetas 'SURPRESA · 31/12' (cena 13) e 'VOO 1083 · 23:41' (cena 25) para não ter 2 cenas seguidas só com personagem",
+  "capa automática saiu com a Lia de dia sem luzes: refeita com a cena final (laje acesa, OI CAIO, avião) + título",
+  "observação: na cena 30 as 3 piscadas são rápidas (~0,15 s cada, cena de ~1,5 s); legíveis no vídeo, mas da próxima vez dar 2,5 s à cena que pisca"
+ ],
  "horario": "14:52",
  "historia": "o-pisca-pisca-das-23h41",
  "titulo": "O Pisca-Pisca das 23h41",
@@ -67,7 +74,7 @@
  "duracao_alvo": "~92–98 s, 34 cenas, 276 palavras faladas (3,2 palavras/s = 86 s de fala + pausas)",
  "regra_explicada_antes": "1ª frase diz o objeto inteiro (pisca-pisca, 214 m, laje, pai); a regra (às 23h41 pisca 3 vezes) entra na cena 5–6, a rota do aeroporto na 8–9 e o porquê (3 piscadas = te amo; Caio em Lisboa há 3 anos, antes morava com a gente) na 14–16, antes do problema do disjuntor (cena 19).",
  "gancho_1o_quadro": "0,0 s: Lia em close (busto) na laje ao amanhecer + banner 'LAJE DE CASA · 30/12 · 05:30 / 214 m DE PISCA-PISCA' + etiqueta '30/12 · 05:30 · 214 m' + fala imediata 'Às cinco e meia, meu pai subiu na laje com duzentos e catorze metros de pisca-pisca.'",
- "estilo_v1_v7": "V1: cada fato vira objeto/etiqueta (214 m, caderno VOO 1083/23h41/JANELA 32A, celular CAIO · LISBOA, bilhete 1-2-3 piscadas, lista DESLIGADOS riscada, extensão 20 m, celular PAI, EU VI.). V3: 'Onze e quarenta. Acendeu.' / 'Um avião.' / 'Três piscadas.' V4: fita isolante, peru no forno desligado, foto da janela 32A. V5: vulnerabilidade do pai (cena 24) e coragem da Lia no portão (25–26) antes da virada. V2, V6, V7: não se aplicam (conto).",
+ "estilo_v1_v7": "V1: cada fato vira objeto/etiqueta (214 m, caderno VOO 1083/23h41/JANELA 32A, celular CAIO · LISBOA, bilhete 1-2-3 piscadas, lista DESLIGADOS riscada, extensão 20 m, celular PAI, EU VI.). V3: 'Onze e quarenta. Acendeu.' / 'Um avião.' / 'Três piscadas.' V4: fita isolante, peru no forno desligado, foto da janela 32A. V5: vulnerabilidade do pai (cena 24) e coragem da Lia no portão (25–26) antes da virada. V2, V6, V7: não se aplicam (conto). · Na produção (30/12): V1 = pisca-pisca de verdade na imagem (laje acesa, casa piscando 3x, OI CAIO em lâmpadas, avião cruzando nas cenas 8/9/29/34), etiquetas SURPRESA · 31/12 e VOO 1083 · 23:41 novas; V4 = lista DESLIGADOS riscada (forno com o peru), celular PAI, EU VI., caderno VOO 1083/JANELA 32A; V5 = pai sentado no escuro ('Eu só queria que ele visse a casa') + Lia correndo ao portão antes da virada.",
  "relogio_na_tela": [
   "30/12 05:30 (cena 1)",
   "30/12 23:41 (cena 5)",
@@ -309,7 +316,29 @@
  },
  "notas": {
   "roteiro": null,
-  "video": null,
+  "video": "96 s, 34 cenas; pronto para a tarefa Conto 2 publicar às 14:52",
   "final": null
+ },
+ "aprovado_em": "2026-12-30T12:44:36Z",
+ "aprovado_por": "Conto v2 · Produzir e revisar (30/12 09:23)",
+ "versoes": {
+  "unica": {
+   "titulo": "O Pisca-Pisca das 23h41",
+   "capa_texto": "O Pisca-Pisca das 23h41",
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-pisca-pisca-das-23h41/parte1.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-pisca-pisca-das-23h41/capa1.jpg",
+   "legenda": "História curta com final feliz: às 5h30, meu pai subiu na laje com 214 metros de pisca-pisca. ✨\nPor que as luzes piscavam 3 vezes às 23h41?\n\nManda pra quem tá voltando pra casa esse ano 💛\n\n#historiacurta #finalfeliz #anonovo",
+   "duracao": 96.0,
+   "cenas": 34,
+   "palavras": 276,
+   "roteiro": "historias/o-pisca-pisca-das-23h41/historia.json > partes[0].script (34 cenas, 35 falas; render: tools/sobreposicoes.py com etiquetas_fixas + cena.luzes; tools/comentario_destaque.py final com FAIXA_Y=1600, fim=92.96)"
+  }
+ },
+ "checado": {
+  "quadros": "2 folhas de quadros (1 a cada 2,4 s, cobre as 34 cenas) + tira de 10 qps da cena 30 (OI CAIO acende e apaga 3x): laje ao amanhecer/tarde/noite com luzes, casa piscando, rua com avião, sala LISBOA, quarto (lembrança com filtro), cozinha no apagão, portão da Dona Neide; Lia, Pai, Caio e Dona Neide com o mesmo físico do começo ao fim, 1 boca e 2 olhos cada, boca mexendo; banner 214 M DE PISCA-PISCA em 0,0 s com Lia em close; caderno, celulares, bilhete 1-2-3 piscadas e lista riscada legíveis; faixa 'O COMENTÁRIO MAIS CURTIDO...' nos 2,5 s antes do FIM, sem cobrir a legenda",
+  "audio": "ffprobe 95,96 s, 1080x1920, com áudio; silencedetect (-45 dB, 1,2 s): nenhum silêncio longo; -15,0 LUFS; vozes travadas: Lia pf_dora 1.08/1.06 (narradora), Pai pm_santa 0.98/0.96, Caio pm_alex 1.03/1.04, Neide pf_dora 0.95/0.96",
+  "falas": "transcrição faster-whisper (small) bate com o roteiro nas 35 falas (só trocas de reconhecimento: laje→lagem, Neide→Nade, ceia→seia)",
+  "coerencia": "começo leve (pai de chinelo com 214 m de pisca-pisca, nada triste), mistério do voo 1083, porquê (3 piscadas = te amo), problema (disjuntor, 11 min), coragem da Lia + vizinha que reclamava ajuda, virada feliz (PAI, EU VI., Caio chega, Neide na ceia); fim fechado + 'Manda pra quem tá voltando pra casa esse ano'; sem votação, sem Parte N, capa só com o título",
+  "rodadas": 2
  }
 }

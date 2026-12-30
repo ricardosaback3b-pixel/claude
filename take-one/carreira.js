@@ -1,7 +1,7 @@
 // Novo jogo: login, escolha do personagem e começo da carreira
 import { motor, paisagem } from './inicio.js';
 import { exigir, usuario } from './conta.js';
-import { adiantar, comecar, parar } from './jogo.js';
+import { adiantar, comecar, deitar, parar } from './jogo.js';
 
 const $ = id => document.getElementById(id), tela = $('elenco'), pessoas = [...tela.querySelectorAll('.pessoa')], parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const espera = ms => new Promise(f => setTimeout(f, parado ? 0 : ms)), ler = k => { try { return localStorage.getItem('takeone_' + k); } catch { return null; } };
@@ -34,7 +34,7 @@ async function fechar() {
 }
 const entrar = async continuar => {
   if (ocupado) return; ocupado = true;
-  try { dono = await exigir(); if (!dono) return; anterior = carreira(dono.uid); if (continuar && anterior) { motor.pausar(true); paisagem(true); await jogar(anterior); } else await abrir(); } finally { ocupado = false; }
+  try { if (continuar && usuario()) deitar(); dono = await exigir(); if (!dono) return; anterior = carreira(dono.uid); if (continuar && anterior) { motor.pausar(true); paisagem(true); await jogar(anterior); } else await abrir(); } finally { ocupado = false; }
 };
 $('novo').onclick = () => entrar(false); $('continuar').onclick = () => entrar(true); $('voltar').onclick = fechar;
 pessoas.forEach(b => b.onclick = () => escolher(b.dataset.p));
@@ -44,5 +44,5 @@ $('ficha').onsubmit = async e => {
   if (!nome) { $('nome').value = ''; return $('nome').reportValidity(); }
   const c = { nome, personagem, inicio: new Date().toISOString() };
   try { localStorage.setItem('takeone_carreira_' + dono.uid, JSON.stringify(c)); localStorage.setItem('takeone_ultima', dono.uid); } catch { return escrever('Não deu para salvar', 'Seu navegador está bloqueando os dados deste site. Libere e tente de novo.'); }
-  ocupado = true; document.activeElement?.blur(); tela.classList.add('bate'); await espera(480); await jogar(c); tela.hidden = true; tela.classList.remove('aberto', 'bate'); ocupado = false;
+  ocupado = true; deitar(); document.activeElement?.blur(); tela.classList.add('bate'); await espera(480); await jogar(c); tela.hidden = true; tela.classList.remove('aberto', 'bate'); ocupado = false;
 };

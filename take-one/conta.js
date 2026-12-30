@@ -1,5 +1,6 @@
 // Entrar com Google e Apple pelo Firebase. O jogo nunca vê nem guarda senha.
 import { firebase, comApple } from './config-login.js';
+import { motor } from './inicio.js';
 
 const $ = id => document.getElementById(id), SDK = 'https://www.gstatic.com/firebasejs/13.5.1/', local = ['127.0.0.1', 'localhost'].includes(location.hostname);
 const RECADOS = {
@@ -55,6 +56,8 @@ async function ligar() {
     b.hidden = false; ligou(); dispatchEvent(new Event('conta'));
   });
 }
-const abrirLogin = () => { $('login').showModal(); if (/Instagram|FBAN|FBAV|TikTok|musical_ly|Bytedance/i.test(navigator.userAgent)) recado('O Google não deixa entrar por dentro deste aplicativo. Abra o jogo no Chrome ou no Safari.'); };
+$('login').addEventListener('close', () => motor.pausar(false));
+const abrirLogin = () => { motor.pausar(true); $('login').showModal(); // a cidade para enquanto a janela do login está aberta
+  if (/Instagram|FBAN|FBAV|TikTok|musical_ly|Bytedance/i.test(navigator.userAgent)) recado('O Google não deixa entrar por dentro deste aplicativo. Abra o jogo no Chrome ou no Safari.'); };
 $('conta').onclick = e => { e.stopPropagation(); abrirLogin(); };
 if (firebase) ligar().catch(e => console.error('login', e));

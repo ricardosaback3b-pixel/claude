@@ -24,7 +24,7 @@ export const carregar = () => pronto ||= montar().catch(e => { pronto = null; th
 async function montar() {
   const { r, filme } = motor, tex = new T.TextureLoader(), an = r.capabilities.getMaxAnisotropy();
   const luz = async n => { const t = await tex.loadAsync(`assets/${n}.webp`); t.flipY = false; t.channel = 1; t.generateMipmaps = false; t.minFilter = T.LinearFilter; t.colorSpace = T.SRGBColorSpace; await t.image.decode?.(); return t; };
-  const [glb, luzA, luzB, vista] = await Promise.all([new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('assets/quarto.glb'), luz('luz-a'), luz('luz-b'), tex.loadAsync('assets/vista.webp')]);
+  const [glb, luzA, luzB, vista] = await Promise.all([new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('assets/quarto-2.glb'), luz('luz-a'), luz('luz-b'), tex.loadAsync('assets/vista.webp')]);
   const cena = new T.Scene(), cam = new T.PerspectiveCamera(62, 1, .05, 200); cam.rotation.order = 'YXZ';
 
   // o mapa de luz já traz sol e céu; do ambiente fica só o reflexo, mais fraco onde é escuro

@@ -159,8 +159,16 @@ h1 b{display:inline-block;font-weight:inherit}
 .guia:not(.orienta){position:relative}.guia:not(.orienta)::after{content:"";position:absolute;inset:-7px;border:4px solid var(--rec);border-radius:8px;animation:pulsar2 1.15s ease-in-out infinite;pointer-events:none}@keyframes pulsar2{50%{opacity:.35}}
 #cartela{position:absolute;inset:0;z-index:4;display:grid;place-content:center;justify-items:center;gap:14px;padding:28px;background:#0d1217;text-align:center;opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}#cartela.vista{opacity:1;visibility:visible;transition:opacity .4s}
 #cartela h2{margin:0;font-size:clamp(32px,5vw,68px);font-weight:900;font-stretch:120%;letter-spacing:-.03em;line-height:1}#cartela p{margin:0;max-width:44ch;font-size:clamp(17px,1.5vw,21px);text-wrap:balance}#cartela button{min-height:52px;margin-top:14px;padding:0 28px;border:0;border-radius:4px;background:var(--luz);color:#16202a;font-weight:750;cursor:pointer}
+#vire{display:none;position:absolute;inset:0;z-index:5;place-content:center;justify-items:center;gap:14px;padding:28px;background:#0d1217;text-align:center}
+@media(pointer:coarse) and (orientation:portrait){#vire{display:grid}}
+#vire i{width:58px;height:104px;margin-bottom:14px;border:5px solid var(--luz);border-radius:12px;animation:virar 2.4s cubic-bezier(.7,0,.2,1) infinite}@keyframes virar{0%,25%{transform:none}60%,100%{transform:rotate(-90deg)}}
+#vire h2{margin:0;font-size:34px;font-weight:900;font-stretch:115%}#vire p{margin:0;max-width:32ch}#vire button{min-height:52px;padding:0 28px;border:0;border-radius:4px;background:var(--luz);color:#16202a;font-weight:750;cursor:pointer}#vire #vire-m{background:none;color:inherit;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:700px){#pc{padding:0}#monitor{height:100%;border:0;border-radius:0}#pc-barra{padding-top:max(8px,env(safe-area-inset-top))}.aba{padding:0 14px}#pc-corpo{grid-template-columns:1fr}.foto{min-height:0;height:22vh}.loja{grid-template-columns:1fr}.acoes.tres{grid-template-columns:1fr}#dica-jogo{font-size:16px;bottom:22px;padding:12px 16px}#placar-saldo{font-size:19px}}
-@media(max-height:480px){#pc{padding:0}#monitor{width:100%;height:100%;border:0;border-radius:0}#joia{bottom:20px}#dica-jogo{font-size:15px;bottom:14px;max-width:46vw}.sub{margin:4px 0 10px}.lado dl{margin-bottom:10px;gap:5px 18px}}
+@media(max-height:480px){#pc{padding:0}#monitor{width:100%;height:100%;border:0;border-radius:0}#pc-barra{padding:4px max(12px,env(safe-area-inset-left))}.aba,#pc-sair{min-height:40px}
+#pc-corpo{grid-template-columns:.62fr 1.38fr;gap:10px 20px;padding:12px max(16px,env(safe-area-inset-left))}.foto{min-height:0;height:100%}.lado h2{font-size:23px}.sub{font-size:15px;line-height:1.3}.lado dl{grid-template-columns:auto 1fr auto 1.2fr;font-size:15px}dd.grande{font-size:24px}.aviso{margin-bottom:10px;padding:8px 14px;font-size:15px}.orienta{font-size:15px}.acoes{gap:8px}#pc-corpo button{min-height:46px}
+.lado .acoes:has(.preco){grid-template-columns:1.3fr 1fr 1fr}.preco{grid-template-columns:46px 1fr 46px}.preco strong{font-size:24px}
+.loja{gap:14px}.loja article{grid-template-columns:118px 1fr;grid-template-rows:auto 1fr auto;gap:4px 12px;padding:10px}.loja img{grid-row:1/3;height:112px}.loja h3{font-size:17px}.loja p{font-size:14px;line-height:1.3}.loja article button{grid-column:1/-1}
+#placar{left:max(12px,env(safe-area-inset-left))}#joia{left:max(22px,env(safe-area-inset-left))}#cartela h2{font-size:34px}#joia{bottom:20px}#dica-jogo{font-size:15px;bottom:14px;max-width:46vw}.sub{margin:4px 0 10px}.lado dl{margin-bottom:10px;gap:5px 18px}}
 dialog[open]{animation:subir .32s cubic-bezier(.2,.8,.2,1)}
 @keyframes subir{from{opacity:0;transform:translateY(22px)}}
 @media(max-width:700px),(max-aspect-ratio:1/1){
@@ -232,6 +240,7 @@ dialog[open]{animation:subir .32s cubic-bezier(.2,.8,.2,1)}
   <button id="marca" type="button" aria-label="Ir até o ponto marcado" hidden></button>
   <p id="dica-jogo" role="status" tabindex="-1"></p>
   <div id="pc" role="dialog" aria-label="Computador" hidden><div id="monitor"><div id="pc-barra"><div id="pc-abas"></div><button id="pc-sair" type="button">Sair do computador</button></div><div id="pc-corpo"></div></div></div>
+  <div id="vire"><i aria-hidden="true"></i><h2>Vire o celular</h2><p>O jogo é na horizontal. Se a tela não girar, ligue a rotação automática do aparelho.</p><button id="vire-b" type="button">Virar para mim</button><button id="vire-m" type="button">Voltar ao menu</button></div>
   <div id="cartela"><h2 id="cartela-t"></h2><p id="cartela-p"></p><div id="cartela-b"></div></div>
 </section>
 <div id="carga"><div id="fundo"></div><div id="bloco"><div id="claquete"></div><div id="trilho"><i id="barra"></i></div><div id="aviso" role="status">Preparando a orla</div></div></div>

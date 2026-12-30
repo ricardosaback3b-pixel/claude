@@ -93,8 +93,17 @@ function atualizar() {
   q.pintar(j.etapa === 'loja' ? 'Trabalho fechado' : ['entrega', 'sair', 'fim'].includes(j.etapa) ? 'Hoje, 16h40' : '1 proposta nova', j.etapa === 'loja' ? 'Falta escolher o equipamento' : ['entrega', 'sair', 'fim'].includes(j.etapa) ? 'Edifício Maré Alta' : 'Apartamento de frente para o mar');
 }
 
+// ---------- celular deitado ----------
+let cheia = false; // só sai da tela cheia se foi o jogo que entrou
+export async function deitar() { // precisa vir de um toque; no iPhone o navegador não deixa, e aparece o aviso para virar
+  if (!toque) return;
+  try { if (!document.fullscreenElement) { await document.documentElement.requestFullscreen({ navigationUI: 'hide' }); cheia = true; } await screen.orientation.lock('landscape'); } catch {}
+}
+function levantar() { try { screen.orientation.unlock(); } catch {} if (cheia && document.fullscreenElement) document.exitFullscreen().catch(() => {}); cheia = false; }
+$('vire-b').hidden = !document.documentElement.requestFullscreen || !screen.orientation?.lock; $('vire-b').onclick = deitar; $('vire-m').onclick = () => voltar();
+
 // ---------- entrada ----------
-export const adiantar = () => ['quarto.glb', 'luz-a.webp', 'luz-b.webp', 'vista.webp'].forEach(f => fetch('assets/' + f).catch(() => {})); // só baixa; montar pesa e fica para a cartela preta
+export const adiantar = () => ['quarto-2.glb', 'luz-a.webp', 'luz-b.webp', 'vista.webp'].forEach(f => fetch('assets/' + f).catch(() => {})); // só baixa; montar pesa e fica para a cartela preta
 export async function comecar(carreira, gravar, sair) {
   c = carreira; j = c.jogo ??= H.novoJogo(); salvar = gravar; voltar = sair; salvar(); noPc = ocupado = false; mostrado = undefined; alvo = null; $('pc').hidden = true; $('pc').classList.remove('ligado'); $('marca').hidden = true;
   tela.dataset.p = c.personagem; tela.hidden = false; $('joia').hidden = !toque;
@@ -105,7 +114,7 @@ export async function comecar(carreira, gravar, sair) {
   q.medir(); q.equipar(j.etapa === 'entrega' ? j.kit : null); q.nascer(j.etapa); q.aoQuadro = marcar; atualizar(); passo(); motor.tocar(q.quadro);
   await espera(Math.max(400, (novo ? 3200 : 900) - (performance.now() - t0))); if (tela.hidden) return; abrirCena(); q.soltar(true); $('dica-jogo').focus({ preventScroll: true });
 }
-export function parar() { q?.soltar(false); abrirCena(); tela.hidden = true; }
+export function parar() { levantar(); q?.soltar(false); abrirCena(); tela.hidden = true; }
 
 // ---------- controles ----------
 const dedos = new Map(), area = $('area');

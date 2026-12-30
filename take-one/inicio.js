@@ -17,7 +17,7 @@ document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e =
 export const paisagem = v => ['menu', 'rodape', 'veu', 'conta'].forEach(i => { $(i).classList.toggle('some', v); $(i).inert = v; });
 $('ver').onclick = e => { e.stopPropagation(); paisagem(true); };
 let pronto = false; // na abertura, nada responde
-const noMenu = () => pronto && $('elenco').hidden;
+const noMenu = () => pronto && $('elenco').hidden && $('jogo').hidden;
 addEventListener('click', () => noMenu() && paisagem(false));
 addEventListener('keydown', e => {
   if (!noMenu()) return;
@@ -58,7 +58,7 @@ $('som').oninput = () => {
 
 // a logo da abertura voa até o lugar dela no menu e a cidade aparece atrás
 // a escolha do personagem usa isto para parar o 3D e guardar uma foto desfocada da cidade
-export const motor = { pausado: false, pausar(v) { this.pausado = v; this.laco?.(!v); } };
+export const motor = { pausado: false, pausar(v) { this.pausado = v; this.laco?.(!v); }, tocar(f) { this.r.setAnimationLoop(f); } };
 let abriu; window.aberta = new Promise(f => abriu = f);
 async function revelar() {
   $('barra').style.transform = 'none';
@@ -143,6 +143,7 @@ async function iniciar() {
     do await new Promise(f => setTimeout(f, 16)); while (gl.clientWaitSync(f, 0, 0) === gl.TIMEOUT_EXPIRED && performance.now() < fim); gl.deleteSync(f);
   }
   if (location.hash === '#teste') r.info.autoReset = false, window.teste = { THREE, voo, cena, comp, cam, r, medir, nivel: v => { nivel = v; medir(); }, foto: t => { voo(t); cena.userData.passo(.01, t); desenhar(); } };
+  motor.r = r; motor.filme = filme;
   motor.foto = c => {
     desenhar(); const g = c.getContext('2d'), k = g.filter === undefined ? 90 : 480; c.width = k; c.height = Math.round(k * innerHeight / innerWidth);
     if (g.filter !== undefined) g.filter = `blur(${k / 110}px)`; g.imageSmoothingQuality = 'high'; g.drawImage(r.domElement, 0, 0, c.width, c.height);

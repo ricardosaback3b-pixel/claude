@@ -5,6 +5,7 @@
 - Endereço: https://takeone-vdv.vercel.app/
 - Situação: em construção. No ar hoje: a tela inicial em 3D, uma orla que muda conforme a hora local (amanhecer, dia, fim de tarde, anoitecer e noite).
 - Planejado: começar com um celular, gravar imóveis para corretores, comprar tripé e drone, montar portfólio, postar na rede social do jogo, negociar trabalhos e contratar equipe.
+- Começo do jogo (beta): você acorda no seu quarto em 3D, aceita, negocia ou recusa a primeira proposta, escolhe entre tripé com segundo celular ou drone, e sai para gravar.
 - Preço: grátis. Dá para abrir sem conta; entrar com o Google é opcional.
 - Privacidade: https://takeone-vdv.vercel.app/privacidade.html
 - Aparelhos: feito principalmente para computador; também abre no celular.

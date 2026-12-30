@@ -1,0 +1,125 @@
+// O começo da história no quarto: tutorial, computador (proposta e loja) e saída para o trabalho
+import * as H from './historia.js';
+import { motor } from './inicio.js';
+import { carregar } from './quarto.js';
+
+const $ = id => document.getElementById(id), tela = $('jogo'), espera = ms => new Promise(f => setTimeout(f, ms)), toque = matchMedia('(pointer:coarse)').matches;
+const el = (tag, classe, texto) => { const e = document.createElement(tag); if (classe) e.className = classe; if (texto != null) e.textContent = texto; return e; };
+let q, j, c, salvar, voltar, alvo, noPc = false, aba = 'proposta', valor = 0, ocupado = false;
+
+// ---------- cartela preta entre as cenas ----------
+async function cartela(titulo, texto, botoes = []) {
+  $('cartela-t').textContent = titulo; $('cartela-p').textContent = texto; $('cartela-b').replaceChildren(...botoes.map(([t, f]) => { const b = el('button', '', t); b.type = 'button'; b.onclick = f; return b; }));
+  $('cartela').classList.add('vista'); await espera(520);
+}
+const abrirCena = () => $('cartela').classList.remove('vista');
+
+// ---------- tutorial: diz o que fazer e marca onde ----------
+const TUTORIAL = {
+  olhar: [toque ? 'Arraste o dedo pela tela para olhar em volta.' : 'Clique e arraste para olhar em volta.', null],
+  pc: [toque ? 'Toque no quadrado para usar o computador. O botão redondo faz andar.' : 'Clique no quadrado para usar o computador. Para andar, use W A S D.', 'computador'],
+  loja: ['Seu sinal caiu. Volte ao computador e escolha o equipamento.', 'computador'],
+  entrega: ['Seu equipamento chegou. Clique no quadrado para pegar.', 'equipamento'],
+  sair: ['Tudo pronto. Saia pela porta para ir ao trabalho.', 'porta']
+};
+if (toque) TUTORIAL.entrega[0] = 'Seu equipamento chegou. Toque no quadrado para pegar.';
+function passo() {
+  const n = !j.olhou ? 'olhar' : { entrega: 'entrega', sair: 'sair', loja: 'loja' }[j.etapa] ?? 'pc'; [, alvo] = TUTORIAL[n]; $('dica-jogo').textContent = TUTORIAL[n][0];
+  $('dica-jogo').classList.remove('entra'); $('dica-jogo').offsetWidth; $('dica-jogo').classList.add('entra');
+}
+function marcar() { // a cada quadro: o quadrado acompanha o objeto, ou vira seta na borda
+  if (!j.olhou && q.girado > .45 && !noPc) { j.olhou = true; salvar(); passo(); }
+  const m = $('marca'); if (!alvo || noPc || ocupado) return m.hidden = true;
+  m.hidden = false; const p = q.naTela(alvo), l = Math.max(64, Math.min(p.lado, innerHeight * .7, innerWidth * .8)), b = 46, x = Math.min(innerWidth - b, Math.max(b, p.x)), y = Math.min(innerHeight - b, Math.max(b, p.y)), fora = x !== p.x || y !== p.y;
+  m.classList.toggle('fora', fora); m.style.width = m.style.height = (fora ? 56 : l) + 'px'; m.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%)`; m.style.setProperty('--seta', Math.atan2(p.y - innerHeight / 2, p.x - innerWidth / 2) + 'rad');
+}
+$('marca').onclick = async () => {
+  if (ocupado || !alvo) return; const n = alvo, { PONTOS } = await import('./quarto.js'), P = PONTOS[n]; if (ocupado) return;
+  if ($('marca').classList.contains('fora')) { ocupado = true; q.soltar(false); await q.ir([q.eu.x, q.eu.y, q.eu.z], P.p, .7); q.soltar(true); ocupado = false; return; }
+  ocupado = true; q.soltar(false); await q.ir(P.de, P.p);
+  if (n === 'computador') { noPc = true; ocupado = false; aba = j.etapa === 'loja' ? 'loja' : 'proposta'; return abrirPc(); }
+  if (n === 'equipamento') { H.pegar(j); q.equipar(null); salvar(); atualizar(); passo(); await q.ir([-.2, 1.6, .5], PONTOS.porta.p, 1); q.soltar(true); ocupado = false; return; }
+  H.sair(j); salvar(); await fim();
+};
+async function fim() {
+  ocupado = true; const k = H.KITS[j.kit]?.nome.toLowerCase() ?? 'só o seu celular';
+  await cartela('Edifício Maré Alta, 16h40', `Você chegou para gravar com: ${k}. Tem ${H.reais(j.saldo)} na conta e ${H.reais(j.valor - j.sinal)} para receber na entrega. A gravação é a próxima parte do jogo.`, [['Voltar ao menu', voltar]]);
+}
+
+// ---------- computador ----------
+function abrirPc() { valor = j.oferta + 100; $('pc').hidden = false; $('pc').offsetWidth; $('pc').classList.add('ligado'); desenharPc(); }
+async function fecharPc() {
+  if (ocupado) return; ocupado = true; $('pc').classList.remove('ligado'); await espera(200); $('pc').hidden = true; noPc = false; atualizar();
+  passo(); await q.ir([-1.5, 1.6, -.15], j.etapa === 'entrega' ? [.7, .75, .1] : j.etapa === 'sair' ? [1.48, 1.3, 2.18] : [-2.4, 1.2, -.3], .9); q.soltar(true); ocupado = false;
+}
+const botao = (t, classe, f) => { const b = el('button', classe, t); b.type = 'button'; b.onclick = f; return b; };
+const jogar = f => () => { if (!f()) return; salvar(); atualizar(); valor = j.oferta + 100; if (['loja'].includes(j.etapa)) aba = 'proposta'; desenharPc(); };
+function desenharPc(negociando = false) {
+  const corpo = $('pc-corpo'), abas = [['proposta', 'Propostas'], ['loja', 'Loja']].map(([id, t]) => { const b = botao(t, 'aba', () => { aba = id; desenharPc(); }); b.setAttribute('aria-current', aba === id); if (id === 'loja' && j.etapa === 'loja' && aba !== 'loja') b.classList.add('guia'); return b; });
+  $('pc-abas').replaceChildren(...abas); corpo.replaceChildren(); corpo.scrollTop = 0;
+  const guia = t => { const p = el('p', 'orienta', t); return p; };
+  if (aba === 'proposta') {
+    const foto = el('div', 'foto'), lado = el('div', 'lado'), lista = el('dl'), acoes = el('div', 'acoes');
+    lado.append(el('h2', '', 'Vídeo de apartamento à venda'), el('p', 'sub', 'Renato, corretor. Edifício Maré Alta, 12º andar, de frente para o mar.'));
+    for (const [a, b] of [['Paga', H.reais(j.valor || j.oferta)], ['Adiantado', 'Metade ao fechar'], ['Prazo', 'Hoje, até a noite'], ['Melhor luz', 'Das 16h40 às 17h30']]) lista.append(el('dt', '', a), el('dd', a === 'Paga' ? 'grande' : '', b));
+    lado.append(lista); if (j.aviso) { const a = el('p', 'aviso', j.aviso); a.setAttribute('role', 'status'); lado.append(a); }
+    if (['proposta', 'voltou'].includes(j.etapa)) {
+      if (negociando) {
+        const n = el('strong', '', H.reais(valor)), muda = d => () => { valor = Math.min(j.oferta + 400, Math.max(j.oferta + 50, valor + d)); n.textContent = H.reais(valor); }, menos = botao('−', 'passo', muda(-50)), mais = botao('+', 'passo', muda(50)); menos.setAttribute('aria-label', 'Diminuir 50 reais'); mais.setAttribute('aria-label', 'Aumentar 50 reais'); n.setAttribute('aria-live', 'polite');
+        const linha = el('div', 'preco'); linha.append(menos, n, mais); acoes.append(guia('Quanto você quer cobrar? Se pedir demais, ele sobe pouco.'), linha, botao('Enviar preço', 'forte', jogar(() => H.negociar(j, valor))), botao('Cancelar', 'fraco', () => desenharPc()));
+      } else {
+        if (!j.aviso) acoes.append(guia('Você decide: aceite, peça mais ou recuse.')); acoes.classList.add('tres'); if (!j.aviso) acoes.classList.add('guia');
+        const n = botao('Negociar', 'fraco', () => desenharPc(true)); n.disabled = !H.podeNegociar(j); acoes.append(botao('Aceitar', 'forte', jogar(() => H.aceitar(j))), n, botao('Recusar', 'fraco', jogar(() => H.recusar(j))));
+      }
+    } else if (j.etapa === 'sumiu') acoes.append(botao('Esperar outra proposta', 'forte', async () => { if (ocupado) return; ocupado = true; await cartela('Duas horas depois', 'Nenhum outro cliente apareceu.'); H.esperar(j); salvar(); atualizar(); await espera(1300); desenharPc(); abrirCena(); ocupado = false; }));
+    else if (j.etapa === 'loja') acoes.append(guia('Agora escolha o equipamento na loja.'), botao('Abrir a loja', 'forte guia', () => { aba = 'loja'; desenharPc(); }));
+    lado.append(acoes); corpo.append(foto, lado);
+  } else {
+    const l = el('div', 'loja'), topo = el('p', 'orienta', j.etapa === 'loja' ? `Escolha um. Você tem ${H.reais(j.saldo)}.` : ['entrega', 'sair'].includes(j.etapa) ? j.aviso : 'Feche o trabalho antes: o sinal ajuda a pagar.');
+    for (const [id, k] of Object.entries(H.KITS)) {
+      const f = el('article', j.etapa === 'loja' ? 'guia' : ''), i = new Image(); i.src = k.foto; i.alt = ''; const b = botao(j.kit === id ? 'Comprado' : `Comprar por ${H.reais(k.preco)}`, 'forte', async () => { if (!H.comprar(j, id)) return; salvar(); q.equipar(j.kit); desenharPc(); atualizar(); await espera(1100); fecharPc(); }); b.disabled = j.etapa !== 'loja' || k.preco > j.saldo;
+      f.append(i, el('h3', '', k.nome), el('p', '', k.texto), b); l.append(f);
+    }
+    corpo.append(topo, l); if (j.etapa === 'loja') corpo.append(botao('Ir só com o celular que eu já tenho', 'fraco so', () => { if (H.comprar(j, null)) { salvar(); fecharPc(); } }));
+  }
+}
+
+// ---------- barra de cima ----------
+let mostrado;
+function atualizar() {
+  $('placar-nome').textContent = c.nome; $('placar-hora').textContent = `Segunda, ${j.hora}`;
+  const de = mostrado ?? j.saldo, para = j.saldo, t0 = performance.now(); mostrado = para; const s = $('placar-saldo'); s.classList.toggle('sobe', para > de); // o dinheiro corre até o valor novo
+  const corre = t => { const k = Math.min(1, (t - t0) / 700); s.textContent = H.reais(Math.round(de + (para - de) * k)); if (k < 1 && mostrado === para) requestAnimationFrame(corre); }; requestAnimationFrame(corre);
+  q.pintar(j.etapa === 'loja' ? 'Trabalho fechado' : ['entrega', 'sair', 'fim'].includes(j.etapa) ? 'Hoje, 16h40' : '1 proposta nova', j.etapa === 'loja' ? 'Falta escolher o equipamento' : ['entrega', 'sair', 'fim'].includes(j.etapa) ? 'Edifício Maré Alta' : 'Apartamento de frente para o mar');
+}
+
+// ---------- entrada ----------
+export const adiantar = () => ['quarto.glb', 'luz-a.webp', 'luz-b.webp', 'vista.webp'].forEach(f => fetch('assets/' + f).catch(() => {})); // só baixa; montar pesa e fica para a cartela preta
+export async function comecar(carreira, gravar, sair) {
+  c = carreira; j = c.jogo ??= H.novoJogo(); salvar = gravar; voltar = sair; salvar(); noPc = ocupado = false; mostrado = undefined; alvo = null; $('pc').hidden = true; $('pc').classList.remove('ligado'); $('marca').hidden = true;
+  tela.dataset.p = c.personagem; tela.hidden = false; $('joia').hidden = !toque;
+  if (j.etapa === 'fim') { await fim(); return; }
+  const novo = !j.olhou; await cartela(novo ? 'Segunda-feira, 8h12' : `Segunda-feira, ${j.hora}`, novo ? `Você tem um celular bom, ${H.reais(j.saldo)} guardados e nenhum cliente. Ainda.` : 'Voltando para o seu quarto.');
+  const t0 = performance.now();
+  try { q = await carregar(); } catch (e) { console.error('quarto', e); return cartela('O quarto não abriu', motor.r ? 'Confira sua internet e tente de novo.' : 'Este navegador não consegue mostrar 3D. Tente pelo Chrome atualizado.', [['Voltar ao menu', voltar]]); }
+  q.medir(); q.equipar(j.etapa === 'entrega' ? j.kit : null); q.nascer(j.etapa); q.aoQuadro = marcar; atualizar(); passo(); motor.tocar(q.quadro);
+  await espera(Math.max(400, (novo ? 3200 : 900) - (performance.now() - t0))); if (tela.hidden) return; abrirCena(); q.soltar(true); $('dica-jogo').focus({ preventScroll: true });
+}
+export function parar() { q?.soltar(false); abrirCena(); tela.hidden = true; }
+
+// ---------- controles ----------
+const dedos = new Map(), area = $('area');
+area.onpointerdown = e => { area.setPointerCapture(e.pointerId); dedos.set(e.pointerId, [e.clientX, e.clientY]); };
+area.onpointermove = e => { const a = dedos.get(e.pointerId); if (!a || !q) return; const k = (toque ? 1.9 : 1.5) / innerHeight * (innerWidth < innerHeight ? 1.5 : 1.3); q.olhar((e.clientX - a[0]) * k, (e.clientY - a[1]) * k); a[0] = e.clientX; a[1] = e.clientY; };
+area.onpointerup = area.onpointercancel = e => dedos.delete(e.pointerId);
+const joia = $('joia'), pino = joia.firstElementChild; // botão redondo de andar, no celular
+const move = e => { const r = joia.getBoundingClientRect(), R = r.width / 2; let x = (e.clientX - r.left - R) / R, y = (e.clientY - r.top - R) / R; const m = Math.max(1, Math.hypot(x, y)); x /= m; y /= m; if (q) { q.quer.x = x; q.quer.z = y; } pino.style.transform = `translate(${x * R * .55}px,${y * R * .55}px)`; };
+const solta = () => { if (q) q.quer.x = q.quer.z = 0; pino.style.transform = ''; };
+joia.onpointerdown = e => { joia.setPointerCapture(e.pointerId); move(e); }; joia.onpointermove = e => joia.hasPointerCapture(e.pointerId) && move(e); joia.onpointerup = joia.onpointercancel = solta;
+addEventListener('keydown', e => {
+  if (tela.hidden) return; const k = e.key.toLowerCase(); if (e.key === 'Escape') { e.stopPropagation(); return noPc ? fecharPc() : voltar(); }
+  if (noPc || !q) return; if (/^(w|a|s|d|arrow.+)$/.test(k)) { q.tecla[k] = true; e.preventDefault(); } if (k === 'e' && !$('marca').hidden) $('marca').click();
+});
+addEventListener('keyup', e => { if (q) q.tecla[e.key.toLowerCase()] = false; }); addEventListener('blur', () => { if (q) for (const k in q.tecla) q.tecla[k] = false; });
+addEventListener('resize', () => !tela.hidden && q?.medir());
+$('pc-sair').onclick = fecharPc; $('jogo-menu').onclick = () => voltar();

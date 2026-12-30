@@ -1,6 +1,7 @@
 // Cena da orla da tela inicial. Unidade: metro. Eixo x da costa: mar < 8, areia, avenida, prédios > 88.
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import { criarBando } from './bando.js';
 
 const { sin, cos, PI, floor, min, max, abs } = Math;
 let semente = 11;
@@ -367,6 +368,8 @@ export function criarCena(T, r, carregarCeu) {
     }` }));
   mar.renderOrder = 1; mar.frustumCulled = false; cena.add(mar);
 
+  const bando = criarBando(tempo, dobra); add(bando.malha, 0); animar.push(bando.passo);
+
   // os materiais prontos recebem as variáveis da hora
   cena.traverse(o => { const m = o.material; if (!m || m.isShaderMaterial || m.userData.hora) return; m.userData.hora = true; const antes = m.onBeforeCompile, chave = antes.toString(); m.onBeforeCompile = (s, r) => { Object.assign(s.uniforms, H); antes.call(m, s, r); }; m.customProgramCacheKey = () => chave; });
 
@@ -379,6 +382,7 @@ export function criarCena(T, r, carregarCeu) {
     const c = sol.shadow.camera; c.top = foco ? foco.r : 110 + 240 * H.uSol.value.y; c.right = foco ? foco.r : 330; c.left = -c.right; c.bottom = -c.top; c.updateProjectionMatrix(); sol.shadow.needsUpdate = true;
     cena.environmentIntensity = p.amb; luzMat.emissiveIntensity = .7 + p.noite * .4; lampMat.emissiveIntensity = p.noite * 9; fachadas.forEach(m => m.emissiveIntensity = p.noite * .75); feixe.material.opacity = p.noite * .55;
     for (const n of ['sol_', 'haste', 'cadeira', 'pessoa']) inst[n].count = Math.ceil(lotes[n].m.length * p.gente);
+    bando.quantas(p.gente);
   }
   function ambiente() { const novo = pmrem.fromScene(cenaCeu, 0, .1, 100); cena.environment = novo.texture; ambienteAtual?.dispose(); ambienteAtual = novo; }
   const giro = p => ((p.u - Math.atan2(p.dir[2], p.dir[0]) / (2 * PI) - .5) % 1 + 1) % 1; // alinha o sol da foto com a luz

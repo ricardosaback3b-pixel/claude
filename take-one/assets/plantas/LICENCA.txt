@@ -1,0 +1,2 @@
+folhas.webp, folhas_n.webp e casca.webp: arte própria do jogo, modelada e assada por código (assar-plantas.py, Blender + numpy).
+Nenhum material de terceiros.

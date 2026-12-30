@@ -1765,6 +1765,26 @@
    "modelo": "filme em pixel feito no chat (Blender), sem nenhum texto na tela",
    "legenda": "O céu dele caiu. E tinha outro Téo do outro lado. 🌍\nO que você faria se encontrasse você mesmo em outro mundo?\n🎵 \"The End of the World\"\n#historia #animacao3d #curtametragem",
    "obs": "O dono decidiu postar ele mesmo (29/12). A fábrica NÃO publica este vídeo."
+  },
+  {
+   "slug": "fala-a",
+   "tipo": "comedia-curta",
+   "titulo": "Ele só pediu pra falar \"A\"",
+   "data": "2026-12-30",
+   "hora": "21:52",
+   "status": "aprovado",
+   "video": "videos/teo3d/fala-a.mp4",
+   "capa": "videos/teo3d/fala-a-capa.jpg",
+   "legenda": "Ele só pediu pra eu falar \"A\"… 😱\nE o doutor achou só um pouquinho vermelha.\nQuem da sua família grita assim? 👇\n\n#humor #animacao3d #medico",
+   "duracao": 19.7,
+   "modelo": "2",
+   "codigo": "3d/src/eps/Grito.tsx + 3d/ep_grito/som.py",
+   "viral_predictor": {
+    "viral_probability": 72,
+    "fator_mais_fraco": "novelty_score (a piada já é tendência)",
+    "refeito": false
+   },
+   "obs": "Pedido do dono no chat em 30/12/2026: vídeo no canal com o mesmo grito e a mesma música dos vídeos de referência que ele enviou (áudio tirado do vídeo dele). Publica por tarefa própria às 21:52; nenhuma outra tarefa deve postar."
   }
  ],
  "serie_especial": {

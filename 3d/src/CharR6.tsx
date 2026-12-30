@@ -229,7 +229,7 @@ const HeadLamp: React.FC<{ y: number; z: number; on: boolean; beam?: boolean }> 
     </group>
   );
 };
-export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rotY?: number; expr?: Expr; mouth?: number; armR?: number; armL?: number; walk?: number | null; scale?: number; bob?: number; lamp?: boolean; idle?: number; beam?: boolean; sit?: number; headTilt?: number; flatSkin?: boolean }> = ({ look: L, pos, rotY = 0, expr = "neutral", mouth = 0, armR = 0, armL = 0, walk = null, scale = 1, bob = 0, lamp = true, idle = 0, beam = true, sit = 0, headTilt = 0, flatSkin = false }) => {
+export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rotY?: number; expr?: Expr; mouth?: number; armR?: number; armL?: number; walk?: number | null; scale?: number; bob?: number; lamp?: boolean; idle?: number; beam?: boolean; sit?: number; headTilt?: number; flatSkin?: boolean; noFace?: boolean; headKids?: React.ReactNode; armOut?: number }> = ({ look: L, pos, rotY = 0, expr = "neutral", mouth = 0, armR = 0, armL = 0, walk = null, scale = 1, bob = 0, lamp = true, idle = 0, beam = true, sit = 0, headTilt = 0, flatSkin = false, noFace = false, headKids, armOut = 0 }) => {
   // flatSkin (29/12/2026, lição do Espirro): pele com cor fixa da ficha em qualquer luz
   const skinM = flatSkin ? flatSkinMat(L.skin) : plast(L.skin, 0.45);
   // movimento fluido: pernas em seno, braços com atraso de fase e "ease" (mais tempo nas pontas), corpo sobe/desce e balança
@@ -267,7 +267,7 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
         const bend = -(0.1 + 0.6 * Math.min(1, fwd / 0.6) + (walk === null ? 0.03 * Math.sin(idle * 1.6 + sd) : 0));
         const AW = U - 0.005, UP = 1.0 * U, LO = 0.62 * U, HD = 0.44 * U, GAP = 0.018;
         return (
-          <group key={sd} position={[sd * (1.5 * U + 0.004), 4 * U - 0.02, 0]} rotation={[shoulder, 0, 0]}>
+          <group key={sd} position={[sd * (1.5 * U + 0.004), 4 * U - 0.02, 0]} rotation={[shoulder, 0, sd * armOut]}>
             <Box s={[AW, UP, U]} c={L.top} p={[0, -UP / 2 + 0.02, 0]} front={upperTex(L)} r={0.04} />
             <group position={[0, -UP + 0.02 - GAP, 0]} rotation={[bend, 0, 0]}>
               <mesh geometry={rb(AW - 0.04, GAP * 2, U - 0.04, 0.008)} material={plast(dk(L.top, 0.45), 0.9)} position={[0, GAP, 0]} />
@@ -284,7 +284,8 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
       {/* cabeça arredondada */}
       <group position={[0, 4 * U + H / 2 + 0.02, 0]} rotation={[headTilt, 0, -sway * 1.4]}>
         <mesh geometry={rb(H, H, H, 0.26)} material={skinM} />
-        <mesh position={[0, -0.02, H / 2 + 0.004]}><planeGeometry args={[H * 0.9, H * 0.9]} /><meshBasicMaterial map={face} transparent toneMapped={false} /></mesh>
+        {headKids}
+        {!noFace && <mesh position={[0, -0.02, H / 2 + 0.004]}><planeGeometry args={[H * 0.9, H * 0.9]} /><meshBasicMaterial map={face} transparent toneMapped={false} /></mesh>}
         {L.beard && <mesh geometry={rb(H * 0.7, H * 0.32, 0.12, 0.05)} material={plast(L.beard, 0.8)} position={[0, -H * 0.3, H / 2 + 0.03]} />}
         {L.glasses && [-1, 1].map((sd) => <mesh key={sd} geometry={rb(H * 0.27, H * 0.17, 0.06, 0.03)} material={plast(L.glasses!, 0.15)} position={[sd * H * 0.15, H * 0.034, H / 2 + 0.035]} />)}
         {L.glasses && <mesh geometry={rb(H * 0.1, 0.03, 0.04, 0.01)} material={plast(L.glasses, 0.15)} position={[0, H * 0.06, H / 2 + 0.035]} />}

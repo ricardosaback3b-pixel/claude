@@ -1,7 +1,7 @@
 // Novo jogo: login, escolha do personagem e começo da carreira
 import { motor, paisagem } from './inicio.js';
 import { exigir, usuario } from './conta.js';
-import { adiantar, comecar, deitar, parar } from './jogo.js';
+import { adiantar, comecar, deitar, parar, visitar } from './jogo.js';
 
 const $ = id => document.getElementById(id), tela = $('elenco'), pessoas = [...tela.querySelectorAll('.pessoa')], parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const espera = ms => new Promise(f => setTimeout(f, parado ? 0 : ms)), ler = k => { try { return localStorage.getItem('takeone_' + k); } catch { return null; } };
@@ -46,3 +46,9 @@ $('ficha').onsubmit = async e => {
   try { localStorage.setItem('takeone_carreira_' + dono.uid, JSON.stringify(c)); localStorage.setItem('takeone_ultima', dono.uid); } catch { return escrever('Não deu para salvar', 'Seu navegador está bloqueando os dados deste site. Libere e tente de novo.'); }
   ocupado = true; deitar(); document.activeElement?.blur(); tela.classList.add('bate'); await espera(480); await jogar(c); tela.hidden = true; tela.classList.remove('aberto', 'bate'); ocupado = false;
 };
+
+// endereço direto para passear por um lugar pronto, sem carreira: ?lugar=casamento
+if (new URLSearchParams(location.search).get('lugar') === 'casamento') window.aberta.then(async () => {
+  motor.pausar(true); paisagem(true); deitar();
+  await visitar('Casamento na praia', 'Hoje, no fim da tarde. Chegue antes dos convidados e conheça o lugar.', async () => { const q = await (await import('./casamento.js')).montarCasamento(); motor.pausar(false); return q; }, () => location.assign('./'));
+});

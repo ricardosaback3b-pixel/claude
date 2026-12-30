@@ -111,10 +111,16 @@ export async function comecar(carreira, gravar, sair) {
   const novo = !j.olhou; await cartela(novo ? 'Segunda-feira, 8h12' : `Segunda-feira, ${j.hora}`, novo ? `Você tem um celular bom, ${H.reais(j.saldo)} guardados e nenhum cliente. Ainda.` : 'Voltando para o seu quarto.');
   const t0 = performance.now();
   try { q = await carregar(); } catch (e) { console.error('quarto', e); return cartela('O quarto não abriu', motor.r ? 'Confira sua internet e tente de novo.' : 'Este navegador não consegue mostrar 3D. Tente pelo Chrome atualizado.', [['Voltar ao menu', voltar]]); }
-  q.medir(); q.equipar(j.etapa === 'entrega' ? j.kit : null); q.nascer(j.etapa); q.aoQuadro = marcar; atualizar(); passo(); motor.tocar(q.quadro);
+  q.medir(); q.equipar(j.etapa === 'entrega' ? j.kit : null); q.nascer(j.etapa); q.quando(marcar); atualizar(); passo(); motor.tocar(q.quadro);
   await espera(Math.max(400, (novo ? 3200 : 900) - (performance.now() - t0))); if (tela.hidden) return; abrirCena(); q.soltar(true); $('dica-jogo').focus({ preventScroll: true });
 }
-export function parar() { levantar(); q?.soltar(false); abrirCena(); tela.hidden = true; }
+export async function visitar(titulo, texto, criar, sair) { // passeio livre por um lugar, sem tutorial
+  voltar = sair; tela.classList.add('visita'); tela.hidden = false; $('joia').hidden = !toque; $('marca').hidden = true; alvo = null; noPc = ocupado = false;
+  await cartela(titulo, texto); const t0 = performance.now(); q = await criar();
+  $('dica-jogo').textContent = toque ? 'Ande com o botão redondo e arraste a tela para olhar.' : 'Ande com W A S D e arraste para olhar.'; setTimeout(() => $('dica-jogo').textContent = '', 9000);
+  await espera(Math.max(300, 1800 - (performance.now() - t0))); abrirCena(); q.soltar(true);
+}
+export function parar() { levantar(); tela.classList.remove('visita'); q?.soltar(false); abrirCena(); tela.hidden = true; }
 
 // ---------- controles ----------
 const dedos = new Map(), area = $('area');
@@ -130,5 +136,5 @@ addEventListener('keydown', e => {
   if (noPc || !q) return; if (/^(w|a|s|d|arrow.+)$/.test(k)) { q.tecla[k] = true; e.preventDefault(); } if (k === 'e' && !$('marca').hidden) $('marca').click();
 });
 addEventListener('keyup', e => { if (q) q.tecla[e.key.toLowerCase()] = false; }); addEventListener('blur', () => { if (q) for (const k in q.tecla) q.tecla[k] = false; });
-addEventListener('resize', () => !tela.hidden && q?.medir());
+addEventListener('resize', () => !tela.hidden && q?.medir?.());
 $('pc-sair').onclick = fecharPc; $('jogo-menu').onclick = () => voltar();

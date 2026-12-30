@@ -372,10 +372,11 @@ export function criarCena(T, r, carregarCeu) {
 
   // ---------- passagem das horas ----------
   const cenaCeu = new THREE.Scene(), pmrem = new THREE.PMREMGenerator(r); cenaCeu.add(domo.clone()); let ambienteAtual;
+  let foco; // num evento, a sombra se concentra em volta dele e fica nítida
   function aplicar(p) {
     H.uSol.value.fromArray(p.dir).normalize(); H.uFrio.value.fromArray(p.frio); H.uQuente.value.fromArray(p.quente); H.uBrilho.value.fromArray(p.brilho); H.uDens.value = p.nevoa; H.uNoite.value = p.noite; H.uAgua.value = p.agua;
     sol.color.fromArray(p.luz); sol.intensity = p.forca; sol.position.copy(H.uSol.value).multiplyScalar(900).add(sol.target.position);
-    const c = sol.shadow.camera; c.top = 110 + 240 * H.uSol.value.y; c.bottom = -c.top; c.updateProjectionMatrix(); sol.shadow.needsUpdate = true;
+    const c = sol.shadow.camera; c.top = foco ? foco.r : 110 + 240 * H.uSol.value.y; c.right = foco ? foco.r : 330; c.left = -c.right; c.bottom = -c.top; c.updateProjectionMatrix(); sol.shadow.needsUpdate = true;
     cena.environmentIntensity = p.amb; luzMat.emissiveIntensity = .7 + p.noite * .4; lampMat.emissiveIntensity = p.noite * 9; fachadas.forEach(m => m.emissiveIntensity = p.noite * .75); feixe.material.opacity = p.noite * .55;
     for (const n of ['sol_', 'haste', 'cadeira', 'pessoa']) inst[n].count = Math.ceil(lotes[n].m.length * p.gente);
   }
@@ -397,6 +398,12 @@ export function criarCena(T, r, carregarCeu) {
     H.uMix.value = e; aplicar(p); if (k - passoAmb > .12) { passoAmb = k; ambiente(); } if (k === 1) terminar();
   }
   cena.userData = {
+    chao: x => areiaY(x) - .02,
+    reservar(x, z, r, livre) { // abre espaço na praia e aproxima a sombra
+      foco = { r }; sol.target.position.set(x, 1, z); sol.shadow.normalBias = .025; sol.shadow.bias = -.0002; const m = new THREE.Matrix4(), p = new THREE.Vector3();
+      for (const n of ['sol_', 'haste', 'cadeira', 'pessoa']) { for (let i = 0; i < lotes[n].m.length; i++) { inst[n].getMatrixAt(i, m); p.setFromMatrixPosition(m); if (Math.hypot(p.x - x, p.z - z) < livre) inst[n].setMatrixAt(i, m.makeScale(0, 0, 0)); } inst[n].instanceMatrix.needsUpdate = true; }
+      aplicar(HORAS[hora]);
+    },
     folhagem: cena.children.filter(o => o.userData.semAO || o.material?.alphaTest > 0 || o.material?.transparent), sol, mudar,
     passo(dt, t) { tempo.value = t; animar.forEach(f => f(dt, t)); transicao(dt); }
   };

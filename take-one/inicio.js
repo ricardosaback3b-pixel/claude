@@ -116,7 +116,7 @@ async function iniciar() {
   const medir = () => {
     const w = innerWidth, h = innerHeight; r.setPixelRatio(Math.min(devicePixelRatio, [.75, 1, Math.sqrt(8.3e6 / (w * h))][nivel])); r.setSize(w, h, false); // máxima = todos os pontos da tela, até 4K
     comp.setPixelRatio(r.getPixelRatio()); comp.setSize(w, h); ao.enabled = nivel === 2; brilho.enabled = nivel > 0;
-    cam.aspect = w / h; cam.fov = w < h ? 62 : 42; cam.updateProjectionMatrix();
+    cam.aspect = w / h; cam.fov = motor.guia ? (w < h ? 76 : 60) : w < h ? 62 : 42; cam.near = motor.guia ? .15 : 1; cam.updateProjectionMatrix();
   };
   const q = $('qualidade'); q.value = guardado('qualidade') ?? '2'; if (!q.value) q.value = '2'; nivel = +q.value;
   q.onchange = () => { guardar('qualidade', q.value); nivel = +q.value; medir(); };
@@ -126,13 +126,13 @@ async function iniciar() {
   const alvo = new THREE.Vector3(), { sin } = Math;
   function voo(t) { // drone: avanço lento de ida e volta + respiro da mão + mouse
     const k = .5 - .5 * Math.cos(t * .045); mouse.a += (mouse.x - mouse.a) * .04; mouse.b += (mouse.y - mouse.b) * .04;
-    cam.position.set(4 + 14 * k + sin(t * .37) * .5, 41 + 9 * k + sin(t * .53) * .35, 178 - 78 * k);
+    cam.rotation.order = 'XYZ'; cam.position.set(4 + 14 * k + sin(t * .37) * .5, 41 + 9 * k + sin(t * .53) * .35, 178 - 78 * k);
     alvo.set(26 - 22 * k + mouse.a * 26 + sin(t * .29) * .8, 17 + 6 * k - mouse.b * 12 + sin(t * .41) * .5, -110 - 78 * k); cam.lookAt(alvo);
   }
   let t = 0, ultimo = 0, partida = 0;
   const quadro = agora => { // o drone arranca devagar
     partida ||= agora; const dt = Math.min((agora - ultimo) / 1000, .05) * Math.min(1, (agora - partida) / 1500); ultimo = agora; if (!parado) t += dt;
-    voo(t); cena.userData.passo(parado ? 0 : dt, t); filme.uniforms.t.value = t % 10; desenhar();
+    motor.guia ? motor.guia(Math.min(dt, .05), cam) : voo(t); cena.userData.passo(parado ? 0 : dt, t); filme.uniforms.t.value = t % 10; desenhar();
   };
   $('barra').style.transform = 'scaleX(.92)'; await new Promise(f => setTimeout(f, 60));
   r.setRenderTarget(comp.renderTarget1); await r.compileAsync(cena, cam); r.setRenderTarget(null); // compila sem congelar a abertura
@@ -143,7 +143,8 @@ async function iniciar() {
     do await new Promise(f => setTimeout(f, 16)); while (gl.clientWaitSync(f, 0, 0) === gl.TIMEOUT_EXPIRED && performance.now() < fim); gl.deleteSync(f);
   }
   if (location.hash === '#teste') r.info.autoReset = false, window.teste = { THREE, voo, cena, comp, cam, r, medir, nivel: v => { nivel = v; medir(); }, foto: t => { voo(t); cena.userData.passo(.01, t); desenhar(); } };
-  motor.r = r; motor.filme = filme;
+  motor.r = r; motor.filme = filme; motor.cena = cena; motor.cam = cam; motor.medir = medir; motor.brilho = brilho; motor.hora = h => { sh.value = h; return cena.userData.mudar(h, 0); };
+  motor.desenhar = t => { cena.userData.passo(.01, t); desenhar(); };
   motor.foto = c => {
     desenhar(); const g = c.getContext('2d'), k = g.filter === undefined ? 90 : 480; c.width = k; c.height = Math.round(k * innerHeight / innerWidth);
     if (g.filter !== undefined) g.filter = `blur(${k / 110}px)`; g.imageSmoothingQuality = 'high'; g.drawImage(r.domElement, 0, 0, c.width, c.height);

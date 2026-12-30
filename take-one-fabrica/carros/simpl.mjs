@@ -1,0 +1,2 @@
+import fs from 'fs';import {MeshoptSimplifier as M} from '/home/claude/quarto/node_modules/meshoptimizer/index.js';await M.ready;const n=process.argv[2];const f=(p,T)=>{const b=fs.readFileSync(p);return new T(b.buffer.slice(b.byteOffset,b.byteOffset+b.length))};const v=f(n+'.v',Float32Array),no=f(n+'.n',Float32Array),t=f(n+'.f',Uint32Array);
+for(const [k,q,e] of [['a',13500,.004],['b',1100,.03]]){const [r,er]=M.simplifyWithAttributes(t,v,3,no,3,[.8,.8,.8],null,q*3,e,[]);fs.writeFileSync(n+'.'+k,Buffer.from(r.buffer,r.byteOffset,r.byteLength));console.log(n,k,r.length/3,er)}

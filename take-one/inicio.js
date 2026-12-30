@@ -90,7 +90,7 @@ async function iniciar() {
   }));
   await window.abertura; $('aviso').textContent = 'Levantando os prédios'; await new Promise(f => setTimeout(f, 60));
   const carregarCeu = async n => { const t = await new THREE.TextureLoader().loadAsync(`assets/ceu_${n}.jpg`); t.wrapS = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; await t.image.decode().catch(() => {}); r.initTexture(t); return t; };
-  const cena = criarCena(T, r, carregarCeu), cam = new THREE.PerspectiveCamera(42, 1, 1, 12000);
+  const cena = await criarCena(T, r, carregarCeu), cam = new THREE.PerspectiveCamera(42, 1, 1, 12000);
   // hora do dia: segue o relógio do aparelho, ou a que a pessoa escolher
   const sh = $('hora'); sh.value = guardado('hora') ?? 'relogio'; if (!sh.value) sh.value = 'relogio';
   const acertarHora = seg => cena.userData.mudar(sh.value === 'relogio' ? horaDe(new Date()) : sh.value, seg).catch(console.error);

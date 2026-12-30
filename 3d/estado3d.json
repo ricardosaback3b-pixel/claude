@@ -914,7 +914,7 @@
    "titulo": "Nessa cidade, quem atravessa perde a voz",
    "data": "2026-12-29",
    "modelo": "2",
-   "status": "aprovado",
+   "status": "publicado",
    "video": "videos/teo3d/vila-da-cerca.mp4",
    "quadro_limpo": "videos/teo3d/vila-da-cerca_capa_limpo.png",
    "composicao": "Vila (src/eps/Vila.tsx; quadro limpo: VilaLimpo)",
@@ -961,7 +961,9 @@
     },
     "fator_mais_fraco": "shareability",
     "refeito": false
-   }
+   },
+   "media_id": "18159948649551246",
+   "publicado_em": "2026-12-29T21:56:00-03:00"
   }
  ],
  "vozes": {

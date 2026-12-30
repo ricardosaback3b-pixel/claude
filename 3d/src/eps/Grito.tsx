@@ -10,21 +10,21 @@ import { Cam, smooth, lerp, glide, cu, B, Cyl, Label, Glow, Sky, CamRig, canvasT
 import { Sun } from "./divida_parts";
 import { Carro } from "./divida2_parts";
 
-type V3 = [number, number, number];
+export type V3 = [number, number, number];
 const PI = Math.PI;
-const { S, Q, s2, s3 } = T;
+const { S, Q, s2, s3, sa, sm } = T;
 const [D1, D2, D3, D4] = T.drops;
 export const GRITO_FRAMES = Math.round(T.total * 30);
 const NILO: R6Look = { skin: "#e3b48f", top: "#f6f6f2", pants: "#4a6a8a", tie: "#c8382e", tag: "DR", mustache: true, hair: "#8a8a92", hairStyle: "short", boots: "#2a2a2a" };
 const NILO_Q: R6Look = { ...NILO, top: "#cfc9bd", pants: "#46586a", tie: "#8a3a30", hair: "#17171a", hairStyle: "none" };
-const h01 = (i: number, k = 1) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
-const hr = (i: number, k: number, a: number, b: number) => a + (b - a) * h01(i, k);
-const jit = (t: number, a: number) => [Math.sin(t * 71) * a, Math.sin(t * 93 + 2) * a] as const;
-const shk = (c: Cam, t: number, a: number): Cam => { const [x, y] = jit(t, a); return { ...c, pos: [c.pos[0] + x, c.pos[1] + y, c.pos[2]], look: [c.look[0] + x * 0.6, c.look[1] - y * 0.6, c.look[2]], roll: (c.roll ?? 0) + Math.sin(t * 57) * a * 0.12 }; };
+export const h01 = (i: number, k = 1) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
+export const hr = (i: number, k: number, a: number, b: number) => a + (b - a) * h01(i, k);
+export const jit = (t: number, a: number) => [Math.sin(t * 71) * a, Math.sin(t * 93 + 2) * a] as const;
+export const shk = (c: Cam, t: number, a: number): Cam => { const [x, y] = jit(t, a); return { ...c, pos: [c.pos[0] + x, c.pos[1] + y, c.pos[2]], look: [c.look[0] + x * 0.6, c.look[1] - y * 0.6, c.look[2]], roll: (c.roll ?? 0) + Math.sin(t * 57) * a * 0.12 }; };
 
 // ================= boca gigante =================
 const HH = 0.9; // cabeça do CharR6
-const eyeTex = (k: "aperta" | "abre" | "doce") => canvasTex("eyeG" + k, 512, 256, (g) => {
+export const eyeTex = (k: "aperta" | "abre" | "doce") => canvasTex("eyeG" + k, 512, 256, (g) => {
   g.lineCap = "round"; g.lineJoin = "round";
   for (const sd of [-1, 1]) {
     const x = 256 + sd * 118;
@@ -37,11 +37,11 @@ const eyeTex = (k: "aperta" | "abre" | "doce") => canvasTex("eyeG" + k, 512, 256
   }
 });
 const M = (c: string, r = 0.5) => <meshStandardMaterial color={c} roughness={r} />;
-const RB: React.FC<{ s: V3; p: V3; c: string; r?: V3; basic?: boolean }> = ({ s, p, c, r, basic }) => <mesh position={p} rotation={r}><boxGeometry args={s} />{basic ? <meshBasicMaterial color={c} toneMapped={false} /> : M(c)}</mesh>;
+export const RB: React.FC<{ s: V3; p: V3; c: string; r?: V3; basic?: boolean }> = ({ s, p, c, r, basic }) => <mesh position={p} rotation={r}><boxGeometry args={s} />{basic ? <meshBasicMaterial color={c} toneMapped={false} /> : M(c)}</mesh>;
 const cx0 = (g: THREE.Path, w: number, h: number, r: number, oy = 0) => { const x = w / 2, y = h / 2; g.moveTo(-x + r, -y + oy); g.lineTo(x - r, -y + oy); g.quadraticCurveTo(x, -y + oy, x, -y + r + oy); g.lineTo(x, y - r + oy); g.quadraticCurveTo(x, y + oy, x - r, y + oy); g.lineTo(-x + r, y + oy); g.quadraticCurveTo(-x, y + oy, -x, y - r + oy); g.lineTo(-x, -y + r + oy); g.quadraticCurveTo(-x, -y + oy, -x + r, -y + oy); };
 const moldura = (W: number, H: number, r: number, w: number, h: number, q: number, oy: number) => { const a = new THREE.Shape(); cx0(a, W, H, r); const b = new THREE.Path(); cx0(b, w, h, Math.max(0.01, q), oy); a.holes.push(b); return a; };
 /** o = abertura (0..1.4): o queixo desce e a boca vira um túnel com dentes, língua e campainha */
-const Boca: React.FC<{ o: number; t: number; eyes?: "aperta" | "abre"; skin?: string }> = ({ o, t, eyes = "aperta", skin = "#b9774f" }) => {
+export const Boca: React.FC<{ o: number; t: number; eyes?: "aperta" | "abre"; skin?: string }> = ({ o, t, eyes = "aperta", skin = "#b9774f" }) => {
   const w = HH * (0.86 + 0.42 * o), hh = 0.16 + 1.15 * o, z = HH / 2, wob = 1 + Math.sin(t * 62) * 0.03 * o;
   const top = -0.13, cy = top - hh / 2, F = 0.12 + 0.1 * o; // F: quanto a boca avança
   const lip = "#8f4f38", n = 6, tw = (w - 0.2) / n, rr = Math.min(hh, w) * 0.24;
@@ -64,11 +64,11 @@ const Boca: React.FC<{ o: number; t: number; eyes?: "aperta" | "abre"; skin?: st
     </group>
   );
 };
-const Teo: React.FC<{ pos: V3; rotY?: number; o: number; t: number; eyes?: "aperta" | "abre"; tilt?: number; arm?: number; out?: number; sit?: number; scale?: number }> = ({ pos, rotY = 0, o, t, eyes, tilt = -0.12, arm = -0.35, out = 0, sit = 1, scale = 1 }) =>
+export const Teo: React.FC<{ pos: V3; rotY?: number; o: number; t: number; eyes?: "aperta" | "abre"; tilt?: number; arm?: number; out?: number; sit?: number; scale?: number }> = ({ pos, rotY = 0, o, t, eyes, tilt = -0.12, arm = -0.35, out = 0, sit = 1, scale = 1 }) =>
   <CharR6 lamp={false} flatSkin look={TEO_R6} pos={pos} rotY={rotY} sit={sit} idle={0} headTilt={tilt} armR={arm} armL={arm} armOut={out} noFace scale={scale} headKids={<Boca o={o} t={t} eyes={eyes} />} />;
 
-const fuligem = () => canvasTex("fulig", 256, 256, (g) => { for (const [x, y, r] of [[36, 200, 30], [60, 214, 22], [212, 60, 26], [226, 84, 18], [200, 206, 24], [30, 50, 16]]) for (let i = 0; i < 9; i++) { g.fillStyle = "rgba(40,34,30,0.22)"; g.beginPath(); g.ellipse(x + hr(i, x, -r, r) * 0.5, y + hr(i, y, -r, r) * 0.4, r * hr(i, 3, 0.5, 1), r * hr(i, 4, 0.35, 0.7), hr(i, 5, 0, 3), 0, 7); g.fill(); } });
-const Puffs: React.FC<{ p: V3; k: number; n?: number; r?: number; s?: number; c?: string[] }> = ({ p, k, n = 22, r = 9, s = 1.6, c = ["#f4ead8", "#ffd890", "#e8ddca"] }) => k <= 0 || k > 1.6 ? null : <group position={p}>{Array.from({ length: n }, (_, i) => { const a = h01(i, 1) * 2 * PI, e = 1 - Math.exp(-k * 3), d = r * e * hr(i, 2, 0.4, 1); return <mesh key={i} position={[Math.cos(a) * d, Math.abs(Math.sin(i * 2.1)) * d * 0.45 + 0.3, Math.sin(a) * d * 0.8]} scale={s * hr(i, 3, 0.6, 1.4) * (0.4 + e)}><sphereGeometry args={[1, 14, 10]} /><meshStandardMaterial color={c[i % c.length]} transparent opacity={Math.max(0, 0.9 - k * 0.75)} depthWrite={false} roughness={1} /></mesh>; })}</group>;
+export const fuligem = () => canvasTex("fulig", 256, 256, (g) => { for (const [x, y, r] of [[36, 200, 30], [60, 214, 22], [212, 60, 26], [226, 84, 18], [200, 206, 24], [30, 50, 16]]) for (let i = 0; i < 9; i++) { g.fillStyle = "rgba(40,34,30,0.22)"; g.beginPath(); g.ellipse(x + hr(i, x, -r, r) * 0.5, y + hr(i, y, -r, r) * 0.4, r * hr(i, 3, 0.5, 1), r * hr(i, 4, 0.35, 0.7), hr(i, 5, 0, 3), 0, 7); g.fill(); } });
+export const Puffs: React.FC<{ p: V3; k: number; n?: number; r?: number; s?: number; c?: string[] }> = ({ p, k, n = 22, r = 9, s = 1.6, c = ["#f4ead8", "#ffd890", "#e8ddca"] }) => k <= 0 || k > 1.6 ? null : <group position={p}>{Array.from({ length: n }, (_, i) => { const a = h01(i, 1) * 2 * PI, e = 1 - Math.exp(-k * 3), d = r * e * hr(i, 2, 0.4, 1); return <mesh key={i} position={[Math.cos(a) * d, Math.abs(Math.sin(i * 2.1)) * d * 0.45 + 0.3, Math.sin(a) * d * 0.8]} scale={s * hr(i, 3, 0.6, 1.4) * (0.4 + e)}><sphereGeometry args={[1, 14, 10]} /><meshStandardMaterial color={c[i % c.length]} transparent opacity={Math.max(0, 0.9 - k * 0.75)} depthWrite={false} roughness={1} /></mesh>; })}</group>;
 // ================= doutor =================
 const Dr: React.FC<{ pos: V3; rotY?: number; r?: V3; expr?: string; mouth?: number; armR?: number; armL?: number; out?: number; q?: boolean; blow?: number; t?: number; tilt?: number; tool?: boolean }> = ({ pos, rotY = 0, r = [0, 0, 0], expr = "neutral", mouth = 0, armR = 0, armL = 0, out = 0, q, blow = 0, t = 0, tilt = 0, tool }) => (
   <group position={pos} rotation={[r[0], rotY + r[1], r[2]]}>
@@ -92,7 +92,7 @@ const Dr: React.FC<{ pos: V3; rotY?: number; r?: V3; expr?: string; mouth?: numb
 const azul = () => canvasTex("azulejo", 256, 256, (g) => { g.fillStyle = "#dfeef0"; g.fillRect(0, 0, 256, 256); g.strokeStyle = "#b4d2d6"; g.lineWidth = 5; for (let i = 0; i <= 4; i++) { g.beginPath(); g.moveTo(i * 64, 0); g.lineTo(i * 64, 256); g.moveTo(0, i * 64); g.lineTo(256, i * 64); g.stroke(); } });
 const letras = () => canvasTex("letras", 384, 512, (g) => { g.fillStyle = "#fffdf6"; g.fillRect(0, 0, 384, 512); g.strokeStyle = "#2a5a8a"; g.lineWidth = 14; g.strokeRect(7, 7, 370, 498); g.fillStyle = "#16202c"; g.textAlign = "center"; ["A", "A A", "A A A", "A A A A", "A A A A A"].forEach((s, i) => { g.font = `900 ${150 - i * 28}px Montserrat, sans-serif`; g.fillText(s, 192, [150, 262, 350, 418, 468][i]); }); });
 const CHR: V3 = [0, -0.36, 0]; // Téo sentado na maca (assento em y = 1.08)
-const Maca: React.FC = () => (
+export const Maca: React.FC = () => (
   <group>
     <B s={[2.3, 0.3, 2.0]} p={[0, 0.9, -0.25]} c="#2fa39a" rough={0.5} />
     <B s={[2.0, 0.03, 2.02]} p={[0, 1.06, -0.25]} c="#f8f8f4" />
@@ -107,7 +107,7 @@ const TR: { s: V3; p: V3; c: string }[] = [
   { s: [1.6, 0.12, 0.9], p: [3.0, 1.9, -0.6], c: "#cfd8de" }, { s: [0.5, 0.35, 0.1], p: [2.9, 2.15, -0.6], c: "#fff" },
 ];
 /** boom: segundos desde a explosão (<0 = intacta); vento: 0..1 treme tudo */
-const Sala: React.FC<{ t: number; boom?: number; vento?: number }> = ({ t, boom = -1, vento = 0 }) => {
+export const Sala: React.FC<{ t: number; boom?: number; vento?: number; vo?: { tex: () => THREE.Texture; pecas: { s: V3; p: V3; c: string }[]; chao: [string, string, string] } }> = ({ t, boom = -1, vento = 0, vo }) => {
   const k = Math.max(0, boom), e = 1 - Math.exp(-k * 3.2);
   const wall = (key: string, s: V3, p: V3, dir: V3, i: number) => {
     // cada parede se parte em 3x3 pedaços
@@ -117,43 +117,43 @@ const Sala: React.FC<{ t: number; boom?: number; vento?: number }> = ({ t, boom 
       const off = (a - 1), oy = (b - 1) * s[1] / 3;
       const q: V3 = [p[0] + (ax === 0 ? off * s[0] / 3 : 0), p[1] + oy, p[2] + (ax === 2 ? off * s[2] / 3 : 0)];
       const v = hr(id, 1, 14, 26);
-      out.push(<mesh key={key + a + b} castShadow receiveShadow position={[q[0] + dir[0] * v * e + off * e * 5 * (ax === 0 ? 1 : 0), q[1] + e * hr(id, 2, 4, 14) - k * k * 1.5, q[2] + dir[2] * v * e + off * e * 5 * (ax === 2 ? 1 : 0)]} rotation={[k * hr(id, 3, -5, 5), k * hr(id, 4, -5, 5), k * hr(id, 5, -5, 5)]}><boxGeometry args={sz} /><meshStandardMaterial map={azul()} roughness={0.8} /></mesh>);
+      out.push(<mesh key={key + a + b} castShadow receiveShadow position={[q[0] + dir[0] * v * e + off * e * 5 * (ax === 0 ? 1 : 0), q[1] + e * hr(id, 2, 4, 14) - k * k * 1.5, q[2] + dir[2] * v * e + off * e * 5 * (ax === 2 ? 1 : 0)]} rotation={[k * hr(id, 3, -5, 5), k * hr(id, 4, -5, 5), k * hr(id, 5, -5, 5)]}><boxGeometry args={sz} /><meshStandardMaterial map={vo ? vo.tex() : azul()} roughness={0.8} /></mesh>);
     }
     return out;
   };
   const tr = vento * 0.05;
   return (
     <group>
-      <B s={[10, 0.2, 9]} p={[0, -0.1, 0]} c="#c9d6d4" />
-      {Array.from({ length: 20 }, (_, i) => <B key={i} s={[1.9, 0.01, 1.7]} p={[-4 + (i % 5) * 2, 0.006, -3.4 + Math.floor(i / 5) * 2]} c={(i + Math.floor(i / 5)) % 2 ? "#e6efee" : "#a9cdc9"} cast={false} />)}
+      <B s={[10, 0.2, 9]} p={[0, -0.1, 0]} c={vo ? vo.chao[0] : "#c9d6d4"} />
+      {Array.from({ length: 20 }, (_, i) => <B key={i} s={[1.9, 0.01, 1.7]} p={[-4 + (i % 5) * 2, 0.006, -3.4 + Math.floor(i / 5) * 2]} c={(i + Math.floor(i / 5)) % 2 ? (vo ? vo.chao[1] : "#e6efee") : vo ? vo.chao[2] : "#a9cdc9"} cast={false} />)}
       {wall("b", [10, 6, 0.2], [0, 3, -4], [0, 0, -1], 0)}
       {wall("l", [0.2, 6, 8], [-5, 3, 0], [-1, 0, 0], 1)}
       {wall("r", [0.2, 6, 8], [5, 3, 0], [1, 0, 0], 2)}
-      <Maca />
-      {TR.map((o, i) => { const j = Math.sin(t * 60 + i * 3) * tr; const dx = o.p[0], dz = o.p[2] - 0.5, l = Math.hypot(dx, dz) || 1, v = hr(i, 7, 8, 18); return <mesh key={i} castShadow position={[o.p[0] + j + (dx / l) * v * e, o.p[1] + Math.abs(j) + e * hr(i, 8, 3, 9), o.p[2] + (dz / l) * v * e]} rotation={[k * hr(i, 9, -9, 9), k * 4, j * 3 + k * hr(i, 10, -9, 9)]}><boxGeometry args={o.s} />{M(o.c)}</mesh>; })}
-      {k === 0 && <><B s={[3.2, 0.1, 0.5]} p={[-2.4, 2.2, -3.4]} c="#a8703a" /><B s={[3.2, 0.1, 0.5]} p={[-2.4, 3.35, -3.4]} c="#a8703a" /></>}
-      <mesh position={[1.7 + e * 6, 4.0 + e * 8, -3.86 - e * 14]} rotation={[k * 6, k * 3, Math.sin(t * 60) * tr * 2]} castShadow><planeGeometry args={[1.35, 1.8]} /><meshStandardMaterial map={letras()} side={THREE.DoubleSide} /></mesh>
-      <group position={[-1.2 - e * 9, 4.7 + e * 6, -3.85 - e * 9]} rotation={[k * 4, 0, k * 7]}><RB s={[0.9, 0.28, 0.08]} p={[0, 0, 0]} c="#e0302a" /><RB s={[0.28, 0.9, 0.08]} p={[0, 0, 0]} c="#e0302a" /></group>
+      {!vo && <Maca />}
+      {(vo ? vo.pecas : TR).map((o, i) => { const j = Math.sin(t * 60 + i * 3) * tr; const dx = o.p[0], dz = o.p[2] - 0.5, l = Math.hypot(dx, dz) || 1, v = hr(i, 7, 8, 18); return <mesh key={i} castShadow position={[o.p[0] + j + (dx / l) * v * e, o.p[1] + Math.abs(j) + e * hr(i, 8, 3, 9), o.p[2] + (dz / l) * v * e]} rotation={[k * hr(i, 9, -9, 9), k * 4, j * 3 + k * hr(i, 10, -9, 9)]}><boxGeometry args={o.s} />{M(o.c)}</mesh>; })}
+      {!vo && k === 0 && <><B s={[3.2, 0.1, 0.5]} p={[-2.4, 2.2, -3.4]} c="#a8703a" /><B s={[3.2, 0.1, 0.5]} p={[-2.4, 3.35, -3.4]} c="#a8703a" /></>}
+      {!vo && <><mesh position={[1.7 + e * 6, 4.0 + e * 8, -3.86 - e * 14]} rotation={[k * 6, k * 3, Math.sin(t * 60) * tr * 2]} castShadow><planeGeometry args={[1.35, 1.8]} /><meshStandardMaterial map={letras()} side={THREE.DoubleSide} /></mesh>
+      <group position={[-1.2 - e * 9, 4.7 + e * 6, -3.85 - e * 9]} rotation={[k * 4, 0, k * 7]}><RB s={[0.9, 0.28, 0.08]} p={[0, 0, 0]} c="#e0302a" /><RB s={[0.28, 0.9, 0.08]} p={[0, 0, 0]} c="#e0302a" /></group></>}
     </group>
   );
 };
-const SalaLuz = () => <><Sun at={[0, 1, 0]} span={12} c="#fff0d8" i={2.3} hemi={["#eaf4ff", "#8a9a98", 1.5]} /></>;
+export const SalaLuz = () => <><Sun at={[0, 1, 0]} span={12} c="#fff0d8" i={2.3} hemi={["#eaf4ff", "#8a9a98", 1.5]} /></>;
 
 // ================= ondas, detritos, cidade =================
-const Onda: React.FC<{ p: V3; k: number; max: number; rot?: V3; c?: string; w?: number }> = ({ p, k, max, rot = [0, 0, 0], c = "#fff", w = 0.05 }) => k <= 0 || k >= 1 ? null : (
+export const Onda: React.FC<{ p: V3; k: number; max: number; rot?: V3; c?: string; w?: number }> = ({ p, k, max, rot = [0, 0, 0], c = "#fff", w = 0.05 }) => k <= 0 || k >= 1 ? null : (
   <mesh position={p} rotation={rot} scale={max * k}><torusGeometry args={[1, w * (1.2 - k), 10, 64]} /><meshBasicMaterial color={c} transparent opacity={(1 - k) * 0.85} depthWrite={false} toneMapped={false} /></mesh>
 );
-const Ondas: React.FC<{ p: V3; t: number; max: number; rot?: V3; per?: number; n?: number; w?: number; c?: string }> = ({ t, per = 0.55, n = 3, ...o }) => <>{Array.from({ length: n }, (_, i) => <Onda key={i} k={((t + (i * per) / n) % per) / per} {...o} />)}</>;
-const Riscos: React.FC<{ t: number; from: V3; dir: V3; n?: number; sp?: number; len?: number; w?: number; spread?: number }> = ({ t, from, dir, n = 26, sp = 30, len = 2.2, w = 0.035, spread = 5 }) => {
+export const Ondas: React.FC<{ p: V3; t: number; max: number; rot?: V3; per?: number; n?: number; w?: number; c?: string }> = ({ t, per = 0.55, n = 3, ...o }) => <>{Array.from({ length: n }, (_, i) => <Onda key={i} k={((t + (i * per) / n) % per) / per} {...o} />)}</>;
+export const Riscos: React.FC<{ t: number; from: V3; dir: V3; n?: number; sp?: number; len?: number; w?: number; spread?: number }> = ({ t, from, dir, n = 26, sp = 30, len = 2.2, w = 0.035, spread = 5 }) => {
   const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 0, 1), new THREE.Vector3(...dir).normalize());
   return <group position={from} quaternion={q}>{Array.from({ length: n }, (_, i) => { const z = ((t * sp + i * 7.3) % 26), g = 0.25 + z / 14; return <mesh key={i} position={[hr(i, 1, -spread, spread) * g, hr(i, 2, -spread, spread) * g, z]}><boxGeometry args={[w, w, len]} /><meshBasicMaterial color="#fff" transparent opacity={0.65} toneMapped={false} /></mesh>; })}</group>;
 };
-const janTex = (c: string) => canvasTex("jan" + c, 256, 512, (g) => { g.fillStyle = c; g.fillRect(0, 0, 256, 512); for (let y = 0; y < 8; y++) for (let x = 0; x < 4; x++) { g.fillStyle = h01(x + y * 9, 3) > 0.35 ? "#bfe6ff" : "#5a7a9a"; g.fillRect(20 + x * 58, 22 + y * 60, 42, 38); g.fillStyle = "rgba(255,255,255,0.45)"; g.fillRect(20 + x * 58, 22 + y * 60, 42, 7); } });
-const CB = ["#f0a050", "#e8705a", "#6ab8d8", "#f4d06a", "#8ac88a", "#c89ad8", "#f6efe0"];
+export const janTex = (c: string) => canvasTex("jan" + c, 256, 512, (g) => { g.fillStyle = c; g.fillRect(0, 0, 256, 512); for (let y = 0; y < 8; y++) for (let x = 0; x < 4; x++) { g.fillStyle = h01(x + y * 9, 3) > 0.35 ? "#bfe6ff" : "#5a7a9a"; g.fillRect(20 + x * 58, 22 + y * 60, 42, 38); g.fillStyle = "rgba(255,255,255,0.45)"; g.fillRect(20 + x * 58, 22 + y * 60, 42, 7); } });
+export const CB = ["#f0a050", "#e8705a", "#6ab8d8", "#f4d06a", "#8ac88a", "#c89ad8", "#f6efe0"];
 const PRD = Array.from({ length: 46 }, (_, i) => { const row = i % 2 ? 1 : -1, j = Math.floor(i / 2); return { x: row * hr(i, 1, 9, 15 + (i % 3) * 11), z: -4 - j * 7 + hr(i, 2, -1.5, 1.5), w: hr(i, 3, 4, 6.4), h: hr(i, 4, 7, 21), c: CB[i % CB.length] }; });
 const Arv: React.FC<{ p: V3; r?: V3 }> = ({ p, r }) => <group position={p} rotation={r}><B s={[0.4, 2.2, 0.4]} p={[0, 1.1, 0]} c="#6a4426" /><B s={[2.3, 1.8, 2.3]} p={[0, 3.0, 0]} c="#3f9a3a" /><B s={[1.5, 1.2, 1.5]} p={[0.1, 4.2, 0]} c="#58b648" /></group>;
 /** frente: z da onda de choque (vem de +z para -z); prédio atingido se parte em 3 andares e voa */
-const Cidade: React.FC<{ t: number; frente: number; vel?: number }> = ({ t, frente, vel = 40 }) => (
+export const Cidade: React.FC<{ t: number; frente: number; vel?: number }> = ({ t, frente, vel = 40 }) => (
   <group>
     <B s={[400, 0.2, 420]} p={[0, -0.12, -120]} c="#8cc86a" cast={false} />
     <B s={[11, 0.06, 420]} p={[0, 0, -120]} c="#4a4e58" cast={false} />
@@ -165,26 +165,27 @@ const Cidade: React.FC<{ t: number; frente: number; vel?: number }> = ({ t, fren
     {Array.from({ length: 9 }, (_, i) => { const x = i % 2 ? 2.6 : -2.6, z = -3 - i * 7, k = Math.max(0, (z - frente) / vel), e = 1 - Math.exp(-k * 2.0); return <group key={i} position={[x + e * hr(i, 1, -7, 7), 0.05 + e * hr(i, 2, 5, 17), z - e * hr(i, 3, 6, 30)]} rotation={[-k * hr(i, 4, 3, 7), 0, k * hr(i, 5, -4, 4)]}><Carro p={[0, 0, 0]} rotY={PI / 2} c={["#e0302a", "#ffd400", "#2f6db3", "#f4f4f4", "#3fa34d"][i % 5]} /></group>; })}
   </group>
 );
-const Nuvens: React.FC<{ z?: number; y?: number; n?: number; dx?: number }> = ({ z = -150, y = 48, n = 9, dx = 0 }) => <>{Array.from({ length: n }, (_, i) => <group key={i} position={[-110 + i * 28 + dx, y + hr(i, 1, -10, 16), z]}>{[0, 1, 2].map((k) => <mesh key={k} position={[k * 7 - 7, k === 1 ? 2 : 0, 0]}><boxGeometry args={[12, 6 + (k === 1 ? 3 : 0), 5]} /><meshBasicMaterial color="#ffffff" fog={false} /></mesh>)}</group>)}</>;
+export const Nuvens: React.FC<{ z?: number; y?: number; n?: number; dx?: number }> = ({ z = -150, y = 48, n = 9, dx = 0 }) => <>{Array.from({ length: n }, (_, i) => <group key={i} position={[-110 + i * 28 + dx, y + hr(i, 1, -10, 16), z]}>{[0, 1, 2].map((k) => <mesh key={k} position={[k * 7 - 7, k === 1 ? 2 : 0, 0]}><boxGeometry args={[12, 6 + (k === 1 ? 3 : 0), 5]} /><meshBasicMaterial color="#ffffff" fog={false} /></mesh>)}</group>)}</>;
 
 // ================= caramelo surfando numa porta =================
-const Caramelo: React.FC<{ p: V3; r?: V3; s?: number; t: number }> = ({ p, r, s = 1, t }) => (
+export const Caramelo: React.FC<{ p: V3; r?: V3; s?: number; t: number; cach?: boolean; porta?: boolean; oculos?: boolean; calmo?: boolean }> = ({ p, r, s = 1, t, cach, porta = true, oculos = true, calmo }) => (
   <group position={p} rotation={r} scale={s}>
-    <B s={[2.0, 0.14, 3.6]} p={[0, -0.08, 0]} c="#7a4a2a" /><mesh position={[0.75, 0.04, -1.2]}><sphereGeometry args={[0.11, 12, 8]} /><meshStandardMaterial color="#f2c230" metalness={0.7} roughness={0.3} /></mesh>
+    {cach && <><B s={[1.05, 0.34, 1.0]} p={[0, 1.42, 0.62]} c="#e8302a" /><B s={[0.3, 1.0, 0.12]} p={[0.36, 0.95, 1.06]} c="#e8302a" r={[calmo ? 0 : -0.5 + Math.sin(t * 40) * 0.2, 0, 0]} /><B s={[0.32, 0.2, 0.13]} p={[0.36, 0.62, 1.07]} c="#fff4d8" /></>}
+    {porta && <B s={[2.0, 0.14, 3.6]} p={[0, -0.08, 0]} c="#7a4a2a" />}{porta && <mesh position={[0.75, 0.04, -1.2]}><sphereGeometry args={[0.11, 12, 8]} /><meshStandardMaterial color="#f2c230" metalness={0.7} roughness={0.3} /></mesh>}
     {[[-0.32, 0.6], [0.32, 0.6], [-0.32, -0.7], [0.32, -0.7]].map(([x, z], i) => <B key={i} s={[0.26, 0.75, 0.28]} p={[x, 0.37, z]} c="#d08a3a" />)}
     <B s={[0.95, 0.8, 1.9]} p={[0, 1.05, -0.05]} c="#dc9a48" /><B s={[0.6, 0.5, 0.1]} p={[0, 0.95, 0.92]} c="#f6e2c0" />
     <group position={[0, 1.85, 0.95]}>
       <B s={[0.95, 0.85, 0.8]} p={[0, 0, 0]} c="#dc9a48" /><B s={[0.5, 0.36, 0.4]} p={[0, -0.18, 0.55]} c="#f6e2c0" /><B s={[0.22, 0.16, 0.1]} p={[0, -0.03, 0.78]} c="#1a1016" />
-      <B s={[0.22, 0.34, 0.05]} p={[0.05, -0.42, 0.72]} c="#ee7a8a" r={[0.4 + Math.sin(t * 40) * 0.3, 0, 0]} />
-      {[-1, 1].map((k) => <group key={k}><B s={[0.24, 0.6, 0.16]} p={[k * 0.52, 0.12, -0.4]} c="#a8642a" r={[-1.1 + Math.sin(t * 50 + k) * 0.25, 0, k * 0.2]} /></group>)}
-      <B s={[0.86, 0.26, 0.08]} p={[0, 0.12, 0.42]} c="#111118" rough={0.1} metal={0.3} />
+      <B s={[0.22, 0.34, 0.05]} p={[0.05, -0.42, 0.72]} c="#ee7a8a" r={[0.4 + Math.sin(t * (calmo ? 12 : 40)) * 0.3, 0, 0]} />
+      {[-1, 1].map((k) => <group key={k}><B s={[0.24, 0.6, 0.16]} p={[k * 0.52, 0.12, -0.4]} c="#a8642a" r={[calmo ? 0.1 : -1.1 + Math.sin(t * 50 + k) * 0.25, 0, k * 0.2]} /></group>)}
+      {oculos ? <B s={[0.86, 0.26, 0.08]} p={[0, 0.12, 0.42]} c="#111118" rough={0.1} metal={0.3} /> : [-1, 1].map((k) => <B key={k} s={[0.14, 0.18, 0.06]} p={[k * 0.24, 0.12, 0.41]} c="#1a1016" />)}
     </group>
     <B s={[0.2, 0.2, 0.9]} p={[0, 1.5, -1.3]} c="#dc9a48" r={[0.6, Math.sin(t * 22) * 0.5, 0]} />
   </group>
 );
 
 // ================= mar que abre =================
-const Mar: React.FC<{ t: number; k: number }> = ({ t, k }) => (
+export const Mar: React.FC<{ t: number; k: number }> = ({ t, k }) => (
   <group>
     <B s={[200, 0.3, 40]} p={[0, -0.15, 12]} c="#f4dc9a" cast={false} />
     <B s={[200, 0.2, 200]} p={[0, -0.5, -108]} c="#dcc48a" cast={false} />
@@ -195,10 +196,10 @@ const Mar: React.FC<{ t: number; k: number }> = ({ t, k }) => (
     {Array.from({ length: 34 }, (_, i) => { const a = Math.max(0, k * 1.6 - (i % 9) * 0.06); return a > 0 ? <mesh key={i} position={[hr(i, 1, -9, 9) * (0.4 + a), Math.max(-0.4, hr(i, 2, 6, 22) * a * (1.7 - a)), -12 - hr(i, 3, 0, 40)]}><boxGeometry args={[0.5, 0.5, 0.5]} /><meshStandardMaterial color="#d8f2ff" /></mesh> : null; })}
   </group>
 );
-const Guarda: React.FC<{ p: V3; c: string; r?: V3 }> = ({ p, c, r }) => <group position={p} rotation={r}><Cyl p={[0, 1.8, 0]} r={0.07} h={3.6} c="#f4f4f4" />{[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <mesh key={i} position={[0, 3.6, 0]} rotation={[0, (i * PI) / 4, 0]}><coneGeometry args={[2.1, 0.9, 2, 1, false, 0, PI / 4]} /><meshStandardMaterial color={i % 2 ? "#fff" : c} side={THREE.DoubleSide} /></mesh>)}</group>;
+export const Guarda: React.FC<{ p: V3; c: string; r?: V3 }> = ({ p, c, r }) => <group position={p} rotation={r}><Cyl p={[0, 1.8, 0]} r={0.07} h={3.6} c="#f4f4f4" />{[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <mesh key={i} position={[0, 3.6, 0]} rotation={[0, (i * PI) / 4, 0]}><coneGeometry args={[2.1, 0.9, 2, 1, false, 0, PI / 4]} /><meshStandardMaterial color={i % 2 ? "#fff" : c} side={THREE.DoubleSide} /></mesh>)}</group>;
 
 // ================= espaço =================
-const terraTex = () => canvasTex("terraG", 2048, 1024, (g) => {
+export const terraTex = () => canvasTex("terraG", 2048, 1024, (g) => {
   const X = (lon: number) => ((lon + 180) / 360) * 2048, Y = (lat: number) => ((90 - lat) / 180) * 1024;
   g.fillStyle = "#1f74cc"; g.fillRect(0, 0, 2048, 1024);
   for (let i = 0; i < 900; i++) { g.fillStyle = "rgba(255,255,255,0.035)"; g.fillRect(h01(i, 1) * 2048, h01(i, 2) * 1024, 60, 5); }
@@ -211,7 +212,7 @@ const terraTex = () => canvasTex("terraG", 2048, 1024, (g) => {
   for (let i = 0; i < 70; i++) { g.fillStyle = "rgba(255,255,255,0.7)"; g.beginPath(); g.ellipse(h01(i, 4) * 2048, 160 + h01(i, 5) * 700, 30 + h01(i, 6) * 70, 9 + h01(i, 7) * 10, 0, 0, 2 * PI); g.fill(); }
 });
 const luaTex = () => canvasTex("luaG", 1024, 512, (g) => { g.fillStyle = "#c9c9d2"; g.fillRect(0, 0, 1024, 512); for (let i = 0; i < 60; i++) { const x = h01(i, 1) * 1024, y = h01(i, 2) * 512, r = 8 + h01(i, 3) * 34; g.fillStyle = "#a9a9b6"; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.fillStyle = "#b9b9c6"; g.beginPath(); g.arc(x + r * 0.15, y + r * 0.15, r * 0.75, 0, 7); g.fill(); } });
-const Lua: React.FC<{ p: V3; r: number; rot?: V3; t: number; tapa?: number }> = ({ p, r, rot = [0, 0, 0], t, tapa = 0 }) => (
+export const Lua: React.FC<{ p: V3; r: number; rot?: V3; t: number; tapa?: number }> = ({ p, r, rot = [0, 0, 0], t, tapa = 0 }) => (
   <group position={p} rotation={rot} scale={r}>
     <mesh><sphereGeometry args={[1, 48, 32]} /><meshStandardMaterial map={luaTex()} roughness={1} /></mesh>
     <mesh position={[0, 0.18, 0.99]}><planeGeometry args={[1.05, 0.52]} /><meshBasicMaterial map={eyeTex(tapa > 0.5 ? "aperta" : "abre")} transparent toneMapped={false} /></mesh>
@@ -220,8 +221,8 @@ const Lua: React.FC<{ p: V3; r: number; rot?: V3; t: number; tapa?: number }> = 
     {[-1, 1].map((sd) => <group key={sd} position={[sd * lerp(1.5, 1.04, tapa), lerp(-0.5, 0.05, tapa), 0.35]} rotation={[0, 0, sd * Math.sin(t * 40) * 0.08]}><mesh castShadow><boxGeometry args={[0.24, 0.5, 0.5]} />{M("#f6f6fa")}</mesh>{[0, 1, 2].map((i) => <mesh key={i} position={[0, 0.34, -0.16 + i * 0.16]}><boxGeometry args={[0.2, 0.24, 0.12]} />{M("#f6f6fa")}</mesh>)}</group>)}
   </group>
 );
-const Estrelas = () => <>{Array.from({ length: 130 }, (_, i) => <mesh key={i} position={[hr(i, 1, -150, 150), hr(i, 2, -170, 170), -190]}><boxGeometry args={[0.7, 0.7, 0.1]} /><meshBasicMaterial color={i % 7 ? "#fff" : "#ffd890"} toneMapped={false} fog={false} /></mesh>)}</>;
-const SOL_BR: V3 = [-0.2, -0.66, 0]; // gira a Terra para mostrar o Brasil
+export const Estrelas = () => <>{Array.from({ length: 130 }, (_, i) => <mesh key={i} position={[hr(i, 1, -150, 150), hr(i, 2, -170, 170), -190]}><boxGeometry args={[0.7, 0.7, 0.1]} /><meshBasicMaterial color={i % 7 ? "#fff" : "#ffd890"} toneMapped={false} fog={false} /></mesh>)}</>;
+export const SOL_BR: V3 = [-0.2, -0.66, 0]; // gira a Terra para mostrar o Brasil
 
 // ================= ruínas =================
 const Ruinas: React.FC<{ t: number; q: number }> = ({ q }) => (
@@ -247,8 +248,13 @@ const shotAt = (t: number): Shot => {
   // --- 1. exame ---
   if (t < 0.62) return { sky: CEU, fog: [60, 260], cam: glide(t, 0.7, [1.5, 3.1, 8.6], [1.3, 3.0, 7.7], [-1.3, 2.35, 0.4], [-1.2, 2.45, 0.4], 51),
     node: <><SalaLuz /><Sala t={t} /><CharR6 lamp={false} flatSkin look={TEO_R6} pos={CHR} sit={1} idle={t} expr="smile" armR={-0.3} armL={-0.3} headTilt={-0.05} /><Dr pos={DRP} rotY={DRR} expr="talk" mouth={talk(T.s0, T.d[0])} armR={-1.45} tool t={t} tilt={0.08} /></> };
-  if (t < S) { const lt = t - 0.62; const lz = glide(lt, S - 0.62, [0.55, 3.15, 0.75], [0.35, 3.1, 0.95], [-0.75, 2.95, 3.2], [-0.8, 2.95, 3.2], 50); // olhar do paciente
-    return { sky: CEU, fog: [60, 260], cam: lz, node: <><SalaLuz /><pointLight position={[0.5, 3.6, 1.0]} intensity={7} distance={6} color="#fff2d0" /><group rotation={[0, PI, 0]}><Sala t={t} /></group><Dr pos={[-0.85, 0, 3.3]} rotY={PI - 0.42} expr="talk" mouth={talk(T.s0, T.d[0])} armR={-1.1} t={t} tilt={0.1} /><group position={[-0.28, 2.62, 1.75]} rotation={[0.28, -0.35, 0.1]}><RB s={[0.12, 0.035, 1.1]} p={[0, 0, 0]} c="#ecc98e" /><RB s={[0.3, 0.3, 0.34]} p={[0, -0.03, 0.62]} c="#e3b48f" /></group></> }; }
+  const doutor = (lt: number, d: number, expr: string, m: number, tool = true, tilt = 0.1): Shot => ({ sky: CEU, fog: [60, 260], cam: glide(lt, d, [0.55, 3.15, 0.75], [0.35, 3.1, 0.95], [-0.75, 2.95, 3.2], [-0.8, 2.95, 3.2], 50), node: <><SalaLuz /><pointLight position={[0.5, 3.6, 1.0]} intensity={7} distance={6} color="#fff2d0" /><group rotation={[0, PI, 0]}><Sala t={t} /></group><Dr pos={[-0.85, 0, 3.3]} rotY={PI - 0.42} expr={expr} mouth={m} armR={-1.1} t={t} tilt={tilt} />{tool && <group position={[-0.28, 2.62, 1.75]} rotation={[0.28, -0.35, 0.1]}><RB s={[0.12, 0.035, 1.1]} p={[0, 0, 0]} c="#ecc98e" /><RB s={[0.3, 0.3, 0.34]} p={[0, -0.03, 0.62]} c="#e3b48f" /></group>}</> });
+  if (t < sa - 0.08) return doutor(t - 0.62, sa - 0.7, "talk", talk(T.s0, T.d[0])); // olhar do paciente
+  if (t < sm - 0.06) { const lt = t - sa, on = lt > 0 && lt < T.d[1]; // um "A" normal, educado
+    return { sky: CEU, fog: [60, 260], cam: glide(lt + 0.08, sm - sa, [0.5, 3.0, 6.0], [0.3, 2.95, 5.5], [0, 2.6, 0], [0, 2.6, 0], 44), node: <><SalaLuz /><Sala t={t} /><CharR6 lamp={false} flatSkin look={TEO_R6} pos={CHR} sit={1} idle={t} expr={on ? "talk" : "happy"} mouth={on ? 0.75 : 0} armR={-0.3} armL={-0.3} headTilt={on ? -0.12 : -0.02} /></> }; }
+  if (t < sm + 0.72) return doutor(t - sm, 0.8, t < sm + 0.35 ? "happy" : "talk", talk(sm, T.d[2]), false, 0.1 * Math.sin((t - sm) * 9)); // aprova
+  if (t < S) { const lt = t - sm - 0.72; // "um pouquinho mais alto": os dois juntos
+    return { sky: CEU, fog: [60, 260], cam: glide(lt, S - sm - 0.72, [1.4, 3.1, 8.2], [1.1, 3.0, 7.3], [-1.25, 2.45, 0.4], [-1.15, 2.5, 0.4], 51), node: <><SalaLuz /><Sala t={t} /><CharR6 lamp={false} flatSkin look={TEO_R6} pos={CHR} sit={1} idle={t} expr={t > S - 0.45 ? "determined" : "smile"} armR={-0.3} armL={-0.3} headTilt={-0.05 - 0.22 * smooth(t, S - 0.35, S)} /><Dr pos={DRP} rotY={DRR} expr="talk" mouth={talk(sm, T.d[2])} armR={-1.45} tool t={t} tilt={0.08} /></> }; }
   // --- 2. o grito (antes da batida) ---
   const g = t - S, pre = D1 - S;
   if (g < 0.95) { const o = 0.12 + 0.95 * smooth(g, 0, 0.55) + 0.12 * smooth(g, 0.5, 0.95);
@@ -287,16 +293,16 @@ const shotAt = (t: number): Shot => {
   // --- 7. silêncio ---
   const q = t - Q, luz = <Sun at={[0, 1, 0]} span={20} c="#ffd9a8" i={2.4} hemi={["#ffe6c8", "#7a6a58", 1.2]} />;
   if (t < s2 - 0.12) return { sky: POS, fog: [30, 120], cam: glide(q, 1.6, [0.9, 3.1, 10.2], [0.8, 3.0, 9.6], [-1.35, 2.3, 0], [-1.35, 2.3, 0], 50), node: <>{luz}<Ruinas t={t} q={q} /><CharR6 lamp={false} flatSkin look={TEO_R6} pos={CHR} sit={1} idle={t} expr={q > 0.75 ? "smile" : "neutral"} armR={-0.3} armL={-0.3} /><Dr q pos={[-2.5, 0, 0.7]} rotY={0.75} expr="neutral" armL={-0.1} armR={-0.75} tool t={t} /></> };
-  if (t < s3 - 0.16) { const lt = t - s2; return { sky: POS, fog: [30, 120], cam: glide(lt, 1.7, [-0.8, 3.2, 5.9], [-1.0, 3.2, 5.4], [-2.4, 3.05, 0.7], [-2.4, 3.05, 0.7], 44), node: <>{luz}<Ruinas t={t} q={q} /><Dr q pos={[-2.5, 0, 0.7]} rotY={0.35} expr="talk" mouth={talk(s2, T.d[1])} armL={-0.1} armR={-0.75} tool t={t} tilt={0.05} /></> }; }
-  if (t < s3 + T.d[2] + 0.06) { const lt = t - s3; return { sky: POS, fog: [30, 120], cam: glide(lt, 0.9, [0.6, 3.1, 8.6], [0.5, 3.0, 8.0], [-1.35, 2.5, 0.2], [-1.35, 2.5, 0.2], 52), node: <>{luz}<Ruinas t={t} q={q} /><CharR6 lamp={false} flatSkin look={TEO_R6} pos={CHR} sit={1} idle={t} expr={lt > 0.35 ? "shocked" : "smile"} armR={-0.3} armL={-0.3} /><Dr q pos={[-2.5, 0, 0.7]} rotY={0.75} expr="talk" mouth={talk(s3, T.d[2])} armL={-0.1} armR={-0.75} tool t={t} /></> }; }
-  const lt = t - s3 - T.d[2] - 0.06, k = smooth(lt, 0, 0.6); // puxa o ar... e corta
+  if (t < s3 - 0.16) { const lt = t - s2; return { sky: POS, fog: [30, 120], cam: glide(lt, 1.7, [-0.8, 3.2, 5.9], [-1.0, 3.2, 5.4], [-2.4, 3.05, 0.7], [-2.4, 3.05, 0.7], 44), node: <>{luz}<Ruinas t={t} q={q} /><Dr q pos={[-2.5, 0, 0.7]} rotY={0.35} expr="talk" mouth={talk(s2, T.d[3])} armL={-0.1} armR={-0.75} tool t={t} tilt={0.05} /></> }; }
+  if (t < s3 + T.d[4] + 0.06) { const lt = t - s3; return { sky: POS, fog: [30, 120], cam: glide(lt, 0.9, [0.6, 3.1, 8.6], [0.5, 3.0, 8.0], [-1.35, 2.5, 0.2], [-1.35, 2.5, 0.2], 52), node: <>{luz}<Ruinas t={t} q={q} /><CharR6 lamp={false} flatSkin look={TEO_R6} pos={CHR} sit={1} idle={t} expr={lt > 0.35 ? "shocked" : "smile"} armR={-0.3} armL={-0.3} /><Dr q pos={[-2.5, 0, 0.7]} rotY={0.75} expr="talk" mouth={talk(s3, T.d[4])} armL={-0.1} armR={-0.75} tool t={t} /></> }; }
+  const lt = t - s3 - T.d[4] - 0.06, k = smooth(lt, 0, 0.6); // puxa o ar... e corta
   return { sky: POS, fog: [30, 120], cam: glide(lt, 0.66, [0.3, 3.0, 5.2], [0, 2.95, 4.0], [0, 2.8, 0], [0, 2.75, 0], 44), node: <>{luz}<Ruinas t={t} q={q} /><Teo pos={CHR} o={0.05 + 0.2 * k} t={0} eyes="abre" tilt={-0.05 - 0.35 * k} arm={-0.3 - 0.2 * k} out={0.3 * k} /></> };
 };
 
 // ================= legenda =================
-const LEG: [number, string, boolean?][] = [[0, "ABRE"], [T.s0 + 0.22, "A BOCA"], [T.s0 + 0.66, "E FALA"], [T.s0 + 1.02, "A!", true], [s2, "FICOU"], [s2 + 0.28, "SÓ UM"], [s2 + 0.5, "POUQUINHO"], [s2 + 0.95, "VERMELHA", true], [s3, "AGORA"], [s3 + 0.36, "TOSSE", true]];
-const FIM: [number, number][] = [[0, S], [s2, s2 + T.d[1] + 0.2], [s3, T.total]];
-const Txt: React.FC<{ c: string; s: number; y: number; sc?: number; children: React.ReactNode }> = ({ c, s, y, sc = 1, children }) => (
+const LEG: [number, string, boolean?][] = [[0, "ABRE"], [T.s0 + 0.22, "A BOCA"], [T.s0 + 0.66, "E FALA"], [T.s0 + 1.02, "A!", true], [sa, "a", true], [sm, "ISSO!", true], [sm + 0.78, "AGORA"], [sm + 1.06, "FALA"], [sm + 1.36, "UM POUQUINHO"], [sm + 1.74, "MAIS ALTO", true], [s2, "FICOU"], [s2 + 0.28, "SÓ UM"], [s2 + 0.5, "POUQUINHO"], [s2 + 0.95, "VERMELHA", true], [s3, "AGORA"], [s3 + 0.36, "TOSSE", true]];
+const FIM: [number, number][] = [[0, sa - 0.05], [sa, sa + T.d[1] + 0.12], [sm, S], [s2, s2 + T.d[3] + 0.2], [s3, T.total]];
+export const Txt: React.FC<{ c: string; s: number; y: number; sc?: number; children: React.ReactNode }> = ({ c, s, y, sc = 1, children }) => (
   <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", top: y }}><div style={{ whiteSpace: "nowrap", fontFamily: "Poppins, Montserrat", fontWeight: 800, fontSize: s, lineHeight: 1, WebkitTextStroke: "20px #000", paintOrder: "stroke fill", textShadow: "0 8px 0 rgba(0,0,0,0.45)", color: c, transform: `scale(${sc})` }}>{children}</div></AbsoluteFill>
 );
 const Legenda: React.FC<{ t: number }> = ({ t }) => {

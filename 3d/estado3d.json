@@ -1776,7 +1776,7 @@
       "video": "videos/teo3d/fala-a.mp4",
       "capa": "videos/teo3d/fala-a-capa.jpg",
       "legenda": "Ele só pediu pra eu falar \"A\"… 😱\nE o doutor achou só um pouquinho vermelha.\nQuem da sua família grita assim? 👇\n\n#humor #animacao3d #medico",
-      "duracao": 19.7,
+      "duracao": 23.1,
       "modelo": "2",
       "codigo": "3d/src/eps/Grito.tsx + 3d/ep_grito/som.py",
       "viral_predictor": {
@@ -1784,12 +1784,32 @@
         "fator_mais_fraco": "novelty_score (a piada já é tendência)",
         "refeito": false
       },
-      "obs": "Pedido do dono no chat em 30/12/2026: vídeo no canal com o mesmo grito e a mesma música dos vídeos de referência que ele enviou (áudio tirado do vídeo dele). Publica por tarefa própria às 21:52; nenhuma outra tarefa deve postar.",
+      "obs": "Pedido do dono no chat em 30/12/2026, com o áudio do vídeo de referência dele. Versão 2 já no arquivo (fala o \"A\" normal, dá certo, depois \"um pouquinho mais alto\"). AINDA NÃO AGENDADO: a publicação espera o ok do dono no chat; nenhuma tarefa deve postar sozinha.",
       "em_breve": {
         "postado_em": "2026-12-30T16:59:00-03:00",
         "imagem": "videos/teo3d/fala-a-embreve-2026-12-30.jpg",
         "media_id": "18481659430140021"
       }
+    },
+    {
+      "slug": "pneu",
+      "tipo": "historia-meme",
+      "titulo": "Minha vó me chama de Pneu",
+      "data": null,
+      "hora": null,
+      "status": "aprovado",
+      "video": "videos/teo3d/pneu.mp4",
+      "capa": "videos/teo3d/pneu-capa.jpg",
+      "legenda": "Faz oito anos que a minha vó me chama de Pneu. 🛞\nAí eu juntei dinheiro 112 dias pra ela ouvir o meu nome de verdade…\nComo a sua vó te chama? 👇\n\n#historiacurta #animacao3d #avó",
+      "duracao": 59.5,
+      "modelo": "2",
+      "codigo": "3d/src/eps/Pneu.tsx + 3d/ep_pneu/som.py",
+      "viral_predictor": {
+        "viral_probability": 80,
+        "fator_mais_fraco": "completion_rate (o grito só vem aos 40 s)",
+        "refeito": false
+      },
+      "obs": "Pedido do dono em 30/12/2026: historinha que prende até o fim e termina no grito (mesmo áudio da referência dele). SEM DATA: só publicar quando o dono confirmar. Nenhuma tarefa deve postar sozinha."
     }
   ],
   "serie_especial": {

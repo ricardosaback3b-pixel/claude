@@ -44,3 +44,4 @@ Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por se
 - 24/12 · Téo 3D série · Toque de Silêncio P3/3 (final) · 52 · first_3_seconds (tronco sem cabeça, sem texto no 1º quadro) · depois do render: dançarino inteiro + texto "MIL PESSOAS. ZERO SOM." em 0–1,3 s (só quadros 0–60 re-renderizados) · 52 → 60 · 48h: 647 views, pulo 35,6% (abaixo da mediana do Téo ~1.510; nota 60 sem erro feio pela régua)
 
 - 30/12 · Especial comédia curta · Ele só pediu pra falar "A" · 72 · novelty_score (piada em alta, já feita por outros) · sem refação (antes do render: boca, fumaça e carros corrigidos nos quadros parados) · 24h: a medir
+- 30/12 · Especial história+meme · Minha vó me chama de Pneu · 80 · completion_rate (grito aos 40 s) · sem refação · 24h: a medir

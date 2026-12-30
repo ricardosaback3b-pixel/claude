@@ -1,3 +1,4 @@
+import { PneuVideo, PneuLimpo, PNEU_FRAMES } from "./eps/Pneu";
 import React from "react";
 import { Composition } from "remotion";
 import { Relogio } from "./Video";
@@ -73,6 +74,8 @@ export const Root: React.FC = () => (
   <Composition id="EseBuracoCapa" component={EseBuracoCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Grito" component={Grito} durationInFrames={GRITO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="GritoLimpo" component={GritoLimpo} durationInFrames={GRITO_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="Pneu" component={PneuVideo} durationInFrames={PNEU_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="PneuLimpo" component={PneuLimpo} durationInFrames={PNEU_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="EseMeia" component={EseMeia} durationInFrames={ESEMEIA_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="EseMeiaCapa" component={EseMeiaCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="EseBexigas" component={EseBexigas} durationInFrames={ESEBEXIGAS_FRAMES} fps={30} width={1080} height={1920} />

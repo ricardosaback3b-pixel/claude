@@ -57,6 +57,7 @@ $('som').oninput = () => {
 };
 
 // a logo da abertura voa até o lugar dela no menu e a cidade aparece atrás
+let abriu; window.aberta = new Promise(f => abriu = f);
 async function revelar() {
   $('barra').style.transform = 'none';
   if (!parado) {
@@ -69,6 +70,7 @@ async function revelar() {
   }
   document.body.classList.replace('antes', 'chega'); $('menu').inert = $('conta').inert = false; pronto = true;
   setTimeout(() => $('carga').remove(), parado ? 0 : 450); $('carga').style.pointerEvents = 'none'; $('logo').style.visibility = 'hidden';
+  await new Promise(f => setTimeout(f, parado ? 0 : 850)); abriu(); // o menu termina de entrar antes do resto pesar
 }
 
 async function iniciar() {
@@ -81,18 +83,22 @@ async function iniciar() {
     const t = await new THREE.TextureLoader().loadAsync(`assets/${n}.jpg`);
     t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = r.capabilities.getMaxAnisotropy();
     if (!/_n$|ruido/.test(n)) t.colorSpace = THREE.SRGBColorSpace;
+    await t.image.decode().catch(() => {}); r.initTexture(t); // decodifica fora da tela e manda uma por vez para a placa
     T[n] = t; $('barra').style.transform = `scaleX(${++prontos / nomes.length * .8})`;
   }));
   await window.abertura; $('aviso').textContent = 'Levantando os prédios'; await new Promise(f => setTimeout(f, 60));
-  const carregarCeu = async n => { const t = await new THREE.TextureLoader().loadAsync(`assets/ceu_${n}.jpg`); t.wrapS = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; return t; };
+  const carregarCeu = async n => { const t = await new THREE.TextureLoader().loadAsync(`assets/ceu_${n}.jpg`); t.wrapS = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; await t.image.decode().catch(() => {}); r.initTexture(t); return t; };
   const cena = criarCena(T, r, carregarCeu), cam = new THREE.PerspectiveCamera(42, 1, 1, 12000);
   // hora do dia: segue o relógio do aparelho, ou a que a pessoa escolher
   const sh = $('hora'); sh.value = guardado('hora') ?? 'relogio'; if (!sh.value) sh.value = 'relogio';
   const acertarHora = seg => cena.userData.mudar(sh.value === 'relogio' ? horaDe(new Date()) : sh.value, seg).catch(console.error);
   await acertarHora(0); sh.onchange = () => { guardar('hora', sh.value); acertarHora(parado ? 0 : 7); }; setInterval(() => acertarHora(parado ? 0 : 20), 15000);
 
-  const comp = new EffectComposer(r, new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: 4 }));
+  const comp = new EffectComposer(r, new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: devicePixelRatio > 1.9 ? 2 : 4 })); // tela densa já esconde o serrilhado
+  comp.renderTarget1.samples = 0; // só a cena precisa de borda lisa; os efeitos não
+  const desenhar = () => { comp.readBuffer = comp.renderTarget2; comp.writeBuffer = comp.renderTarget1; comp.render(); };
   const ao = new GTAOPass(cena, cam, 4, 4); ao.updateGtaoMaterial({ radius: 2.6, distanceExponent: 1.4, thickness: 2.5, scale: 1.25, samples: 12, distanceFallOff: 1 }); ao.blendIntensity = .95;
+  const tamanho = ao.setSize.bind(ao); ao.setSize = (w, h) => { const k = Math.min(1, 1.5 / r.getPixelRatio(), Math.sqrt(2.1e6 / (w * h))); tamanho(Math.round(w * k), Math.round(h * k)); }; // sombra de contato é suave: não precisa de todos os pontos
   // folha recortada e vidro não entram no cálculo do sombreado de contato
   const antes = ao.render.bind(ao), F = cena.userData.folhagem; ao.render = (...a) => { F.forEach(o => o.visible = false); antes(...a); F.forEach(o => o.visible = true); };
   const brilho = new UnrealBloomPass(new THREE.Vector2(4, 4), .22, .7, 1.25);
@@ -121,16 +127,20 @@ async function iniciar() {
     cam.position.set(4 + 14 * k + sin(t * .37) * .5, 41 + 9 * k + sin(t * .53) * .35, 178 - 78 * k);
     alvo.set(26 - 22 * k + mouse.a * 26 + sin(t * .29) * .8, 17 + 6 * k - mouse.b * 12 + sin(t * .41) * .5, -110 - 78 * k); cam.lookAt(alvo);
   }
-  let t = 0, ultimo = 0;
-  const quadro = agora => {
-    const real = (agora - ultimo) / 1000, dt = Math.min(real, .05); ultimo = agora; if (!parado) t += dt;
-    voo(t); cena.userData.passo(parado ? 0 : dt, t); filme.uniforms.t.value = t % 10; comp.render();
+  let t = 0, ultimo = 0, partida = 0;
+  const quadro = agora => { // o drone arranca devagar
+    partida ||= agora; const dt = Math.min((agora - ultimo) / 1000, .05) * Math.min(1, (agora - partida) / 1500); ultimo = agora; if (!parado) t += dt;
+    voo(t); cena.userData.passo(parado ? 0 : dt, t); filme.uniforms.t.value = t % 10; desenhar();
   };
   $('barra').style.transform = 'scaleX(.92)'; await new Promise(f => setTimeout(f, 60));
   r.setRenderTarget(comp.renderTarget1); await r.compileAsync(cena, cam); r.setRenderTarget(null); // compila sem congelar a abertura
-  voo(0); cena.userData.passo(0, 0); comp.render();
-  if (location.hash === '#teste') r.info.autoReset = false, window.teste = { THREE, voo, cena, comp, cam, r, medir, nivel: v => { nivel = v; medir(); }, foto: t => { voo(t); cena.userData.passo(.01, t); comp.render(); } };
-  else r.setAnimationLoop(quadro);
-  await revelar();
+  // desenha tudo antes de abrir a cortina e espera a placa terminar; na passagem a cidade fica parada e só a logo se move
+  const gl = r.getContext();
+  for (let i = 0; i < 3; i++) {
+    voo(0); cena.userData.passo(0, 0); desenhar(); const f = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0), fim = performance.now() + 4000; gl.flush();
+    do await new Promise(f => setTimeout(f, 16)); while (gl.clientWaitSync(f, 0, 0) === gl.TIMEOUT_EXPIRED && performance.now() < fim); gl.deleteSync(f);
+  }
+  if (location.hash === '#teste') r.info.autoReset = false, window.teste = { THREE, voo, cena, comp, cam, r, medir, nivel: v => { nivel = v; medir(); }, foto: t => { voo(t); cena.userData.passo(.01, t); desenhar(); } };
+  await revelar(); if (!window.teste) r.setAnimationLoop(quadro);
 }
 iniciar().catch(async e => { console.error(e); await window.abertura; revelar(); document.body.style.background = 'linear-gradient(#39536b,#e0a56b)'; });

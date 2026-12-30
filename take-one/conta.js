@@ -12,6 +12,7 @@ const recado = t => $('recado').textContent = t;
 
 async function ligar() {
   const [{ initializeApp }, A] = await Promise.all([import(SDK + 'firebase-app.js'), import(SDK + 'firebase-auth.js')]);
+  await window.aberta; // o login liga depois da abertura, para não travar a animação
   const auth = A.getAuth(initializeApp(firebase)); auth.languageCode = 'pt-BR';
   if (local) A.connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true });
   const google = new A.GoogleAuthProvider(), apple = new A.OAuthProvider('apple.com'); google.setCustomParameters({ prompt: 'select_account' }); apple.addScope('name'); apple.addScope('email');

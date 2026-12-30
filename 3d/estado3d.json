@@ -963,7 +963,15 @@
     "refeito": false
    },
    "media_id": "18159948649551246",
-   "publicado_em": "2026-12-29T21:56:00-03:00"
+   "publicado_em": "2026-12-29T21:56:00-03:00",
+   "tiktok": {
+    "id": null,
+    "via": "windsor",
+    "status": "publicado",
+    "privacidade": "publico",
+    "postado_em": "2026-12-29T21:58:00-03:00",
+    "video": "videos/teo3d/vila-da-cerca-tiktok.mp4"
+   }
   }
  ],
  "vozes": {

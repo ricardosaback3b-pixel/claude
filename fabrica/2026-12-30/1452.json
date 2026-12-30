@@ -1,7 +1,7 @@
 {
  "data": "2026-12-30",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-30T00:56:00Z",
  "criado_por": "Fábrica 1 · Planejamento (29/12 21:47) · estrategista",
  "parte": 1,
@@ -340,5 +340,7 @@
   "falas": "transcrição faster-whisper (small) bate com o roteiro nas 35 falas (só trocas de reconhecimento: laje→lagem, Neide→Nade, ceia→seia)",
   "coerencia": "começo leve (pai de chinelo com 214 m de pisca-pisca, nada triste), mistério do voo 1083, porquê (3 piscadas = te amo), problema (disjuntor, 11 min), coragem da Lia + vizinha que reclamava ajuda, virada feliz (PAI, EU VI., Caio chega, Neide na ceia); fim fechado + 'Manda pra quem tá voltando pra casa esse ano'; sem votação, sem Parte N, capa só com o título",
   "rodadas": 2
- }
+ },
+ "media_id": "18115796669340304",
+ "publicado_em": "2026-12-30T14:58:00-03:00"
 }

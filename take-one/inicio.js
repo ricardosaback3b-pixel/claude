@@ -104,15 +104,14 @@ async function iniciar() {
       c+=(fract(sin(dot(gl_FragCoord.xy+t,vec2(12.9898,78.233)))*43758.5453)-.5)*.022; gl_FragColor=vec4(c,1.); }` });
   comp.addPass(new RenderPass(cena, cam)); comp.addPass(ao); comp.addPass(brilho); comp.addPass(new OutputPass()); comp.addPass(filme);
 
-  const inicial = matchMedia('(pointer:coarse)').matches ? 1 : 2; let nivel = inicial; // celular começa na média
+  let nivel = 2; // sempre no máximo; só muda se a pessoa escolher
   const medir = () => {
-    const w = innerWidth, h = innerHeight; r.setPixelRatio(Math.min(devicePixelRatio, [.75, 1, 1.5][nivel])); r.setSize(w, h, false);
+    const w = innerWidth, h = innerHeight; r.setPixelRatio(Math.min(devicePixelRatio, [.75, 1, Math.sqrt(8.3e6 / (w * h))][nivel])); r.setSize(w, h, false); // máxima = todos os pontos da tela, até 4K
     comp.setPixelRatio(r.getPixelRatio()); comp.setSize(w, h); ao.enabled = nivel === 2; brilho.enabled = nivel > 0;
     cam.aspect = w / h; cam.fov = w < h ? 62 : 42; cam.updateProjectionMatrix();
   };
-  const q = $('qualidade'); q.value = guardado('qualidade') ?? 'auto'; if (!q.value) q.value = 'auto';
-  if (q.value !== 'auto') nivel = +q.value;
-  q.onchange = () => { guardar('qualidade', q.value); nivel = q.value === 'auto' ? inicial : +q.value; quadros = 0; medir(); };
+  const q = $('qualidade'); q.value = guardado('qualidade') ?? '2'; if (!q.value) q.value = '2'; nivel = +q.value;
+  q.onchange = () => { guardar('qualidade', q.value); nivel = +q.value; medir(); };
   addEventListener('resize', medir); medir();
 
   const mouse = { x: 0, y: 0, a: 0, b: 0 }; addEventListener('pointermove', e => { mouse.x = e.clientX / innerWidth - .5; mouse.y = e.clientY / innerHeight - .5; });
@@ -122,12 +121,10 @@ async function iniciar() {
     cam.position.set(4 + 14 * k + sin(t * .37) * .5, 41 + 9 * k + sin(t * .53) * .35, 178 - 78 * k);
     alvo.set(26 - 22 * k + mouse.a * 26 + sin(t * .29) * .8, 17 + 6 * k - mouse.b * 12 + sin(t * .41) * .5, -110 - 78 * k); cam.lookAt(alvo);
   }
-  let t = 0, ultimo = 0, quadros = 0, soma = 0;
+  let t = 0, ultimo = 0;
   const quadro = agora => {
     const real = (agora - ultimo) / 1000, dt = Math.min(real, .05); ultimo = agora; if (!parado) t += dt;
     voo(t); cena.userData.passo(parado ? 0 : dt, t); filme.uniforms.t.value = t % 10; comp.render();
-    // automática: se em 45 quadros a média passar de 30 ms, desce um nível
-    if (q.value === 'auto' && real < .5 && ++quadros > 15) { soma += real; if (quadros === 60) { if (soma / 45 > .030 && nivel) { nivel--; medir(); } quadros = 0; soma = 0; } }
   };
   $('barra').style.transform = 'scaleX(.92)'; await new Promise(f => setTimeout(f, 60));
   r.setRenderTarget(comp.renderTarget1); await r.compileAsync(cena, cam); r.setRenderTarget(null); // compila sem congelar a abertura

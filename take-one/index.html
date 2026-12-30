@@ -49,6 +49,13 @@ select{min-height:44px;padding:0 12px;background:#243240;border:1px solid #4b5c6
 input[type=range]{width:180px;height:44px;accent-color:var(--rec)}
 dialog form{margin-top:22px}dialog form button{min-height:46px;padding:0 22px;border:0;border-radius:4px;background:var(--luz);color:#16202a;font-weight:750;cursor:pointer}
 #dica{margin:0;max-width:340px;font-size:16px;padding:12px 16px;border-radius:4px;background:#16202a}
+#conta{position:fixed;top:clamp(16px,3vw,36px);right:clamp(16px,3vw,44px);display:flex;align-items:center;gap:10px;min-height:46px;max-width:46vw;padding:0 20px;border:0;border-radius:23px;background:var(--luz);color:#16202a;font-weight:750;cursor:pointer;transition:opacity .9s}
+#conta img,#conta b{flex:none;width:32px;height:32px;margin-left:-13px;border-radius:50%;display:grid;place-items:center;background:var(--rec);color:#fff}
+#conta span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.marca{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:50px;margin-top:10px;border:0;border-radius:4px;background:#fff;color:#1f1f1f;font-weight:650;cursor:pointer}
+#apple{background:#000;color:#fff}.marca:disabled{opacity:.55;cursor:wait}
+.perigo{min-height:44px;margin-top:10px;padding:0;border:0;background:none;text-decoration:underline;cursor:pointer}
+#recado{margin:14px 0 0}#recado:empty{display:none}.miudo{margin:18px 0 0;font-size:14px;opacity:.85}
 /* abertura: só transform e opacity, para não travar enquanto a cidade é montada */
 h1 b{display:inline-block;font-weight:inherit}
 #carga{position:fixed;inset:0;z-index:2;display:grid;place-content:center;justify-items:start;overflow:hidden;visibility:hidden}
@@ -71,8 +78,8 @@ h1 b{display:inline-block;font-weight:inherit}
 @keyframes tranco{0%,100%{transform:none}30%{transform:translateY(7px)}65%{transform:translateY(-2px)}}
 @keyframes acender{0%{transform:scale(0)}65%{transform:scale(1.7)}100%{transform:none}}
 @keyframes surgir{from{opacity:0}}
-.antes nav button,.antes h1+p,.antes footer{opacity:0}.antes #menu h1{visibility:hidden}
-.chega nav button,.chega h1+p{animation:entrar .5s both;animation-delay:calc(var(--n,0)*70ms)}
+.antes #conta,.antes nav button,.antes h1+p,.antes footer{opacity:0}.antes #menu h1{visibility:hidden}
+.chega #conta,.chega nav button,.chega h1+p{animation:entrar .5s both;animation-delay:calc(var(--n,0)*70ms)}
 @keyframes entrar{from{opacity:0;transform:translateX(-22px)}}
 .some{opacity:0!important;pointer-events:none!important}
 @media(max-width:700px){#veu{background:linear-gradient(0deg,rgba(9,16,24,.8),transparent 75%)}main{justify-content:flex-end;padding-bottom:72px}}
@@ -95,6 +102,7 @@ h1 b{display:inline-block;font-weight:inherit}
   </nav>
   <p id="dica" role="status" hidden></p>
 </main>
+<button id="conta" type="button" hidden>Entrar</button>
 <footer id="rodape">Feito por Ricochete</footer>
 
 <dialog id="novo"><h2>Seu primeiro take vem aí</h2><p>Esta é a tela inicial. A próxima etapa é escolher entre ele e ela e receber a primeira mensagem do corretor.</p><form method="dialog"><button>Voltar</button></form></dialog>
@@ -105,17 +113,28 @@ h1 b{display:inline-block;font-weight:inherit}
   <form method="dialog"><button>Pronto</button></form></dialog>
 <dialog id="creditos"><h2>Créditos</h2><p>Ideia e direção: Ricardo, Ricochete.</p><p>Céu e texturas de areia, asfalto e piso: <a href="https://polyhaven.com">Poly Haven</a>, domínio público (CC0). Motor 3D: <a href="https://threejs.org">three.js</a>, licença MIT.</p><p>A cidade é inventada.</p><form method="dialog"><button>Voltar</button></form></dialog>
 
+<dialog id="login" aria-labelledby="login-t">
+  <div id="fora"><h2 id="login-t">Entre no Take One</h2><p>Use uma conta que você já tem. Não criamos senha nova.</p>
+    <button class="marca" id="google" type="button"><img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="" width="20" height="20">Continuar com o Google</button>
+    <button class="marca" id="apple" type="button" hidden><img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/apple.png" alt="" width="20" height="20">Continuar com a Apple</button></div>
+  <div id="dentro" hidden><h2 id="ola"></h2><p id="email"></p>
+    <button class="marca" id="sair" type="button">Sair da conta</button><button class="perigo" id="apagar" type="button">Apagar minha conta</button></div>
+  <p id="recado" role="status"></p>
+  <p class="miudo">Ao entrar, você concorda com a <a href="privacidade.html" target="_blank" rel="noopener">política de privacidade</a>.</p>
+  <form method="dialog"><button>Fechar</button></form></dialog>
+
 <div id="carga"><div id="fundo"></div><div id="bloco"><div id="claquete"></div><div id="trilho"><i id="barra"></i></div><div id="aviso" role="status">Preparando a orla</div></div></div>
 <script>
 { // a abertura começa antes de o motor 3D baixar
   const c = document.getElementById('carga'), logo = document.querySelector('#menu h1').cloneNode(true);
   logo.setAttribute('aria-hidden', 'true'); logo.id = 'logo'; document.getElementById('claquete').after(logo);
   document.querySelectorAll('nav button').forEach((b, i) => b.style.setProperty('--n', i + 1));
-  document.getElementById('menu').inert = true;
+  document.getElementById('menu').inert = document.getElementById('conta').inert = true;
   window.abertura = Promise.race([document.fonts.load('900 80px Archivo').then(() => document.fonts.ready), new Promise(f => setTimeout(f, 1500))]).catch(() => {})
     .then(() => { c.classList.add('vai'); return new Promise(f => setTimeout(f, matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 1950)); });
 }
 </script>
 <script type="module" src="inicio.js"></script>
+<script type="module" src="conta.js"></script>
 </body>
 </html>

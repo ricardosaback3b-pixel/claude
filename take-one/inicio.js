@@ -15,7 +15,7 @@ $('continuar').hidden = !guardado('carreira'); // a etapa da carreira grava 'car
 // menu: funciona mesmo se o 3D não abrir
 document.querySelectorAll('[data-abre]').forEach(b => b.onclick = () => $(b.dataset.abre).showModal());
 document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => e.target === d && d.close()));
-const paisagem = v => ['menu', 'rodape', 'veu'].forEach(i => { $(i).classList.toggle('some', v); $(i).inert = v; });
+const paisagem = v => ['menu', 'rodape', 'veu', 'conta'].forEach(i => { $(i).classList.toggle('some', v); $(i).inert = v; });
 $('ver').onclick = e => { e.stopPropagation(); paisagem(true); };
 let pronto = false; // na abertura, nada responde
 addEventListener('click', () => pronto && paisagem(false));
@@ -67,7 +67,7 @@ async function revelar() {
     $('fundo').animate({ opacity: [1, 0] }, { duration: 1300, delay: 150, easing: 'ease-in-out', fill: 'forwards' });
     await $('logo').animate({ transform: ['none', `translate(${b.left - a.left}px,${b.top - a.top}px) scale(${lb / la})`] }, { duration: 1050, delay: 150, easing: 'cubic-bezier(.65,0,.2,1)', fill: 'forwards' }).finished;
   }
-  document.body.classList.replace('antes', 'chega'); $('menu').inert = false; pronto = true;
+  document.body.classList.replace('antes', 'chega'); $('menu').inert = $('conta').inert = false; pronto = true;
   setTimeout(() => $('carga').remove(), parado ? 0 : 450); $('carga').style.pointerEvents = 'none'; $('logo').style.visibility = 'hidden';
 }
 

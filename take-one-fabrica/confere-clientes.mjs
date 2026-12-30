@@ -1,7 +1,7 @@
 // Confere clientes.js: node confere-clientes.mjs
 import assert from 'node:assert/strict';
-import { CLIENTES as C } from './clientes.js';
-import { novoJogo } from './historia.js';
+import { CLIENTES as C } from '../take-one/clientes.js';
+import { novoJogo } from '../take-one/historia.js';
 
 const um = (v, lista, m) => assert(lista.includes(v), `${m}: ${v}`), texto = (v, m) => assert(typeof v === 'string' && v.trim() === v && v.length > 2, m);
 const campos = (o, lista, m) => assert.deepEqual(Object.keys(o).sort(), lista.split(' ').sort(), m), inteiro = (v, min, m) => assert(Number.isInteger(v) && v >= min, m);

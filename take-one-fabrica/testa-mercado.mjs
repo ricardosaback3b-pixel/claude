@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import * as M from './mercado.js';
+import * as M from '../take-one/mercado.js';
 
 const RAMOS = [['imovel', 0, 350], ['restaurante', 3, 400], ['loja', 6, 450], ['academia', 10, 550], ['pousada', 15, 750], ['aniversario', 20, 1000], ['evento', 28, 1500], ['casamento', 55, 3500]], JEITOS = ['direto', 'indeciso', 'exigente', 'generoso', 'pechincha'];
 const FALSOS = RAMOS.flatMap(([ramo, conf, v], r) => [0, 1, 2].map(i => ({ id: ramo + i, nome: `${ramo} ${i}`, papel: 'Dono', ramo, jeito: JEITOS[(r + i) % 5], confianca: conf + i * 2, lugar: 'Centro', hora: '16h40', pedido: `Vídeo de ${ramo}`, oferta: v, limite: v * 1.3, prazo: 3, quer: ['a', 'b', 'c', 'd'], indica: r < 7 ? [RAMOS[r + 1][0] + i] : [], volta: i ? null : { depois: 7, pedido: 'Mais um', oferta: v * 1.2, limite: v * 1.5 }, falas: { aceitou: '', subiu: '', recusou: '', amou: 'Amei', ok: 'Ok', fraco: 'Fraco' } })));

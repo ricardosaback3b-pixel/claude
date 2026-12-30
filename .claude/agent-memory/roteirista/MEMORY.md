@@ -25,3 +25,4 @@ Só este agente usa. Regras de uso: seção "Seu caderno" do manual dele.
 - 22/12/2026 · No exemplo do morador, só se entendeu na frase seguinte que a corda dele tinha arrebentado. → Dizer a consequência na mesma frase do exemplo.
 - 22/12/2026 · Parte final 2D: "fecho + Fim. + convite" não cabe em 12 palavras e gasta 2 das 22 cenas. → Reservar as 2 últimas cenas desde o começo; o fecho repete uma fala da Parte 1.
 - 28/12/2026 · Regra de troca vai e volta: com 3 espirros seguidos, o Téo terminava no lugar errado para a virada (cada troca inverte). → Antes de escrever, contar as trocas até a cena final.
+- 29/12/2026 · Conto 2D: o objeto central (pisca-pisca) não existe em cenarios.py nem nos props; o preparar conta palavras por espaço (276), não por número falado. → Antes de escrever, conferir se o objeto da regra tem desenho; se não tiver, listar na ficha as cenas que precisam de sobreposição. Contar palavras com split.

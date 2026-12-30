@@ -1,0 +1,23 @@
+{
+ "slug": "e-se-perseguisse-a-meia-noite",
+ "titulo": "E Se Eu Perseguisse a Meia-Noite?",
+ "tipo": "unica",
+ "subtipo": "e_se",
+ "estilo": "motor 3d/ MODELO 2 (CharR6)",
+ "status": "planejada",
+ "narrador": "TÉO (TEO_R6), voz do Téo (Piper faber --length-scale 0.88)",
+ "biblia": "E se…? com o Téo no Modelo 2. O Téo quer ficar na virada do ano pra sempre correndo atrás da meia-noite. Mas no equador ela anda 1.670 km/h (a Terra girando): o avião comum (~900) fica pra trás; o Concorde (2.180) alcançava, mas se aposentou em 2003. Atalho: Samoa e Samoa Americana ficam a 150 km e têm 24 h de diferença; ele vira o ano em Samoa, voa 45 min e pousa no dia 31 de novo. A virada leva ~25 h no planeta (Kiritimati primeiro, Samoa Americana por último): comemora 2 vezes com o Jorge.",
+ "personagens": {
+  "TEO": "TEO_R6 (3d/), protagonista e narrador",
+  "JORGE": "vizinho CharR6 de 3d/src/eps/divida_parts.tsx, sem fala"
+ },
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-30/1752.json",
+   "resumo": "O Téo tenta perseguir a meia-noite: 1.670 km/h no equador; avião comum perde, Concorde aposentado; o atalho Samoa → Samoa Americana dá a 2ª virada.",
+   "roteiro": "Eu quero ficar na virada do ano pra sempre.\nMuita gente acha que é só voar atrás da meia-noite.\nMas, no equador, a meia-noite corre mil seiscentos e setenta por hora.\nUm avião comum faz uns novecentos.\nFicou pra trás.\nO Concorde fazia dois mil cento e oitenta!\nAposentado em dois mil e três.\nMas existe um atalho.\nSamoa e Samoa Americana: cento e cinquenta quilômetros.\nE vinte e quatro horas de diferença.\nPassei a virada em Samoa.\nVoei quarenta e cinco minutos…\nE pousei no dia trinta e um.\nA virada leva umas vinte e cinco horas. A última é aqui.\nPra sempre não dá. Mas duas vezes, dá!\nManda pra quem não queria que a virada acabasse."
+  }
+ ]
+}

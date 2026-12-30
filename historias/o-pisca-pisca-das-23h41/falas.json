@@ -1,0 +1,215 @@
+{
+ "vozes": {
+  "LIA": {
+   "nome": "Lia",
+   "sprite": "andar_menina",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.06
+  },
+  "PAI": {
+   "nome": "Pai",
+   "sprite": "andar_pai",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.98,
+   "speed": 0.96
+  },
+  "CAIO": {
+   "nome": "Caio",
+   "sprite": "andar_amigo_cacheado",
+   "escuro": null,
+   "voz": "kokoro:pm_alex",
+   "pitch": 1.03,
+   "speed": 1.04
+  },
+  "NEIDE": {
+   "nome": "Dona Neide",
+   "sprite": "andar_vizinha",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.95,
+   "speed": 0.96
+  }
+ },
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "LIA",
+    "texto": "Às cinco e meia, meu pai subiu na laje com *duzentos e catorze metros* de pisca-pisca."
+   },
+   {
+    "cena": 2,
+    "personagem": "LIA",
+    "texto": "Antes do café. *De chinelo*."
+   },
+   {
+    "cena": 3,
+    "personagem": "LIA",
+    "texto": "Pai… *pra que* tudo isso?"
+   },
+   {
+    "cena": 4,
+    "personagem": "PAI",
+    "texto": "*Segredo*. E me passa a fita isolante."
+   },
+   {
+    "cena": 5,
+    "personagem": "LIA",
+    "texto": "Às onze e quarenta e um, ele *ligou tudo*."
+   },
+   {
+    "cena": 6,
+    "personagem": "LIA",
+    "texto": "As luzes piscaram *três vezes*. E apagaram."
+   },
+   {
+    "cena": 7,
+    "personagem": "NEIDE",
+    "texto": "Vizinho! Isso aqui *não é aeroporto*!"
+   },
+   {
+    "cena": 8,
+    "personagem": "LIA",
+    "texto": "Engraçado: a rua fica *embaixo da rota* do aeroporto."
+   },
+   {
+    "cena": 9,
+    "personagem": "LIA",
+    "texto": "Passa avião *a cada quatro minutos*. Meu pai esperava um só."
+   },
+   {
+    "cena": 10,
+    "personagem": "LIA",
+    "texto": "No caderno dele, uma linha *sublinhada três vezes*."
+   },
+   {
+    "cena": 11,
+    "personagem": "LIA",
+    "texto": "Voo mil e oitenta e três. Onze e quarenta e um. *Janela trinta e dois A*."
+   },
+   {
+    "cena": 12,
+    "personagem": "LIA",
+    "texto": "Pai… *quem* tá nesse voo?"
+   },
+   {
+    "cena": 13,
+    "personagem": "PAI",
+    "texto": "Seu irmão. *Era surpresa*."
+   },
+   {
+    "cena": 14,
+    "personagem": "LIA",
+    "texto": "O Caio mora em Lisboa *faz três anos*."
+   },
+   {
+    "cena": 15,
+    "personagem": "LIA",
+    "texto": "Quando ele era pequeno, o pai piscava a luz *três vezes*."
+   },
+   {
+    "cena": 16,
+    "personagem": "LIA",
+    "texto": "Era o jeito deles de dizer *te amo*."
+   },
+   {
+    "cena": 17,
+    "personagem": "PAI",
+    "texto": "Lá de cima, ele vai *ver a casa*."
+   },
+   {
+    "cena": 18,
+    "personagem": "LIA",
+    "texto": "No dia trinta e um, as luzes escreviam *OI CAIO*."
+   },
+   {
+    "cena": 19,
+    "personagem": "LIA",
+    "texto": "Onze e meia. Tudo apagou. O disjuntor *desarmou*."
+   },
+   {
+    "cena": 20,
+    "personagem": "LIA",
+    "texto": "Meu pai religou. *Caiu de novo*."
+   },
+   {
+    "cena": 21,
+    "personagem": "LIA",
+    "texto": "Desligou o forno com o peru dentro. *Caiu de novo*."
+   },
+   {
+    "cena": 22,
+    "personagem": "LIA",
+    "texto": "A rua inteira na janela. *Faltavam onze minutos*."
+   },
+   {
+    "cena": 23,
+    "personagem": "PAI",
+    "texto": "Eu só queria que ele *visse a casa*."
+   },
+   {
+    "cena": 24,
+    "personagem": "LIA",
+    "texto": "Eu corri até o portão da *Dona Neide*."
+   },
+   {
+    "cena": 25,
+    "personagem": "LIA",
+    "texto": "Meu irmão tá *naquele avião*."
+   },
+   {
+    "cena": 26,
+    "personagem": "NEIDE",
+    "texto": "Eu reclamo do pisca, menina. *Não do menino*."
+   },
+   {
+    "cena": 27,
+    "personagem": "LIA",
+    "texto": "E jogou uma extensão *por cima do muro*."
+   },
+   {
+    "cena": 28,
+    "personagem": "LIA",
+    "texto": "Onze e quarenta. *Acendeu*."
+   },
+   {
+    "cena": 29,
+    "personagem": "LIA",
+    "texto": "Onze e quarenta e um. *Um avião*."
+   },
+   {
+    "cena": 30,
+    "personagem": "LIA",
+    "texto": "*Três piscadas*."
+   },
+   {
+    "cena": 31,
+    "personagem": "LIA",
+    "texto": "O celular vibrou. Uma foto da janela: *PAI, EU VI*."
+   },
+   {
+    "cena": 32,
+    "personagem": "LIA",
+    "texto": "À uma e dez, o Caio chegou *com a mala*."
+   },
+   {
+    "cena": 32,
+    "personagem": "CAIO",
+    "texto": "Vi as *três piscadas*, pai."
+   },
+   {
+    "cena": 33,
+    "personagem": "LIA",
+    "texto": "E a Dona Neide *ficou pra ceia*."
+   },
+   {
+    "cena": 34,
+    "personagem": "LIA",
+    "texto": "Manda pra quem tá voltando pra casa esse ano."
+   }
+  ]
+ }
+}

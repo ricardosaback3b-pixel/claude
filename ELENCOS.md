@@ -47,6 +47,8 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 
 ## E Se Você Soltasse uma Moeda do Arranha-Céu? (`e-se-moeda-do-arranha-ceu`) — estilo `zach-d-films (3D cartoon em código)`, publicada
 
+## E Se Eu Perseguisse a Meia-Noite? (`e-se-perseguisse-a-meia-noite`) — estilo `motor 3d/ MODELO 2 (CharR6)`, planejada
+
 ## O Andar que Não Existe (`elevador`) — estilo `andar`, concluida
 - **Você** (PROTAGONISTA): desenho `andar_voce`, voz `kokoro:pm_alex` pitch 1.04 speed 1.0
 - **Médico** (MEDICO): desenho `andar_medico`, voz `piper:faber` pitch 0.95 speed 0.95
@@ -84,6 +86,12 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Dona Celeste** (CELESTE): desenho `andar_idosa`, voz `kokoro:pf_dora` pitch 0.95 speed 0.9
 - **Seu Zeca** (ZECA): desenho `andar_zelador`, voz `piper:faber` pitch 0.98 speed 0.98
 - **Seu Valter** (VALTER): desenho `andar_empresario`, voz `kokoro:pm_santa` pitch 0.99 speed 1.0
+
+## O Pisca-Pisca das 23h41 (`o-pisca-pisca-das-23h41`) — estilo `andar`, planejada
+- **Lia** (LIA): desenho `andar_menina`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
+- **Pai** (PAI): desenho `andar_pai`, voz `kokoro:pm_santa` pitch 0.98 speed 0.96
+- **Caio** (CAIO): desenho `andar_amigo_cacheado`, voz `kokoro:pm_alex` pitch 1.03 speed 1.04
+- **Dona Neide** (NEIDE): desenho `andar_vizinha`, voz `kokoro:pf_dora` pitch 0.95 speed 0.96
 
 ## O Segredo da Muralha (`o-segredo-da-muralha`) — estilo `minecraft (blocos em código)`, publicada
 

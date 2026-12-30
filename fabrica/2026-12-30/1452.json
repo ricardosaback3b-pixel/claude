@@ -1,0 +1,315 @@
+{
+ "data": "2026-12-30",
+ "fuso": "America/Sao_Paulo",
+ "status": "planejado",
+ "criado_em": "2026-12-30T00:56:00Z",
+ "criado_por": "Fábrica 1 · Planejamento (29/12 21:47) · estrategista",
+ "parte": 1,
+ "votacao": false,
+ "tipo": "unica",
+ "versao_padrao": "unica",
+ "final": false,
+ "problemas": [],
+ "horario": "14:52",
+ "historia": "o-pisca-pisca-das-23h41",
+ "titulo": "O Pisca-Pisca das 23h41",
+ "formato": "conto",
+ "estilo": "andar",
+ "em_breve": {
+  "pulado": "conto: sem cartaz EM BREVE; a tarefa Conto 2 posta o story NOVA HISTÓRIA ao publicar"
+ },
+ "comentario_destaque": null,
+ "faixa_final": true,
+ "v14": "sem chave 2026-12-30|1452 em comentarios_destaque.json: sem balão; faixa final 'O COMENTÁRIO MAIS CURTIDO VIRA O PRÓXIMO VÍDEO' nos 2,5 s antes do fim",
+ "contexto_antes_do_pedido": "sem pedido de interação; só 'Manda pra quem…' na última cena",
+ "testes": [
+  "🧪 gancho com número estranho + hora + família na 1ª frase (APRENDIZADOS > Testes a fazer: conto de quarta 30/12; comparar com Os 47 Áudios do Vô, 1.212)"
+ ],
+ "ideia_estrategista": "Às 5h30 do dia 30, o pai da Lia está na laje com 214 metros de pisca-pisca. Toda noite, às 23h41 em ponto, as luzes piscam 3 vezes e a vizinha reclama. Mistério: no caderno dele, 'VOO 1083 · 23h41 · JANELA 32A'. A casa fica embaixo da rota do aeroporto (avião passa a cada 4 min). O irmão Caio mora em Lisboa há 3 anos e volta no voo que passa por cima da casa às 23h41 do dia 31; o pai escreve 'OI CAIO' nas luzes; 3 piscadas = o sinal de 'te amo' de quando o Caio era pequeno. Problema: 23h30 o disjuntor desarma. Virada: a vizinha que reclamava (Dona Neide) puxa uma extensão da casa dela por cima do muro; volta às 23h40. O Caio manda foto da janela: 'PAI, EU VI.' 01h10 ele chega com a mala; Dona Neide vai pra ceia.",
+ "elenco": {
+  "LIA": {
+   "nome": "Lia",
+   "sprite": "andar_menina",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.06,
+   "papel": "narradora, criança"
+  },
+  "PAI": {
+   "nome": "Pai",
+   "sprite": "andar_pai",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.98,
+   "speed": 0.96,
+   "papel": "o pai"
+  },
+  "CAIO": {
+   "nome": "Caio",
+   "sprite": "andar_amigo_cacheado",
+   "escuro": null,
+   "voz": "kokoro:pm_alex",
+   "pitch": 1.03,
+   "speed": 1.04,
+   "papel": "irmão que mora em Lisboa"
+  },
+  "NEIDE": {
+   "nome": "Dona Neide",
+   "sprite": "andar_vizinha",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.95,
+   "speed": 0.96,
+   "papel": "vizinha que reclama"
+  }
+ },
+ "duracao_alvo": "~92–98 s, 34 cenas, 276 palavras faladas (3,2 palavras/s = 86 s de fala + pausas)",
+ "regra_explicada_antes": "1ª frase diz o objeto inteiro (pisca-pisca, 214 m, laje, pai); a regra (às 23h41 pisca 3 vezes) entra na cena 5–6, a rota do aeroporto na 8–9 e o porquê (3 piscadas = te amo; Caio em Lisboa há 3 anos, antes morava com a gente) na 14–16, antes do problema do disjuntor (cena 19).",
+ "gancho_1o_quadro": "0,0 s: Lia em close (busto) na laje ao amanhecer + banner 'LAJE DE CASA · 30/12 · 05:30 / 214 m DE PISCA-PISCA' + etiqueta '30/12 · 05:30 · 214 m' + fala imediata 'Às cinco e meia, meu pai subiu na laje com duzentos e catorze metros de pisca-pisca.'",
+ "estilo_v1_v7": "V1: cada fato vira objeto/etiqueta (214 m, caderno VOO 1083/23h41/JANELA 32A, celular CAIO · LISBOA, bilhete 1-2-3 piscadas, lista DESLIGADOS riscada, extensão 20 m, celular PAI, EU VI.). V3: 'Onze e quarenta. Acendeu.' / 'Um avião.' / 'Três piscadas.' V4: fita isolante, peru no forno desligado, foto da janela 32A. V5: vulnerabilidade do pai (cena 24) e coragem da Lia no portão (25–26) antes da virada. V2, V6, V7: não se aplicam (conto).",
+ "relogio_na_tela": [
+  "30/12 05:30 (cena 1)",
+  "30/12 23:41 (cena 5)",
+  "31/12 23:30 (cena 19)",
+  "FALTAM 11 MIN (cena 22)",
+  "23:40 (cena 28)",
+  "23:41 (cena 29)",
+  "23:43 celular (cena 31)",
+  "01/01 01:10 (cena 32)"
+ ],
+ "cenarios": {
+  "telhado": "laje de casa com caixa d'água ('214 m'), amanhecer/tarde/noite; luz apagada no apagão",
+  "casa": "fachada da casa e portão da Dona Neide à noite",
+  "rua_noite": "rua embaixo da rota do aeroporto",
+  "sala_estar": "sala com quadro 'LISBOA'",
+  "quarto_noite": "lembrança do quarto do Caio (filtro tv)",
+  "cozinha": "cozinha no apagão (luz apagada)",
+  "aviso_producao": "cenarios.py não tem pisca-pisca: o produtor precisa sobrepor as luzinhas coloridas no contorno da laje/casa nas cenas 5, 6, 18, 28, 29, 30 e 34 (acesas; nas 6 e 30 piscando 3 vezes) e as letras 'OI CAIO' nas 18, 28 e 34; luz de avião cruzando o céu nas 8 e 29. Sem isso, o objeto principal citado na fala não aparece."
+ },
+ "legenda": "História curta com final feliz: às 5h30, meu pai subiu na laje com 214 metros de pisca-pisca. ✨\nPor que as luzes piscavam 3 vezes às 23h41?\n\nManda pra quem tá voltando pra casa esse ano 💛\n\n#historiacurta #finalfeliz #anonovo",
+ "capa": {
+  "texto": "O PISCA-PISCA DAS 23H41",
+  "imagem": "Lia (andar_menina) em close sorrindo na laje à noite, luzinhas acesas formando OI CAIO atrás e a luz de um avião no céu; título na faixa central 1080x1440"
+ },
+ "pre_roteiro": {
+  "historia_json": "historias/o-pisca-pisca-das-23h41/historia.json",
+  "falas": [
+   {
+    "cena": 1,
+    "personagem": "LIA",
+    "texto": "Às cinco e meia, meu pai subiu na laje com *duzentos e catorze metros* de pisca-pisca.",
+    "imagem": "Lia em close na laje ao amanhecer, rolos de pisca-pisca atrás; banner do conto em 0,0 s"
+   },
+   {
+    "cena": 2,
+    "personagem": "LIA",
+    "texto": "Antes do café. *De chinelo*.",
+    "imagem": "Pai de corpo médio desenrolando fio, chinelo à mostra"
+   },
+   {
+    "cena": 3,
+    "personagem": "LIA",
+    "texto": "Pai… *pra que* tudo isso?",
+    "imagem": null
+   },
+   {
+    "cena": 4,
+    "personagem": "PAI",
+    "texto": "*Segredo*. E me passa a fita isolante.",
+    "imagem": null
+   },
+   {
+    "cena": 5,
+    "personagem": "LIA",
+    "texto": "Às onze e quarenta e um, ele *ligou tudo*.",
+    "imagem": "laje à noite, pai com o plugue na mão; pisca-pisca acende (sobreposição de luzinhas)"
+   },
+   {
+    "cena": 6,
+    "personagem": "LIA",
+    "texto": "As luzes piscaram *três vezes*. E apagaram.",
+    "imagem": "fachada da casa à noite; contorno de luzinhas pisca 3 vezes e apaga"
+   },
+   {
+    "cena": 7,
+    "personagem": "NEIDE",
+    "texto": "Vizinho! Isso aqui *não é aeroporto*!",
+    "imagem": null
+   },
+   {
+    "cena": 8,
+    "personagem": "LIA",
+    "texto": "Engraçado: a rua fica *embaixo da rota* do aeroporto.",
+    "imagem": "rua à noite com luzinhas de avião cruzando o céu"
+   },
+   {
+    "cena": 9,
+    "personagem": "LIA",
+    "texto": "Passa avião *a cada quatro minutos*. Meu pai esperava um só.",
+    "imagem": "pai olhando o céu com o relógio de pulso"
+   },
+   {
+    "cena": 10,
+    "personagem": "LIA",
+    "texto": "No caderno dele, uma linha *sublinhada três vezes*.",
+    "imagem": "Lia na sala segurando o caderno aberto"
+   },
+   {
+    "cena": 11,
+    "personagem": "LIA",
+    "texto": "Voo mil e oitenta e três. Onze e quarenta e um. *Janela trinta e dois A*.",
+    "imagem": null
+   },
+   {
+    "cena": 12,
+    "personagem": "LIA",
+    "texto": "Pai… *quem* tá nesse voo?",
+    "imagem": null
+   },
+   {
+    "cena": 13,
+    "personagem": "PAI",
+    "texto": "Seu irmão. *Era surpresa*.",
+    "imagem": null
+   },
+   {
+    "cena": 14,
+    "personagem": "LIA",
+    "texto": "O Caio mora em Lisboa *faz três anos*.",
+    "imagem": null
+   },
+   {
+    "cena": 15,
+    "personagem": "LIA",
+    "texto": "Quando ele era pequeno, o pai piscava a luz *três vezes*.",
+    "imagem": "lembrança (filtro TV): pai na porta do quarto, mão no interruptor; Caio deitado (mesmo sprite, é lembrança)"
+   },
+   {
+    "cena": 16,
+    "personagem": "LIA",
+    "texto": "Era o jeito deles de dizer *te amo*.",
+    "imagem": null
+   },
+   {
+    "cena": 17,
+    "personagem": "PAI",
+    "texto": "Lá de cima, ele vai *ver a casa*.",
+    "imagem": null
+   },
+   {
+    "cena": 18,
+    "personagem": "LIA",
+    "texto": "No dia trinta e um, as luzes escreviam *OI CAIO*.",
+    "imagem": "laje vista de cima no fim da tarde: fio formando as letras OI CAIO (sobreposição)"
+   },
+   {
+    "cena": 19,
+    "personagem": "LIA",
+    "texto": "Onze e meia. Tudo apagou. O disjuntor *desarmou*.",
+    "imagem": null
+   },
+   {
+    "cena": 20,
+    "personagem": "LIA",
+    "texto": "Meu pai religou. *Caiu de novo*.",
+    "imagem": null
+   },
+   {
+    "cena": 21,
+    "personagem": "LIA",
+    "texto": "Desligou o forno com o peru dentro. *Caiu de novo*.",
+    "imagem": null
+   },
+   {
+    "cena": 22,
+    "personagem": "LIA",
+    "texto": "A rua inteira na janela. *Faltavam onze minutos*.",
+    "imagem": "rua à noite, vizinhos nas janelas, Dona Neide no portão olhando"
+   },
+   {
+    "cena": 23,
+    "personagem": "PAI",
+    "texto": "Eu só queria que ele *visse a casa*.",
+    "imagem": "pai sentado na laje escura, fios apagados no colo (vulnerabilidade)"
+   },
+   {
+    "cena": 24,
+    "personagem": "LIA",
+    "texto": "Eu corri até o portão da *Dona Neide*.",
+    "imagem": "Lia de pijama correndo até o portão da vizinha (coragem)"
+   },
+   {
+    "cena": 25,
+    "personagem": "LIA",
+    "texto": "Meu irmão tá *naquele avião*.",
+    "imagem": null
+   },
+   {
+    "cena": 26,
+    "personagem": "NEIDE",
+    "texto": "Eu reclamo do pisca, menina. *Não do menino*.",
+    "imagem": null
+   },
+   {
+    "cena": 27,
+    "personagem": "LIA",
+    "texto": "E jogou uma extensão *por cima do muro*.",
+    "imagem": "Dona Neide arremessando o rolo de extensão por cima do muro; Lia espantada"
+   },
+   {
+    "cena": 28,
+    "personagem": "LIA",
+    "texto": "Onze e quarenta. *Acendeu*.",
+    "imagem": "laje acende inteira, OI CAIO em luzinhas"
+   },
+   {
+    "cena": 29,
+    "personagem": "LIA",
+    "texto": "Onze e quarenta e um. *Um avião*.",
+    "imagem": "pai e Lia olhando para cima; luz de avião passando no céu"
+   },
+   {
+    "cena": 30,
+    "personagem": "LIA",
+    "texto": "*Três piscadas*.",
+    "imagem": "plano aberto da laje: as letras piscam 3 vezes"
+   },
+   {
+    "cena": 31,
+    "personagem": "LIA",
+    "texto": "O celular vibrou. Uma foto da janela: *PAI, EU VI*.",
+    "imagem": null
+   },
+   {
+    "cena": 32,
+    "personagem": "LIA",
+    "texto": "À uma e dez, o Caio chegou *com a mala*.",
+    "imagem": null
+   },
+   {
+    "cena": 32,
+    "personagem": "CAIO",
+    "texto": "Vi as *três piscadas*, pai.",
+    "imagem": null
+   },
+   {
+    "cena": 33,
+    "personagem": "LIA",
+    "texto": "E a Dona Neide *ficou pra ceia*.",
+    "imagem": null
+   },
+   {
+    "cena": 34,
+    "personagem": "LIA",
+    "texto": "Manda pra quem tá voltando pra casa esse ano.",
+    "imagem": "Lia sorrindo na laje acesa; avião ao longe"
+   }
+  ]
+ },
+ "notas": {
+  "roteiro": null,
+  "video": null,
+  "final": null
+ }
+}

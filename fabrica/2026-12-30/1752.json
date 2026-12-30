@@ -1,0 +1,230 @@
+{
+  "data": "2026-12-30",
+  "fuso": "America/Sao_Paulo",
+  "status": "planejado",
+  "criado_em": "2026-12-30T00:56:00Z",
+  "criado_por": "Fábrica 1 · Planejamento (29/12 21:47) · estrategista",
+  "parte": 1,
+  "votacao": false,
+  "tipo": "unica",
+  "versao_padrao": "unica",
+  "final": false,
+  "problemas": [],
+  "horario": "17:52",
+  "historia": "e-se-perseguisse-a-meia-noite",
+  "titulo": "E Se Eu Perseguisse a Meia-Noite?",
+  "formato": "e_se",
+  "subtipo": "e_se",
+  "skill": "motor 3d/ MODELO 2 (TEO_R6, como a Cidade Dividida e o E se das bexigas) + remotion-best-practices",
+  "instrucoes_estacoes": "FORMATO NOVO (e_se): Produção, Controle de qualidade e Publicação seguem a seção 'Formatos novos dos horários 2D' do AGENTE.md POR CIMA dos textos das tarefas — inclusive 'E se…? com o Téo no MODELO 2' (motor 3d/, TEO_R6 protagonista e narrador, voz do Téo Piper faber --length-scale 0.88; Téo visível nos 2 primeiros segundos e no final; NUNCA makeHuman nem cabeças brancas). Quem produz: produtor-3d. Cartaz EM BREVE: a tarefa Em breve posta com a capa real aprovada.",
+  "duracao_alvo": "34–40 s, 16–18 planos, ~110–120 palavras",
+  "fontes": [
+    {
+      "fato": "quem está no equador gira de oeste para leste a 1.670 km/h",
+      "url": "https://www.esa.int/kids/en/learn/Our_Universe/Planets_and_moons/Earth_traveller_in_space"
+    },
+    {
+      "fato": "Concorde cruzava a Mach 2,04, ~2.180 km/h; aposentado em 2003 (último voo comercial 24/10/2003)",
+      "url": "https://www.flightradar24.com/blog/aircraft-stories/need-for-speed-the-concorde-story/"
+    },
+    {
+      "fato": "Apia (Samoa) e Pago Pago (Samoa Americana): aeroportos a 93 milhas (~150 km), voo de ~45 min, mesmo relógio mas 24 h de diferença de calendário: dá para comemorar o Ano-Novo duas vezes (sair 13h de 1/1, chegar 13h45 de 31/12)",
+      "url": "https://onemileatatime.com/news/samoa-american-samoa-new-year"
+    },
+    {
+      "fato": "Kiritimati (Kiribati) é o primeiro lugar a entrar no ano novo; Niue e Samoa Americana são os últimos lugares com gente; ~25 h entre o primeiro e o último",
+      "url": "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line"
+    },
+    {
+      "fato": "avião comercial comum: cerca de 900 km/h de cruzeiro (valor arredondado; usar 'uns 900')",
+      "url": "conhecimento geral de aviação; não mostrar casa decimal"
+    },
+    {
+      "fato": "2ª fonte do Concorde: Mach 2,04 ≈ 2.179 km/h; Air France parou em 30/5/2003 e British Airways em 24/10/2003",
+      "url": "https://aerocorner.com/blog/how-fast-did-concorde-fly/"
+    }
+  ],
+  "ideia_estrategista": "Téo de chapéu de festa quer ficar na virada para sempre, correndo atrás da meia-noite. Mito: 'é só ir de fuso em fuso'. Mas… a meia-noite anda 1.670 km/h no equador. Avião comum (~900) fica pra trás; Concorde (2.180) alcançava, mas se aposentou em 2003. Re-gancho: 'mas existe um atalho'. Samoa → Samoa Americana: 150 km, 45 min de voo, 24 horas de diferença: comemora 2 vezes. No planeta, a virada dura ~25 horas (Kiritimati primeiro; Samoa Americana por último). Final: Téo comemora a segunda vez com a Bia/vizinho. Tudo leve, fogos só como luzes ao longe, sem explosão perto de gente.",
+  "observacao": "Reaproveite 3d/src/eps/EseBexigas.tsx/EseBuraco.tsx (estrutura de planos, HUD, legenda de 1–2 palavras, cartão final, cidade do quintal/laje) e divida_parts.tsx (Sun, JORGE, Label). Adereços novos simples: chapéu de festa cônico listrado (cone + pompom), língua-de-sogra, globo grande girando com faixa escura da meia-noite e alfinetes com etiqueta, cabine de avião comum (fileira de poltronas + janela), avião pequeno de hélice, Concorde (fuselagem fina, nariz pontudo, asa em delta) e hangar com placa APOSENTADO · 2003, relógio de parede e de pulso, 2 calendários de parede (1/1 e 31/12), mapa do Pacífico com 2 ilhas e régua 150 km, praia noturna com coqueiro. Fogos SÓ como pontinhos de luz ao longe no horizonte. Folha de stills antes do render (2 olhos e 1 boca), limpar_quadros.py. Piano do dono (abertura 2,5 s, depois ~26 dB abaixo). Números na TELA exatos: 1.670 km/h, 900, 2.180, 2003, 150 km, 24 h, 45 min, ~25 h. Transcreva com faster-whisper. 'Kiritimati' só escrito, nunca falado.",
+  "regra_explicada_antes": "1ª frase: o que o Téo quer (ficar na virada do ano pra sempre), com relógio 23:59:59 e chapéu de festa na imagem. 2ª: o jeito que todo mundo pensa (voar atrás da meia-noite), com o globo mostrando a meia-noite andando. 3ª: a velocidade dela e o porquê ('no equador' + etiqueta '= A TERRA GIRANDO'). Nenhuma palavra ambígua: 'meia-noite', 'virada do ano', 'km/h' escritos.",
+  "algo_em_jogo_para_o_teo": "o Téo quer que a festa não acabe; tenta de avião e perde a meia-noite à vista (fica pra trás), o Concorde está aposentado; o atalho de Samoa dá a ele a 2ª virada com o Jorge, que dormiu no voo (humor).",
+  "pesquisa": [
+    {
+      "termo": "velocidade da meia-noite no equador",
+      "o_que_faz": "a Terra gira e leva a linha da meia-noite junto",
+      "numero": "1.670 km/h",
+      "fonte_1": "ESA Kids (Earth traveller in space)",
+      "fonte_2": "conta: ~40.075 km de equador / 24 h ≈ 1.670 km/h"
+    },
+    {
+      "termo": "Concorde",
+      "o_que_faz": "avião supersônico de passageiros",
+      "numero": "Mach 2,04 ≈ 2.180 km/h; aposentado em 2003",
+      "fonte_1": "Flightradar24 blog (Concorde story)",
+      "fonte_2": "só uma fonte na ficha: conferir 2ª fonte antes do QC"
+    },
+    {
+      "termo": "Samoa x Samoa Americana",
+      "o_que_faz": "ilhas separadas pela linha internacional de data",
+      "numero": "~150 km, voo ~45 min, 24 h de diferença",
+      "fonte_1": "One Mile at a Time",
+      "fonte_2": "National Geographic (mapa da virada)"
+    },
+    {
+      "termo": "duração da virada no planeta",
+      "o_que_faz": "do primeiro ao último lugar com gente",
+      "numero": "~25 h (Kiritimati 1º; Samoa Americana/Niue últimos)",
+      "fonte_1": "National Geographic",
+      "fonte_2": "One Mile at a Time (Samoa Americana entre os últimos)"
+    }
+  ],
+  "estrutura_viral": "afirmação do Téo em 0,0 s (chapéu de festa, relógio 23:59:59, texto GRANDE 'VIRADA PRA SEMPRE?') → 'muita gente acha' (MITO) → 'Mas… 1.670 km/h' em ~5 s → escalada com HUD TÉO x MEIA-NOITE: 900 ▼ (ficou pra trás) → 2.180 ▲ (Concorde) → 2003 (aposentado) → re-gancho 'Mas existe um atalho' (~19 s, troca de cor) → Samoa 150 km / 24 h → 1ª virada → 45 min → 1/1 riscado → 31/12 → ~25 h, última é aqui → 2ª virada (fecha 'pra sempre' da abertura) → Manda pra quem…",
+  "nota_viral_plano": {
+    "parada_do_dedo": 2,
+    "pergunta_clara": 2,
+    "virada_mas": 2,
+    "escalada": 2,
+    "resposta_final": 2
+  },
+  "legenda": "Dá pra ficar na virada do ano pra sempre? O Téo tentou correr atrás da meia-noite. 🎉🌍\nQual lugar comemora o Ano-Novo por último?\n\nManda pra quem não queria que a virada acabasse 🥳\n\n#ese #curiosidades #anonovo",
+  "capa": {
+    "texto": "DÁ PRA FICAR NA VIRADA PRA SEMPRE?",
+    "imagem": "Téo (TEO_R6) de chapéu de festa na janela de um avião, globo com a faixa da meia-noite atrás e relógio 23:59; tudo na faixa central 1080x1440"
+  },
+  "pre_roteiro": {
+    "narrador": "TÉO (TEO_R6), 1ª pessoa, voz do Téo: Piper faber --length-scale 0.88",
+    "personagens": {
+      "TÉO": "TEO_R6 (moletom amarelo, calça azul, topete preto) + chapéu de festa",
+      "JORGE": "vizinho CharR6 de 3d/src/eps/divida_parts.tsx (camisa xadrez vermelha), sem fala, viaja junto e cochila no voo"
+    },
+    "cenarios": [
+      "laje da cidade do Modelo 2 à noite (relógio 23:59:59)",
+      "céu noturno com globo grande girando",
+      "cabine de avião comum / céu",
+      "hangar do Concorde",
+      "mapa do Pacífico (Samoa e Samoa Americana)",
+      "praia de Samoa à noite",
+      "avião de hélice sobre o mar",
+      "praia da Samoa Americana à noite"
+    ],
+    "planos": [
+      {
+        "t": "0,0–2,9 s",
+        "fala": "Eu quero ficar na virada do ano pra sempre.",
+        "imagem": "GANCHO (afirmação em 1ª pessoa, como Bexigas): em 0,0 s o TÉO (TEO_R6) de chapéu de festa cônico listrado e língua-de-sogra na boca, olhando para a câmera numa laje da cidade do Modelo 2 à noite; relógio de parede grande ao lado marcando 23:59:59 (ponteiro tremendo). Texto GRANDE 'VIRADA PRA SEMPRE?' com pop. Push-in.",
+        "hud": "31/12 · 23:59:59",
+        "legenda": "VIRADA / PRA SEMPRE"
+      },
+      {
+        "t": "2,9–6,2 s",
+        "fala": "Muita gente acha que é só voar atrás da meia-noite.",
+        "imagem": "globo grande girando no céu escuro com uma faixa escura 'MEIA-NOITE' correndo de leste para oeste; um aviãozinho de brinquedo atrás dela; etiqueta vermelha 'MITO' com pop",
+        "hud": null,
+        "legenda": "MITO"
+      },
+      {
+        "t": "6,2–10,0 s",
+        "fala": "Mas, no equador, a meia-noite corre mil seiscentos e setenta por hora.",
+        "imagem": "close no globo: a faixa da meia-noite acelera no equador; HUD gira até parar (V8) e etiqueta amarela '= A TERRA GIRANDO'; flash",
+        "hud": "MEIA-NOITE 1.670 km/h",
+        "legenda": "1.670 / KM/H"
+      },
+      {
+        "t": "10,0–12,0 s",
+        "fala": "Um avião comum faz uns novecentos.",
+        "imagem": "Téo de chapéu na janela de um avião comum (cabine com poltronas), céu noturno; HUD dividido entra",
+        "hud": "TÉO 900 km/h x MEIA-NOITE 1.670 km/h",
+        "legenda": "900"
+      },
+      {
+        "t": "12,0–13,1 s",
+        "fala": "Ficou pra trás.",
+        "imagem": "plano de fora: a faixa escura da meia-noite passa o avião e some na frente; HUD 'TÉO' fica vermelho ▼; Téo cola a cara no vidro",
+        "hud": "TÉO 900 ▼ x MEIA-NOITE 1.670",
+        "legenda": "FICOU / PRA TRÁS"
+      },
+      {
+        "t": "13,1–15,7 s",
+        "fala": "O Concorde fazia dois mil cento e oitenta!",
+        "imagem": "Concorde branco (nariz fino, asa em delta) passa em câmera lenta com o Téo na janelinha; HUD 'TÉO' sobe até 2.180 ▲ verde, POF!",
+        "hud": "TÉO 2.180 ▲ x MEIA-NOITE 1.670",
+        "legenda": "2.180!"
+      },
+      {
+        "t": "15,7–17,7 s",
+        "fala": "Aposentado em dois mil e três.",
+        "imagem": "o Concorde parado num hangar com placa 'APOSENTADO · 2003' e uma teia de aranha; Téo de chapéu murcho do lado (humor)",
+        "hud": "2003",
+        "legenda": "2003"
+      },
+      {
+        "t": "17,7–19,1 s",
+        "fala": "Mas existe um atalho.",
+        "imagem": "RE-GANCHO: troca forte de cor (céu noturno → mapa do Pacífico azul-turquesa); Téo aponta para o mapa; som 'ding'",
+        "hud": null,
+        "legenda": "ATALHO"
+      },
+      {
+        "t": "19,1–21,7 s",
+        "fala": "Samoa e Samoa Americana: cento e cinquenta quilômetros.",
+        "imagem": "mapa do Pacífico com duas ilhas: etiqueta 'SAMOA' e 'SAMOA AMERICANA', régua entre elas '150 km'; a linha tracejada da data passa entre as duas",
+        "hud": "150 km",
+        "legenda": "150 KM"
+      },
+      {
+        "t": "21,7–24,0 s",
+        "fala": "E vinte e quatro horas de diferença.",
+        "imagem": "dois calendários de parede nas ilhas: 'SAMOA 1/1' e 'SAMOA AMERICANA 31/12'; etiqueta '24 h'",
+        "hud": "24 h",
+        "legenda": "24 HORAS"
+      },
+      {
+        "t": "24,0–25,7 s",
+        "fala": "Passei a virada em Samoa.",
+        "imagem": "praia de Samoa à noite: Téo de chapéu comemorando com o vizinho JORGE (CharR6 de divida_parts.tsx, camisa xadrez) e chapéu de festa; fogos só como luzinhas ao longe no horizonte",
+        "hud": "SAMOA · 1/1 · 00:00",
+        "legenda": "1ª / VIRADA"
+      },
+      {
+        "t": "25,7–27,4 s",
+        "fala": "Voei quarenta e cinco minutos…",
+        "imagem": "avião pequeno de hélice sobre o mar azul; relógio no pulso do Téo gira 45 min; Jorge cochilando",
+        "hud": "45 min",
+        "legenda": "45 MIN"
+      },
+      {
+        "t": "27,4–29,7 s",
+        "fala": "E pousei no dia trinta e um.",
+        "imagem": "ESCRITA AO VIVO (V10): calendário com '1/1' riscado em vermelho e '31/12' escrito em verde; Téo boquiaberto",
+        "hud": "1/1 → 31/12",
+        "legenda": "31/12 / DE NOVO"
+      },
+      {
+        "t": "29,7–33,6 s",
+        "fala": "A virada leva umas vinte e cinco horas. A última é aqui.",
+        "imagem": "globo com dois alfinetes: 'KIRITIMATI · 1º' e 'SAMOA AMERICANA · ÚLTIMA'; barra de tempo enchendo '~25 h'",
+        "hud": "~25 h",
+        "legenda": "25 HORAS"
+      },
+      {
+        "t": "33,6–36,2 s",
+        "fala": "Pra sempre não dá. Mas duas vezes, dá!",
+        "imagem": "praia da Samoa Americana à noite: relógio 23:59 → 00:00, Téo pula de chapéu, Jorge acorda e sopra a língua-de-sogra; confete; fogos só como luzes ao longe; HUD 'VIRADAS: 2' ▲",
+        "hud": "VIRADAS: 2 ▲",
+        "legenda": "2 / VEZES!"
+      },
+      {
+        "t": "36,2–39,1 s",
+        "fala": "Manda pra quem não queria que a virada acabasse.",
+        "imagem": "Téo de frente para a câmera, chapéu torto, acenando; Jorge ao fundo; texto 'VIRADAS: 2' fica na tela",
+        "hud": "VIRADAS: 2",
+        "legenda": "MANDA"
+      }
+    ]
+  },
+  "notas": {
+    "roteiro": null,
+    "video": null,
+    "final": null
+  }
+}

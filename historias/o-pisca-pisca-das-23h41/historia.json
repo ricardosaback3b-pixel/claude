@@ -1,0 +1,1078 @@
+{
+ "slug": "o-pisca-pisca-das-23h41",
+ "titulo": "O Pisca-Pisca das 23h41",
+ "tipo": "unica",
+ "genero": "conto leve de família (emoção + humor), final feliz",
+ "status": "planejada",
+ "estilo": "andar",
+ "narrador": "LIA",
+ "biblia": "Conto de uma parte só. 30/12, 5h30: o pai da Lia sobe na laje com 214 m de pisca-pisca. Às 23h41 liga tudo: as luzes piscam 3 vezes e apagam; a vizinha Dona Neide reclama ('não é aeroporto!'), mas a rua fica embaixo da rota do aeroporto (avião a cada 4 min). No caderno do pai: 'VOO 1083 · 23h41 · JANELA 32A'. É o voo do irmão Caio, que mora em Lisboa há 3 anos e volta de surpresa; 3 piscadas = o 'te amo' de quando o pai piscava a luz do quarto dele. Dia 31 as luzes escrevem OI CAIO. 23h30 o disjuntor desarma; o pai religa e desliga o forno, cai de novo. Lia corre até a Dona Neide; ela joga uma extensão por cima do muro ('Eu reclamo do pisca, não do menino'). 23h40 acende; 23h41 três piscadas; Caio manda foto 'PAI, EU VI.'; chega 01h10 com a mala; Dona Neide fica pra ceia.",
+ "personagens": {
+  "LIA": {
+   "nome": "Lia",
+   "sprite": "andar_menina",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.06
+  },
+  "PAI": {
+   "nome": "Pai",
+   "sprite": "andar_pai",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.98,
+   "speed": 0.96
+  },
+  "CAIO": {
+   "nome": "Caio",
+   "sprite": "andar_amigo_cacheado",
+   "escuro": null,
+   "voz": "kokoro:pm_alex",
+   "pitch": 1.03,
+   "speed": 1.04
+  },
+  "NEIDE": {
+   "nome": "Dona Neide",
+   "sprite": "andar_vizinha",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.95,
+   "speed": 0.96
+  }
+ },
+ "personagens_travados": {
+  "LIA": {
+   "nome": "Lia",
+   "sprite": "andar_menina",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.08,
+   "speed": 1.06
+  },
+  "PAI": {
+   "nome": "Pai",
+   "sprite": "andar_pai",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.98,
+   "speed": 0.96
+  },
+  "CAIO": {
+   "nome": "Caio",
+   "sprite": "andar_amigo_cacheado",
+   "escuro": null,
+   "voz": "kokoro:pm_alex",
+   "pitch": 1.03,
+   "speed": 1.04
+  },
+  "NEIDE": {
+   "nome": "Dona Neide",
+   "sprite": "andar_vizinha",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.95,
+   "speed": 0.96
+  }
+ },
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-30/1452.json",
+   "resumo": "O pai monta 214 m de pisca-pisca para piscar 3 vezes às 23h41, quando o avião do filho que mora em Lisboa passa por cima da casa; o disjuntor cai e a vizinha que reclamava salva a noite.",
+   "script": {
+    "cover_text": "O Pisca-Pisca das 23h41",
+    "faixa": "O PISCA-PISCA DAS 23H41",
+    "banner": {
+     "remetente": "LAJE DE CASA · 30/12 · 05:30",
+     "titulo": "214 m DE PISCA-PISCA",
+     "instrucao": "Meu pai subiu antes do sol.",
+     "cor": [
+      230,
+      140,
+      30
+     ]
+    },
+    "caption": "História curta com final feliz: às 5h30, meu pai subiu na laje com 214 metros de pisca-pisca. ✨\nPor que as luzes piscavam 3 vezes às 23h41?\n\nManda pra quem tá voltando pra casa esse ano 💛\n\n#historiacurta #finalfeliz #anonovo",
+    "etiquetas_fixas": true,
+    "final": true,
+    "scenes": [
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "amanhecer",
+       "texto": "214 m",
+       "seed": 1
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "LIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LIA",
+        "texto": "Às cinco e meia, meu pai subiu na laje com *duzentos e catorze metros* de pisca-pisca."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "30/12 · 05:30 · 214 m DE PISCA-PISCA",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         230,
+         140,
+         30
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "amanhecer",
+       "texto": "214 m",
+       "seed": 2
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.5,
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "9 ROLOS · 1 CHINELO",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         230,
+         140,
+         30
+        ]
+       }
+      ],
+      "text": "Antes do café. *De chinelo*."
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "amanhecer",
+       "texto": "214 m",
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "LIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "surpreso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LIA",
+        "texto": "Pai… *pra que* tudo isso?"
+       }
+      ]
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "amanhecer",
+       "texto": "214 m",
+       "seed": 4
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "fechado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "FITA ISOLANTE · 3 ROLOS",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         40,
+         120,
+         210
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAI",
+        "texto": "*Segredo*. E me passa a fita isolante."
+       }
+      ]
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "214 m",
+       "seed": 5
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.5,
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "30/12 · 23:41",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         230,
+         140,
+         30
+        ]
+       }
+      ],
+      "text": "Às onze e quarenta e um, ele *ligou tudo*."
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 1
+      },
+      "cam": "zoom_forte",
+      "etiquetas": [
+       {
+        "texto": "PISCA · PISCA · PISCA",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         230,
+         140,
+         30
+        ]
+       }
+      ],
+      "text": "As luzes piscaram *três vezes*. E apagaram."
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 2,
+       "cor": [
+        150,
+        170,
+        200
+       ]
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "NEIDE",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "NEIDE",
+        "texto": "Vizinho! Isso aqui *não é aeroporto*!"
+       }
+      ]
+     },
+     {
+      "bg": "rua_noite",
+      "cam": "pan_l",
+      "etiquetas": [
+       {
+        "texto": "✈ ROTA DO AEROPORTO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         40,
+         120,
+         210
+        ]
+       }
+      ],
+      "text": "Engraçado: a rua fica *embaixo da rota* do aeroporto."
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "214 m",
+       "seed": 6
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.5,
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "1 AVIÃO A CADA 4 MIN",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         40,
+         120,
+         210
+        ]
+       }
+      ],
+      "text": "Passa avião *a cada quatro minutos*. Meu pai esperava um só."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 1,
+       "texto": "LISBOA"
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "LIA",
+        "x": 0.5,
+        "eyes": "arregalado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CADERNO DO PAI",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         230,
+         140,
+         30
+        ]
+       }
+      ],
+      "text": "No caderno dele, uma linha *sublinhada três vezes*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 2,
+       "texto": "LISBOA"
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "carta",
+       "title": "CADERNO DO PAI",
+       "grande": true,
+       "lines": [
+        "VOO 1083",
+        "23h41",
+        "!JANELA 32A"
+       ]
+      },
+      "text": "Voo mil e oitenta e três. Onze e quarenta e um. *Janela trinta e dois A*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 3,
+       "texto": "LISBOA"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "LIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LIA",
+        "texto": "Pai… *quem* tá nesse voo?"
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 4,
+       "texto": "LISBOA"
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "o",
+        "brows": "preocupado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAI",
+        "texto": "Seu irmão. *Era surpresa*."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 5,
+       "texto": "LISBOA"
+      },
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "CAIO · LISBOA",
+       "lines": [
+        "3 anos fora",
+        "Natal 2025: por vídeo",
+        "!31/12 · VOO 1083"
+       ]
+      },
+      "text": "O Caio mora em Lisboa *faz três anos*."
+     },
+     {
+      "bg": "quarto_noite",
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.21,
+        "eyes": "fechado"
+       },
+       {
+        "ref": "CAIO",
+        "x": 0.67,
+        "eyes": "fechado"
+       }
+      ],
+      "filtro": "tv",
+      "etiquetas": [
+       {
+        "texto": "LEMBRANÇA · QUARTO DO CAIO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         40,
+         120,
+         210
+        ]
+       }
+      ],
+      "text": "Quando ele era pequeno, o pai piscava a luz *três vezes*."
+     },
+     {
+      "bg": "quarto_noite",
+      "bg_params": {
+       "seed": 2
+      },
+      "cam": "zoom_forte",
+      "prop": {
+       "type": "bilhete",
+       "lines": [
+        "1 piscada = eu",
+        "2 piscadas = te",
+        "!3 piscadas = amo"
+       ]
+      },
+      "text": "Era o jeito deles de dizer *te amo*."
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "214 m",
+       "seed": 7
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "JANELA 32A ↓ NOSSA LAJE",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         40,
+         120,
+         210
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAI",
+        "texto": "Lá de cima, ele vai *ver a casa*."
+       }
+      ]
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "tarde",
+       "texto": "214 m",
+       "seed": 8
+      },
+      "cam": "out",
+      "etiquetas": [
+       {
+        "texto": "31/12 · \"OI CAIO\" EM 214 m",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         230,
+         140,
+         30
+        ]
+       }
+      ],
+      "text": "No dia trinta e um, as luzes escreviam *OI CAIO*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada"
+      },
+      "cam": "shake",
+      "tensao": true,
+      "tint": [
+       70,
+       40,
+       40
+      ],
+      "etiquetas": [
+       {
+        "texto": "31/12 · 23:30 · DISJUNTOR DESARMOU",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         200,
+         30,
+         40
+        ]
+       }
+      ],
+      "text": "Onze e meia. Tudo apagou. O disjuntor *desarmou*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 2
+      },
+      "cam": "zoom_rosto",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "RELIGOU · CAIU",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         200,
+         30,
+         40
+        ]
+       }
+      ],
+      "text": "Meu pai religou. *Caiu de novo*."
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "noite",
+       "luz": "apagada",
+       "seed": 3
+      },
+      "cam": "in",
+      "prop": {
+       "type": "lista",
+       "title": "DESLIGADOS",
+       "lines": [
+        "~forno (com o peru)",
+        "~geladeira",
+        "~chuveiro",
+        "!caiu de novo"
+       ]
+      },
+      "text": "Desligou o forno com o peru dentro. *Caiu de novo*."
+     },
+     {
+      "bg": "rua_noite",
+      "cam": "zoom_rosto",
+      "foco_em": "NEIDE",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "23:30 · FALTAM 11 MIN",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         30,
+         40
+        ]
+       }
+      ],
+      "chars": [
+       {
+        "ref": "NEIDE",
+        "x": 0.5,
+        "brows": "neutro"
+       }
+      ],
+      "text": "A rua inteira na janela. *Faltavam onze minutos*."
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "214 m",
+       "luz": "apagada",
+       "seed": 9
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "mouth": "triste",
+        "brows": "preocupado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PAI",
+        "texto": "Eu só queria que ele *visse a casa*."
+       }
+      ]
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 3,
+       "luz": "apagada",
+       "cor": [
+        150,
+        170,
+        200
+       ]
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "LIA",
+        "x": 0.5,
+        "brows": "preocupado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PORTÃO DA DONA NEIDE",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         40,
+         120,
+         210
+        ]
+       }
+      ],
+      "text": "Eu corri até o portão da *Dona Neide*."
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 4,
+       "cor": [
+        150,
+        170,
+        200
+       ]
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "LIA",
+        "x": 0.28,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto",
+        "brows": "preocupado",
+        "mouth": "o"
+       },
+       {
+        "ref": "NEIDE",
+        "x": 0.72,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto",
+        "brows": "surpreso"
+       }
+      ],
+      "foco_em": "LIA",
+      "linhas": [
+       {
+        "voz": "LIA",
+        "texto": "Meu irmão tá *naquele avião*."
+       }
+      ]
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 5,
+       "cor": [
+        150,
+        170,
+        200
+       ]
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "NEIDE",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "brows": "neutro"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "NEIDE",
+        "texto": "Eu reclamo do pisca, menina. *Não do menino*."
+       }
+      ]
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 6,
+       "cor": [
+        150,
+        170,
+        200
+       ]
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "NEIDE",
+        "x": 0.21,
+        "brows": "bravo"
+       },
+       {
+        "ref": "LIA",
+        "x": 0.67,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "EXTENSÃO 20 m · POR CIMA DO MURO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "E jogou uma extensão *por cima do muro*."
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "214 m",
+       "seed": 10
+      },
+      "cam": "zoom_forte",
+      "etiquetas": [
+       {
+        "texto": "23:40 · OI CAIO",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "Onze e quarenta. *Acendeu*."
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "214 m",
+       "seed": 11
+      },
+      "cam": "zoom_rosto",
+      "foco_em": "LIA",
+      "tensao": true,
+      "etiquetas": [
+       {
+        "texto": "23:41 · ✈ VOO 1083",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         40,
+         120,
+         210
+        ]
+       }
+      ],
+      "chars": [
+       {
+        "ref": "PAI",
+        "x": 0.28,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto",
+        "eyes": "arregalado"
+       },
+       {
+        "ref": "LIA",
+        "x": 0.72,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto",
+        "eyes": "arregalado"
+       }
+      ],
+      "text": "Onze e quarenta e um. *Um avião*."
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "214 m",
+       "seed": 12
+      },
+      "cam": "zoom_forte",
+      "etiquetas": [
+       {
+        "texto": "PISCA · PISCA · PISCA",
+        "x": 615,
+        "y": 700,
+        "cor": [
+         230,
+         140,
+         30
+        ]
+       }
+      ],
+      "text": "*Três piscadas*."
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "214 m",
+       "seed": 13
+      },
+      "cam": "in",
+      "prop": {
+       "type": "celular",
+       "title": "CAIO · 23:43",
+       "lines": [
+        "[foto da janela 32A]",
+        "luzinhas lá embaixo",
+        "!PAI, EU VI."
+       ]
+      },
+      "text": "O celular vibrou. Uma foto da janela: *PAI, EU VI*."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 6,
+       "texto": "LISBOA"
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "CAIO",
+        "x": 0.28,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto",
+        "mouth": "o"
+       },
+       {
+        "ref": "PAI",
+        "x": 0.72,
+        "scale": 0.75,
+        "y": 0.3,
+        "enquadramento": "busto",
+        "eyes": "fechado"
+       }
+      ],
+      "foco_em": "CAIO",
+      "etiquetas": [
+       {
+        "texto": "01/01 · 01:10 · COM A MALA",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LIA",
+        "texto": "À uma e dez, o Caio chegou *com a mala*."
+       },
+       {
+        "voz": "CAIO",
+        "texto": "Vi as *três piscadas*, pai."
+       }
+      ]
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 7,
+       "texto": "LISBOA"
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "NEIDE",
+        "x": 0.21,
+        "eyes": "fechado"
+       },
+       {
+        "ref": "LIA",
+        "x": 0.67,
+        "eyes": "fechado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CEIA · 1 CADEIRA A MAIS",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "E a Dona Neide *ficou pra ceia*."
+     },
+     {
+      "bg": "telhado",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "214 m",
+       "seed": 14
+      },
+      "cam": "out",
+      "final_feliz": true,
+      "chars": [
+       {
+        "ref": "LIA",
+        "x": 0.5,
+        "scale": 0.9,
+        "enquadramento": "busto",
+        "eyes": "fechado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "OI CAIO · 214 m",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "LIA",
+        "texto": "Manda pra quem tá voltando pra casa esse ano."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -378,7 +378,7 @@
       "obs": "registrado pelo Fechamento"
     }
   ],
-  "ultimo_estilo": "cartela",
+  "ultimo_estilo": "andar",
   "concluidas": [
     "cidade-sirene",
     "elevador",
@@ -457,6 +457,12 @@
       "data": "2026-12-26",
       "resumo": "Vô manda 47 áudios de 0 s tentando gravar recado para as bodas de ouro; a neta ensina, o áudio vai pro grupo inteiro e a vó revela que guardou a fita do rádio de 1976.",
       "media_id": "18114094154189786"
+    },
+    {
+      "slug": "o-pisca-pisca-das-23h41",
+      "titulo": "O Pisca-Pisca das 23h41",
+      "data": "2026-12-30",
+      "resumo": "Pai monta 214 m de pisca-pisca na laje pra escrever OI CAIO pro filho que volta de Lisboa no voo que passa por cima da casa às 23h41; o disjuntor cai e a vizinha que reclamava puxa a extensão."
     }
   ],
   "cronograma_semanal": {
@@ -958,13 +964,19 @@
       },
       "2026-12-30": {
         "14:52": {
-          "historia": "conto",
+          "historia": "o-pisca-pisca-das-23h41",
           "parte": 1,
-          "obs": "conto (criado na véspera)"
+          "subtipo": "conto",
+          "titulo": "O Pisca-Pisca das 23h41",
+          "ficha": "fabrica/2026-12-30/1452.json"
         },
         "17:52": {
-          "historia": "e_se",
-          "parte": 1
+          "historia": "e-se-perseguisse-a-meia-noite",
+          "parte": 1,
+          "subtipo": "e_se",
+          "titulo": "E Se Eu Perseguisse a Meia-Noite?",
+          "skill": "motor 3d/ Modelo 2 (TEO_R6)",
+          "ficha": "fabrica/2026-12-30/1752.json"
         }
       },
       "2026-12-31": {
@@ -1117,6 +1129,38 @@
           "parte": null,
           "obs": "Téo 3D (fora da fábrica); no lugar do Téo Explica desde 25/12 (dono, 23/12)"
         }
+      },
+      "2027-01-12": {
+        "21:52": {
+          "historia": "teo-3d",
+          "parte": null,
+          "obs": "Téo 3D (fora da fábrica); sem post 2D"
+        }
+      },
+      "2027-01-13": {
+        "14:52": {
+          "historia": "conto",
+          "parte": 1,
+          "obs": "conto (criado na véspera)"
+        },
+        "17:52": {
+          "historia": "civilizacao",
+          "parte": 1,
+          "obs": "rodízio civilizacao → e_se → especial em blocos (estendido em 29/12)"
+        }
+      },
+      "2027-01-14": {
+        "17:52": {
+          "historia": "e_se",
+          "parte": 1,
+          "teste": true,
+          "obs": "E se com o Téo (1 por semana)"
+        },
+        "21:52": {
+          "historia": "teo-3d",
+          "parte": null,
+          "obs": "Téo 3D (fora da fábrica)"
+        }
       }
     },
     "series_encerrando": {
@@ -1200,6 +1244,14 @@
         "horario": "17:52",
         "skill": "motor 3d/ Modelo 2 (TEO_R6)",
         "tema": "quantas bexigas de hélio levantam uma pessoa (14 g cada; 45 kg → 3.215; látex murcha em <1 dia)"
+      },
+      {
+        "slug": "e-se-perseguisse-a-meia-noite",
+        "titulo": "E Se Eu Perseguisse a Meia-Noite?",
+        "data": "2026-12-30",
+        "horario": "17:52",
+        "skill": "motor 3d/ Modelo 2 (TEO_R6)",
+        "tema": "correr atrás da meia-noite (1.670 km/h no equador; Concorde 2.180; Samoa → Samoa Americana: 45 min e 24 h; virada dura ~25 h)"
       }
     ],
     "explicativo": [],

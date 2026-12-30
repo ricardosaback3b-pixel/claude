@@ -1,0 +1,3 @@
+# Passagem · 2026-12-30
+- 29/12 21:55 · estrategista · ficha-esqueleto + ideia do conto (andar; teste do gancho número estranho + hora + família) · sem nota recebida (1ª etapa)
+- 29/12 22:02 · roteirista · pré-roteiro completo na ficha + historias/o-pisca-pisca-das-23h41/ (historia.json, elenco.json, falas.json) + ELENCOS.md: 34 cenas, 276 palavras, ~90 s; catálogo e preparar sem erro · nota à ideia: 8 (regra 2, pessoal 2, saída fácil 2, 1º quadro 1, repete 1) · defeito: 'toda noite às 23h41' não fecha com a montagem no dia 30 (virou o teste da noite do 30); cenarios.py não tem pisca-pisca: produtor sobrepõe luzinhas/OI CAIO (lista na ficha > cenarios.aviso_producao); 1ª imagem ainda sem luz acesa

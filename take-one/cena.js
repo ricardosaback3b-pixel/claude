@@ -99,7 +99,7 @@ export function criarCena(T, r, carregarCeu) {
   }
   const Z0 = 330, Z1 = -1900;
   const molhada = [.34, .28, .22], seca = [1.14, 1.1, 1.0];
-  faixa([[-30, -4], [6, -.15], [11, .2], [16, .5], [44, 1.7]], Z0, Z1, 12, 9, std({ map: T.areia, normalMap: T.areia_n, normalScale: new THREE.Vector2(1.3, 1.3), vertexColors: true, roughness: .95 }), [molhada, molhada, [.55, .49, .42], seca, seca]);
+  faixa([[-30, -4], [6, -.15], [11, .2], [16, .5], [22, .757], [44, 1.7]], Z0, Z1, 12, 9, std({ map: T.areia, normalMap: T.areia_n, normalScale: new THREE.Vector2(1.3, 1.3), vertexColors: true, roughness: .95 }), [molhada, [.6, .54, .46], [.86, .8, .7], seca, seca, seca]);
   // calçadão de pedra portuguesa em ondas (desenho próprio, na proporção da faixa)
   const ondas = rep(srgb(tela(512, 512, (g, w, h) => {
     g.fillStyle = '#d9d3c6'; g.fillRect(0, 0, w, h); g.fillStyle = '#2d2c2b';
@@ -327,22 +327,24 @@ export function criarCena(T, r, carregarCeu) {
     fragmentShader: GLSL + NEVOA + /* glsl */`
     varying vec3 w; uniform vec3 uBrilho; uniform float tempo, uAgua; uniform sampler2D ondas, ruido;
     vec2 n(vec2 p, float e, vec2 v){ return texture2D(ondas, p/e+v*tempo).xy*2.-1.; }
+    float g1; float lingua(float t){ return 1.5+3.2*sin(t*.38+w.z*.017+g1*9.)+2.2*sin(w.z*.061-t*.21+g1*14.)+1.1*sin(w.z*.17+t*.3); } // até onde a água sobe na areia
     void main(){
+      if (w.y < -.001) discard; // parte do espraio debaixo do mar
       vec3 V=w-cameraPosition; float dist=length(V); V/=dist;
       float dz = w.z<0. ? ${(-2 * K).toFixed(6)}*w.z : 0.;
       float s = 8. - (w.x + ${K.toFixed(6)}*min(w.z,0.)*min(w.z,0.))/sqrt(1.+dz*dz); // metros mar adentro
-      if (s < -9.) discard;
+      if (s < -12.) discard;
       vec2 p=w.xz; float t=tempo;
       float perto=exp(-dist/500.);
       vec2 N = n(p,210.,vec2(.006,.004))*.55 + n(p.yx,67.,vec2(-.011,.013))*.6 + n(p,23.,vec2(.03,.021))*.55*mix(.35,1.,perto) + n(p.yx,7.3,vec2(-.07,.05))*.42*perto;
-      float g1=texture2D(ruido,p/420.).r, g2=texture2D(ruido,p/131.+t*.002).r;
+      g1=texture2D(ruido,p/420.).r; float g2=texture2D(ruido,p/131.+t*.002).r;
       // arrebentação: linhas que andam para a praia
       float fase = s/25. + t*.105 + (g1-.5)*3.2 + (g2-.5)*.7, id=floor(fase), f=fract(fase);
       float zona = smoothstep(82.,30.,s)*smoothstep(-2.,7.,s);
       float quebra = smoothstep(.40,.62, texture2D(ruido, vec2(w.z/260.+id*.37, id*.21+t*.004)).r + .13*smoothstep(50.,14.,s));
       float crista = smoothstep(0.,.05,f)*(1.-smoothstep(.06,.62,f))*zona;
       N.x += (smoothstep(.93,1.,f)-smoothstep(0.,.1,f)*(1.-smoothstep(.1,.25,f)))*zona*.5;
-      N *= mix(.34,.10,smoothstep(80.,1300.,dist));
+      N *= mix(.34,.10,smoothstep(80.,1300.,dist))*mix(1.,.3,smoothstep(2.,-3.,s));
       vec3 nn=normalize(vec3(-N.x,1.,-N.y));
       float F = .02+.98*pow(1.-max(dot(nn,-V),0.),5.); F=min(F,.72);
       vec3 R=reflect(V,nn); R.y=abs(R.y)+.015;
@@ -352,21 +354,29 @@ export function criarCena(T, r, carregarCeu) {
       agua*= .85+.5*g2; agua+=vec3(.03,.10,.08)*max(N.x*1.5+.2,0.)*meio;
       vec3 c=mix(agua*uAgua,refl,F);
       vec3 H=normalize(uSol-V); float nh=max(dot(nn,H),0.);
-      c+=uBrilho*(pow(nh,mix(150.,420.,perto))*mix(.8,3.,perto)+pow(nh,24.)*.16)*(.25+F);
+      vec3 sol=uBrilho*(pow(nh,mix(150.,420.,perto))*mix(.8,3.,perto)+pow(nh,24.)*.16)*(.25+F); c+=sol;
       if (uNoite>.01) { // luzes da cidade refletidas: segue o reflexo até a linha dos prédios
         float l=sqrt(1.+dz*dz), x=8.-s, rx=(R.x-R.z*dz)/l; if (rx>.01) { float q=(80.-x)/rx/length(R), y=R.y*q, z0=w.z+x*dz/l+(R.x*dz+R.z)/l*q;
           c += vec3(1.,.60,.30)*uNoite*(F*1.6+.05)*exp(-y/34.)*smoothstep(.01,.12,rx)*(.12+1.5*pow(textureLod(ruido,vec2(z0/420.,.4),2.).r,2.)); } }
       // espuma
       float renda=texture2D(ruido,p/19.+N*.05).g*.75+texture2D(ruido,p/8.3-t*.01).g*.5, fino=texture2D(ruido,p/6.).b;
       float massa=crista*quebra, esp=massa*smoothstep(.62-.62*massa,.95,renda*.6+fino*.75+massa*.3);
-      float agu=s+1.5+3.2*sin(t*.38+w.z*.017+g1*9.)+2.2*sin(w.z*.061-t*.21+g1*14.)+1.1*sin(w.z*.17+t*.3)+(textureLod(ruido,p/40.,4.).b-.5)*5.; // língua d'água na areia
+      float rugo=0., agu=20., e=fwidth(s); if (s<18.) rugo=(textureLod(ruido,p/40.,3.).b-.5)*5., agu=s+lingua(t)+rugo; // língua d'água na areia
+      esp=max(esp,smoothstep(-e,.12+e,agu)*smoothstep(.8+e,.1,agu)*(.35+.6*smoothstep(.3,.7,renda))); // fio de espuma na borda
       esp=max(esp,smoothstep(-.2,.5,agu)*smoothstep(9.,.6,agu)*smoothstep(.34,.85,renda*.6+fino*.6+.35*smoothstep(2.,0.,agu)));
       esp=max(esp, zona*.35*smoothstep(.55,1.05,renda*.8+g2*.4));
       c=mix(c,vec3(.98,.90,.82)*min(uAgua,1.),clamp(esp,0.,.95));
-      float a=smoothstep(-.3,.6,agu)*max(.22+smoothstep(0.,14.,s)*.45+smoothstep(10.,55.,s)*.33,esp);
+      float a=max(smoothstep(-e,1.2+e,agu)*(.22+smoothstep(0.,14.,s)*.45+smoothstep(10.,55.,s)*.33),esp*smoothstep(-e,.12+e,agu));
+      if (s < 6.) { // areia molhada: escurece e espelha o céu, secando aos poucos depois que a água desce
+        float m=agu; for(int i=1;i<4;i++){ float q=float(i)*2.2; m=max(m,s+lingua(t-q)+rugo-q*.3); }
+        float raia=smoothstep(6.,0.,s), espelho=smoothstep(-1.6,.4,m)*raia, u=max(espelho,.7*smoothstep(-8.5,-2.,s+rugo)*raia)*.62, k=u*(1.-a);
+        c=(c*a+(refl*F+sol*.4)*espelho*1.6*k)/max(a+k,.001); a+=k;
+      }
       gl_FragColor=vec4(nevoa(c,dist,V),a);
     }` }));
   mar.renderOrder = 1; mar.frustumCulled = false; cena.add(mar);
+  // o plano do mar corta a areia em linha reta; o espraio repete a malha da areia e deixa a água subir por ela
+  faixa([[6, -.15], [11, .2], [16, .5], [22, .757]], Z0, Z1, 12, 9, Object.assign(mar.material.clone(), { uniforms: mar.material.uniforms, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })).renderOrder = 1;
 
   const bando = criarBando(tempo, dobra); add(bando.malha, 0); animar.push(bando.passo);
 

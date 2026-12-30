@@ -135,6 +135,8 @@ h1 b{display:inline-block;font-weight:inherit}
 @keyframes ganho{30%{transform:scale(1.18);color:#9be28a}}
 #jogo-menu{position:absolute;right:clamp(12px,2vw,28px);top:clamp(12px,2vw,24px);min-height:46px;padding:0 20px;border:0;border-radius:23px;background:rgba(16,24,32,.82);font-weight:700;cursor:pointer}
 #dica-jogo{position:absolute;left:50%;bottom:clamp(22px,5vh,52px);width:max-content;max-width:min(560px,calc(100vw - 32px));margin:0;transform:translateX(-50%);padding:14px 22px;border-radius:6px;background:var(--luz);color:#16202a;font-size:18px;font-weight:650;line-height:1.3;text-align:center;text-wrap:balance;outline:0;pointer-events:none}
+#programa{position:absolute;left:max(clamp(12px,2vw,28px),env(safe-area-inset-left));top:clamp(12px,2vw,24px);display:flex;align-items:baseline;gap:12px;padding:10px 18px;border-radius:6px;background:rgba(16,24,32,.82);color:#fff;pointer-events:none}#programa[hidden],#adianta[hidden]{display:none}#programa-h{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}#programa-t{font-size:15px;opacity:.9}
+#adianta{position:absolute;right:max(clamp(12px,2vw,28px),env(safe-area-inset-right));bottom:clamp(16px,4vh,32px);min-height:48px;padding:0 20px;border:0;border-radius:6px;background:rgba(16,24,32,.82);color:#fff;font:inherit;font-weight:650;cursor:pointer}#adianta:focus-visible{outline:3px solid #fff;outline-offset:2px}
 #dica-jogo:empty,.visita #placar{display:none}
 #dica-jogo.entra{animation:dica .5s cubic-bezier(.2,.8,.2,1)}@keyframes dica{from{opacity:0;transform:translate(-50%,24px)}}
 #marca{position:absolute;left:0;top:0;padding:0;border:0;background:none;cursor:pointer;will-change:transform}
@@ -239,6 +241,8 @@ dialog[open]{animation:subir .32s cubic-bezier(.2,.8,.2,1)}
   <button id="jogo-menu" type="button">Menu</button>
   <div id="joia" aria-hidden="true" hidden><i></i></div>
   <button id="marca" type="button" aria-label="Ir até o ponto marcado" hidden></button>
+  <div id="programa" hidden><strong id="programa-h"></strong><span id="programa-t" role="status"></span></div>
+  <button id="adianta" type="button" hidden>Próximo momento</button>
   <p id="dica-jogo" role="status" tabindex="-1"></p>
   <div id="pc" role="dialog" aria-label="Computador" hidden><div id="monitor"><div id="pc-barra"><div id="pc-abas"></div><button id="pc-sair" type="button">Sair do computador</button></div><div id="pc-corpo"></div></div></div>
   <div id="vire"><i aria-hidden="true"></i><h2>Vire o celular</h2><p>O jogo é na horizontal. Se a tela não girar, ligue a rotação automática do aparelho.</p><button id="vire-b" type="button">Virar para mim</button><button id="vire-m" type="button">Voltar ao menu</button></div>

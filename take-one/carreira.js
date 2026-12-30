@@ -50,5 +50,8 @@ $('ficha').onsubmit = async e => {
 // endereço direto para passear por um lugar pronto, sem carreira: ?lugar=casamento
 if (new URLSearchParams(location.search).get('lugar') === 'casamento') window.aberta.then(async () => {
   motor.pausar(true); paisagem(true); deitar();
-  await visitar('Casamento na praia', 'Hoje, no fim da tarde. Chegue antes dos convidados e conheça o lugar.', async () => { const q = await (await import('./casamento.js')).montarCasamento(); motor.pausar(false); return q; }, () => location.assign('./'));
+  const g = i => document.getElementById(i), n = Math.floor(Date.now() / 864e5) % 9973; let festa; // cada dia, um casamento com gente diferente
+  await visitar('Casamento na praia', 'Os convidados chegam às 16h30. A noiva entra às 17h14.', async () => {
+    const C = await import('./casamento.js'), q = await C.montarCasamento(); festa = await C.realizarCasamento(q, { semente: n, aoMudar: i => { g('programa-t').textContent = i[2]; }, andamento: k => { g('cartela-p').textContent = `Os convidados estão se arrumando: ${Math.round(k * 100)}%`; } }); motor.pausar(false); return q; }, () => location.assign('./'));
+  g('programa').hidden = g('adianta').hidden = false; g('adianta').onpointerdown = e => e.stopPropagation(); g('adianta').onclick = e => { festa.proximo(); e.currentTarget.blur(); }; setInterval(() => { g('programa-h').textContent = festa.relogio(); }, 250);
 });

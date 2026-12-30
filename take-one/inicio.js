@@ -102,7 +102,7 @@ async function iniciar() {
   const ao = new GTAOPass(cena, cam, 4, 4); ao.updateGtaoMaterial({ radius: 2.6, distanceExponent: 1.4, thickness: 2.5, scale: 1.25, samples: 12, distanceFallOff: 1 }); ao.blendIntensity = .95;
   const tamanho = ao.setSize.bind(ao); ao.setSize = (w, h) => { const k = Math.min(1, 1.5 / r.getPixelRatio(), Math.sqrt(2.1e6 / (w * h))); tamanho(Math.round(w * k), Math.round(h * k)); }; // sombra de contato é suave: não precisa de todos os pontos
   // folha recortada e vidro não entram no cálculo do sombreado de contato
-  const antes = ao.render.bind(ao), F = cena.userData.folhagem; ao.render = (...a) => { F.forEach(o => o.visible = false); antes(...a); F.forEach(o => o.visible = true); };
+  const antes = ao.render.bind(ao), F = cena.userData.folhagem; ao.render = (...a) => { const v = F.map(o => o.visible); F.forEach(o => o.visible = false); antes(...a); F.forEach((o, i) => o.visible = v[i]); };
   const brilho = new UnrealBloomPass(new THREE.Vector2(4, 4), .22, .7, 1.25);
   const filme = new ShaderPass({ uniforms: { tDiffuse: { value: null }, t: { value: 0 } }, vertexShader: 'varying vec2 u; void main(){ u=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
     fragmentShader: `varying vec2 u; uniform sampler2D tDiffuse; uniform float t;

@@ -1,0 +1,203 @@
+{
+"female_casualsuit01": {
+"alfa": false,
+"dois": false,
+"cor": "female_casualsuit01-cor.webp",
+"normal": "female_casualsuit01-normal.webp",
+"corte": 0.42
+},
+"female_casualsuit02": {
+"alfa": false,
+"dois": false,
+"cor": "female_casualsuit02-cor.webp",
+"normal": "female_casualsuit02-normal.webp",
+"corte": 0.42
+},
+"female_elegantsuit01": {
+"alfa": false,
+"dois": false,
+"cor": "female_elegantsuit01-cor.webp",
+"tinta": "female_elegantsuit01-tinta.webp",
+"normal": "female_elegantsuit01-normal.webp"
+},
+"male_casualsuit01": {
+"alfa": false,
+"dois": false,
+"cor": "male_casualsuit01-cor.webp",
+"tinta": "male_casualsuit01-tinta.webp",
+"normal": "male_casualsuit01-normal.webp"
+},
+"male_casualsuit02": {
+"alfa": false,
+"dois": false,
+"cor": "male_casualsuit02-cor.webp",
+"normal": "male_casualsuit02-normal.webp",
+"corte": 0.42
+},
+"male_casualsuit04": {
+"alfa": false,
+"dois": false,
+"cor": "male_casualsuit04-cor.webp",
+"normal": "male_casualsuit04-normal.webp",
+"corte": 0.42
+},
+"male_casualsuit06": {
+"alfa": false,
+"dois": false,
+"cor": "male_casualsuit06-cor.webp",
+"normal": "male_casualsuit06-normal.webp",
+"corte": 0.44
+},
+"male_elegantsuit01": {
+"alfa": false,
+"dois": false,
+"cor": "male_elegantsuit01-cor.webp",
+"tinta": "male_elegantsuit01-tinta.webp"
+},
+"toigo_dress_with_tiered_skirt": {
+"alfa": false,
+"dois": false,
+"cor": "toigo_dress_with_tiered_skirt-cor.webp",
+"tinta": "toigo_dress_with_tiered_skirt-tinta.webp"
+},
+"toigo_female_suit": {
+"alfa": true,
+"dois": false,
+"cor": "toigo_female_suit-cor.webp",
+"tinta": "toigo_female_suit-tinta.webp"
+},
+"toigo_halter_dress_midi": {
+"alfa": false,
+"dois": false,
+"cor": "toigo_halter_dress_midi-cor.webp",
+"tinta": "toigo_halter_dress_midi-tinta.webp"
+},
+"toigo_male_double-breasted_suit": {
+"alfa": false,
+"dois": false,
+"cor": "toigo_male_double-breasted_suit-cor.webp",
+"tinta": "toigo_male_double-breasted_suit-tinta.webp",
+"normal": "toigo_male_double-breasted_suit-normal.webp"
+},
+"toigo_strapless_ruffle_top_dress": {
+"alfa": true,
+"dois": false,
+"cor": "toigo_strapless_ruffle_top_dress-cor.webp",
+"tinta": "toigo_strapless_ruffle_top_dress-tinta.webp"
+},
+"toigo_suit_with_jacket_and_bowtie": {
+"alfa": true,
+"dois": false,
+"cor": "toigo_suit_with_jacket_and_bowtie-cor.webp",
+"tinta": "toigo_suit_with_jacket_and_bowtie-tinta.webp"
+},
+"afro01": {
+"alfa": true,
+"dois": true,
+"tinta": "afro01-tinta.webp"
+},
+"bob01": {
+"alfa": true,
+"dois": true,
+"tinta": "bob01-tinta.webp"
+},
+"bob02": {
+"alfa": true,
+"dois": true,
+"tinta": "bob02-tinta.webp"
+},
+"braid01": {
+"alfa": true,
+"dois": true,
+"tinta": "braid01-tinta.webp"
+},
+"culturalibre_hair_01": {
+"alfa": true,
+"dois": false,
+"tinta": "culturalibre_hair_01-tinta.webp",
+"normal": "culturalibre_hair_01-normal.webp"
+},
+"elvs_double_mh_braid": {
+"alfa": true,
+"dois": true,
+"tinta": "elvs_double_mh_braid-tinta.webp"
+},
+"elvs_reverse_french_braid_bun": {
+"alfa": true,
+"dois": true,
+"tinta": "elvs_reverse_french_braid_bun-tinta.webp"
+},
+"long01": {
+"alfa": true,
+"dois": true,
+"tinta": "long01-tinta.webp"
+},
+"ponytail01": {
+"alfa": true,
+"dois": true,
+"tinta": "ponytail01-tinta.webp"
+},
+"rehmanpolanski_hair_bun_brown": {
+"alfa": true,
+"dois": false,
+"tinta": "rehmanpolanski_hair_bun_brown-tinta.webp"
+},
+"short01": {
+"alfa": true,
+"dois": true,
+"tinta": "short01-tinta.webp"
+},
+"short02": {
+"alfa": true,
+"dois": true,
+"tinta": "short02-tinta.webp"
+},
+"short03": {
+"alfa": true,
+"dois": true,
+"tinta": "short03-tinta.webp"
+},
+"short04": {
+"alfa": true,
+"dois": true,
+"tinta": "short04-tinta.webp"
+},
+"toigo_curled_under_bob": {
+"alfa": true,
+"dois": false,
+"tinta": "toigo_curled_under_bob-tinta.webp",
+"normal": "toigo_curled_under_bob-normal.webp"
+},
+"shoes01": {
+"alfa": false,
+"dois": false,
+"cor": "shoes01-cor.webp",
+"normal": "shoes01-normal.webp"
+},
+"shoes02": {
+"alfa": false,
+"dois": false,
+"cor": "shoes02-cor.webp"
+},
+"shoes03": {
+"alfa": false,
+"dois": false,
+"cor": "shoes03-cor.webp"
+},
+"shoes04": {
+"alfa": false,
+"dois": false,
+"cor": "shoes04-cor.webp",
+"normal": "shoes04-normal.webp"
+},
+"shoes05": {
+"alfa": false,
+"dois": false,
+"cor": "shoes05-cor.webp"
+},
+"shoes06": {
+"alfa": false,
+"dois": false,
+"cor": "shoes06-cor.webp"
+}
+}

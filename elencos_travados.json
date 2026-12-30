@@ -582,6 +582,43 @@
      "speed": 0.98
     }
    }
+  },
+  "o-pisca-pisca-das-23h41": {
+   "titulo": "O Pisca-Pisca das 23h41",
+   "personagens": {
+    "LIA": {
+     "nome": "Lia",
+     "sprite": "andar_menina",
+     "escuro": null,
+     "voz": "kokoro:pf_dora",
+     "pitch": 1.08,
+     "speed": 1.06
+    },
+    "PAI": {
+     "nome": "Pai",
+     "sprite": "andar_pai",
+     "escuro": null,
+     "voz": "kokoro:pm_santa",
+     "pitch": 0.98,
+     "speed": 0.96
+    },
+    "CAIO": {
+     "nome": "Caio",
+     "sprite": "andar_amigo_cacheado",
+     "escuro": null,
+     "voz": "kokoro:pm_alex",
+     "pitch": 1.03,
+     "speed": 1.04
+    },
+    "NEIDE": {
+     "nome": "Dona Neide",
+     "sprite": "andar_vizinha",
+     "escuro": null,
+     "voz": "kokoro:pf_dora",
+     "pitch": 0.95,
+     "speed": 0.96
+    }
+   }
   }
  }
 }

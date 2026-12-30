@@ -253,7 +253,10 @@
         ]
        }
       ],
-      "text": "Às onze e quarenta e um, ele *ligou tudo*."
+      "text": "Às onze e quarenta e um, ele *ligou tudo*.",
+      "luzes": {
+       "onde": "laje"
+      }
      },
      {
       "bg": "casa",
@@ -274,7 +277,11 @@
         ]
        }
       ],
-      "text": "As luzes piscaram *três vezes*. E apagaram."
+      "text": "As luzes piscaram *três vezes*. E apagaram.",
+      "luzes": {
+       "onde": "casa",
+       "modo": "piscar"
+      }
      },
      {
       "bg": "casa",
@@ -310,7 +317,7 @@
       "cam": "pan_l",
       "etiquetas": [
        {
-        "texto": "✈ ROTA DO AEROPORTO",
+        "texto": "ROTA DO AEROPORTO ↑",
         "x": 615,
         "y": 640,
         "cor": [
@@ -320,7 +327,10 @@
         ]
        }
       ],
-      "text": "Engraçado: a rua fica *embaixo da rota* do aeroporto."
+      "text": "Engraçado: a rua fica *embaixo da rota* do aeroporto.",
+      "luzes": {
+       "aviao": true
+      }
      },
      {
       "bg": "telhado",
@@ -349,7 +359,10 @@
         ]
        }
       ],
-      "text": "Passa avião *a cada quatro minutos*. Meu pai esperava um só."
+      "text": "Passa avião *a cada quatro minutos*. Meu pai esperava um só.",
+      "luzes": {
+       "aviao": true
+      }
      },
      {
       "bg": "sala_estar",
@@ -447,6 +460,18 @@
        {
         "voz": "PAI",
         "texto": "Seu irmão. *Era surpresa*."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SURPRESA · 31/12",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         230,
+         140,
+         30
+        ]
        }
       ]
      },
@@ -571,7 +596,11 @@
         ]
        }
       ],
-      "text": "No dia trinta e um, as luzes escreviam *OI CAIO*."
+      "text": "No dia trinta e um, as luzes escreviam *OI CAIO*.",
+      "luzes": {
+       "onde": "laje",
+       "texto": "OI CAIO"
+      }
      },
      {
       "bg": "cozinha",
@@ -776,6 +805,18 @@
         "voz": "LIA",
         "texto": "Meu irmão tá *naquele avião*."
        }
+      ],
+      "etiquetas": [
+       {
+        "texto": "VOO 1083 · 23:41",
+        "x": 615,
+        "y": 1560,
+        "cor": [
+         230,
+         140,
+         30
+        ]
+       }
       ]
      },
      {
@@ -852,7 +893,7 @@
        "texto": "214 m",
        "seed": 10
       },
-      "cam": "zoom_forte",
+      "cam": "in",
       "etiquetas": [
        {
         "texto": "23:40 · OI CAIO",
@@ -865,7 +906,11 @@
         ]
        }
       ],
-      "text": "Onze e quarenta. *Acendeu*."
+      "text": "Onze e quarenta. *Acendeu*.",
+      "luzes": {
+       "onde": "laje",
+       "texto": "OI CAIO"
+      }
      },
      {
       "bg": "telhado",
@@ -874,12 +919,12 @@
        "texto": "214 m",
        "seed": 11
       },
-      "cam": "zoom_rosto",
+      "cam": "in",
       "foco_em": "LIA",
       "tensao": true,
       "etiquetas": [
        {
-        "texto": "23:41 · ✈ VOO 1083",
+        "texto": "23:41 · AVIÃO · VOO 1083",
         "x": 615,
         "y": 640,
         "cor": [
@@ -907,7 +952,12 @@
         "eyes": "arregalado"
        }
       ],
-      "text": "Onze e quarenta e um. *Um avião*."
+      "text": "Onze e quarenta e um. *Um avião*.",
+      "luzes": {
+       "onde": "laje",
+       "aviao": true,
+       "aviao_y": 300
+      }
      },
      {
       "bg": "telhado",
@@ -916,7 +966,7 @@
        "texto": "214 m",
        "seed": 12
       },
-      "cam": "zoom_forte",
+      "cam": "in",
       "etiquetas": [
        {
         "texto": "PISCA · PISCA · PISCA",
@@ -929,7 +979,12 @@
         ]
        }
       ],
-      "text": "*Três piscadas*."
+      "text": "*Três piscadas*.",
+      "luzes": {
+       "onde": "laje",
+       "texto": "OI CAIO",
+       "modo": "piscar"
+      }
      },
      {
       "bg": "telhado",
@@ -938,7 +993,7 @@
        "texto": "214 m",
        "seed": 13
       },
-      "cam": "in",
+      "cam": "out",
       "prop": {
        "type": "celular",
        "title": "CAIO · 23:43",
@@ -948,7 +1003,10 @@
         "!PAI, EU VI."
        ]
       },
-      "text": "O celular vibrou. Uma foto da janela: *PAI, EU VI*."
+      "text": "O celular vibrou. Uma foto da janela: *PAI, EU VI*.",
+      "luzes": {
+       "onde": "laje"
+      }
      },
      {
       "bg": "sala_estar",
@@ -1048,7 +1106,7 @@
         "ref": "LIA",
         "x": 0.5,
         "scale": 0.9,
-        "enquadramento": "busto",
+        "enquadramento": "medio",
         "eyes": "fechado"
        }
       ],
@@ -1069,7 +1127,13 @@
         "voz": "LIA",
         "texto": "Manda pra quem tá voltando pra casa esse ano."
        }
-      ]
+      ],
+      "luzes": {
+       "onde": "laje",
+       "texto": "OI CAIO",
+       "aviao": true,
+       "aviao_y": 260
+      }
      }
     ]
    }

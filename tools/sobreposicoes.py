@@ -28,6 +28,12 @@ O que dá para pôr no roteiro (tudo opcional; sem esses campos o vídeo sai igu
       -> caixa de comentário com a palavra digitada letra a letra + "Publicar" tocado, sobre o cartão dividido.
   script.sem_total = true -> selo do topo "PARTE N" sem o "/6".
   cena.cam = "shake" / "zoom_tremido" já fazem o tremor (R3) no motor.
+  cena.luzes = {"onde": "laje"|"casa", "texto": "OI CAIO", "modo": "acesas"|"piscar", "aviao": true}
+      -> PISCA-PISCA (conto 30/12): lâmpadas coloridas com brilho no contorno da laje (cenário telhado) ou do
+         telhado e da cerca (cenário casa); "texto" escreve palavras com lâmpadas no céu (matriz de pontos);
+         "acesas" fica no fundo (atrás dos personagens); "piscar" pisca 3 vezes entre 15% e 75% da cena e apaga;
+         "aviao" = luz de avião (vermelha/verde piscando) cruzando o céu durante a cena. "onde" pode faltar
+         (só texto e/ou avião). Reutilizável em qualquer cena de luzes de Natal/festa.
 Funções soltas (banner_img, etiqueta_img, cartao_escolha_img) também servem para cartazes.
 """
 import os, sys
@@ -462,6 +468,180 @@ def instalar():
     engine.gancho_img = gancho_img
     engine.end_card = end_card
     engine.render = render
+    instalar_luzes()
+
+
+# ------------------------------------------------------------------ pisca-pisca (cena.luzes)
+_CORES_LUZ = [(255, 70, 70), (80, 230, 110), (255, 215, 60), (90, 160, 255), (255, 140, 220), (255, 250, 235)]
+
+
+def _caminhos_luz(onde):
+    """Segmentos (pontos de pendurar) em coordenadas do fundo 1231x2188, batendo com cenarios.telhado/casa."""
+    BW = engine.BW
+    if onde == "laje":
+        return [[(x, 1262) for x in range(-20, BW + 60, 205)],      # beiral da laje
+                [(x, 1528) for x in range(-20, BW + 60, 180)]]      # parapeito
+    if onde == "casa":
+        return [[(190, 832), (437, 661), (685, 492)], [(685, 492), (933, 661), (1181, 832)],  # telhado
+                [(190, 836), (520, 836), (850, 836), (1181, 836)],                            # beiral
+                [(x, 1528) for x in range(-20, BW + 60, 175)]]                                # cerca
+    return []
+
+
+def _pontos_guirlanda(pts, passo=34, queda=26):
+    out = []
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        L = max(1.0, ((x1 - x0) ** 2 + (y1 - y0) ** 2) ** 0.5)
+        n = max(2, int(L / passo))
+        for i in range(n):
+            t = i / n
+            out.append((x0 + (x1 - x0) * t, y0 + (y1 - y0) * t + queda * 4 * t * (1 - t)))
+    return out
+
+
+def _matriz_texto(texto, cx, cy, altura=200, passo=20):
+    """Pontos (lâmpadas) desenhando o texto em matriz, com espaço entre as letras para ler em 1 s."""
+    f = _f(engine.ANTON, int(altura * 1.3))
+    gap = int(altura * 0.16)
+    larg = [f.getlength(ch) if ch != " " else altura * 0.35 for ch in texto]
+    tw = int(sum(larg) + gap * (len(texto) - 1)) + 40
+    m = Image.new("L", (tw, int(altura * 1.9)), 0)
+    dm = ImageDraw.Draw(m)
+    x = 20
+    for ch, w in zip(texto, larg):
+        if ch != " ":
+            dm.text((x, m.height / 2), ch, font=f, fill=255, anchor="lm")
+        x += w + gap
+    bb = m.getbbox() or (0, 0, tw, m.height)
+    m = m.crop(bb)
+    esc = min(1.0, 840 / max(1, m.width))
+    m = m.resize((max(1, int(m.width * esc)), max(1, int(m.height * esc))))
+    px = m.load()
+    out = []
+    for y in range(passo // 2, m.height, passo):
+        for x in range(passo // 2, m.width, passo):
+            if px[x, y] > 110:
+                out.append((cx - m.width / 2 + x, cy - m.height / 2 + y))
+    return out
+
+
+def luzes_layer(spec):
+    """Camada RGBA (tamanho do fundo) com as lâmpadas acesas e o brilho."""
+    key = ("luz", repr({k: spec.get(k) for k in ("onde", "texto", "texto_y")}))
+    if key in _cache:
+        return _cache[key]
+    BW, BH = engine.BW, engine.BH
+    pts = []
+    for cam in _caminhos_luz(spec.get("onde")):
+        pts += [(x, y, 11) for x, y in _pontos_guirlanda(cam)]
+    fio = Image.new("RGBA", (BW, BH), (0, 0, 0, 0))
+    df = ImageDraw.Draw(fio)
+    for cam in _caminhos_luz(spec.get("onde")):
+        g = _pontos_guirlanda(cam, passo=8)
+        df.line(g, fill=(20, 30, 20, 230), width=3)
+    if spec.get("texto"):
+        pts += [(x, y, 7) for x, y in _matriz_texto(spec["texto"], BW / 2, spec.get("texto_y", 560))]
+    bulb = Image.new("RGBA", (BW, BH), (0, 0, 0, 0))
+    db = ImageDraw.Draw(bulb)
+    for i, (x, y, r) in enumerate(pts):
+        c = _CORES_LUZ[i % len(_CORES_LUZ)]
+        if r == 7:
+            c = (255, 226, 120) if i % 5 else (255, 120, 90)
+        db.ellipse([x - r, y - r, x + r, y + r], fill=c + (255,))
+    brilho = bulb.filter(ImageFilter.GaussianBlur(14))
+    a = brilho.getchannel("A").point(lambda v: min(255, v * 3))
+    brilho.putalpha(a)
+    lay = Image.new("RGBA", (BW, BH), (0, 0, 0, 0))
+    lay.alpha_composite(fio)
+    lay.alpha_composite(brilho)
+    lay.alpha_composite(brilho)
+    hl = Image.new("RGBA", (BW, BH), (0, 0, 0, 0))
+    dh = ImageDraw.Draw(hl)
+    for x, y, r in pts:
+        dh.ellipse([x - r * 0.4 - 2, y - r * 0.5 - 2, x - r * 0.4 + 2, y - r * 0.5 + 2], fill=(255, 255, 255, 220))
+    lay.alpha_composite(bulb)
+    lay.alpha_composite(hl)
+    _cache[key] = (lay, fio)
+    return _cache[key]
+
+
+def aviao_img(piscar_on):
+    key = ("aviao", piscar_on)
+    if key in _cache:
+        return _cache[key]
+    im = Image.new("RGBA", (260, 120), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.polygon([(30, 60), (200, 52), (230, 60), (200, 68)], fill=(170, 175, 190, 255))   # fuselagem
+    d.polygon([(100, 58), (140, 20), (155, 20), (130, 60)], fill=(150, 155, 170, 255))  # asa
+    d.polygon([(100, 62), (140, 100), (155, 100), (130, 60)], fill=(150, 155, 170, 255))
+    d.polygon([(30, 60), (18, 38), (34, 38), (50, 58)], fill=(150, 155, 170, 255))      # cauda
+    for x in range(120, 200, 14):
+        d.ellipse([x, 56, x + 5, 61], fill=(255, 230, 150, 255))                          # janelinhas acesas
+    g = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    dg = ImageDraw.Draw(g)
+    dg.ellipse([222, 52, 238, 68], fill=(255, 255, 240, 255))                            # farol
+    if piscar_on:
+        dg.ellipse([136, 12, 154, 30], fill=(255, 40, 40, 255))
+        dg.ellipse([136, 92, 154, 110], fill=(60, 255, 90, 255))
+    gb = g.filter(ImageFilter.GaussianBlur(7))
+    im.alpha_composite(gb)
+    im.alpha_composite(gb)
+    im.alpha_composite(g)
+    im = im.resize((390, 180), Image.LANCZOS)
+    _cache[key] = im
+    return im
+
+
+def _luzes_dinamicas(img, spec, t):
+    out = img.convert("RGBA")
+    if spec.get("modo") == "piscar":
+        lay, fio = luzes_layer(spec)
+        out.alpha_composite(fio)
+        if 0.12 <= t < 0.78 and int((t - 0.12) / 0.11) % 2 == 0:  # 3 piscadas (acesa, apagada, ...) e apaga
+            out.alpha_composite(lay)
+    if spec.get("aviao"):
+        BW = engine.BW
+        av = aviao_img(int(t * 9) % 2 == 0)
+        x = int(-av.width + (BW + av.width) * (0.1 + 0.8 * t))
+        y = int(spec.get("aviao_y", 330) - 40 * t)
+        lay = Image.new("RGBA", out.size, (0, 0, 0, 0))
+        lay.paste(av, (x, y), av)
+        out.alpha_composite(lay)
+    return out.convert("RGB")
+
+
+def instalar_luzes():
+    """Liga cena.luzes no motor (só nesta execução)."""
+    if getattr(engine, "_luzes", False):
+        return
+    engine._luzes = True
+    _build, _cam = engine.build_scene, engine.camera
+
+    def build_scene(sc):
+        spec = sc.get("luzes")
+        if not spec:
+            return _build(sc)
+        stat = dict(spec)
+        if spec.get("modo") == "piscar":
+            stat = {}
+        sc2 = dict(sc)
+        img = _build(sc2).convert("RGBA")
+        if stat.get("onde") or stat.get("texto"):
+            lay, _ = luzes_layer(stat)
+            img.alpha_composite(lay)
+        img = img.convert("RGB")
+        if spec.get("modo") == "piscar" or spec.get("aviao"):
+            img.info["luzes"] = spec
+        return img
+
+    def camera(img, cam, t, foco=None, extra=1.0):
+        spec = getattr(img, "info", {}).get("luzes")
+        if spec:
+            img = _luzes_dinamicas(img, spec, max(0.0, min(1.0, t)))
+        return _cam(img, cam, t, foco, extra)
+
+    engine.build_scene = build_scene
+    engine.camera = camera
 
 
 if __name__ == "__main__":

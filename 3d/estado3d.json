@@ -971,13 +971,14 @@
    "media_id": "18159948649551246",
    "publicado_em": "2026-12-29T21:56:00-03:00",
    "tiktok": {
-    "id": null,
+    "id": "7724894702578830599",
     "via": "windsor",
     "status": "publicado",
     "privacidade": "publico",
     "postado_em": "2026-12-29T21:58:00-03:00",
     "video": "videos/teo3d/vila-da-cerca-tiktok.mp4",
-    "nota": "Windsor publicou sem devolver id; ainda não aparecia no get_data às 21:59"
+    "nota": "id preenchido pelo Fechamento (Windsor get_data, 29/12 23:30)",
+    "url": "https://www.tiktok.com/@mundo.em.historias1/video/7724894702578830599"
    },
    "story_estreou": "18084467879753950",
    "youtube": {

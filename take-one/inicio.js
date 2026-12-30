@@ -10,17 +10,17 @@ import { criarCena, horaDe } from './cena.js';
 const $ = id => document.getElementById(id), guardado = k => { try { return localStorage.getItem('takeone_' + k); } catch { return null; } }, guardar = (k, v) => { try { localStorage.setItem('takeone_' + k, v); } catch {} };
 const parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-$('continuar').hidden = !guardado('carreira'); // a etapa da carreira grava 'carreira' e troca o que este botão abre
 
 // menu: funciona mesmo se o 3D não abrir
 document.querySelectorAll('[data-abre]').forEach(b => b.onclick = () => $(b.dataset.abre).showModal());
 document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => e.target === d && d.close()));
-const paisagem = v => ['menu', 'rodape', 'veu', 'conta'].forEach(i => { $(i).classList.toggle('some', v); $(i).inert = v; });
+export const paisagem = v => ['menu', 'rodape', 'veu', 'conta'].forEach(i => { $(i).classList.toggle('some', v); $(i).inert = v; });
 $('ver').onclick = e => { e.stopPropagation(); paisagem(true); };
 let pronto = false; // na abertura, nada responde
-addEventListener('click', () => pronto && paisagem(false));
+const noMenu = () => pronto && $('elenco').hidden;
+addEventListener('click', () => noMenu() && paisagem(false));
 addEventListener('keydown', e => {
-  if (!pronto) return;
+  if (!noMenu()) return;
   if ($('menu').inert) return paisagem(false);
   if (document.querySelector('dialog[open]') || !/^Arrow(Up|Down)$/.test(e.key)) return;
   const l = [...document.querySelectorAll('nav button:not([hidden])')], i = l.indexOf(document.activeElement);
@@ -57,6 +57,8 @@ $('som').oninput = () => {
 };
 
 // a logo da abertura voa até o lugar dela no menu e a cidade aparece atrás
+// a escolha do personagem usa isto para parar o 3D e guardar uma foto desfocada da cidade
+export const motor = { pausado: false, pausar(v) { this.pausado = v; this.laco?.(!v); } };
 let abriu; window.aberta = new Promise(f => abriu = f);
 async function revelar() {
   $('barra').style.transform = 'none';
@@ -141,6 +143,11 @@ async function iniciar() {
     do await new Promise(f => setTimeout(f, 16)); while (gl.clientWaitSync(f, 0, 0) === gl.TIMEOUT_EXPIRED && performance.now() < fim); gl.deleteSync(f);
   }
   if (location.hash === '#teste') r.info.autoReset = false, window.teste = { THREE, voo, cena, comp, cam, r, medir, nivel: v => { nivel = v; medir(); }, foto: t => { voo(t); cena.userData.passo(.01, t); desenhar(); } };
-  await revelar(); if (!window.teste) r.setAnimationLoop(quadro);
+  motor.foto = c => {
+    desenhar(); const g = c.getContext('2d'), k = g.filter === undefined ? 90 : 480; c.width = k; c.height = Math.round(k * innerHeight / innerWidth);
+    if (g.filter !== undefined) g.filter = `blur(${k / 110}px)`; g.imageSmoothingQuality = 'high'; g.drawImage(r.domElement, 0, 0, c.width, c.height);
+  };
+  await revelar(); if (window.teste) return;
+  motor.laco = v => r.setAnimationLoop(v ? quadro : null); motor.laco(!motor.pausado);
 }
 iniciar().catch(async e => { console.error(e); await window.abertura; revelar(); document.body.style.background = 'linear-gradient(#39536b,#e0a56b)'; });

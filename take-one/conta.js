@@ -10,10 +10,22 @@ const RECADOS = {
 };
 const recado = t => $('recado').textContent = t;
 
+let auth, ligou; const ligada = new Promise(f => ligou = f);
+export const usuario = () => auth?.currentUser;
+// quem precisa de conta chama isto: devolve a pessoa, ou nada se ela desistir
+export async function exigir() {
+  await Promise.race([ligada, new Promise(f => setTimeout(f, 6000))]);
+  if (usuario()) return usuario();
+  const t = $('login-t').textContent, p = $('login-p').textContent; $('login-t').textContent = 'Primeiro, entre no jogo'; $('login-p').textContent = 'Assim sua carreira fica no seu nome.';
+  abrirLogin(); if (!auth) recado('O login não abriu. Confira sua internet e recarregue a página.');
+  await new Promise(f => $('login').addEventListener('close', f, { once: true }));
+  $('login-t').textContent = t; $('login-p').textContent = p; return usuario();
+}
+
 async function ligar() {
   const [{ initializeApp }, A] = await Promise.all([import(SDK + 'firebase-app.js'), import(SDK + 'firebase-auth.js')]);
   await window.aberta; // o login liga depois da abertura, para não travar a animação
-  const auth = A.getAuth(initializeApp(firebase)); auth.languageCode = 'pt-BR';
+  auth = A.getAuth(initializeApp(firebase)); auth.languageCode = 'pt-BR';
   if (local) A.connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true });
   const google = new A.GoogleAuthProvider(), apple = new A.OAuthProvider('apple.com'); google.setCustomParameters({ prompt: 'select_account' }); apple.addScope('name'); apple.addScope('email');
 
@@ -28,7 +40,7 @@ async function ligar() {
   $('apagar').onclick = async () => {
     if (!certeza) { certeza = true; $('apagar').textContent = 'Toque de novo para apagar de vez'; return; }
     const u = auth.currentUser, p = u.providerData[0]?.providerId === 'apple.com' ? apple : google;
-    if (await fazer(() => A.deleteUser(u).catch(async e => { if (e.code !== 'auth/requires-recent-login') throw e; await A.reauthenticateWithPopup(u, p); await A.deleteUser(u); }))) recado('Conta apagada.');
+    const id = u.uid; if (await fazer(() => A.deleteUser(u).catch(async e => { if (e.code !== 'auth/requires-recent-login') throw e; await A.reauthenticateWithPopup(u, p); await A.deleteUser(u); }))) { try { localStorage.removeItem('takeone_carreira_' + id); } catch {} recado('Conta apagada.'); dispatchEvent(new Event('conta')); }
   };
   $('login').addEventListener('close', () => { recado(''); certeza = false; $('apagar').textContent = 'Apagar minha conta'; });
 
@@ -40,8 +52,9 @@ async function ligar() {
       if (/^https:\/\/lh3\.googleusercontent\.com\//.test(u.photoURL)) { const f = new Image(32, 32); f.alt = ''; f.referrerPolicy = 'no-referrer'; f.onload = () => inicial.isConnected && inicial.replaceWith(f); f.src = u.photoURL; }
       $('ola').textContent = 'Olá, ' + nome.split(/[ @]/)[0]; $('email').textContent = u.email || '';
     } else { b.textContent = 'Entrar'; b.removeAttribute('aria-label'); }
-    b.hidden = false;
+    b.hidden = false; ligou(); dispatchEvent(new Event('conta'));
   });
 }
-$('conta').onclick = e => { e.stopPropagation(); $('login').showModal(); if (/Instagram|FBAN|FBAV|TikTok|musical_ly|Bytedance/i.test(navigator.userAgent)) recado('O Google não deixa entrar por dentro deste aplicativo. Abra o jogo no Chrome ou no Safari.'); };
+const abrirLogin = () => { $('login').showModal(); if (/Instagram|FBAN|FBAV|TikTok|musical_ly|Bytedance/i.test(navigator.userAgent)) recado('O Google não deixa entrar por dentro deste aplicativo. Abra o jogo no Chrome ou no Safari.'); };
+$('conta').onclick = e => { e.stopPropagation(); abrirLogin(); };
 if (firebase) ligar().catch(e => console.error('login', e));

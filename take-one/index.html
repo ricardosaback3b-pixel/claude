@@ -90,6 +90,60 @@ h1 b{display:inline-block;font-weight:inherit}
 @media(max-width:700px){#veu{background:linear-gradient(0deg,rgba(9,16,24,.8),transparent 75%)}main{justify-content:flex-end;padding-bottom:72px}}
 @media(max-height:700px){main{gap:16px}h1{font-size:min(9vw,84px)}nav button{min-height:40px;padding:4px 0}}
 @media(max-height:560px){main{gap:12px}h1{font-size:52px}nav button{min-height:40px;padding:4px 0}}
+/* escolha do personagem: o 3D para e só transform e opacity se movem */
+#elenco{position:fixed;inset:0;z-index:1;overflow:hidden;overflow:clip;opacity:0;transition:opacity .4s}
+#elenco.aberto{opacity:1}
+#borrado{object-fit:cover;transform:scale(1.12);transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}.aberto #borrado{transform:scale(1.04)}
+#elenco::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(9,16,24,.88),rgba(9,16,24,.35) 55%,rgba(9,16,24,.2)),linear-gradient(0deg,rgba(9,16,24,.9),transparent 38%)}
+#palco{position:absolute;z-index:2;right:5vw;bottom:-9vh;height:96vh;display:flex;align-items:flex-end;gap:2vw}
+.pessoa{position:relative;height:100%;width:44vh;padding:0;border:0;background:none;cursor:pointer;opacity:0;transform:translateY(9vh);transition:transform .75s cubic-bezier(.2,.8,.2,1),opacity .5s;transition-delay:calc(var(--n)*110ms + .12s)}
+.pessoa:active{scale:1}
+.aberto .pessoa{opacity:1;transform:none}
+.corpo{display:block;height:100%;transform-origin:50% 90%;transition:transform .55s cubic-bezier(.2,.8,.2,1),filter .4s}
+.corpo img{display:block;height:100%;width:auto;margin:auto;transform-origin:50% 100%;animation:respirar 4.6s calc(var(--n)*-1.7s) ease-in-out infinite;pointer-events:none}
+@keyframes respirar{50%{transform:scale(1.002,1.006)}}
+.pessoa b{position:absolute;left:50%;bottom:15vh;transform:translateX(-50%);padding:6px 18px;border-radius:20px;background:#16202a;font-size:18px;font-weight:700;transition:background .2s,color .2s}
+.pessoa:hover .corpo{transform:scale(1.015)}
+#elenco[data-p=ele] [data-p=ela] .corpo,#elenco[data-p=ela] [data-p=ele] .corpo{transform:scale(.93);filter:brightness(.42) saturate(.7)}
+.pessoa[aria-pressed=true] .corpo{transform:scale(1.045)}
+.pessoa[aria-pressed=true] b{background:var(--luz);color:#16202a}
+/* cantos de foco automático da câmera */
+.pessoa i{position:absolute;left:50%;top:-1.6vh;width:16vh;height:16vh;margin-left:-8vh;opacity:0;transform:scale(1.5);transition:transform .32s cubic-bezier(.3,1.5,.5,1),opacity .15s;--c:var(--luz);--l:3vh;background:linear-gradient(var(--c) 0 0) 0 0/var(--l) 3px,linear-gradient(var(--c) 0 0) 0 0/3px var(--l),linear-gradient(var(--c) 0 0) 100% 0/var(--l) 3px,linear-gradient(var(--c) 0 0) 100% 0/3px var(--l),linear-gradient(var(--c) 0 0) 0 100%/var(--l) 3px,linear-gradient(var(--c) 0 0) 0 100%/3px var(--l),linear-gradient(var(--c) 0 0) 100% 100%/var(--l) 3px,linear-gradient(var(--c) 0 0) 100% 100%/3px var(--l);background-repeat:no-repeat}
+.pessoa[aria-pressed=true] i{opacity:1;transform:none}
+#ficha{position:absolute;z-index:3;left:clamp(20px,5.5vw,96px);top:50%;width:min(400px,34vw);transform:translate(-26px,-50%);opacity:0;transition:transform .6s .1s cubic-bezier(.2,.8,.2,1),opacity .4s .1s}
+.aberto #ficha{transform:translate(0,-50%);opacity:1}
+#ficha h2{margin:0;font-size:clamp(30px,3.6vw,58px);line-height:1;font-weight:850;font-stretch:115%;letter-spacing:-.025em;outline:0;text-wrap:balance;overflow-wrap:anywhere}
+#ficha p{margin:16px 0 26px;max-width:34ch}
+#dados{display:grid;gap:8px;opacity:0;transform:translateY(14px);transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .3s}
+#elenco[data-p] #dados{opacity:1;transform:none}
+#dados label{display:block;min-height:0;border:0;font-size:15px}
+#nome{width:100%;min-height:50px;padding:0 14px;border:1px solid #6b7b89;border-radius:4px;background:#16202a;color:inherit;font:inherit;font-size:18px;-webkit-user-select:text;user-select:text}
+#dados button{min-height:52px;margin-top:6px;border:0;border-radius:4px;background:var(--luz);color:#16202a;font-weight:750;cursor:pointer}
+#voltar{min-height:48px;margin-top:12px;padding:0;border:0;background:none;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+/* carreira criada: quem ficou assume o centro */
+#elenco.pronta #dados{display:none}#elenco.pronta .pessoa{pointer-events:none}
+#elenco.pronta .pessoa i,#elenco.pronta .pessoa b{opacity:0}
+#elenco.pronta .pessoa:not([aria-pressed=true]){opacity:0;transform:translateX(12vw);transition-delay:0s}
+#elenco.pronta .pessoa[aria-pressed=true]{transition-delay:0s;transform:translate(var(--meio),var(--desce,0))}
+[data-p=ele]{--meio:calc(22vh + 1vw)}[data-p=ela]{--meio:calc(-22vh - 1vw)}
+#elenco.pronta #voltar{padding:0 24px;border-radius:4px;background:var(--luz);color:#16202a;font-weight:750;text-decoration:none}
+#clap{position:absolute;z-index:4;left:-6vw;right:-6vw;top:50%;height:84px;margin-top:-42px;opacity:0;background:repeating-linear-gradient(115deg,var(--luz) 0 60px,#16202a 60px 120px);pointer-events:none}
+.bate #clap{animation:clap .62s both}
+@keyframes clap{0%{opacity:1;transform:translateY(-70vh) rotate(-9deg)}42%{opacity:1;transform:rotate(-9deg);animation-timing-function:cubic-bezier(.7,0,1,1)}58%{opacity:1;transform:none}80%{opacity:1;transform:none}100%{opacity:0;transform:scaleY(.2)}}
+dialog[open]{animation:subir .32s cubic-bezier(.2,.8,.2,1)}
+@keyframes subir{from{opacity:0;transform:translateY(22px)}}
+@media(max-width:700px),(max-aspect-ratio:1/1){
+#elenco::before{background:linear-gradient(0deg,rgba(9,16,24,.96) 26%,rgba(9,16,24,.15) 58%,rgba(9,16,24,.72))}
+#palco{--desce:6vh;left:0;right:0;top:max(128px,17vh);bottom:auto;height:min(66vh,150vw);justify-content:center;gap:0}
+.pessoa{width:50vw;max-width:42vh}.pessoa b{bottom:auto;top:58%}
+.pessoa i{width:min(11.4vh,26vw);height:min(11.4vh,26vw);margin-left:max(-5.7vh,-13vw);top:-1.3vh;--l:2.2vh}
+#ficha{top:0;bottom:0;left:20px;right:20px;width:auto;transform:translateY(16px);display:flex;flex-direction:column;align-items:stretch;padding:max(22px,3.4vh) 0 max(16px,env(safe-area-inset-bottom));pointer-events:none}
+.aberto #ficha{transform:none}#ficha>*{pointer-events:auto}#ficha h2,#ficha p{pointer-events:none}
+#ficha h2{font-size:min(31px,8.4vw)}#ficha p{margin:8px 0 0;font-size:16px}
+#dados{margin-top:auto}#voltar{align-self:center;margin-top:4px}
+[data-p=ele]{--meio:min(25vw,21vh)}[data-p=ela]{--meio:max(-25vw,-21vh)}
+#elenco.pronta #voltar{margin-top:auto;align-self:stretch;min-height:52px}}
+@media(max-height:560px) and (min-aspect-ratio:1/1){#ficha h2{font-size:26px}#ficha p{margin:8px 0 10px;font-size:15px}#nome,#dados button{min-height:44px}#voltar{margin-top:2px;min-height:40px}#ficha{width:min(320px,40vw)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -98,8 +152,8 @@ h1 b{display:inline-block;font-weight:inherit}
 <main id="menu">
   <header><h1 aria-label="Take One"><span aria-hidden="true"><b style="--n:0">T</b><b style="--n:1">A</b><b style="--n:2">K</b><b style="--n:3">E</b></span><span aria-hidden="true"><i style="--n:5"></i><b style="--n:6">N</b><b style="--n:7">E</b></span></h1><p>Vida de Videomaker</p></header>
   <nav aria-label="Menu principal">
-    <button id="continuar" data-abre="novo" hidden>Continuar</button>
-    <button data-abre="novo">Novo jogo</button>
+    <button id="continuar" hidden>Continuar</button>
+    <button id="novo">Novo jogo</button>
     <button data-abre="config">Configurações</button>
     <button id="ver">Só ver a paisagem</button>
     <button id="cheia">Tela cheia</button>
@@ -110,7 +164,19 @@ h1 b{display:inline-block;font-weight:inherit}
 <button id="conta" type="button" hidden>Entrar</button>
 <footer id="rodape">Feito por Ricochete</footer>
 
-<dialog id="novo"><h2>Seu primeiro take vem aí</h2><p>Esta é a tela inicial. A próxima etapa é escolher entre ele e ela e receber a primeira mensagem do corretor.</p><form method="dialog"><button>Voltar</button></form></dialog>
+<section id="elenco" aria-labelledby="elenco-t" hidden>
+  <canvas id="borrado" aria-hidden="true"></canvas>
+  <div id="palco">
+    <button class="pessoa" type="button" data-p="ele" aria-pressed="false" style="--n:0"><span class="corpo"><img src="assets/ele.webp" alt="" width="444" height="1198" draggable="false"></span><i></i><b>Ele</b></button>
+    <button class="pessoa" type="button" data-p="ela" aria-pressed="false" style="--n:1"><span class="corpo"><img src="assets/ela.webp" alt="" width="676" height="1889" draggable="false"></span><i></i><b>Ela</b></button>
+  </div>
+  <form id="ficha">
+    <h2 id="elenco-t" tabindex="-1"></h2><p id="elenco-p"></p>
+    <div id="dados" inert><label for="nome">Nome</label><input id="nome" maxlength="24" autocomplete="nickname" required><button>Começar carreira</button></div>
+    <button id="voltar" type="button">Voltar</button>
+  </form>
+  <div id="clap" aria-hidden="true"></div>
+</section>
 <dialog id="config"><h2>Configurações</h2>
   <label>Hora do dia<select id="hora"><option value="relogio">Pelo seu relógio</option><option value="amanhecer">Amanhecer</option><option value="dia">Dia</option><option value="tarde">Fim de tarde</option><option value="anoitecer">Anoitecer</option><option value="noite">Noite</option></select></label>
   <label>Qualidade do gráfico<select id="qualidade"><option value="2">Máxima</option><option value="1">Média</option><option value="0">Leve</option></select></label>
@@ -119,7 +185,7 @@ h1 b{display:inline-block;font-weight:inherit}
 <dialog id="creditos"><h2>Créditos</h2><p>Ideia e direção: Ricardo, Ricochete.</p><p>Céu e texturas de areia, asfalto e piso: <a href="https://polyhaven.com">Poly Haven</a>, domínio público (CC0). Motor 3D: <a href="https://threejs.org">three.js</a>, licença MIT.</p><p>A cidade é inventada.</p><form method="dialog"><button>Voltar</button></form></dialog>
 
 <dialog id="login" aria-labelledby="login-t">
-  <div id="fora"><h2 id="login-t">Entre no Take One</h2><p>Use uma conta que você já tem. Não criamos senha nova.</p>
+  <div id="fora"><h2 id="login-t">Entre no Take One</h2><p id="login-p">Use uma conta que você já tem. Não criamos senha nova.</p>
     <button class="marca" id="google" type="button"><img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="" width="20" height="20">Continuar com o Google</button>
     <button class="marca" id="apple" type="button" hidden><img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/apple.png" alt="" width="20" height="20">Continuar com a Apple</button></div>
   <div id="dentro" hidden><h2 id="ola"></h2><p id="email"></p>
@@ -141,5 +207,6 @@ h1 b{display:inline-block;font-weight:inherit}
 </script>
 <script type="module" src="inicio.js"></script>
 <script type="module" src="conta.js"></script>
+<script type="module" src="carreira.js"></script>
 </body>
 </html>

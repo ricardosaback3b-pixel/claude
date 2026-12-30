@@ -10,6 +10,7 @@ import { Poco, POCO_FRAMES, PocoCapa } from "./eps/Poco";
 import { Trem, TREM_FRAMES, TremCapa } from "./eps/Trem";
 import { Divida, DIVIDA_FRAMES, DividaCapa } from "./eps/Divida";
 import { EseBuraco, ESEBURACO_FRAMES, EseBuracoCapa } from "./eps/EseBuraco";
+import { EseMeia, ESEMEIA_FRAMES, EseMeiaCapa } from "./eps/EseMeia";
 import { EseBexigas, ESEBEXIGAS_FRAMES, EseBexigasCapa } from "./eps/EseBexigas";
 import { Natal, NATAL_FRAMES, NatalCapa } from "./eps/Natal";
 import { Rei, REI_FRAMES, ReiCapa, ReiEdit, REI_EDIT_FRAMES } from "./eps/Rei";
@@ -69,6 +70,8 @@ export const Root: React.FC = () => (
   <Composition id="VilaLimpo" component={VilaLimpo} durationInFrames={VILA_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="EseBuraco" component={EseBuraco} durationInFrames={ESEBURACO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="EseBuracoCapa" component={EseBuracoCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
+  <Composition id="EseMeia" component={EseMeia} durationInFrames={ESEMEIA_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="EseMeiaCapa" component={EseMeiaCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="EseBexigas" component={EseBexigas} durationInFrames={ESEBEXIGAS_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="EseBexigasCapa" component={EseBexigasCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
   <Composition id="Divida" component={Divida} durationInFrames={DIVIDA_FRAMES} fps={30} width={1080} height={1920} />

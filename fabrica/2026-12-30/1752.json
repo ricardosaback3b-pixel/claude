@@ -1,7 +1,7 @@
 {
  "data": "2026-12-30",
  "fuso": "America/Sao_Paulo",
- "status": "aprovado",
+ "status": "publicado",
  "criado_em": "2026-12-30T00:56:00Z",
  "criado_por": "Fábrica 1 · Planejamento (29/12 21:47) · estrategista",
  "parte": 1,
@@ -288,5 +288,11 @@
    "resposta_final": 1
   },
   "motivo": "Téo + 'VIRADA PRA SEMPRE?' + relógio e fala em 0,0 s; 'Mas' com 1.670 km/h aos ~4,5 s; escalada 900 ▼ → 2.180 ▲ → 2003 → atalho Samoa; final fecha o 'pra sempre' ('duas vezes, dá'). Meio ponto a menos no final: o 'Manda pra quem...' vem colado na resposta, sem um momento visual de 'isso é a cara de alguém'."
- }
+ },
+ "versao_escolhida": "unica",
+ "media_id": "18425547757085822",
+ "publicada_em": "2026-12-30T20:53:00Z",
+ "reel_teste": false,
+ "story_id": "18008144927796205",
+ "obs_publicacao": "cartaz.py falhou (ValueError em render_part.resolve: formato E se sem personagens ref); story com a capa real"
 }

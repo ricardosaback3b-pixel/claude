@@ -384,6 +384,14 @@
    "media_id": "18115796669340304",
    "tipo": "conto",
    "obs": "publicado pela tarefa Conto 2 (14:52); story NOVA HISTÓRIA a seguir"
+  },
+  {
+   "quando": "2026-12-30T17:53:00-03:00",
+   "slug": "e-se-perseguisse-a-meia-noite",
+   "parte": 1,
+   "media_id": "18425547757085822",
+   "tipo": "e_se",
+   "obs": "story 18008144927796205 (capa, cartaz.py falhou); comentário 18096959963226705"
   }
  ],
  "ultimo_estilo": "andar",
@@ -985,7 +993,9 @@
      "subtipo": "e_se",
      "titulo": "E Se Eu Perseguisse a Meia-Noite?",
      "skill": "motor 3d/ Modelo 2 (TEO_R6)",
-     "ficha": "fabrica/2026-12-30/1752.json"
+     "ficha": "fabrica/2026-12-30/1752.json",
+     "publicado": true,
+     "media_id": "18425547757085822"
     }
    },
    "2026-12-31": {

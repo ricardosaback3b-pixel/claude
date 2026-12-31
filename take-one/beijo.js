@@ -28,7 +28,7 @@ function corpo(c, q, t, homem, sobe, extra) { // pés plantados, inclina do quad
   const ponta = max(0, sobe) / c.k; for (const l of 'LR') { const p = c.r['pe' + l].clone(); p.x = lado[l] * Math.abs(c.r['coxa' + l].x) * (homem ? 1.25 : .62); p.y += ponta * 1.0; p.z += homem ? (l === 'L' ? .05 : -.07) : (l === 'L' ? -.03 : .02); c.perna(l, p, ponta > .004 ? min(.7, ponta * 7) : 0, .1); }
 }
 /** mão espalmada num ponto do outro: ponto, dedos e palma em coordenadas do mundo */
-function pousa(c, l, ponto, dedos, palma, polo, k, solta, dobra = .2) {
+export function pousa(c, l, ponto, dedos, palma, polo, k, solta, dobra = .2) {
   const f = giraI(c, dedos.clone()).normalize(), n = giraI(c, palma.clone()).normalize(), p = paraCorpo(c, ponto.clone()).addScaledVector(f, -.082 / c.k).addScaledVector(n, -.024 / c.k); if (solta) { p.lerp(solta.p, 1 - k); f.lerp(solta.f, 1 - k).normalize(); n.lerp(solta.n, 1 - k).normalize(); } c.braco(l, p, f, n, polo); c.fecha(l, dobra + (.7 - dobra) * (1 - k), dobra * 1.1 + (.7 - dobra) * (1 - k));
 }
 /** meio: ponto do chão entre os dois · rumo: giro de quem olha dela para ele · t: segundos desde o começo · fixo: gente parada depois do beijo */

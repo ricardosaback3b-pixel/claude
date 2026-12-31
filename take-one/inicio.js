@@ -1,3 +1,4 @@
+import * as SOM from './som.js';
 import * as THREE from 'three';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
@@ -43,21 +44,10 @@ $('cheia').onclick = async () => {
 };
 
 $('mouse').value = guardado('mouse') ?? 50; $('mouse').oninput = () => guardar('mouse', $('mouse').value);
-// som do mar feito na hora: ruído filtrado que sobe e desce como onda
-let audio, volume;
-$('som').oninput = () => {
-  if (!audio) {
-    audio = new AudioContext(); volume = audio.createGain(); volume.gain.value = 0; volume.connect(audio.destination);
-    const b = audio.createBuffer(1, audio.sampleRate * 6, audio.sampleRate), d = b.getChannelData(0); let u = 0;
-    for (let i = 0; i < d.length; i++) d[i] = u = (u + .03 * (Math.random() * 2 - 1)) / 1.02; for (let i = 0; i < d.length; i++) d[i] *= 4;
-    for (const [freq, ritmo, peso] of [[420, .09, .7], [1500, .13, .35]]) {
-      const s = audio.createBufferSource(), f = audio.createBiquadFilter(), g = audio.createGain(), o = audio.createOscillator(), og = audio.createGain();
-      s.buffer = b; s.loop = true; s.playbackRate.value = freq > 1000 ? 1.7 : 1; f.type = 'lowpass'; f.frequency.value = freq; g.gain.value = peso; o.frequency.value = ritmo; og.gain.value = peso * .6;
-      o.connect(og).connect(g.gain); s.connect(f).connect(g).connect(volume); s.start(); o.start();
-    }
-  }
-  audio.resume(); volume.gain.setTargetAtTime($('som').value / 100, audio.currentTime, .15);
-};
+// o navegador só deixa tocar som depois do primeiro toque
+const comeca = () => { SOM.ligar(); if (!$('jogo') || $('jogo').hidden) SOM.ambiente('menu', { mar: .55, cidade: .25, vento: .15 }); }; for (const e of ['pointerdown', 'keydown']) addEventListener(e, comeca, { once: true });
+$('som').value = Math.round(SOM.volumeAtual() * 100); $('som').oninput = () => { SOM.ligar(); SOM.mudarVolume($('som').value / 100); };
+addEventListener('click', e => { if (e.target.closest?.('button,select,summary,a')) SOM.toca('clique', { vol: .5 }); }, true);
 
 // a logo da abertura voa até o lugar dela no menu e a cidade aparece atrás
 // a escolha do personagem usa isto para parar o 3D e guardar uma foto desfocada da cidade

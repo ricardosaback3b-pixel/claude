@@ -1,5 +1,6 @@
 // O começo da história no quarto: tutorial, computador (proposta e loja) e saída para o trabalho
 import * as H from './historia.js';
+import * as SOM from './som.js';
 import { motor } from './inicio.js';
 import { carregar } from './quarto.js';
 import * as M from './mercado.js';
@@ -36,16 +37,17 @@ function passo() {
 }
 function marcar() { // a cada quadro: o quadrado acompanha o objeto, ou vira seta na borda
   if (!j.olhou && q.girado > .45 && !noPc) { j.olhou = true; salvar(); passo(); }
+  SOM.quadro(.016, q.cam);
   const m = $('marca'); if (!alvo || noPc || ocupado) return m.hidden = true;
   m.hidden = false; const p = q.naTela(alvo), l = Math.max(64, Math.min(p.lado, innerHeight * .7, innerWidth * .8)), b = 46, x = Math.min(innerWidth - b, Math.max(b, p.x)), y = Math.min(innerHeight - b, Math.max(b, p.y)), fora = x !== p.x || y !== p.y;
   m.classList.toggle('fora', fora); m.style.width = m.style.height = (fora ? 56 : l) + 'px'; m.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%)`; m.style.setProperty('--seta', Math.atan2(p.y - innerHeight / 2, p.x - innerWidth / 2) + 'rad');
 }
 $('marca').onclick = async () => {
-  if (ocupado || !alvo) return; const n = alvo, { PONTOS } = await import('./quarto.js'), P = PONTOS[n]; if (ocupado) return;
+  if (ocupado || !alvo) return; const n = alvo, { PONTOS } = await import('./quarto.js'), P = PONTOS[n]; if (ocupado) return; if (n === 'porta') setTimeout(() => { SOM.toca('trinco'); SOM.toca('porta', { vol: .8 }); }, 500);
   if ($('marca').classList.contains('fora')) { ocupado = true; q.soltar(false); await q.ir([q.eu.x, q.eu.y, q.eu.z], P.p, .7); q.soltar(true); ocupado = false; return; }
   ocupado = true; q.soltar(false); await q.ir(P.de, P.p);
   if (n === 'computador') { noPc = true; ocupado = false; if (j.v === 2) E.irPara(j.trabalhos.some(t => t.estado === 'gravado') ? 'edicao' : 'trabalhos'); aba = j.etapa === 'loja' ? 'loja' : 'proposta'; return abrirPc(); }
-  if (n === 'equipamento') { H.pegar(j); q.equipar(null); salvar(); atualizar(); passo(); await q.ir([-.2, 1.6, .5], PONTOS.porta.p, 1); q.soltar(true); ocupado = false; return; }
+  if (n === 'equipamento') { SOM.toca('pegar'); H.pegar(j); q.equipar(null); salvar(); atualizar(); passo(); await q.ir([-.2, 1.6, .5], PONTOS.porta.p, 1); q.soltar(true); ocupado = false; return; }
   if (j.v === 2) return irGravar(j.trabalhos.find(t => t.estado === 'fechado')); H.sair(j); await mundo(); salvar(); await irGravar(j.trabalhos.find(t => t.estado === 'fechado'));
 };
 async function mundo() { // o tutorial acaba na porta; daí em diante a carreira anda sozinha
@@ -59,14 +61,22 @@ async function irGravar(t) {
     const { gravar } = await import('./filmar.js');
     if (t.tipo === 'imovel') lugar = await (await import('./apartamento.js')).montarApartamento({ cliente: t.cliente, semente: t.id, andamento: conta });
     else if (t.tipo === 'orla') { await motor.hora('tarde'); lugar = await (await import('./calcadao.js')).montarCalcadao(conta); lugar.vivos = motor.cena.userData.povo.vivos; }
-    else { const C = await import('./casamento.js'); lugar = await C.montarCasamento(); lugar.festa = await C.realizarCasamento(lugar, { semente: t.id, andamento: conta, aoMudar: i => { $('programa-t').textContent = i[2]; } }); $('programa').hidden = false; }
+    else { const C = await import('./casamento.js'); lugar = await C.montarCasamento(); lugar.festa = await C.realizarCasamento(lugar, { semente: t.id, andamento: conta, aoMudar: i => { $('programa-t').textContent = i[2]; somDaFesta(i[1]); } }); $('programa').hidden = false; }
     q = window.__lugar = lugar; set = gravar({ lugar, t, j, cheio: DICA[t.tipo], ensina: !j.viuSet, aprendeu: () => { j.viuSet = true; salvar(); }, soltaMouse }); const rel = lugar.festa && setInterval(() => { $('programa-h').textContent = lugar.festa.relogio(); }, 250); motor.medir(); motor.pausar(false); await espera(900); tela.classList.add('no-set'); ocupado = false; noPc = false; abrirCena(); fitas = await set.pronto; clearInterval(rel);
   } catch (e) { console.error('gravação', e); await cartela('O lugar não abriu', 'Confira sua internet e tente de novo. O trabalho continua fechado.', [['Voltar', () => {}]]); await espera(2500); }
   set = null; ocupado = true; tela.classList.remove('no-set'); $('programa').hidden = true; if (tela.hidden) { limpaLugar(lugar); return; }
   await cartela('De volta ao quarto', fitas.length ? `${fitas.length} ${fitas.length === 1 ? 'fita' : 'fitas'} no computador.` : 'Nenhuma fita gravada. O trabalho continua aberto.'); motor.pausar(true); limpaLugar(lugar);
   if (fitas.length) { t.estado = 'gravado'; j.fitas.push(...fitas.map(f => ({ ...f, trab: t.id }))); limpar(); } salvar(); q = quarto; q.medir(); q.nascer('proposta'); q.quando(marcar); motor.tocar(q.quadro); atualizar(); passo(); if (!fitas.length) j.trabalhos.forEach(x => 0); await espera(700); abrirCena(); q.soltar(true); ocupado = noPc = false;
 }
-function limpaLugar(l) { // devolve a praia como estava
+// a caixa de som da festa: música em cada momento e palmas depois do beijo
+let palma = 0;
+function somDaFesta(parte) {
+  const m = { noiva: 'emocao', aliancas: 'emocao', noivo: 'emocao', cortejo: 'emocao', chegada: 'praia', festa: 'praia', valsa: 'emocao', pista: 'animada', pista2: 'animada', bolo: 'animada' }[parte]; import('./fitas.js').then(F => SOM.musicaLugar(m ? () => F.musica(m) : null)); clearTimeout(palma);
+  if (parte === 'beijo') palma = setTimeout(() => SOM.toca('palmas', { vol: .55 }), 5200); else if (['saida', 'bolo'].includes(parte)) palma = setTimeout(() => SOM.toca('palmas', { vol: .45 }), 1500);
+}
+const irMenu = () => { voltar(); SOM.musicaLugar(null); SOM.ambiente('menu', { mar: .55, cidade: .25, vento: .15 }); };
+const somQuarto = () => SOM.ambiente('quarto', { mar: .3, cidade: .35, vento: .1, sala: .25, abafa: .8 });
+function limpaLugar(l) { clearTimeout(palma); SOM.calar(); somQuarto(); // devolve a praia como estava
   const u = motor.cena.userData; motor.guia = motor.antes = motor.depois = null; l?.sair?.(); if (l?.festa) for (const e of l.festa.gente) e.c.solta(); if (l?.grupo && !l.sair) l.grupo.removeFromParent(); if (u.povo.vivos) { u.povo.vivos.soltar?.(); u.povo.vivos = null; } const F = u.folhagem; for (let i = F.length - 1; i >= 0; i--) { let o = F[i]; while (o.parent) o = o.parent; if (o !== motor.cena) F.splice(i, 1); } u.desfoca(); motor.medir(); }
 function limpar() { // guarda só as fitas do trabalho aberto e as que aparecem nos últimos posts
   const usa = new Set(j.posts.slice(0, 10).flatMap(p => p.edicao.cortes.map(c => c.fita))), abertos = new Set(j.trabalhos.filter(t => t.estado === 'gravado' || t.estado === 'fechado').map(t => t.id)), fora = j.fitas.filter(f => !abertos.has(f.trab) && !usa.has(f.id)); if (fora.length) { j.fitas = j.fitas.filter(f => !fora.includes(f)); apagar(fora.map(f => f.id)); } }
@@ -118,7 +128,7 @@ function atualizar() {
   $('placar-nome').textContent = c.nome; $('placar-hora').textContent = j.v === 2 ? `Dia ${j.dia} · ${M.mil(j.seguidores)} seguidores` : `Segunda, ${j.hora}`;
   const de = mostrado ?? j.saldo, para = j.saldo, t0 = performance.now(); mostrado = para; const s = $('placar-saldo'); s.classList.toggle('sobe', para > de); // o dinheiro corre até o valor novo
   const corre = t => { const k = Math.min(1, (t - t0) / 700); s.textContent = H.reais(Math.round(de + (para - de) * k)); if (k < 1 && mostrado === para) requestAnimationFrame(corre); }; requestAnimationFrame(corre);
-  const novas = (j.avisos ?? []).filter(a => !a.lido).length; $('ver-celular').hidden = j.v !== 2; $('ver-celular').dataset.n = novas || ''; if (!q.pintar) return; if (j.v === 2) { const g = j.trabalhos.find(t => t.estado !== 'nova'), n = j.trabalhos.length; return q.pintar(g ? g.estado === 'gravado' ? 'Vídeo para editar' : 'Trabalho fechado' : n ? `${n} ${n === 1 ? 'proposta' : 'propostas'}` : 'Sem propostas', g ? g.titulo : n ? j.trabalhos[0].titulo : 'Encerre o dia'); }
+  const novas = (j.avisos ?? []).filter(a => !a.lido).length; if (novas > (atualizar.novas ?? novas)) SOM.toca('aviso', { vol: .8 }); atualizar.novas = novas; if (j.saldo > (atualizar.saldo ?? j.saldo)) SOM.toca('dinheiro', { vol: .8 }); atualizar.saldo = j.saldo; $('ver-celular').hidden = j.v !== 2; $('ver-celular').dataset.n = novas || ''; if (!q.pintar) return; if (j.v === 2) { const g = j.trabalhos.find(t => t.estado !== 'nova'), n = j.trabalhos.length; return q.pintar(g ? g.estado === 'gravado' ? 'Vídeo para editar' : 'Trabalho fechado' : n ? `${n} ${n === 1 ? 'proposta' : 'propostas'}` : 'Sem propostas', g ? g.titulo : n ? j.trabalhos[0].titulo : 'Encerre o dia'); }
   q.pintar(j.etapa === 'loja' ? 'Trabalho fechado' : ['entrega', 'sair', 'fim'].includes(j.etapa) ? 'Hoje, 16h40' : '1 proposta nova', j.etapa === 'loja' ? 'Falta escolher o equipamento' : ['entrega', 'sair', 'fim'].includes(j.etapa) ? 'Edifício Maré Alta' : 'Apartamento de frente para o mar');
 }
 
@@ -136,12 +146,12 @@ export async function deitar() { // precisa vir de um toque; no iPhone o navegad
   try { if (!document.fullscreenElement) { await document.documentElement.requestFullscreen({ navigationUI: 'hide' }); cheia = true; } await screen.orientation.lock('landscape'); } catch {}
 }
 function levantar() { try { screen.orientation.unlock(); } catch {} if (cheia && document.fullscreenElement) document.exitFullscreen().catch(() => {}); cheia = false; }
-$('vire-b').hidden = !document.documentElement.requestFullscreen || !screen.orientation?.lock; $('vire-b').onclick = deitar; $('vire-m').onclick = () => voltar();
+$('vire-b').hidden = !document.documentElement.requestFullscreen || !screen.orientation?.lock; $('vire-b').onclick = deitar; $('vire-m').onclick = () => irMenu();
 
 // ---------- entrada ----------
 export const adiantar = () => ['quarto-2.glb', 'luz-a.webp', 'luz-b.webp', 'vista.webp'].forEach(f => fetch('assets/' + f).catch(() => {})); // só baixa; montar pesa e fica para a cartela preta
 export async function comecar(carreira, gravar, sair) {
-  c = carreira; j = c.jogo ??= H.novoJogo(); salvar = gravar; voltar = sair; salvar(); noPc = ocupado = false; mostrado = undefined; alvo = null; $('pc').hidden = true; $('pc').classList.remove('ligado'); $('marca').hidden = true;
+  c = carreira; j = c.jogo ??= H.novoJogo(); salvar = gravar; voltar = sair; salvar(); noPc = ocupado = false; mostrado = undefined; alvo = null; atualizar.saldo = atualizar.novas = undefined; somQuarto(); $('pc').hidden = true; $('pc').classList.remove('ligado'); $('marca').hidden = true;
   tela.dataset.p = c.personagem; tela.hidden = false; $('joia').hidden = !toque;
   if (j.etapa === 'fim' && j.v !== 2) { await mundo(); salvar(); }
   const novo = !j.olhou; await cartela(novo ? 'Segunda-feira, 8h12' : j.v === 2 ? `Dia ${j.dia}` : `Segunda-feira, ${j.hora}`, novo ? `Você tem um celular bom, ${H.reais(j.saldo)} guardados e nenhum cliente. Ainda.` : 'Voltando para o seu quarto.');
@@ -174,9 +184,9 @@ const move = e => { const r = joia.getBoundingClientRect(), R = r.width / 2; let
 const solta = () => { if (q) q.quer.x = q.quer.z = 0; pino.style.transform = ''; };
 joia.onpointerdown = e => { joia.setPointerCapture(e.pointerId); move(e); }; joia.onpointermove = e => joia.hasPointerCapture(e.pointerId) && move(e); joia.onpointerup = joia.onpointercancel = solta;
 addEventListener('keydown', e => {
-  if (tela.hidden) return; const k = e.key.toLowerCase(); if (e.key === 'Escape') { e.stopPropagation(); if (!$('celular').hidden) return fecharCelular(); if (noPc) return fecharPc(); if (set || performance.now() - saiu < 600) return; return voltar(); } if (k === 'f' && !set && !noPc && j?.v === 2 && !e.target.matches?.('input,select')) return $('celular').hidden ? abrirCelular() : fecharCelular();
+  if (tela.hidden) return; const k = e.key.toLowerCase(); if (e.key === 'Escape') { e.stopPropagation(); if (!$('celular').hidden) return fecharCelular(); if (noPc) return fecharPc(); if (set || performance.now() - saiu < 600) return; return irMenu(); } if (k === 'f' && !set && !noPc && j?.v === 2 && !e.target.matches?.('input,select')) return $('celular').hidden ? abrirCelular() : fecharCelular();
   if (noPc || !q) return; if (e.target.matches?.('input,select')) return; if (/^(w|a|s|d|arrow.+)$/.test(k)) { q.tecla[k] = true; e.preventDefault(); } if (k === 'e' && !$('marca').hidden) $('marca').click();
 });
 addEventListener('keyup', e => { if (q) q.tecla[e.key.toLowerCase()] = false; }); addEventListener('blur', () => { if (q) for (const k in q.tecla) q.tecla[k] = false; });
 addEventListener('resize', () => !tela.hidden && !set && q?.medir?.());
-$('pc-sair').onclick = fecharPc; $('jogo-menu').onclick = () => voltar();
+$('pc-sair').onclick = fecharPc; $('jogo-menu').onclick = () => irMenu();

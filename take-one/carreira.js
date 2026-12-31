@@ -55,3 +55,7 @@ if (new URLSearchParams(location.search).get('lugar') === 'casamento') window.ab
     const C = await import('./casamento.js'), q = await C.montarCasamento(); festa = await C.realizarCasamento(q, { semente: n, aoMudar: i => { g('programa-t').textContent = i[2]; }, andamento: k => { g('cartela-p').textContent = `Os convidados estão se arrumando: ${Math.round(k * 100)}%`; } }); motor.pausar(false); return q; }, () => location.assign('./'));
   g('programa').hidden = g('adianta').hidden = false; g('adianta').onpointerdown = e => e.stopPropagation(); g('adianta').onclick = e => { festa.proximo(); e.currentTarget.blur(); }; setInterval(() => { g('programa-h').textContent = festa.relogio(); }, 250);
 });
+if (new URLSearchParams(location.search).get('lugar') === 'calcadao') window.aberta.then(async () => {
+  motor.pausar(true); paisagem(true); deitar();
+  await visitar('Calçadão', 'Ande pela orla e veja quem está passando.', async () => { const q = await (await import('./calcadao.js')).montarCalcadao(k => { document.getElementById('cartela-p').textContent = `O pessoal está chegando: ${Math.round(k * 100)}%`; }); motor.pausar(false); return q; }, () => location.assign('./'));
+});

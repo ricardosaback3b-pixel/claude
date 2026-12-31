@@ -143,23 +143,26 @@ export async function criarCena(T, r, carregarCeu) {
 
   const CLAROS = [0xf0ece2, 0xe3d8c2, 0xf4f1ea, 0xd3c4a8, 0xc4c6c4, 0xe0c9a6, 0xb5a690, 0xcdb7a4, 0xa9aeb0], DETALHE = [0xa87a60, 0x86654e, 0x6d777d, 0x97816a, 0xb9a88c, 0x565f61, 0xc7b299];
   const ANDAR = 3.1;
-  function predio(z, larg, andares, estilo) {
-    const b = dobra(88, z - larg / 2), base = new THREE.Matrix4().compose(new THREE.Vector3(b.x, 2.1, b.z), new THREE.Quaternion().setFromAxisAngle(Y, b.a), new THREE.Vector3(1, 1, 1));
+  const OCO = 11; // no segundo prédio, o 12º andar é um apartamento de verdade: aqui fica só o vão
+  let mareAlta;
+  function predio(z, larg, andares, estilo, oco) {
+    const b0 = dobra(88, z - larg / 2), b = b0, base = new THREE.Matrix4().compose(new THREE.Vector3(b.x, 2.1, b.z), new THREE.Quaternion().setFromAxisAngle(Y, b.a), new THREE.Vector3(1, 1, 1));
     const parede = cor(um(CLAROS)), det = cor(um(DETALHE)), branco = cor(0xf3f0ea), esquadria = cor(um([0x26282a, 0x26282a, 0xdedede, 0x5a4632]));
     // x: fundo (0 = fachada, negativo = para o mar), z: largura centrada em 0
-    const bx = (n, x, y, zz, sx, sy, sz, c) => por(n, M.compose(V.set(x, y, zz), Q.identity(), E.set(sx, sy, sz)).premultiply(base), c);
+    let pula = false; const bx = (n, x, y, zz, sx, sy, sz, c) => pula || por(n, M.compose(V.set(x, y, zz), Q.identity(), E.set(sx, sy, sz)).premultiply(base), c);
     const vaos = Math.round(larg / 4.6), vao = (larg - .6) / vaos, prof = entre(17, 23), sac = entre(1.5, 2.3), alto = 6.4 + andares * ANDAR;
     const vidro = (x, y, zz, sx, sy, sz) => { const r = rnd(); if (r < .045) bx('luz', x, y, zz, sx, sy, sz, cor(0xffffff).multiplyScalar(entre(.4, 1.2))); else bx('vidro', x, y, zz, sx, sy, sz, r < .42 ? cor(um([0xb8ad9c, 0xd0c9bd, 0x9d9486])).multiplyScalar(entre(.35, .75)) : cor(um([0x0c1216, 0x121a1f, 0x1c2529, 0x0a0d10]))); };
     // térreo: pilotis, portaria de vidro, marquise e jardim
     bx('muro', prof / 2 + 3, 3.2, 0, prof - 6, 6.4, larg - 2, det); vidro(-.05, 1.9, 0, .1, 3.4, larg * .45);
     for (let i = 0; i <= vaos; i++) bx('muro', .3, 3, -larg / 2 + .5 + i * (larg - 1) / vaos, .7, 6, .5, branco);
     bx('muro', -.6, 6.1, 0, 4.6, .5, larg, branco); bx('muro', -3.6, .5, larg * .3, .3, 1, larg * .36, parede); bx('muro', -3.6, .5, -larg * .3, .3, 1, larg * .36, parede);
-    bx('muro', prof / 2 + .1, 6.4 + andares * ANDAR / 2, 0, prof - .2, andares * ANDAR, larg - .3, parede);
+    const massa = (y0, y1, z0, z1, x0 = .2) => bx('muro', (x0 + prof) / 2, (y0 + y1) / 2, (z0 + z1) / 2, prof - x0, y1 - y0, z1 - z0, parede), base0 = 6.4, topo0 = 6.4 + andares * ANDAR, L = larg / 2 - .15;
+    if (!oco) massa(base0, topo0, -L, L); else { const a = 6.4 + OCO * ANDAR, b = a + ANDAR; massa(base0, a, -L, L); massa(b, topo0, -L, L); massa(a, b, -L, -vao - .02); massa(a, b, vao + .02, L); massa(a, b, -vao, vao, 10.7); mareAlta = { x: b0.x + .9, y: 2.1 + a + .13, z: b0.z }; }
     for (let f = 0; f < andares; f++) {
       const y = 6.4 + f * ANDAR;
       bx('muro', (prof - sac) / 2, y, 0, prof + sac, .26, larg, branco);
       for (let i = 0; i < vaos; i++) {
-        const zz = -larg / 2 + .3 + (i + .5) * vao, temSacada = estilo !== 1 || i % 2 === 0;
+        pula = oco && f === OCO && (i === 2 || i === 3); const zz = -larg / 2 + .3 + (i + .5) * vao, temSacada = estilo !== 1 || i % 2 === 0;
         vidro(-.06, y + 1.38, zz, .08, 2.45, vao - .55);
         bx('metal', -.12, y + 1.38, zz, .07, 2.45, .07, esquadria); bx('metal', -.12, y + 1.38, zz - vao / 4, .05, 2.45, .05, esquadria); bx('metal', -.12, y + 2.58, zz, .1, .08, vao - .5, esquadria);
         if (!temSacada) { bx('muro', -sac / 2 - .1, y + .55, zz, sac - .25, 1.1, vao, det); bx('muro', -sac / 2 - .1, y + 2.9, zz, sac - .25, .55, vao, parede); vidro(-sac + .1, y + 1.85, zz, .06, 1.55, vao - .2); continue; }
@@ -167,10 +170,11 @@ export async function criarCena(T, r, carregarCeu) {
         else { bx('guarda', -sac + .06, y + .66, zz, .03, .98, vao - .06); bx('metal', -sac + .06, y + 1.18, zz, .07, .05, vao, cor(0xbfc3c4)); }
         if (rnd() < .22) bx('muro', -.45, y + .5, zz + vao * .33, .5, .7, .85, cor(0xe6e6e2));                // ar-condicionado
         if (rnd() < .3) bx('metal', -sac * .5, y + .5, zz + entre(-.9, .9), .7, .75, .7, cor(um([0x7a5232, 0xd8d2c4, 0x2d2d2d]))); // móvel
-        if (rnd() < .33) folha.push([base, -sac * .72, y + .85, zz + entre(-1.6, 1.6), entre(.5, .95)]);
+        if (rnd() < .33) (pula ? [] : folha).push([base, -sac * .72, y + .85, zz + entre(-1.6, 1.6), entre(.5, .95)]);
         if (rnd() < .12) bx('muro', -.25, y + 1.38, zz + vao * .2, .06, 2.4, vao * .4, cor(0xeee6d6));            // cortina
       }
-      for (let i = 0; i <= vaos; i++) { const div = i % 2 === 0 || i === vaos; bx('muro', div ? -sac / 2 + .1 : 0, y + 1.55, -larg / 2 + .3 + i * vao, div ? sac - .1 : .3, ANDAR - .26, .24, estilo === 0 && div ? det : parede); }
+      for (let i = 0; i <= vaos; i++) { pula = oco && f === OCO && i === 3; const div = i % 2 === 0 || i === vaos; bx('muro', div ? -sac / 2 + .1 : 0, y + 1.55, -larg / 2 + .3 + i * vao, div ? sac - .1 : .3, ANDAR - .26, .24, estilo === 0 && div ? det : parede); }
+      pula = false;
       for (const [px, pw] of [[4.2, 1.5], [8.6, .8], [12.6, 1.8]]) { // lateral que a câmera vê
         vidro(px, y + 1.75, larg / 2 - .13, pw, 1.3, .06); bx('muro', px, y + 1.05, larg / 2 - .08, pw + .3, .1, .22, branco); bx('muro', px, y + 2.45, larg / 2 - .08, pw + .3, .1, .22, branco); bx('metal', px, y + 1.75, larg / 2 - .09, .05, 1.3, .05, esquadria);
         if (rnd() < .22) bx('muro', px + 1.5, y + .8, larg / 2 + .15, .85, .6, .45, cor(0xdcdcd6));
@@ -186,7 +190,7 @@ export async function criarCena(T, r, carregarCeu) {
   }
   const folha = [];
   let z = 118, n = 0;
-  while (z > -640) { const w = entre(20, 31); predio(z, w, floor(entre(9, 20)), [0, 2, 0, 1][n % 4]); z -= w + (++n % 5 ? entre(3.5, 7) : 17); }
+  while (z > -640) { const w = entre(20, 31); predio(z, w, floor(entre(9, 20)), [0, 2, 0, 1][n % 4], n === 1); z -= w + (++n % 5 ? entre(3.5, 7) : 17); }
   const fimDetalhe = z;
 
   // ---------- quarteirões de trás e cidade ao longe: fachada pintada com vãos e sombra ----------
@@ -390,7 +394,7 @@ export async function criarCena(T, r, carregarCeu) {
     for (const c in a) p[c] = Array.isArray(a[c]) ? a[c].map((v, i) => de[c][i] + (v - de[c][i]) * e) : de[c] + (a[c] - de[c]) * e;
     H.uMix.value = e; aplicar(p); if (k - passoAmb > .03) { passoAmb = k; ambiente(); } if (k === 1) terminar();
   }
-  cena.userData = { frota,
+  cena.userData = { frota, povo, mareAlta, vista, desfoca() { foco = null; vista.foco = null; sol.target.position.set(40, 0, -210); sol.shadow.normalBias = .12; sol.shadow.bias = -.0004; vista.suja = true; aplicar(HORAS[hora]); }, foco: (x, z, r, y = 1) => { foco = { r }; sol.target.position.set(x, y, z); sol.shadow.normalBias = .025; sol.shadow.bias = -.0002; vista.foco = { x, z, r }; vista.suja = true; aplicar(HORAS[hora]); }, segue(x, z) { const t = sol.target.position; if (Math.hypot(t.x - x, t.z - z) > 6) { t.set(x, 1, z); vista.foco.x = x; vista.foco.z = z; vista.suja = true; sol.position.copy(H.uSol.value).multiplyScalar(900).add(t); } sol.shadow.needsUpdate = true; }, get hora() { return hora; },
     chao: x => areiaY(x) - .02,
     reservar(x, z, r, livre) { // abre espaço na praia e aproxima a sombra
       foco = { r }; sol.target.position.set(x, 1, z); sol.shadow.normalBias = .025; sol.shadow.bias = -.0002; const m = new THREE.Matrix4(), p = new THREE.Vector3();

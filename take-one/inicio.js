@@ -6,6 +6,7 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { criarCena, horaDe } from './cena.js';
+import { criarPoeira, criarRaios } from './ar.js';
 
 const $ = id => document.getElementById(id), guardado = k => { try { return localStorage.getItem('takeone_' + k); } catch { return null; } }, guardar = (k, v) => { try { localStorage.setItem('takeone_' + k, v); } catch {} };
 const parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -110,12 +111,12 @@ async function iniciar() {
       c=mix(vec3(l),c,.96); c=mix(c,c*c*(3.-2.*c),.22); c+=mix(vec3(-.008,.002,.014),vec3(.016,.004,-.014),smoothstep(.1,.8,l));
       c*=1.-.32*pow(length((u-.5)*vec2(1.05,.95))*1.3,2.6);
       c+=(fract(sin(dot(gl_FragCoord.xy+t,vec2(12.9898,78.233)))*43758.5453)-.5)*.022; gl_FragColor=vec4(c,1.); }` });
-  comp.addPass(new RenderPass(cena, cam)); comp.addPass(ao); comp.addPass(brilho); comp.addPass(new OutputPass()); comp.addPass(filme);
+  comp.addPass(new RenderPass(cena, cam)); comp.addPass(ao); const raios = criarRaios(), ar = criarPoeira(), pSol = new THREE.Vector3(); cena.add(ar.o); comp.addPass(raios); comp.addPass(brilho); comp.addPass(new OutputPass()); comp.addPass(filme);
 
   let nivel = 2; // sempre no máximo; só muda se a pessoa escolher
   const medir = () => {
     const w = innerWidth, h = innerHeight; r.setPixelRatio(Math.min(devicePixelRatio, [.75, 1, Math.sqrt(8.3e6 / (w * h))][nivel])); r.setSize(w, h, false); // máxima = todos os pontos da tela, até 4K
-    comp.setPixelRatio(r.getPixelRatio()); comp.setSize(w, h); ao.enabled = nivel === 2; brilho.enabled = nivel > 0;
+    comp.setPixelRatio(r.getPixelRatio()); comp.setSize(w, h); ao.enabled = nivel === 2; brilho.enabled = nivel > 0; raios.enabled = nivel === 2;
     cam.aspect = w / h; cam.fov = motor.guia ? (w < h ? 76 : 60) : w < h ? 62 : 42; cam.near = motor.guia ? .15 : 1; cam.updateProjectionMatrix();
   };
   const q = $('qualidade'); q.value = guardado('qualidade') ?? '2'; if (!q.value) q.value = '2'; nivel = +q.value;
@@ -132,7 +133,10 @@ async function iniciar() {
   let t = 0, ultimo = 0, partida = 0;
   const quadro = agora => { // o drone arranca devagar
     partida ||= agora; const dt = Math.min((agora - ultimo) / 1000, .05) * Math.min(1, (agora - partida) / 1500); ultimo = agora; if (!parado) t += dt;
-    motor.guia ? motor.guia(Math.min(dt, .05), cam) : voo(t); cena.userData.passo(parado ? 0 : dt, t); filme.uniforms.t.value = t % 10; desenhar();
+    motor.guia ? motor.guia(Math.min(dt, .05), cam) : voo(t); cena.userData.passo(parado ? 0 : dt, t); filme.uniforms.t.value = t % 10;
+    { const S = cena.userData.sol, d = pSol.copy(S.position).sub(S.target.position).normalize(), H = { amanhecer: .5, dia: .10, tarde: .75, anoitecer: .35, noite: 0 }[cena.userData.hora] ?? 0; ar.u.sol.value.copy(d); ar.u.t.value = t; ar.u.tela.value = r.domElement.height; ar.o.visible = !!motor.guia && H > 0; ar.u.forca.value = H * 1.1; const a = motor.dentro; ar.u.apto.value.set(...(a ? [a.x, a.y, a.z, 1] : [0, 0, 0, 0])); // o sol no quadro
+      d.multiplyScalar(5000).add(cam.position).project(cam); const fora = Math.max(Math.abs(d.x), Math.abs(d.y)); raios.uniforms.p.value.set(d.x * .5 + .5, d.y * .5 + .5); raios.uniforms.f.value = d.z < 1 ? H * (a ? .45 : 1) * Math.max(0, 1 - Math.max(0, fora - 1) / .9) : 0; }
+    motor.antes?.(dt); desenhar(); motor.depois?.(dt);
   };
   $('barra').style.transform = 'scaleX(.92)'; await new Promise(f => setTimeout(f, 60));
   r.setRenderTarget(comp.renderTarget1); await r.compileAsync(cena, cam); r.setRenderTarget(null); // compila sem congelar a abertura

@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Take One: Vida de Videomaker</title>
 <meta name="claude:search" content="Tela inicial do Take One, jogo de simulação da vida de um videomaker. Vista aérea em 3D de uma orla brasileira que muda com a hora local (amanhecer, dia, fim de tarde, anoitecer e noite), com prédios, praia, avenida e mar, e menu para começar, escolher a hora, ajustar o gráfico e ligar o som do mar.">
-<meta name="description" content="Take One: simulador da vida de um videomaker. Tela inicial em 3D.">
+<meta name="description" content="Take One: jogo 3D da vida de um videomaker. Grave imóveis, praia e casamentos, voe o drone, edite, poste e cresça. Grátis no navegador.">
 <link rel="canonical" href="https://takeone-vdv.vercel.app/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141b22'/%3E%3Ccircle cx='16' cy='16' r='9.5' fill='none' stroke='%23fff6e8' stroke-width='4.5'/%3E%3Ccircle cx='16' cy='16' r='3.4' fill='%23ff3b2f'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#141b22">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="https://takeone-vdv.vercel.app/">
-<meta property="og:title" content="Take One: Vida de Videomaker"><meta property="og:description" content="Jogo em construção: comece com um celular e construa sua carreira de videomaker.">
+<meta property="og:title" content="Take One: Vida de Videomaker"><meta property="og:description" content="Comece com um celular, grave, voe o drone, edite, poste e construa sua carreira de videomaker.">
 <meta property="og:image" content="https://takeone-vdv.vercel.app/capa.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
@@ -187,11 +187,12 @@ dialog[open]{animation:subir .32s cubic-bezier(.2,.8,.2,1)}
 @media(max-height:560px) and (min-aspect-ratio:1/1){#ficha h2{font-size:26px}#ficha p{margin:8px 0 10px;font-size:15px}#nome,#dados button{min-height:44px}#voltar{margin-top:2px;min-height:40px}#ficha{width:min(320px,40vw)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="alpha.css">
 </head>
 <body class="antes">
 <div id="veu"></div>
 <main id="menu">
-  <header><h1 aria-label="Take One"><span aria-hidden="true"><b style="--n:0">T</b><b style="--n:1">A</b><b style="--n:2">K</b><b style="--n:3">E</b></span><span aria-hidden="true"><i style="--n:5"></i><b style="--n:6">N</b><b style="--n:7">E</b></span></h1><p>Vida de Videomaker</p></header>
+  <header><h1 aria-label="Take One"><span aria-hidden="true"><b style="--n:0">T</b><b style="--n:1">A</b><b style="--n:2">K</b><b style="--n:3">E</b></span><span aria-hidden="true"><i style="--n:5"></i><b style="--n:6">N</b><b style="--n:7">E</b></span></h1><p>Vida de Videomaker <small id="versao">alpha</small></p></header>
   <nav aria-label="Menu principal">
     <button id="continuar" hidden>Continuar</button>
     <button id="novo">Novo jogo</button>
@@ -244,6 +245,8 @@ dialog[open]{animation:subir .32s cubic-bezier(.2,.8,.2,1)}
   <div id="programa" hidden><strong id="programa-h"></strong><span id="programa-t" role="status"></span></div>
   <button id="adianta" type="button" hidden>Próximo momento</button>
   <p id="dica-jogo" role="status" tabindex="-1"></p>
+  <div id="set" hidden></div>
+  <div id="mapa" role="dialog" aria-label="Mapa de rotas" hidden></div>
   <div id="pc" role="dialog" aria-label="Computador" hidden><div id="monitor"><div id="pc-barra"><div id="pc-abas"></div><button id="pc-sair" type="button">Sair do computador</button></div><div id="pc-corpo"></div></div></div>
   <div id="vire"><i aria-hidden="true"></i><h2>Vire o celular</h2><p>O jogo é na horizontal. Se a tela não girar, ligue a rotação automática do aparelho.</p><button id="vire-b" type="button">Virar para mim</button><button id="vire-m" type="button">Voltar ao menu</button></div>
   <div id="cartela"><h2 id="cartela-t"></h2><p id="cartela-p"></p><div id="cartela-b"></div></div>

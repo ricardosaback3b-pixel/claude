@@ -69,7 +69,7 @@ export async function montarCasamento() {
 }
 
 // quanto dura cada parte, em segundos de verdade
-const DURA = { montagem: 30, chegada: 55, noivo: 20, cortejo: 40, noiva: 42, cerimonia: 22, aliancas: 14, beijo: 10, saida: 26, festa: 40, valsa: 28, pista: 35, bolo: 20, pista2: 25, despedida: 25 };
+const DURA = { montagem: 30, chegada: 55, noivo: 20, cortejo: 40, noiva: 42, cerimonia: 22, aliancas: 14, beijo: 17, saida: 26, festa: 40, valsa: 28, pista: 35, bolo: 20, pista2: 25, despedida: 25 };
 const PISTA = [10.2, 4], VOLTA = 2.3;
 
 export async function realizarCasamento(Q, { semente = 7, convidados = matchMedia('(pointer:coarse)').matches ? 14 : 24, andamento, aoMudar } = {}) {
@@ -90,7 +90,7 @@ export async function realizarCasamento(Q, { semente = 7, convidados = matchMedi
     if (parte === 'cortejo' && onde === 'passarela') { const ordem = { 'mãe do noivo': 0, 'pai do noivo': 0, 'mãe da noiva': 1, madrinha: 2 + par(p), padrinho: 2 + par(p) }[p.funcao], x = p.sexo === 'f' ? -.3 : .32, atras = ordem * 5.2, ini = [x, -9.6]; const fim = c ? [c.x, c.y] : [(p.sexo === 'f' ? -1 : 1) * (1.6 + .62 * par(p)), 4.5 + .12 * par(p)]; return { x: fim[0], y: fim[1], trilha: [ini, [x, 3.65], [fim[0], 3.75], fim], vem: ini, espera: atras, v: .85, olha: c ? [c.x, 9] : [0, 4.2], senta: !!c, assento: .47 }; }
     if (noivo && parte === 'noivo') return { x: .5, y: 4.15, trilha: [[.1, -8], [.1, 3.2], [.5, 4.15]], v: .8, olha: [.1, -4], para: 'noiva' };
     if (parte === 'saida' && (noivo || noiva)) { const x = noivo ? .3 : -.32; return { x, y: -8.6, trilha: [[x, 4], [x, -8.6]], v: .55, espera: 2.5, olha: [0, -14], buque: noiva }; }
-    if (onde === 'altar') { if (p.funcao === 'celebrante') return { x: 0, y: 4.95, olha: [0, 0], para: ['cerimonia', 'aliancas'].includes(parte) ? null : 'noiva', faz: ['beijo', 'saida'].includes(parte) ? 'aplaudir' : faz }; const s = noivo ? 1 : -1, d = parte === 'beijo' ? .2 : parte === 'cerimonia' || parte === 'aliancas' ? .36 : .5; return { x: s * d, y: 4.15, olha: parte === 'cortejo' ? [0, -4] : [-s, 4.15], para: noivo ? 'noiva' : 'noivo', alcance: .56, k: e => Math.min(1, e.dentroBeijo ?? 1), buque: noiva && parte === 'noiva' }; }
+    if (onde === 'altar') { if (p.funcao === 'celebrante') return { x: 0, y: 4.95, olha: [0, 0], para: ['cerimonia', 'aliancas'].includes(parte) ? null : 'noiva', faz: ['beijo', 'saida'].includes(parte) ? 'aplaudir' : faz }; const s = noivo ? 1 : -1, d = parte === 'beijo' ? .36 : parte === 'cerimonia' || parte === 'aliancas' ? .36 : .5; return { x: s * d, y: 4.15, olha: parte === 'cortejo' ? [0, -4] : [-s, 4.15], para: noivo ? 'noiva' : 'noivo', alcance: .56, k: e => Math.min(1, e.dentroBeijo ?? 1), buque: noiva && parte === 'noiva' }; }
     if (onde === 'cadeiras' && c) { const de = /de pé/.test(faz); return { x: c.x, y: c.y + (de ? .34 : 0), olha: [c.x * .3, faz.includes('noiva') || parte === 'noiva' ? 0 : 12], para: parte === 'noiva' ? 'noiva' : parte === 'noivo' ? 'noivo' : null, senta: !de, assento: .47, solto: parte === 'chegada' }; }
     if (onde === 'lado do altar') { const s = p.funcao === 'madrinha' ? -1 : 1; return { x: s * (1.6 + .62 * par(p)), y: 4.5 + .12 * par(p), olha: [0, 4.2], para: 'noiva' }; }
     if (onde === 'beira da passarela') { const s = c ? Math.sign(c.x) : 1, k = (p.id * 7 % 13) / 13; return { x: s * (1.02 + (p.id % 3) * .28), y: 2.6 - k * 9.2, olha: [0, 2.6 - k * 9.2], para: 'noiva' }; }
@@ -115,7 +115,7 @@ export async function realizarCasamento(Q, { semente = 7, convidados = matchMedi
     }
   };
   // pétalas no ar
-  const N = 420, pet = new T.InstancedMesh(new T.CircleGeometry(.022, 6), new T.MeshStandardMaterial({ side: T.DoubleSide, roughness: .7 }), N), vo = [...Array(N)].map(() => ({ y: -9 })), O = new T.Object3D(), CR = ['#f3d2c8', '#d9797a', '#fbf4ea'].map(c => new T.Color(c)); pet.frustumCulled = false; pet.castShadow = false; vo.forEach((_, i) => pet.setColorAt(i, CR[i % 3])); Q.grupo.add(pet); let sopra = 0;
+  const N = 420, pet = new T.InstancedMesh(new T.SphereGeometry(.021, 9, 4, 0, 2 * PI, 0, .9).translate(0, -.017, 0).scale(.72, .8, 1.05), new T.MeshStandardMaterial({ side: T.DoubleSide, roughness: .7 }), N), vo = [...Array(N)].map(() => ({ y: -9 })), O = new T.Object3D(), CR = ['#f3d2c8', '#d9797a', '#fbf4ea'].map(c => new T.Color(c)); pet.frustumCulled = false; pet.castShadow = false; vo.forEach((_, i) => pet.setColorAt(i, CR[i % 3])); Q.grupo.add(pet); let sopra = 0;
   // o dia passa de verdade: cai a tarde na festa, e à noite as lâmpadas é que iluminam
   const LUZ = [[10.2, 4], [10, -3], [14.6, 1], [0, 3]].map(([x, y]) => { const l = new T.PointLight('#ffc27a', 0, 14, 1.6), [X, Y, Z] = mundo(x, y); l.position.set(X, Y + 2.7, Z); Q.grupo.add(l); return l; }); let hora = 'tarde', brilha = 0;
   const HORA = { festa: 'anoitecer', valsa: 'anoitecer', pista: 'anoitecer', bolo: 'noite', pista2: 'noite', despedida: 'noite' };
@@ -126,7 +126,7 @@ export async function realizarCasamento(Q, { semente = 7, convidados = matchMedi
     if (n.c.buque) n.c.buque.visible = !!n.vaga?.buque; for (const e of est.gente) if (e.c.bandeja && e.dentro) { const h = e.c.onde('dedoAL'); e.c.bandeja.position.copy(e.c.dentro.position).addScaledVector(h, e.c.k); e.c.bandeja.position.y += .035; }
     if (est.quadro % (est.gente.length < 30 ? 3 : 2) === 0) sol.shadow.needsUpdate = true;
   };
-  let est; const dono = await montarFesta({ tipo: 'casamento', semente, convidados, cena: Q.grupo, mundo, rumo: (dx, dy) => Math.atan2(-dy, -dx), area: Q.area, redondos: Q.red, inicio: [1.6, -15.5], saida: [3, -16.5], dura: DURA, andamento, aoMudar, cada,
+  let est; const dono = await montarFesta({ tipo: 'casamento', semente, convidados, cena: Q.grupo, vista: motor.cena.userData.vista, mundo, rumo: (dx, dy) => Math.atan2(-dy, -dx), area: Q.area, redondos: Q.red, inicio: [1.6, -15.5], saida: [3, -16.5], dura: DURA, andamento, aoMudar, cada,
     enfeita(g) { reserva(g.map(e => e.p)); enfeita(g); }, vaga: (p, f, e, x) => vaga(p, f, est = e, x) });
-  const antes = motor.guia; motor.guia = (dt, cam) => { antes(dt, cam); dono.passo(dt, cam); }; return dono;
+  Q.passoLugar = (dt, cam) => dono.passo(dt, cam); const antes = motor.guia; motor.guia = (dt, cam) => { antes(dt, cam); dono.passo(dt, cam); }; dono.mundo = mundo; return dono;
 }

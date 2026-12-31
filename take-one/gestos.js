@@ -7,11 +7,11 @@ const lado = { L: 1, R: -1 };
 function corpoEm(c, t, x) {
   c.zera(); const f = x.f, H = c.L.c1 + c.L.c2, peso = S(t * .37 + f) * .5 + S(t * .23 + f * 2) * .5; c.H = H;
   const q = c.o.quadril.position; q.x += peso * .035 * H * (x.quieto ?? 1); q.y -= .012 * H + (x.baixa ?? 0); q.z += x.frente ?? 0;
-  c.gira('quadril', 0, 0, -peso * .03 * (x.quieto ?? 1)); const r = S(t * 1.5 + f) * .012; c.gira('col2', r + (x.curva ?? 0) * .5, 0, peso * .025); c.gira('col3', r + (x.curva ?? 0) * .5, x.torce ?? 0, peso * .015); c.gira('ombroL', 0, 0, -.1 - r + (x.ombro ?? 0)); c.gira('ombroR', 0, 0, .1 + r - (x.ombro ?? 0));
+  c.gira('quadril', 0, 0, -peso * .03 * (x.quieto ?? 1)); const r = S(t * 1.5 + f) * .012; c.gira('col2', r + (x.curva ?? 0) * .5, 0, peso * .025); c.gira('col3', r + (x.curva ?? 0) * .5, x.torce ?? 0, peso * .015); c.gira('ombroL', 0, .04, -.17 - r + (x.ombro ?? 0)); c.gira('ombroR', 0, -.04, .17 + r - (x.ombro ?? 0));
 }
 const pes = (c, x = {}) => { for (const l of 'LR') { const p = c.r['pe' + l].clone(); p.x = lado[l] * (Math.abs(c.r['coxa' + l].x) * (x.abre ?? .85)); p.z += (x.passo ?? 0) * lado[l]; if (x[l]) p.add(x[l]); c.perna(l, p, x.ponta?.[l] ?? 0, .12); } };
 const larg = c => Math.abs(c.r.bracoL.x), br = c => c.L.b1 + c.L.b2;
-const pendura = (c, l, t, f, bal = 0) => { const s = lado[l], o = c.onde('braco' + l), b = br(c); c.braco(l, o.add(V(s * .16 * b, -.955 * b + Math.abs(bal) * .06 * b, .07 * b + bal * b + S(t * .9 + f + s) * .008)), V(-s * .06, -1, .16 + bal * .5), V(-s, -.05, -.18)); c.fecha(l, .28, .36); };
+const pendura = (c, l, t, f, bal = 0) => { const s = lado[l], o = c.onde('braco' + l), b = br(c); c.braco(l, o.add(V(s * .055 * b, -.965 * b + Math.abs(bal) * .06 * b, .07 * b + bal * b + S(t * .9 + f + s) * .008)), V(-s * .06, -1, .16 + bal * .5), V(-s, -.05, -.18)); c.fecha(l, .28, .36); };
 const pend2 = (c, t, f) => { pendura(c, 'L', t, f); pendura(c, 'R', t, f); };
 const peito = (c, l, x, y, z) => V(lado[l] * x * larg(c), entre(c.onde('quadril').y, c.onde('bracoL').y, y), c.r.col3.z + z * br(c)); // x: larguras de ombro, y: 0 quadril 1 ombro, z: braços à frente
 

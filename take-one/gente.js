@@ -7,7 +7,7 @@ const NOMES = {
   f: 'Ana,Bia,Camila,Clara,Dandara,Eduarda,Fernanda,Gabi,Helena,Iara,Isabela,Júlia,Larissa,Letícia,Luana,Marina,Mirella,Naiara,Paula,Rafaela,Renata,Sofia,Tainá,Yasmin,Aline,Bruna,Carol,Débora,Elisa,Flávia,Heloísa,Ingrid,Jéssica,Kelly,Lívia,Manuela,Nina,Olívia,Priscila,Sabrina'.split(','),
   m: 'André,Bruno,Caio,Davi,Diego,Eduardo,Felipe,Gustavo,Heitor,Igor,João,Kauã,Leandro,Lucas,Marcelo,Mateus,Miguel,Otávio,Paulo,Rafael,Rodrigo,Samuel,Thiago,Vinícius,Arthur,Bernardo,Cauê,Danilo,Enzo,Fábio,Guilherme,Henrique,Ítalo,Jonas,Luan,Murilo,Nicolas,Pedro,Renan,Vitor'.split(','),
 };
-const CABELO = { f: ['liso longo', 'liso curto', 'ondulado', 'cacheado', 'crespo', 'tranças', 'coque', 'rabo de cavalo'], m: ['curto', 'degradê', 'cacheado', 'crespo', 'ondulado', 'raspado'] };
+const CABELO = { f: ['liso longo', 'liso curto', 'ondulado', 'cacheado', 'crespo', 'tranças', 'coque', 'rabo de cavalo'], m: ['curto', 'degradê', 'cacheado', 'crespo', 'ondulado', 'raspado', 'topete'] };
 
 // a programação: hora em que começa, e se é um momento que vale filmar
 export const PROGRAMAS = {

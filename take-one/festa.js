@@ -4,6 +4,7 @@ import { agora, elenco, fazendo, hora, PROGRAMAS, sorteio } from './gente.js';
 import { aparencia } from './vestir.js';
 import { fazPessoa, pano } from './pessoa.js';
 import { toca } from './gestos.js';
+import { abraco, casal, PRINCIPAIS, saiaCede, soprar } from './beijo.js';
 const { hypot, atan2, PI, sin, min, max } = Math, LONGE = 7;
 
 // caminho livre: anda pela grade desviando de cadeiras e mesas; passar rente custa caro, mas nunca trava
@@ -30,7 +31,7 @@ export async function montarFesta(o) {
     const c = await fazPessoa(a); c.detalhe(p.principal); grupo.add(c.grupo); c.grupo.visible = false; c.grupo.traverse(m => m.userData.gente = true);
     gente.push({ p, c, f: s.n(), x: o.inicio[0], y: o.inicio[1], giro: 0, dentro: false, faz: null, vaga: null, fio: [], andou: 0, v: 0, mistura: 1 }); o.andamento?.(++pronto / lista.length);
   }
-  o.enfeita?.(gente, grupo);
+  o.enfeita?.(gente, grupo); const doPar = n => gente.find(e => e.p.funcao === n), ele0 = doPar('noivo'), ela0 = doPar('noiva'); if (ela0) saiaCede(ela0.c); let beijo = null;
   const estado = { m: G.itens[0][0], item: null, t: 0, ritmo: 1, gente, lista };
   const muda = (e, k, imediato) => { // acha o lugar da pessoa nesta parte
     const f = fazendo(o.tipo, e.p, estado.m), n = f && f.faz + '|' + f.onde + '|' + estado.item[1]; if (n === e.faz) return; e.faz = n; const v = f && o.vaga(e.p, f, estado, e);
@@ -54,11 +55,20 @@ export async function montarFesta(o) {
       const quer = !chegou && e.vira != null && !(e.espera > 0) ? e.vira : v.olha ? atan2(v.olha[0] - e.x, v.olha[1] - e.y) : e.vira ?? 0; if (e.giro === null) e.giro = quer; const dg = ((quer - e.giro + PI) % (2 * PI) + 2 * PI) % (2 * PI) - PI; e.giro += dg * min(1, dt * 6);
       const [X, Y, Z] = o.mundo(e.x, e.y); g.position.set(X, Y, Z); g.rotation.y = o.rumo(sin(e.giro), Math.cos(e.giro));
       // economia: quem está fora da vista não é calculado, e quem está longe usa o corpo leve
-      const dist = hypot(X - cam.position.x, Z - cam.position.z); P.set(X, Y + 1, Z).project(cam); if (dist > 4 && (P.z > 1 || Math.abs(P.x) > 1.25 || Math.abs(P.y) > 1.6)) return; g.visible = true; e.c.detalhe(dist < (e.p.principal ? LONGE * 2 : LONGE)); if (dist > 14 && (k + estado.quadro) % 2) return;
+      const dist = hypot(X - cam.position.x, Z - cam.position.z); P.set(X, Y + 1, Z).project(cam); if (dist > 4 && !o.vista?.cam2 && (P.z > 1 || Math.abs(P.x) > 1.25 || Math.abs(P.y) > 1.6)) return; g.visible = true; const cenaDele = PRINCIPAIS[estado.item[1]]?.includes(e.p.funcao); e.c.detalhe(dist < (cenaDele ? 30 : e.p.principal ? LONGE * 2 : LONGE)); if (dist > 14 && !cenaDele && (k + estado.quadro) % 2) return; // quem é a cena do momento ganha tudo; o resto economiza
       const q = v.para && acha(v.para) || null, x = { f: e.f, sexo: e.p.sexo, v: e.v, anda: e.andou, assento: v.assento, k: v.k?.(estado), alcance: v.alcance, estilo: e.p.idade < 13 ? 1 : undefined, bpm: 118 };
       if (q && q !== e && q.dentro) { q.c.o.cabeca.getWorldPosition(cabeca); x.olha = alvo.copy(e.c.dentro.worldToLocal(cabeca)); } else if (v.olha && chegou && !v.solto) { const [a, b, c] = o.mundo(...v.olha); x.olha = e.c.dentro.worldToLocal(alvo.set(a, b + 1.35, c)); }
       const flor = e.p.funcao === 'noiva' && v.buque, faz = e.fazer; if (e.v > .15) toca(e.c, flor ? 'buquê' : faz === 'de braço dado' ? 'braço dado' : e.p.funcao === 'garçom' && faz === 'servir' ? 'bandeja' : v.gestoAndando ?? 'andar', t, { ...x, lado: 'R' }); else if (e.senta > 0) { toca(e.c, 'sentado', t, x); if (e.senta < 1) { const h = e.c.k * e.c.L.c2; g.position.y += (1 - e.senta) * h * .95; e.c.o.quadril.position.z += 0; } } else toca(e.c, flor ? 'buquê' : v.faz ?? faz, t, x);
     });
+    if (estado.item[1] === 'beijo' && ele0 && ela0 && !ele0.fio.length && !ela0.fio.length) { // o beijo é dos dois juntos, resolvido corpo a corpo
+      beijo ??= { t: 0, s: {} }; beijo.t += dt; estado.beijo = beijo; const [ax, ay, az] = o.mundo((ele0.x + ela0.x) / 2, (ele0.y + ela0.y) / 2); for (const e of [ele0, ela0]) { e.c.grupo.visible = true; e.c.detalhe(hypot(ax - cam.position.x, az - cam.position.z) < 25); }
+      casal(ele0.c, ela0.c, alvo.set(ax, ay, az), o.rumo(ele0.x - ela0.x, ele0.y - ela0.y), min(beijo.t, 14.9), beijo.s);
+    } else if (beijo) { beijo = null; if (ela0.c.saia) ela0.c.saia.value = 9; }
+    const jaFoi = new Set(); for (const e of gente) { // abraços e vela: o encaixe é calculado para qualquer par, de qualquer altura
+      if (!e.dentro || e.fio.length || jaFoi.has(e)) continue; const v = e.vaga;
+      if (e.fazer === 'abraçar' && v?.para) { const q = acha(v.para); if (!q || q === e || !q.dentro || q.fio.length || jaFoi.has(q) || hypot(q.x - e.x, q.y - e.y) > 1.2 || !e.c.grupo.visible && !q.c.grupo.visible) continue; const [a, b] = e.p.altura >= q.p.altura ? [e, q] : [q, e]; e.junto = (e.junto ?? 0) + dt; jaFoi.add(e).add(q); a.c.grupo.visible = b.c.grupo.visible = true; const [X, Y, Z] = o.mundo((a.x + b.x) / 2, (a.y + b.y) / 2); abraco(a.c, b.c, alvo.set(X, Y, Z), o.rumo(a.x - b.x, a.y - b.y), e.junto, e.par ??= { dura: v.dura }); }
+      else { e.junto = 0; if (e.fazer === 'soprar a vela' && v?.chama && e.c.grupo.visible) { e.sopro = (e.sopro ?? 0) + dt; const r = soprar(e.c, v.chama, e.sopro, e.vela ??= {}); if (r.apaga) v.apagou?.(); } else e.sopro = 0; }
+    }
     estado.quadro = (estado.quadro ?? 0) + 1; o.cada?.(dt, estado); return estado;
   };
   estado.relogio = () => hora(estado.m); estado.ir(estado.m); return estado;

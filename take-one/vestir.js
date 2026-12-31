@@ -2,7 +2,7 @@
 import { sorteio } from './gente.js';
 const lim = x => Math.min(1, Math.max(0, x)), mistura = (a, b, t) => '#' + [1, 3, 5].map(i => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - t) + parseInt(b.slice(i, i + 2), 16) * t).toString(16).padStart(2, '0')).join('');
 const VEST = ['#2f6f73', '#7a2f45', '#3d4f7d', '#b0713f', '#5d6b45', '#8a5a83', '#c08b8b', '#2b3a55', '#a88a55', '#356b4f'], CAMISA = ['#ffffff', '#8fb0c9', '#e0b45c', '#6f8f6a', '#c96f5f', '#44506a', '#d8cfc0', '#7f6a9a'], CABELO = ['#2a1b13', '#1d1512', '#3a2619', '#4d3322', '#6b4a30', '#241a18'];
-const CORTE = { f: { 'liso longo': 'long01', 'liso curto': 'bob01', ondulado: 'toigo_curled_under_bob', cacheado: 'bob02', crespo: 'afro01', 'tranças': 'braid01', coque: 'elvs_reverse_french_braid_bun', 'rabo de cavalo': 'ponytail01' }, m: { curto: 'short02', 'degradê': 'short04', cacheado: 'short01', crespo: 'afro01', ondulado: 'short01', raspado: 'short04' }, menina: { 'liso curto': 'bob02', ondulado: 'elvs_double_mh_braid', cacheado: 'bob02', coque: 'elvs_double_mh_braid' } };
+const CORTE = { f: { 'liso longo': 'longo', 'liso curto': 'bob', ondulado: 'ondulado', cacheado: 'cacheado', crespo: 'crespo', 'tranças': 'trancas', coque: 'coque', 'rabo de cavalo': 'rabo' }, m: { curto: 'curto', 'degradê': 'degrade', cacheado: 'cachinho', crespo: 'crespinho', ondulado: 'lado', raspado: null, topete: 'topete' }, menina: { coque: 'rabo' } };
 
 /** tema: cor da festa. Devolve o spec da fábrica; `pecas` traz [nome, tipo do pano, cor]. */
 export function aparencia(p, semente = 1, tema = '#d86f8f') {
@@ -11,20 +11,20 @@ export function aparencia(p, semente = 1, tema = '#d86f8f') {
   for (const k of ['nariz', 'queixo', 'redondo', 'olhos', 'boca']) F[k] = s.entre(-.45, .55); if (f) F.queixo -= .25; if (kid) { F.queixo = -.2; F.nariz *= .4; }
   if (p.corpo > 0) F.gordo = p.corpo * (kid ? .45 : p.funcao === 'noiva' ? .25 : .75); else F.magro = -p.corpo * .7; if (!kid && !f) F.forte = s.entre(0, .45);
   if (kid) p.idade < 8 ? F.pequeno = lim((8 - p.idade) / 4.5) : F.crescido = lim((p.idade - 8) / 5) * .9; else F.velho = lim((p.idade - 30) / 52);
-  let corte = (kid && f ? CORTE.menina[p.cabelo] : 0) || CORTE[f ? 'f' : 'm'][p.cabelo], cor = s.um(CABELO); if (t > .6) cor = s.um(CABELO.slice(0, 2)); if (f && p.idade > 60 && corte === 'long01') corte = 'toigo_curled_under_bob'; cor = mistura(cor, '#c9c5bf', p.grisalho * .95);
-  const o = { base, formas: F, tom: { africana: lim(.08 + t * .86), asiatica: 0 }, faixa: p.idade < 40 ? 'jovem' : p.idade < 60 ? 'meia' : 'velha', altura: p.altura, cabelo: corte, corCabelo: cor, dentes: p.principal, sapato: kid ? 'shoes05' : f ? 'shoes04' : 'shoes02', corSapato: kid ? '#ffffff' : '#4a3a32', olhos: t < .25 && s.n() < .3 ? s.um(['green', 'blue']) : 'brown', pecas };
+  let corte = (kid && f ? CORTE.menina[p.cabelo] : 0) || CORTE[f ? 'f' : 'm'][p.cabelo], cor = s.um(CABELO); if (t > .6) cor = s.um(CABELO.slice(0, 2)); if (f && p.idade > 60 && corte === 'longo') corte = 'bob'; if (!f && p.idade > 52 && s.n() < .45) corte = 'calvo'; if (kid && !f && !corte) corte = 'curto'; cor = mistura(cor, '#c9c5bf', p.grisalho * .95);
+  const o = { base, formas: F, tom: { africana: lim(.08 + t * .86), asiatica: 0 }, faixa: p.idade < 40 ? 'jovem' : p.idade < 60 ? 'meia' : 'velha', altura: p.altura, cabelo: corte, corCabelo: cor, dentes: true, barba: !kid && !f ? s.um([0, .12, .3, .55, .9, 1]) : 0, rubor: s.entre(.3, .8), batom: !kid && f && s.n() < .55 ? s.um(['#9c2f33', '#b5524a', '#8d3a4a', '#a9605a']) : null, sapato: kid ? 'shoes05' : f ? 'shoes04' : 'shoes02', corSapato: kid ? '#ffffff' : '#4a3a32', olhos: t < .25 && s.n() < .3 ? s.um(['green', 'blue']) : 'brown', pecas };
   const longo = c => { pecas.push(['manto-longo', 'cetim', c], ['sapatilha', 'cetim', c]); o.sapato = null; };
   const social = () => o.roupa = s.um(['male_elegantsuit01', 'toigo_suit_with_jacket_and_bowtie', 'toigo_male_double-breasted_suit']);
   switch (p.funcao) {
-    case 'noiva': pecas.push(['manto-noiva', 'noiva', '#fbf6ee'], ['veu', 'veu', '#ffffff'], ['sapatilha', 'cetim', '#f4eee4']); o.sapato = null; o.cabelo = 'rehmanpolanski_hair_bun_brown'; break;
-    case 'noivo': o.roupa = 'male_elegantsuit01'; o.corSapato = '#2a2320'; o.cabelo = o.cabelo === 'afro01' ? 'afro01' : 'short04'; break;
+    case 'noiva': pecas.push(['manto-noiva', 'noiva', '#fbf6ee'], ['veu', 'veu', '#ffffff'], ['sapatilha', 'cetim', '#f4eee4']); o.sapato = null; o.cabelo = 'coque'; break;
+    case 'noivo': o.roupa = 'male_elegantsuit01'; o.corSapato = '#2a2320'; o.cabelo = ['crespinho', 'cachinho', 'degrade'].includes(o.cabelo) ? o.cabelo : 'curto'; break;
     case 'celebrante': p.roupa === 'terno escuro' ? f ? o.roupa = 'toigo_female_suit' : social() : pecas.push(['manto-batina', 'liso', p.roupa === 'batina' ? '#f3efe5' : '#e3d9c4']); o.corSapato = '#3a2f2a'; break;
-    case 'madrinha': longo('#9db09a'); o.cabelo = f && ['bob01', 'bob02'].includes(o.cabelo) ? o.cabelo : 'elvs_reverse_french_braid_bun'; break;
+    case 'madrinha': longo('#9db09a'); o.cabelo = o.cabelo === 'bob' ? 'bob' : 'coque'; break;
     case 'padrinho': o.roupa = 'toigo_suit_with_jacket_and_bowtie'; break;
     case 'mãe da noiva': longo('#7c5a78'); break; case 'mãe do noivo': longo('#40587c'); break; case 'pai da noiva': case 'pai do noivo': o.roupa = 'male_elegantsuit01'; break;
     case 'daminha': pecas.push(['manto-princesa', 'cetim', '#f6efe4'], ['sapatilha', 'cetim', '#f6efe4']); o.sapato = null; break;
     case 'aniversariante': if (kid) { if (f) { pecas.push(['manto-princesa', 'cetim', tema], ['sapatilha', 'cetim', tema]); o.sapato = null; } else { o.roupa = 'male_casualsuit06'; o.corRoupa = tema; pecas.push(['capa', 'cetim', '#b8322f']); } } else if (f) { o.roupa = 'toigo_halter_dress_midi'; o.corRoupa = tema; } else { o.roupa = 'male_casualsuit01'; } break;
-    case 'garçom': o.roupa = f ? 'toigo_female_suit' : 'toigo_suit_with_jacket_and_bowtie'; if (f) o.cabelo = 'elvs_reverse_french_braid_bun'; break;
+    case 'garçom': o.roupa = f ? 'toigo_female_suit' : 'toigo_suit_with_jacket_and_bowtie'; if (f) o.cabelo = 'coque'; break;
     case 'recreadora': o.roupa = f ? 'female_casualsuit01' : 'male_casualsuit04'; o.corRoupa = '#f0b429'; o.sapato = 'shoes05'; break;
     case 'DJ': o.roupa = f ? 'female_casualsuit01' : 'male_casualsuit02'; o.corRoupa = '#2b2b30'; break;
     default: { const gala = p.gala; // convidados e família
@@ -33,4 +33,33 @@ export function aparencia(p, semente = 1, tema = '#d86f8f') {
       else if (gala && s.n() < .75) social(); else { o.roupa = gala || s.n() < .4 ? 'male_casualsuit01' : s.um(['male_casualsuit02', 'male_casualsuit04', 'male_casualsuit06']); if (o.roupa !== 'male_casualsuit01') o.corRoupa = s.um(CAMISA); } }
   }
   return o;
+}
+
+// ---------- a gente da rua ----------
+// Perfis: quem é, a que hora aparece (peso por hora do dia) e o que veste. Tudo sai da semente: a mesma semente dá sempre a mesma pessoa.
+const T = { neutro: ['#f1ede4', '#d9d3c6', '#2b2d31', '#5b5f66', '#8d9094', '#1f2a3d'], vivo: ['#c8443c', '#e2a63a', '#2f7fae', '#3f8f6b', '#d5708a', '#6f5aa0', '#e07a3f', '#3aa0a6'], terra: ['#a8643e', '#7a6a4f', '#5d6b45', '#b08d57', '#8a4b3b'], jeans: ['#3d5273', '#2c3a52', '#6f87a8', '#23272f', '#8fa3bd'], sarja: ['#c2a878', '#6b6f5a', '#8b7f6e', '#30343b', '#d8cdb8'] };
+export const PERFIS = {
+  corrida: { hora: { amanhecer: 5, dia: 1.2, tarde: 3, anoitecer: 2, noite: .3 }, idade: [18, 58], anda: 'corre' }, caminhada: { hora: { amanhecer: 3, dia: 1.5, tarde: 3, anoitecer: 1.5, noite: .4 }, idade: [25, 72] },
+  praia: { hora: { amanhecer: .5, dia: 5, tarde: 3, anoitecer: .4, noite: 0 }, idade: [16, 65] }, passeio: { hora: { amanhecer: .6, dia: 2, tarde: 3, anoitecer: 4, noite: 3 }, idade: [18, 68] },
+  trabalho: { hora: { amanhecer: 2, dia: 2, tarde: 2.5, anoitecer: 2, noite: .5 }, idade: [22, 60] }, turista: { hora: { amanhecer: .3, dia: 2, tarde: 2, anoitecer: 1, noite: .5 }, idade: [22, 70] }, crianca: { hora: { amanhecer: .2, dia: 1.6, tarde: 1.8, anoitecer: .8, noite: .1 }, idade: [5, 13] },
+};
+export function pedestre(semente, hora = 'dia', perfil) {
+  const s = sorteio(semente * 2654435 + 101), um = s.um; if (!perfil) { const l = Object.entries(PERFIS), t = l.reduce((a, [, p]) => a + p.hora[hora], 0); let r = s.n() * t; perfil = (l.find(([, p]) => (r -= p.hora[hora]) < 0) ?? l[0])[0]; }
+  const P = PERFIS[perfil], idade = s.int(...P.idade), f = s.n() < .52, kid = idade < 14, t = s.n() ** 1.3, cab = f ? ['liso longo', 'liso longo', 'liso curto', 'ondulado', 'ondulado', 'cacheado', 'rabo de cavalo', 'coque'] : ['curto', 'curto', 'degradê', 'topete', 'ondulado', 'raspado'];
+  const p = { id: semente, funcao: 'pedestre', perfil, idade, sexo: f ? 'f' : 'm', pele: t, corpo: s.entre(-.7, .8) * (perfil === 'corrida' ? .5 : 1), cabelo: t > .55 && s.n() < .75 ? um(f ? ['crespo', 'crespo', 'cacheado', 'tranças', 'tranças', 'coque'] : ['crespo', 'crespo', 'degradê', 'raspado', 'cacheado']) : t > .3 && s.n() < .4 ? 'cacheado' : um(cab), grisalho: idade > 45 ? lim((idade - 45) / 25) * s.entre(.4, 1) : 0, principal: false };
+  const alto = f ? s.entre(1.55, 1.75) : s.entre(1.66, 1.88); p.altura = +(kid ? alto * (.47 + .53 * (idade / 18) ** .8) : alto).toFixed(2); if (f && ['corrida', 'caminhada'].includes(perfil) && !['crespo', 'tranças'].includes(p.cabelo)) p.cabelo = um(['rabo de cavalo', 'coque']);
+  const o = aparencia({ ...p, funcao: 'convidado' }, semente); o.roupa = null; o.corRoupa = null; o.pecas = []; o.panos = []; o.sapato = null; o.perfil = perfil; o.sobrancelha = um(f ? [1, 2, 10, 11] : kid ? [4, 12] : [4, 8, 12]); if (kid) o.sobrancelha = um(f ? [1, 10] : [4, 12]); if (!f && !kid && o.barba > .5) o.barba = s.entre(.6, 1);
+  const po = (nome, tipo, cor, cor2, des = 'lisa') => o.panos.push([nome, { tipo, cor, cor2: cor2 ?? '#ffffff', des, sem: s.int(0, 50) }]), tenis = () => { o.sapato = 'shoes05'; o.corSapato = um(['#ffffff', '#ffffff', '#c9c9c9', '#8d99a8']); }, chinelo = () => { o.panos.push(['chinelo', { tipo: 'borracha', cor: um([...T.vivo, '#22252b', '#f3efe6']) }]); }, est = q => s.n() < q ? um(['listra', 'listrinha', 'floral', 'xadrez', 'degrade', 'faixa', 'folhagem']) : 'lisa', viva = () => um([...T.vivo, ...T.neutro]);
+  switch (perfil) {
+    case 'corrida': po(f ? um(['regata', 'camiseta']) : um(['regata', 'camiseta', 'camiseta']), 'praia', viva(), '#fff', s.n() < .3 ? 'faixa' : 'lisa'); po(f ? um(['short', 'calca', 'bermuda']) : um(['bermuda', 'sunga']), 'praia', um(['#1d2026', '#23324a', '#2b2d31', '#5a2a3a'])); tenis(); if (!f && s.n() < .22) { o.panos.shift(); o.semCamisa = true; } break;
+    case 'caminhada': po('camiseta', 'malha', viva(), '#fff', est(.2)); po(f ? um(['calca', 'bermuda']) : 'bermuda', um(['praia', 'sarja']), um(['#1d2026', '#30343b', '#4a4f59', '#23324a'])); tenis(); break;
+    case 'praia': if (f) { if (s.n() < .45) { po('regata', 'malha', viva(), '#fff', est(.4)); po('saia', 'praia', viva(), '#f6efe0', um(['floral', 'folhagem', 'lisa'])); } else { po(um(['regata', 'camisetao']), 'malha', viva(), '#fff', est(.35)); po('short', 'jeans', um(T.jeans)); } } else { if (s.n() < .5 && !kid) o.semCamisa = true; else po(um(['regata', 'camisetao', 'camiseta']), 'malha', viva(), '#fff', est(.35)); po(um(['bermuda', 'bermuda', 'sunga']), 'praia', um(T.vivo), '#f2ead8', um(['lisa', 'folhagem', 'floral', 'listra'])); } chinelo(); break;
+    case 'passeio': if (f && s.n() < .5) { const c = viva(); po(um(['regata', 'camiseta']), 'malha', um(T.neutro), '#fff', est(.2)); po(um(['saia', 'saia-midi', 'saia-longa']), 'malha', c, '#f6efe0', um(['lisa', 'floral', 'lisa', 'folhagem', 'xadrez'])); o.panos.push(['sapatilha', { tipo: 'cetim', cor: um(['#2b2522', '#c9a27a', '#e8dfd0']) }]); } else { po(um(['camiseta', 'camisetao']), 'malha', viva(), um(T.neutro), est(.35)); po(um(f ? ['calca', 'short', 'calca'] : ['calca', 'bermuda', 'bermuda']), um(['jeans', 'jeans', 'sarja']), um([...T.jeans, ...T.sarja])); tenis(); } break;
+    case 'trabalho': if (f) { if (s.n() < .4) { o.roupa = 'female_elegantsuit01'; o.sapato = 'shoes04'; } else { po('camiseta', 'malha', um(T.neutro)); po(um(['calca', 'saia-midi']), 'sarja', um(['#23272f', '#30343b', '#5b4a42', '#1f2a3d'])); o.panos.push(['sapatilha', { tipo: 'cetim', cor: '#2b2522' }]); } } else { o.roupa = s.n() < .65 ? 'male_casualsuit01' : 'male_elegantsuit01'; o.sapato = 'shoes02'; o.corSapato = '#4a3a32'; } break;
+    case 'turista': po('camisetao', 'malha', um([...T.vivo, ...T.terra]), '#f6efe0', um(['folhagem', 'floral', 'listra', 'folhagem'])); po(f ? um(['short', 'bermuda']) : 'bermuda', um(['sarja', 'jeans']), um([...T.sarja, ...T.jeans])); s.n() < .5 ? chinelo() : tenis(); break;
+    case 'crianca': po('camiseta', 'malha', um(T.vivo), '#ffffff', est(.6)); po(f ? um(['short', 'saia', 'bermuda']) : 'bermuda', um(['jeans', 'sarja', 'praia']), um([...T.jeans, ...T.vivo])); s.n() < .4 ? chinelo() : tenis(); break;
+  }
+  const solVale = ['dia', 'tarde', 'amanhecer'].includes(hora); if (solVale && !kid && s.n() < ({ turista: .5, praia: .28, corrida: .22, passeio: .2 }[perfil] ?? .08)) o.panos.push(['oculos', { tipo: 'oculos', cor: um(['#15161a', '#15161a', '#4a2f22', '#b9a27a']) }]);
+  if (solVale && s.n() < ({ turista: .45, corrida: .35, praia: .22, crianca: .25, caminhada: .3 }[perfil] ?? .04) && !['crespo', 'cacheado', 'coque', 'topete', 'ondulado'].includes(p.cabelo)) { o.panos.push(['bone', { tipo: 'sarja', cor: viva() }]); if (!f) o.cabelo = o.cabelo && 'degrade'; }
+  o.jeito = um(['parado', 'conversar', 'esperar', 'conversar']); o.velocidade = perfil === 'corrida' ? s.entre(2.5, 3.1) : (perfil === 'caminhada' ? s.entre(1.35, 1.6) : s.entre(.95, 1.3)) * (idade > 60 ? .82 : 1) * (kid ? .95 : 1); o.ficha = p; return o;
 }

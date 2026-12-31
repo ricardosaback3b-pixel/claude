@@ -3,9 +3,9 @@
 > Jogo brasileiro de simulação da carreira de um videomaker, em 3D, que abre direto no navegador.
 
 - Endereço: https://takeone-vdv.vercel.app/
-- Situação: em construção. No ar hoje: a tela inicial em 3D, uma orla que muda conforme a hora local (amanhecer, dia, fim de tarde, anoitecer e noite).
-- Planejado: começar com um celular, gravar imóveis para corretores, comprar tripé e drone, montar portfólio, postar na rede social do jogo, negociar trabalhos e contratar equipe.
-- Começo do jogo (beta): você acorda no seu quarto em 3D, aceita, negocia ou recusa a primeira proposta, escolhe entre tripé com segundo celular ou drone, e sai para gravar.
+- Situação: versão alpha jogável, em construção.
+- O que dá para fazer: aceitar, negociar ou recusar propostas que aparecem sozinhas; gravar um apartamento de frente para o mar, o calçadão ou um casamento na praia; filmar na mão, deixar um tripé gravando e voar o drone; programar a rota do corretor e a do drone num mapa; editar o vídeo sozinho ou na mão; entregar, receber e postar no Flagra, a rede social do jogo; contratar um robô de marketing; comprar equipamentos na loja.
+- Progressão: sem níveis. Quanto mais trabalhos bem entregues, mais o mercado confia e melhores as propostas.
 - Preço: grátis. Dá para abrir sem conta; entrar com o Google é opcional.
 - Privacidade: https://takeone-vdv.vercel.app/privacidade.html
 - Aparelhos: feito principalmente para computador; também abre no celular.

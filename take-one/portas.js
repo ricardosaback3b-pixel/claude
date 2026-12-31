@@ -27,7 +27,7 @@ export function gira({ nome, E, c, n, w, esp = .14, zc = 0, g, alav }) {
 /** a..b: vão que a folha fecha · anda: lado para onde ela corre (+1 ou -1) · z0: parede · zf: trilho da folha */
 export function corre({ nome, a, b, anda, z0 = 0, zf = -.028, g }) {
   const L = b - a, ponta = anda < 0 ? b : a, x0 = a, px = anda < 0 ? L - .045 : .045, sx = ponta + anda * .58, d = { nome, tipo: 'corre', g, anda, k: 0, quer: 0, dura: 1.45, caixa: [a - .02, z0 - .08, b + .02, z0 + .06], meio: [(a + b) / 2, z0], corta: (p, q) => { const u = p[1] - z0, v = q[1] - z0; if (u * v >= 0) return false; const x = p[0] - u * (q[0] - p[0]) / (v - u); return x > a - .1 && x < b + .1; },
-    onde: (x, z) => z > z0 ? { p: [sx, z0 + .44], mao: anda < 0 ? 'R' : 'L' } : { p: [sx, z0 - .46], mao: anda < 0 ? 'L' : 'R' }, lado: (x, z) => z > z0 ? 1 : -1, punho: (s, v) => v.set(px + g.position.x, 1.05, s * .045 + zf), normal: (s, v) => v.set(0, 0, -s), poe() { g.position.set(x0 + anda * L * d.a, 0, z0 + zf); }, trava() {}, sons: ['trinco', 'correr', null] }; return d;
+    onde: (x, z) => z > z0 ? { p: [sx, z0 + .44], mao: anda < 0 ? 'R' : 'L' } : { p: [sx, z0 - .46], mao: anda < 0 ? 'L' : 'R' }, lado: (x, z) => z > z0 ? 1 : -1, punho: (s, v) => v.set(px + g.position.x, 1.05, s * .045 + zf), normal: (s, v) => v.set(0, 0, -s), poe() { g.position.set(x0 + anda * L * d.a, 0, z0 + zf); }, trava() {}, sons: ['travinha', 'abre_correr', null] }; return d;
 }
 const ferro = () => new T.MeshStandardMaterial({ color: 0x24262a, roughness: .35, metalness: .7 });
 export function puxadores(g, x) { const met = ferro(); for (const s of [-1, 1]) { const m = new T.Mesh(new T.CapsuleGeometry(.011, .2, 3, 10), met); m.position.set(x, 1.05, s * .045); g.add(m); for (const y of [-.08, .08]) { const b = new T.Mesh(new T.CylinderGeometry(.007, .007, .03, 8), met); b.rotation.x = PI / 2; b.position.set(x, 1.05 + y, s * .03); g.add(b); } } }
@@ -44,8 +44,8 @@ export function ligar(todas) {
   const w = V(0, 0, 0);
   for (const d of todas) {
     d.a = 0; d.fechada = () => d.a < .72; const onde = () => { d.g.getWorldPosition(w); return [w.x, w.y + 1, w.z]; };
-    d.abrir = () => { if (d.quer) return; d.quer = 1; som(d.sons[1], { vol: .9, em: onde() }); }; d.fechar = (ja) => { d.quer = 0; if (ja) d.k = 0; else if (d.k > .05) som(d.sons[1], { vol: .6, em: onde() }); }; d.puxa = v => d.trava(v); d.clica = () => som('trinco', { vol: .9, em: onde() });
-    d.passo = dt => { const era = d.k; d.k = d.quer ? min(1, d.k + dt / d.dura) : max(0, d.k - dt / d.dura); d.a = macio(d.k); if (d.tipo === 'gira' && d.k > .82) d.a += Math.sin((d.k - .82) / .18 * PI) * .012; d.poe(); if (era !== d.k) { if (d.k === 0 && era > 0) som(d.tipo === 'gira' ? 'encosta' : 'trinco', { vol: .8, em: onde() }); if (d.k === 1 && d.sons[2]) som(d.sons[2], { vol: .35, em: onde() }); return true; } return false; }; d.poe();
+    d.abrir = () => { if (d.quer) return; d.quer = 1; som(d.sons[1], { vol: .9, em: onde() }); }; d.fechar = (ja) => { d.quer = 0; if (ja) d.k = 0; else if (d.k > .05) som(d.tipo === 'gira' ? d.sons[1] : 'fecha_correr', { vol: .6, em: onde() }); }; d.puxa = v => d.trava(v); d.clica = () => som(d.sons[0], { vol: .9, em: onde() });
+    d.passo = dt => { const era = d.k; d.k = d.quer ? min(1, d.k + dt / d.dura) : max(0, d.k - dt / d.dura); d.a = macio(d.k); if (d.tipo === 'gira' && d.k > .82) d.a += Math.sin((d.k - .82) / .18 * PI) * .012; d.poe(); if (era !== d.k) { if (d.k === 0 && era > 0) som(d.tipo === 'gira' ? 'encosta' : 'travinha', { vol: .8, em: onde() }); if (d.k === 1 && d.sons[2]) som(d.sons[2], { vol: .35, em: onde() }); return true; } return false; }; d.poe();
   }
   return todas;
 }

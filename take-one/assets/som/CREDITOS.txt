@@ -1,0 +1,13 @@
+SONS DO TAKE ONE - ORIGEM E LICENÇA
+
+Passos, maçanetas, portas, porta de correr, roupa/mochila, chave, cidade e conversa ao longe:
+"Oculus Audio Pack 01" by Oculus VR, LLC (https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/), licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Modificado: recortado, filtrado, nivelado e convertido para MP3.
+
+Mar: "Crashing Waves - Pacific Ocean", SecureSubset (https://freesound.org/s/817075/), CC0, via funcoder/omarchy-ambient.
+Vento: "Wind on bushes with muffled gust of wind", felix.blume (https://freesound.org/s/711106/), CC0, via funcoder/omarchy-ambient.
+Abrir porta e cliques: Kenney (https://kenney.nl), CC0, via game-sound-effects.
+Gaivotas, aplauso, caixa registradora e toque de aviso: autores do OpenGameArt (https://opengameart.org), CC0, via game-sound-effects.
+Carros passando: autores do Freesound (coleção FSD50K), CC0, via game-sound-effects.
+
+Bip da câmera, hélices do drone, coro do parabéns e músicas: feitos pelo próprio jogo.

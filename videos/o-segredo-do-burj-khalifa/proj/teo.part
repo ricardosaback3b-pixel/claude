@@ -1,0 +1,72 @@
+function canvasTex(w, h, draw) {
+  const cv = document.createElement('canvas'); cv.width = w; cv.height = h; draw(cv.getContext('2d'));
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.NearestFilter; t.minFilter = THREE.LinearFilter; t.generateMipmaps = false; return t;
+}
+const SKIN = '#b9774f', HOOD = '#f2b632', PANTS = '#2f4f8f', SHOE = '#2a2a30', HAIR = '#2b1a12', CUFF = '#2f8cff';
+function face(expr, open) {
+  return canvasTex(32, 32, (g) => {
+    g.fillStyle = SKIN; g.fillRect(0, 0, 32, 32);
+    g.fillStyle = 'rgba(0,0,0,.08)'; g.fillRect(0, 28, 32, 4);
+    // olhos
+    const eye = (x) => { g.fillStyle = '#fff'; g.fillRect(x, 12, 5, 6); g.fillStyle = '#1b1410'; g.fillRect(x + (expr === 'desconf' ? 2 : 1), 13 + (expr === 'chocado' ? 0 : 1), 3, 4); };
+    if (expr === 'chocado') { g.fillStyle = '#fff'; g.fillRect(7, 11, 6, 8); g.fillRect(19, 11, 6, 8); g.fillStyle = '#1b1410'; g.fillRect(9, 13, 3, 4); g.fillRect(21, 13, 3, 4); }
+    else { eye(7); eye(20); }
+    // sobrancelhas
+    g.fillStyle = HAIR;
+    if (expr === 'decidido') { g.fillRect(6, 9, 7, 2); g.fillRect(19, 9, 7, 2); g.fillRect(11, 10, 2, 1); g.fillRect(19, 10, 2, 1); }
+    else if (expr === 'desconf') { g.fillRect(6, 10, 7, 2); g.fillRect(19, 8, 7, 2); }
+    else if (expr === 'chocado') { g.fillRect(6, 7, 7, 2); g.fillRect(19, 7, 7, 2); }
+    else { g.fillRect(6, 9, 7, 2); g.fillRect(19, 9, 7, 2); }
+    // boca
+    g.fillStyle = '#4a1d14';
+    if (expr === 'chocado') { g.fillRect(13, 22, 6, 6); g.fillStyle = '#c4554a'; g.fillRect(14, 25, 4, 2); }
+    else if (open) { g.fillRect(11, 22, 10, 5); g.fillStyle = '#fff'; g.fillRect(12, 22, 8, 1); g.fillStyle = '#c4554a'; g.fillRect(13, 25, 6, 2); }
+    else if (expr === 'desconf') { g.fillRect(12, 24, 8, 2); g.fillRect(20, 23, 2, 1); }
+    else { g.fillRect(10, 23, 2, 1); g.fillRect(11, 24, 10, 2); g.fillRect(20, 23, 2, 1); }
+  });
+}
+const FACES = {};
+for (const e of ['feliz', 'decidido', 'chocado', 'desconf']) for (const o of [0, 1]) FACES[e + o] = face(e, o);
+const hoodFront = canvasTex(32, 32, (g) => {
+  g.fillStyle = HOOD; g.fillRect(0, 0, 32, 32);
+  g.fillStyle = '#e09d1e'; g.fillRect(8, 21, 16, 7);                   // bolso canguru
+  g.fillStyle = '#e8a923'; g.fillRect(0, 0, 32, 3);                    // gola
+  // globo-livro do canal
+  g.fillStyle = '#1e2d5c'; g.beginPath(); g.arc(16, 12, 7, 0, Math.PI * 2); g.fill();
+  g.strokeStyle = '#ffffff'; g.lineWidth = 1.2; g.beginPath(); g.arc(16, 12, 4.6, 0, Math.PI * 2); g.stroke();
+  g.beginPath(); g.moveTo(11.4, 12); g.lineTo(20.6, 12); g.moveTo(16, 7.4); g.lineTo(16, 16.6); g.stroke();
+  g.fillStyle = '#f2b632'; g.fillRect(12, 13, 3.6, 3); g.fillRect(16.4, 13, 3.6, 3);
+});
+const L = (c, map) => new THREE.MeshLambertMaterial(map ? { map } : { color: c });
+const mSkin = L(SKIN), mHood = L(HOOD), mHoodDk = L('#e4a62a'), mPants = L(PANTS), mShoe = L(SHOE), mHair = L(HAIR), mCuff = L(CUFF);
+const mFace = new THREE.MeshLambertMaterial({ map: FACES.feliz0 });
+const mHoodFront = L(null, hoodFront);
+const box = (w, h, d, mats) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mats); m.castShadow = true; m.receiveShadow = true; return m; };
+const teo = new THREE.Group(); scene.add(teo);
+const S = 1.3;   // escala (≈ 2,4 blocos de altura)
+teo.scale.setScalar(S);
+// pernas (pivô no quadril)
+function limb(w, h, d, matTop, matBot, botH) {
+  const g = new THREE.Group();
+  const a = box(w, h - botH, d, matTop); a.position.y = -(h - botH) / 2; g.add(a);
+  const b = box(w * 1.02, botH, d * 1.02, matBot); b.position.y = -(h - botH) - botH / 2; g.add(b);
+  return g;
+}
+const legL = limb(.27, .72, .3, mPants, mShoe, .14), legR = limb(.27, .72, .3, mPants, mShoe, .14);
+legL.position.set(-.14, .72, 0); legR.position.set(.14, .72, 0); teo.add(legL, legR);
+const body = new THREE.Group(); body.position.y = .72; teo.add(body);
+const torso = box(.6, .66, .32, [mHood, mHood, mHood, mHood, mHoodFront, mHoodDk]); torso.position.y = .33; body.add(torso);
+function arm(side) {
+  const g = new THREE.Group(); g.position.set(side * .42, .62, 0);
+  const up = box(.22, .5, .26, mHood); up.position.y = -.25; g.add(up);
+  const cuff = box(.235, .07, .275, mCuff); cuff.position.y = -.53; g.add(cuff);
+  const hand = box(.2, .14, .22, mSkin); hand.position.y = -.63; g.add(hand);
+  body.add(g); return g;
+}
+const armL = arm(-1), armR = arm(1);
+const head = new THREE.Group(); head.position.y = .68; body.add(head);
+const skull = box(.5, .5, .48, [mSkin, mSkin, mSkin, mSkin, mFace, mSkin]); skull.position.y = .25; head.add(skull);
+const hair1 = box(.54, .14, .52, mHair); hair1.position.set(0, .54, 0); head.add(hair1);
+const hair2 = box(.54, .3, .1, mHair); hair2.position.set(0, .36, -.23); head.add(hair2);
+const hair3 = box(.22, .12, .2, mHair); hair3.position.set(-.1, .62, .14); hair3.rotation.z = .25; head.add(hair3);   // topete
+const hair4 = box(.18, .1, .16, mHair); hair4.position.set(.12, .63, .1); hair4.rotation.z = -.3; head.add(hair4);

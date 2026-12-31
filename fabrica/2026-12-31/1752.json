@@ -1,7 +1,7 @@
 {
  "data": "2026-12-31",
  "fuso": "America/Sao_Paulo",
- "status": "planejado",
+ "status": "produzido",
  "criado_em": "2026-12-31T01:20:00Z",
  "criado_por": "Fábrica 1 · Planejamento (30/12 21:47) · estrategista",
  "horario": "17:52",
@@ -246,7 +246,8 @@
   "V7": "não se aplica",
   "V8": "ok (828, 606)",
   "V10": "ok (rachadura riscada → bloco liso)",
-  "V12": "ok (passos crescem até a agulha)"
+  "V12": "ok (passos crescem até a agulha)",
+  "producao": "aplicado V1 (objeto/etiqueta em todo plano), V3, V4; V2/V5–V7 não se aplicam"
  },
  "contexto_antes_do_pedido": "ok: sem pedido no vídeo; convite só na legenda e na pergunta final",
  "anteriormente": "não se aplica (uma parte só)",
@@ -264,7 +265,25 @@
  },
  "reel_teste": null,
  "problemas": [
-  "Planejamento: pré-roteiro escrito pela própria sessão do estrategista (sem chamar o roteirista separado, para economizar); o roteirista/produtor confere palavra e o teste do leigo na Produção."
+  "Planejamento: pré-roteiro escrito pela própria sessão do estrategista (sem chamar o roteirista separado, para economizar); o roteirista/produtor confere palavra e o teste do leigo na Produção.",
+  "Produção: duração 82,0 s (fala 80,9 s + 1,1 s final), um pouco acima dos 72–80 s; nenhum passo cortado (regra: nunca cortar passo).",
+  "Voz: 'Burj Khalifa' falado como 'Burdj Califa' (só no áudio; tela e legenda BURJ KHALIFA). Trocas por pronúncia do Piper conferidas no faster-whisper: plano 3 'Só que o chão ali é areia' → 'Só que ali o chão é de areia'; plano 11 'Uma asa escora a outra' → 'Uma asa apoia a outra'; plano 13 'Concreto quente seca rápido demais e racha' → 'O concreto quente seca rápido demais, e racha!'. O whisper small ainda ouve mal 'radier', 'recuos' e 'guindaste' (provável limite do whisper; conferir de ouvido no QC).",
+  "Render: 540x960 a 15 quadros/s (cada quadro repetido) ampliado para 1080x1920 30 fps, para caber no tempo (2 CPUs, swiftshader); sobreposições, legendas e textos a 30 fps em 1080x1920.",
+  "ATENÇÃO QC: plano 'agulha montada por dentro' (~62–66 s) ficou pouco legível: corte do topo com núcleo semitransparente, a agulha aparece fraca entre as asas. O resto (macacos hidráulicos subindo a agulha, 200 M+/4.000 T+) está claro. Se o QC achar que fere o teste do leigo, refazer só esse plano com câmera de cima/de lado.",
+  "Cartões de termo: ESTACA, RADIER, NÚCLEO EM Y, CONCRETO COM GELO, RECUOS, MACACO HIDRÁULICO (6) + cartões brancos 'PASSO 1–5'; 3 fracassos com X (afunda, torce, braço curto do guindaste) e 2 rebobinadas."
  ],
- "versoes": {}
+ "versoes": {
+  "unica": {
+   "video": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-segredo-do-burj-khalifa/o-segredo-do-burj-khalifa.mp4",
+   "capa": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-segredo-do-burj-khalifa/capa.jpg",
+   "legenda": "Como se constrói o prédio mais alto do mundo? 🏗️\n\nO Burj Khalifa tem 828 metros e fica em cima de areia. O segredo: estacas de concreto, um radier, a planta em Y, concreto com gelo bombeado à noite até 606 m, recuos que \"confundem o vento\" e uma agulha de aço montada por dentro e empurrada com macacos hidráulicos.\n\nConstrução em blocos · engenharia explicada · arranha-céu\n\nManda pra quem ama engenharia 🧱\nSegue @mundoemhistorias pra próxima construção\n\n#engenharia #burjkhalifa #construcao",
+   "duracao": 82.0,
+   "roteiro": "Esse é o Burj Khalifa, o prédio mais alto do mundo! Oitocentos e vinte e oito metros, no deserto. Só que ali o chão é de areia. Como isso não afunda? Bora construir do zero! Passo um: o chão. Areia sozinha não aguenta esse peso. Então enfiaram estacas de concreto bem fundo, com um metro e meio de largura. Elas seguram pelo atrito com a terra, igual prego na madeira. Em cima, um bloco de concreto gigante junta todas: o radier. Passo dois: o miolo. Prédio fino e alto torce com o vento. Então a planta tem formato de Y: três asas presas num núcleo de seis lados. Uma asa apoia a outra, igual um tripé. Passo três: o concreto. Lá faz mais de quarenta e cinco graus. O concreto quente seca rápido demais, e racha! Por isso, misturavam gelo e só concretavam de noite. Uma bomba empurrava o concreto até seiscentos e seis metros. Recorde mundial! Passo quatro: o vento. Lá em cima, ele faz redemoinhos que balançam o prédio. A solução: recuos. O prédio vai afinando em degraus, girando em espiral. Cada degrau é diferente, e o redemoinho não se forma. É confundir o vento. Passo cinco: a ponta. Nenhum guindaste alcançava aquela altura. Então montaram a agulha de aço por dentro do prédio, pedaço por pedaço. E empurraram pra cima com macacos hidráulicos: mais de duzentos metros, quatro mil toneladas! Juntando tudo: estacas, radier, núcleo em Y, concreto gelado, recuos e a agulha. Na virada do ano, ele vira um show de luzes! Qual prédio eu construo agora?",
+   "skill": "minecraft (three.js do kit + Téo de fabrica/kits/teo_blocos.js; projeto videos/o-segredo-do-burj-khalifa/proj/)",
+   "planos": 30,
+   "palavras": 261
+  }
+ },
+ "produzido_em": "2026-12-31T19:05:00Z",
+ "qualidade_maior": "2 quadros de cada plano conferidos antes do render final (folhas /tmp/snap*); corrigidos: cor do show de luzes vazando para outros planos, nuvens tapando a câmera no topo, câmera da torre lisa atrás do prédio, Téo saindo do plano final, plano do radier sem mostrar as estacas, transparência do topo trocada por corte"
 }

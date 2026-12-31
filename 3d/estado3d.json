@@ -1011,6 +1011,26 @@
         "vozes": "Piper, conferidas com whisper; \"bailão\" soa perto de \"balão\"",
         "nota_viral": null
       }
+    },
+    {
+      "historia": "esse-ano-durmo-cedo",
+      "titulo": "Esse ano eu vou dormir cedo",
+      "data": "2027-01-01",
+      "modelo": "2",
+      "tipo": "comedia-curta",
+      "status": "aprovado",
+      "video": "videos/teo3d/esse-ano-durmo-cedo.mp4",
+      "capa": "videos/teo3d/esse-ano-durmo-cedo-capa.jpg",
+      "legenda": "Meta de 2027: dormir cedo. 😴\nDurou até as 3 da manhã, quando o caramelo ligou. 🐶🕶️\nQual amigo seu liga essa hora chamando pra resenha? 👇\n\n#resenha #caramelo #humor #animacao3d #anonovo",
+      "duracao": 27.4,
+      "composicao": "Resenha (src/eps/Resenha.tsx) + ep_resenha/som.py",
+      "producao": "Feito no chat com o dono em 31/12 (pedido: \"poste amanhã outro meme muito bom\", com a música da figurinha RESENHA que ele gravou; o cachorro é o caramelo de óculos do \"Fala A\"). Substitui a história da fila neste dia; a fila continua no domingo. NÃO refazer.",
+      "musica": "música da figurinha \"RESENHA\", tirada da gravação de tela que o dono enviou, a pedido dele. Se alguma rede silenciar ou bloquear: NÃO trocar a música nem repostar; só avisar o dono com destaque",
+      "qc": {
+        "imagem": "1080x1920, 30 fps; vídeo inteiro conferido em folha; 0 quadros piscando",
+        "vozes": "Piper, conferidas com whisper",
+        "nota_viral": null
+      }
     }
   ],
   "vozes": {
@@ -1322,7 +1342,8 @@
     "2026-12-25": "2",
     "2026-12-28": "1",
     "2026-12-27": "2",
-    "2026-12-31": "2"
+    "2026-12-31": "2",
+    "2027-01-01": "2"
   },
   "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1).",
   "regra_filmes": "Dono 8/12: histórias do Modelo 2 baseadas em filmes tensos (como O Poço), mudando a história; regras em 3d/historias/fila/filmes-modelo2.md",
@@ -1390,6 +1411,11 @@
       "slug": "tou-no-bailao",
       "titulo": "Vó, eu tô no bailão",
       "travado": "pedido do dono em 30/12/2026 no chat (meme do bailão); não mudar. Cartaz EM BREVE pode usar a capa real"
+    },
+    "2027-01-01": {
+      "slug": "esse-ano-durmo-cedo",
+      "titulo": "Esse ano eu vou dormir cedo",
+      "travado": "pedido do dono em 31/12/2026 no chat (meme da resenha com o caramelo); não mudar. Cartaz EM BREVE pode usar a capa real"
     }
   },
   "regra_titulo_travado": "Dono 10/12/2026: o cartaz EM BREVE do Téo 3D NUNCA sai só com 'NOVA HISTÓRIA DO TÉO'; tem que ter o título da história. O título de cada dia fica em titulo_por_data[AAAA-MM-DD] = {slug, titulo}. Quem chegar primeiro (o cartaz EM BREVE de manhã) escolhe a história (historia_atual se ainda não publicada; senão a 1ª de fila_historias, respeitando modelo_por_data) e escreve o título 'Nessa cidade, ...' (até ~45 caracteres, sem nome de filme). Depois disso a história e o título ficam TRAVADOS: a produção das 15:23 usa exatamente esse slug e esse título na capa, na legenda e no vídeo.",

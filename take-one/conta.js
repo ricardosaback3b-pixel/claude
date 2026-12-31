@@ -11,7 +11,8 @@ const RECADOS = {
 };
 const recado = t => $('recado').textContent = t;
 
-let auth, ligou; const ligada = new Promise(f => ligou = f);
+let auth, ligou, abriuNuvem; export const nuvem = new Promise(f => abriuNuvem = f); // o app do Firebase, para quem guarda dados
+const ligada = new Promise(f => ligou = f);
 export const usuario = () => auth?.currentUser;
 // quem precisa de conta chama isto: devolve a pessoa, ou nada se ela desistir
 export async function exigir() {
@@ -26,7 +27,7 @@ export async function exigir() {
 async function ligar() {
   const [{ initializeApp }, A] = await Promise.all([import(SDK + 'firebase-app.js'), import(SDK + 'firebase-auth.js')]);
   await window.aberta; // o login liga depois da abertura, para não travar a animação
-  auth = A.getAuth(initializeApp(firebase)); auth.languageCode = 'pt-BR';
+  const app = initializeApp(firebase); auth = A.getAuth(app); abriuNuvem({ app, local }); auth.languageCode = 'pt-BR';
   if (local) A.connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true });
   const google = new A.GoogleAuthProvider(), apple = new A.OAuthProvider('apple.com'); google.setCustomParameters({ prompt: 'select_account' }); apple.addScope('name'); apple.addScope('email');
 
@@ -41,7 +42,7 @@ async function ligar() {
   $('apagar').onclick = async () => {
     if (!certeza) { certeza = true; $('apagar').textContent = 'Toque de novo para apagar de vez'; return; }
     const u = auth.currentUser, p = u.providerData[0]?.providerId === 'apple.com' ? apple : google;
-    const id = u.uid; if (await fazer(() => A.deleteUser(u).catch(async e => { if (e.code !== 'auth/requires-recent-login') throw e; await A.reauthenticateWithPopup(u, p); await A.deleteUser(u); }))) { try { localStorage.removeItem('takeone_carreira_' + id); } catch {} recado('Conta apagada.'); dispatchEvent(new Event('conta')); }
+    const id = u.uid; if (await fazer(async () => { await (await import('./mural.js')).apagarTudo(null, true); await A.deleteUser(u).catch(async e => { if (e.code !== 'auth/requires-recent-login') throw e; await A.reauthenticateWithPopup(u, p); await A.deleteUser(u); }); })) { try { localStorage.removeItem('takeone_carreira_' + id); } catch {} recado('Conta apagada.'); dispatchEvent(new Event('conta')); }
   };
   $('login').addEventListener('close', () => { recado(''); certeza = false; $('apagar').textContent = 'Apagar minha conta'; });
 

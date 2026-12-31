@@ -44,6 +44,7 @@ $('ficha').onsubmit = async e => {
   if (!nome) { $('nome').value = ''; return $('nome').reportValidity(); }
   const c = { nome, personagem, inicio: new Date().toISOString() };
   try { localStorage.setItem('takeone_carreira_' + dono.uid, JSON.stringify(c)); localStorage.setItem('takeone_ultima', dono.uid); } catch { return escrever('Não deu para salvar', 'Seu navegador está bloqueando os dados deste site. Libere e tente de novo.'); }
+  if (anterior?.jogo?.publico) import('./mural.js').then(M => M.apagarTudo(null)).catch(e => console.warn('mural', e)); // carreira nova: os posts da antiga saem do mural
   ocupado = true; deitar(); document.activeElement?.blur(); tela.classList.add('bate'); await espera(480); await jogar(c); tela.hidden = true; tela.classList.remove('aberto', 'bate'); ocupado = false;
 };
 

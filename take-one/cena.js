@@ -302,14 +302,14 @@ export async function criarCena(T, r, carregarCeu) {
 
   // ---------- mar ----------
   const mar = new THREE.Mesh(new THREE.PlaneGeometry(16000, 16000, 1, 1).rotateX(-PI / 2), new THREE.ShaderMaterial({
-    transparent: true, uniforms: { ...H, tempo, ondas: { value: T.mar_n }, ruido: { value: T.ruido } },
+    transparent: true, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -4, uniforms: { ...H, tempo, ondas: { value: T.mar_n }, ruido: { value: T.ruido } },
     vertexShader: 'varying vec3 w; void main(){ vec4 p=modelMatrix*vec4(position,1.); w=p.xyz; gl_Position=projectionMatrix*viewMatrix*p; }',
     fragmentShader: GLSL + NEVOA + /* glsl */`
     varying vec3 w; uniform vec3 uBrilho; uniform float tempo, uAgua; uniform sampler2D ondas, ruido;
     vec2 n(vec2 p, float e, vec2 v){ return texture2D(ondas, p/e+v*tempo).xy*2.-1.; }
     float g1; float lingua(float t){ return 1.2+2.6*sin(t*.38+w.z*.017+g1*9.)+1.7*sin(w.z*.061-t*.21+g1*14.)+.8*sin(w.z*.17+t*.3); } // até onde a água sobe na areia
     void main(){
-      if (w.y < -.001) discard; // parte do espraio debaixo do mar
+      if (w.y < -.004) discard; // parte do espraio debaixo do mar
       vec3 V=w-cameraPosition; float dist=length(V); V/=dist;
       float dz = w.z<0. ? ${(-2 * K).toFixed(6)}*w.z : 0.;
       float s = 8. - (w.x + ${K.toFixed(6)}*min(w.z,0.)*min(w.z,0.))/sqrt(1.+dz*dz); // metros mar adentro
@@ -356,7 +356,7 @@ export async function criarCena(T, r, carregarCeu) {
     }` }));
   mar.renderOrder = 1; mar.frustumCulled = false; cena.add(mar);
   // o plano do mar corta a areia em linha reta; o espraio repete a malha da areia e deixa a água subir por ela
-  faixa([[6, -.15], [11, .2], [16, .5]], Z0, Z1, 12, 9, Object.assign(mar.material.clone(), { uniforms: mar.material.uniforms, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })).renderOrder = 1;
+  faixa([[6, -.15], [11, .2], [16, .5]], Z0, Z1, 12, 9, Object.assign(mar.material.clone(), { uniforms: mar.material.uniforms, polygonOffsetFactor: -2, polygonOffsetUnits: -8 })).renderOrder = 1;
 
   const bando = criarBando(tempo, dobra); add(bando.malha, 0); animar.push(bando.passo);
 
@@ -388,7 +388,7 @@ export async function criarCena(T, r, carregarCeu) {
   function transicao(dt) {
     if (k >= 1) return; k = min(1, k + dt / mudar.seg); const e = suave(0, 1, k), a = HORAS[hora], p = {};
     for (const c in a) p[c] = Array.isArray(a[c]) ? a[c].map((v, i) => de[c][i] + (v - de[c][i]) * e) : de[c] + (a[c] - de[c]) * e;
-    H.uMix.value = e; aplicar(p); if (k - passoAmb > .12) { passoAmb = k; ambiente(); } if (k === 1) terminar();
+    H.uMix.value = e; aplicar(p); if (k - passoAmb > .03) { passoAmb = k; ambiente(); } if (k === 1) terminar();
   }
   cena.userData = { frota,
     chao: x => areiaY(x) - .02,

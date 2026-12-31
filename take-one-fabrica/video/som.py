@@ -1,6 +1,6 @@
 import numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,fftconvolve
-SR=48000;D=35.6;N=int(SR*D);r=np.random.default_rng(4);t=np.arange(N)/SR
+SR=48000;D=39.0;N=int(SR*D);r=np.random.default_rng(4);t=np.arange(N)/SR
 bp=lambda x,a,b:sosfilt(butter(2,[a,b],'band',fs=SR,output='sos'),x); lp=lambda x,a:sosfilt(butter(2,a,fs=SR,output='sos'),x)
 def rev(x,s=2.2,m=.3):
     n=int(SR*s);o=[]
@@ -20,13 +20,13 @@ mar/=np.abs(mar).max()
 def grito(f0,d):
     n=int(SR*d);u=np.arange(n)/n; f=f0*(1+.22*np.sin(np.pi*np.minimum(1,u*2.2)))*(1-.24*u); ph=2*np.pi*np.cumsum(f*(1+.012*np.sin(2*np.pi*38*u*d)))/SR; x=sum(np.sin(h*ph)*np.exp(-((h*f0-2600)/1700)**2)*(1 if h>1 else .5) for h in range(1,8)); return x*np.minimum(1,u*14)*(1-u)**.8+bp(r.normal(size=n),1800,5000)*.05*(1-u)
 av=np.zeros((N,2))
-for q,f0,n,g,p in [(.25,880,3,1,.4),(4.3,960,2,.35,.8),(7.0,820,3,.6,.25),(26.3,900,3,.55,.6),(33.6,860,4,.7,.45)]:
+for q,f0,n,g,p in [(.25,880,3,1,.4),(4.3,960,2,.35,.8),(7.0,820,3,.6,.25),(26.3,900,3,.55,.6),(37.2,860,4,.7,.45)]:
     for i in range(n):
         x=grito(f0*r.uniform(.96,1.05),r.uniform(.22,.34))*g*(1-.13*i); s=int((q+i*.42)*SR); x=x[:max(0,N-s)]; av[s:s+len(x)]+=x[:,None]*np.array([1-p,p])
 av=rev(av,1.6,.45); av/=np.abs(av).max()
 # música: acordes suaves e sininhos, original
 H=lambda m:440*2**((m-69)/12)
-mus=np.zeros((N,2)); P=8.9
+mus=np.zeros((N,2)); P=9.75
 for i,ac in enumerate([[50,57,62,66,69],[47,54,62,66,71],[43,55,59,62,66],[45,57,61,64,71]]):
     s=int(i*P*SR); L=min(N-s,int((P+2.5)*SR)); k=np.arange(L)/SR; env=np.minimum(1,k/2.2)*np.minimum(1,np.maximum(0,(P+2.5-k)/2.5))
     for m in ac:

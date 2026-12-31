@@ -1,13 +1,18 @@
-import json,subprocess,numpy as np,soundfile as sf
-import voz
-F=[("Esse pássaro não existe.",.35),("Essa praia também não.",.45),("Tudo o que você está vendo é um jogo.",.2),("Feito aqui no Brasil.",.55),
-("Repara na luz.",.3),("O sol vai descendo, as janelas vão acendendo, e a cidade inteira muda de cor.",.6),
-("E você não está aqui a passeio.",.2),("Você é um videomêiquer.",.4),("Começa só com um celular na mão.",.2),("E cada prédio desses pode ser o seu próximo trabalho.",.6),
-("O nome é Têique Uan: Vida de Videomêiquer.",.55),("Ainda não dá pra jogar.",.35),("Mas quem chegou agora, chegou no começo.",1.6)]
-v=voz.mix(voz.OPC['a']); out=[np.zeros(int(24000*.15),np.float32)]; t=.15; ini=[]
-for f,p in F:
-    a,sr=voz.k.create(f,voice=v,speed=.93,lang='pt-br'); e=np.where(np.abs(a)>.01)[0]; a=a[max(0,e[0]-600):e[-1]+2400]
-    ini.append([round(t,3),round(t+len(a)/sr,3),f]); out+=[a,np.zeros(int(sr*p),np.float32)]; t+=len(a)/sr+int(sr*p)/sr
-sf.write('cru.wav',np.concatenate(out),24000)
-subprocess.run(['ffmpeg','-y','-v','error','-i','cru.wav','-af','aresample=48000,rubberband=pitch=1.07:formant=preserved,highpass=f=90,equalizer=f=240:t=q:w=1:g=1.5,equalizer=f=9000:t=q:w=1:g=2,deesser=i=0.35,acompressor=threshold=0.1:ratio=2.5:attack=8:release=140:makeup=1.8,aecho=0.9:0.4:38|61:0.10|0.06','-ac','1','voz.wav'],check=True)
-json.dump(ini,open('tempos.json','w'),ensure_ascii=False); print(t); [print(*i) for i in ini]
+# encaixa cada frase num tempo fixo do vídeo; se passar do espaço, acelera só ela
+import sys,json,numpy as np
+from suave import *
+F=[(.15,2.0,"Esse pássaro não existe.",["Esse pássaro","não existe."]),(2.15,3.95,"Essa praia também não.",["Essa praia","também não."]),(4.2,6.5,"Tudo o que você está vendo é um jogo.",["Tudo o que você","está vendo","é um jogo."]),(6.7,8.45,"Feito aqui no Brasil.",["Feito aqui","no Brasil."]),
+(8.75,10.1,"Repara na luz.",["Repara na luz."]),(10.25,15.6,"O sol vai descendo, as janelas vão acendendo, e a cidade inteira muda de cor.",["O sol vai descendo,","as janelas","vão acendendo,","e a cidade inteira","muda de cor."]),
+(15.95,17.95,"E você não está aqui a passeio.",["E você não está","aqui a passeio."]),(18.1,19.75,"Você é um videomêiker.",["Você é um","videomaker."]),(19.95,22.1,"Começa só com um celular na mão.",["Começa só com","um celular na mão."]),(22.25,25.95,"E cada prédio desses pode ser o seu próximo trabalho.",["E cada prédio desses","pode ser o seu","próximo trabalho."]),
+(26.3,29.4,"O nome é Teique Uan: Vida de Videomêiker.",[]),(29.75,32.5,"Um desenvolvedor só está criando tudo isso.",["Um desenvolvedor só","está criando","tudo isso."]),(32.65,34.4,"Ainda está em fase alfa.",["Ainda está","em fase alfa."]),(34.55,35.9,"E lança em breve.",["E lança em breve."]),(36.1,38.7,"Quem chegou agora, chegou no começo.",["Quem chegou agora,","chegou no começo."])]
+v=mistura(VOZES[sys.argv[1]]); SR=t.sample_rate; tr=np.zeros(int(39*SR),np.float32); L=[]
+for a,b,x,leg in F:
+    vel=.93
+    for _ in range(4):
+        w,_s=fala(x,v,vel); e=np.where(np.abs(w)>.012)[0]; w=w[max(0,e[0]-int(.02*SR)):e[-1]+int(.08*SR)]; d=len(w)/SR
+        if d<=b-a: break
+        vel*=d/(b-a)*1.02
+    i=int(a*SR); w=w[:len(tr)-i]; tr[i:i+len(w)]+=w; print(round(a,2),round(a+d,2),'limite',b,'vel',round(vel,2),x)
+    n=sum(map(len,leg)) or 1; q=a
+    for k,l in enumerate(leg): z=d*len(l)/n; L.append([round(q-.03,3),round(q+z+(.25 if k==len(leg)-1 else -.03),3),l]); q+=z
+acaba(tr,SR,'voz.wav'); json.dump(L,open('../legendas.json','w'),ensure_ascii=False)

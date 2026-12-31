@@ -996,10 +996,10 @@
       "video": "videos/teo3d/tou-no-bailao.mp4",
       "capa": "videos/teo3d/tou-no-bailao-capa.jpg",
       "legenda": "Minha vó ligou perguntando onde eu tava… 🦵\nFalei: no bailão, batendo coxa. Ela veio me buscar. E ficou. 🎆\nQual vó da sua família ia dançar assim? 👇\n\n#batecoxa #humor #animacao3d #vovó #anonovo",
-      "duracao": 32.7,
+      "duracao": 30.9,
       "composicao": "Bailao (src/eps/Bailao.tsx) + ep_bailao/som.py",
       "producao": "Feito no chat com o dono na noite de 30/12 (pedido: \"o vídeo do Téo de amanhã seja outro meme\", o do bailão batendo coxa). Substitui a história da fila neste dia; a fila continua na sexta. NÃO refazer.",
-      "musica": "batida original sintetizada (sem o áudio da música do meme); exceção ao piano por ser comédia de dança",
+      "musica": "música do meme (\"Bate Coxa\", Pedro Sampaio), tirada do vídeo que o dono enviou, a pedido dele (31/12). Se alguma rede silenciar ou bloquear: NÃO trocar a música nem repostar; só avisar o dono com destaque",
       "qc": {
         "imagem": "1080x1920, 30 fps; folha do vídeo inteiro conferida; 0 quadros piscando",
         "vozes": "Piper, conferidas com whisper; \"bailão\" soa perto de \"balão\"",

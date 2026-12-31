@@ -1,8 +1,8 @@
-# "Tô no bailão, vó" (Téo 3D curto): vozes (Piper) + batida ORIGINAL sintetizada aqui (nenhum áudio de terceiros).
-# uso: python3 som.py -> out/bailao_mix.wav e src/eps/bailao_timing.json
+# "Tô no bailão, vó" (Téo 3D curto): vozes (Piper) + música do meme tirada do vídeo que o dono enviou (pedido dele, 31/12). Sem --ref, usa a batida original sintetizada.
+# uso: python3 som.py [--ref=<video.mp4>] [--reusa] -> out/bailao_mix.wav e src/eps/bailao_timing.json
 import sys, subprocess, json, os, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt
-D = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(D, '..'); SR = 48000; SEM = '--sem-batida' in sys.argv   # reusa as vozes de wav/ e tira a música, para pôr o som oficial no app
+D = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(D, '..'); SR = 48000; REF = next((a[6:] for a in sys.argv if a.startswith('--ref=')), None); REUSA = '--reusa' in sys.argv; SEM = '--sem-batida' in sys.argv   # reusa as vozes de wav/ e tira a música, para pôr o som oficial no app
 ZE = 'asetrate=22050*1.1,aresample=22050,atempo=0.92,vibrato=f=5:d=0.1'; MA = 'asetrate=22050*1.07,aresample=22050,atempo=1.0'
 TEL = 'highpass=f=300,lowpass=f=3800'
 F = dict(v1=('ze', 'Téo! Já é quase meia-noite! Onde é que você tá?', .98), t1=('teo', 'Eu tô no bailão, vó.', 1.08), t2=('teo', 'Batendo cocha!', 1.2),   # "cocha": o Piper fala "coxe" com x
@@ -13,12 +13,13 @@ from faster_whisper import WhisperModel
 wm = WhisperModel('small', compute_type='int8')
 for k, (q, txt, ls) in F.items():
     raw, out = f'{D}/wav/{k}_r.wav', f'{D}/wav/{k}.wav'
-    if not SEM: subprocess.run(['python3', '-m', 'piper', '-m', f'{R}/voz/pt_BR-faber-medium.onnx', '--length-scale', str(ls), '-f', raw], input=txt.encode(), check=True, capture_output=True)
+    if not (SEM or REUSA): subprocess.run(['python3', '-m', 'piper', '-m', f'{R}/voz/pt_BR-faber-medium.onnx', '--length-scale', str(ls), '-f', raw], input=txt.encode(), check=True, capture_output=True)
     fx = {'ze': ZE + ',', 'mae': MA + ',' + TEL + ',', 'teo': ''}[q]
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-af', fx + TRIM + ',loudnorm=I=-16:TP=-2', '-ac', '1', '-ar', str(SR), out], check=True)
     v[k] = sf.read(out)[0]; d[k] = len(v[k]) / SR
-BPM = 132; BT = 60 / BPM; fr = lambda x: round(x * 30) / 30
-NB0, NB1, NB2 = 8, 10, 22
+BT = .70655 / 2; X0 = 12.93          # meia batida da música do meme; X0: entrada da batida na referência (compasso = 8 BT)
+fr = lambda x: round(x * 30) / 30
+NB0, NB1, NB2 = 10, 12, 24
 R0 = fr(NB0 * BT); s = dict(v1=R0 + .62);          # abre dançando (0,0 s); R0: o telefone toca
 s['t1'] = s['v1'] + d['v1'] + .22; s['t2'] = s['t1'] + d['t1'] + .42
 D1 = fr(s['t2'] + d['t2'] + .12); Q = fr(D1 + NB1 * BT)          # Q: a música para
@@ -70,7 +71,12 @@ def batida(t0, nb, forte):
         for b in range(nb): p(lead(nt([62, 62, 60, 58][(b // 2) % 4]), .16), b + .5, .1, .5)
     m = int(nb * BT * SR); f = 400; B[m - f:m] *= np.linspace(1, 0, f)[:, None]; B[m:] = 0
     return np.tanh(B * 1.25) * .8
-m0, m1, m2 = batida(0, NB0, True), batida(D1, NB1, False), batida(D2, NB2, True)
+if REF:
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', REF, '-ac', '2', '-ar', str(SR), f'{D}/wav/ref.wav'], check=True); X = sf.read(f'{D}/wav/ref.wav')[0]
+    def trecho(b0, nb):
+        a = int((X0 + b0 * BT) * SR); x = X[a:a + int(nb * BT * SR)].copy(); f = 240; x[:f] *= np.linspace(0, 1, f)[:, None]; x[-f:] *= np.linspace(1, 0, f)[:, None]; return x / np.sqrt((x ** 2).mean()) * .24
+    m0, m1, m2 = trecho(8, NB0), trecho(0, NB1), trecho(0, NB2)
+else: m0, m1, m2 = batida(0, NB0, True), batida(D1, NB1, False), batida(D2, NB2, True)
 put(m0[:int(R0 * SR)], 0, 1.0); put(m1, D1, .95); put(m2, D2, 1.1)
 if SEM: L[:] = 0; m1 = m1 * 0; m2 = m2 * 0
 # baile abafado ao fundo enquanto o Téo está ao telefone, e o fim do baile ao fundo da ligação da mãe
@@ -79,7 +85,7 @@ ab2 = np.stack([flt(m2[:, c], 380) for c in (0, 1)], 1)[:int((END - E2) * SR)]; 
 for k in v: put(v[k], s[k], db(2.5 if k != 'm1' else 3))
 # ---- efeitos ----
 def boom(s=1.1): t = tt(s); return np.sin(2 * np.pi * (38 * t + 9 * (1 - np.exp(-t * 14)))) * np.exp(-t * 4) + .35 * flt(n(s), 60, 900) * np.exp(-t * 6)
-put(boom(), 0, .3); put(boom(), D1, .4); put(boom(), D2, .55)
+put(boom(), D1, .16); put(boom(), D2, .28)
 def risca(): t = tt(.42); return flt(n(.42), 500, 5000) * np.abs(np.sin(2 * np.pi * (9 * t - 6 * t * t))) * np.exp(-t * 3)   # agulha do disco
 put(risca(), Q - .02, .5)
 def grilo(): t = tt(.12); return np.sin(2 * np.pi * 4300 * t) * (np.sin(2 * np.pi * 38 * t) > 0) * np.hanning(len(t))
@@ -89,7 +95,7 @@ for a in (.55, .92, 1.29): put(pant(), Q + a, .3)
 put(flt(n(.25), 900, 6000) * np.hanning(int(.25 * SR)), D2 - .34, .2)
 def toque(): t = tt(.36); return (np.sin(2 * np.pi * 1180 * t) + np.sin(2 * np.pi * 1480 * t)) * (np.sin(2 * np.pi * 22 * t) > -.2) * np.hanning(len(t)) ** .3
 put(toque(), E2 + .16, .11); put(toque(), R0 + .03, .16); put(risca(), R0 - .02, .22)
-for b in range(12, NB2, 2): put(boom(.8), D2 + b * BT, .3)
+for b in range(12, NB2, 4): put(boom(.8), D2 + b * BT, .14)
 put(boom(1.2), END - .72, .75)
 def fogo(): t = tt(1.0); return flt(n(1.0), 90, 2600) * np.exp(-t * 7) + .5 * flt(n(1.0), 3000, 9000) * np.exp(-t * 5) * (rng.random(len(t)) > .93)
 for i in range(17): put(fogo(), FG + i * .37 + rng.random() * .12, .22 if FG + i * .37 < E2 else .07, rng.uniform(-.7, .7))

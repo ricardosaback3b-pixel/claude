@@ -1,4 +1,4 @@
-// "Tô no bailão, vó" (31/12/2026, pedido do dono: meme do "bailão batendo coxa"). História e batida originais.
+// "Tô no bailão, vó" (31/12/2026, pedido do dono: meme do "bailão batendo coxa"). História original; música do meme no vídeo que o dono enviou. BT = meia batida: gente bate coxa em cada BT, gigantes (prédios, vó) a cada 2.
 // Abre dancando → a vó liga → "tô no bailão" → a vó aparece → danca e cresce até virar gigante → a mãe liga (emenda no começo).
 import React from "react";
 import * as THREE from "three";
@@ -21,7 +21,7 @@ const C: React.FC<CP & { look: R6Look }> = (p) => <CharR6 lamp={false} flatSkin 
 /** b = tempo em batidas. Coxas batem no inteiro; braços trocam a cada 2 batidas. */
 const passo = (b: number, forca = 1, estilo = 0) => {
   const f = ((b % 1) + 1) % 1, c = Math.floor(b), ab = Math.pow(Math.sin(PI * f), 0.55);
-  const m = (((Math.floor(c / 2) + estilo) % 3) + 3) % 3, sw = Math.sin(PI * b);
+  const m = (((Math.floor(c / 4) + estilo) % 3) + 3) % 3, sw = Math.sin(PI * b / 2);
   const o = { coxa: 0.02 + 0.92 * forca * ab, headTilt: 0.05 + 0.2 * (1 - ab), armR: 0, armL: 0, armOut: 0, rotY: sw * 0.16 * forca };
   if (m === 0) return { ...o, armR: -2.95, armL: -2.95, armOut: -0.16 + 0.3 * ab };            // mãos lá em cima
   if (m === 1) return { ...o, armR: -0.75, armL: -0.75, armOut: 0.1 + 0.3 * ab };               // mãos no joelho
@@ -56,11 +56,11 @@ const POSG: V3[] = [[-2.9, 0, -0.9], [2.9, 0, -0.8], [-4.6, 0, -2.6], [4.7, 0, -
 const PREDS: { p: V3; w: number; h: number; c: string }[] = [{ p: [-9.5, 0, -15], w: 5.2, h: 8.5, c: "#e8705a" }, { p: [-2.6, 0, -18], w: 5.6, h: 12, c: "#4ab0d8" }, { p: [4.4, 0, -17], w: 5.0, h: 9.5, c: "#f0a83a" }, { p: [11, 0, -15], w: 5.4, h: 11, c: "#8a6ad8" }, { p: [-17, 0, -17], w: 5.6, h: 11, c: "#4fb86a" }, { p: [18.5, 0, -18], w: 5.4, h: 8.5, c: "#e85a8a" }];
 /** b = batida (null = parado) */
 const Rua: React.FC<{ t: number; b: number | null; gente?: boolean; caixas?: boolean; abre?: number; faixa?: boolean; olha?: boolean }> = ({ t, b, gente = true, caixas = true, abre = 0, faixa = true, olha }) => {
-  const bb = b ?? 0, k = b === null ? 0 : Math.pow(1 - (((bb % 1) + 1) % 1), 3), on = b !== null, ci = Math.floor(bb);
+  const bb = b ?? 0, k = b === null ? 0 : kick(bb), on = b !== null, ci = Math.floor(bb / 2);
   return <group>
     <B s={[260, 0.2, 260]} p={[0, -0.1, -40]} c="#3c3a58" cast={false} />
     {Array.from({ length: 35 }, (_, i) => { const x = i % 7, z = Math.floor(i / 7), c = COR[(x + z * 2 + ci + 50) % 5]; return <mesh key={i} position={[-6 + x * 2, 0.02, -5 + z * 2]} rotation={[-PI / 2, 0, 0]} receiveShadow><planeGeometry args={[1.9, 1.9]} /><meshStandardMaterial color={on ? c : "#5a5878"} emissive={on ? c : "#000"} emissiveIntensity={on ? 0.25 + 0.55 * k : 0} roughness={0.5} /></mesh>; })}
-    {PREDS.map((o, i) => <Pred key={i} {...o} b={bb + (i % 2) * 0.5} danca={on} />)}
+    {PREDS.map((o, i) => <Pred key={i} {...o} b={bb / 2} danca={on} />)}
     {caixas && [-1, 1].map((s) => <Caixa key={s} p={[s * 5.6, 0, -6.4]} rotY={-s * 0.25} k={k} />)}
     {faixa && <><Label p={[0, 6.9, -6.2]} txt="BAILÃO DA VIRADA" bg="#ff2a7a" fg="#fff" s={[8.2, 1.5]} glow /><B s={[8.5, 1.8, 0.12]} p={[0, 6.9, -6.3]} c="#ffd400" e="#ffd400" ei={0.6} />{[-4, 4].map((x) => <Cyl key={x} p={[x, 3.4, -6.35]} r={0.09} h={6.8} c="#c8ccd8" />)}</>}
     {[-3.4, 2.2].map((z, j) => Array.from({ length: 17 }, (_, i) => { const u = i / 16, x = -9 + 18 * u, y = 8.6 - Math.sin(PI * u) * 1.5; return <mesh key={j + "-" + i} position={[x, y, z - 4]}><sphereGeometry args={[0.16, 10, 8]} /><meshBasicMaterial color={on ? COR[(i + ci + 50) % 5] : "#ffe8b0"} toneMapped={false} /></mesh>; }))}
@@ -92,13 +92,13 @@ const Poeira: React.FC<{ b: number; n?: number; r?: number; p?: V3; s?: number }
 type Shot = { sky: string; fog: [number, number]; cam: Cam; node: React.ReactNode; flash?: number };
 const NOITE = { sky: CEU, fog: [50, 170] as [number, number] };
 const say = (t: number, k: keyof typeof S) => (t > S[k] && t < S[k] + D[k] ? 0.4 + 0.35 * Math.sin((t - S[k]) * 26) : 0);
-const kick = (b: number) => Math.pow(1 - (((b % 1) + 1) % 1), 3);
+const kick = (b: number) => Math.pow(1 - (((b / 2 % 1) + 1) % 1), 3);
 const zoomB = (c: Cam, b: number, a = 0.9): Cam => ({ ...c, fov: c.fov - a * kick(b) });
 const shotAt = (t: number): Shot => {
   // --- 1. abre dancando (0,0 s) ---
-  if (t < R0) { const b = t / BT + 0.5;
-    if (b < 4.5) return { ...NOITE, cam: zoomB(glide(t, 1.9, [0, 1.7, 8.6], [0.3, 2.6, 11.5], [0, 2.9, 0], [0, 4.2, -2], 58), b, 1.6), node: <><LuzN k={kick(b)} /><Ceu /><Rua t={t} b={b} /><Dan look={TEO_R6} pos={[0, 0, 1]} b={b} estilo={2} /><Poeira b={b} p={[0, 0.06, 1]} /></> };
-    return { ...NOITE, cam: zoomB(glide(t - 4 * BT, 1.9, [3.0, 1.2, 9.6], [2.0, 1.2, 8.8], [0.7, 2.6, 1], [0.7, 2.7, 1], 56, 0.05), b, 1.6), node: <><LuzN k={kick(b)} /><Ceu /><Rua t={t} b={b} /><Dan look={TEO_R6} pos={[-0.6, 0, 1]} b={b} estilo={1} rotY={0.15} /><Pincher p={[2.0, 0, 1.8]} b={b} rotY={0.2} s={0.95} /><Poeira b={b} p={[0, 0.06, 1]} /></> }; }
+  if (t < R0) { const b = t / BT;
+    if (b < 5) return { ...NOITE, cam: zoomB(glide(t, 1.9, [0, 1.7, 8.6], [0.3, 2.6, 11.5], [0, 2.9, 0], [0, 4.2, -2], 58), b, 1.6), node: <><LuzN k={kick(b)} /><Ceu /><Rua t={t} b={b} /><Dan look={TEO_R6} pos={[0, 0, 1]} b={b} estilo={2} /><Poeira b={b} p={[0, 0.06, 1]} /></> };
+    return { ...NOITE, cam: zoomB(glide(t - 5 * BT, 1.8, [3.0, 1.2, 9.6], [2.0, 1.2, 8.8], [0.7, 2.6, 1], [0.7, 2.7, 1], 56, 0.05), b, 1.6), node: <><LuzN k={kick(b)} /><Ceu /><Rua t={t} b={b} /><Dan look={TEO_R6} pos={[-0.6, 0, 1]} b={b} estilo={1} rotY={0.15} /><Pincher p={[2.0, 0, 1.8]} b={b} rotY={0.2} s={0.95} /><Poeira b={b} p={[0, 0.06, 1]} /></> }; }
   // --- 2. o telefone toca ---
   if (t < S.v1 - 0.1) { const lt = t - R0; return { ...NOITE, cam: glide(lt, 0.6, [0.6, 3.2, 10.4], [0.4, 3.2, 9.4], [0.1, 2.75, 1], [0.1, 2.75, 1], 44), node: <><LuzN /><Ceu /><Rua t={t} b={null} /><C look={TEO_R6} pos={[0, 0, 1]} idle={t} expr="shocked" armR={-1.35} armL={-0.1} headTilt={0.12} /><Cel p={[1.02, 3.32, 2.42]} r={[-0.12, -0.2, -0.06]} s={1.15} t={t} vib /></> }; }
   if (t < S.t1 - 0.12) { const lt = t - S.v1, dd = S.t1 - S.v1, m = say(t, "v1"), meio = S.v1 + 1.28; // a vó, brava
@@ -108,9 +108,9 @@ const shotAt = (t: number): Shot => {
   if (t < D1) { const lt = t - S.t2; return { ...NOITE, cam: glide(lt, D1 - S.t2, [0.15, 3.3, 7.0], [0.0, 3.3, 5.6], [0, 3.0, 1], [0, 3.1, 1], 42), node: <><LuzN /><Ceu /><Rua t={t} b={null} /><C look={TEO_R6} pos={[0, 0, 1]} idle={t} expr={lt > D.t2 * 0.9 ? "smug" : "neutral"} mouth={say(t, "t2")} headTilt={0.03} /></> }; }
   // --- 3. refrão: tudo danca ---
   if (t < Q) { const b = (t - D1) / BT, fl = Math.max(0, 1 - (t - D1) / 0.16) * 0.85;
-    if (b < 3) return { ...NOITE, cam: zoomB(glide(t - D1, 1.4, [0, 0.7, 6.6], [0, 1.1, 8.0], [0, 2.35, 1], [0, 2.75, 1], 56), b, 2.2), node: <><LuzN k={kick(b)} /><Ceu /><Rua t={t} b={b} gente={false} caixas /><Dan look={TEO_R6} pos={[0, 0, 1]} b={b} estilo={1} expr="smug" /><Poeira b={b} p={[0, 0.06, 1]} r={4} /></>, flash: fl };
-    if (b < 6) { const lt = t - D1 - 3 * BT; return { ...NOITE, cam: zoomB(glide(lt, 1.4, [-2.6, 1.9, 11.2], [-1.2, 2.1, 10.4], [0.1, 3.0, 0], [0, 3.1, 0], 54, -0.05), b, 1.8), node: <><LuzN k={kick(b)} /><Ceu /><Rua t={t} b={b} /><Dan look={TEO_R6} pos={[-1.2, 0, 1.6]} b={b} estilo={0} rotY={-0.1} /><Pincher p={[1.35, 0, 2.6]} b={b} rotY={-0.25} s={1.05} /></> }; }
-    const lt = t - D1 - 6 * BT; return { ...NOITE, cam: zoomB(glide(lt, 1.9, [0, 3.0, 7], [0, 3.6, 10.5], [0.8, 7.2, -17], [0.8, 7.2, -17], 62), b, 2.0), node: <><LuzN k={kick(b)} at={[0, 0, -12]} span={30} /><Ceu /><Rua t={t} b={b} faixa={false} caixas={false} gente={false} /><Dan look={TEO_R6} pos={[-1.7, 0, 0]} b={b} estilo={2} /><Pincher p={[1.7, 0, 0.4]} b={b} s={1.0} /></> }; }
+    if (b < 4) return { ...NOITE, cam: zoomB(glide(t - D1, 1.4, [0, 0.7, 6.6], [0, 1.1, 8.0], [0, 2.35, 1], [0, 2.75, 1], 56), b, 2.2), node: <><LuzN k={kick(b)} /><Ceu /><Rua t={t} b={b} gente={false} caixas /><Dan look={TEO_R6} pos={[0, 0, 1]} b={b} estilo={1} expr="smug" /><Poeira b={b} p={[0, 0.06, 1]} r={4} /></>, flash: fl };
+    if (b < 8) { const lt = t - D1 - 4 * BT; return { ...NOITE, cam: zoomB(glide(lt, 1.4, [-2.6, 1.9, 11.2], [-1.2, 2.1, 10.4], [0.1, 3.0, 0], [0, 3.1, 0], 54, -0.05), b, 1.8), node: <><LuzN k={kick(b)} /><Ceu /><Rua t={t} b={b} /><Dan look={TEO_R6} pos={[-1.2, 0, 1.6]} b={b} estilo={0} rotY={-0.1} /><Pincher p={[1.35, 0, 2.6]} b={b} rotY={-0.25} s={1.05} /></> }; }
+    const lt = t - D1 - 8 * BT; return { ...NOITE, cam: zoomB(glide(lt, 1.9, [0, 3.0, 7], [0, 3.6, 10.5], [0.8, 7.2, -17], [0.8, 7.2, -17], 62), b, 2.0), node: <><LuzN k={kick(b)} at={[0, 0, -12]} span={30} /><Ceu /><Rua t={t} b={b} faixa={false} caixas={false} gente={false} /><Dan look={TEO_R6} pos={[-1.7, 0, 0]} b={b} estilo={2} /><Pincher p={[1.7, 0, 0.4]} b={b} s={1.0} /></> }; }
   // --- 4. a música para: a vó chegou ---
   const q = t - Q;
   if (q < 0.5) return { ...NOITE, cam: glide(q, 0.5, [0.6, 3.1, 9.6], [0.45, 3.15, 8.8], [0, 2.9, 1], [0, 2.95, 1], 46), node: <><LuzN /><Ceu /><Rua t={t} b={null} olha /><C look={TEO_R6} pos={[0, 0, 1]} idle={0} expr="shocked" armR={-2.9} armL={-2.9} coxa={0.75} /></> };
@@ -121,14 +121,14 @@ const shotAt = (t: number): Shot => {
   if (t < E2) { const b = (t - D2) / BT, lt = t - D2, fl = Math.max(0, 1 - lt / 0.18) * 0.9, vp = passo(b, 1.08, 0);
     const vo = (o: Partial<CP> & { pos: V3 }, est = 0) => { const p = passo(b, 1.08, est); return <Vo look={VOL} t={b} expr="happy" {...p} {...o} rotY={(o.rotY ?? 0) + p.rotY} />; };
     if (b < 4) return { ...NOITE, cam: zoomB(glide(lt, 1.9, [0, 0.7, 6.8], [0.2, 1.1, 8.4], [0, 2.4, 0.8], [0, 2.8, 0.8], 58), b, 2.4), node: <><LuzN k={kick(b)} /><Ceu /><Rua t={t} b={b} abre={1} gente={false} />{vo({ pos: [0, 0, 0.8] }, 1)}<Poeira b={b} p={[0, 0.06, 0.8]} r={5} /></>, flash: fl };
-    if (b < 8) { const l = lt - 4 * BT; return { ...NOITE, cam: zoomB(glide(l, 1.9, [2.6, 2.4, 13.0], [1.6, 2.6, 12.4], [0.3, 3.2, 1], [0.3, 3.4, 1], 52, 0.03), b, 2.0), node: <><LuzN k={kick(b)} /><Ceu /><Rua t={t} b={b} abre={1} gente={false} />{vo({ pos: [-1.2, 0, 0.8], scale: 1 + 0.1 * Math.floor(b - 4) }, 2)}<C look={TEO_R6} pos={[2.3, 0, 1.5]} rotY={-0.6} idle={t} expr="shocked" armR={-1.25} armL={-1.25} /><Bolsa p={[1.72, 2.05, 2.65]} r={[0, -0.5, 0]} /><Poeira b={b} p={[-1.2, 0.06, 0.8]} r={6} /></> }; }
+    if (b < 8) { const l = lt - 4 * BT; return { ...NOITE, cam: zoomB(glide(l, 1.9, [2.6, 2.4, 13.0], [1.6, 2.6, 12.4], [0.3, 3.2, 1], [0.3, 3.4, 1], 52, 0.03), b, 2.0), node: <><LuzN k={kick(b)} /><Ceu /><Rua t={t} b={b} abre={1} gente={false} />{vo({ pos: [-1.2, 0, 0.8], scale: 1 + 0.12 * Math.floor(b - 4) }, 2)}<C look={TEO_R6} pos={[2.3, 0, 1.5]} rotY={-0.6} idle={t} expr="shocked" armR={-1.25} armL={-1.25} /><Bolsa p={[1.72, 2.05, 2.65]} r={[0, -0.5, 0]} /><Poeira b={b} p={[-1.2, 0.06, 0.8]} r={6} /></> }; }
     // meia-noite: fogos e a vó gigante, crescendo em degraus na batida
-    const g = b - 8, st = Math.floor(g), sc = lerp(2.0 + st * 0.55, 2.0 + (st + 1) * 0.55, smooth(g - st, 0, 0.3)), S9 = Math.min(6.8, sc), z = -9;
+    const g = (b - 8) / 2, st = Math.floor(g), sc = lerp(2.0 + st * 0.62, 2.0 + (st + 1) * 0.62, smooth(g - st, 0, 0.3)), S9 = Math.min(6.8, sc), z = -9;
     const l = t - FG, mz = Math.max(0, 1 - l / 0.16) * 0.7;
-    const cid = <><LuzN k={kick(b)} at={[0, 6, -10]} span={34} /><directionalLight position={[6, 22, 34]} intensity={1.5} color="#ffd8f0" /><Ceu /><Fogos t={l} /><Rua t={t} b={b + 0.5} faixa={false} caixas={false} gente={false} />{vo({ pos: [0, 0, z], scale: S9 }, Math.floor(b / 4))}<Poeira b={b} p={[0, 0.15, z]} r={7 + S9 * 2} s={2} /><Puffs p={[0, 0, z + 2]} k={(((b % 2) + 2) % 2) * BT * 1.3} n={14} r={5 + S9} s={0.7 + S9 * 0.16} c={["#d8c8f0", "#f4d8e8", "#b8a8d8"]} /></>;
+    const cid = <><LuzN k={kick(b)} at={[0, 6, -10]} span={34} /><directionalLight position={[6, 22, 34]} intensity={1.5} color="#ffd8f0" /><Ceu /><Fogos t={l} /><Rua t={t} b={b} faixa={false} caixas={false} gente={false} />{(() => { const q2 = passo(b / 2, 1.08, Math.floor(b / 8)); return <Vo look={VOL} t={b} expr="happy" {...q2} pos={[0, 0, z]} scale={S9} />; })()}<Poeira b={b / 2} p={[0, 0.15, z]} r={7 + S9 * 2} s={2} /><Puffs p={[0, 0, z + 2]} k={(((b % 2) + 2) % 2) * BT * 1.3} n={14} r={5 + S9} s={0.7 + S9 * 0.16} c={["#d8c8f0", "#f4d8e8", "#b8a8d8"]} /></>;
     const pe = (c: Cam) => shk(zoomB(c, b, 1.6), t, 0.05 * kick(b) * (1 + S9 * 0.35));
-    if (b < 15) return { ...NOITE, fog: [90, 260], cam: pe(glide(l, 7 * BT, [0, 2.2, 14], [0, 2.6, 21], [0, 7, z], [0, 12.5, z], 62)), node: <>{cid}{GENTE.slice(0, 6).map((o, i) => <Dan key={i} look={o} pos={[(i < 3 ? -1 : 1) * (2.4 + (i % 3) * 1.9), 0, 1.4 - (i % 3) * 0.9]} b={b} estilo={i % 3} rotY={i < 3 ? 0.35 : -0.35} scale={0.8} />)}</>, flash: mz };
-    const l3 = t - D2 - 15 * BT; return { ...NOITE, fog: [90, 260], cam: pe(glide(l3, 7 * BT, [13, 16, 21], [6, 19, 24], [0, 11.5, z], [0, 12, z], 60, 0.04)), node: cid }; }
+    if (b < 16) return { ...NOITE, fog: [90, 260], cam: pe(glide(l, 8 * BT, [0, 2.2, 14], [0, 2.6, 21], [0, 7, z], [0, 12.5, z], 62)), node: <>{cid}{GENTE.slice(0, 6).map((o, i) => <Dan key={i} look={o} pos={[(i < 3 ? -1 : 1) * (2.4 + (i % 3) * 1.9), 0, 1.4 - (i % 3) * 0.9]} b={b} estilo={i % 3} rotY={i < 3 ? 0.35 : -0.35} scale={0.8} />)}</>, flash: mz };
+    const l3 = t - D2 - 16 * BT; return { ...NOITE, fog: [90, 260], cam: pe(glide(l3, 8 * BT, [13, 16, 21], [6, 19, 24], [0, 11.5, z], [0, 12, z], 60, 0.04)), node: cid }; }
   // --- 6. a mãe liga ---
   if (t < T.total - 0.72) { const lt = t - E2; return { ...NOITE, cam: glide(lt, 1.6, [0.6, 3.2, 10.6], [0.4, 3.25, 9.6], [0, 2.75, 1], [0, 2.75, 1], 45), node: <><LuzN /><Ceu /><Fogos t={lt + 1} z={-60} y={30} r={7} /><Rua t={t} b={null} abre={1} olha faixa={false} caixas={false} /><C look={TEO_R6} pos={[0, 0, 1]} idle={t} expr={lt < 0.6 ? "shocked" : "worried"} armR={-1.35} armL={-0.95} headTilt={0.1} /><Cel p={[1.02, 3.32, 2.42]} r={[-0.12, -0.2, -0.06]} s={1.15} quem="MÃE" t={t} vib={lt < 0.65} /><Bolsa p={[-1.08, 1.45, 1.95]} r={[0, 0.1, -0.05]} s={0.9} /></> }; }
   const lt = t - T.total + 0.72, cai = Math.min(1, (lt / 0.16) ** 2); // o chinelo gigante pisa atrás dele
@@ -144,11 +144,11 @@ const HOT = /meia-noite|bailão|coxa|bolsa|avó|tá\?/i, FIMK: Record<string, nu
 const QT: Record<string, number[]> = { v1: [1, 3, 1, 3, 2], t1: [3, 2], t2: [1, 1], v2: [2, 2, 2], v3: [1, 2, 1], m1: [1, 3, 2] };
 const GR = (Object.keys(QT) as (keyof typeof S)[]).flatMap((k) => { const ws = T.words.filter((x) => x.k === k); let i = 0; return QT[k].map((n) => { const g = ws.slice(i, i + n); i += n; return { k, s: g[0].s, w: g.map((x) => x.w).join(" ") }; }); });
 const Legenda: React.FC<{ t: number }> = ({ t }) => {
-  const b = t < R0 ? t / BT + 0.5 : t >= D1 && t < Q ? (t - D1) / BT : t >= D2 && t < E2 ? (t - D2) / BT : null;
+  const b = t < R0 ? t / BT : t >= D1 && t < Q ? (t - D1) / BT : t >= D2 && t < E2 ? (t - D2) / BT : null;
   if (b !== null) { // refrão: a palavra bate junto
     if (t >= FG && t < FG + 1.9) return <Txt c="#ffd400" s={150} y={-660} sc={0.95 + 0.12 * kick(b)}>MEIA-NOITE!</Txt>;
     if (t >= FG) return null;
-    const c = Math.floor(b) % 2; return <Txt c={c ? "#ffd400" : "#fff"} s={c ? 230 : 170} y={-660} sc={0.94 + 0.16 * kick(b)}>{c ? "COXA" : "BATENDO"}</Txt>;
+    const c = Math.floor(b / 2) % 2; return <Txt c={c ? "#ffd400" : "#fff"} s={c ? 230 : 170} y={-660} sc={0.94 + 0.16 * kick(b)}>{c ? "COXA" : "BATENDO"}</Txt>;
   }
   const w = [...GR].reverse().find((x) => t >= x.s - 0.03 && t < FIMK[x.k]); if (!w) return null;
   return <Txt c={HOT.test(w.w) ? "#ffd400" : "#fff"} s={w.w.length > 10 ? 118 : 146} y={560} sc={1 + 0.16 * (1 - smooth(t, w.s, w.s + 0.1))}>{w.w.replace(/[.,]/g, "").toUpperCase()}</Txt>;

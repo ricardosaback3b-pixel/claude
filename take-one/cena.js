@@ -11,6 +11,7 @@ import { criarBando } from './bando.js';
 
 const { sin, cos, PI, floor, min, max, abs } = Math;
 let semente = 11;
+const aparte = f => { const s = semente; semente = 4242; f(); semente = s; }; // o que foi acrescentado depois não muda o sorteio do resto da cidade
 const rnd = () => { semente = (semente * 1664525 + 1013904223) >>> 0; return semente / 4294967296; };
 const entre = (a, b) => a + rnd() * (b - a);
 const um = l => l[floor(rnd() * l.length)];
@@ -103,7 +104,7 @@ export async function criarCena(T, r, carregarCeu) {
     if (g.attributes.normal.getY(0) < 0) { g.index.array.reverse(); g.computeVertexNormals(); }
     return add(new THREE.Mesh(g, mat), 2);
   }
-  const Z0 = 330, Z1 = -1900;
+  const Z0 = 1010, Z1 = -1900;
   const molhada = [.34, .28, .22], seca = [1.14, 1.1, 1.0];
   faixa([[-30, -4], [6, -.15], [11, .2], [16, .5], [44, 1.7]], Z0, Z1, 12, 9, std({ map: T.areia, normalMap: T.areia_n, normalScale: new THREE.Vector2(1.3, 1.3), vertexColors: true, roughness: .95 }), [molhada, [.6, .54, .46], [.86, .8, .7], seca, seca]);
   for (let i = 0; i < 72000; i++) rnd(); // mantém o sorteio da cidade igual ao de antes de a rua ir para rua.js
@@ -177,6 +178,7 @@ export async function criarCena(T, r, carregarCeu) {
       pula = false;
       for (const [px, pw] of [[4.2, 1.5], [8.6, .8], [12.6, 1.8]]) { // lateral que a câmera vê
         vidro(px, y + 1.75, larg / 2 - .13, pw, 1.3, .06); bx('muro', px, y + 1.05, larg / 2 - .08, pw + .3, .1, .22, branco); bx('muro', px, y + 2.45, larg / 2 - .08, pw + .3, .1, .22, branco); bx('metal', px, y + 1.75, larg / 2 - .09, .05, 1.3, .05, esquadria);
+        bx('vidro', px, y + 1.75, -larg / 2 + .13, pw, 1.3, .06, cor(0x121a1f)); bx('muro', px, y + 1.05, -larg / 2 + .08, pw + .3, .1, .22, branco); bx('muro', px, y + 2.45, -larg / 2 + .08, pw + .3, .1, .22, branco); bx('metal', px, y + 1.75, -larg / 2 + .09, .05, 1.3, .05, esquadria);
         if (rnd() < .22) bx('muro', px + 1.5, y + .8, larg / 2 + .15, .85, .6, .45, cor(0xdcdcd6));
       }
     }
@@ -191,7 +193,7 @@ export async function criarCena(T, r, carregarCeu) {
   const folha = [];
   let z = 118, n = 0;
   while (z > -640) { const w = entre(20, 31); predio(z, w, floor(entre(9, 20)), [0, 2, 0, 1][n % 4], n === 1); z -= w + (++n % 5 ? entre(3.5, 7) : 17); }
-  const fimDetalhe = z;
+  const fimDetalhe = z; aparte(() => { let q = 300, k = 1; while (q > 146) { const w = entre(21, 29); predio(q, w, floor(entre(9, 18)), [2, 0, 1, 0][k++ % 4]); q -= w + entre(4, 7); } }); // a cidade continua do outro lado
 
   // ---------- quarteirões de trás e cidade ao longe: fachada pintada com vãos e sombra ----------
   const fachadas = [0, 1, 2, 3].map(k => {
@@ -226,6 +228,7 @@ export async function criarCena(T, r, carregarCeu) {
   }
   for (z = fimDetalhe; z > -1850;) { const w = entre(20, 32); bloco(99, z - w / 2, w, 20, floor(entre(10, 20)) * ANDAR); z -= w + entre(4, 9); }
   for (const x of [128, 158, 192, 226, 262, 300, 340]) for (z = 200; z > -1850;) { const w = entre(14, 28); if (rnd() < .9) bloco(x + entre(-4, 4), z - w / 2, w, entre(14, 21), floor(entre(5, x < 200 ? 24 : 19)) * ANDAR); z -= w + entre(4, 13); }
+  aparte(() => { for (let q = 940; q > 330;) { const w = entre(20, 32); bloco(99, q - w / 2, w, 20, floor(entre(8, 19)) * ANDAR); q -= w + entre(4, 9); } for (const x of [128, 158, 192, 226, 262, 300, 340]) for (let q = 960; q > 236;) { const w = entre(14, 28); if (rnd() < .9) bloco(x + entre(-4, 4), q - w / 2, w, entre(14, 21), floor(entre(5, x < 200 ? 22 : 18)) * ANDAR); q -= w + entre(4, 13); } });
   blocos.forEach((l, k) => add(new THREE.Mesh(mergeGeometries(l), fachadas[k])));
 
   // ---------- morros ----------
@@ -246,6 +249,12 @@ export async function criarCena(T, r, carregarCeu) {
     g.setAttribute('color', new THREE.Float32BufferAttribute(c, 3));
     add(new THREE.Mesh(g, std({ map: T.mata, color: 0x9aa090, normalMap: T.mata_n, normalScale: new THREE.Vector2(1.6, 1.6), vertexColors: true, roughness: .95 })), 0).userData.semAO = true; }
 
+  { // do outro lado, um morro fecha a enseada
+    const PICO2 = [[-90, 1290, 150, 330], [150, 1420, 260, 430], [-330, 1500, 95, 250], [520, 1300, 230, 420], [900, 900, 300, 460], [820, 300, 210, 380]], g = new THREE.PlaneGeometry(2400, 2000, 110, 92); g.rotateX(-PI / 2); g.translate(500, 0, 1000); const p = g.attributes.position, u = g.attributes.uv, c = [];
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i), q = p.getZ(i); let h = -14; for (const [px, pz, a, r] of PICO2) { const e = Math.hypot(x - px, q - pz) / r; h = max(h, -14 + (a + 14) * Math.pow(max(0, 1 - e * e * .55), 1.6) * (.75 + .5 * crista(x * .004, q * .004))); } if (x > 380) h = max(h, 4 + suave(380, 900, x) * (70 + 250 * crista(x * .0016, q * .0016))); p.setY(i, h + (h > 0 ? (fbm(x * .02, q * .02) - .5) * 14 : 0)); u.setXY(i, x / 95, q / 95); }
+    g.computeVertexNormals(); const nn = g.attributes.normal; for (let i = 0; i < p.count; i++) { const r = suave(.74, .58, nn.getY(i)) * suave(.35, .6, ru(p.getX(i) * .012, p.getZ(i) * .012)); c.push(1 + 1.5 * r, 1 + .75 * r, 1 + 1.7 * r); } g.setAttribute('color', new THREE.Float32BufferAttribute(c, 3));
+    add(new THREE.Mesh(g, std({ map: T.mata, color: 0x9aa090, normalMap: T.mata_n, normalScale: new THREE.Vector2(1.6, 1.6), vertexColors: true, roughness: .95 })), 0).userData.semAO = true; }
+
   // ---------- vegetação ----------
   const areiaY = x => x < 16 ? .5 : .5 + (x - 16) / 28 * 1.2;
   const P = await criarPlantas(tempo), planta = (n, x, y, q, s, c) => { const b = dobra(x, q); P.por(n, M.compose(V.set(b.x, y, b.z), Q.setFromAxisAngle(Y, rnd() * 6.3), E.set(s, s * entre(.92, 1.08), s)), c); }, tom = () => cor(0xffffff).multiplyScalar(entre(.85, 1.15));
@@ -256,6 +265,7 @@ export async function criarCena(T, r, carregarCeu) {
   for (z = 200; z > -900; z -= 1.7) planta('arbusto', entre(85.4, 87.2), 2.55, z, entre(.7, 1.4), tom());
   for (z = 300; z > -900; z -= 2.6) { const e = entre(.65, 1.15); planta('arbusto', entre(66.3, 67.7), 2.1 + e * .4, z, e, tom()); };
   for (const [base, x, y, zz, s] of folha) P.por('arbusto', M.compose(V.set(x, y, zz), Q.setFromAxisAngle(Y, rnd() * 6), E.set(s, s, s)).premultiply(base));
+  aparte(() => { for (let q = 312; q < 960; q += entre(12, 17)) { planta('palma', 67, 2.05, q, entre(.85, 1.25), tom()); planta('arvore', 81, 2.1, q + 5, entre(.95, 1.25), tom()); } for (let q = 306; q < 930; q += entre(26, 50)) planta('palma', entre(38, 46), 1.7, q, entre(.75, 1.15), tom()); for (let i = 0; i < 150; i++) planta('arvore', entre(110, 340), 2.5, entre(190, 960), entre(.9, 1.7), tom()); for (let q = 204; q < 420; q += 2.6) planta('arbusto', entre(85.4, 87.2), 2.55, q, entre(.7, 1.4), tom()); });
   P.fechar(add); const vista = criarVista(); animar.push(() => { if (cena.userData.cam) vista.atualiza(cena.userData.cam); }, () => P.passo(vista));
 
   // ---------- mobiliário urbano, praia ----------
@@ -272,18 +282,19 @@ export async function criarCena(T, r, carregarCeu) {
     if (rnd() < .5) { const cx = x + .8, cz = q - n * .55 - .5, gi = rnd() * 6; solto('caixa', cx, areiaY(cx), cz, 1, gi, cor(um([0x2f6fae, 0xb8352c, 0x2f7f5c, 0xf0ede4]))); solto('caixaT', cx, areiaY(cx), cz, 1, gi, cor(0xf4f1ea)); } if (rnd() < .4) solto('canga', x - 1.7, areiaY(x - 1.7), q + entre(-1.5, 1.5), 1, PI / 2 + entre(-.3, .3), cor(um(PANOS)));
     if (rnd() < .4) { const px = x + entre(-3, -1.8); povo.poe(um(PARADO), { x: px, z: q + entre(-2.4, 2.4), y: areiaY(px), giro: rnd() * 6.28, sorte: rnd() }); } };
   for (let i = 0; i < 330; i++) grupo(entre(18, 37), 200 - Math.pow(rnd(), .8) * 1150);
+  aparte(() => { for (let i = 0; i < 90; i++) grupo(entre(18, 37), 205 + rnd() * 520); });
   const trecho = (x, z, vai) => { let a = z - vai, b = z + vai; if (x > 44) for (const q of [40, -150, -310, -480, -700]) { if (z > q) a = max(a, q + 8); else b = min(b, q - 8); } return a < b ? [a, b] : [b - 1, b]; }; // ninguém atravessa o quiosque
   for (let i = 0; i < 260; i++) { // na beira da água e no calçadão as pessoas andam; na areia, conversam
     const x = um([entre(10, 14), entre(10, 38), entre(46, 51)]), z = 200 - rnd() * 1000, anda = x > 44 || x < 14 && rnd() < .6, vai = 20 + rnd() * 60; povo.poe(um(anda ? x < 44 ? ['corre', 'anda-m'] : ANDA : PARADO), { x, z, y: x > 44 ? 2.03 : x < 16 ? .1 + (x - 10) / 6 * .4 : areiaY(x), giro: rnd() * 6.28, sorte: rnd(), anda: anda && trecho(x, z, vai) }); }
   const inst = {}; Object.keys(lotes).forEach(n => inst[n] = fechar(n));
 
   // ---------- carros ----------
-  let lod = 1; const NC = 170, PERTO = 14, frota = [], modelos = await criarCarros({ textura: async (u, c) => { const t = await new THREE.TextureLoader().loadAsync(u); t.flipY = false; if (c) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; }, max: [PERTO, NC] });
+  let lod = 1; const NC = 230, PERTO = 14, frota = [], modelos = await criarCarros({ textura: async (u, c) => { const t = await new THREE.TextureLoader().loadAsync(u); t.flipY = false; if (c) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; }, max: [PERTO, NC] });
   const lotesCarro = modelos.flatMap(m => [m.perto, m.longe, m.dentro, m.vidro, ...m.rodasP, ...m.rodasLonge]); modelos.forEach(m => { for (const l of [m.perto, m.longe]) l.setColorAt(0, new THREE.Color(1, 1, 1)); add(m.perto, 3); add(m.longe, 2); add(m.dentro, 2); add(m.vidro, 0); m.vidro.userData.semAO = true; m.rodasP.forEach(r => add(r, 3)); m.rodasLonge.forEach(r => add(r, 2)); });
   const sombraCarro = add(new THREE.InstancedMesh(new THREE.PlaneGeometry(2.7, 5).rotateX(-PI / 2), new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, map: tela(64, 64, g => { const r = g.createRadialGradient(32, 32, 8, 32, 32, 32); r.addColorStop(0, 'rgba(0,0,0,.75)'); r.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = r; g.fillRect(0, 0, 64, 64); }) }), NC), 0); sombraCarro.frustumCulled = false;
   const feixe = add(new THREE.InstancedMesh(new THREE.PlaneGeometry(5, 17).rotateX(-PI / 2).translate(0, .06, -10.6), new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0, map: srgb(tela(128, 256, (g, w, h) => { const d = g.createImageData(w, h); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const t = 1 - y / h, borda = Math.min(1, t * 9) * (1 - t) ** 1.7; let v = 0; for (const c of [.36, .64]) { const q = (x / w - c - (c - .5) * t * .25) / (.05 + .15 * t); v += Math.exp(-q * q); } v *= borda * Math.min(1, x / w * 7, (1 - x / w) * 7) * .55; const k = (y * w + x) * 4; d.data[k] = 255; d.data[k + 1] = 228; d.data[k + 2] = 184; d.data[k + 3] = Math.min(255, v * 255); } g.putImageData(d, 0, 0); })) }), NC), 0); feixe.frustumCulled = false;
   const FX = [57.6, 60.8, 63.9, 70.2, 73.4, 76.5];
-  for (let i = 0; i < NC; i++) { const f = i % 6; frota.push({ x: FX[f], dir: f < 3 ? -1 : 1, v: 8 + (f % 3) * 1.6, z: 300 - (floor(i / 6) + entre(.1, .75)) * 1600 / Math.ceil(NC / 6) }); Object.assign(frota[i], { m: modelos[[0, 0, 1, 2, 1, 0, 2][i * 5 % 7]], cor: cor([0xe4e5e3, 0x0b0c0d, 0x8b9094, 0x7d0d0e, 0xe4e5e3, 0x2c3237, 0x10284a, 0x8b9094, 0xb5ab97, 0x4b5a49, 0xe4e5e3][i * 7 % 11]) }); }
+  for (let i = 0; i < NC; i++) { const f = i % 6; frota.push({ x: FX[f], dir: f < 3 ? -1 : 1, v: 8 + (f % 3) * 1.6, z: 880 - (floor(i / 6) + entre(.1, .75)) * 2180 / Math.ceil(NC / 6) }); Object.assign(frota[i], { m: modelos[[0, 0, 1, 2, 1, 0, 2][i * 5 % 7]], cor: cor([0xe4e5e3, 0x0b0c0d, 0x8b9094, 0x7d0d0e, 0xe4e5e3, 0x2c3237, 0x10284a, 0x8b9094, 0xb5ab97, 0x4b5a49, 0xe4e5e3][i * 7 % 11]) }); }
   const C = new THREE.Matrix4(), CR = new THREE.Matrix4(), RL = new THREE.Matrix4(), cq = new THREE.Quaternion(), cv = new THREE.Vector3(), ce = new THREE.Vector3(1, 1, 1), gr = new THREE.Euler(), ordem = [];
   const olho = new THREE.Vector3(); cena.onBeforeRender = (r, c, cam) => cam.isPerspectiveCamera && olho.setFromMatrixPosition(cam.matrixWorld);
   povo.fechar(add); animar.push(dt => povo.passo(dt, olho, dobra, vista));
@@ -292,9 +303,9 @@ export async function criarCena(T, r, carregarCeu) {
   animar.push(() => { if (vista.mudou) for (const { n, l } of estatico) recorta(inst[n], PRAIA.includes(n) && gente < 1 ? l.slice(0, Math.ceil(l.length * gente)) : l, vista, miudo.includes(n) ? q => (q.x - vista.pos.x) ** 2 + (q.z - vista.pos.z) ** 2 < 16900 : undefined); });
   animar.push(dt => { // os carros perto da câmera usam o modelo completo; os outros, o leve
     lotesCarro.forEach(l => l.count = 0);
-    frota.forEach((c, i) => { c.z += c.dir * c.v * dt; if (c.z < -1300) c.z += 1600; if (c.z > 300) c.z -= 1600; c.anda = (c.anda ?? i) + c.v * dt; const b = dobra(c.x, c.z); c.bx = b.x; c.bz = b.z; c.a = b.a + (c.dir > 0 ? PI : 0); c.d = (b.x - olho.x) ** 2 + (b.z - olho.z) ** 2; ordem[i] = i; });
+    frota.forEach((c, i) => { c.z += c.dir * c.v * dt; if (c.z < -1300) c.z += 2180; if (c.z > 880) c.z -= 2180; c.anda = (c.anda ?? i) + c.v * dt; const b = dobra(c.x, c.z); c.bx = b.x; c.bz = b.z; c.a = b.a + (c.dir > 0 ? PI : 0); c.d = (b.x - olho.x) ** 2 + (b.z - olho.z) ** 2; ordem[i] = i; });
     ordem.sort((a, b) => frota[a].d - frota[b].d); let k = 0;
-    for (const i of ordem) { const c = frota[i], m = c.m; if (c.d > 400 && !vista.ve(c.bx, 3, c.bz, 9) || lod < .6 && c.d > 9e4) { C.makeScale(0, 0, 0); feixe.setMatrixAt(i, C); sombraCarro.setMatrixAt(i, C); continue; } const perto = k++ < PERTO * lod && c.d < 4200 * lod, l = perto ? m.perto : m.longe, n = l.count++; C.compose(cv.set(c.bx, 1.96, c.bz), cq.setFromAxisAngle(Y, c.a), ce); l.setMatrixAt(n, C); l.setColorAt(n, c.cor); if (perto) { m.dentro.setMatrixAt(m.dentro.count++, C); m.vidro.setMatrixAt(m.vidro.count++, C); } feixe.setMatrixAt(i, C);
+    for (const i of ordem) { const c = frota[i], m = c.m; if (c.d > 400 && !vista.ve(c.bx, 3, c.bz, 9) || lod < .6 && c.d > 9e4) { C.makeScale(0, 0, 0); feixe.setMatrixAt(i, C); sombraCarro.setMatrixAt(i, C); continue; } const querP = k++ < PERTO * lod && c.d < 6400 * lod, perto = c.perto = querP === !!c.perto || c.d < 500 || !vista.ve(c.bx, 3, c.bz, 1) ? querP : k <= PERTO && !!c.perto, l = perto ? m.perto : m.longe, n = l.count++; C.compose(cv.set(c.bx, 1.96, c.bz), cq.setFromAxisAngle(Y, c.a), ce); l.setMatrixAt(n, C); l.setColorAt(n, c.cor); if (perto) { m.dentro.setMatrixAt(m.dentro.count++, C); m.vidro.setMatrixAt(m.vidro.count++, C); } feixe.setMatrixAt(i, C);
       if (perto || c.d < 1e5 * lod * lod) { const rs = perto ? m.rodasP : m.rodasLonge, g = -c.anda / m.R; for (const z of m.rodas) for (const s of [1, -1]) { RL.makeRotationFromEuler(gr.set(s * g, s > 0 ? 0 : PI, 0, 'YXZ')).setPosition(s * m.bitola, m.R, z); CR.multiplyMatrices(C, RL); rs.forEach(r => r.setMatrixAt(r.count++, CR)); } }
       C.setPosition(c.bx, 1.985, c.bz); sombraCarro.setMatrixAt(i, C); }
     for (const l of lotesCarro) { l.instanceMatrix.needsUpdate = true; if (l.instanceColor) l.instanceColor.needsUpdate = true; } sombraCarro.instanceMatrix.needsUpdate = feixe.instanceMatrix.needsUpdate = true; });

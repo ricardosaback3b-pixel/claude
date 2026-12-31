@@ -251,6 +251,7 @@ export function criarRua({ T, r, faixa, std, add, dobra, solto, Z0, Z1 }) {
   const LONGE = { posteA: 1e4, posteB: 1e4, quiosque: 700, ponto: 260, p60: 150, pPed: 150, pBici: 150, banco: 120, lixeira: 120, tampa: 70 }, lista = [];
   const poe = (n, x, y, z, giro = 0, inclina = 0) => { const b = dobra(x, z); lista.push({ n, x: b.x, z: b.z, d: (LONGE[n] || 90) ** 2, m: new THREE.Matrix4().makeRotationFromEuler(new THREE.Euler(inclina, b.a + giro, 0, 'YXZ')).setPosition(b.x, y, b.z) }); };
   const livre = z => QUIOSQUES.every(q => Math.abs(z - q) > 7);
+  for (let z = 950, k = 1; z > 320; z -= 32) { poe('posteA', 67, 2, z); poe('posteB', 51.6, 2.05, z + 14); }
   for (let z = 310, k = 0; z > -1300; z -= 32, k++) {
     poe('posteA', 67, 2, z); poe('posteB', 51.6, 2.05, z + 14); if (z < -900) continue;
     poe('lixeira', 51.45, 2.05, z + 15.6, PI); poe('bueiro', 55.4, 1.9, z - 7); poe('bueiro', 78.3, 1.9, z + 5, PI); poe('tampa', k % 2 ? 58.5 : 61.3, 1.953, z + 9 - k % 3 * 5, k); if (k % 2) poe('tampa', 72.7, 1.953, z - 3, k); if (k % 3 === 1) poe('tampa', 48.9, 2.052, z + 3, k);

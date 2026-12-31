@@ -19,18 +19,19 @@ const abrirCena = () => $('cartela').classList.remove('vista');
 
 // ---------- tutorial: diz o que fazer e marca onde ----------
 const TUTORIAL = {
-  olhar: [toque ? 'Arraste o dedo pela tela para olhar em volta.' : 'Clique e arraste para olhar em volta.', null],
-  pc: [toque ? 'Toque no quadrado para usar o computador. O botão redondo faz andar.' : 'Clique no quadrado para usar o computador. Para andar, use W A S D.', 'computador'],
+  olhar: [toque ? 'Arraste o dedo pela tela para olhar em volta.' : 'Clique na tela e mova o mouse para olhar em volta.', null],
+  pc: [toque ? 'Toque no quadrado para usar o computador. O botão redondo faz andar.' : 'Olhe para o quadrado e clique para usar o computador. Para andar, use W A S D.', 'computador'],
   loja: ['Seu sinal caiu. Volte ao computador e escolha o equipamento.', 'computador'],
   entrega: ['Seu equipamento chegou. Clique no quadrado para pegar.', 'equipamento'],
   sair: ['Tudo pronto. Saia pela porta para ir ao trabalho.', 'porta'],
   ir: ['Trabalho fechado. Saia pela porta para ir gravar.', 'porta'],
   editar: ['Agora volte ao computador para editar o vídeo.', 'computador'],
+  celular: [toque ? 'Chegou mensagem. Toque no celular, no alto da tela.' : 'Chegou mensagem. Aperte F para olhar o celular.', 'computador'],
   livre: ['', 'computador']
 };
 if (toque) TUTORIAL.entrega[0] = 'Seu equipamento chegou. Toque no quadrado para pegar.';
 function passo() {
-  const n = !j.olhou ? 'olhar' : j.v === 2 ? j.trabalhos.some(t => t.estado === 'fechado') ? 'ir' : j.guia === 'editar' ? 'editar' : 'livre' : { entrega: 'entrega', sair: 'sair', loja: 'loja' }[j.etapa] ?? 'pc'; [, alvo] = TUTORIAL[n]; $('dica-jogo').textContent = TUTORIAL[n][0];
+  const n = !j.olhou ? 'olhar' : j.v === 2 ? j.trabalhos.some(t => t.estado === 'fechado') ? 'ir' : j.guia === 'editar' ? 'editar' : j.guia === 'celular' ? 'celular' : 'livre' : { entrega: 'entrega', sair: 'sair', loja: 'loja' }[j.etapa] ?? 'pc'; [, alvo] = TUTORIAL[n]; $('dica-jogo').textContent = TUTORIAL[n][0];
   $('dica-jogo').classList.remove('entra'); $('dica-jogo').offsetWidth; $('dica-jogo').classList.add('entra');
 }
 function marcar() { // a cada quadro: o quadrado acompanha o objeto, ou vira seta na borda
@@ -53,13 +54,13 @@ const LUGARES = { imovel: ['Edifício Maré Alta', 'Fim de tarde, décimo segund
 const DICA = { imovel: 'Grave cada cômodo da lista. Ação faz o corretor andar pela rota.', orla: 'Grave a praia, o calçadão, as pessoas e o quiosque.', casamento: 'O casamento tem hora. Fique pronto para a entrada, as alianças e o beijo.' };
 let set = null;
 async function irGravar(t) {
-  if (!t) return; ocupado = true; alvo = null; noPc = true; E.fechar(); $('pc').classList.remove('ligado'); $('pc').hidden = true; $('marca').hidden = true; $('dica-jogo').textContent = ''; q.soltar(false); const [titulo, texto] = LUGARES[t.tipo], conta = k => { $('cartela-p').textContent = `${texto} Preparando: ${Math.round(k * 100)}%`; }; await cartela(titulo, texto); motor.tocar(null); motor.pausar(true); const quarto = q; let lugar, fitas = [];
+  if (!t) return; ocupado = true; alvo = null; noPc = true; E.fechar(); soltaMouse(); $('celular').hidden = true; $('pc').classList.remove('ligado'); $('pc').hidden = true; $('marca').hidden = true; $('dica-jogo').textContent = ''; q.soltar(false); const [titulo, texto] = LUGARES[t.tipo], conta = k => { $('cartela-p').textContent = `${texto} Preparando: ${Math.round(k * 100)}%`; }; await cartela(titulo, texto); motor.tocar(null); motor.pausar(true); const quarto = q; let lugar, fitas = [];
   try {
     const { gravar } = await import('./filmar.js');
     if (t.tipo === 'imovel') lugar = await (await import('./apartamento.js')).montarApartamento({ cliente: t.cliente, semente: t.id, andamento: conta });
     else if (t.tipo === 'orla') { await motor.hora('tarde'); lugar = await (await import('./calcadao.js')).montarCalcadao(conta); lugar.vivos = motor.cena.userData.povo.vivos; }
     else { const C = await import('./casamento.js'); lugar = await C.montarCasamento(); lugar.festa = await C.realizarCasamento(lugar, { semente: t.id, andamento: conta, aoMudar: i => { $('programa-t').textContent = i[2]; } }); $('programa').hidden = false; }
-    q = window.__lugar = lugar; set = gravar({ lugar, t, j, cheio: DICA[t.tipo] }); const rel = lugar.festa && setInterval(() => { $('programa-h').textContent = lugar.festa.relogio(); }, 250); motor.medir(); motor.pausar(false); await espera(900); tela.classList.add('no-set'); ocupado = false; noPc = false; abrirCena(); fitas = await set.pronto; clearInterval(rel);
+    q = window.__lugar = lugar; set = gravar({ lugar, t, j, cheio: DICA[t.tipo], ensina: !j.viuSet, aprendeu: () => { j.viuSet = true; salvar(); }, soltaMouse }); const rel = lugar.festa && setInterval(() => { $('programa-h').textContent = lugar.festa.relogio(); }, 250); motor.medir(); motor.pausar(false); await espera(900); tela.classList.add('no-set'); ocupado = false; noPc = false; abrirCena(); fitas = await set.pronto; clearInterval(rel);
   } catch (e) { console.error('gravação', e); await cartela('O lugar não abriu', 'Confira sua internet e tente de novo. O trabalho continua fechado.', [['Voltar', () => {}]]); await espera(2500); }
   set = null; ocupado = true; tela.classList.remove('no-set'); $('programa').hidden = true; if (tela.hidden) { limpaLugar(lugar); return; }
   await cartela('De volta ao quarto', fitas.length ? `${fitas.length} ${fitas.length === 1 ? 'fita' : 'fitas'} no computador.` : 'Nenhuma fita gravada. O trabalho continua aberto.'); motor.pausar(true); limpaLugar(lugar);
@@ -72,7 +73,7 @@ function limpar() { // guarda só as fitas do trabalho aberto e as que aparecem 
 async function dormir() { if (ocupado) return; ocupado = true; E.fechar(); await cartela(`Dia ${j.dia + 1}`, 'Um novo dia começa.'); const r = M.novoDia(j); salvar(); const n = j.trabalhos.filter(t => t.estado === 'nova').length; $('cartela-p').textContent = `${n} ${n === 1 ? 'proposta' : 'propostas'} no computador${r.seguidores ? ` e ${M.mil(r.seguidores)} seguidores novos` : ''}.`; atualizar(); await espera(1500); E.irPara('trabalhos'); desenharPc(); abrirCena(); ocupado = false; }
 
 // ---------- computador ----------
-function abrirPc() { valor = j.oferta + 100; $('pc').hidden = false; $('pc').offsetWidth; $('pc').classList.add('ligado'); desenharPc(); }
+function abrirPc() { soltaMouse(); valor = j.oferta + 100; $('pc').hidden = false; $('pc').offsetWidth; $('pc').classList.add('ligado'); desenharPc(); }
 async function fecharPc() {
   if (ocupado) return; ocupado = true; E.fechar(); $('pc').classList.remove('ligado'); await espera(200); $('pc').hidden = true; noPc = false; atualizar();
   passo(); await q.ir([-1.5, 1.6, -.15], j.etapa === 'entrega' ? [.7, .75, .1] : j.etapa === 'sair' ? [1.48, 1.3, 2.18] : [-2.4, 1.2, -.3], .9); q.soltar(true); ocupado = false;
@@ -117,9 +118,16 @@ function atualizar() {
   $('placar-nome').textContent = c.nome; $('placar-hora').textContent = j.v === 2 ? `Dia ${j.dia} · ${M.mil(j.seguidores)} seguidores` : `Segunda, ${j.hora}`;
   const de = mostrado ?? j.saldo, para = j.saldo, t0 = performance.now(); mostrado = para; const s = $('placar-saldo'); s.classList.toggle('sobe', para > de); // o dinheiro corre até o valor novo
   const corre = t => { const k = Math.min(1, (t - t0) / 700); s.textContent = H.reais(Math.round(de + (para - de) * k)); if (k < 1 && mostrado === para) requestAnimationFrame(corre); }; requestAnimationFrame(corre);
-  if (!q.pintar) return; if (j.v === 2) { const g = j.trabalhos.find(t => t.estado !== 'nova'), n = j.trabalhos.length; return q.pintar(g ? g.estado === 'gravado' ? 'Vídeo para editar' : 'Trabalho fechado' : n ? `${n} ${n === 1 ? 'proposta' : 'propostas'}` : 'Sem propostas', g ? g.titulo : n ? j.trabalhos[0].titulo : 'Encerre o dia'); }
+  const novas = (j.avisos ?? []).filter(a => !a.lido).length; $('ver-celular').hidden = j.v !== 2; $('ver-celular').dataset.n = novas || ''; if (!q.pintar) return; if (j.v === 2) { const g = j.trabalhos.find(t => t.estado !== 'nova'), n = j.trabalhos.length; return q.pintar(g ? g.estado === 'gravado' ? 'Vídeo para editar' : 'Trabalho fechado' : n ? `${n} ${n === 1 ? 'proposta' : 'propostas'}` : 'Sem propostas', g ? g.titulo : n ? j.trabalhos[0].titulo : 'Encerre o dia'); }
   q.pintar(j.etapa === 'loja' ? 'Trabalho fechado' : ['entrega', 'sair', 'fim'].includes(j.etapa) ? 'Hoje, 16h40' : '1 proposta nova', j.etapa === 'loja' ? 'Falta escolher o equipamento' : ['entrega', 'sair', 'fim'].includes(j.etapa) ? 'Edifício Maré Alta' : 'Apartamento de frente para o mar');
 }
+
+// ---------- celular do personagem: mensagens dos clientes e avisos ----------
+function abrirCelular() {
+  if (!j || j.v !== 2 || ocupado || noPc || set) return; soltaMouse(); q.soltar(false); if (j.guia === 'celular') { j.guia = 'proximo'; passo(); } const c = $('celular'), l = el('ul'), h = el('header'); h.append(el('strong', '', 'Mensagens'), botao('Fechar', '', fecharCelular)); (j.avisos ?? []).forEach(a => { const li = el('li', a.lido ? '' : 'novo'); li.append(el('b', '', a.de), el('span', '', `Dia ${a.dia}`), el('p', '', a.texto)); if (a.ir) li.append(botao({ trabalhos: 'Ver propostas', flagra: 'Abrir o Flagra' }[a.ir], '', () => { fecharCelular(); E.irPara(a.ir); noPc = true; abrirPc(); })); a.lido = true; l.append(li); }); if (!l.children.length) l.append(el('li', '', 'Nenhuma mensagem ainda.')); c.replaceChildren(h, l); c.hidden = false; salvar(); atualizar(); c.querySelector('button').focus({ preventScroll: true });
+}
+function fecharCelular() { $('celular').hidden = true; if (!noPc) q.soltar(true); }
+$('ver-celular').onclick = abrirCelular;
 
 // ---------- celular deitado ----------
 let cheia = false; // só sai da tela cheia se foi o jogo que entrou
@@ -148,11 +156,17 @@ export async function visitar(titulo, texto, criar, sair) { // passeio livre por
   $('dica-jogo').textContent = toque ? 'Ande com o botão redondo e arraste a tela para olhar.' : 'Ande com W A S D e arraste para olhar.'; setTimeout(() => $('dica-jogo').textContent = '', 9000);
   await espera(Math.max(300, 1800 - (performance.now() - t0))); abrirCena(); q.soltar(true);
 }
-export function parar() { levantar(); E.fechar(); if (set) { set.fim(); limpaLugar(q); } $('mapa').hidden = true; tela.classList.remove('no-set'); $('programa').hidden = true; tela.classList.remove('visita'); q?.soltar(false); abrirCena(); tela.hidden = true; }
+export function parar() { levantar(); soltaMouse(); $('celular').hidden = true; E.fechar(); if (set) { set.fim(); limpaLugar(q); } $('mapa').hidden = true; tela.classList.remove('no-set'); $('programa').hidden = true; tela.classList.remove('visita'); q?.soltar(false); abrirCena(); tela.hidden = true; }
 
 // ---------- controles ----------
 const dedos = new Map(), area = $('area');
-area.onpointerdown = e => { area.setPointerCapture(e.pointerId); dedos.set(e.pointerId, [e.clientX, e.clientY]); };
+// ---------- mouse solto: um clique prende o ponteiro e olhar não depende mais de segurar o botão ----------
+const preso = () => document.pointerLockElement === area, prende = () => { if (!toque && !tela.hidden && !noPc && $('mapa').hidden && !preso()) try { const p = area.requestPointerLock(); p?.catch?.(() => {}); } catch {} };
+export const soltaMouse = () => { if (document.pointerLockElement) document.exitPointerLock(); };
+const sensivel = () => (+localStorage.takeone_mouse || 50) / 50 * .0021;
+document.addEventListener('mousemove', e => { if (preso() && q && Math.abs(e.movementX) < 300 && Math.abs(e.movementY) < 300) q.olhar(e.movementX * sensivel(), e.movementY * sensivel()); });
+document.addEventListener('pointerlockchange', () => { tela.classList.toggle('mouse', preso()); if (!preso()) saiu = performance.now(); }); let saiu = 0;
+area.onpointerdown = e => { if (preso()) { if (e.button === 0) { if (set) set.clique(); else if (!$('marca').hidden) $('marca').click(); } return; } if (e.pointerType === 'mouse') prende(); area.setPointerCapture(e.pointerId); dedos.set(e.pointerId, [e.clientX, e.clientY]); };
 area.onpointermove = e => { const a = dedos.get(e.pointerId); if (!a || !q) return; const k = (toque ? 1.9 : 1.5) / innerHeight * (innerWidth < innerHeight ? 1.5 : 1.3); q.olhar((e.clientX - a[0]) * k, (e.clientY - a[1]) * k); a[0] = e.clientX; a[1] = e.clientY; };
 area.onpointerup = area.onpointercancel = e => dedos.delete(e.pointerId);
 const joia = $('joia'), pino = joia.firstElementChild; // botão redondo de andar, no celular
@@ -160,7 +174,7 @@ const move = e => { const r = joia.getBoundingClientRect(), R = r.width / 2; let
 const solta = () => { if (q) q.quer.x = q.quer.z = 0; pino.style.transform = ''; };
 joia.onpointerdown = e => { joia.setPointerCapture(e.pointerId); move(e); }; joia.onpointermove = e => joia.hasPointerCapture(e.pointerId) && move(e); joia.onpointerup = joia.onpointercancel = solta;
 addEventListener('keydown', e => {
-  if (tela.hidden) return; const k = e.key.toLowerCase(); if (e.key === 'Escape') { e.stopPropagation(); return noPc ? fecharPc() : voltar(); }
+  if (tela.hidden) return; const k = e.key.toLowerCase(); if (e.key === 'Escape') { e.stopPropagation(); if (!$('celular').hidden) return fecharCelular(); if (noPc) return fecharPc(); if (set || performance.now() - saiu < 600) return; return voltar(); } if (k === 'f' && !set && !noPc && j?.v === 2 && !e.target.matches?.('input,select')) return $('celular').hidden ? abrirCelular() : fecharCelular();
   if (noPc || !q) return; if (e.target.matches?.('input,select')) return; if (/^(w|a|s|d|arrow.+)$/.test(k)) { q.tecla[k] = true; e.preventDefault(); } if (k === 'e' && !$('marca').hidden) $('marca').click();
 });
 addEventListener('keyup', e => { if (q) q.tecla[e.key.toLowerCase()] = false; }); addEventListener('blur', () => { if (q) for (const k in q.tecla) q.tecla[k] = false; });

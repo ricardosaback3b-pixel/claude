@@ -17,8 +17,15 @@ def luz(l,nome,N,sp):
     json.dump([[tuple(round(v,5) for v in u.uv) for u in [o.data.uv_layers['LM'].data[i] for i in p.loop_indices]] for p in o.data.polygons],open('uv'+nome[-1]+'.json','w'))
     for m in ms:m.node_tree.nodes.remove(m.node_tree.nodes['ASSA'])
     o.data.uv_layers.active=o.data.uv_layers['UVMap'];return o
-a=luz(A,'lmA',2048,48);bb=luz(B,'lmB',2048,40);v=junta(VC,'V');c=v.data.color_attributes.new(name='LUZ',type='FLOAT_COLOR',domain='POINT');v.data.color_attributes.active_color=c;sel([v]);sc.cycles.samples=max(4,int(300*QL));bpy.ops.object.bake(type='DIFFUSE',target='VERTEX_COLORS')
+if os.environ.get('SO_MOVEIS'): # paredes e piso não mudaram: aproveita a luz já calculada
+    TA=A
+else:a=luz(A,'lmA',2048,48)
+bb=luz(B,'lmB',2048,40);v=junta(VC,'V');c=v.data.color_attributes.new(name='LUZ',type='FLOAT_COLOR',domain='POINT');v.data.color_attributes.active_color=c;sel([v]);sc.cycles.samples=max(4,int(300*QL));bpy.ops.object.bake(type='DIFFUSE',target='VERTEX_COLORS')
 x=np.empty(len(c.data)*4,'f4');c.data.foreach_get('color',x);x=x.reshape(-1,4);x[:,:3]=np.sqrt(np.clip(np.maximum(x[:,:3],.02)/8,0,1));x[:,3]=1;c.data.foreach_set('color',x.ravel())
+if os.environ.get('SO_MOVEIS'):
+    for o in TA:D.objects.remove(o)
+    with D.libraries.load(os.path.abspath('assado-velho.blend')) as (de,para):para.objects=['A_grupo']
+    C.collection.objects.link(para.objects[0])
 for o in list(D.objects):
     if o.type!='MESH':D.objects.remove(o)
 bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath('assado.blend'))

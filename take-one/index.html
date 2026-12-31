@@ -224,6 +224,7 @@ dialog[open]{animation:subir .32s cubic-bezier(.2,.8,.2,1)}
   <label>Hora do dia<select id="hora"><option value="relogio">Pelo seu relógio</option><option value="amanhecer">Amanhecer</option><option value="dia">Dia</option><option value="tarde">Fim de tarde</option><option value="anoitecer">Anoitecer</option><option value="noite">Noite</option></select></label>
   <label>Qualidade do gráfico<select id="qualidade"><option value="auto">Automática</option><option value="4">Máxima</option><option value="3">Alta</option><option value="2">Média</option><option value="1">Leve</option><option value="0">Muito leve</option></select></label>
   <p class="miudo" id="maquina"></p>
+  <label>Sensibilidade do mouse<input id="mouse" type="range" min="15" max="120" value="50"></label>
   <label>Som do mar<input id="som" type="range" min="0" max="100" value="0"></label>
   <form method="dialog"><button>Pronto</button></form></dialog>
 <dialog id="creditos"><h2>Créditos</h2><p>Ideia e direção: Ricardo, Ricochete.</p><p>Céu, móveis e texturas: <a href="https://polyhaven.com">Poly Haven</a>, domínio público (CC0). Motor 3D: <a href="https://threejs.org">three.js</a>, licença MIT.</p><p>A cidade é inventada.</p><form method="dialog"><button>Voltar</button></form></dialog>
@@ -242,6 +243,9 @@ dialog[open]{animation:subir .32s cubic-bezier(.2,.8,.2,1)}
   <div id="area"></div>
   <div id="placar"><span id="rosto"></span><div><span id="placar-nome"></span><span id="placar-hora"></span></div><strong id="placar-saldo"></strong></div>
   <button id="jogo-menu" type="button">Menu</button>
+  <button id="ver-celular" type="button" hidden>Celular</button>
+  <i id="mira-mouse" aria-hidden="true"></i>
+  <section id="celular" aria-label="Celular" hidden></section>
   <div id="joia" aria-hidden="true" hidden><i></i></div>
   <button id="marca" type="button" aria-label="Ir até o ponto marcado" hidden></button>
   <div id="programa" hidden><strong id="programa-h"></strong><span id="programa-t" role="status"></span></div>

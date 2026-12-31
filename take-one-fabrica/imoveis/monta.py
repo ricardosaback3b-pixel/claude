@@ -115,7 +115,7 @@ def poe(id,x,z,g=0,y=0,esc=(1,1,1)):
         if q.data.uv_layers:q.data.uv_layers[0].name='UVMap'
         else:q.data.uv_layers.new(name='UVMap')
         for a in list(q.data.color_attributes):q.data.color_attributes.remove(a)
-        r={'planta_a':.45,'cama':.6,'cadeira_jantar':.55}.get(id)
+        r={'planta_a':.45,'cadeira_jantar':.7}.get(id)
         if r:
             d=q.modifiers.new('d','DECIMATE');d.ratio=r;bpy.ops.object.modifier_apply(modifier='d')
         if id=='quadro':
@@ -124,8 +124,37 @@ def poe(id,x,z,g=0,y=0,esc=(1,1,1)):
             for p in ps:
                 for li in p.loop_indices:
                     c=q.data.vertices[q.data.loops[li].vertex_index].co;x_=(c[h]-a[h])/(b[h]-a[h]);u.data[li].uv=(x_,(c[2]-a[2])/(b[2]-a[2]))
-        (VC if id.startswith(('planta','cortina','lustre')) else B).append(q)
+        (VC if id.startswith(('planta','cortina','lustre','sofa','cama','poltrona','cadeira','pufe','banqueta','vaso','tigela')) else B).append(q) # tecido e forma redonda: luz por ponto, sem emenda
 for m in P['moveis']:poe(*m)
+# edredom: um pano de verdade solto sobre a cama
+LENCOL='lencol'
+cama=[q for q in VC if q.name.startswith('cama')]
+if cama:
+    cs=[]
+    for q in cama: # o lençol do modelo tem pontas penduradas nos pés; recolhe para dentro do colchão
+        ms=[m.name for m in q.data.materials];dono={}
+        for p in q.data.polygons:
+            for v in p.vertices:dono.setdefault(v,set()).add(p.material_index)
+        W=q.matrix_world;I=W.inverted();pe=[(v,W@v.co) for v in q.data.vertices];print('CAMAMAT',ms,{m:round(min([c.z for v,c in pe if i in dono.get(v.index,())] or [9]),2) for i,m in enumerate(ms)},flush=True)
+        for v,c in pe:
+            if any(ms[i]==LENCOL for i in dono.get(v.index,())) and c.z<.36:c.z=.36+(c.z-.36)*.08;v.co=I@c
+    for q in cama:
+        k=q.copy();k.data=q.data.copy();C.collection.objects.link(k);cs.append(k);bpy.context.view_layer.objects.active=k;k.modifiers.new('col','COLLISION');k.collision.thickness_outer=.012;k.collision.cloth_friction=14
+    xs=[(q.matrix_world@v.co) for q in cama for v in q.data.vertices];topo=.62;NX,NY=110,120
+    X0,X1=2.14,3.62;Z0,Z1=1.30,3.50;RC=.52;print('CAMA',[round(f([p[k] for p in xs]),2) for k in (0,1,2) for f in (min,max)],flush=True)
+    def canto(x,y,z): # cantos do pé arredondados: no canto reto sobra pano e ele embola
+        a=X0+RC-x;b=max(Z0+RC-z,z-Z1+RC)
+        if a<=0 or b<=0:return (x,y,z)
+        k=max(a,b)/math.hypot(a,b);return (x+a*(1-k),y,z+b*(1-k)*(1 if z<(Z0+Z1)/2 else -1))
+    vs=[(X0+(X1-X0)*i/NX,topo+.10+.012*math.sin(i*.35+j*.21)*math.sin(j*.17),Z0+(Z1-Z0)*j/NY) for j in range(NY+1) for i in range(NX+1)];vs=[canto(*v) for v in vs];fs=[(j*(NX+1)+i,j*(NX+1)+i+1,(j+1)*(NX+1)+i+1,(j+1)*(NX+1)+i) for j in range(NY) for i in range(NX)]
+    ed=malha('edredom',vs,fs,mat('edredom',(.42,.47,.46),.95,nor='t/rough_linen_nor_gl.jpg',forca=.7),lambda v:(v[0]*2.2,v[2]*2.2),VC);bpy.ops.object.select_all(action='DESELECT');ed.select_set(True);C.view_layer.objects.active=ed
+    m=ed.modifiers.new('cl','CLOTH');c=m.settings;c.quality=8;c.mass=.45;c.bending_model='ANGULAR';c.bending_stiffness=9;c.bending_damping=2;c.tension_stiffness=c.compression_stiffness=12;c.air_damping=2;c.shrink_min=-.012;m.collision_settings.distance_min=.008;m.collision_settings.use_self_collision=True;m.collision_settings.self_distance_min=.006
+    piso_c=[o for o in A if o.name.startswith('piso')][0].copy();piso_c.data=piso_c.data.copy();C.collection.objects.link(piso_c);piso_c.modifiers.new('col','COLLISION')
+    C.scene.frame_start,C.scene.frame_end=1,70;m.point_cache.frame_start,m.point_cache.frame_end=1,70
+    for f in range(1,71):C.scene.frame_set(f)
+    dg=C.evaluated_depsgraph_get();me=D.meshes.new_from_object(ed.evaluated_get(dg));ed.modifiers.clear();ed.data=me;s_=ed.modifiers.new('sm','SMOOTH');s_.factor=.5;s_.iterations=5;C.view_layer.objects.active=ed;bpy.ops.object.modifier_apply(modifier='sm')
+    for q in cs+[piso_c]:D.objects.remove(q)
+    C.scene.frame_set(1);s_=ed.modifiers.new('so','SOLIDIFY');s_.thickness=.018;s_.offset=1;C.view_layer.objects.active=ed;bpy.ops.object.modifier_apply(modifier='so');[setattr(p,'use_smooth',True) for p in ed.data.polygons];z=[v.co.z for v in ed.data.vertices];print('EDREDOM',min(z),max(z),flush=True)
 for x,z,w in P['cortinas']:poe('cortina',x,z,0,2.58,(w,2.55,1.1))
 for o in nov:D.objects.remove(o)
 # luz: sol do jogo às 16h40 e o céu copiado da própria praia

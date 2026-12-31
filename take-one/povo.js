@@ -25,7 +25,7 @@ export async function criarPovo() {
     quantos(f) { fracao = f; }, detalhar(k) { lod = k; }, livrar(x, z, r) { for (const t of tipos) for (const p of t.gente) if (p.anda ? p.x > 20 && p.x < 44 : hypot(p.wx - x, p.wz - z) < r) p.fora = true; },
     passo(dt, olho, dobra, vista) {
       const cand = []; // quem está perto vira gente completa
-      if (this.vivos) { for (const t of tipos) for (const p of t.gente) { const w = dobra(p.x, p.z); p.wx = w.x; p.wz = w.z; p.wa = w.a; p.dd = Math.hypot(w.x - olho.x, w.z - olho.z); if (!p.fora && p.ordem % 100 < fracao * 100 && p.dd < this.vivos.perto + (p.vivo ? 4 : 0)) cand.push(p); } cand.sort((a, b) => a.dd - b.dd); this.vivos.passo(dt, cand, olho, vista, !!vista.foco); }
+      if (this.vivos) { for (const t of tipos) for (const p of t.gente) { const w = dobra(p.x, p.z); p.wx = w.x; p.wz = w.z; p.wa = w.a; p.dd = Math.hypot(w.x - olho.x, w.z - olho.z); if (!p.fora && p.ordem % 100 < fracao * 100 && p.dd < this.vivos.perto + (p.vivo ? 6 : 14) && (p.vivo || p.dd < 13 || !vista.ve(w.x, p.y + 1, w.z, .5) || !vista.andou)) cand.push(p); } cand.sort((a, b) => a.dd - b.dd); this.vivos.passo(dt, cand, olho, vista, !!vista.foco); }
       for (const t of tipos) { if (!t.m) continue; t.m[0].count = t.m[1].count = 0;
         for (const p of t.gente) {
           if (p.anda && dt) { p.z += p.dir * t.v * dt; if (p.z < p.anda[0] || p.z > p.anda[1]) { p.dir *= -1; p.z = Math.min(p.anda[1], Math.max(p.anda[0], p.z)); } } p.f += dt * t.cad * t.q; const w = dobra(p.x, p.z); p.wx = w.x; p.wz = w.z; if (p.fora || p.vivo || p.ordem % 100 >= fracao * 100) continue;

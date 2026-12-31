@@ -43,7 +43,7 @@ export function novoDia(j) {
   j.dia++; const s = dado(j.sorte + j.dia * 7919); j.trabalhos = j.trabalhos.filter(t => ['fechado', 'gravado'].includes(t.estado) || t.estado === 'nova' && t.vence >= j.dia);
   const antes = j.seguidores; for (const p of j.posts) crescer(j, p);
   const quer = Math.min(4, 1 + Math.round(j.confianca / 40 + s() * 1.4)) + (j.posts.some(p => p.viral && j.dia - p.dia <= 2) ? 2 : 0), abertos = j.trabalhos.filter(t => t.estado === 'nova').length;
-  for (let i = abertos; i < quer; i++) j.trabalhos.push(criarTrabalho(j, j.sorte + j.dia * 101 + i * 13)); return { seguidores: j.seguidores - antes };
+  for (let i = abertos; i < quer; i++) j.trabalhos.push(criarTrabalho(j, j.sorte + j.dia * 101 + i * 13)); const novos = j.trabalhos.filter(t => t.estado === 'nova'); if (novos.length > abertos) { const t = novos[novos.length - 1]; avisar(j, t.cliente, `Oi! Vi seu trabalho. Queria um orçamento: ${t.titulo.toLowerCase()}. Pago ${reais(t.oferta)}.`, 'trabalhos'); } if (j.seguidores - antes > 0) avisar(j, 'Flagra', `${mil(j.seguidores - antes)} seguidores novos desde ontem.`, 'flagra'); return { seguidores: j.seguidores - antes };
 }
 export function fechar(j, t) { if (t.estado !== 'nova' || j.trabalhos.some(x => ['fechado', 'gravado'].includes(x.estado))) return; t.estado = 'fechado'; t.valor = t.oferta; t.sinal = Math.floor(t.valor / 2); j.saldo += t.sinal; t.aviso = `Fechado por ${reais(t.valor)}. O sinal de ${reais(t.sinal)} já caiu.`; return true; }
 export function propor(j, t, v) { // cada cliente tem um limite escondido; a primeira tentativa alta demais não perde o trabalho
@@ -88,14 +88,14 @@ export function entregar(j, t, v) { // paga o que combinou; quem capricha ganha 
   j.saldo += recebe - taxa; const c0 = j.confianca; j.confianca = lim(j.confianca + (v.nota - 5.2) * (t.tipo === 'casamento' ? 3 : 2) * (v.nota > 5.2 ? 1 - j.confianca / 125 : 1), 0, 100); t.estado = 'entregue'; t.nota = v.nota; j.trabalhos = j.trabalhos.filter(x => x !== t);
   const nomes = TIPOS[t.tipo].cenas, fala = v.nota >= 8.5 ? `${t.cliente} adorou e vai indicar você.` : v.nota >= 7 ? `${t.cliente} gostou do vídeo.` : v.nota >= 5 ? `${t.cliente} aceitou, mas esperava mais.` : `${t.cliente} não gostou e descontou do valor.`;
   const motivo = v.faltou.length ? `Faltou: ${v.faltou.map(c => nomes[c].toLowerCase()).join(', ')}.` : v.fraca && v.visto[v.fraca] < 7.5 ? `A cena mais fraca foi ${nomes[v.fraca].toLowerCase()}.` : 'Todas as cenas ficaram boas.';
-  const r = { id: t.id, titulo: t.titulo, cliente: t.cliente, tipo: t.tipo, nota: v.nota, recebe, bonus, corte, taxa, dia: j.dia, fala, motivo, confianca: Math.round(j.confianca - c0) }; j.historico.unshift(r); j.historico.length = Math.min(j.historico.length, 40); return r;
+  const r = { id: t.id, titulo: t.titulo, cliente: t.cliente, tipo: t.tipo, nota: v.nota, recebe, bonus, corte, taxa, dia: j.dia, fala, motivo, confianca: Math.round(j.confianca - c0) }; j.historico.unshift(r); j.historico.length = Math.min(j.historico.length, 40); avisar(j, t.cliente, v.nota >= 8.5 ? 'Ficou lindo demais. Já mostrei para todo mundo e passei seu contato.' : v.nota >= 7 ? 'Gostei do vídeo, obrigado. Pagamento feito.' : v.nota >= 5 ? `Recebi. ${motivo}` : `Não era o que eu esperava. ${motivo} Descontei do valor.`); return r;
 }
 
 // ---------- rede social Flagra ----------
 export function postar(j, { edicao, nota, legenda, tipo, robo = false, capa = '' }) {
   const s = dado(j.sorte + j.posts.length * 331 + j.dia * 17), forca = (nota / 10) ** 2.2 * s.entre(.6, 1.5) * (tipo === 'casamento' ? 1.35 : 1) * (robo ? 1.25 : 1), viral = nota >= 7.8 && s() < .10 + (nota - 7.8) * .10 + (robo ? .05 : 0);
   const p = { id: j.dia * 1000 + j.posts.length, dia: j.dia, edicao, nota, legenda, tipo, robo, capa, viral, alcance: Math.round((520 + j.seguidores ** .87 * 1.3) * forca * (viral ? s.entre(9, 22) : 1) + 40), vistas: 0, curtidas: 0, comentarios: [], idade: 0 };
-  j.posts.unshift(p); if (j.posts.length > 30) j.posts.length = 30; crescer(j, p); return p;
+  j.posts.unshift(p); if (j.posts.length > 30) j.posts.length = 30; crescer(j, p); if (viral) avisar(j, 'Flagra', `Seu vídeo está viralizando: ${mil(p.alcance)} pessoas devem ver.`, 'flagra'); return p;
 }
 const FALAS = { bom: ['Que imagem linda!', 'Quem gravou isso?', 'Quanto você cobra?', 'Ficou de cinema.', 'Salvei para mostrar em casa.', 'Que lugar é esse?', 'Essa luz ficou perfeita.', 'Manda orçamento?'], medio: ['Legal.', 'Gostei do lugar.', 'Podia ser mais curto.', 'Boa!', 'Faltou mostrar mais.'], ruim: ['Tremeu um pouco.', 'Não deu para ver direito.', 'Muito rápido.'] }, GENTE = ['lu.menezes', 'joao_vitor', 'casadapraia', 'tati.arq', 'pedrocorre', 'dona.neide', 'studio.mar', 'rafa_imoveis', 'bia.viaja', 'nando.fotos'];
 export function crescer(j, p) { // sobe rápido no começo e depois assenta
@@ -108,4 +108,5 @@ export const legendaPronta = (t, s = 0) => { const L = { imovel: ['Acordar com e
 export function abrirMundo(j) { // depois do tutorial, a carreira continua sozinha
   Object.assign(j, { v: 2, dia: j.dia ?? 1, confianca: j.confianca ?? 6, seguidores: j.seguidores ?? 38, equip: j.equip ?? {}, trabalhos: j.trabalhos ?? [], posts: j.posts ?? [], historico: j.historico ?? [], fitas: j.fitas ?? [], robo: j.robo ?? false, sorte: j.sorte ?? Math.floor(Math.random() * 1e6) }); if (j.kit && j.kit !== 'nenhum') j.equip[j.kit] = true; return j;
 }
+export const avisar = (j, de, texto, ir) => { (j.avisos ??= []).unshift({ de, texto, ir, dia: j.dia, lido: false }); j.avisos.length = Math.min(j.avisos.length, 25); };
 export const primeiro = j => ({ id: 1, tipo: 'imovel', titulo: 'Vídeo de apartamento à venda', cliente: 'Renato', papel: 'corretor', jeito: 'tranquilo', oferta: j.valor, limite: j.valor, valor: j.valor, sinal: j.sinal, tentou: 2, vence: 1, pede: ['sala', 'cozinha', 'quarto', 'varanda', 'corretor'], estado: 'fechado', aviso: '' });

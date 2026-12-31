@@ -7,7 +7,7 @@ export function criarVista() {
     outra(c) { this.cam2 = c; this.suja = true; if (c) { c.updateMatrixWorld(); f2.setFromProjectionMatrix(M.multiplyMatrices(c.projectionMatrix, M.copy(c.matrixWorld).invert())); } },
     atualiza(cam) { // folga de 20% na abertura: girar a câmera não mostra buraco
       cam.updateMatrixWorld(); p.setFromMatrixPosition(cam.matrixWorld); cam.getWorldDirection(d); P.copy(cam.projectionMatrix); this.mudou = this.suja || p.distanceToSquared(pos) > 2.25 || d.dot(dir) < .9994 || this.fov !== P.elements[5]; if (!this.mudou) return;
-      this.suja = false; this.fov = P.elements[5]; pos.copy(p); dir.copy(d); P.elements[0] *= .8; P.elements[5] *= .8; f.setFromProjectionMatrix(M.multiplyMatrices(P, M.copy(cam.matrixWorld).invert()));
+      this.andou = p.distanceToSquared(pos) < 400; this.suja = false; this.fov = P.elements[5]; pos.copy(p); dir.copy(d); P.elements[0] *= .8; P.elements[5] *= .8; f.setFromProjectionMatrix(M.multiplyMatrices(P, M.copy(cam.matrixWorld).invert()));
     },
     ve(x, y, z, r) { e.center.set(x, y, z); e.radius = r + 1.5; return f.intersectsSphere(e) || !!this.cam2 && f2.intersectsSphere(e); },
     faz(x, z, r) { const c = this.foco; return !c || Math.hypot(x - c.x, z - c.z) < c.r + 12 + r; }, // pode lançar sombra na área nítida?

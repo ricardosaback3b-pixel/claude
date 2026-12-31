@@ -128,7 +128,7 @@ export async function criarPlantas(tempo) {
     passo(vista) { // as plantas não andam: só refaz a conta quando a câmera anda ou gira
       if (!vista.mudou) return; const olho = vista.pos;
       for (const n in G) { const g = G[n], R = { palma: [6, 7], arvore: [4.5, 6], arbusto: [.5, 1.4] }[n]; for (const p of g.l) { p.d = (p.x - olho.x) ** 2 + (p.z - olho.z) ** 2 + olho.y ** 2; p.r = R[1] * 1.4; p.y ??= p.m.elements[13] + R[0]; } g.l.sort((a, b) => a.d - b.d);
-        g.l.forEach((p, k) => p.perto = k < g.perto * lod && p.d < (g.ate * lod) ** 2); g.i.forEach(([a, b], v) => { const l = g.l.filter(p => p.v === v); recorta(a, l.filter(p => p.perto), vista); recorta(b, l, vista, p => !p.perto); }); }
+        let usa = 0; g.l.forEach((p, k) => { const quer = k < g.perto * lod && p.d < (g.ate * lod) ** 2; if (quer !== !!p.perto && (p.d < 400 || !vista.ve(p.x, p.y, p.z, R[1]) || !vista.andou)) p.perto = quer; if (p.perto && ++usa > g.perto) p.perto = false; });  g.i.forEach(([a, b], v) => { const l = g.l.filter(p => p.v === v); recorta(a, l.filter(p => p.perto), vista); recorta(b, l, vista, p => !p.perto); }); }
     }
   };
 }

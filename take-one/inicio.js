@@ -42,6 +42,7 @@ $('cheia').onclick = async () => {
   } catch { avisar(matchMedia('(pointer:coarse)').matches ? 'O aplicativo bloqueia a tela cheia aqui. O jogo continua normal nesta tela.' : 'Aqui dentro a tela cheia é bloqueada. Aperte F11 para entrar e F11 de novo para sair.'); }
 };
 
+$('mouse').value = guardado('mouse') ?? 50; $('mouse').oninput = () => guardar('mouse', $('mouse').value);
 // som do mar feito na hora: ruído filtrado que sobe e desce como onda
 let audio, volume;
 $('som').oninput = () => {

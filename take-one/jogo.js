@@ -52,14 +52,14 @@ $('marca').onclick = async () => {
 };
 async function mundo() { // o tutorial acaba na porta; daí em diante a carreira anda sozinha
   M.abrirMundo(j); if (!j.historico.length && !j.trabalhos.length) { j.trabalhos.push(M.primeiro(j)); j.guia = 'editar'; } }
-const LUGARES = { imovel: ['Edifício Maré Alta', 'Fim de tarde, décimo segundo andar.'], orla: ['Calçadão', 'Fim de tarde na orla.'], casamento: ['Casamento na praia', 'Os convidados chegam às 16h30. A noiva entra às 17h14.'] };
-const DICA = { imovel: 'Grave cada cômodo da lista. Ação faz o corretor andar pela rota.', orla: 'Grave a praia, o calçadão, as pessoas e o quiosque.', casamento: 'O casamento tem hora. Fique pronto para a entrada, as alianças e o beijo.' };
+const LUGARES = { casa: ['Casa na praia', 'Fim de tarde, com piscina e jardim.'], imovel: ['Edifício Maré Alta', 'Fim de tarde, décimo segundo andar.'], orla: ['Calçadão', 'Fim de tarde na orla.'], casamento: ['Casamento na praia', 'Os convidados chegam às 16h30. A noiva entra às 17h14.'] };
+const DICA = { casa: 'Grave cada cômodo, a piscina e a fachada. Ação faz o corretor andar pela rota.', imovel: 'Grave cada cômodo da lista. Ação faz o corretor andar pela rota.', orla: 'Grave a praia, o calçadão, as pessoas e o quiosque.', casamento: 'O casamento tem hora. Fique pronto para a entrada, as alianças e o beijo.' };
 let set = null;
 async function irGravar(t) {
   if (!t) return; ocupado = true; alvo = null; noPc = true; E.fechar(); soltaMouse(); $('celular').hidden = true; $('pc').classList.remove('ligado'); $('pc').hidden = true; $('marca').hidden = true; $('dica-jogo').textContent = ''; q.soltar(false); const [titulo, texto] = LUGARES[t.tipo], conta = k => { $('cartela-p').textContent = `${texto} Preparando: ${Math.round(k * 100)}%`; }; await cartela(titulo, texto); motor.tocar(null); motor.pausar(true); const quarto = q; let lugar, fitas = [];
   try {
     const { gravar } = await import('./filmar.js');
-    if (t.tipo === 'imovel') lugar = await (await import('./apartamento.js')).montarApartamento({ cliente: t.cliente, semente: t.id, andamento: conta });
+    if (t.tipo === 'imovel' || t.tipo === 'casa') lugar = await (await import('./apartamento.js')).montarApartamento({ cliente: t.cliente, semente: t.id, andamento: conta, imovel: t.imovel });
     else if (t.tipo === 'orla') { await motor.hora('tarde'); lugar = await (await import('./calcadao.js')).montarCalcadao(conta); lugar.vivos = motor.cena.userData.povo.vivos; }
     else { const C = await import('./casamento.js'); lugar = await C.montarCasamento(); lugar.festa = await C.realizarCasamento(lugar, { semente: t.id, andamento: conta, aoMudar: i => { $('programa-t').textContent = i[2]; somDaFesta(i[1]); } }); $('programa').hidden = false; }
     q = window.__lugar = lugar; set = gravar({ lugar, t, j, cheio: DICA[t.tipo], ensina: !j.viuSet, aprendeu: () => { j.viuSet = true; salvar(); }, soltaMouse }); const rel = lugar.festa && setInterval(() => { $('programa-h').textContent = lugar.festa.relogio(); }, 250); motor.medir(); motor.pausar(false); await espera(900); tela.classList.add('no-set'); ocupado = false; noPc = false; abrirCena(); fitas = await set.pronto; clearInterval(rel);

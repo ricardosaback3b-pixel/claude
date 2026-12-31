@@ -12,3 +12,4 @@ Cuidados: `window.setInterval=()=>0` antes de abrir a página (senão o relógio
 - filme.js fixa a quantidade de gente em todas as horas (HORAS[h].gente = .85): os guarda-sóis não podem sumir nem mudar de lugar entre as cenas.
 - Procure linhas piscando e trancos comparando quadros vizinhos antes de publicar.
 - Texto (pedidos do dono): um desenvolvedor só, em fase alfa, lança em breve. Não dizer "ainda não dá pra jogar" e não falar de IA.
+- CAPA (modelo aprovado no vídeo 1): fotocapa.py tira a foto dentro do jogo e capa-post.html põe a logo em cima e o gancho embaixo, tudo entre y 240 e 1680 (área da grade do perfil). Salve em videos/take-one/NN-capa.jpg e publique com `cover_url` (link raw) NO LUGAR de `thumb_offset`: não aceita os dois.

@@ -1,7 +1,7 @@
 {
   "data": "2026-12-31",
   "fuso": "America/Sao_Paulo",
-  "status": "aprovado",
+  "status": "publicado",
   "criado_em": "2026-12-31T01:20:00Z",
   "criado_por": "Fábrica 1 · Planejamento (30/12 21:47) · estrategista",
   "horario": "17:52",
@@ -264,7 +264,7 @@
     "medida": "views em 48 h e tempo médio assistido (s)",
     "deu_certo_se": "≥ 1.211 views em 48 h E tempo médio acima de 20 s"
   },
-  "reel_teste": null,
+  "reel_teste": false,
   "problemas": [
     "Planejamento: pré-roteiro escrito pela própria sessão do estrategista (sem chamar o roteirista separado, para economizar); o roteirista/produtor confere palavra e o teste do leigo na Produção.",
     "Produção: duração 82,0 s (fala 80,9 s + 1,1 s final), um pouco acima dos 72–80 s; nenhum passo cortado (regra: nunca cortar passo).",
@@ -344,5 +344,15 @@
     "postado_em": "2026-12-31T17:00:08-03:00",
     "imagem": "videos/o-segredo-do-burj-khalifa/o-segredo-do-burj-khalifa-embreve-2026-12-31.jpg",
     "media_id": "17903747697405736"
+  },
+  "publicado": {
+    "em": "2026-12-31T17:55:00-03:00",
+    "versao": "unica",
+    "media_id": "18177193843465335",
+    "primeiro_comentario_id": "17914113429600632",
+    "story_media_id": "17881199568588256",
+    "story": "capa real sem faixa (tools/cartaz.py falhou: ValueError em chars)",
+    "reel_teste": false,
+    "nota": "seguidores abaixo de 200 (último número conhecido 25): Reel normal"
   }
 }

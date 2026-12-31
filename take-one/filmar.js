@@ -11,11 +11,11 @@ const el = (t, c, x) => { const e = document.createElement(t); if (c) e.classNam
 
 // ---------- fita: grava o que está na tela num vídeo ----------
 function gravador() {
-  const c = document.createElement('canvas'); c.width = L; c.height = A; const g = c.getContext('2d', { alpha: false }), p = document.createElement('canvas'); p.width = 320; p.height = 180; const pg = p.getContext('2d'), tipo = ['video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm', 'video/mp4'].find(t => window.MediaRecorder?.isTypeSupported?.(t)); let mr, partes = [], t = 0, am = [], capas = [], prox = 0, tc = 0, pose = null;
+  const c = document.createElement('canvas'); c.width = L; c.height = A; const g = c.getContext('2d', { alpha: false }), p = document.createElement('canvas'); p.width = 320; p.height = 180; const pg = p.getContext('2d'), tipo = ['video/webm;codecs=vp8', 'video/webm', 'video/mp4'].find(t => window.MediaRecorder?.isTypeSupported?.(t)); let mr, partes = [], t = 0, am = [], capas = [], prox = 0, tc = 0, pose = null, ultimoQ = 0;
   return { get t() { return t; }, get gravando() { return !!mr || t > 0 && this.vivo; }, vivo: false, am,
     comecar() { partes = []; am = this.am = []; capas = []; t = prox = tc = 0; pose = null; this.vivo = true; if (tipo) { mr = new MediaRecorder(c.captureStream(30), { mimeType: tipo, videoBitsPerSecond: 5e6 }); mr.ondataavailable = e => e.data.size && partes.push(e.data); mr.start(500); } },
     quadro(fonte, sx, sy, sw, sh, dt, cam, cenas, cor) { // corta no 16:9 e guarda uma amostra a cada 0,2 s
-      t += dt; const r = sw / sh, q = L / A; if (r > q) { const w = sh * q; sx += (sw - w) / 2; sw = w; } else { const h = sw / q; sy += (sh - h) / 2; sh = h; } g.filter = cor ?? 'none'; g.drawImage(fonte, sx, sy, sw, sh, 0, 0, L, A);
+      t += dt; ultimoQ += dt; if (ultimoQ < 1 / 32) return; ultimoQ = 0; const r = sw / sh, q = L / A; if (r > q) { const w = sh * q; sx += (sw - w) / 2; sw = w; } else { const h = sw / q; sy += (sh - h) / 2; sh = h; } g.filter = cor ?? 'none'; g.drawImage(fonte, sx, sy, sw, sh, 0, 0, L, A);
       if (t >= prox) { prox += .2; const d = new V(); cam.getWorldDirection(d); const giro = pose ? Math.acos(min(1, max(-1, d.dot(pose.d)))) / max(.05, t - pose.t) : 0, anda = pose ? cam.position.distanceTo(pose.p) / max(.05, t - pose.t) : 0; pose = { d, p: cam.position.clone(), t }; am.push({ t: +t.toFixed(2), cena: cenas, giro, anda }); }
       if (t >= tc) { tc += .8; pg.drawImage(c, 0, 0, 320, 180); capas.push([t, p.toDataURL('image/jpeg', .62)]); }
     },

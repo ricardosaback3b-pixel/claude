@@ -17,19 +17,19 @@ export async function criarPovo() {
       const m = new THREE.InstancedMesh(g, mat, max); m.customDepthMaterial = som; m.count = 0; m.frustumCulled = false; m.setColorAt(0, new THREE.Color(1, 1, 1)); m.userData.semAO = true; return m; };
     return { ...t, tri: [a.perto, a.longe], lote, gente: [] };
   }), porNome = Object.fromEntries(tipos.map(t => [t.n, t])), M = new THREE.Matrix4(), Q = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0), V = new THREE.Vector3(), E = new THREE.Vector3(), COR = [0xf3efe6, 0x2f7fb8, 0xd8402f, 0xf2b233, 0x2f9b77, 0x274b7a, 0xe9733a, 0x8a5a83, 0x23262b, 0xc9b79a].map(c => new THREE.Color(c));
-  let fracao = 1, conta = 0;
+  let fracao = 1, lod = 1, conta = 0;
   return {
     // p: { x, z, y(x), giro, fase, anda:[z0,z1] } na coordenada da costa
     poe(n, p) { const t = porNome[n]; t.gente.push({ e: .95 + p.sorte * .1, tom: .95 + (p.sorte * 7.3 % 1) * .45, cor: COR[Math.floor(p.sorte * 97) % COR.length], tipo: n, v: t.v, f: p.sorte * t.q, dir: p.sorte > .5 ? 1 : -1, ordem: conta++, ...p }); },
     fechar(add) { this.lotes = tipos.flatMap(t => { if (!t.gente.length) return []; t.m = [t.lote(t.tri[0], N_PERTO), t.lote(t.tri[1], t.gente.length)]; add(t.m[0], 3); add(t.m[1], 2); return t.m; }); },
-    quantos(f) { fracao = f; }, livrar(x, z, r) { for (const t of tipos) for (const p of t.gente) if (p.anda ? p.x > 20 && p.x < 44 : hypot(p.wx - x, p.wz - z) < r) p.fora = true; },
+    quantos(f) { fracao = f; }, detalhar(k) { lod = k; }, livrar(x, z, r) { for (const t of tipos) for (const p of t.gente) if (p.anda ? p.x > 20 && p.x < 44 : hypot(p.wx - x, p.wz - z) < r) p.fora = true; },
     passo(dt, olho, dobra, vista) {
       const cand = []; // quem está perto vira gente completa
       if (this.vivos) { for (const t of tipos) for (const p of t.gente) { const w = dobra(p.x, p.z); p.wx = w.x; p.wz = w.z; p.wa = w.a; p.dd = Math.hypot(w.x - olho.x, w.z - olho.z); if (!p.fora && p.ordem % 100 < fracao * 100 && p.dd < this.vivos.perto + (p.vivo ? 4 : 0)) cand.push(p); } cand.sort((a, b) => a.dd - b.dd); this.vivos.passo(dt, cand, olho, vista, !!vista.foco); }
       for (const t of tipos) { if (!t.m) continue; t.m[0].count = t.m[1].count = 0;
         for (const p of t.gente) {
           if (p.anda && dt) { p.z += p.dir * t.v * dt; if (p.z < p.anda[0] || p.z > p.anda[1]) { p.dir *= -1; p.z = Math.min(p.anda[1], Math.max(p.anda[0], p.z)); } } p.f += dt * t.cad * t.q; const w = dobra(p.x, p.z); p.wx = w.x; p.wz = w.z; if (p.fora || p.vivo || p.ordem % 100 >= fracao * 100) continue;
-          const d = hypot(w.x - olho.x, w.z - olho.z), k = d < PERTO && t.m[0].count < N_PERTO ? 0 : 1, m = t.m[k]; if (d > 900 || d > 12 && !vista.ve(w.x, p.y + 1, w.z, 1.2)) continue; const i = m.count++;
+          const d = hypot(w.x - olho.x, w.z - olho.z), k = d < PERTO * lod && t.m[0].count < N_PERTO * lod ? 0 : 1, m = t.m[k]; if (d > 900 || d > 12 && !vista.ve(w.x, p.y + 1, w.z, 1.2)) continue; const i = m.count++;
           m.setMatrixAt(i, M.compose(V.set(w.x, p.y, w.z), Q.setFromAxisAngle(Y, w.a + (p.anda ? (p.dir > 0 ? 0 : PI) : p.giro)), E.setScalar(p.e))); m.setColorAt(i, p.cor); m.geometry.attributes.passo.setXY(i, p.f % t.q, p.tom);
         }
         for (const m of t.m) { m.instanceMatrix.needsUpdate = m.instanceColor.needsUpdate = m.geometry.attributes.passo.needsUpdate = true; } }

@@ -118,7 +118,8 @@ export async function criarPlantas(tempo) {
   const G = { palma: { f: [0, 1, 2].map(v => q => coqueiro(v, q)), perto: 10, ate: 60 }, arvore: { f: [0, 1, 2].map(v => q => amendoeira(v, q)), perto: 10, ate: 50 }, arbusto: { f: [moita], perto: 60, ate: 32 } };
   for (const n in G) G[n].l = [];
   const I = (g, q) => { const i = new THREE.InstancedMesh(g, mat, q); i.frustumCulled = false; i.setColorAt(0, new THREE.Color()); return i; };
-  return {
+  let lod = 1; return {
+    detalhar(k) { lod = k; },
     por: (n, m, c) => G[n].l.push({ m: m.clone(), c: c || new THREE.Color(1, 1, 1), x: m.elements[12], z: m.elements[14], v: G[n].l.length * 7 % 5 % G[n].f.length }),
     fechar(add) {
       for (const n in G) { const g = G[n]; g.i = g.f.map((f, v) => { const total = g.l.filter(p => p.v === v).length, a = add(I(f(true), g.perto), 2), b = add(I(f(false), total), 3);
@@ -127,7 +128,7 @@ export async function criarPlantas(tempo) {
     passo(vista) { // as plantas não andam: só refaz a conta quando a câmera anda ou gira
       if (!vista.mudou) return; const olho = vista.pos;
       for (const n in G) { const g = G[n], R = { palma: [6, 7], arvore: [4.5, 6], arbusto: [.5, 1.4] }[n]; for (const p of g.l) { p.d = (p.x - olho.x) ** 2 + (p.z - olho.z) ** 2 + olho.y ** 2; p.r = R[1] * 1.4; p.y ??= p.m.elements[13] + R[0]; } g.l.sort((a, b) => a.d - b.d);
-        g.l.forEach((p, k) => p.perto = k < g.perto && p.d < g.ate ** 2); g.i.forEach(([a, b], v) => { const l = g.l.filter(p => p.v === v); recorta(a, l.filter(p => p.perto), vista); recorta(b, l, vista, p => !p.perto); }); }
+        g.l.forEach((p, k) => p.perto = k < g.perto * lod && p.d < (g.ate * lod) ** 2); g.i.forEach(([a, b], v) => { const l = g.l.filter(p => p.v === v); recorta(a, l.filter(p => p.perto), vista); recorta(b, l, vista, p => !p.perto); }); }
     }
   };
 }

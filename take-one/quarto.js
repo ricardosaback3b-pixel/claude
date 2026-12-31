@@ -76,7 +76,7 @@ async function montar() {
   // desenho: sem sombra nem oclusão em tempo real, porque já estão gravadas
   const comp = new EffectComposer(r, new T.WebGLRenderTarget(4, 4, { type: T.HalfFloatType, samples: devicePixelRatio > 1.9 ? 2 : 4 })); comp.renderTarget1.samples = 0;
   comp.addPass(new RenderPass(cena, cam)); comp.addPass(new OutputPass()); comp.addPass(filme);
-  const medir = () => { const w = innerWidth, h = innerHeight; comp.setPixelRatio(r.getPixelRatio()); comp.setSize(w, h); cam.aspect = w / h; cam.fov = w < h ? 76 : 60; cam.updateProjectionMatrix(); };
+  const medir = () => { const w = innerWidth, h = innerHeight, q = Math.min(motor.N?.msaa ?? 4, devicePixelRatio > 1.9 ? 2 : 4); if (comp.renderTarget2.samples !== q) { comp.renderTarget2.samples = q; comp.renderTarget2.dispose(); } comp.setPixelRatio(r.getPixelRatio()); comp.setSize(w, h); cam.aspect = w / h; cam.fov = w < h ? 76 : 60; cam.updateProjectionMatrix(); };
 
   const pes = criarAndar({ barrar: barrador([-2.6, -2.02, 2.6, 2.2], CAIXAS, REDONDOS), x: 1.35, z: 1.45, olha: [-1.5, 1.25, -1] });
   const v = new T.Vector3();
@@ -91,7 +91,7 @@ async function montar() {
     const { p, t } = PONTOS[n], d = v.set(...p).applyMatrix4(cam.matrixWorldInverse), frente = d.z < -.1, z = max(.3, abs(d.z)), k = innerHeight / 2 / Math.tan(cam.fov * PI / 360);
     return { x: innerWidth / 2 + (frente ? d.x / z * k : Math.sign(d.x || 1) * 1e5), y: innerHeight / 2 - (frente ? d.y / z * k : 0), lado: t / z * k, frente };
   };
-  medir(); await r.compileAsync(cena, cam);
+  motor.quarto = medir; medir(); await r.compileAsync(cena, cam);
   return Object.assign(pes, {
     cena, cam, pintar, equipar, naTela, medir, quadro, quando(f) { aoQuadro = f; },
     nascer(etapa) { etapa === 'entrega' ? pes.por(-1.2, -.1, [.7, .8, .1]) : etapa === 'sair' ? pes.por(0, .6, PONTOS.porta.p) : pes.por(1.35, 1.45, [-1.5, 1.25, -1]); }

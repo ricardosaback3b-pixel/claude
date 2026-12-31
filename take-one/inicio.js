@@ -7,6 +7,7 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { criarCena, horaDe } from './cena.js';
 import { criarPoeira, criarRaios } from './ar.js';
+import { criarRitmo, NIVEIS, palpite, placa } from './ritmo.js';
 
 const $ = id => document.getElementById(id), guardado = k => { try { return localStorage.getItem('takeone_' + k); } catch { return null; } }, guardar = (k, v) => { try { localStorage.setItem('takeone_' + k, v); } catch {} };
 const parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -59,7 +60,7 @@ $('som').oninput = () => {
 
 // a logo da abertura voa até o lugar dela no menu e a cidade aparece atrás
 // a escolha do personagem usa isto para parar o 3D e guardar uma foto desfocada da cidade
-export const motor = { pausado: false, pausar(v) { this.pausado = v; this.laco?.(!v); }, tocar(f) { this.r.setAnimationLoop(f); } };
+export const motor = { pausado: false, pausar(v) { this.pausado = v; this.laco?.(!v); }, tocar(f) { this.outro = !!f; this.r.setAnimationLoop(f); } };
 let abriu; window.aberta = new Promise(f => abriu = f);
 async function revelar() {
   $('barra').style.transform = 'none';
@@ -99,8 +100,10 @@ async function iniciar() {
 
   const comp = new EffectComposer(r, new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: devicePixelRatio > 1.9 ? 2 : 4 })); // tela densa já esconde o serrilhado
   comp.renderTarget1.samples = 0; // só a cena precisa de borda lisa; os efeitos não
+  comp.renderTarget2.depthTexture = new THREE.DepthTexture(4, 4);
   const desenhar = () => { comp.readBuffer = comp.renderTarget2; comp.writeBuffer = comp.renderTarget1; comp.render(); };
-  const ao = new GTAOPass(cena, cam, 4, 4); ao.updateGtaoMaterial({ radius: 2.6, distanceExponent: 1.4, thickness: 2.5, scale: 1.25, samples: 12, distanceFallOff: 1 }); ao.blendIntensity = .95;
+  const ao = new GTAOPass(cena, cam, 4, 4); ao.updateGtaoMaterial({ radius: 2.6, distanceExponent: 1.4, thickness: 2.5, scale: 1.25, samples: 12, distanceFallOff: 1 }); ao.blendIntensity = .95; ao.setGBuffer(comp.renderTarget2.depthTexture); // usa a profundidade já desenhada: antes a cidade inteira era desenhada de novo só para isto
+  { const g = ao.gtaoMaterial; g.fragmentShader = g.fragmentShader.replace('vec3 viewNormal = getViewNormal(vUv);', 'if (-viewPos.z > 240.) { discard; return; } vec3 viewNormal = getViewNormal(vUv);').replace('ao = pow(ao, scale);', 'ao = mix(pow(ao, scale), 1., smoothstep(110., 230., -viewPos.z));'); g.needsUpdate = true; } // longe não se vê e só custa
   const tamanho = ao.setSize.bind(ao); ao.setSize = (w, h) => { const k = Math.min(1, 1.5 / r.getPixelRatio(), Math.sqrt(2.1e6 / (w * h))); tamanho(Math.round(w * k), Math.round(h * k)); }; // sombra de contato é suave: não precisa de todos os pontos
   // folha recortada e vidro não entram no cálculo do sombreado de contato
   const antes = ao.render.bind(ao), F = cena.userData.folhagem; ao.render = (...a) => { const v = F.map(o => o.visible); F.forEach(o => o.visible = false); antes(...a); F.forEach((o, i) => o.visible = v[i]); };
@@ -113,15 +116,19 @@ async function iniciar() {
       c+=(fract(sin(dot(gl_FragCoord.xy+t,vec2(12.9898,78.233)))*43758.5453)-.5)*.022; gl_FragColor=vec4(c,1.); }` });
   comp.addPass(new RenderPass(cena, cam)); comp.addPass(ao); const raios = criarRaios(), ar = criarPoeira(), pSol = new THREE.Vector3(); cena.add(ar.o); comp.addPass(raios); comp.addPass(brilho); comp.addPass(new OutputPass()); comp.addPass(filme);
 
-  let nivel = 2; // sempre no máximo; só muda se a pessoa escolher
+  const maquina = placa(r.getContext()), S0 = cena.userData.sol.shadow; let nivel = 3, N = NIVEIS[3], auto = true, nq = 0, pende = false; motor.placa = maquina;
+  const aplicar = () => { N = NIVEIS[nivel]; motor.N = N; globalThis.TEX_PESSOA = nivel < 2 ? 1024 : 2048; const q = Math.min(N.msaa, devicePixelRatio > 1.9 && nivel < 4 ? 2 : 4); if (comp.renderTarget2.samples !== q) { comp.renderTarget2.samples = q; comp.renderTarget2.dispose(); } if (S0.mapSize.x !== N.sombra) { S0.mapSize.set(N.sombra, N.sombra); S0.map?.dispose(); S0.map = null; S0.needsUpdate = true; } cena.userData.detalhar(N.lod); medir(); if (motor.quarto) motor.quarto(); };
   const medir = () => {
-    const w = innerWidth, h = innerHeight; r.setPixelRatio(Math.min(devicePixelRatio, [.75, 1, Math.sqrt(8.3e6 / (w * h))][nivel])); r.setSize(w, h, false); // máxima = todos os pontos da tela, até 4K
-    comp.setPixelRatio(r.getPixelRatio()); comp.setSize(w, h); ao.enabled = nivel === 2; brilho.enabled = nivel > 0; raios.enabled = nivel === 2;
+    const w = innerWidth, h = innerHeight; r.setPixelRatio(Math.min(devicePixelRatio, Math.sqrt(N.px / (w * h)))); r.setSize(w, h, false);
+    comp.setPixelRatio(r.getPixelRatio()); comp.setSize(w, h); ao.enabled = N.ao; brilho.enabled = N.brilho; raios.enabled = N.raios;
     cam.aspect = w / h; cam.fov = motor.guia ? (w < h ? 76 : 60) : w < h ? 62 : 42; cam.near = motor.guia ? .15 : 1; cam.updateProjectionMatrix();
   };
-  const q = $('qualidade'); q.value = guardado('qualidade') ?? '2'; if (!q.value) q.value = '2'; nivel = +q.value;
-  q.onchange = () => { guardar('qualidade', q.value); nivel = +q.value; medir(); };
-  addEventListener('resize', medir); medir();
+  const q = $('qualidade'); q.value = guardado('grafico') ?? 'auto'; if (!q.value) q.value = 'auto'; auto = q.value === 'auto'; const antesNivel = parseInt(guardado('ritmo')); nivel = auto ? Math.min(4, Math.max(0, antesNivel >= 0 ? antesNivel : palpite(maquina))) : +q.value;
+  const ritmo = criarRitmo(nivel, n => { nivel = n; guardar('ritmo', n); aplicar(); }); q.onchange = () => { guardar('grafico', q.value); auto = q.value === 'auto'; if (!auto) nivel = +q.value; ritmo.por(nivel); aplicar(); };
+  // vigia do ritmo: só conta com o 3D na tela
+  const olhaRitmo = t => { requestAnimationFrame(olhaRitmo); if (document.hidden || motor.pausado && !motor.outro || !pronto || $('cartela').classList.contains('vista') || !$('elenco').hidden) return ritmo.solta(); const f = ritmo.fps; if (auto) ritmo.quadro(t); else { olhaRitmo.l ??= []; olhaRitmo.l.push(t); if (olhaRitmo.l.length > 60) { ritmo.fps = Math.round(60000 / (t - olhaRitmo.l[0])); olhaRitmo.l = []; } } if (f !== ritmo.fps || !olhaRitmo.x) { olhaRitmo.x = 1; $('maquina').textContent = `${maquina.nome || 'Placa não informada'} · ${ritmo.fps || '–'} quadros por segundo · ${NIVEIS[nivel].nome}`; } }; motor.medeRitmo = () => requestAnimationFrame(olhaRitmo);
+  if (maquina.semPlaca) $('semplaca').hidden = false;
+  addEventListener('resize', medir); aplicar();
 
   const mouse = { x: 0, y: 0, a: 0, b: 0 }; addEventListener('pointermove', e => { mouse.x = e.clientX / innerWidth - .5; mouse.y = e.clientY / innerHeight - .5; });
   const alvo = new THREE.Vector3(), { sin } = Math;
@@ -136,6 +143,7 @@ async function iniciar() {
     motor.guia ? motor.guia(Math.min(dt, .05), cam) : voo(t); cena.userData.passo(parado ? 0 : dt, t); filme.uniforms.t.value = t % 10;
     { const S = cena.userData.sol, d = pSol.copy(S.position).sub(S.target.position).normalize(), H = { amanhecer: .5, dia: .10, tarde: .75, anoitecer: .35, noite: 0 }[cena.userData.hora] ?? 0; ar.u.sol.value.copy(d); ar.u.t.value = t; ar.u.tela.value = r.domElement.height; ar.o.visible = !!motor.guia && H > 0; ar.u.forca.value = H * 1.1; const a = motor.dentro; ar.u.apto.value.set(...(a ? [a.x, a.y, a.z, 1] : [0, 0, 0, 0])); // o sol no quadro
       d.multiplyScalar(5000).add(cam.position).project(cam); const fora = Math.max(Math.abs(d.x), Math.abs(d.y)); raios.uniforms.p.value.set(d.x * .5 + .5, d.y * .5 + .5); raios.uniforms.f.value = d.z < 1 ? H * (a ? .45 : 1) * Math.max(0, 1 - Math.max(0, fora - 1) / .9) : 0; }
+    nq++; if (S0.needsUpdate) pende = true; S0.needsUpdate = pende && nq % N.cada === 0; if (S0.needsUpdate) pende = false; // a sombra não precisa ser refeita em todo quadro
     motor.antes?.(dt); desenhar(); motor.depois?.(dt);
   };
   $('barra').style.transform = 'scaleX(.92)'; await new Promise(f => setTimeout(f, 60));
@@ -146,7 +154,7 @@ async function iniciar() {
     voo(0); cena.userData.passo(0, 0); desenhar(); const f = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0), fim = performance.now() + 4000; gl.flush();
     do await new Promise(f => setTimeout(f, 16)); while (gl.clientWaitSync(f, 0, 0) === gl.TIMEOUT_EXPIRED && performance.now() < fim); gl.deleteSync(f);
   }
-  if (location.hash === '#teste') r.info.autoReset = false, window.teste = { THREE, voo, cena, comp, cam, r, medir, nivel: v => { nivel = v; medir(); }, foto: t => { voo(t); cena.userData.passo(.01, t); desenhar(); } };
+  if (location.hash === '#teste') r.info.autoReset = false, window.teste = { THREE, voo, cena, comp, cam, r, medir, nivel: v => { nivel = v; aplicar(); }, foto: t => { voo(t); cena.userData.passo(.01, t); desenhar(); } };
   motor.r = r; motor.filme = filme; motor.cena = cena; motor.cam = cam; motor.medir = medir; motor.brilho = brilho; motor.hora = h => { sh.value = h; return cena.userData.mudar(h, 0); };
   motor.desenhar = t => { cena.userData.passo(.01, t); desenhar(); };
   motor.foto = c => {
@@ -154,6 +162,6 @@ async function iniciar() {
     if (g.filter !== undefined) g.filter = `blur(${k / 110}px)`; g.imageSmoothingQuality = 'high'; g.drawImage(r.domElement, 0, 0, c.width, c.height);
   };
   await revelar(); if (window.teste) return;
-  motor.laco = v => r.setAnimationLoop(v ? quadro : null); motor.laco(!motor.pausado);
+  motor.laco = v => r.setAnimationLoop(v ? quadro : null); motor.laco(!motor.pausado); motor.medeRitmo();
 }
 iniciar().catch(async e => { console.error(e); await window.abertura; revelar(); document.body.style.background = 'linear-gradient(#39536b,#e0a56b)'; });

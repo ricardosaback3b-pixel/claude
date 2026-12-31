@@ -10,7 +10,7 @@ const ler = nome => uma('b' + nome, async () => {
   return { ...h, a };
 });
 const cat = () => uma('cat', () => fetch(PASTA + 'roupas.json').then(r => r.json()));
-const tex = (n, cor = true) => uma('t' + n, async () => { const t = await new THREE.TextureLoader().loadAsync(PASTA + n); t.colorSpace = cor ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.flipY = false; t.anisotropy = 8; return t; });
+const tex = (n, cor = true) => uma('t' + n, async () => { const t = await new THREE.TextureLoader().loadAsync(PASTA + n); const L = globalThis.TEX_PESSOA ?? 2048; if (t.image.width > L) { const c = document.createElement('canvas'); c.width = L; c.height = Math.round(t.image.height * L / t.image.width); c.getContext('2d').drawImage(t.image, 0, 0, c.width, c.height); t.image = c; } t.colorSpace = cor ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.flipY = false; t.anisotropy = 8; return t; });
 
 function deforma(p, formas) {
   const pos = p.a.pos.slice(), o = p.a.orig, T = p.a.tri;

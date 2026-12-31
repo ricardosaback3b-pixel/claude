@@ -72,7 +72,7 @@ export async function montarCasamento() {
 const DURA = { montagem: 30, chegada: 55, noivo: 20, cortejo: 40, noiva: 42, cerimonia: 22, aliancas: 14, beijo: 17, saida: 26, festa: 40, valsa: 28, pista: 35, bolo: 20, pista2: 25, despedida: 25 };
 const PISTA = [10.2, 4], VOLTA = 2.3;
 
-export async function realizarCasamento(Q, { semente = 7, convidados = matchMedia('(pointer:coarse)').matches ? 14 : 24, andamento, aoMudar } = {}) {
+export async function realizarCasamento(Q, { semente = 7, convidados = matchMedia('(pointer:coarse)').matches || motor.N?.lod < .6 ? 14 : 24, andamento, aoMudar } = {}) {
   const { P } = Q, { chao, sol, folhagem } = motor.cena.userData, cad = P.pecas.filter(p => p.id === 'cadeira_festa' && p.x < 5), mesa = P.pecas.filter(p => p.id === 'cadeira_festa' && p.x > 5);
   const passarela = (x, y) => Math.abs(x) < .76 && y > P.passarela[0] && y < P.passarela[1] ? .04 : 0, mundo = (x, y) => { const [X, Z] = Q.lugar(x, y); return [X, chao(X) + .015 + passarela(x, y), Z]; };
   // lugares marcados: pais na frente, famílias juntas; o mesmo vale para as mesas

@@ -751,8 +751,11 @@
         "obs": "fechamento 24/12: confirmado publicado pelo Metricool"
       },
       "youtube": {
-        "status": "pendente",
-        "motivo": "limite diário de 1 upload do Windsor (plano grátis) já usado hoje"
+        "id": "gpg8fT931Vg",
+        "url": "https://www.youtube.com/watch?v=gpg8fT931Vg",
+        "status": "agendado",
+        "publica_em": "2027-01-02T12:00:00-03:00",
+        "via": "windsor"
       },
       "story_estreou": "17986475835151124"
     },
@@ -982,8 +985,11 @@
       },
       "story_estreou": "18084467879753950",
       "youtube": {
-        "status": "pendente",
-        "motivo": "cota diária de upload do Windsor esgotada (reseta à meia-noite do Pacífico)"
+        "id": "74VsLvBxmAg",
+        "url": "https://www.youtube.com/watch?v=74VsLvBxmAg",
+        "status": "agendado",
+        "publica_em": "2027-01-01T12:00:00-03:00",
+        "via": "windsor"
       }
     },
     {
@@ -1827,8 +1833,11 @@
         "postado_em": "2026-12-30T21:56:14-03:00"
       },
       "youtube": {
-        "status": "pendente",
-        "motivo": "cota diária de upload do Windsor esgotada (reseta à meia-noite do Pacífico, 05:00 de Brasília)"
+        "id": "LMW2ZOPegYc",
+        "url": "https://www.youtube.com/watch?v=LMW2ZOPegYc",
+        "status": "agendado",
+        "publica_em": "2026-12-31T12:00:00-03:00",
+        "via": "windsor"
       },
       "permalink": "https://www.instagram.com/reel/Dhl_FqFNLLk/"
     },

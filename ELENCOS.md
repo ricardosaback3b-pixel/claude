@@ -134,3 +134,6 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Lia mais velha** (LIA_VELHA): desenho `andar_mae`, voz `kokoro:mix:pf_dora*0.8+pm_santa*0.2` pitch 0.95 speed 0.88
 - **Menina** (MENINA): desenho `andar_menina`, voz `kokoro:pf_dora` pitch 1.08 speed 1.08
 - **Bia** (BIA): desenho `andar_estudante_ana`, voz `kokoro:mix:pf_dora*0.85+pm_alex*0.15` pitch 1.05 speed 1.0
+
+## O Segredo do Burj Khalifa (especial em blocos, qui 31/12/2026 17:52)
+- Téo em blocos (fabrica/kits/teo_blocos.js) · narrador em cena · voz do Téo: Piper faber --length-scale 0.88 (fixa, a mesma de todos os vídeos de blocos)

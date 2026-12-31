@@ -1000,11 +1000,14 @@
    },
    "2026-12-31": {
     "17:52": {
-     "historia": "especial",
+     "historia": "o-segredo-do-burj-khalifa",
      "parte": 1,
      "teste": true,
      "skill": "minecraft",
-     "obs": "CONSTRUÇÃO EM BLOCOS com o Téo narrando e aparecendo (no lugar do explicativo sem o Téo; dono, 23/12)"
+     "obs": "CONSTRUÇÃO EM BLOCOS com o Téo narrando e aparecendo (no lugar do explicativo sem o Téo; dono, 23/12)",
+     "titulo": "O Segredo do Burj Khalifa",
+     "subtipo": "especial",
+     "ficha": "fabrica/2026-12-31/1752.json"
     },
     "21:52": {
      "historia": "teo-3d",
@@ -1306,6 +1309,14 @@
     "horario": "11:52",
     "skill": "low-poly",
     "tema": "cachorro foge do estouro na virada; o menino convence a rua a usar fogos de luz sem estampido (fato: audição canina; lei SP 16.897/2018)"
+   },
+   {
+    "slug": "o-segredo-do-burj-khalifa",
+    "titulo": "O Segredo do Burj Khalifa",
+    "data": "2026-12-31",
+    "horario": "17:52",
+    "skill": "minecraft",
+    "tema": "Burj Khalifa: estacas, radier, núcleo em Y, concreto com gelo a 606 m, recuos, agulha com macacos hidráulicos"
    }
   ],
   "vozes": {
@@ -1317,6 +1328,6 @@
    "especial": "Minecraft: o Téo em blocos narra (fabrica/kits/teo_blocos.js). Low-poly (desde 20/12/2026, 'A Luz do Quiosque'): desde 27/12/2026 (dono) o TÉO de fabrica/kits/teo_blocos.js participa da história, aparece nos 2 primeiros segundos e no final, e narra com a voz dele; os outros personagens próprios de cada história em caixas low-poly do kit; legendas amarelas Inter Bold com contorno preto em 2–3 palavras minúsculas, texto do gancho/cartões em Inter Bold branco+amarelo; praia/cenário noturno com lua. Repetir esse padrão em todo low-poly.",
    "e_se": "desde 16/12/2026 (dono, print da Cidade Dividida: \"Quero nesse estilo\"): motor 3d/ MODELO 2, TEO_R6 protagonista e narrador; outras pessoas = elenco CharR6; PROIBIDO o makeHuman do zach-d-films. Ver AGENTE.md > \"E se…? com o Téo no MODELO 2\"."
   },
-  "proximo_especial": "minecraft (qui 31/12 17:52); domingo 3/1 11:52: low-poly ou minecraft conforme alternância (último low-poly 27/12)"
+  "proximo_especial": "domingo 3/1 11:52: low-poly (alternância; último minecraft qui 31/12, último low-poly 27/12), sempre com o Téo"
  }
 }

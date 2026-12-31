@@ -1,0 +1,141 @@
+{
+ "slug": "o-segredo-do-burj-khalifa",
+ "titulo": "O Segredo do Burj Khalifa",
+ "tipo": "unica",
+ "subtipo": "especial",
+ "skill": "minecraft",
+ "status": "planejada",
+ "estilo": "construção em blocos em código (skills/minecraft) com o Téo em blocos",
+ "tema": "como se constrói o Burj Khalifa (828 m na areia): estacas, radier, núcleo em Y, concreto com gelo bombeado a 606 m, recuos que confundem o vento, agulha erguida com macacos hidráulicos",
+ "personagens": {
+  "TEO": "Téo em blocos (fabrica/kits/teo_blocos.js)"
+ },
+ "narrador": "TÉO (em cena)",
+ "voz": "piper faber --length-scale 0.88 (voz do Téo)",
+ "parte_final": 1,
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2026-12-31/1752.json",
+   "roteiro": "Esse é o Burj Khalifa, o prédio mais alto do mundo! Oitocentos e vinte e oito metros, no deserto. Só que o chão ali é areia. Como isso não afunda? Bora construir do zero! Passo um: o chão. Areia sozinha não aguenta esse peso. Então enfiaram estacas de concreto bem fundo, com um metro e meio de largura. Elas seguram pelo atrito com a terra, igual prego na madeira. Em cima, um bloco de concreto gigante junta todas: o radier. Passo dois: o miolo. Prédio fino e alto torce com o vento. Então a planta tem formato de Y: três asas presas num núcleo de seis lados. Uma asa escora a outra, igual um tripé. Passo três: o concreto. Lá faz mais de quarenta e cinco graus. Concreto quente seca rápido demais e racha. Por isso, misturavam gelo e só concretavam de noite. Uma bomba empurrava o concreto até seiscentos e seis metros. Recorde mundial! Passo quatro: o vento. Lá em cima, ele faz redemoinhos que balançam o prédio. A solução: recuos. O prédio vai afinando em degraus, girando em espiral. Cada degrau é diferente, e o redemoinho não se forma. É confundir o vento. Passo cinco: a ponta. Nenhum guindaste alcançava aquela altura. Então montaram a agulha de aço por dentro do prédio, pedaço por pedaço. E empurraram pra cima com macacos hidráulicos: mais de duzentos metros, quatro mil toneladas! Juntando tudo: estacas, radier, núcleo em Y, concreto gelado, recuos e a agulha. Na virada do ano, ele vira um show de luzes! Qual prédio eu construo agora?",
+   "planos": [
+    {
+     "n": 1,
+     "fala": "Esse é o Burj Khalifa, o prédio mais alto do mundo!",
+     "imagem": "GANCHO 0,0 s: Téo em blocos em close (pose 'abre'), câmera recua e sobe até a torre PRONTA inteira atrás dele (degraus em espiral, vidro prateado, ponta de aço), areia dourada, céu de fim de tarde. Texto GRANDE Poppins Bold em 0,0 s: 'BURJ KHALIFA' (KHALIFA em amarelo). Whoosh na abertura."
+    },
+    {
+     "n": 2,
+     "fala": "Oitocentos e vinte e oito metros, no deserto.",
+     "imagem": "Contador odômetro 0 → 828 M com 'tic'; régua vertical ao lado da torre; prédio comum de 10 andares em blocos aos pés dela, minúsculo, etiqueta 'PRÉDIO COMUM'."
+    },
+    {
+     "n": 3,
+     "fala": "Só que o chão ali é areia. Como isso não afunda?",
+     "imagem": "Téo pose 'pensa'; corte lateral do chão (areia amarela por cima, rocha cinza bem embaixo); a torre começa a AFUNDAR na areia com tremida, X vermelho grande; som de fracasso curto."
+    },
+    {
+     "n": 4,
+     "fala": "Bora construir do zero!",
+     "imagem": "Rebobinar: blocos voam de volta e somem (efeito de fita); terreno vazio; Téo pose 'soco'."
+    },
+    {
+     "n": 5,
+     "fala": "Passo um: o chão. Areia sozinha não aguenta esse peso.",
+     "imagem": "Cartão 'PASSO 1 · O CHÃO'; bloco pesado cai na areia e afunda (corte lateral), seta 'AREIA CEDE'."
+    },
+    {
+     "n": 6,
+     "fala": "Então enfiaram estacas de concreto bem fundo, com um metro e meio de largura.",
+     "imagem": "Corte lateral: colunas cinza descendo bloco por bloco até a rocha; etiqueta com seta 'ESTACA · 1,5 M' + cartão amarelo ESTACA com 'ding'."
+    },
+    {
+     "n": 7,
+     "fala": "Elas seguram pelo atrito com a terra, igual prego na madeira.",
+     "imagem": "Zoom numa estaca: setinhas laranja de atrito ao longo dela empurrando para cima; ícone pequeno de prego na tábua ao lado."
+    },
+    {
+     "n": 8,
+     "fala": "Em cima, um bloco de concreto gigante junta todas: o radier.",
+     "imagem": "Laje grossa cinza cai em cima das estacas com 'tum' e poeira; cartão amarelo RADIER."
+    },
+    {
+     "n": 9,
+     "fala": "Passo dois: o miolo. Prédio fino e alto torce com o vento.",
+     "imagem": "Cartão 'PASSO 2 · O MIOLO'; torre retangular fina de teste torce como toalha com setas azuis de vento; Téo chocado; X; rebobina."
+    },
+    {
+     "n": 10,
+     "fala": "Então a planta tem formato de Y: três asas presas num núcleo de seis lados.",
+     "imagem": "Vista de cima: hexágono central cinza + três asas montando bloco por bloco formando um Y; cartão amarelo NÚCLEO EM Y."
+    },
+    {
+     "n": 11,
+     "fala": "Uma asa escora a outra, igual um tripé.",
+     "imagem": "Setas verdes de apoio entre as asas; tripé de câmera em blocos ao lado, que não tomba quando empurrado."
+    },
+    {
+     "n": 12,
+     "fala": "Passo três: o concreto. Lá faz mais de quarenta e cinco graus.",
+     "imagem": "Cartão 'PASSO 3 · O CONCRETO'; sol forte, termômetro de blocos subindo até '45 °C+', ar tremendo de calor."
+    },
+    {
+     "n": 13,
+     "fala": "Concreto quente seca rápido demais e racha.",
+     "imagem": "Bloco de concreto com rachaduras vermelhas aparecendo (V10: risco vermelho); som de 'crec'."
+    },
+    {
+     "n": 14,
+     "fala": "Por isso, misturavam gelo e só concretavam de noite.",
+     "imagem": "Céu vira noite com lua; cubos de gelo azuis caindo na betoneira; etiqueta 'GELO + NOITE' com 'pop'; bloco novo sai liso, sem racha."
+    },
+    {
+     "n": 15,
+     "fala": "Uma bomba empurrava o concreto até seiscentos e seis metros. Recorde mundial!",
+     "imagem": "Cano subindo pela torre em obra com bolinhas cinza correndo dentro; contador 606 M; carimbo 'RECORDE'."
+    },
+    {
+     "n": 16,
+     "fala": "Passo quatro: o vento. Lá em cima, ele faz redemoinhos que balançam o prédio.",
+     "imagem": "Cartão 'PASSO 4 · O VENTO'; espirais azuis se soltando dos lados de uma torre lisa, que balança de um lado pro outro."
+    },
+    {
+     "n": 17,
+     "fala": "A solução: recuos. O prédio vai afinando em degraus, girando em espiral.",
+     "imagem": "Os degraus caem em espiral, cada nível mais estreito; cartão amarelo RECUOS."
+    },
+    {
+     "n": 18,
+     "fala": "Cada degrau é diferente, e o redemoinho não se forma. É confundir o vento.",
+     "imagem": "As espirais azuis batem nos degraus e se desmancham em pedacinhos; etiqueta 'CONFUNDIR O VENTO'; Téo ri."
+    },
+    {
+     "n": 19,
+     "fala": "Passo cinco: a ponta. Nenhum guindaste alcançava aquela altura.",
+     "imagem": "Cartão 'PASSO 5 · A PONTA'; guindaste em blocos com o braço curto demais lá em cima; X."
+    },
+    {
+     "n": 20,
+     "fala": "Então montaram a agulha de aço por dentro do prédio, pedaço por pedaço.",
+     "imagem": "Corte lateral do topo: segmentos de aço montando dentro do núcleo, um sobre o outro."
+    },
+    {
+     "n": 21,
+     "fala": "E empurraram pra cima com macacos hidráulicos: mais de duzentos metros, quatro mil toneladas!",
+     "imagem": "Agulha sobe telescópica para fora do topo, com pistões vermelhos empurrando; etiquetas '200 M+' e '4.000 T+'; cartão amarelo MACACO HIDRÁULICO com 'ding'."
+    },
+    {
+     "n": 22,
+     "fala": "Juntando tudo: estacas, radier, núcleo em Y, concreto gelado, recuos e a agulha.",
+     "imagem": "Torre pronta; cada peça acende em sequência no corte/na torre com etiqueta (ESTACAS, RADIER, Y, GELO, RECUOS, AGULHA)."
+    },
+    {
+     "n": 23,
+     "fala": "Na virada do ano, ele vira um show de luzes! Qual prédio eu construo agora?",
+     "imagem": "Noite: fachada com faixas de luz colorida subindo; fogos SÓ como pontinhos de luz ao longe no horizonte (nada perto de gente); Téo acena para a câmera no plano final."
+    }
+   ]
+  }
+ ]
+}

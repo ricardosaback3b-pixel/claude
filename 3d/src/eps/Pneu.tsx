@@ -21,7 +21,7 @@ const M3 = (c: string, r = 0.6) => <meshStandardMaterial color={c} roughness={r}
 type CPx = Partial<React.ComponentProps<typeof CharR6>> & { pos: V3 };
 const Lagr: React.FC<{ t: number }> = ({ t }) => <>{[-1, 1].map((k) => { const q = (t * 0.7 + (k > 0 ? 0.45 : 0)) % 1; return <mesh key={k} position={[k * 0.21, -0.03 - q * 0.36, HH / 2 + 0.03]} scale={[1, 1.5, 0.6]}><sphereGeometry args={[0.05 * Math.sin(Math.min(1, q * 3 + 0.3) * PI / 2), 12, 10]} /><meshBasicMaterial color="#6ec8ff" toneMapped={false} /></mesh>; })}</>;
 /** ap = aparelho no ouvido; q = descabelada e com fuligem; blow = vento no cabelo */
-const Vo: React.FC<CPx & { ap?: boolean; q?: boolean; blow?: number; t?: number; tear?: boolean }> = ({ ap, q, tear, blow = 0, t = 0, ...o }) => (
+export const Vo: React.FC<CPx & { ap?: boolean; q?: boolean; blow?: number; t?: number; tear?: boolean }> = ({ ap, q, tear, blow = 0, t = 0, ...o }) => (
   <C look={q ? { ...ZEZE, hairStyle: "none" } : ZEZE} idle={t} {...o} headKids={<group>
     {tear && <Lagr t={t} />}
     {ap && <group position={[HH / 2 + 0.07, 0, 0.1]}><RB s={[0.12, 0.3, 0.17]} p={[0, 0.06, -0.06]} c="#f4e2cc" /><RB s={[0.1, 0.1, 0.14]} p={[-0.01, -0.09, 0.07]} c="#c8a888" /><mesh position={[0.07, 0.13, -0.05]}><sphereGeometry args={[0.035, 10, 8]} /><meshBasicMaterial color={q ? "#ff4a3a" : "#3aff7a"} toneMapped={false} /></mesh></group>}
@@ -57,12 +57,12 @@ const VO = { tex: papel, chao: ["#9a5f36", "#b87848", "#a96c3f"] as [string, str
   { s: [0.5, 0.7, 0.5], p: [3.9, 0.35, -3.0], c: "#c8643a" }, { s: [0.9, 1.3, 0.9], p: [3.9, 1.3, -3.0], c: "#3f9a3a" }, { s: [0.6, 0.9, 0.6], p: [3.9, 2.2, -3.0], c: "#58b648" },
   { s: [3.0, 0.03, 2.4], p: [0, 0.03, 0.8], c: "#d84a4a" }, { s: [0.18, 2.7, 0.3], p: [-1.95, 3.4, -3.75], c: "#c8283a" }, { s: [0.5, 3.0, 0.2], p: [1.55, 3.3, -3.65], c: "#d8404a" }, { s: [0.5, 3.0, 0.2], p: [-1.6, 3.3, -3.65], c: "#d8404a" },
 ] as { s: V3; p: V3; c: string }[] };
-const Casa: React.FC<{ t: number; boom?: number; vento?: number; polt?: V3 | null }> = ({ polt = null, ...o }) => <group><Sala {...o} vo={VO} />{(o.boom ?? -1) < 0 && <group position={[0, 3.4, -3.84]}><mesh><planeGeometry args={[2.7, 2.6]} /><meshBasicMaterial color="#a8dcf8" toneMapped={false} /></mesh><B s={[2.9, 0.16, 0.3]} p={[0, -1.35, 0.1]} c="#fff" /><B s={[2.9, 0.16, 0.2]} p={[0, 1.35, 0.05]} c="#fff" /><B s={[0.12, 2.7, 0.12]} p={[0, 0, 0.05]} c="#fff" />{[-0.6, 0.7].map((x, i) => <mesh key={i} position={[x, 0.3 + i * 0.4, 0.02]}><planeGeometry args={[0.8, 0.26]} /><meshBasicMaterial color="#fff" toneMapped={false} /></mesh>)}</group>}{polt && <Polt p={polt} />}</group>;
-const Luz: React.FC<{ frio?: boolean }> = ({ frio }) => <Sun at={[0, 1, 0]} span={12} c={frio ? "#c8d8ff" : "#ffe6c0"} i={frio ? 1.5 : 2.3} hemi={frio ? ["#a8b8e0", "#5a5a78", 1.2] : ["#fff4e0", "#a88868", 1.5]} />;
+export const Casa: React.FC<{ t: number; boom?: number; vento?: number; polt?: V3 | null }> = ({ polt = null, ...o }) => <group><Sala {...o} vo={VO} />{(o.boom ?? -1) < 0 && <group position={[0, 3.4, -3.84]}><mesh><planeGeometry args={[2.7, 2.6]} /><meshBasicMaterial color="#a8dcf8" toneMapped={false} /></mesh><B s={[2.9, 0.16, 0.3]} p={[0, -1.35, 0.1]} c="#fff" /><B s={[2.9, 0.16, 0.2]} p={[0, 1.35, 0.05]} c="#fff" /><B s={[0.12, 2.7, 0.12]} p={[0, 0, 0.05]} c="#fff" />{[-0.6, 0.7].map((x, i) => <mesh key={i} position={[x, 0.3 + i * 0.4, 0.02]}><planeGeometry args={[0.8, 0.26]} /><meshBasicMaterial color="#fff" toneMapped={false} /></mesh>)}</group>}{polt && <Polt p={polt} />}</group>;
+export const Luz: React.FC<{ frio?: boolean }> = ({ frio }) => <Sun at={[0, 1, 0]} span={12} c={frio ? "#c8d8ff" : "#ffe6c0"} i={frio ? 1.5 : 2.3} hemi={frio ? ["#a8b8e0", "#5a5a78", 1.2] : ["#fff4e0", "#a88868", 1.5]} />;
 const Quintal: React.FC = () => <><B s={[200, 0.2, 200]} p={[0, -0.1, -30]} c="#8cc86a" cast={false} />{Array.from({ length: 6 }, (_, i) => <group key={i} position={[-12 + i * 5, 0, -13]}><B s={[4, 3.6, 3]} p={[0, 1.8, 0]} c={CB[i]} /><mesh position={[0, 4.4, 0]} rotation={[0, PI / 4, 0]}><coneGeometry args={[3.2, 1.8, 4]} />{M3("#b8503a")}</mesh><B s={[0.9, 1.7, 0.1]} p={[0, 0.85, 1.55]} c="#6a4426" /></group>)}<Nuvens y={34} z={-90} /></>;
 const CEU = "#7cc4f4", POS = "#b4cbd6";
 type Shot = { sky: string; fog: [number, number]; cam: Cam; node: React.ReactNode; flash?: number };
-const pop = (t: number, a: number) => (t < a ? 0 : t < a + 0.12 ? smooth(t, a, a + 0.12) * 1.15 : 1 + 0.15 * (1 - smooth(t, a + 0.12, a + 0.24)));
+export const pop = (t: number, a: number) => (t < a ? 0 : t < a + 0.12 ? smooth(t, a, a + 0.12) * 1.15 : 1 + 0.15 * (1 - smooth(t, a + 0.12, a + 0.24)));
 
 const shotAt = (t: number): Shot => {
   const say = (l: number) => (t > L[l] && t < L[l] + T.d[l] ? 0.4 + 0.35 * Math.sin((t - L[l]) * 26) : 0);

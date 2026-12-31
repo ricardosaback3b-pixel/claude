@@ -985,6 +985,26 @@
         "status": "pendente",
         "motivo": "cota diária de upload do Windsor esgotada (reseta à meia-noite do Pacífico)"
       }
+    },
+    {
+      "historia": "tou-no-bailao",
+      "titulo": "Vó, eu tô no bailão",
+      "data": "2026-12-31",
+      "modelo": "2",
+      "tipo": "comedia-curta",
+      "status": "aprovado",
+      "video": "videos/teo3d/tou-no-bailao.mp4",
+      "capa": "videos/teo3d/tou-no-bailao-capa.jpg",
+      "legenda": "Minha vó ligou perguntando onde eu tava… 🦵\nFalei: no bailão, batendo coxa. Ela veio me buscar. E ficou. 🎆\nQual vó da sua família ia dançar assim? 👇\n\n#batecoxa #humor #animacao3d #vovó #anonovo",
+      "duracao": 32.7,
+      "composicao": "Bailao (src/eps/Bailao.tsx) + ep_bailao/som.py",
+      "producao": "Feito no chat com o dono na noite de 30/12 (pedido: \"o vídeo do Téo de amanhã seja outro meme\", o do bailão batendo coxa). Substitui a história da fila neste dia; a fila continua na sexta. NÃO refazer.",
+      "musica": "batida original sintetizada (sem o áudio da música do meme); exceção ao piano por ser comédia de dança",
+      "qc": {
+        "imagem": "1080x1920, 30 fps; folha do vídeo inteiro conferida; 0 quadros piscando",
+        "vozes": "Piper, conferidas com whisper; \"bailão\" soa perto de \"balão\"",
+        "nota_viral": null
+      }
     }
   ],
   "vozes": {
@@ -1013,7 +1033,8 @@
     "vo_dita": "= zeze: Piper faber 0.88 + ffmpeg asetrate=22050*1.1,aresample=22050,atempo=0.86,vibrato=f=5:d=0.1 (vó Dita, Vila da cerca 29/12; \"Lá-lá-lá!\" escrito \"Lá, lá, lá!\" no Piper)",
     "seu_abilio": "= vicente: Piper faber 0.88 + ffmpeg asetrate=22050*0.92,aresample=22050,atempo=1.06,vibrato=f=4:d=0.06 (ancião, Vila da cerca 29/12; \"Toma\" no começo vira \"Como\" -> \"Tome\")",
     "sino_vila": "SOM-ASSINATURA original: 3d/audio/vila-sino-plem.wav (sino de bronze sintetizado, PLÉM, 2,4 s), gerado em ep_vila/sons.py",
-    "assobio_vila": "SOM-ASSINATURA original: 3d/audio/vila-assobio.wav (fiu-fiu sintetizado, sol5->ré6 duas vezes, 0,45 s), gerado em ep_vila/sons.py"
+    "assobio_vila": "SOM-ASSINATURA original: 3d/audio/vila-assobio.wav (fiu-fiu sintetizado, sol5->ré6 duas vezes, 0,45 s), gerado em ep_vila/sons.py",
+    "mae_telefone": "mae + highpass=f=300,lowpass=f=3800 (ep_bailao)"
   },
   "elenco": {
     "teo": "TEO em src/Scene.tsx (ficha 3d/teo_mascote.png)",
@@ -1286,7 +1307,8 @@
     "2026-12-24": "2",
     "2026-12-25": "2",
     "2026-12-28": "1",
-    "2026-12-27": "2"
+    "2026-12-27": "2",
+    "2026-12-31": "2"
   },
   "modelo_regra": "O dono escolhe o modelo de cada vídeo (anotar em modelo_por_data, ex.: {\"2026-12-10\": \"2\"}); sem escolha, a fábrica decide pela história (tensa = 2, comédia = 1).",
   "regra_filmes": "Dono 8/12: histórias do Modelo 2 baseadas em filmes tensos (como O Poço), mudando a história; regras em 3d/historias/fila/filmes-modelo2.md",
@@ -1349,6 +1371,11 @@
       "slug": "vila-da-cerca",
       "titulo": "Nessa cidade, quem atravessa perde a voz",
       "travado": "escolhido e travado na estação EM BREVE de 29/12 (7h57), a partir da linha de vila-da-cerca na fila (filmes-modelo2.md); roteiro ainda não escrito; não mudar"
+    },
+    "2026-12-31": {
+      "slug": "tou-no-bailao",
+      "titulo": "Vó, eu tô no bailão",
+      "travado": "pedido do dono em 30/12/2026 no chat (meme do bailão); não mudar. Cartaz EM BREVE pode usar a capa real"
     }
   },
   "regra_titulo_travado": "Dono 10/12/2026: o cartaz EM BREVE do Téo 3D NUNCA sai só com 'NOVA HISTÓRIA DO TÉO'; tem que ter o título da história. O título de cada dia fica em titulo_por_data[AAAA-MM-DD] = {slug, titulo}. Quem chegar primeiro (o cartaz EM BREVE de manhã) escolhe a história (historia_atual se ainda não publicada; senão a 1ª de fila_historias, respeitando modelo_por_data) e escreve o título 'Nessa cidade, ...' (até ~45 caracteres, sem nome de filme). Depois disso a história e o título ficam TRAVADOS: a produção das 15:23 usa exatamente esse slug e esse título na capa, na legenda e no vídeo.",

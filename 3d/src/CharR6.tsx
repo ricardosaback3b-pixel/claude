@@ -229,7 +229,22 @@ const HeadLamp: React.FC<{ y: number; z: number; on: boolean; beam?: boolean }> 
     </group>
   );
 };
-export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rotY?: number; expr?: Expr; mouth?: number; armR?: number; armL?: number; walk?: number | null; scale?: number; bob?: number; lamp?: boolean; idle?: number; beam?: boolean; sit?: number; headTilt?: number; flatSkin?: boolean; noFace?: boolean; headKids?: React.ReactNode; armOut?: number }> = ({ look: L, pos, rotY = 0, expr = "neutral", mouth = 0, armR = 0, armL = 0, walk = null, scale = 1, bob = 0, lamp = true, idle = 0, beam = true, sit = 0, headTilt = 0, flatSkin = false, noFace = false, headKids, armOut = 0 }) => {
+// passo "bater coxa" (31/12/2026): perna em 2 peças; a = abertura (rad). Coxa abre para o lado, canela fica reta no chão, a = 0 junta e bate.
+const meia = new Map<string, THREE.Texture>();
+const legHalf = (L: R6Look, sd: number, top: boolean) => {
+  const k = sd + (top ? "t" : "b") + JSON.stringify(L);
+  if (!meia.has(k)) { const t = legTex(L, sd).clone(); t.repeat.set(1, 0.5); t.offset.set(0, top ? 0.5 : 0); t.needsUpdate = true; meia.set(k, t); }
+  return meia.get(k)!;
+};
+const PernaCoxa: React.FC<{ L: R6Look; sd: number; a: number }> = ({ L, sd, a }) => (
+  <group position={[sd * (U / 2 + 0.01), 2 * U, 0]} rotation={[0, 0, sd * a]}>
+    <Box s={[U - 0.02, U + 0.1, U]} c={L.pants} p={[0, -U / 2, 0]} front={legHalf(L, sd, true)} r={0.04} />
+    <group position={[0, -U, 0]} rotation={[0, 0, -sd * a]}>
+      <Box s={[U - 0.03, U, U - 0.01]} c={L.pants} p={[0, -U / 2, 0]} front={legHalf(L, sd, false)} r={0.04} />
+    </group>
+  </group>
+);
+export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rotY?: number; expr?: Expr; mouth?: number; armR?: number; armL?: number; walk?: number | null; scale?: number; bob?: number; lamp?: boolean; idle?: number; beam?: boolean; sit?: number; headTilt?: number; flatSkin?: boolean; noFace?: boolean; headKids?: React.ReactNode; armOut?: number; coxa?: number; vira?: number }> = ({ look: L, pos, rotY = 0, expr = "neutral", mouth = 0, armR = 0, armL = 0, walk = null, scale = 1, bob = 0, lamp = true, idle = 0, beam = true, sit = 0, headTilt = 0, flatSkin = false, noFace = false, headKids, armOut = 0, coxa, vira = 0 }) => {
   // flatSkin (29/12/2026, lição do Espirro): pele com cor fixa da ficha em qualquer luz
   const skinM = flatSkin ? flatSkinMat(L.skin) : plast(L.skin, 0.45);
   // movimento fluido: pernas em seno, braços com atraso de fase e "ease" (mais tempo nas pontas), corpo sobe/desce e balança
@@ -245,9 +260,9 @@ export const CharR6: React.FC<{ look: R6Look; pos: [number, number, number]; rot
   const root = useRef<THREE.Group>(null);
   useLayoutEffect(() => { root.current?.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh && !(m.material as THREE.Material).transparent) { m.castShadow = true; m.receiveShadow = true; } }); });
   return (
-    <group ref={root} position={[pos[0], pos[1] + bob + yb, pos[2]]} rotation={[0, rotY, sway]} scale={scale}>
+    <group ref={root} position={[pos[0], pos[1] + bob + yb - (coxa ? U * (1 - Math.cos(coxa)) * scale : 0), pos[2]]} rotation={[0, rotY + vira, sway]} scale={scale}>
       {/* pernas 1x2x1 (fenda entre elas) */}
-      {[-1, 1].map((sd) => (
+      {[-1, 1].map((sd) => coxa !== undefined ? <PernaCoxa key={sd} L={L} sd={sd} a={coxa} /> : (
         <group key={sd} position={[sd * (U / 2 + 0.01), 2 * U, 0]} rotation={[sd * sw - sit * Math.PI / 2, 0, 0]}>
           <Box s={[U - 0.02, 2 * U, U]} c={L.pants} p={[0, -U, 0]} front={legTex(L, sd)} r={0.04} />
         </group>

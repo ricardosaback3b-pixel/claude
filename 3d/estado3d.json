@@ -1791,7 +1791,16 @@
         "media_id": "18481659430140021"
       },
       "media_id": "18034503191876562",
-      "publicado_em": "2026-12-30T21:54:47-03:00"
+      "publicado_em": "2026-12-30T21:54:47-03:00",
+      "tiktok": {
+        "status": "enviado",
+        "via": "windsor",
+        "obs": "Windsor aceitou, sem id; NÃO reenviar"
+      },
+      "youtube": {
+        "status": "pendente",
+        "motivo": "cota diária de upload do Windsor esgotada (reseta à meia-noite do Pacífico, 05:00 de Brasília)"
+      }
     },
     {
       "slug": "pneu",

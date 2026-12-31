@@ -3,7 +3,7 @@
  "titulo": "O Pisca-Pisca das 23h41",
  "tipo": "unica",
  "genero": "conto leve de família (emoção + humor), final feliz",
- "status": "planejada",
+ "status": "publicada",
  "estilo": "andar",
  "narrador": "LIA",
  "biblia": "Conto de uma parte só. 30/12, 5h30: o pai da Lia sobe na laje com 214 m de pisca-pisca. Às 23h41 liga tudo: as luzes piscam 3 vezes e apagam; a vizinha Dona Neide reclama ('não é aeroporto!'), mas a rua fica embaixo da rota do aeroporto (avião a cada 4 min). No caderno do pai: 'VOO 1083 · 23h41 · JANELA 32A'. É o voo do irmão Caio, que mora em Lisboa há 3 anos e volta de surpresa; 3 piscadas = o 'te amo' de quando o pai piscava a luz do quarto dele. Dia 31 as luzes escrevem OI CAIO. 23h30 o disjuntor desarma; o pai religa e desliga o forno, cai de novo. Lia corre até a Dona Neide; ela joga uma extensão por cima do muro ('Eu reclamo do pisca, não do menino'). 23h40 acende; 23h41 três piscadas; Caio manda foto 'PAI, EU VI.'; chega 01h10 com a mala; Dona Neide fica pra ceia.",
@@ -78,7 +78,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "planejada",
+   "status": "publicado",
    "ficha": "fabrica/2026-12-30/1452.json",
    "resumo": "O pai monta 214 m de pisca-pisca para piscar 3 vezes às 23h41, quando o avião do filho que mora em Lisboa passa por cima da casa; o disjuntor cai e a vizinha que reclamava salva a noite.",
    "script": {

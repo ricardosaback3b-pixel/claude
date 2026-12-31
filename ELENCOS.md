@@ -47,7 +47,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 
 ## E Se Você Soltasse uma Moeda do Arranha-Céu? (`e-se-moeda-do-arranha-ceu`) — estilo `zach-d-films (3D cartoon em código)`, publicada
 
-## E Se Eu Perseguisse a Meia-Noite? (`e-se-perseguisse-a-meia-noite`) — estilo `motor 3d/ MODELO 2 (CharR6)`, planejada
+## E Se Eu Perseguisse a Meia-Noite? (`e-se-perseguisse-a-meia-noite`) — estilo `motor 3d/ MODELO 2 (CharR6)`, publicada
 
 ## O Andar que Não Existe (`elevador`) — estilo `andar`, concluida
 - **Você** (PROTAGONISTA): desenho `andar_voce`, voz `kokoro:pm_alex` pitch 1.04 speed 1.0
@@ -87,7 +87,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Seu Zeca** (ZECA): desenho `andar_zelador`, voz `piper:faber` pitch 0.98 speed 0.98
 - **Seu Valter** (VALTER): desenho `andar_empresario`, voz `kokoro:pm_santa` pitch 0.99 speed 1.0
 
-## O Pisca-Pisca das 23h41 (`o-pisca-pisca-das-23h41`) — estilo `andar`, planejada
+## O Pisca-Pisca das 23h41 (`o-pisca-pisca-das-23h41`) — estilo `andar`, publicada
 - **Lia** (LIA): desenho `andar_menina`, voz `kokoro:pf_dora` pitch 1.08 speed 1.06
 - **Pai** (PAI): desenho `andar_pai`, voz `kokoro:pm_santa` pitch 0.98 speed 0.96
 - **Caio** (CAIO): desenho `andar_amigo_cacheado`, voz `kokoro:pm_alex` pitch 1.03 speed 1.04
@@ -96,6 +96,9 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 ## O Segredo da Muralha (`o-segredo-da-muralha`) — estilo `minecraft (blocos em código)`, publicada
 
 ## O Segredo da Pirâmide (`o-segredo-da-piramide`) — estilo `construção em blocos em código (skills/minecraft) com o Téo em blocos`, concluida
+
+## O Segredo do Burj Khalifa (`o-segredo-do-burj-khalifa`) — estilo `construção em blocos em código (skills/minecraft) com o Téo em blocos`, planejada
+- Téo em blocos (fabrica/kits/teo_blocos.js) · narrador em cena · voz do Téo: Piper faber --length-scale 0.88 (fixa, a mesma de todos os vídeos de blocos) · especial qui 31/12/2026 17:52
 
 ## O Sombra da Sala 12 (`o-sombra-da-sala-12`) — estilo `andar`, concluida
 - **Teo** (TEO): desenho `andar_menino`, voz `kokoro:pm_alex` pitch 1.12 speed 1.04
@@ -134,6 +137,3 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Lia mais velha** (LIA_VELHA): desenho `andar_mae`, voz `kokoro:mix:pf_dora*0.8+pm_santa*0.2` pitch 0.95 speed 0.88
 - **Menina** (MENINA): desenho `andar_menina`, voz `kokoro:pf_dora` pitch 1.08 speed 1.08
 - **Bia** (BIA): desenho `andar_estudante_ana`, voz `kokoro:mix:pf_dora*0.85+pm_alex*0.15` pitch 1.05 speed 1.0
-
-## O Segredo do Burj Khalifa (especial em blocos, qui 31/12/2026 17:52)
-- Téo em blocos (fabrica/kits/teo_blocos.js) · narrador em cena · voz do Téo: Piper faber --length-scale 0.88 (fixa, a mesma de todos os vídeos de blocos)

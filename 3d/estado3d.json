@@ -1772,7 +1772,7 @@
       "titulo": "Ele só pediu pra falar \"A\"",
       "data": "2026-12-30",
       "hora": "21:52",
-      "status": "aprovado",
+      "status": "publicado",
       "video": "videos/teo3d/fala-a.mp4",
       "capa": "videos/teo3d/fala-a-capa.jpg",
       "legenda": "Ele só pediu pra eu falar \"A\"… 😱\nE o doutor achou só um pouquinho vermelha.\nQuem da sua família grita assim? 👇\n\n#humor #animacao3d #medico",
@@ -1789,7 +1789,9 @@
         "postado_em": "2026-12-30T16:59:00-03:00",
         "imagem": "videos/teo3d/fala-a-embreve-2026-12-30.jpg",
         "media_id": "18481659430140021"
-      }
+      },
+      "media_id": "18034503191876562",
+      "publicado_em": "2026-12-30T21:54:47-03:00"
     },
     {
       "slug": "pneu",

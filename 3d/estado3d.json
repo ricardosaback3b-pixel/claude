@@ -1793,14 +1793,17 @@
       "media_id": "18034503191876562",
       "publicado_em": "2026-12-30T21:54:47-03:00",
       "tiktok": {
-        "status": "enviado",
+        "id": "7725265626033310983",
+        "url": "https://www.tiktok.com/@mundo.em.historias1/video/7725265626033310983",
+        "status": "publicado",
         "via": "windsor",
-        "obs": "Windsor aceitou, sem id; NÃO reenviar"
+        "postado_em": "2026-12-30T21:56:14-03:00"
       },
       "youtube": {
         "status": "pendente",
         "motivo": "cota diária de upload do Windsor esgotada (reseta à meia-noite do Pacífico, 05:00 de Brasília)"
-      }
+      },
+      "permalink": "https://www.instagram.com/reel/Dhl_FqFNLLk/"
     },
     {
       "slug": "pneu",

@@ -1007,7 +1007,8 @@
           "obs": "CONSTRUÇÃO EM BLOCOS com o Téo narrando e aparecendo (no lugar do explicativo sem o Téo; dono, 23/12)",
           "titulo": "O Segredo do Burj Khalifa",
           "subtipo": "especial",
-          "ficha": "fabrica/2026-12-31/1752.json"
+          "ficha": "fabrica/2026-12-31/1752.json",
+          "publicado": true
         },
         "21:52": {
           "historia": "teo-3d",

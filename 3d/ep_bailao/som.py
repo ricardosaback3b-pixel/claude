@@ -19,12 +19,12 @@ for k, (q, txt, ls) in F.items():
     v[k] = sf.read(out)[0]; d[k] = len(v[k]) / SR
 BT = .70655 / 2; X0 = 12.93          # meia batida da música do meme; X0: entrada da batida na referência (compasso = 8 BT)
 fr = lambda x: round(x * 30) / 30
-NB0, NB1, NB2 = 10, 12, 24
+NB0, NB1, NB2 = 8, 12, 24   # as 3 entradas começam no início da frase do refrão (meia batida 9), pedido do dono 31/12
 R0 = fr(NB0 * BT); s = dict(v1=R0 + .62);          # abre dançando (0,0 s); R0: o telefone toca
 s['t1'] = s['v1'] + d['v1'] + .22; s['t2'] = s['t1'] + d['t1'] + .42
 D1 = fr(s['t2'] + d['t2'] + .12); Q = fr(D1 + NB1 * BT)          # Q: a música para
 s['v2'] = Q + 1.55; s['v3'] = s['v2'] + d['v2'] + .38
-D2 = fr(s['v3'] + d['v3'] + .38); FG = D2 + 8 * BT                # FG: meia-noite, fogos
+D2 = fr(s['v3'] + d['v3'] + .38); FG = D2 + 7 * BT                # FG: meia-noite, fogos
 E2 = fr(D2 + NB2 * BT); s['m1'] = E2 + .75; END = fr(s['m1'] + d['m1'] + .75)
 for k, (q, txt, _) in F.items():
     a = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f'{D}/wav/{k}.wav', '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], capture_output=True).stdout, np.int16).astype(np.float32) / 32768
@@ -75,7 +75,8 @@ if REF:
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', REF, '-ac', '2', '-ar', str(SR), f'{D}/wav/ref.wav'], check=True); X = sf.read(f'{D}/wav/ref.wav')[0]
     def trecho(b0, nb):
         a = int((X0 + b0 * BT) * SR); x = X[a:a + int(nb * BT * SR)].copy(); f = 240; x[:f] *= np.linspace(0, 1, f)[:, None]; x[-f:] *= np.linspace(1, 0, f)[:, None]; return x / np.sqrt((x ** 2).mean()) * .24
-    m0, m1, m2 = trecho(8, NB0), trecho(0, NB1), trecho(0, NB2)
+    m0, m1, m2 = trecho(9, NB0), trecho(9, NB1), np.concatenate([trecho(9, 15), trecho(0, NB2 - 15)])   # depois da 24 vem palavrão: volta ao compasso 0
+    k = int(.15 * SR); m0[-k:] *= np.linspace(1, 0, k)[:, None] ** 2   # tira o 'ba' da frase seguinte antes do telefone
 else: m0, m1, m2 = batida(0, NB0, True), batida(D1, NB1, False), batida(D2, NB2, True)
 put(m0[:int(R0 * SR)], 0, 1.0); put(m1, D1, .95); put(m2, D2, 1.1)
 if SEM: L[:] = 0; m1 = m1 * 0; m2 = m2 * 0

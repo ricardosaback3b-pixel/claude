@@ -1,7 +1,7 @@
 {
  "data": "2026-12-31",
  "fuso": "America/Sao_Paulo",
- "status": "produzido",
+ "status": "aprovado",
  "criado_em": "2026-12-31T01:20:00Z",
  "criado_por": "Fábrica 1 · Planejamento (30/12 21:47) · estrategista",
  "horario": "17:52",
@@ -247,9 +247,10 @@
   "V8": "ok (828, 606)",
   "V10": "ok (rachadura riscada → bloco liso)",
   "V12": "ok (passos crescem até a agulha)",
-  "producao": "aplicado V1 (objeto/etiqueta em todo plano), V3, V4; V2/V5–V7 não se aplicam"
+  "producao": "aplicado V1 (objeto/etiqueta em todo plano), V3, V4; V2/V5–V7 não se aplicam",
+  "qc": "ok: V1 (objeto/etiqueta em todo plano); V3 ok; V4 ok; V2, V5, V6, V7 não se aplicam (especial de uma parte, sem prazo, sem votação/META)"
  },
- "contexto_antes_do_pedido": "ok: sem pedido no vídeo; convite só na legenda e na pergunta final",
+ "contexto_antes_do_pedido": "ok, sem pedido no vídeo (pergunta aberta só no fim, 79,5 s de 82,0 s)",
  "anteriormente": "não se aplica (uma parte só)",
  "v14": "formato novo: sem balão",
  "comentario_destaque": null,
@@ -285,5 +286,58 @@
   }
  },
  "produzido_em": "2026-12-31T19:05:00Z",
- "qualidade_maior": "2 quadros de cada plano conferidos antes do render final (folhas /tmp/snap*); corrigidos: cor do show de luzes vazando para outros planos, nuvens tapando a câmera no topo, câmera da torre lisa atrás do prédio, Téo saindo do plano final, plano do radier sem mostrar as estacas, transparência do topo trocada por corte"
+ "qualidade_maior": "2 quadros de cada plano conferidos antes do render final (folhas /tmp/snap*); corrigidos: cor do show de luzes vazando para outros planos, nuvens tapando a câmera no topo, câmera da torre lisa atrás do prédio, Téo saindo do plano final, plano do radier sem mostrar as estacas, transparência do topo trocada por corte",
+ "revisado_em": "2026-12-31T19:40:00Z",
+ "revisao_qc": {
+  "checado": [
+   "ficha x vídeo (história, Parte 1, Téo, voz do Téo Piper faber 0.88)",
+   "calendário 31/12 17:52 = especial minecraft (bate)",
+   "folha de quadros 2 por segundo do vídeo inteiro (164 quadros) + quadros densos nos planos suspeitos",
+   "Téo nos 2 primeiros segundos e no final; BURJ KHALIFA escrito e falado em 0,0 s",
+   "5 passos numerados com problema → solução → porquê desenhado; teste do leigo ok",
+   "6 cartões de termo e números conferidos com fontes/pesquisa da ficha (828 m, 1,5 m, 45 °C+, 606 m, 200 m+, 4.000 t+)",
+   "transcrição faster-whisper bate com o roteiro (whisper base erra nomes: Burj, radier, Y; fala ok)",
+   "áudio: 81,97 s, -14,7 LUFS, sem silêncio longo (só 0,9 s no fim), piano + efeitos",
+   "1080x1920 30 fps; links raw do vídeo e da capa 200",
+   "legenda: linha 1 gancho, \"Manda pra quem\", 3 hashtags; sem Parte/votação/ANTERIORMENTE"
+  ],
+  "defeitos_corrigidos": [
+   "plano do tripé (31,6–32,8 s): rosto do Téo cortado na borda esquerda e tripé quase fora do quadro (defeito da lista que reprova) → câmera mais aberta, Téo inteiro apontando para o tripé inteiro",
+   "plano \"torce com o vento\" (24,9–26,4 s): a câmera cortava para o Téo antes de a torre torcer (a fala falava da torre, a imagem não mostrava) e o X vermelho tapava o rosto do Téo → torção começa logo após a torre subir (24,35 s), X cai sobre a torre torcendo e o Téo reage só depois (26,0 s)"
+  ],
+  "como": "scene.part ajustado (tempo da torção/setas de vento e 2 planos de câmera); só os quadros 686–797 e 944–987 re-renderizados (mesmo motor, 540x960 → 1080x1920, sobreposições do compose_teo.py) e emendados no vídeo; áudio intacto (mesmos tempos de fala e efeitos)",
+  "observacao": "duração 82,0 s, 2 s acima do alvo 60–80 s do formato (regra: nunca cortar passo); dentro do limite 45–90 s"
+ },
+ "anteriormente_ok": "não se aplica (uma parte só)",
+ "resultado_cedo_ok": "não se aplica (não é META)",
+ "regras_virais_ok": {
+  "formato": "formato novo: regras de séries (relógio, ANTERIORMENTE, votação, V2/V5–V7) não se aplicam (AGENTE.md)",
+  "gancho_0s": "ok",
+  "frases_curtas": "ok",
+  "tela_com_numero": "ok (contadores 828 M e 606 M, termômetro)",
+  "final_junta_passos": "ok (peças acendendo + show de luzes)",
+  "legenda_manda_pra_quem": "ok",
+  "defeitos_qualidade_maior": "corrigido (2 planos)"
+ },
+ "referencia_25_11_ok": {
+  "R1": "não se aplica (formato novo: gancho = nome escrito GRANDE + Téo em close)",
+  "R2": "não se aplica (narração do Téo)",
+  "R3": "ok (câmera sempre em movimento)",
+  "R4": "não se aplica (sem perigo a pessoas)",
+  "R5": "não se aplica (sem votação)",
+  "R6": "ok com nota (82 s; formato 60–80 s)",
+  "R7": "não se aplica",
+  "R8": "ok"
+ },
+ "nota_viral": {
+  "nota": 8,
+  "itens": {
+   "a_parada_do_dedo": 2,
+   "b_gancho": 2,
+   "c_ritmo": 2,
+   "d_curiosidade": 1,
+   "e_final_envio": 1
+  },
+  "motivo": "a) Téo em close + BURJ KHALIFA grande + fala em 0,1 s; b) nome + 828 m + \"como isso não afunda?\" entende-se sozinho; c) corte ~2–3 s, objeto novo em todo plano (V1), 3 fracassos com X; d) pergunta respondida já no passo 1 (não segura até o fim), números visíveis; e) final junta os passos e show de luzes, mas o \"manda pra quem\" fica só na legenda"
+ }
 }

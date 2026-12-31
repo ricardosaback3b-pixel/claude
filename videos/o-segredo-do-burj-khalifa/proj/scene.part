@@ -154,7 +154,7 @@ function blockMatrix(b, t) {
   let I = null;
   for (const iv of b.iv) { const tin = iv[0], tout = iv[1]; const outDur = iv[2] === 'rew' ? .32 : .25; if (t >= tin - b.D && (tout == null || t < tout + outDur)) { I = iv; break; } }
   if (!I) return ZERO;
-  if (b.type === 'glass' && window.__cut5 > .5 && b.y > 26 && Math.cos(Math.atan2(b.z, b.x) - Math.PI / 2 + .3) > .2) return ZERO;
+  if (b.type === 'glass' && window.__cut5 > .5 && b.y > 26 && b.z > -1.2) return ZERO;
   const [T, TO, mode] = I;
   let yOff = 0, sy = 1, sxz = 1, rot = 0;
   if (t < T) { const p = (t - (T - b.D)) / b.D; yOff = b.h0 * (1 - p * p); const sc = .5 + .5 * p; sy = sxz = sc; rot = (1 - p) * (1 - p) * b.spin; }
@@ -276,7 +276,7 @@ const SH = [   // [t0, az0, az1, el0, el1, d0, d1, alvo0, alvo1]
   [T0(17) - .02, -50, -36, 12, 14, 40, 36, [0, 34, 0], null],
   [T0(17) + 2.0, 20, 10, 6, 8, 6.4, 5.8, TF, null],
   [T0(18) - .02, 30, 44, 10, 14, 24, 22, [0, TOP + 3, 0], null],
-  [T0(19) - .02, 10, 20, 4, 6, 16, 14, [0, 40, 0], null],
+  [T0(19) - .02, -4, 6, 2, 4, 30, 27, [0, 40, 0], null],
   [T0(20) - .02, 16, 30, 6, 10, 22, 28, [0, 44, 0], [0, 54, 0]],
   [T0(20) + 2.6, 26, 34, 18, 22, 90, 88, [0, 28, 0], null],
   [T0(21) - .02, 0, 10, 4, 8, 96, 92, [0, 22, 4], null],
@@ -309,7 +309,7 @@ window.renderAt = function renderAt(t, T) {
   if (t > T0(12) - .2 && t < T1(13) + .4) drawCrack(clamp((t - T0(12) - .2) / 1.4, 0, 1), t > T0(13) + 1.6);
   // núcleo/fachada transparentes no corte do topo (passo 5)
   const cut5 = smooth(T0(19) - .05, T0(19) + .2, t) * (1 - smooth(T0(20) + 2.4, T0(20) + 2.7, t));
-  window.__cut5 = cut5; MAT.glass.opacity = 1; MAT.glass.depthWrite = true; MAT.hex.opacity = 1 - .6 * cut5; MAT.hex.depthWrite = cut5 < .05;
+  window.__cut5 = cut5; MAT.glass.opacity = 1; MAT.glass.depthWrite = true; MAT.hex.opacity = 1 - .78 * cut5; MAT.hex.depthWrite = cut5 < .05;
   // brilho em sequência no "juntando tudo"
   for (const m of ['pile', 'rad', 'hex', 'glass', 'steel']) MAT[m].emissiveIntensity = m === 'steel' ? .1 : 0;
   MAT.hex.emissive.setHex(0xffd84a);

@@ -269,8 +269,8 @@
   "Produção: duração 82,0 s (fala 80,9 s + 1,1 s final), um pouco acima dos 72–80 s; nenhum passo cortado (regra: nunca cortar passo).",
   "Voz: 'Burj Khalifa' falado como 'Burdj Califa' (só no áudio; tela e legenda BURJ KHALIFA). Trocas por pronúncia do Piper conferidas no faster-whisper: plano 3 'Só que o chão ali é areia' → 'Só que ali o chão é de areia'; plano 11 'Uma asa escora a outra' → 'Uma asa apoia a outra'; plano 13 'Concreto quente seca rápido demais e racha' → 'O concreto quente seca rápido demais, e racha!'. O whisper small ainda ouve mal 'radier', 'recuos' e 'guindaste' (provável limite do whisper; conferir de ouvido no QC).",
   "Render: 540x960 a 15 quadros/s (cada quadro repetido) ampliado para 1080x1920 30 fps, para caber no tempo (2 CPUs, swiftshader); sobreposições, legendas e textos a 30 fps em 1080x1920.",
-  "ATENÇÃO QC: plano 'agulha montada por dentro' (~62–66 s) ficou pouco legível: corte do topo com núcleo semitransparente, a agulha aparece fraca entre as asas. O resto (macacos hidráulicos subindo a agulha, 200 M+/4.000 T+) está claro. Se o QC achar que fere o teste do leigo, refazer só esse plano com câmera de cima/de lado.",
-  "Cartões de termo: ESTACA, RADIER, NÚCLEO EM Y, CONCRETO COM GELO, RECUOS, MACACO HIDRÁULICO (6) + cartões brancos 'PASSO 1–5'; 3 fracassos com X (afunda, torce, braço curto do guindaste) e 2 rebobinadas."
+  "Cartões de termo: ESTACA, RADIER, NÚCLEO EM Y, CONCRETO COM GELO, RECUOS, MACACO HIDRÁULICO (6) + cartões brancos 'PASSO 1–5'; 3 fracassos com X (afunda, torce, braço curto do guindaste) e 2 rebobinadas.",
+  "Plano 'agulha montada por dentro' (~62–66 s) refeito com corte frontal (metade da frente das asas removida, núcleo semitransparente): os segmentos da agulha aparecem empilhando dentro do núcleo; a agulha é clara (branco-metálico), o QC pode conferir se está legível o bastante."
  ],
  "versoes": {
   "unica": {

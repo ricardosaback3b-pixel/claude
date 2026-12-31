@@ -52,8 +52,8 @@ $('marca').onclick = async () => {
 };
 async function mundo() { // o tutorial acaba na porta; daí em diante a carreira anda sozinha
   M.abrirMundo(j); if (!j.historico.length && !j.trabalhos.length) { j.trabalhos.push(M.primeiro(j)); j.guia = 'editar'; } }
-const LUGARES = { casa: ['Casa na praia', 'Fim de tarde, com piscina e jardim.'], imovel: ['Edifício Maré Alta', 'Fim de tarde, décimo segundo andar.'], orla: ['Calçadão', 'Fim de tarde na orla.'], casamento: ['Casamento na praia', 'Os convidados chegam às 16h30. A noiva entra às 17h14.'] };
-const DICA = { casa: 'Grave cada cômodo, a piscina e a fachada. Ação faz o corretor andar pela rota.', imovel: 'Grave cada cômodo da lista. Ação faz o corretor andar pela rota.', orla: 'Grave a praia, o calçadão, as pessoas e o quiosque.', casamento: 'O casamento tem hora. Fique pronto para a entrada, as alianças e o beijo.' };
+const LUGARES = { infantil: ['Festa de aniversário', 'As crianças chegam às 15h30. O parabéns é às 17h06.'], adulto: ['Festa de aniversário', 'Os convidados chegam às 19h. O parabéns é às 21h06.'], casa: ['Casa na praia', 'Fim de tarde, com piscina e jardim.'], imovel: ['Edifício Maré Alta', 'Fim de tarde, décimo segundo andar.'], orla: ['Calçadão', 'Fim de tarde na orla.'], casamento: ['Casamento na praia', 'Os convidados chegam às 16h30. A noiva entra às 17h14.'] };
+const DICA = { infantil: 'A festa tem hora. Fique perto da mesa no parabéns, na vela e no abraço.', adulto: 'A festa tem hora. Fique perto da mesa no parabéns, na vela e no abraço.', casa: 'Grave cada cômodo, a piscina e a fachada. Ação faz o corretor andar pela rota.', imovel: 'Grave cada cômodo da lista. Ação faz o corretor andar pela rota.', orla: 'Grave a praia, o calçadão, as pessoas e o quiosque.', casamento: 'O casamento tem hora. Fique pronto para a entrada, as alianças e o beijo.' };
 let set = null;
 async function irGravar(t) {
   if (!t) return; ocupado = true; alvo = null; noPc = true; E.fechar(); soltaMouse(); $('celular').hidden = true; $('pc').classList.remove('ligado'); $('pc').hidden = true; $('marca').hidden = true; $('dica-jogo').textContent = ''; q.soltar(false); const [titulo, texto] = LUGARES[t.tipo], conta = k => { $('cartela-p').textContent = `${texto} Preparando: ${Math.round(k * 100)}%`; }; await cartela(titulo, texto); motor.tocar(null); motor.pausar(true); const quarto = q; let lugar, fitas = [];
@@ -61,7 +61,8 @@ async function irGravar(t) {
     const { gravar } = await import('./filmar.js');
     if (t.tipo === 'imovel' || t.tipo === 'casa') lugar = await (await import('./apartamento.js')).montarApartamento({ cliente: t.cliente, semente: t.id, andamento: conta, imovel: t.imovel });
     else if (t.tipo === 'orla') { await motor.hora('tarde'); lugar = await (await import('./calcadao.js')).montarCalcadao(conta); lugar.vivos = motor.cena.userData.povo.vivos; }
-    else { const C = await import('./casamento.js'); lugar = await C.montarCasamento(); lugar.festa = await C.realizarCasamento(lugar, { semente: t.id, andamento: conta, aoMudar: i => { $('programa-t').textContent = i[2]; somDaFesta(i[1]); } }); $('programa').hidden = false; }
+    else if (t.tipo === 'infantil' || t.tipo === 'adulto') { lugar = await (await import('./aniversario.js')).montarAniversario({ tipo: t.tipo, semente: t.id, andamento: conta, aoMudar: i => { $('programa-t').textContent = i[2]; somDaFesta(i[1]); } }); $('programa').hidden = false; }
+    else { const C = await import('./casamento.js'); lugar = await C.montarCasamento(t.id); lugar.festa = await C.realizarCasamento(lugar, { semente: t.id, andamento: conta, aoMudar: i => { $('programa-t').textContent = i[2]; somDaFesta(i[1]); } }); $('programa').hidden = false; }
     q = window.__lugar = lugar; set = gravar({ lugar, t, j, cheio: DICA[t.tipo], ensina: !j.viuSet, aprendeu: () => { j.viuSet = true; salvar(); }, soltaMouse }); const rel = lugar.festa && setInterval(() => { $('programa-h').textContent = lugar.festa.relogio(); }, 250); motor.medir(); motor.pausar(false); await espera(900); tela.classList.add('no-set'); ocupado = false; noPc = false; abrirCena(); fitas = await set.pronto; clearInterval(rel);
   } catch (e) { console.error('gravação', e); await cartela('O lugar não abriu', 'Confira sua internet e tente de novo. O trabalho continua fechado.', [['Voltar', () => {}]]); await espera(2500); }
   set = null; ocupado = true; tela.classList.remove('no-set'); $('programa').hidden = true; if (tela.hidden) { limpaLugar(lugar); return; }
@@ -71,8 +72,8 @@ async function irGravar(t) {
 // a caixa de som da festa: música em cada momento e palmas depois do beijo
 let palma = 0;
 function somDaFesta(parte) {
-  const m = { noiva: 'emocao', aliancas: 'emocao', noivo: 'emocao', cortejo: 'emocao', chegada: 'praia', festa: 'praia', valsa: 'emocao', pista: 'animada', pista2: 'animada', bolo: 'animada' }[parte]; import('./fitas.js').then(F => SOM.musicaLugar(m ? () => F.musica(m) : null)); clearTimeout(palma);
-  if (parte === 'beijo') palma = setTimeout(() => SOM.toca('palmas', { vol: .55 }), 5200); else if (['saida', 'bolo'].includes(parte)) palma = setTimeout(() => SOM.toca('palmas', { vol: .45 }), 1500);
+  const m = { noiva: 'emocao', aliancas: 'emocao', noivo: 'emocao', cortejo: 'emocao', chegada: 'praia', festa: 'praia', valsa: 'emocao', pista: 'animada', pista2: 'animada', bolo: 'animada', conversa: 'praia', brincadeira: 'animada', comer: 'praia', presentes: 'praia', surpresa: 'animada' }[parte]; if (parte === 'parabens') { clearTimeout(palma); return SOM.musicaLugar(() => SOM.parabens()); } import('./fitas.js').then(F => SOM.musicaLugar(m ? () => F.musica(m) : null)); clearTimeout(palma);
+  if (parte === 'beijo') palma = setTimeout(() => SOM.toca('palmas', { vol: .55 }), 5200); else if (parte === 'vela') palma = setTimeout(() => SOM.toca('palmas', { vol: .55 }), 3000); else if (['saida', 'bolo', 'abraco', 'discurso'].includes(parte)) palma = setTimeout(() => SOM.toca('palmas', { vol: .45 }), 1500);
 }
 const irMenu = () => { voltar(); SOM.musicaLugar(null); SOM.ambiente('menu', { mar: .55, cidade: .25, vento: .15 }); };
 const somQuarto = () => SOM.ambiente('quarto', { mar: .3, cidade: .35, vento: .1, sala: .25, abafa: .8 });

@@ -34,3 +34,11 @@ export const ASSUNTOS = {
   }
 };
 ASSUNTOS.casa = ASSUNTOS.imovel;
+const niver = (L, cam, fonte, ex) => { // aniversário: quem é a cena do momento e, no resto do tempo, a decoração e os convidados
+  const r = {}, e = L.festa, parte = e.item[1], g = n => e.gente.find(q => q.p.funcao === n), k = ex.luz ? 1 : .95, a = g('aniversariante'), m = g('mãe'), alt = q => q.p.altura, um = (q, de, ate) => q.dentro ? pessoa(q.c.grupo.position, alt(q), cam, de, ate) : 0, b = e.bolo;
+  r.decoracao = ve(b.x, b.y, b.z, cam, 1.1) * faixa(dist(b.x, b.y, b.z, cam), .7, 1.3, 5.5, 9) * (cam.position.x > b.x - .3 ? 1 : .4);
+  if (parte === 'parabens') r.parabens = um(a, 1.2, 7) * k; if (parte === 'vela' || parte === 'parabens' && e.quaseVela) r.vela = um(a, .9, 5) * k; if (parte === 'abraco') r.abraco = (um(a, 1, 5.5) + um(m, 1, 5.5)) / 2 * k; if (parte === 'discurso') r.discurso = um(a, 1.2, 6) * k; if (parte === 'fatia') r.fatia = um(a, 1.1, 5.5) * k;
+  if (['parabens', 'vela', 'abraco', 'discurso', 'fatia', 'brincadeira', 'pista'].includes(parte)) r.decoracao *= .72; // o momento vale mais que a mesa
+  let n = 0; for (const q of e.gente) if (q.dentro && !q.p.principal) n += um(q, 1.3, 9); r.festa = lim(n / 2.6) * (['brincadeira', 'pista'].includes(parte) ? .8 : 1); if (parte === 'brincadeira') { let c = 0; for (const q of e.gente) if (q.dentro && q.p.idade < 14) c += um(q, 1.4, 9); r.brincadeira = lim(c / 1.8); } if (parte === 'pista') r.pista = lim(n / 2.4);
+  if (fonte === 'drone' && cam.position.y > 6.5) { const q = e.mundo(0, 6), D = dist(...q, cam); r.altoniver = lim((ve(...q, cam) + ve(...e.mundo(0, 10), cam)) / 1.7) * faixa(D, 7, 11, 50, 85); } return r;
+}; ASSUNTOS.infantil = ASSUNTOS.adulto = niver;

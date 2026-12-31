@@ -10,17 +10,26 @@ import { montarFesta } from './festa.js';
 const { PI, sin, cos, hypot } = Math, rad = g => g * PI / 180;
 export const LUGAR = { x: 30, z: 96 }; // na areia seca, no trecho reto da praia
 
-export function plano() {
-  let s = 5; const sorte = (a, b) => { s = (s * 16807) % 2147483647; return a + (b - a) * s / 2147483647; }; // sempre o mesmo resultado
+// cada casal tem o próprio estilo: flores, tecidos, cadeiras, tapete, lanternas e o vestido das madrinhas
+export const DECOR = [
+  { nome: 'Rosa antigo', flor: null, flor2: null, petalas: ['#e8c4b8', '#cf6f6f', '#f2e9dc'], tapete: '#e9e4d9', cadeira: null, toalha: null, madrinha: '#9db09a', luz: .55 },
+  { nome: 'Branco e verde', flor: '#fbfaf3', flor2: '#e9efdc', petalas: ['#fdfcf6', '#eef2e2', '#dfe8cf'], tapete: '#f4f2ea', cadeira: '#f3efe6', toalha: '#fbfaf5', madrinha: '#5f7d63', luz: .42 },
+  { nome: 'Terracota', flor: '#c8623c', flor2: '#e6a26a', petalas: ['#c8623c', '#e8b088', '#f3dfc6'], tapete: '#dcc3a4', cadeira: '#7a5236', toalha: '#efe2cf', madrinha: '#b0603c', luz: .5 },
+  { nome: 'Lavanda', flor: '#a893cf', flor2: '#d9cdea', petalas: ['#a893cf', '#d9cdea', '#f6f2fa'], tapete: '#ebe6ee', cadeira: '#c9c6cc', toalha: '#f3eff7', madrinha: '#8f7bb5', luz: .55 },
+  { nome: 'Azul do mar', flor: '#7fa8c9', flor2: '#f4f6f5', petalas: ['#7fa8c9', '#cfe0ea', '#ffffff'], tapete: '#dfe7ea', cadeira: '#f1ede4', toalha: '#e4edf1', madrinha: '#4f7c9c', luz: .6 },
+  { nome: 'Amarelo de verão', flor: '#efc046', flor2: '#fbe8ac', petalas: ['#efc046', '#fbe8ac', '#fffaf0'], tapete: '#f2e9d2', cadeira: '#b98a5c', toalha: '#fff6de', madrinha: '#d9a53a', luz: .38 }
+];
+export function plano(semente = 0) {
+  const variar = semente > 0, D = DECOR[semente % DECOR.length], q = variar ? (semente * 7919 >>> 3) % 3 : 0; let s = 5 + (variar ? semente % 9973 : 0); const sorte = (a, b) => { s = (s * 16807) % 2147483647; return a + (b - a) * s / 2147483647; }; // sempre o mesmo resultado
   const p = [], por = (id, x, y, giro = 0, e = 1, alto = 0) => p.push({ id, x, y, giro, e, alto });
   // cerimônia
-  por('arco', 0, 6.2, 0, 1.12); por('samambaia', -1.75, 6, 30, 1.3); por('samambaia', 1.55, 6.05, 200, 1.2); por('vaso_flor', -2.15, 5.4, 20, .95); por('vaso_flor', 2.05, 5.4, 120, .95);
+  por('arco', 0, 6.2, 0, [1.12, 1.2, 1.06][q]); por('samambaia', -1.75, 6, 30, 1.3); por('samambaia', 1.55, 6.05, 200, 1.2); por('vaso_flor', -2.15, 5.4, 20, .95); por('vaso_flor', 2.05, 5.4, 120, .95);
   por('mesa_lado', 0, 5.5, 0, 1.35); por('candelabro', 0, 5.5, 10, .8, .7);
   for (let f = 0; f < 7; f++) {
     const y = 3.1 - f * 1.12;
     for (const l of [-1, 1]) {
       for (let k = 0; k < 5; k++) por('cadeira_festa', l * (1.28 + k * .62) + sorte(-.015, .015), y + k * .11 + sorte(-.02, .02), 180 - l * (6 + k * 4) + sorte(-2, 2));
-      f % 2 ? por('lanterna', l * .95, y, sorte(-20, 20), .95) : por('vaso_flor', l * .98, y - .1, sorte(0, 360), .62);
+      (q === 1 ? f % 3 !== 0 : q === 2 ? f % 3 === 1 : f % 2) ? por('lanterna', l * .95, y, sorte(-20, 20), .95) : por('vaso_flor', l * .98, y - .1, sorte(0, 360), .62);
     }
   }
   // festa
@@ -30,12 +39,12 @@ export function plano() {
   // canto das fotos
   por('sofa', -7.4, 1.6, 62); por('mesa_centro_b', -6, .9); por('poltrona', -6.7, -1.1, 150); por('planta_b', -8.4, 3.2, 0, 1.3);
   const postes = [[5.9, 6.2], [14.6, 6.8], [5.7, -7.2], [14.9, -6.8], [5.8, -.6], [14.8, 3.4]], varais = [[0, 1], [0, 4], [4, 2], [2, 3], [1, 5], [5, 3], [0, 5], [4, 5], [4, 3], [2, 5]];
-  return { pecas: p, postes, varais, mesas, passarela: [-6.6, 5], sorte };
+  return { decor: D, pecas: p, postes, varais, mesas, passarela: [-6.6, 5], sorte };
 }
 
-export async function montarCasamento() {
+export async function montarCasamento(semente = 0) {
   const { cena, r } = motor, { chao } = cena.userData; await motor.hora('tarde'); cena.userData.reservar(LUGAR.x, LUGAR.z - 5, 20, 48);
-  const glb = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('assets/pecas-festa.glb'), P = plano(), grupo = new T.Group();
+  const glb = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('assets/pecas-festa.glb'), P = plano(semente), grupo = new T.Group();
   const lugar = (x, y) => [LUGAR.x - y, LUGAR.z - x], alto = (x, y) => chao(LUGAR.x - y), m = new T.Matrix4(), g = new T.Matrix4(), q = new T.Quaternion(), Y = new T.Vector3(0, 1, 0);
   const add = (o, sombra = true) => { o.castShadow = sombra; o.receiveShadow = true; grupo.add(o); return o; };
   // cada peça repetida vira um lote só: 118 cadeiras custam quase o mesmo que uma
@@ -43,7 +52,7 @@ export async function montarCasamento() {
   for (const [id, l] of Object.entries(por)) {
     const no = glb.scene.getObjectByName(id); if (!no) { console.error('peça sem modelo', id); continue; }
     no.traverse(o => {
-      if (!o.isMesh) return; const i = add(new T.InstancedMesh(o.geometry, o.material, l.length)); i.frustumCulled = false; for (const t of [o.material.map, o.material.normalMap]) if (t) t.anisotropy = r.capabilities.getMaxAnisotropy();
+      if (!o.isMesh) return; const D = P.decor, tom = { petala: D.flor, petala2: D.flor2, toalha: D.toalha, dourado: id === 'cadeira_festa' ? D.cadeira : null }[o.material.name], mat = tom ? o.material.clone() : o.material; if (tom) { mat.color.set(tom); if (o.material.name === 'dourado') Object.assign(mat, { metalness: .05, roughness: .55 }); else mat.map = null; } const i = add(new T.InstancedMesh(o.geometry, mat, l.length)); i.frustumCulled = false; for (const t of [o.material.map, o.material.normalMap]) if (t) t.anisotropy = r.capabilities.getMaxAnisotropy();
       l.forEach((p, k) => { const [x, z] = lugar(p.x, p.y); m.compose(new T.Vector3(x, alto(p.x, p.y) + p.alto, z), q.setFromAxisAngle(Y, rad(p.giro + 90)), new T.Vector3(p.e, p.e, p.e)); i.setMatrixAt(k, g.multiplyMatrices(m, o.matrixWorld)); });
     });
   }
@@ -51,12 +60,12 @@ export async function montarCasamento() {
   // passarela de tecido apoiada na areia, com pétalas nas bordas
   const v = [], ix = [], [a, b] = P.passarela, N = 90; for (let j = 0; j <= N; j++) for (let i = 0; i <= 8; i++) { const y = a + (b - a) * j / N, x = (i / 8 - .5) * 1.5, [X, Z] = lugar(x, y); v.push(X, alto(x, y) + .035 + .006 * sin(y * 5 + x * 3) + .008 * sin(y * 1.7), Z); }
   for (let j = 0; j < N; j++) for (let i = 0; i < 8; i++) { const k = j * 9 + i; ix.push(k, k + 1, k + 10, k, k + 10, k + 9); }
-  const pg = new T.BufferGeometry(); pg.setAttribute('position', new T.Float32BufferAttribute(v, 3)); pg.setIndex(ix); pg.computeVertexNormals(); add(new T.Mesh(pg, std(0xe9e4d9, { side: T.DoubleSide })), false);
-  const petala = new T.CircleGeometry(.03, 6).rotateX(-PI / 2), pet = add(new T.InstancedMesh(petala, std(0xffffff, { side: T.DoubleSide, roughness: .7 }), 1300), false), cores = [0xe8c4b8, 0xcf6f6f, 0xf2e9dc].map(c => new T.Color(c)), e = new T.Euler(); pet.frustumCulled = false;
+  const pg = new T.BufferGeometry(); pg.setAttribute('position', new T.Float32BufferAttribute(v, 3)); pg.setIndex(ix); pg.computeVertexNormals(); add(new T.Mesh(pg, std(P.decor.tapete, { side: T.DoubleSide })), false);
+  const petala = new T.CircleGeometry(.03, 6).rotateX(-PI / 2), pet = add(new T.InstancedMesh(petala, std(0xffffff, { side: T.DoubleSide, roughness: .7 }), 1300), false), cores = P.decor.petalas.map(c => new T.Color(c)), e = new T.Euler(); pet.frustumCulled = false;
   for (let k = 0; k < 1300; k++) { const l = P.sorte(0, 1) < .5 ? -1 : 1, x = l * (.78 - Math.abs(P.sorte(-1, 1) + P.sorte(-1, 1)) * .16), y = P.sorte(a + .1, b - .1), [X, Z] = lugar(x, y), t = P.sorte(.7, 1.25); m.compose(new T.Vector3(X, alto(x, y) + .058, Z), q.setFromEuler(e.set(P.sorte(-.45, .45), P.sorte(0, 6), P.sorte(-.45, .45))), new T.Vector3(t, t, t * .75)); pet.setMatrixAt(k, m); pet.setColorAt(k, cores[k % 3]); }
   // postes e varal de luzes
   const madeira = std(0x6b4a30, { roughness: .8 }), poste = new T.CylinderGeometry(.045, .055, 3.6, 14).translate(0, 1.5, 0), topo = P.postes.map(([x, y]) => { const [X, Z] = lugar(x, y), h = alto(x, y), o = add(new T.Mesh(poste, madeira)); o.position.set(X, h, Z); return new T.Vector3(X, h + 3.25, Z); }), luzes = [];
-  for (const [i, j] of P.varais) { const A = topo[i], B = topo[j], d = A.distanceTo(B), em = t => A.clone().lerp(B, t).setY(A.y + (B.y - A.y) * t - .55 * 4 * t * (1 - t)); add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3([...Array(17)].map((_, k) => em(k / 16))), 40, .007, 4), std(0x0a0a0a)), false); for (let t = .3; t < d; t += .55) luzes.push(em(t / d).add(new T.Vector3(0, -.07, 0))); }
+  for (const [i, j] of P.varais) { const A = topo[i], B = topo[j], d = A.distanceTo(B), em = t => A.clone().lerp(B, t).setY(A.y + (B.y - A.y) * t - .55 * 4 * t * (1 - t)); add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3([...Array(17)].map((_, k) => em(k / 16))), 40, .007, 4), std(0x0a0a0a)), false); for (let t = .3; t < d; t += P.decor.luz) luzes.push(em(t / d).add(new T.Vector3(0, -.07, 0))); }
   const bulbo = new T.InstancedMesh(new T.SphereGeometry(.04, 12, 8), new T.MeshBasicMaterial({ color: new T.Color(6, 3.6, 1.7) }), luzes.length); luzes.forEach((p, i) => bulbo.setMatrixAt(i, m.makeTranslation(p.x, p.y, p.z))); bulbo.frustumCulled = false; grupo.add(bulbo);
   cena.userData.folhagem.push(...grupo.children.filter(o => o.isInstancedMesh && (o === pet || /petala|folha/.test(o.material.name)))); motor.brilho.strength = .09; // flor não entra na sombra de contato
   cena.add(grupo); cena.userData.sol.shadow.needsUpdate = true;
@@ -115,7 +124,7 @@ export async function realizarCasamento(Q, { semente = 7, convidados = matchMedi
     }
   };
   // pétalas no ar
-  const N = 420, pet = new T.InstancedMesh(new T.SphereGeometry(.021, 9, 4, 0, 2 * PI, 0, .9).translate(0, -.017, 0).scale(.72, .8, 1.05), new T.MeshStandardMaterial({ side: T.DoubleSide, roughness: .7 }), N), vo = [...Array(N)].map(() => ({ y: -9 })), O = new T.Object3D(), CR = ['#f3d2c8', '#d9797a', '#fbf4ea'].map(c => new T.Color(c)); pet.frustumCulled = false; pet.castShadow = false; vo.forEach((_, i) => pet.setColorAt(i, CR[i % 3])); Q.grupo.add(pet); let sopra = 0;
+  const N = 420, pet = new T.InstancedMesh(new T.SphereGeometry(.021, 9, 4, 0, 2 * PI, 0, .9).translate(0, -.017, 0).scale(.72, .8, 1.05), new T.MeshStandardMaterial({ side: T.DoubleSide, roughness: .7 }), N), vo = [...Array(N)].map(() => ({ y: -9 })), O = new T.Object3D(), CR = P.decor.petalas.map(c => new T.Color(c)); pet.frustumCulled = false; pet.castShadow = false; vo.forEach((_, i) => pet.setColorAt(i, CR[i % 3])); Q.grupo.add(pet); let sopra = 0;
   // o dia passa de verdade: cai a tarde na festa, e à noite as lâmpadas é que iluminam
   const LUZ = [[10.2, 4], [10, -3], [14.6, 1], [0, 3]].map(([x, y]) => { const l = new T.PointLight('#ffc27a', 0, 14, 1.6), [X, Y, Z] = mundo(x, y); l.position.set(X, Y + 2.7, Z); Q.grupo.add(l); return l; }); let hora = 'tarde', brilha = 0;
   const HORA = { festa: 'anoitecer', valsa: 'anoitecer', pista: 'anoitecer', bolo: 'noite', pista2: 'noite', despedida: 'noite' };
@@ -126,7 +135,7 @@ export async function realizarCasamento(Q, { semente = 7, convidados = matchMedi
     if (n.c.buque) n.c.buque.visible = !!n.vaga?.buque; for (const e of est.gente) if (e.c.bandeja && e.dentro) { const h = e.c.onde('dedoAL'); e.c.bandeja.position.copy(e.c.dentro.position).addScaledVector(h, e.c.k); e.c.bandeja.position.y += .035; }
     if (est.quadro % (est.gente.length < 30 ? 3 : 2) === 0) sol.shadow.needsUpdate = true;
   };
-  let est; const dono = await montarFesta({ tipo: 'casamento', semente, convidados, cena: Q.grupo, vista: motor.cena.userData.vista, mundo, rumo: (dx, dy) => Math.atan2(-dy, -dx), area: Q.area, redondos: Q.red, inicio: [1.6, -15.5], saida: [3, -16.5], dura: DURA, andamento, aoMudar, cada,
+  let est; const dono = await montarFesta({ tipo: 'casamento', tema: P.decor.madrinha, semente, convidados, cena: Q.grupo, vista: motor.cena.userData.vista, mundo, rumo: (dx, dy) => Math.atan2(-dy, -dx), area: Q.area, redondos: Q.red, inicio: [1.6, -15.5], saida: [3, -16.5], dura: DURA, andamento, aoMudar, cada,
     enfeita(g) { reserva(g.map(e => e.p)); enfeita(g); }, vaga: (p, f, e, x) => vaga(p, f, est = e, x) });
   Q.passoLugar = (dt, cam) => dono.passo(dt, cam); const antes = motor.guia; motor.guia = (dt, cam) => { antes(dt, cam); dono.passo(dt, cam); }; dono.mundo = mundo; return dono;
 }

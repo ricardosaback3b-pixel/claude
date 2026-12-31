@@ -17,10 +17,10 @@ export const PROGRAMAS = {
     [1080, 'festa', 'A festa começa', 1], [1110, 'valsa', 'A primeira dança', 4], [1120, 'pista', 'A pista abre', 2], [1155, 'bolo', 'O corte do bolo', 3], [1165, 'pista2', 'A pista continua', 2], [1190, 'despedida', 'Os convidados vão embora']] },
   infantil: { nome: 'Aniversário infantil', fim: 1140, itens: [
     [900, 'montagem', 'Escolha onde deixar as câmeras'], [930, 'chegada', 'As crianças chegam', 1], [960, 'brincadeira', 'Brincadeiras com a recreadora', 2], [1020, 'chamada', 'Todos vão para a mesa do bolo'],
-    [1026, 'parabens', 'Parabéns', 4], [1030, 'vela', 'O sopro da vela', 5], [1032, 'fatia', 'O primeiro pedaço', 3], [1040, 'comer', 'Bolo e docinhos', 1], [1065, 'surpresa', 'O balão surpresa estoura', 4], [1070, 'presentes', 'Os presentes', 2], [1100, 'despedida', 'As famílias vão embora']] },
+    [1026, 'parabens', 'Parabéns', 4], [1030, 'vela', 'O sopro da vela', 5], [1031, 'abraco', 'O abraço', 5], [1032, 'fatia', 'O primeiro pedaço', 3], [1040, 'comer', 'Bolo e docinhos', 1], [1065, 'surpresa', 'O balão surpresa estoura', 4], [1070, 'presentes', 'Os presentes', 2], [1100, 'despedida', 'As famílias vão embora']] },
   adulto: { nome: 'Aniversário', fim: 1380, itens: [
     [1110, 'montagem', 'Escolha onde deixar as câmeras'], [1140, 'chegada', 'Os convidados chegam', 1], [1200, 'conversa', 'Conversa e bebida', 1], [1260, 'chamada', 'Todos vão para a mesa do bolo'],
-    [1266, 'parabens', 'Parabéns', 4], [1270, 'vela', 'O sopro da vela', 5], [1272, 'discurso', 'O discurso', 3], [1280, 'pista', 'A pista abre', 2], [1350, 'despedida', 'Os convidados vão embora']] },
+    [1266, 'parabens', 'Parabéns', 4], [1270, 'vela', 'O sopro da vela', 5], [1271, 'abraco', 'O abraço', 5], [1272, 'discurso', 'O discurso', 3], [1280, 'pista', 'A pista abre', 2], [1350, 'despedida', 'Os convidados vão embora']] },
 };
 export const hora = m => `${Math.floor(m / 60)}h${String(Math.floor(m % 60)).padStart(2, '0')}`;
 export const agora = (tipo, m) => PROGRAMAS[tipo].itens.findLast(i => i[0] <= m) ?? PROGRAMAS[tipo].itens[0];
@@ -82,7 +82,8 @@ const ROTEIRO = {
     brincadeira: { resto: ['conversar', 'mesas'], mãe: ['conversar', 'mesas'], pai: ['filmar com o celular', 'brinquedos', 'aniversariante'], aniversariante: ['brincar', 'brinquedos'], criança: ['brincar', 'brinquedos'], irmão: ['brincar', 'brinquedos'], recreadora: ['animar', 'brinquedos', 'aniversariante'], garçom: ['servir', 'mesas'] },
     chamada: { resto: ['de pé', 'volta da mesa do bolo', 'aniversariante'], mãe: ['acender a vela', 'mesa do bolo', 'bolo'], pai: ['de pé', 'mesa do bolo', 'aniversariante'], aniversariante: ['de pé', 'atrás do bolo', 'bolo'], garçom: ['esperar', 'mesas'] },
     parabens: { igual: 'chamada', resto: ['bater palma', 'volta da mesa do bolo', 'aniversariante'], mãe: ['bater palma', 'mesa do bolo', 'aniversariante'], pai: ['bater palma', 'mesa do bolo', 'aniversariante'], aniversariante: ['bater palma', 'atrás do bolo', 'bolo'] },
-    vela: { igual: 'parabens', aniversariante: ['soprar a vela', 'atrás do bolo', 'bolo'], mãe: ['abraçar', 'mesa do bolo', 'aniversariante'], resto: ['comemorar', 'volta da mesa do bolo', 'aniversariante'] },
+    vela: { igual: 'parabens', aniversariante: ['soprar a vela', 'atrás do bolo', 'bolo'], resto: ['comemorar', 'volta da mesa do bolo', 'aniversariante'] },
+    abraco: { igual: 'vela', aniversariante: ['de pé', 'abraço', 'mãe'], mãe: ['abraçar', 'abraço', 'aniversariante'], resto: ['aplaudir', 'volta da mesa do bolo', 'aniversariante'], pai: ['aplaudir', 'mesa do bolo', 'aniversariante'] },
     fatia: { igual: 'parabens', aniversariante: ['entregar bolo', 'atrás do bolo', 'mãe'], mãe: ['receber bolo', 'mesa do bolo', 'aniversariante'] },
     comer: { resto: ['comer', 'mesas'], garçom: ['servir', 'mesas'] },
     surpresa: { resto: ['olhar', 'mesas', 'aniversariante'], aniversariante: ['estourar balão', 'salão'], criança: ['pegar bala', 'salão'], irmão: ['pegar bala', 'salão'], recreadora: ['animar', 'salão', 'aniversariante'], pai: ['filmar com o celular', 'salão', 'aniversariante'], garçom: ['servir', 'mesas'] },
@@ -96,6 +97,7 @@ const ROTEIRO = {
     chamada: { resto: ['de pé', 'volta da mesa do bolo', 'aniversariante'], aniversariante: ['de pé', 'atrás do bolo', 'bolo'], mãe: ['acender a vela', 'mesa do bolo', 'bolo'], DJ: ['esperar', 'som'], garçom: ['esperar', 'mesas'] },
     parabens: { igual: 'chamada', resto: ['bater palma', 'volta da mesa do bolo', 'aniversariante'], mãe: ['bater palma', 'mesa do bolo', 'aniversariante'], pai: ['bater palma', 'mesa do bolo', 'aniversariante'] },
     vela: { igual: 'parabens', aniversariante: ['soprar a vela', 'atrás do bolo', 'bolo'], resto: ['comemorar', 'volta da mesa do bolo', 'aniversariante'] },
+    abraco: { igual: 'vela', aniversariante: ['de pé', 'abraço', 'mãe'], mãe: ['abraçar', 'abraço', 'aniversariante'], resto: ['aplaudir', 'volta da mesa do bolo', 'aniversariante'], pai: ['aplaudir', 'mesa do bolo', 'aniversariante'] },
     discurso: { igual: 'chamada', aniversariante: ['falar', 'atrás do bolo'], mãe: ['emocionado', 'mesa do bolo', 'aniversariante'] },
     pista: { resto: ['dançar', 'pista'], DJ: ['tocar', 'som'], garçom: ['servir', 'mesas'] },
     despedida: { resto: ['ir embora', 'saída'], aniversariante: ['despedir', 'saída'], DJ: ['arrumar', 'som'], garçom: ['arrumar', 'mesas'] },

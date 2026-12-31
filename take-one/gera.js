@@ -19,9 +19,9 @@ const cruzam = (a, b, f = 0) => a[0] < b[2] - f && a[2] > b[0] + f && a[1] < b[3
 const caixaDe = (id, x, z, g, e = 1) => { const [w, d] = PECA[id], q = g * PI / 180, c = abs(Math.cos(q)), s = abs(Math.sin(q)), W = (w * c + d * s) * e / 2, D = (w * s + d * c) * e / 2; return [r2(x - W), r2(z - D), r2(x + W), r2(z + D)]; };
 
 /** tipo: 'apto' (12º andar, vista do mar) ou 'casa' (pé na areia, com quintal). A mesma semente dá sempre a mesma casa. */
-export function gerarImovel(semente, tipo = 'apto') { for (let k = 0; k < 40; k++) { const p = tentar(semente * 97 + k * 7919 + 11, tipo); if (p && confere(p)) { p.semente = semente; p.tentativas = k + 1; return p; } } throw new Error('sem planta para ' + semente); }
+export function gerarImovel(semente, tipo = 'apto', festa = false) { for (let k = 0; k < 40; k++) { const p = tentar(semente * 97 + k * 7919 + 11, tipo, festa); if (p && confere(p)) { p.semente = semente; p.tentativas = k + 1; return p; } } throw new Error('sem planta para ' + semente); }
 
-function tentar(sem, tipo) {
+function tentar(sem, tipo, festa) {
   const s = sorteio(sem), casa = tipo === 'casa', H = casa ? r2(s.entre(5.5, 6.3)) : 4.44, F = casa ? r2(s.entre(8.8, 9.6)) : 9.4, estilo = s.um(Object.keys(ESTILOS)), E = ESTILOS[estilo], modelo = casa && s.n() < .45 ? 'frente' : 'faixa', espelho = s.n() < .5;
   const com = [], par = [], portas = [], mov = [], tap = [], cort = [], livreDe = []; // livreDe: áreas que precisam ficar vazias
   const comodo = (id, nome, r, o = {}) => { const c = { id, nome, r: r.map(r2), molhado: !!o.molhado, tipo: o.tipo ?? id }; com.push(c); return c; }, parede = (eixo, pos, a, b, ext, vaos = []) => { const p = { eixo, pos: r2(pos), a: r2(a), b: r2(b), esp: ext ? .16 : .12, ext, vaos }; par.push(p); return p; };
@@ -86,15 +86,16 @@ function tentar(sem, tipo) {
   // varanda ou quintal
   const BAL = casa ? -13 : -2.5, out = { r: [-H, BAL, H, -.1] };
   if (!casa) { const m = r2((corre.a + corre.b) / 2 - 1.3); for (const [a, g] of [[-.72, 150], [.78, 205]]) tenta('cadeira_braco', r2(m + a), -1.25, g, out); tenta('mesa_centro_b', m, -1.78, 0, out); for (const x of [-H + .42, H - .42]) tenta('planta_a', x, -2.02, s.int(0, 300), out); if (s.n() < .6) tenta('cadeira_braco', r2((xw + H) / 2 + .4), -1.25, 165, out); }
-  const fora = casa ? quintal(s, H, corre, poe, tenta, out) : null;
+  const fora = casa ? quintal(s, H, corre, poe, tenta, out, festa) : null;
   for (const p of par) if (p.ext) for (const v of p.vaos) if (['correr', 'vidro'].includes(v.t) && v.b - v.a > 1.2) { const hor = p.eixo === 'x', dentro = p.pos < .1 && hor ? 1 : p.pos > F - .1 && hor ? -1 : p.pos < 0 ? 1 : -1, c = com.find(c => hor ? c.r[0] < (v.a + v.b) / 2 && c.r[2] > (v.a + v.b) / 2 && abs((dentro > 0 ? c.r[1] : c.r[3]) - p.pos) < .2 : c.r[1] < (v.a + v.b) / 2 && c.r[3] > (v.a + v.b) / 2 && abs((dentro > 0 ? c.r[0] : c.r[2]) - p.pos) < .2); if (!c || c.id === 'cozinha' || c.id === 'banheiro') continue; const [la, lb] = hor ? [c.r[0], c.r[2]] : [c.r[1], c.r[3]]; for (const [u, k] of [[v.a, -1], [v.b, 1]]) { const w = v.b - v.a > 3 ? .56 : .42, t = min(lb - w / 2 - .02, max(la + w / 2 + .02, u + k * w * .28)); cort.push({ eixo: p.eixo, x: r2(hor ? t : p.pos + dentro * .16), z: r2(hor ? p.pos + dentro * .16 : t), w, h: r2(v.y0 > .3 ? v.y1 + .18 - max(0, v.y0 - .25) : TETO - .13), topo: r2(v.y0 > .3 ? v.y1 + .18 : TETO - .11) }); } }
 
   const P = { tipo, modelo, estilo, cores: { parede: E.parede, destaque: s.um(E.cor), laca: s.um(E.laca), tecido: s.um(E.tecido), almofada: s.um(E.almofada), madeira: E.madeira, porta: E.porta }, pisos: { seco: E.piso, molhado: E.molhado }, H, F, teto: TETO, BAL, xw, com, par, portas, mov, tap, cort, fora, livreDe, entrada: entradaZ == null ? [r2(entradaX + .43), F - .75] : [r2(-H + .7), r2(entradaZ + .43)], destaque: s.um(modelo === 'faixa' ? ['w', 'e'] : ['e', 'w']) };
   if (espelho) espelha(P); P.rota = fazRota(P); return P;
 }
 
-function quintal(s, H, corre, poe, tenta, out) { // deck coberto, piscina, gramado e muros
-  const X = r2(H + s.entre(1.8, 2.8)), deck = r2(-s.entre(2.8, 3.4)), pw = r2(s.entre(4.2, 6)), pd = r2(s.entre(2.8, 3.4)), px = r2(s.entre(-1.6, 1.2)), pz = r2(deck - 1.5 - pd / 2); out.r = [-X, -13, X, -.1]; const pisc = [r2(px - pw / 2), r2(pz - pd / 2), r2(px + pw / 2), r2(pz + pd / 2)]; const m = r2(corre.a + .9); tenta('cadeira_braco', r2(m - .5), -1.5, 160, out); tenta('cadeira_braco', r2(m + 1.0), -1.5, 200, out); tenta('mesa_centro_b', r2(m + .25), -2.1, 0, out);
+function quintal(s, H, corre, poe, tenta, out, festa) { // deck coberto, piscina, gramado e muros
+  const X = r2(H + s.entre(1.9, 2.8)), deck = r2(-s.entre(2.8, 3.4)), pw = r2(s.entre(4.2, 6)), pd = r2(s.entre(2.8, 3.4)), px = r2(s.entre(-1.6, 1.2)), pz = r2(deck - 1.5 - pd / 2); out.r = [-X, -13, X, -.1]; const pisc = [r2(px - pw / 2), r2(pz - pd / 2), r2(px + pw / 2), r2(pz + pd / 2)]; if (festa) return { X, deck, pisc: null, muro: r2(s.entre(1.6, 2.1)), frente: r2(s.entre(.7, 1)), guardasol: [99, 0], palmeiras: [], corGuarda: '#fff' };
+  const m = r2(corre.a + .9); tenta('cadeira_braco', r2(m - .5), -1.5, 160, out); tenta('cadeira_braco', r2(m + 1.0), -1.5, 200, out); tenta('mesa_centro_b', r2(m + .25), -2.1, 0, out);
   const l = s.n() < .5 ? -1 : 1; for (const k of [0, 1]) { const x = r2(px + l * (pw / 2 + .95) - l * 0 + l * k * .95); if (abs(x) < X - .6) tenta('espreguica', x, pz, 180, out); } for (const x of [-X + .6, X - .6]) for (const z of [-.8, -12.2]) tenta('planta_a', x, z, s.int(0, 300), out, { e: 1.25 });
   return { X, deck, pisc, muro: r2(s.entre(1.5, 2.1)), frente: r2(s.entre(.7, 1)), guardasol: [r2(px - l * (pw / 2 + 1.3)), pz], palmeiras: [[r2(-X + 1.1), -10.6], [r2(X - 1.1), r2(s.entre(-9, -10.8))]], corGuarda: s.um(['#e8e0cf', '#c9562f', '#3f7f86', '#e3b04b']) };
 }
@@ -102,7 +103,7 @@ function quintal(s, H, corre, poe, tenta, out) { // deck coberto, piscina, grama
 function espelha(P) { // a mesma casa vista no espelho: dobra a variedade
   const m = r => [r2(-r[2]), r[1], r2(-r[0]), r[3]]; for (const c of P.com) { c.r = m(c.r); if (c.box) c.box = m(c.box); if (c.cama) c.cama = [-c.cama[0], c.cama[1], -c.cama[2]]; if (c.pia) c.pia = [-c.pia[0], c.pia[1], -c.pia[2]]; if (c.bancada) c.bancada = [-c.bancada[1], -c.bancada[0]]; }
   for (const p of P.par) if (p.eixo === 'x') { [p.a, p.b] = [-p.b, -p.a]; for (const v of p.vaos) { [v.a, v.b] = [-v.b, -v.a]; } } else p.pos = -p.pos; for (const d of P.portas) if (d.tipo === 'gira') { d.E = [-d.E[0], d.E[1]]; d.c = [-d.c[0], d.c[1]]; d.n = [-d.n[0], d.n[1]]; } else { [d.a, d.b] = [-d.b, -d.a]; d.vira = true; }
-  for (const q of P.mov) { q.x = -q.x; q.g = -q.g; q.r = m(q.r); } for (const t of P.tap) t.r = m(t.r); for (const c of P.cort) c.x = -c.x; P.livreDe = P.livreDe.map(m); P.entrada[0] = -P.entrada[0]; P.xw = -P.xw; P.destaque = { w: 'e', e: 'w' }[P.destaque]; P.espelho = true; if (P.fora) { const f = P.fora; f.pisc = m(f.pisc); f.guardasol[0] *= -1; for (const q of f.palmeiras) q[0] *= -1; }
+  for (const q of P.mov) { q.x = -q.x; q.g = -q.g; q.r = m(q.r); } for (const t of P.tap) t.r = m(t.r); for (const c of P.cort) c.x = -c.x; P.livreDe = P.livreDe.map(m); P.entrada[0] = -P.entrada[0]; P.xw = -P.xw; P.destaque = { w: 'e', e: 'w' }[P.destaque]; P.espelho = true; if (P.fora) { const f = P.fora; if (f.pisc) f.pisc = m(f.pisc); f.guardasol[0] *= -1; for (const q of f.palmeiras) q[0] *= -1; }
 }
 
 // ---------- paredes cheias (sem os vãos), para andar, enxergar e calcular a luz ----------
@@ -112,7 +113,7 @@ export function solidos(P, chao) {
 }
 /** vidros parados que barram o corpo mas deixam ver */
 export const vidros = P => P.par.flatMap(p => p.vaos.filter(v => ['correr', 'vidro'].includes(v.t)).map(v => { const L = (v.b - v.a) / 3, d = P.portas.find(d => d.tipo === 'corre'), [a, b] = v.t === 'correr' ? d.vira ? [v.a + L, v.b] : [v.a, v.b - L] : [v.a, v.b]; return p.eixo === 'x' ? [a, p.pos - .05, b, p.pos + .05] : [p.pos - .05, a, p.pos + .05, b]; }));
-export const barram = P => [...solidos(P, true).map(r => r.slice(0, 4)), ...vidros(P), ...P.mov.filter(m => !m.solto).map(m => m.r), ...P.com.filter(c => c.box).map(c => c.box), ...(P.fora ? [P.fora.pisc] : []), ...folhasAbertas(P)];
+export const barram = P => [...solidos(P, true).map(r => r.slice(0, 4)), ...vidros(P), ...P.mov.filter(m => !m.solto).map(m => m.r), ...P.com.filter(c => c.box).map(c => c.box), ...(P.fora?.pisc ? [P.fora.pisc] : []), ...folhasAbertas(P)];
 export const folhasAbertas = P => P.portas.filter(d => d.tipo === 'gira').map(d => { const b = [d.E[0] + d.n[0] * (d.w + .02), d.E[1] + d.n[1] * (d.w + .02)], t = .03; return [min(d.E[0], b[0]) - t * abs(d.n[1]), min(d.E[1], b[1]) - t * abs(d.n[0]), max(d.E[0], b[0]) + t * abs(d.n[1]), max(d.E[1], b[1]) + t * abs(d.n[0])]; });
 
 // ---------- conferência: dá para andar da entrada até cada cômodo? ----------

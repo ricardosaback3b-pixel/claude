@@ -1,8 +1,8 @@
 // O computador depois do tutorial: trabalhos, edição (sozinha ou na mão), a rede Flagra com o robô de marketing e a loja.
 import * as F from './fitas.js';
 import * as M from './mercado.js';
-const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }, bt = (t, c, f) => { const b = el('button', c, t); b.type = 'button'; b.onclick = f; return b; }, FOTO = { casa: 'assets/trab-casa.jpg', imovel: 'assets/trab-imovel.jpg', orla: 'assets/trab-orla.jpg', casamento: 'assets/trab-casamento.jpg' };
-const LUGAR = { casa: 'Casa na praia, com piscina', imovel: 'Edifício Maré Alta, 12º andar', orla: 'Calçadão da orla', casamento: 'Praia, cerimônia às 17h' }, foto = (url, c = 'foto') => { const d = el('div', c); if (url) d.style.backgroundImage = `url(${url})`; return d; };
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }, bt = (t, c, f) => { const b = el('button', c, t); b.type = 'button'; b.onclick = f; return b; }, FOTO = { infantil: 'assets/trab-infantil.jpg', adulto: 'assets/trab-adulto.jpg', casa: 'assets/trab-casa.jpg', imovel: 'assets/trab-imovel.jpg', orla: 'assets/trab-orla.jpg', casamento: 'assets/trab-casamento.jpg' };
+const LUGAR = { infantil: 'Festa no quintal, de tarde', adulto: 'Festa no quintal, à noite', casa: 'Casa na praia, com piscina', imovel: 'Edifício Maré Alta, 12º andar', orla: 'Calçadão da orla', casamento: 'Praia, cerimônia às 17h' }, foto = (url, c = 'foto') => { const d = el('div', c); if (url) d.style.backgroundImage = `url(${url})`; return d; };
 let aba = 'trabalhos', qual = null, valor = 0, negocia = false, ed = null, manual = false, toca = null, resultado = null, post = null, ctx, corte = 0;
 export const ABAS = { trabalhos: 'Trabalhos', edicao: 'Edição', flagra: 'Flagra', loja: 'Loja' };
 export const irPara = a => { aba = a; }; export const fechar = () => { toca?.parar(); toca = null; };

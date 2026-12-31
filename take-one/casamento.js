@@ -5,6 +5,7 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { barrador, criarAndar } from './andar.js';
 import { motor } from './inicio.js';
+import { luzesDePista } from './pista.js';
 import { montarFesta } from './festa.js';
 
 const { PI, sin, cos, hypot } = Math, rad = g => g * PI / 180;
@@ -74,10 +75,11 @@ export async function montarCasamento(semente = 0) {
   const R = { cadeira_festa: .2, mesa_festa: .82, vaso_flor: .14, lanterna: .12, sofa: .95, poltrona: .45, mesa_centro_b: .45, mesa_jantar: .75, mesa_lado: .38, planta_b: .25 }, red = P.pecas.filter(p => R[p.id]).map(p => [...lugar(p.x, p.y), R[p.id] * p.e]);
   for (const [x, y] of P.postes) red.push([...lugar(x, y), .06]); for (const x of [-1.34, 1.34]) red.push([...lugar(x, 6.2), .08]);
   const [ix0, iz0] = lugar(2.4, -7.8), [ox, oz] = lugar(-.4, 6), andar = criarAndar({ barrar: barrador([17, LUGAR.z - 30, 43, LUGAR.z + 22], [], red, .22), chao, x: ix0, z: iz0, olha: [ox, chao(ox) + 1.7, oz], passada: 2 });
-  motor.guia = (dt, cam) => andar.passo(dt, cam); motor.medir(); return Object.assign(andar, { lugar, P, grupo, area: [-10, -17, 18, 9], red: P.pecas.filter(p => R[p.id]).map(p => [p.x, p.y, R[p.id] * p.e]).concat(P.postes.map(([x, y]) => [x, y, .06])) });
+  motor.guia = (dt, cam) => andar.passo(dt, cam); motor.medir(); return Object.assign(andar, { lugar, P, grupo, assentos: P.pecas.filter(p => p.id === 'cadeira_festa').map(p => { const [x, z] = lugar(p.x, p.y), m = p.x < 5 ? [p.x * .3, 9] : P.mesas.reduce((a, b) => hypot(b[0] - p.x, b[1] - p.y) < hypot(a[0] - p.x, a[1] - p.y) ? b : a); return { x, z, y: 0, olha: lugar(m[0], m[1]), olho: 1.2 }; }), area: [-10, -17, 18, 9], red: P.pecas.filter(p => R[p.id]).map(p => [p.x, p.y, R[p.id] * p.e]).concat(P.postes.map(([x, y]) => [x, y, .06])) });
 }
 
 // quanto dura cada parte, em segundos de verdade
+const DISCO = ['pista', 'pista2'];
 const DURA = { montagem: 30, chegada: 55, noivo: 20, cortejo: 40, noiva: 42, cerimonia: 22, aliancas: 14, beijo: 17, saida: 26, festa: 40, valsa: 28, pista: 35, bolo: 20, pista2: 25, despedida: 25 };
 const PISTA = [10.2, 4], VOLTA = 2.3;
 
@@ -112,7 +114,7 @@ export async function realizarCasamento(Q, { semente = 7, convidados = matchMedi
     if (onde === 'pista') { if (faz === 'valsa') { const s = noivo ? .24 : -.24; return { x: PISTA[0] + s, y: PISTA[1], olha: [PISTA[0] - s * 4, PISTA[1]], para: noivo ? 'noiva' : 'noivo' }; } const [x, y] = roda(p, faz === 'correr' ? 2.2 : .5 + 1.75 * ((p.id * .37) % 1)); return faz === 'correr' ? { x, y, ronda: [roda(p, 2.3), roda(p, 2.3, PISTA, 2, 5), roda(p, 1.6, PISTA, 4, 8)], pausa: .2, olha: PISTA } : { x, y, olha: PISTA, solto: true }; }
     if (onde === 'beira da pista') { const [x, y] = roda(p, VOLTA + .35, PISTA, -.95, 4.1); return { x, y, olha: PISTA, para: 'noiva' }; }
     if (onde === 'mesa do bolo') { if (noivo || noiva) return { x: 16.45, y: 1 + (noivo ? .28 : -.28), olha: [15.6, 1] }; const k = (p.id * .618) % 1; return { x: 13.7 - (p.id % 3) * .55, y: k < .5 ? -1.6 + k * 3 : 2 + (k - .5) * 4, olha: [15.8, 1], para: 'noiva' }; }
-    if (onde === 'saída') return noivo || noiva ? { x: 3 + (noivo ? .35 : -.35), y: -9, olha: [3, -14] } : { x: 2 + e.f * 4, y: -16.5, trilha: [[e.x, e.y], [3 + (e.f - .5) * 3, -9.6], [2 + e.f * 4, -16.5]], v: 1.1, espera: e.f * 9, some: true };
+    if (onde === 'saída') return noivo || noiva ? { x: 3 + (noivo ? .35 : -.35), y: -9, olha: [3, -14] } : { x: 2 + e.f * 4, y: -16.5, trilha: [[e.x, e.y], [3 + (e.f - .5) * 3, -9.6], [2 + e.f * 4, -16.5]], v: 1.1 + e.f * .2, espera: e.f * 9, some: true };
     return { x: 0, y: -9, olha: [0, 0] };
   };
   // objetos na mão
@@ -120,22 +122,21 @@ export async function realizarCasamento(Q, { semente = 7, convidados = matchMedi
     for (const { p, c } of gente) {
       for (const m of c.malhas) if (/cilios|sobr|veu|cabelo/.test(m.name)) folhagem.push(m);
       if (p.funcao === 'noiva') { const b = new T.Group(), g = new T.IcosahedronGeometry(1, 2); for (let i = 0; i < g.attributes.position.count; i++) { const v = new T.Vector3().fromBufferAttribute(g.attributes.position, i), a = Math.atan2(v.z, v.x); v.multiplyScalar(1 + .16 * sin(a * 5 + v.y * 9)); g.attributes.position.setXYZ(i, v.x, v.y, v.z); } g.computeVertexNormals(); const cor = ['#fbf4ea', '#f0cfc4', '#fdf8f0', '#d99c94'].map(c => mat(c)), folha = mat('#5f7a55'); for (let i = 0; i < 26; i++) { const a = i * 2.4, r = .1 * Math.sqrt(i / 26), o = new T.Mesh(g, cor[i % 4]); o.position.set(cos(a) * r, .075 - r * r * 4, sin(a) * r); o.scale.setScalar(.026 + .008 * sin(i)); o.castShadow = true; b.add(o); } for (let i = 0; i < 9; i++) { const o = new T.Mesh(new T.SphereGeometry(1, 8, 6), folha); o.position.set(cos(i * .7) * .11, .01, sin(i * .7) * .11); o.scale.set(.05, .008, .022); o.rotation.y = -i * .7; b.add(o); } const h = new T.Mesh(new T.CylinderGeometry(.013, .017, .17, 10), folha); h.position.y = -.06; b.add(h); b.position.copy(c.palma.L.f).multiplyScalar(.07).addScaledVector(c.palma.L.n, .045); c.o.maoL.add(b); c.buque = b; }
-      if (p.funcao === 'garçom') { const b = new T.Group(), prata = new T.MeshStandardMaterial({ color: '#d5d8db', metalness: 1, roughness: .25 }), d = new T.Mesh(new T.CylinderGeometry(.17, .16, .012, 40), prata), vidro = new T.MeshPhysicalMaterial({ color: '#ffffff', roughness: .05, transparent: true, opacity: .35 }), vinho = mat('#e9c46a', { roughness: .1 }); b.add(d); for (let i = 0; i < 5; i++) { const a = i * 1.26, x = cos(a) * .1, z = sin(a) * .1, v = new T.Mesh(new T.CylinderGeometry(.022, .016, .11, 16, 1, true), vidro), l = new T.Mesh(new T.CylinderGeometry(.018, .014, .06, 14), vinho); v.position.set(x, .062, z); l.position.set(x, .038, z); b.add(v, l); folhagem.push(v); } d.castShadow = true; c.bandeja = b; c.grupo.add(b); }
     }
   };
   // pétalas no ar
   const N = 420, pet = new T.InstancedMesh(new T.SphereGeometry(.021, 9, 4, 0, 2 * PI, 0, .9).translate(0, -.017, 0).scale(.72, .8, 1.05), new T.MeshStandardMaterial({ side: T.DoubleSide, roughness: .7 }), N), vo = [...Array(N)].map(() => ({ y: -9 })), O = new T.Object3D(), CR = P.decor.petalas.map(c => new T.Color(c)); pet.frustumCulled = false; pet.castShadow = false; vo.forEach((_, i) => pet.setColorAt(i, CR[i % 3])); Q.grupo.add(pet); let sopra = 0;
   // o dia passa de verdade: cai a tarde na festa, e à noite as lâmpadas é que iluminam
-  const LUZ = [[10.2, 4], [10, -3], [14.6, 1], [0, 3]].map(([x, y]) => { const l = new T.PointLight('#ffc27a', 0, 14, 1.6), [X, Y, Z] = mundo(x, y); l.position.set(X, Y + 2.7, Z); Q.grupo.add(l); return l; }); let hora = 'tarde', brilha = 0;
+  const LUZ = [[10.2, 4], [10, -3], [14.6, 1], [0, 3]].map(([x, y]) => { const l = new T.PointLight('#ffc27a', 0, 14, 1.6), [X, Y, Z] = mundo(x, y); l.position.set(X, Y + 2.7, Z); Q.grupo.add(l); return l; }); let hora = 'tarde', brilha = 0; const disco = (() => { const [x, y, z] = mundo(PISTA[0], PISTA[1] + 3.4), [px, , pz] = mundo(...PISTA); return luzesDePista({ pai: Q.grupo, de: [x, 3, z], chao: y, giro: Math.atan2(px - x, pz - z), para: [px, pz], folhagem }); })(); let dt0 = 0;
   const HORA = { festa: 'anoitecer', valsa: 'anoitecer', pista: 'anoitecer', bolo: 'noite', pista2: 'noite', despedida: 'noite' };
   const cada = (dt, est) => {
-    const h = HORA[est.item[1]] ?? 'tarde'; if (h !== hora) { hora = h; motor.cena.userData.mudar(h, est.pulou ? 0 : 18); } est.pulou = false; brilha += ((h === 'tarde' ? 0 : h === 'noite' ? 16 : 9) - brilha) * Math.min(1, dt / 6); LUZ.forEach(l => l.intensity = brilha);
+    disco.passo(dt, dt0 += dt, DISCO.includes(est.item[1]) ? 1 : 0); const h = HORA[est.item[1]] ?? 'tarde'; if (h !== hora) { hora = h; motor.cena.userData.mudar(h, est.pulou ? 0 : 18); } est.pulou = false; brilha += ((h === 'tarde' ? 0 : h === 'noite' ? 16 : 9) - brilha) * Math.min(1, dt / 6); LUZ.forEach(l => l.intensity = brilha);
     const parte = est.item[1], n = est.gente.find(e => e.p.funcao === 'noiva'), quando = parte === 'saida' ? n.fio.length : parte === 'beijo'; sopra += quando ? dt * 60 : 0; const [nx, ny, nz] = mundo(n.x, n.y);
     vo.forEach((v, i) => { if (v.y < ny - .02) { if (sopra < 1) { if (v.y > -8 && v.para == null) { v.para = 1; } return; } sopra--; const l = Math.random() < .5 ? -1 : 1; Object.assign(v, { x: nx + (Math.random() - .5) * 2.4, y: ny + 1.3 + Math.random() * .5, z: nz + l * (1.1 + Math.random() * .4), vx: (Math.random() - .5) * .5, vy: 1.6 + Math.random() * .9, vz: -l * (.7 + Math.random() * .8), a: Math.random() * 6, b: Math.random() * 6, para: null }); } v.vy = Math.max(-.75, v.vy - 3.4 * dt); v.vx *= 1 - dt; v.vz *= 1 - dt * .8; v.x += (v.vx + sin(v.a) * .15) * dt; v.y += v.vy * dt; v.z += (v.vz + cos(v.b) * .15) * dt; v.a += dt * 4; v.b += dt * 3; O.position.set(v.x, v.y, v.z); O.rotation.set(v.a, v.b, 0); O.updateMatrix(); pet.setMatrixAt(i, O.matrix); }); pet.instanceMatrix.needsUpdate = true;
-    if (n.c.buque) n.c.buque.visible = !!n.vaga?.buque; for (const e of est.gente) if (e.c.bandeja && e.dentro) { const h = e.c.onde('dedoAL'); e.c.bandeja.position.copy(e.c.dentro.position).addScaledVector(h, e.c.k); e.c.bandeja.position.y += .035; }
+    if (n.c.buque) n.c.buque.visible = !!n.vaga?.buque;
     if (est.quadro % (est.gente.length < 30 ? 3 : 2) === 0) sol.shadow.needsUpdate = true;
   };
-  let est; const dono = await montarFesta({ tipo: 'casamento', tema: P.decor.madrinha, semente, convidados, cena: Q.grupo, vista: motor.cena.userData.vista, mundo, rumo: (dx, dy) => Math.atan2(-dy, -dx), area: Q.area, redondos: Q.red, inicio: [1.6, -15.5], saida: [3, -16.5], dura: DURA, andamento, aoMudar, cada,
+  let est; const dono = await montarFesta({ tipo: 'casamento', tema: P.decor.madrinha, semente, convidados, cena: Q.grupo, vista: motor.cena.userData.vista, folhagem, longe: e => [[e.p.familia % 2 ? -17 - e.f * 3 : 17 + e.f * 3, -17.6], [1.6 + e.f, -16.4]], fora: e => [[2 + e.f * 4, -17.4], [e.f < .5 ? -46 : 46, -18 - e.f * 2]], mundo, rumo: (dx, dy) => Math.atan2(-dy, -dx), area: Q.area, redondos: Q.red, inicio: [1.6, -15.5], saida: [3, -16.5], dura: DURA, andamento, aoMudar, cada,
     enfeita(g) { reserva(g.map(e => e.p)); enfeita(g); }, vaga: (p, f, e, x) => vaga(p, f, est = e, x) });
   Q.passoLugar = (dt, cam) => dono.passo(dt, cam); const antes = motor.guia; motor.guia = (dt, cam) => { antes(dt, cam); dono.passo(dt, cam); }; dono.mundo = mundo; return dono;
 }

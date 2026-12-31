@@ -100,7 +100,7 @@ const ROTEIRO = {
     abraco: { igual: 'vela', aniversariante: ['de pé', 'abraço', 'mãe'], mãe: ['abraçar', 'abraço', 'aniversariante'], resto: ['aplaudir', 'volta da mesa do bolo', 'aniversariante'], pai: ['aplaudir', 'mesa do bolo', 'aniversariante'] },
     discurso: { igual: 'chamada', aniversariante: ['falar', 'atrás do bolo'], mãe: ['emocionado', 'mesa do bolo', 'aniversariante'] },
     pista: { resto: ['dançar', 'pista'], DJ: ['tocar', 'som'], garçom: ['servir', 'mesas'] },
-    despedida: { resto: ['ir embora', 'saída'], aniversariante: ['despedir', 'saída'], DJ: ['arrumar', 'som'], garçom: ['arrumar', 'mesas'] },
+    despedida: { resto: ['ir embora', 'saída'], aniversariante: ['despedir', 'saída'], mãe: ['despedir', 'saída'], pai: ['despedir', 'saída'], DJ: ['arrumar', 'som'], garçom: ['arrumar', 'mesas'] },
   },
 };
 const linha = (tipo, parte, f) => { // a própria função vence o `resto`, mesmo vinda da parte copiada

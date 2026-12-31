@@ -8,6 +8,7 @@ import { criarRua } from './rua.js';
 import { criarVista, recorta } from './vista.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { criarBando } from './bando.js';
+import { LOTE } from './gera.js';
 
 const { sin, cos, PI, floor, min, max, abs } = Math;
 let semente = 11;
@@ -145,12 +146,13 @@ export async function criarCena(T, r, carregarCeu) {
   const CLAROS = [0xf0ece2, 0xe3d8c2, 0xf4f1ea, 0xd3c4a8, 0xc4c6c4, 0xe0c9a6, 0xb5a690, 0xcdb7a4, 0xa9aeb0], DETALHE = [0xa87a60, 0x86654e, 0x6d777d, 0x97816a, 0xb9a88c, 0x565f61, 0xc7b299];
   const ANDAR = 3.1;
   const OCO = 11; // no segundo prédio, o 12º andar é um apartamento de verdade: aqui fica só o vão
-  let mareAlta;
+  let mareAlta; const solidos = []; // caixas dos prédios, para o drone não atravessar: centro, meia medida, giro, base e topo
   function predio(z, larg, andares, estilo, oco) {
     const b0 = dobra(88, z - larg / 2), b = b0, base = new THREE.Matrix4().compose(new THREE.Vector3(b.x, 2.1, b.z), new THREE.Quaternion().setFromAxisAngle(Y, b.a), new THREE.Vector3(1, 1, 1));
     const parede = cor(um(CLAROS)), det = cor(um(DETALHE)), branco = cor(0xf3f0ea), esquadria = cor(um([0x26282a, 0x26282a, 0xdedede, 0x5a4632]));
     // x: fundo (0 = fachada, negativo = para o mar), z: largura centrada em 0
     let pula = false; const bx = (n, x, y, zz, sx, sy, sz, c) => pula || por(n, M.compose(V.set(x, y, zz), Q.identity(), E.set(sx, sy, sz)).premultiply(base), c);
+    const barra = (x0, x1, y0, y1, z0, z1) => { const c = new THREE.Vector3((x0 + x1) / 2, 0, (z0 + z1) / 2).applyMatrix4(base); solidos.push({ x: c.x, z: c.z, a: b.a, hx: (x1 - x0) / 2, hz: (z1 - z0) / 2, y0: 2 + y0, y1: 2.1 + y1 }); };
     const vaos = Math.round(larg / 4.6), vao = (larg - .6) / vaos, prof = entre(17, 23), sac = entre(1.5, 2.3), alto = 6.4 + andares * ANDAR;
     const vidro = (x, y, zz, sx, sy, sz) => { const r = rnd(); if (r < .045) bx('luz', x, y, zz, sx, sy, sz, cor(0xffffff).multiplyScalar(entre(.4, 1.2))); else bx('vidro', x, y, zz, sx, sy, sz, r < .42 ? cor(um([0xb8ad9c, 0xd0c9bd, 0x9d9486])).multiplyScalar(entre(.35, .75)) : cor(um([0x0c1216, 0x121a1f, 0x1c2529, 0x0a0d10]))); };
     // térreo: pilotis, portaria de vidro, marquise e jardim
@@ -158,7 +160,8 @@ export async function criarCena(T, r, carregarCeu) {
     for (let i = 0; i <= vaos; i++) bx('muro', .3, 3, -larg / 2 + .5 + i * (larg - 1) / vaos, .7, 6, .5, branco);
     bx('muro', -.6, 6.1, 0, 4.6, .5, larg, branco); bx('muro', -3.6, .5, larg * .3, .3, 1, larg * .36, parede); bx('muro', -3.6, .5, -larg * .3, .3, 1, larg * .36, parede);
     const massa = (y0, y1, z0, z1, x0 = .2) => bx('muro', (x0 + prof) / 2, (y0 + y1) / 2, (z0 + z1) / 2, prof - x0, y1 - y0, z1 - z0, parede), base0 = 6.4, topo0 = 6.4 + andares * ANDAR, L = larg / 2 - .15;
-    if (!oco) massa(base0, topo0, -L, L); else { const a = 6.4 + OCO * ANDAR, b = a + ANDAR; massa(base0, a, -L, L); massa(b, topo0, -L, L); massa(a, b, -L, -vao - .02); massa(a, b, vao + .02, L); massa(a, b, -vao, vao, 10.7); mareAlta = { x: b0.x + .9, y: 2.1 + a + .13, z: b0.z }; }
+    if (!oco) barra(-sac - .1, prof, 0, alto + .4, -larg / 2, larg / 2); else { const a = 6.4 + OCO * ANDAR, w = larg / 2; barra(-sac - .1, prof, 0, a, -w, w); barra(-sac - .1, prof, a + ANDAR - .2, alto + .4, -w, w); barra(-sac - .1, prof, a, a + ANDAR, -w, -vao - .02); barra(-sac - .1, prof, a, a + ANDAR, vao + .02, w); barra(10.7, prof, a, a + ANDAR, -w, w); }
+    barra(prof * .29, prof * .93, alto, alto + 7, -larg * .39, larg * .39); if (!oco) massa(base0, topo0, -L, L); else { const a = 6.4 + OCO * ANDAR, b = a + ANDAR; massa(base0, a, -L, L); massa(b, topo0, -L, L); massa(a, b, -L, -vao - .02); massa(a, b, vao + .02, L); massa(a, b, -vao, vao, 10.7); mareAlta = { x: b0.x + .9, y: 2.1 + a + .13, z: b0.z }; }
     for (let f = 0; f < andares; f++) {
       const y = 6.4 + f * ANDAR;
       bx('muro', (prof - sac) / 2, y, 0, prof + sac, .26, larg, branco);
@@ -193,7 +196,7 @@ export async function criarCena(T, r, carregarCeu) {
   const folha = [];
   let z = 118, n = 0;
   while (z > -640) { const w = entre(20, 31); predio(z, w, floor(entre(9, 20)), [0, 2, 0, 1][n % 4], n === 1); z -= w + (++n % 5 ? entre(3.5, 7) : 17); }
-  const fimDetalhe = z; aparte(() => { let q = 300, k = 1; while (q > 146) { const w = entre(21, 29); predio(q, w, floor(entre(9, 18)), [2, 0, 1, 0][k++ % 4]); q -= w + entre(4, 7); } }); // a cidade continua do outro lado
+  const fimDetalhe = z; aparte(() => { let q = 146, k = 1; while (q < 290) { const w = entre(21, 29); predio(q + w, w, floor(entre(9, 18)), [2, 0, 1, 0][k++ % 4]); q += w + entre(4, 7); } }); // entre 118 e 146 fica o terreno da casa; // a cidade continua do outro lado
 
   // ---------- quarteirões de trás e cidade ao longe: fachada pintada com vãos e sombra ----------
   const fachadas = [0, 1, 2, 3].map(k => {
@@ -217,7 +220,7 @@ export async function criarCena(T, r, carregarCeu) {
   });
   const blocos = [[], [], [], []];
   function bloco(x, zz, w, d, h) { // um bloco com uv em metros
-    const b = dobra(x, zz), g = new THREE.BoxGeometry(d, h, w), uv = g.attributes.uv, nn = g.attributes.normal, c = cor(um(CLAROS)).multiplyScalar(entre(.78, 1)), cs = [], salto = abs(floor(x * 7 + zz * 3)) % 8; // janelas acesas diferentes em cada prédio
+    const b = dobra(x, zz); if (x < 145 && abs(zz - LOTE.z) < 16 + w / 2) { cor(um(CLAROS)); return; } solidos.push({ x: b.x, z: b.z, a: b.a, hx: d / 2, hz: w / 2, y0: 0, y1: h + 6 }); const g = new THREE.BoxGeometry(d, h, w), uv = g.attributes.uv, nn = g.attributes.normal, c = cor(um(CLAROS)).multiplyScalar(entre(.78, 1)), cs = [], salto = abs(floor(x * 7 + zz * 3)) % 8; // janelas acesas diferentes em cada prédio
     for (let i = 0; i < uv.count; i++) {
       const topo = abs(nn.getY(i)) > .5, l = abs(nn.getX(i)) > .5 ? w : d;
       if (topo) uv.setXY(i, .004, .002); else uv.setXY(i, (Math.round(uv.getX(i) * l / 3.6) + salto) / 8, (Math.round(uv.getY(i) * h / ANDAR) + salto * 3) / 8);
@@ -257,7 +260,7 @@ export async function criarCena(T, r, carregarCeu) {
 
   // ---------- vegetação ----------
   const areiaY = x => x < 16 ? .5 : .5 + (x - 16) / 28 * 1.2;
-  const P = await criarPlantas(tempo), planta = (n, x, y, q, s, c) => { const b = dobra(x, q); P.por(n, M.compose(V.set(b.x, y, b.z), Q.setFromAxisAngle(Y, rnd() * 6.3), E.set(s, s * entre(.92, 1.08), s)), c); }, tom = () => cor(0xffffff).multiplyScalar(entre(.85, 1.15));
+  const P = await criarPlantas(tempo), copas = [], planta = (n, x, y, q, s, c) => { const b = dobra(x, q); if (n !== 'arbusto' && x < 100) copas.push([b.x, b.z, n === 'palma' ? .35 * s : .3 * s, y + (n === 'palma' ? 8.4 : 4.4) * s, (n === 'palma' ? 2.2 : 2.9) * s]); P.por(n, M.compose(V.set(b.x, y, b.z), Q.setFromAxisAngle(Y, rnd() * 6.3), E.set(s, s * entre(.92, 1.08), s)), c); }, tom = () => cor(0xffffff).multiplyScalar(entre(.85, 1.15));
   for (z = 300; z > -1500; z -= entre(10, 15)) planta('palma', 67, 2.05, z, entre(.85, 1.25), tom());
   for (z = 290; z > -1200; z -= entre(16, 40)) for (let i = 0; i < um([1, 2, 3]); i++) { const x = entre(38, 46); planta('palma', x, x > 44 ? 2 : areiaY(x) - .05, z + entre(-5, 5), entre(.75, 1.15), tom()); }
   for (z = 300; z > -1500; z -= entre(8, 14)) planta('arvore', 81, 2.1, z, entre(.95, 1.25), tom());
@@ -403,10 +406,10 @@ export async function criarCena(T, r, carregarCeu) {
   function transicao(dt) {
     if (k >= 1) return; k = min(1, k + dt / mudar.seg); const e = suave(0, 1, k), a = HORAS[hora], p = {};
     for (const c in a) p[c] = Array.isArray(a[c]) ? a[c].map((v, i) => de[c][i] + (v - de[c][i]) * e) : de[c] + (a[c] - de[c]) * e;
-    H.uMix.value = e; aplicar(p); if (k - passoAmb > .03) { passoAmb = k; ambiente(); } if (k === 1) terminar();
+    H.uMix.value = e; aplicar(p); if (k - passoAmb > .09) { passoAmb = k; ambiente(); } if (k === 1) terminar();
   }
-  cena.userData = { frota, povo, mareAlta, vista, detalhar(k) { lod = k; P.detalhar(k); povo.detalhar(k); vista.suja = true; }, desfoca() { foco = null; vista.foco = null; sol.target.position.set(40, 0, -210); sol.shadow.normalBias = .12; sol.shadow.bias = -.0004; vista.suja = true; aplicar(HORAS[hora]); }, foco: (x, z, r, y = 1) => { foco = { r }; sol.target.position.set(x, y, z); sol.shadow.normalBias = .025; sol.shadow.bias = -.0002; vista.foco = { x, z, r }; vista.suja = true; aplicar(HORAS[hora]); }, segue(x, z) { const t = sol.target.position; if (Math.hypot(t.x - x, t.z - z) > 6) { t.set(x, 1, z); vista.foco.x = x; vista.foco.z = z; vista.suja = true; sol.position.copy(H.uSol.value).multiplyScalar(900).add(t); } sol.shadow.needsUpdate = true; }, get hora() { return hora; },
-    chao: x => areiaY(x) - .02,
+  cena.userData = { solidos, copas, frota, povo, mareAlta, vista, detalhar(k) { lod = k; P.detalhar(k); povo.detalhar(k); vista.suja = true; }, desfoca() { foco = null; vista.foco = null; sol.target.position.set(40, 0, -210); sol.shadow.normalBias = .12; sol.shadow.bias = -.0004; vista.suja = true; aplicar(HORAS[hora]); }, foco: (x, z, r, y = 1) => { foco = { r }; sol.target.position.set(x, y, z); sol.shadow.normalBias = .025; sol.shadow.bias = -.0002; vista.foco = { x, z, r }; vista.suja = true; aplicar(HORAS[hora]); }, segue(x, z) { const t = sol.target.position; if (Math.hypot(t.x - x, t.z - z) > 6) { t.set(x, 1, z); vista.foco.x = x; vista.foco.z = z; vista.suja = true; sol.position.copy(H.uSol.value).multiplyScalar(900).add(t); } sol.shadow.needsUpdate = true; }, get hora() { return hora; },
+    chao: x => x > 44.6 ? 2.02 : areiaY(x) - .02,
     reservar(x, z, r, livre) { // abre espaço na praia e aproxima a sombra
       foco = { r }; sol.target.position.set(x, 1, z); sol.shadow.normalBias = .025; sol.shadow.bias = -.0002; const m = new THREE.Matrix4(), p = new THREE.Vector3();
       povo.livrar(x, z, livre); for (const { n, l } of estatico) if (PRAIA.includes(n)) for (const q of l) if (Math.hypot(q.x - x, q.z - z) < livre) q.r = 0; vista.foco = { x, z, r }; vista.suja = true;

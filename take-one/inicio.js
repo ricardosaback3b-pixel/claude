@@ -130,8 +130,8 @@ async function iniciar() {
   }
   let t = 0, ultimo = 0, partida = 0;
   const quadro = agora => { // o drone arranca devagar
-    partida ||= agora; const dt = Math.min((agora - ultimo) / 1000, .05) * Math.min(1, (agora - partida) / 1500); ultimo = agora; if (!parado) t += dt;
-    motor.guia ? motor.guia(Math.min(dt, .05), cam) : voo(t); cena.userData.passo(parado ? 0 : dt, t); filme.uniforms.t.value = t % 10;
+    partida ||= agora; const dt = Math.min((agora - ultimo) / 1000, .1) * Math.min(1, (agora - partida) / 1500); ultimo = agora; if (!parado) t += dt;
+    motor.guia ? motor.guia(dt, cam) : voo(t); cena.userData.passo(parado ? 0 : dt, t); filme.uniforms.t.value = t % 10;
     { const S = cena.userData.sol, d = pSol.copy(S.position).sub(S.target.position).normalize(), H = { amanhecer: .5, dia: .10, tarde: .75, anoitecer: .35, noite: 0 }[cena.userData.hora] ?? 0; ar.u.sol.value.copy(d); ar.u.t.value = t; ar.u.tela.value = r.domElement.height; ar.o.visible = !!motor.guia && H > 0; ar.u.forca.value = H * 1.1; const a = motor.dentro; ar.u.apto.value.set(...(a ? [a.x, a.y, a.z, 1] : [0, 0, 0, 0])); // o sol no quadro
       d.multiplyScalar(5000).add(cam.position).project(cam); const fora = Math.max(Math.abs(d.x), Math.abs(d.y)); raios.uniforms.p.value.set(d.x * .5 + .5, d.y * .5 + .5); raios.uniforms.f.value = d.z < 1 ? H * (a ? .45 : 1) * Math.max(0, 1 - Math.max(0, fora - 1) / .9) : 0; }
     nq++; if (S0.needsUpdate) pende = true; S0.needsUpdate = pende && nq % N.cada === 0; if (S0.needsUpdate) pende = false; // a sombra não precisa ser refeita em todo quadro
@@ -147,6 +147,12 @@ async function iniciar() {
   }
   if (location.hash === '#teste') r.info.autoReset = false, window.teste = { THREE, voo, cena, comp, cam, r, medir, nivel: v => { nivel = v; aplicar(); }, foto: t => { voo(t); cena.userData.passo(.01, t); desenhar(); } };
   motor.r = r; motor.filme = filme; motor.cena = cena; motor.cam = cam; motor.medir = medir; motor.brilho = brilho; motor.hora = h => { sh.value = h; return cena.userData.mudar(h, 0); };
+  // antes de abrir a cortina, a placa recebe tudo de uma vez: sem isto, cada coisa nova que entrava na tela dava um tranco
+  motor.aquecer = async (pessoas = []) => {
+    const era = [], alvo = new THREE.WebGLRenderTarget(96, 64, { type: THREE.HalfFloatType, samples: comp.renderTarget2.samples }), vp = pessoas.map(c => c.grupo.visible); cena.traverse(o => { if (o.isMesh && o.frustumCulled) { era.push(o); o.frustumCulled = false; } }); r.setRenderTarget(comp.renderTarget1); await r.compileAsync(cena, cam); motor.guia?.(0, cam); cena.userData.passo(0, t);
+    for (const alto of [false, true]) { for (const c of pessoas) { c.grupo.visible = true; c.detalhe(alto); } r.setRenderTarget(alvo); S0.needsUpdate = true; r.render(cena, cam); await new Promise(f => setTimeout(f, 0)); }
+    pessoas.forEach((c, i) => { c.grupo.visible = vp[i]; }); for (const o of era) o.frustumCulled = true; r.setRenderTarget(null); alvo.dispose(); desenhar(); const f = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0), fim = performance.now() + 6000; gl.flush(); do await new Promise(f => setTimeout(f, 20)); while (gl.clientWaitSync(f, 0, 0) === gl.TIMEOUT_EXPIRED && performance.now() < fim); gl.deleteSync(f);
+  };
   motor.desenhar = t => { cena.userData.passo(.01, t); desenhar(); };
   motor.foto = c => {
     desenhar(); const g = c.getContext('2d'), k = g.filter === undefined ? 90 : 480; c.width = k; c.height = Math.round(k * innerHeight / innerWidth);

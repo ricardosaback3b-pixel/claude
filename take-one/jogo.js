@@ -5,6 +5,7 @@ import { motor } from './inicio.js';
 import { carregar } from './quarto.js';
 import * as M from './mercado.js';
 import * as E from './estudio.js';
+import * as EM from './empresa.js';
 import { apagar } from './fitas.js';
 
 const $ = id => document.getElementById(id), tela = $('jogo'), espera = ms => new Promise(f => setTimeout(f, ms)), toque = matchMedia('(pointer:coarse)').matches;
@@ -31,8 +32,9 @@ const TUTORIAL = {
   livre: ['', 'computador']
 };
 if (toque) TUTORIAL.entrega[0] = 'Seu equipamento chegou. Toque no quadrado para pegar.';
+const deHoje = () => j.trabalhos.find(t => t.estado === 'fechado' && !t.quem && t.quando <= j.dia); // o trabalho marcado para hoje
 function passo() {
-  const n = !j.olhou ? 'olhar' : j.v === 2 ? j.trabalhos.some(t => t.estado === 'fechado') ? 'ir' : j.guia === 'editar' ? 'editar' : j.guia === 'celular' ? 'celular' : 'livre' : { entrega: 'entrega', sair: 'sair', loja: 'loja' }[j.etapa] ?? 'pc'; [, alvo] = TUTORIAL[n]; $('dica-jogo').textContent = TUTORIAL[n][0];
+  const n = !j.olhou ? 'olhar' : j.v === 2 ? deHoje() ? 'ir' : j.guia === 'editar' && j.trabalhos.some(t => t.estado === 'gravado') ? 'editar' : j.guia === 'celular' ? 'celular' : 'livre' : { entrega: 'entrega', sair: 'sair', loja: 'loja' }[j.etapa] ?? 'pc'; [, alvo] = TUTORIAL[n]; $('dica-jogo').textContent = TUTORIAL[n][0];
   $('dica-jogo').classList.remove('entra'); $('dica-jogo').offsetWidth; $('dica-jogo').classList.add('entra');
 }
 function marcar() { // a cada quadro: o quadrado acompanha o objeto, ou vira seta na borda
@@ -48,26 +50,26 @@ $('marca').onclick = async () => {
   ocupado = true; q.soltar(false); await q.ir(P.de, P.p);
   if (n === 'computador') { noPc = true; ocupado = false; if (j.v === 2) E.irPara(j.trabalhos.some(t => t.estado === 'gravado') ? 'edicao' : 'trabalhos'); aba = j.etapa === 'loja' ? 'loja' : 'proposta'; return abrirPc(); }
   if (n === 'equipamento') { SOM.toca('pegar'); H.pegar(j); q.equipar(null); salvar(); atualizar(); passo(); await q.ir([-.2, 1.6, .5], PONTOS.porta.p, 1); q.soltar(true); ocupado = false; return; }
-  if (j.v === 2) return irGravar(j.trabalhos.find(t => t.estado === 'fechado')); H.sair(j); await mundo(); salvar(); await irGravar(j.trabalhos.find(t => t.estado === 'fechado'));
+  if (j.v === 2) return irGravar(deHoje()); H.sair(j); await mundo(); salvar(); await irGravar(deHoje());
 };
 async function mundo() { // o tutorial acaba na porta; daí em diante a carreira anda sozinha
   M.abrirMundo(j); if (!j.historico.length && !j.trabalhos.length) { j.trabalhos.push(M.primeiro(j)); j.guia = 'editar'; } }
-const LUGARES = { infantil: ['Festa de aniversário', 'As crianças chegam às 15h30. O parabéns é às 17h06.'], adulto: ['Festa de aniversário', 'Os convidados chegam às 19h. O parabéns é às 21h06.'], casa: ['Casa na praia', 'Fim de tarde, com piscina e jardim.'], imovel: ['Edifício Maré Alta', 'Fim de tarde, décimo segundo andar.'], orla: ['Calçadão', 'Fim de tarde na orla.'], casamento: ['Casamento na praia', 'Os convidados chegam às 16h30. A noiva entra às 17h14.'] };
+const LUGARES = { infantil: ['Festa de aniversário', 'As crianças chegam às 15h30. O parabéns é às 17h06.'], adulto: ['Festa de aniversário', 'Os convidados chegam às 19h. O parabéns é às 21h06.'], casa: ['Casa de frente para o mar', 'Fim de tarde, com piscina e jardim.'], imovel: ['Edifício Maré Alta', 'Fim de tarde, décimo segundo andar.'], orla: ['Calçadão', 'Fim de tarde na orla.'], casamento: ['Casamento na praia', 'Os convidados chegam às 16h30. A noiva entra às 17h14.'] };
 const DICA = { infantil: 'A festa tem hora. Fique perto da mesa no parabéns, na vela e no abraço.', adulto: 'A festa tem hora. Fique perto da mesa no parabéns, na vela e no abraço.', casa: 'Grave cada cômodo, a piscina e a fachada. Ação faz o corretor andar pela rota.', imovel: 'Grave cada cômodo da lista. Ação faz o corretor andar pela rota.', orla: 'Grave a praia, o calçadão, as pessoas e o quiosque.', casamento: 'O casamento tem hora. Fique pronto para a entrada, as alianças e o beijo.' };
 let set = null;
 async function irGravar(t) {
-  if (!t) return; ocupado = true; alvo = null; noPc = true; E.fechar(); soltaMouse(); $('celular').hidden = true; $('pc').classList.remove('ligado'); $('pc').hidden = true; $('marca').hidden = true; $('dica-jogo').textContent = ''; q.soltar(false); const [titulo, texto] = LUGARES[t.tipo], conta = k => { $('cartela-p').textContent = `${texto} Preparando: ${Math.round(k * 100)}%`; }; await cartela(titulo, texto); motor.tocar(null); motor.pausar(true); const quarto = q; let lugar, fitas = [];
+  if (!t) return; ocupado = true; q.pausa = false; q.sentar?.(null); alvo = null; noPc = true; E.fechar(); soltaMouse(); $('celular').hidden = true; $('pc').classList.remove('ligado'); $('pc').hidden = true; $('marca').hidden = true; $('dica-jogo').textContent = ''; q.soltar(false); const [titulo, texto] = LUGARES[t.tipo], conta = k => { $('cartela-p').textContent = `${texto} Preparando: ${Math.round(k * 100)}%`; }; await cartela(titulo, texto); motor.tocar(null); motor.pausar(true); const quarto = q; let lugar, fitas = [];
   try {
     const { gravar } = await import('./filmar.js');
     if (t.tipo === 'imovel' || t.tipo === 'casa') lugar = await (await import('./apartamento.js')).montarApartamento({ cliente: t.cliente, semente: t.id, andamento: conta, imovel: t.imovel });
     else if (t.tipo === 'orla') { await motor.hora('tarde'); lugar = await (await import('./calcadao.js')).montarCalcadao(conta); lugar.vivos = motor.cena.userData.povo.vivos; }
     else if (t.tipo === 'infantil' || t.tipo === 'adulto') { lugar = await (await import('./aniversario.js')).montarAniversario({ tipo: t.tipo, semente: t.id, andamento: conta, aoMudar: i => { $('programa-t').textContent = i[2]; somDaFesta(i[1]); } }); $('programa').hidden = false; }
     else { const C = await import('./casamento.js'); lugar = await C.montarCasamento(t.id); lugar.festa = await C.realizarCasamento(lugar, { semente: t.id, andamento: conta, aoMudar: i => { $('programa-t').textContent = i[2]; somDaFesta(i[1]); } }); $('programa').hidden = false; }
-    q = window.__lugar = lugar; set = gravar({ lugar, t, j, cheio: DICA[t.tipo], ensina: !j.viuSet, aprendeu: () => { j.viuSet = true; salvar(); }, soltaMouse }); const rel = lugar.festa && setInterval(() => { $('programa-h').textContent = lugar.festa.relogio(); }, 250); motor.medir(); motor.pausar(false); await espera(900); tela.classList.add('no-set'); ocupado = false; noPc = false; abrirCena(); fitas = await set.pronto; clearInterval(rel);
+    q = window.__lugar = lugar; set = gravar({ lugar, t, j, cheio: DICA[t.tipo], ensina: !j.viuSet, aprendeu: () => { j.viuSet = true; salvar(); }, soltaMouse }); const rel = lugar.festa && setInterval(() => { $('programa-h').textContent = lugar.festa.relogio(); }, 250); motor.medir(); await motor.aquecer(lugar.festa ? lugar.festa.gente.map(e => e.c) : lugar.vivos ? lugar.vivos.lista.map(v => v.c) : lugar.ator ? [lugar.ator.c] : []).catch(e => console.warn('aquecer', e)); motor.pausar(false); await espera(500); tela.classList.add('no-set'); ocupado = false; noPc = false; abrirCena(); fitas = await set.pronto; clearInterval(rel);
   } catch (e) { console.error('gravação', e); await cartela('O lugar não abriu', 'Confira sua internet e tente de novo. O trabalho continua fechado.', [['Voltar', () => {}]]); await espera(2500); }
   set = null; ocupado = true; tela.classList.remove('no-set'); $('programa').hidden = true; if (tela.hidden) { limpaLugar(lugar); return; }
-  await cartela('De volta ao quarto', fitas.length ? `${fitas.length} ${fitas.length === 1 ? 'fita' : 'fitas'} no computador.` : 'Nenhuma fita gravada. O trabalho continua aberto.'); motor.pausar(true); limpaLugar(lugar);
-  if (fitas.length) { t.estado = 'gravado'; j.fitas.push(...fitas.map(f => ({ ...f, trab: t.id }))); limpar(); } salvar(); q = quarto; q.medir(); q.nascer('proposta'); q.quando(marcar); motor.tocar(q.quadro); atualizar(); passo(); if (!fitas.length) j.trabalhos.forEach(x => 0); await espera(700); abrirCena(); q.soltar(true); ocupado = noPc = false;
+  const nf = fitas.fotos?.length ?? 0; await cartela('De volta ao quarto', fitas.length ? `${fitas.length} ${fitas.length === 1 ? 'fita' : 'fitas'}${nf ? ` e ${nf} ${nf === 1 ? 'foto' : 'fotos'}` : ''} no computador.` : 'Nenhuma fita gravada. O trabalho continua aberto.'); motor.pausar(true); limpaLugar(lugar);
+  if (fitas.length) { t.estado = 'gravado'; j.fitas.push(...fitas.map(f => ({ ...f, trab: t.id }))); if (nf) { j.fotos = [...j.fotos.filter(f => f.trab !== t.id), ...fitas.fotos]; const velhas = j.fotos.splice(0, Math.max(0, j.fotos.length - 40)); if (velhas.length) apagar(velhas.map(f => f.id)); } limpar(); } salvar(); q = quarto; q.medir(); q.nascer('proposta'); q.quando(marcar); motor.tocar(q.quadro); atualizar(); passo(); mobilia(); await espera(700); abrirCena(); q.soltar(true); ocupado = noPc = false;
 }
 // a caixa de som da festa: música em cada momento e palmas depois do beijo
 let palma = 0;
@@ -81,12 +83,20 @@ function limpaLugar(l) { clearTimeout(palma); SOM.calar(); somQuarto(); // devol
   const u = motor.cena.userData; motor.guia = motor.antes = motor.depois = null; l?.sair?.(); if (l?.festa) for (const e of l.festa.gente) e.c.solta(); if (l?.grupo && !l.sair) l.grupo.removeFromParent(); if (u.povo.vivos) { u.povo.vivos.soltar?.(); u.povo.vivos = null; } const F = u.folhagem; for (let i = F.length - 1; i >= 0; i--) { let o = F[i]; while (o.parent) o = o.parent; if (o !== motor.cena) F.splice(i, 1); } u.desfoca(); motor.medir(); }
 function limpar() { // guarda só as fitas do trabalho aberto e as que aparecem nos últimos posts
   const usa = new Set(j.posts.slice(0, 10).flatMap(p => p.edicao.cortes.map(c => c.fita))), abertos = new Set(j.trabalhos.filter(t => t.estado === 'gravado' || t.estado === 'fechado').map(t => t.id)), fora = j.fitas.filter(f => !abertos.has(f.trab) && !usa.has(f.id)); if (fora.length) { j.fitas = j.fitas.filter(f => !fora.includes(f)); apagar(fora.map(f => f.id)); } }
-async function dormir() { if (ocupado) return; ocupado = true; E.fechar(); await cartela(`Dia ${j.dia + 1}`, 'Um novo dia começa.'); const r = M.novoDia(j); salvar(); const n = j.trabalhos.filter(t => t.estado === 'nova').length; $('cartela-p').textContent = `${n} ${n === 1 ? 'proposta' : 'propostas'} no computador${r.seguidores ? ` e ${M.mil(r.seguidores)} seguidores novos` : ''}.`; atualizar(); await espera(1500); E.irPara('trabalhos'); desenharPc(); abrirCena(); ocupado = false; }
+async function dormir() { if (ocupado) return; const h = deHoje(); if (h && dormir.sim !== h.id) { dormir.sim = h.id; return `Você tem trabalho hoje: ${h.titulo.toLowerCase()}. Se encerrar o dia, perde o cliente e devolve o sinal. Clique de novo para encerrar assim mesmo.`; } ocupado = true; E.fechar(); const D = EM.diaEscrito(j.dia + 1); await cartela(D[0].toUpperCase() + D.slice(1), 'Um novo dia começa.'); const r = M.novoDia(j); salvar(); const n = j.trabalhos.filter(t => t.estado === 'nova').length; $('cartela-p').textContent = `${n} ${n === 1 ? 'proposta' : 'propostas'} no computador${deHoje() ? '. Hoje tem trabalho marcado' : ''}${r.saiu.length ? `. A equipe entregou ${r.saiu.length === 1 ? 'um trabalho' : `${r.saiu.length} trabalhos`}` : ''}${r.mes ? `. ${r.mes.nome[0].toUpperCase() + r.mes.nome.slice(1)} fechou e as contas foram pagas` : ''}${r.seguidores ? ` e ${M.mil(r.seguidores)} seguidores novos` : ''}.`; atualizar(); await espera(1500); E.irPara('trabalhos'); desenharPc(); abrirCena(); ocupado = false; }
+
+// ---------- sentar: em qualquer cadeira ou sofá livre por perto ----------
+let banco = null; const mobilia = () => { if (j?.v === 2) q?.mobiliar?.(EM.mesas(j), j.equipe ?? [], j.trabalhos.filter(t => t.quem && t.quando === j.dia).map(t => t.quem)).catch?.(e => console.error('mesas', e)); };
+const senta = () => { if (!q || !banco && !q.sentado) return; if (q.sentado) q.sentar(null); else { q.sentar(banco); SOM.toca('pegar', { vol: .35 }); } $('sentar').hidden = true; };
+setInterval(() => {
+  const b = $('sentar'); if (tela.hidden || ocupado || noPc || !q?.assentos || set && set.modo !== 'andar' || !$('mapa').hidden) { b.hidden = true; return; } if (q.sentado) { b.hidden = false; b.textContent = toque ? 'Levantar' : 'Levantar (Q)'; return; }
+  let m = 1.15; banco = null; for (const a of q.assentos) { const d = Math.hypot(a.x - q.eu.x, a.z - q.eu.z); if (d < m && !(q.festa?.gente ?? []).some(e => e.dentro && Math.hypot(e.c.grupo.position.x - a.x, e.c.grupo.position.z - a.z) < .5)) { m = d; banco = a; } } b.hidden = !banco; if (banco) b.textContent = toque ? 'Sentar' : 'Sentar (Q)';
+}, 220); $('sentar').onclick = e => { e.stopPropagation(); senta(); $('sentar').blur(); };
 
 // ---------- computador ----------
-function abrirPc() { soltaMouse(); valor = j.oferta + 100; $('pc').hidden = false; $('pc').offsetWidth; $('pc').classList.add('ligado'); desenharPc(); }
+function abrirPc() { soltaMouse(); valor = j.oferta + 100; $('pc').hidden = false; $('pc').offsetWidth; $('pc').classList.add('ligado'); desenharPc(); setTimeout(() => { if (noPc && !$('pc').hidden) q.pausa = true; }, 350); }
 async function fecharPc() {
-  if (ocupado) return; ocupado = true; E.fechar(); $('pc').classList.remove('ligado'); await espera(200); $('pc').hidden = true; noPc = false; atualizar();
+  if (ocupado) return; ocupado = true; q.pausa = false; mobilia(); E.fechar(); $('pc').classList.remove('ligado'); await espera(200); $('pc').hidden = true; noPc = false; atualizar();
   passo(); await q.ir([-1.5, 1.6, -.15], j.etapa === 'entrega' ? [.7, .75, .1] : j.etapa === 'sair' ? [1.48, 1.3, 2.18] : [-2.4, 1.2, -.3], .9); q.soltar(true); ocupado = false;
 }
 const botao = (t, classe, f) => { const b = el('button', classe, t); b.type = 'button'; b.onclick = f; return b; };
@@ -126,7 +136,7 @@ function desenharPc(negociando = false) {
 // ---------- barra de cima ----------
 let mostrado;
 function atualizar() {
-  $('placar-nome').textContent = c.nome; $('placar-hora').textContent = j.v === 2 ? `Dia ${j.dia} · ${M.mil(j.seguidores)} seguidores` : `Segunda, ${j.hora}`;
+  $('placar-nome').textContent = c.nome; $('placar-hora').textContent = j.v === 2 ? `${EM.diaEscrito(j.dia)} · ${M.mil(j.seguidores)} seguidores` : `Segunda, ${j.hora}`;
   const de = mostrado ?? j.saldo, para = j.saldo, t0 = performance.now(); mostrado = para; const s = $('placar-saldo'); s.classList.toggle('sobe', para > de); // o dinheiro corre até o valor novo
   const corre = t => { const k = Math.min(1, (t - t0) / 700); s.textContent = H.reais(Math.round(de + (para - de) * k)); if (k < 1 && mostrado === para) requestAnimationFrame(corre); }; requestAnimationFrame(corre);
   const novas = (j.avisos ?? []).filter(a => !a.lido).length; if (novas > (atualizar.novas ?? novas)) SOM.toca('aviso', { vol: .8 }); atualizar.novas = novas; if (j.saldo > (atualizar.saldo ?? j.saldo)) SOM.toca('dinheiro', { vol: .8 }); atualizar.saldo = j.saldo; $('ver-celular').hidden = j.v !== 2; $('ver-celular').dataset.n = novas || ''; if (!q.pintar) return; if (j.v === 2) { const g = j.trabalhos.find(t => t.estado !== 'nova'), n = j.trabalhos.length; return q.pintar(g ? g.estado === 'gravado' ? 'Vídeo para editar' : 'Trabalho fechado' : n ? `${n} ${n === 1 ? 'proposta' : 'propostas'}` : 'Sem propostas', g ? g.titulo : n ? j.trabalhos[0].titulo : 'Encerre o dia'); }
@@ -135,7 +145,7 @@ function atualizar() {
 
 // ---------- celular do personagem: mensagens dos clientes e avisos ----------
 function abrirCelular() {
-  if (!j || j.v !== 2 || ocupado || noPc || set) return; soltaMouse(); q.soltar(false); if (j.guia === 'celular') { j.guia = 'proximo'; passo(); } const c = $('celular'), l = el('ul'), h = el('header'); h.append(el('strong', '', 'Mensagens'), botao('Fechar', '', fecharCelular)); (j.avisos ?? []).forEach(a => { const li = el('li', a.lido ? '' : 'novo'); li.append(el('b', '', a.de), el('span', '', `Dia ${a.dia}`), el('p', '', a.texto)); if (a.ir) li.append(botao({ trabalhos: 'Ver propostas', flagra: 'Abrir o Flagra' }[a.ir], '', () => { fecharCelular(); E.irPara(a.ir); noPc = true; abrirPc(); })); a.lido = true; l.append(li); }); if (!l.children.length) l.append(el('li', '', 'Nenhuma mensagem ainda.')); c.replaceChildren(h, l); c.hidden = false; salvar(); atualizar(); c.querySelector('button').focus({ preventScroll: true });
+  if (!j || j.v !== 2 || ocupado || noPc || set) return; soltaMouse(); q.soltar(false); if (j.guia === 'celular') { j.guia = 'proximo'; passo(); } const c = $('celular'), l = el('ul'), h = el('header'); h.append(el('strong', '', 'Mensagens'), botao('Fechar', '', fecharCelular)); (j.avisos ?? []).forEach(a => { const li = el('li', a.lido ? '' : 'novo'); li.append(el('b', '', a.de), el('span', '', EM.quandoFica(a.dia, j.dia)), el('p', '', a.texto)); if (a.ir) li.append(botao({ trabalhos: 'Ver propostas', flagra: 'Abrir o Flagra', equipe: 'Ver as contas' }[a.ir], '', () => { fecharCelular(); E.irPara(a.ir); noPc = true; abrirPc(); })); a.lido = true; l.append(li); }); if (!l.children.length) l.append(el('li', '', 'Nenhuma mensagem ainda.')); c.replaceChildren(h, l); c.hidden = false; salvar(); atualizar(); c.querySelector('button').focus({ preventScroll: true });
 }
 function fecharCelular() { $('celular').hidden = true; if (!noPc) q.soltar(true); }
 $('ver-celular').onclick = abrirCelular;
@@ -150,15 +160,15 @@ function levantar() { try { screen.orientation.unlock(); } catch {} if (cheia &&
 $('vire-b').hidden = !document.documentElement.requestFullscreen || !screen.orientation?.lock; $('vire-b').onclick = deitar; $('vire-m').onclick = () => irMenu();
 
 // ---------- entrada ----------
-export const adiantar = () => ['quarto-2.glb', 'luz-a.webp', 'luz-b.webp', 'vista.webp'].forEach(f => fetch('assets/' + f).catch(() => {})); // só baixa; montar pesa e fica para a cartela preta
+export const adiantar = () => ['quarto-2.glb', 'luz-a.webp', 'luz-b.webp', 'janela.webp'].forEach(f => fetch('assets/' + f).catch(() => {})); // só baixa; montar pesa e fica para a cartela preta
 export async function comecar(carreira, gravar, sair) {
   c = carreira; j = c.jogo ??= H.novoJogo(); salvar = gravar; voltar = sair; salvar(); noPc = ocupado = false; mostrado = undefined; alvo = null; atualizar.saldo = atualizar.novas = undefined; somQuarto(); $('pc').hidden = true; $('pc').classList.remove('ligado'); $('marca').hidden = true;
   tela.dataset.p = c.personagem; tela.hidden = false; $('joia').hidden = !toque;
-  if (j.etapa === 'fim' && j.v !== 2) { await mundo(); salvar(); }
-  const novo = !j.olhou; await cartela(novo ? 'Segunda-feira, 8h12' : j.v === 2 ? `Dia ${j.dia}` : `Segunda-feira, ${j.hora}`, novo ? `Você tem um celular bom, ${H.reais(j.saldo)} guardados e nenhum cliente. Ainda.` : 'Voltando para o seu quarto.');
+  if (j.etapa === 'fim' && j.v !== 2) { await mundo(); salvar(); } if (j.v === 2) M.abrirMundo(j);
+  const novo = !j.olhou; await cartela(novo ? 'Segunda-feira, 8h12' : j.v === 2 ? EM.diaEscrito(j.dia).replace(/^./, x => x.toUpperCase()) : `Segunda-feira, ${j.hora}`, novo ? `Você tem um celular bom, ${H.reais(j.saldo)} guardados e nenhum cliente. Ainda.` : 'Voltando para o seu quarto.');
   const t0 = performance.now();
   try { q = await carregar(); } catch (e) { console.error('quarto', e); return cartela('O quarto não abriu', motor.r ? 'Confira sua internet e tente de novo.' : 'Este navegador não consegue mostrar 3D. Tente pelo Chrome atualizado.', [['Voltar ao menu', voltar]]); }
-  q.medir(); q.equipar(j.etapa === 'entrega' ? j.kit : null); q.nascer(j.etapa); q.quando(marcar); atualizar(); passo(); motor.tocar(q.quadro);
+  q.medir(); q.equipar(j.etapa === 'entrega' ? j.kit : null); q.nascer(j.etapa); q.quando(marcar); q.pausa = false; mobilia(); atualizar(); passo(); motor.tocar(q.quadro);
   await espera(Math.max(400, (novo ? 3200 : 900) - (performance.now() - t0))); if (tela.hidden) return; abrirCena(); q.soltar(true); $('dica-jogo').focus({ preventScroll: true });
 }
 export async function visitar(titulo, texto, criar, sair) { // passeio livre por um lugar, sem tutorial
@@ -186,7 +196,7 @@ const solta = () => { if (q) q.quer.x = q.quer.z = 0; pino.style.transform = '';
 joia.onpointerdown = e => { joia.setPointerCapture(e.pointerId); move(e); }; joia.onpointermove = e => joia.hasPointerCapture(e.pointerId) && move(e); joia.onpointerup = joia.onpointercancel = solta;
 addEventListener('keydown', e => {
   if (tela.hidden) return; const k = e.key.toLowerCase(); if (e.key === 'Escape') { e.stopPropagation(); if (!$('celular').hidden) return fecharCelular(); if (noPc) return fecharPc(); if (set || performance.now() - saiu < 600) return; return irMenu(); } if (k === 'f' && !set && !noPc && j?.v === 2 && !e.target.matches?.('input,select')) return $('celular').hidden ? abrirCelular() : fecharCelular();
-  if (noPc || !q) return; if (e.target.matches?.('input,select')) return; if (/^(w|a|s|d|arrow.+)$/.test(k)) { q.tecla[k] = true; e.preventDefault(); } if (k === 'e' && !$('marca').hidden) $('marca').click();
+  if (noPc || !q) return; if (e.target.matches?.('input,select')) return; if (/^(w|a|s|d|arrow.+)$/.test(k)) { q.tecla[k] = true; e.preventDefault(); } if (k === 'e' && !$('marca').hidden) $('marca').click(); if (k === 'q' && !e.repeat && !$('sentar').hidden) senta();
 });
 addEventListener('keyup', e => { if (q) q.tecla[e.key.toLowerCase()] = false; }); addEventListener('blur', () => { if (q) for (const k in q.tecla) q.tecla[k] = false; });
 addEventListener('resize', () => !tela.hidden && !set && q?.medir?.());

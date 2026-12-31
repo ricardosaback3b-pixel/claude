@@ -108,8 +108,15 @@ function espelha(P) { // a mesma casa vista no espelho: dobra a variedade
 
 // ---------- paredes cheias (sem os vãos), para andar, enxergar e calcular a luz ----------
 /** lista de caixas [x0, z0, x1, z1, y0, y1]; so: 'chao' = o que barra quem anda */
+export const LOTE = { x: 101.5, y: 2.5, z: 132 }; // o terreno das casas: entre dois prédios, do outro lado da avenida, de frente para o mar
 export function solidos(P, chao) {
   const r = []; for (const p of P.par) { const e = p.esp / 2, cx = (a, b, y0, y1) => { if (b - a > .01 && y1 - y0 > .01) r.push(p.eixo === 'x' ? [a, p.pos - e, b, p.pos + e, y0, y1] : [p.pos - e, a, p.pos + e, b, y0, y1]); }; let t = p.a - (p.ext && p.eixo === 'z' ? .08 : 0); const fim = p.b + (p.ext && p.eixo === 'z' ? .08 : 0); for (const v of [...p.vaos].sort((a, b) => a.a - b.a)) { cx(t, v.a, 0, P.teto); if (!chao || v.y0 > .1 || v.t === 'entrada') cx(v.a, v.b, 0, v.t === 'entrada' && chao ? P.teto : v.y0); if (!chao) cx(v.a, v.b, v.y1, P.teto); t = v.b; } cx(t, fim, 0, P.teto); } return r;
+}
+/** tudo que o drone não atravessa: paredes, vidros, telhado, muros e móveis, já na posição do mundo */
+export function volumes({ paredes = [], vidros: vd = [], moveis = [], H, F, teto = 2.6, fora, BAL = -1.5 }, m) {
+  const l = [...paredes.map(r => [...r.slice(0, 4), r[4] ?? 0, r[5] ?? teto]), ...vd.map(r => [...r.slice(0, 4), 0, 2.4]), ...moveis.map(r => [...r.slice(0, 4), 0, .85]), [-H - .3, BAL, H + .3, F + .3, teto, teto + (fora ? .6 : .2)]];
+  if (fora) l.push([-fora.X - .12, -13, -fora.X, F, -1, fora.muro], [fora.X, -13, fora.X + .12, F, -1, fora.muro], [-fora.X, -13.1, fora.X, -13, -1, fora.frente]);
+  return l.map(([x0, z0, x1, z1, y0, y1]) => ({ x: m.x + (z0 + z1) / 2, z: m.z - (x0 + x1) / 2, a: 0, hx: (z1 - z0) / 2, hz: (x1 - x0) / 2, y0: m.y + y0, y1: m.y + y1 }));
 }
 /** vidros parados que barram o corpo mas deixam ver */
 export const vidros = P => P.par.flatMap(p => p.vaos.filter(v => ['correr', 'vidro'].includes(v.t)).map(v => { const L = (v.b - v.a) / 3, d = P.portas.find(d => d.tipo === 'corre'), [a, b] = v.t === 'correr' ? d.vira ? [v.a + L, v.b] : [v.a, v.b - L] : [v.a, v.b]; return p.eixo === 'x' ? [a, p.pos - .05, b, p.pos + .05] : [p.pos - .05, a, p.pos + .05, b]; }));

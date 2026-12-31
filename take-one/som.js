@@ -14,7 +14,7 @@ export function ligar(contexto) {
   if (onde) ambiente(onde, meta); return ac;
 }
 // ---------- gravações reais (assets/som, licenças em CREDITOS.txt) ----------
-const VARIAS = { 'passo-madeira': 5, 'passo-pedra': 5, 'passo-areia': 5, 'passo-grama': 5, trinco: 2, travinha: 1, correr: 2, encosta: 2, porta: 2, pegar: 2, chave: 1, dinheiro: 1, aviso: 1, clique: 2, gaivota: 5, carro: 3, palmas: 1 }, LACOS = ['mar', 'cidade', 'vento', 'gente'], amostras = {}, ultima = {};
+const VARIAS = { 'passo-madeira': 5, 'passo-pedra': 5, 'passo-areia': 5, 'passo-grama': 5, trinco: 2, travinha: 1, correr: 2, encosta: 2, porta: 2, pegar: 2, chave: 1, dinheiro: 1, aviso: 1, clique: 2, gaivota: 5, carro: 3, palmas: 1, foto: 3 }, LACOS = ['mar', 'cidade', 'vento', 'gente'], amostras = {}, ultima = {};
 export let pronto = Promise.resolve();
 const baixa = n => fetch(`assets/som/${n}.mp3`).then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); }).then(b => ac.decodeAudioData(b)).catch(e => { console.warn('som', n, e); return null; });
 function carregar() { pronto = Promise.all([...Object.entries(VARIAS).flatMap(([n, q]) => [...Array(q)].map((_, i) => baixa(`${n}-${i + 1}`).then(b => { if (b) (amostras[n] ??= []).push(b); }))), ...LACOS.map(n => baixa(n).then(b => b && laco(n, b)))]).then(() => { if (onde) ambiente(onde, meta); }); }
@@ -41,6 +41,7 @@ const tom = (d, t, a, dur, v, f, f2, tipo = 'sine') => { const o = ac.createOsci
 const S = {
   passo: (d, t, piso) => grava(d, t, 'passo-' + (amostras['passo-' + piso] ? piso : 'pedra'), entre(1.7, 2.1), .05),
   trinco: (d, t) => grava(d, t, 'trinco', .9), travinha: (d, t) => grava(d, t, 'travinha', .8), porta: (d, t) => grava(d, t, 'porta', .55), encosta: (d, t) => grava(d, t, 'encosta', .9), abre_correr: (d, t) => grava(d, t, 'correr', .8, .02, 0), fecha_correr: (d, t) => grava(d, t, 'correr', .8, .02, 1),
+  foto(d, t) { grava(d, t, 'foto', .9); },
   gravar(d, t) { grava(d, t, 'chave', .5); tom(d, t, .004, .07, .22, 1046); tom(d, t + .1, .004, .1, .22, 1568); },
   parar(d, t) { grava(d, t, 'chave', .5); tom(d, t, .004, .07, .2, 1568); tom(d, t + .1, .004, .12, .2, 1046); },
   clique: (d, t) => grava(d, t, 'clique', .9, .02), dinheiro: (d, t) => grava(d, t, 'dinheiro', .7, 0), aviso: (d, t) => grava(d, t, 'aviso', 1, 0), pegar: (d, t) => grava(d, t, 'pegar', .8),

@@ -1,3 +1,4 @@
+import { Capsula, CapsulaLimpo, CAPSULA_FRAMES } from "./eps/Capsula";
 import { PneuVideo, PneuLimpo, PNEU_FRAMES } from "./eps/Pneu";
 import React from "react";
 import { Composition } from "remotion";
@@ -74,6 +75,8 @@ export const Root: React.FC = () => (
   <Composition id="VilaLimpo" component={VilaLimpo} durationInFrames={VILA_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="EseBuraco" component={EseBuraco} durationInFrames={ESEBURACO_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="EseBuracoCapa" component={EseBuracoCapa} durationInFrames={1} fps={30} width={1080} height={1920} />
+  <Composition id="Capsula" component={Capsula} durationInFrames={CAPSULA_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="CapsulaLimpo" component={CapsulaLimpo} durationInFrames={CAPSULA_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Resenha" component={Resenha} durationInFrames={RESENHA_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="ResenhaLimpo" component={ResenhaLimpo} durationInFrames={RESENHA_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Bailao" component={Bailao} durationInFrames={BAILAO_FRAMES} fps={30} width={1080} height={1920} />

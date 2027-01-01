@@ -1,0 +1,864 @@
+{
+ "slug": "o-ano-que-nao-virava",
+ "titulo": "O Ano Que Não Virava",
+ "tipo": "unica",
+ "subtipo": "civilizacao",
+ "genero": "civilização de uma parte só (entender), mistério leve e engraçado de Réveillon com final feliz",
+ "status": "planejada",
+ "estilo": "cartela",
+ "narrador": "BIA",
+ "regra_do_mundo": "Nessa cidade, o ano só vira se todo mundo (5.000 moradores) estiver acordado à meia-noite; se alguém dorme, amanhã é 31 de dezembro de novo — e faz 3 anos que o placar trava em 4.999.",
+ "biblia": "Civilização de uma parte só (regra do dono 11/12). REGRA: um placar na praça conta os acordados à meia-noite; só com 5.000/5.000 o ano vira; senão o dia recomeça em 31/12 (todos lembram). Faz 3 anos (1.095 Réveillons) que trava em 4.999. Ninguém sabe QUEM dorme: o placar só mostra o número; já bateram em todas as 2.140 casas e todo mundo abre. Bia faz 10 anos no dia 1º e tem 9 há 3 anos. Exemplos: o prefeito Valdir dorme das 14h às 20h pra aguentar; Dona Cida toma 9 cafés. SAÍDA ÓBVIA QUE FALHA: às 23:58 Bia liga a sirene dos bombeiros (120 dB), a cidade pula, o placar não se mexe; 3, 2, 1… e é 31/12 de novo. VIRADA (quem sabe mais: Dona Lurdes, do cartório, com o livro de moradores): o morador nº 5.000 é Seu Tonho, o padeiro, que chegou há 3 anos — o ano parou quando a padaria abriu. Ele mora nos fundos da padaria (ninguém bate numa padaria fechada), dorme às 20h com tampão no ouvido (por isso a sirene falhou), senão não tem pão às 5h; ninguém nunca contou a regra pra ele. FINAL FELIZ: às 19:50 Bia chega antes de ele dormir: 'hoje a cidade faz o pão com você'; a cidade inteira faz 1.200 pães, o prefeito sova; 23:59 placar 5.000/5.000; fogos; 1º de janeiro; o bolo de 10 anos da Bia é o primeiro pão do ano. Sem violência, sem tristeza; humor leve (soneca do prefeito, 9 cafés, tampão).",
+ "personagens": {
+  "BIA": {
+   "nome": "Bia",
+   "sprite": "menina_vestido_rosa",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.1,
+   "speed": 1.05
+  },
+  "TONHO": {
+   "nome": "Seu Tonho, o padeiro",
+   "sprite": "cozinheiro",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.95,
+   "speed": 0.95
+  },
+  "LURDES": {
+   "nome": "Dona Lurdes, do cartório",
+   "sprite": "mulher_terno",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.0,
+   "speed": 0.98
+  },
+  "PREFEITO": {
+   "nome": "Prefeito Valdir",
+   "sprite": "prefeito",
+   "escuro": null,
+   "voz": "piper:jeff",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "CIDA": {
+   "nome": "Dona Cida",
+   "sprite": "mulher_lenco_avental",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.86,
+   "speed": 0.88
+  }
+ },
+ "personagens_travados": {
+  "BIA": {
+   "nome": "Bia",
+   "sprite": "menina_vestido_rosa",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.1,
+   "speed": 1.05
+  },
+  "TONHO": {
+   "nome": "Seu Tonho, o padeiro",
+   "sprite": "cozinheiro",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.95,
+   "speed": 0.95
+  },
+  "LURDES": {
+   "nome": "Dona Lurdes, do cartório",
+   "sprite": "mulher_terno",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.0,
+   "speed": 0.98
+  },
+  "PREFEITO": {
+   "nome": "Prefeito Valdir",
+   "sprite": "prefeito",
+   "escuro": null,
+   "voz": "piper:jeff",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "CIDA": {
+   "nome": "Dona Cida",
+   "sprite": "mulher_lenco_avental",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.86,
+   "speed": 0.88
+  }
+ },
+ "partes": [
+  {
+   "n": 1,
+   "status": "planejada",
+   "ficha": "fabrica/2027-01-01/1152.json",
+   "resumo": "Bia vive na cidade onde o ano só vira com todo mundo acordado à meia-noite; depois de a sirene falhar, descobre no livro do cartório que quem dorme é o padeiro que chegou há 3 anos, e a cidade inteira faz o pão com ele para ele ficar acordado.",
+   "script": {
+    "cover_text": "O Ano Que Não Virava",
+    "faixa": "O ANO QUE NÃO VIRAVA",
+    "banner": {
+     "remetente": "PLACAR DA VIRADA · 23:57",
+     "titulo": "FALTA 1 ACORDADO",
+     "instrucao": "Sem todos, amanhã é 31 de novo.",
+     "cor": [
+      200,
+      20,
+      40
+     ]
+    },
+    "caption": "Nessa cidade, o ano só vira se todo mundo estiver acordado à meia-noite. E faz 3 anos que falta um. 🎆⏰\nHistória curta com final feliz · Réveillon · ano novo · uma cidade com uma regra estranha.\n\nManda pra quem dorme antes da meia-noite no Réveillon 😴\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #anonovo",
+    "etiquetas_fixas": true,
+    "scenes": [
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DA VIRADA",
+       "hora": "noite",
+       "seed": 1
+      },
+      "cam": "zoom_tremido",
+      "hook": true,
+      "cover": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Nessa cidade, o ano só vira se *todo mundo estiver acordado* à meia-noite."
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "23:57 · ACORDADOS 4.999 / 5.000",
+        "x": 615,
+        "y": 1950,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DA VIRADA",
+       "hora": "noite",
+       "seed": 2
+      },
+      "cam": "in",
+      "prop": {
+       "type": "placa",
+       "title": "ACORDADOS 4.999 / 5.000"
+      },
+      "text": "Todo ano, o placar trava aqui. *Falta um*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DA VIRADA",
+       "hora": "noite",
+       "seed": 3
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "brows": "preocupado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "QUEM DORMIU? ????",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Quem? *Ninguém sabe*. O placar só mostra o número."
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "noite",
+       "texto": "31 DEZ",
+       "seed": 4
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "triste"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "1.095 RÉVEILLONS COM 9 ANOS",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "E eu faço dez anos no dia primeiro. Tenho nove há *três anos*."
+     },
+     {
+      "bg": "gabinete",
+      "bg_params": {
+       "texto": "PREFEITO",
+       "hora": "noite",
+       "seed": 5
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "PREFEITO",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "fechado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SONECA DAS 14h ÀS 20h",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "PREFEITO",
+        "texto": "Dormi a tarde toda. *Tô pronto*!"
+       }
+      ]
+     },
+     {
+      "bg": "cozinha",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 6
+      },
+      "cam": "pan_l",
+      "chars": [
+       {
+        "ref": "CIDA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "DONA CIDA · 9 CAFÉS",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "A Dona Cida? *Nove cafés*."
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 7
+      },
+      "cam": "out",
+      "etiquetas": [
+       {
+        "texto": "2.140 CASAS · TODAS ABRIRAM",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "A gente já bateu em *todas as casas*. Todo mundo abre."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DA VIRADA",
+       "hora": "noite",
+       "seed": 8
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "brows": "bravo",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "23:58 · FALTAM 2 MIN",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Esse ano, *ninguém dorme*."
+       }
+      ]
+     },
+     {
+      "bg": "casa",
+      "bg_params": {
+       "hora": "noite",
+       "seed": 9,
+       "alerta": true
+      },
+      "cam": "shake",
+      "tensao": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "SIRENE DOS BOMBEIROS · 120 dB",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Liguei a sirene dos bombeiros. *A cidade inteira pulou*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DA VIRADA",
+       "hora": "noite",
+       "seed": 10
+      },
+      "cam": "zoom_forte",
+      "martelo": true,
+      "tensao": true,
+      "prop": {
+       "type": "placa",
+       "title": "ACORDADOS 4.999 / 5.000"
+      },
+      "text": "O placar nem se mexeu. *Nada*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DA VIRADA",
+       "hora": "noite",
+       "seed": 11
+      },
+      "cam": "shake",
+      "tensao": true,
+      "martelo": true,
+      "etiquetas": [
+       {
+        "texto": "23:59:57",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Três… dois… um…"
+     },
+     {
+      "bg": "sala_estar",
+      "bg_params": {
+       "hora": "dia",
+       "texto": "31 DEZ",
+       "seed": 12
+      },
+      "cam": "zoom_forte",
+      "martelo": true,
+      "prop": {
+       "type": "placa",
+       "title": "31 DEZ · DE NOVO"
+      },
+      "text": "*Trinta e um de dezembro. De novo*."
+     },
+     {
+      "bg": "gabinete",
+      "bg_params": {
+       "texto": "CARTÓRIO",
+       "hora": "dia",
+       "seed": 13,
+       "cor": [
+        40,
+        90,
+        160
+       ]
+      },
+      "cam": "pan_r",
+      "chars": [
+       {
+        "ref": "LURDES",
+        "x": 0.5,
+        "scale": 0.95
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "CARTÓRIO · 08:10",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         90,
+         200
+        ]
+       }
+      ],
+      "text": "No cartório tem *o livro dos moradores*."
+     },
+     {
+      "bg": "gabinete",
+      "bg_params": {
+       "texto": "CARTÓRIO",
+       "hora": "dia",
+       "seed": 14,
+       "cor": [
+        40,
+        90,
+        160
+       ]
+      },
+      "cam": "in",
+      "prop": {
+       "type": "carta",
+       "title": "LIVRO DE MORADORES",
+       "lines": [
+        "4.998 · Cida, aposentada",
+        "4.999 · Bia, 9 anos",
+        "!5.000 · Tonho, padeiro · chegou há 3 anos"
+       ]
+      },
+      "linhas": [
+       {
+        "voz": "LURDES",
+        "texto": "O último a chegar foi *o padeiro*."
+       }
+      ]
+     },
+     {
+      "bg": "gabinete",
+      "bg_params": {
+       "texto": "CARTÓRIO",
+       "hora": "dia",
+       "seed": 15,
+       "cor": [
+        40,
+        90,
+        160
+       ]
+      },
+      "cam": "zoom_forte",
+      "martelo": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "arregalado",
+        "brows": "surpreso",
+        "mouth": "o"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "PADARIA ABRIU HÁ 3 ANOS",
+        "x": 615,
+        "y": 1950,
+        "cor": [
+         200,
+         20,
+         40
+        ]
+       }
+      ],
+      "text": "Três anos. *O ano parou quando a padaria abriu*."
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "PADARIA DO TONHO",
+       "hora": "noite",
+       "seed": 16,
+       "cor": [
+        200,
+        130,
+        40
+       ],
+       "letreiro_y": 300
+      },
+      "cam": "pan_l",
+      "prop": {
+       "type": "placa",
+       "title": "ABRE 5h · FECHA 19h"
+      },
+      "etiquetas": [
+       {
+        "texto": "19:50 · FALTAM 4h10",
+        "x": 615,
+        "y": 1950,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "text": "E ninguém bate *numa padaria fechada*."
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "PADARIA DO TONHO",
+       "hora": "noite",
+       "seed": 17,
+       "cor": [
+        200,
+        130,
+        40
+       ],
+       "letreiro_y": 300
+      },
+      "cam": "zoom_rosto",
+      "chars": [
+       {
+        "ref": "TONHO",
+        "x": 0.5,
+        "scale": 0.95,
+        "eyes": "fechado",
+        "brows": "neutro"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "TAMPÃO NO OUVIDO · DORME ÀS 20h",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         200,
+         120,
+         20
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "TONHO",
+        "texto": "Padeiro dorme às oito. *Senão, não tem pão*."
+       }
+      ]
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "PADARIA DO TONHO",
+       "hora": "noite",
+       "seed": 18,
+       "cor": [
+        200,
+        130,
+        40
+       ],
+       "letreiro_y": 300
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "TONHO",
+        "x": 0.72,
+        "scale": 0.95,
+        "eyes": "arregalado"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Então hoje a cidade *faz o pão com você*."
+       }
+      ]
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "PADARIA DO TONHO",
+       "hora": "noite",
+       "seed": 19,
+       "cor": [
+        200,
+        130,
+        40
+       ],
+       "letreiro_y": 300
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "PREFEITO",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "CIDA",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "22:40 · 1.200 PÃES",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "Mil e duzentos pães. *Até o prefeito sovou*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DA VIRADA",
+       "hora": "noite",
+       "seed": 20
+      },
+      "cam": "zoom_forte",
+      "martelo": true,
+      "prop": {
+       "type": "placa",
+       "title": "ACORDADOS 5.000 / 5.000"
+      },
+      "etiquetas": [
+       {
+        "texto": "23:59",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "Cinco mil. *Todo mundo acordado*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DA VIRADA",
+       "hora": "noite",
+       "seed": 21,
+       "fogos": true
+      },
+      "cam": "out",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "TONHO",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "00:00 · 1º DE JANEIRO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "Meia-noite. Fogos. *Primeiro de janeiro*."
+     },
+     {
+      "bg": "mercadinho",
+      "bg_params": {
+       "texto": "PADARIA DO TONHO",
+       "hora": "noite",
+       "seed": 22,
+       "cor": [
+        200,
+        130,
+        40
+       ],
+       "letreiro_y": 300
+      },
+      "cam": "in",
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "10 ANOS · BOLO DE PÃO",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "text": "Meu bolo de dez anos? *O primeiro pão do ano*."
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DA VIRADA",
+       "hora": "noite",
+       "seed": 23,
+       "fogos": true
+      },
+      "cam": "zoom_rosto",
+      "hook": true,
+      "final_feliz": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.5,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Nessa cidade, o ano só vira se todo mundo estiver acordado. *Até o padeiro*."
+       }
+      ]
+     },
+     {
+      "bg": "praca",
+      "bg_params": {
+       "texto": "PRAÇA DA VIRADA",
+       "hora": "noite",
+       "seed": 24,
+       "fogos": true
+      },
+      "cam": "out",
+      "final_feliz": true,
+      "chars": [
+       {
+        "ref": "BIA",
+        "x": 0.3,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       },
+       {
+        "ref": "TONHO",
+        "x": 0.72,
+        "scale": 0.95,
+        "mouth": "sorriso"
+       }
+      ],
+      "etiquetas": [
+       {
+        "texto": "ANO NOVO · 5.000 ACORDADOS",
+        "x": 615,
+        "y": 640,
+        "cor": [
+         30,
+         150,
+         70
+        ]
+       }
+      ],
+      "linhas": [
+       {
+        "voz": "BIA",
+        "texto": "Manda pra quem *dorme antes da meia-noite* no Réveillon."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

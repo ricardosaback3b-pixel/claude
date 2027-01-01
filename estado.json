@@ -394,7 +394,7 @@
       "obs": "story 18008144927796205 (capa, cartaz.py falhou); comentário 18096959963226705"
     }
   ],
-  "ultimo_estilo": "andar",
+  "ultimo_estilo": "cartela",
   "concluidas": [
     "cidade-sirene",
     "elevador",
@@ -1018,8 +1018,12 @@
       },
       "2027-01-01": {
         "11:52": {
-          "historia": "civilizacao",
-          "parte": 1
+          "historia": "o-ano-que-nao-virava",
+          "parte": 1,
+          "titulo": "O Ano Que Não Virava",
+          "subtipo": "civilizacao",
+          "ficha": "fabrica/2027-01-01/1152.json",
+          "obs": "civilização curta (teste ≤60 s do Fechamento; Réveillon)"
         },
         "21:52": {
           "historia": "teo-3d",
@@ -1184,6 +1188,53 @@
           "parte": null,
           "obs": "Téo 3D (fora da fábrica)"
         }
+      },
+      "2027-01-15": {
+        "11:52": {
+          "historia": "especial",
+          "parte": 1,
+          "skill": "minecraft",
+          "obs": "rodízio civilizacao → e_se → especial em blocos (estendido em 31/12)"
+        },
+        "21:52": {
+          "historia": "teo-3d",
+          "parte": null,
+          "obs": "Téo 3D (fora da fábrica)"
+        }
+      },
+      "2027-01-16": {
+        "11:52": {
+          "historia": "civilizacao",
+          "parte": 1,
+          "obs": "rodízio (estendido em 31/12); se o teste da civilização de 1/1 fechar <300, trocar por E se com o Téo ou especial com fato real"
+        },
+        "14:52": {
+          "historia": "conto",
+          "parte": 1,
+          "obs": "conto (criado na véspera)"
+        },
+        "17:52": {
+          "historia": "e_se",
+          "parte": 1,
+          "obs": "E se com o Téo (1 por semana)"
+        }
+      },
+      "2027-01-17": {
+        "11:52": {
+          "historia": "especial",
+          "parte": 1,
+          "obs": "especial de domingo (Minecraft ou low-poly, alternando; com o Téo)"
+        },
+        "17:52": {
+          "historia": "civilizacao",
+          "parte": 1,
+          "obs": "rodízio (estendido em 31/12)"
+        },
+        "21:52": {
+          "historia": "teo-3d",
+          "parte": null,
+          "obs": "Téo 3D (fora da fábrica)"
+        }
       }
     },
     "series_encerrando": {
@@ -1213,7 +1264,8 @@
       "regra": "AGENTE.md > Vídeo teste",
       "desde": "2026-12-24",
       "pedido": "dono, 22/12/2026: \"2 vezes por semana poste um vídeo teste\""
-    }
+    },
+    "ultima_atualizacao": "2026-12-31 Planejamento: ficha 1/1 11:52 (civilização O Ano Que Não Virava); calendário estendido até 17/1"
   },
   "obs_estilo": "4/12: Apagão às 21h07 (estreia 5/12) usa 'cartela'; o conto A Carta da Quarta Série (5/12) usa 'andar'; a próxima história nova (Trancado no Shopping, 11/12) usa 'cartela'. · 10/12: Trancado no Shopping criado em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'. · 25/12: civilização de 26/12 em 'andar' e conto de 26/12 em 'cartela' (ultimo_estilo = cartela); a próxima história nova usa 'andar'.",
   "civilizacoes": [
@@ -1240,6 +1292,13 @@
       "data": "2026-12-27",
       "horario": "17:52",
       "regra": "Nessa cidade, a ponte só desce com a badalada da meia-noite, e o relógio da praça parou em 1986 (ninho de pombo na engrenagem)."
+    },
+    {
+      "slug": "o-ano-que-nao-virava",
+      "titulo": "O Ano Que Não Virava",
+      "data": "2027-01-01",
+      "horario": "11:52",
+      "regra": "Nessa cidade, o ano só vira se todo mundo estiver acordado à meia-noite (placar 4.999/5.000 há 3 anos; quem dorme é o padeiro novo)."
     }
   ],
   "formatos": {

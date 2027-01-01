@@ -1,0 +1,168 @@
+{
+ "vozes": {
+  "BIA": {
+   "nome": "Bia",
+   "sprite": "menina_vestido_rosa",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.1,
+   "speed": 1.05
+  },
+  "TONHO": {
+   "nome": "Seu Tonho, o padeiro",
+   "sprite": "cozinheiro",
+   "escuro": null,
+   "voz": "kokoro:pm_santa",
+   "pitch": 0.95,
+   "speed": 0.95
+  },
+  "LURDES": {
+   "nome": "Dona Lurdes, do cartório",
+   "sprite": "mulher_terno",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 1.0,
+   "speed": 0.98
+  },
+  "PREFEITO": {
+   "nome": "Prefeito Valdir",
+   "sprite": "prefeito",
+   "escuro": null,
+   "voz": "piper:jeff",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "CIDA": {
+   "nome": "Dona Cida",
+   "sprite": "mulher_lenco_avental",
+   "escuro": null,
+   "voz": "kokoro:pf_dora",
+   "pitch": 0.86,
+   "speed": 0.88
+  }
+ },
+ "partes": {
+  "1": [
+   {
+    "cena": 1,
+    "personagem": "BIA",
+    "texto": "Nessa cidade, o ano só vira se *todo mundo estiver acordado* à meia-noite."
+   },
+   {
+    "cena": 2,
+    "personagem": "BIA",
+    "texto": "Todo ano, o placar trava aqui. *Falta um*."
+   },
+   {
+    "cena": 3,
+    "personagem": "BIA",
+    "texto": "Quem? *Ninguém sabe*. O placar só mostra o número."
+   },
+   {
+    "cena": 4,
+    "personagem": "BIA",
+    "texto": "E eu faço dez anos no dia primeiro. Tenho nove há *três anos*."
+   },
+   {
+    "cena": 5,
+    "personagem": "PREFEITO",
+    "texto": "Dormi a tarde toda. *Tô pronto*!"
+   },
+   {
+    "cena": 6,
+    "personagem": "BIA",
+    "texto": "A Dona Cida? *Nove cafés*."
+   },
+   {
+    "cena": 7,
+    "personagem": "BIA",
+    "texto": "A gente já bateu em *todas as casas*. Todo mundo abre."
+   },
+   {
+    "cena": 8,
+    "personagem": "BIA",
+    "texto": "Esse ano, *ninguém dorme*."
+   },
+   {
+    "cena": 9,
+    "personagem": "BIA",
+    "texto": "Liguei a sirene dos bombeiros. *A cidade inteira pulou*."
+   },
+   {
+    "cena": 10,
+    "personagem": "BIA",
+    "texto": "O placar nem se mexeu. *Nada*."
+   },
+   {
+    "cena": 11,
+    "personagem": "BIA",
+    "texto": "Três… dois… um…"
+   },
+   {
+    "cena": 12,
+    "personagem": "BIA",
+    "texto": "*Trinta e um de dezembro. De novo*."
+   },
+   {
+    "cena": 13,
+    "personagem": "BIA",
+    "texto": "No cartório tem *o livro dos moradores*."
+   },
+   {
+    "cena": 14,
+    "personagem": "LURDES",
+    "texto": "O último a chegar foi *o padeiro*."
+   },
+   {
+    "cena": 15,
+    "personagem": "BIA",
+    "texto": "Três anos. *O ano parou quando a padaria abriu*."
+   },
+   {
+    "cena": 16,
+    "personagem": "BIA",
+    "texto": "E ninguém bate *numa padaria fechada*."
+   },
+   {
+    "cena": 17,
+    "personagem": "TONHO",
+    "texto": "Padeiro dorme às oito. *Senão, não tem pão*."
+   },
+   {
+    "cena": 18,
+    "personagem": "BIA",
+    "texto": "Então hoje a cidade *faz o pão com você*."
+   },
+   {
+    "cena": 19,
+    "personagem": "BIA",
+    "texto": "Mil e duzentos pães. *Até o prefeito sovou*."
+   },
+   {
+    "cena": 20,
+    "personagem": "BIA",
+    "texto": "Cinco mil. *Todo mundo acordado*."
+   },
+   {
+    "cena": 21,
+    "personagem": "BIA",
+    "texto": "Meia-noite. Fogos. *Primeiro de janeiro*."
+   },
+   {
+    "cena": 22,
+    "personagem": "BIA",
+    "texto": "Meu bolo de dez anos? *O primeiro pão do ano*."
+   },
+   {
+    "cena": 23,
+    "personagem": "BIA",
+    "texto": "Nessa cidade, o ano só vira se todo mundo estiver acordado. *Até o padeiro*."
+   },
+   {
+    "cena": 24,
+    "personagem": "BIA",
+    "texto": "Manda pra quem *dorme antes da meia-noite* no Réveillon."
+   }
+  ]
+ }
+}

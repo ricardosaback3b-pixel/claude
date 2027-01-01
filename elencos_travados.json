@@ -619,6 +619,51 @@
      "speed": 0.96
     }
    }
+  },
+  "o-ano-que-nao-virava": {
+   "titulo": "O Ano Que Não Virava",
+   "personagens": {
+    "BIA": {
+     "nome": "Bia",
+     "sprite": "menina_vestido_rosa",
+     "escuro": null,
+     "voz": "kokoro:pf_dora",
+     "pitch": 1.1,
+     "speed": 1.05
+    },
+    "TONHO": {
+     "nome": "Seu Tonho, o padeiro",
+     "sprite": "cozinheiro",
+     "escuro": null,
+     "voz": "kokoro:pm_santa",
+     "pitch": 0.95,
+     "speed": 0.95
+    },
+    "LURDES": {
+     "nome": "Dona Lurdes, do cartório",
+     "sprite": "mulher_terno",
+     "escuro": null,
+     "voz": "kokoro:pf_dora",
+     "pitch": 1.0,
+     "speed": 0.98
+    },
+    "PREFEITO": {
+     "nome": "Prefeito Valdir",
+     "sprite": "prefeito",
+     "escuro": null,
+     "voz": "piper:jeff",
+     "pitch": 1.0,
+     "speed": 1.0
+    },
+    "CIDA": {
+     "nome": "Dona Cida",
+     "sprite": "mulher_lenco_avental",
+     "escuro": null,
+     "voz": "kokoro:pf_dora",
+     "pitch": 0.86,
+     "speed": 0.88
+    }
+   }
   }
  }
 }

@@ -68,6 +68,13 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 - **Hóspede do 312** (GAMER): desenho `andar_gamer`, voz `piper:cadu` pitch 1.04 speed 1.04
 - **Vó Tereza** (TEREZA): desenho `andar_idosa`, voz `kokoro:pf_dora` pitch 0.93 speed 0.92
 
+## O Ano Que Não Virava (`o-ano-que-nao-virava`) — estilo `cartela`, planejada
+- **Bia** (BIA): desenho `menina_vestido_rosa`, voz `kokoro:pf_dora` pitch 1.1 speed 1.05
+- **Seu Tonho, o padeiro** (TONHO): desenho `cozinheiro`, voz `kokoro:pm_santa` pitch 0.95 speed 0.95
+- **Dona Lurdes, do cartório** (LURDES): desenho `mulher_terno`, voz `kokoro:pf_dora` pitch 1.0 speed 0.98
+- **Prefeito Valdir** (PREFEITO): desenho `prefeito`, voz `piper:jeff` pitch 1.0 speed 1.0
+- **Dona Cida** (CIDA): desenho `mulher_lenco_avental`, voz `kokoro:pf_dora` pitch 0.86 speed 0.88
+
 ## O Bolo da Vó Nena (`o-bolo-da-vo-nena`) — estilo `andar`, planejada
 - **Duda** (DUDA): desenho `andar_artista`, voz `kokoro:pf_dora` pitch 1.05 speed 1.04
 - **Vó Nena** (NENA): desenho `andar_idosa`, voz `kokoro:pf_dora` pitch 0.94 speed 0.9

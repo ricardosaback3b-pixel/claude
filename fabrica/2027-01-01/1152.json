@@ -1,0 +1,112 @@
+{
+  "data": "2027-01-01",
+  "fuso": "America/Sao_Paulo",
+  "status": "planejado",
+  "criado_em": "2027-01-01T00:58:25Z",
+  "criado_por": "Fábrica 1 · Planejamento (31/12 21:47)",
+  "horario": "11:52",
+  "historia": "o-ano-que-nao-virava",
+  "titulo": "O Ano Que Não Virava",
+  "parte": 1,
+  "votacao": false,
+  "tipo": "unica",
+  "subtipo": "civilizacao",
+  "versao_padrao": "unica",
+  "final": true,
+  "estilo": "cartela (chibi do dono; alternância: a última história nova, o conto Pisca-Pisca, foi andar)",
+  "em_breve": {
+    "pulado": "civilização: sem cartaz EM BREVE (o cartaz é de parte); o story ESTREOU! sai na publicação"
+  },
+  "instrucoes_estacoes": "CIVILIZAÇÃO de uma parte só: Produção, Controle de qualidade e Publicação seguem a seção 'Histórias de civilização de uma parte só' do AGENTE.md POR CIMA dos textos das tarefas (60–90 s; capa só com o título, sem Parte N; sem ANTERIORMENTE, votação ou chamada para a próxima parte; story ESTREOU!/NOVA HISTÓRIA!). TESTE DO FECHAMENTO (APRENDIZADOS.md): esta civilização tem que ficar CURTA — alvo 60 s (aceito 58–64 s; se passar, acelerar pausas, nunca cortar a regra, a falha da sirene ou a virada do livro) — com a regra e o furo respondidos nos primeiros 3–7 s com a Bia em close e o placar na tela. Se fechar 48 h abaixo de 300 views, a vaga de civilização vai para E se com o Téo ou especial com fato real.",
+  "regra_do_mundo": "Nessa cidade, o ano só vira se todo mundo (5.000 moradores) estiver acordado à meia-noite; se alguém dorme, amanhã é 31 de dezembro de novo — e faz 3 anos que o placar trava em 4.999.",
+  "regras_civilizacao": {
+    "1_furo_obvio": "'Por que ninguém simplesmente acorda quem está dormindo?' — respondido nas cenas 2–3 (~3–7 s): o placar da praça só mostra o NÚMERO (ACORDADOS 4.999 / 5.000, etiqueta QUEM DORMIU? ????); cena 7: já bateram em todas as 2.140 casas e todo mundo abre. A regra aparece na imagem em 0,0 s (banner FALTA 1 ACORDADO + etiqueta do placar + Bia em close).",
+    "2_saida_obvia_falha": "Cenas 8–12 (~20–33 s, 1ª metade): às 23:58 a Bia liga a sirene dos bombeiros (120 dB), a cidade inteira pula, o placar nem se mexe (4.999); 3, 2, 1… e o calendário mostra 31 DEZ · DE NOVO. O porquê aparece depois (tampão no ouvido do padeiro, cena 17).",
+    "3_virada_explica_o_mundo": "Dona Lurdes, do cartório (quem sabe mais), mostra o livro de moradores: nº 5.000 = Tonho, padeiro, chegou há 3 anos → o ano parou quando a padaria abriu. Ele mora nos fundos da padaria (ninguém bate numa padaria fechada) e dorme às 20h com tampão no ouvido porque senão não tem pão às 5h.",
+    "4_final_feliz": "A Bia chega às 19:50, antes de ele dormir: 'Então hoje a cidade faz o pão com você.' 1.200 pães, o prefeito sova; 23:59 placar 5.000 / 5.000; fogos; 1º de janeiro; o bolo de 10 anos da Bia é o primeiro pão do ano. Fechado, sem cliffhanger."
+  },
+  "contexto_antes_do_pedido": "não se aplica (civilização, sem pedido; só 'Manda pra quem...' na última fala, ~59 s de ~61 s)",
+  "duracao_alvo": "alvo 60 s (58–64 s); 24 cenas curtas; 192 palavras (a BIA fala um pouco rápido, speed 1.05)",
+  "elenco": {
+    "BIA": "menina_vestido_rosa · kokoro:pf_dora 1.1/1.05 (narradora)",
+    "TONHO": "cozinheiro · kokoro:pm_santa 0.95/0.95",
+    "LURDES": "mulher_terno · kokoro:pf_dora 1.0/0.98",
+    "PREFEITO": "prefeito · piper:jeff 1.0/1.0",
+    "CIDA": "mulher_lenco_avental · kokoro:pf_dora 0.86/0.88 (sem fala)"
+  },
+  "personagens_novos": "todos novos nesta história (estilo cartela), vozes registradas em historias/o-ano-que-nao-virava/elenco.json, ELENCOS.md e elencos_travados.json; tools/preparar.py rodado: 'Tudo certo: pode gerar o vídeo' (aviso só de 189 palavras, abaixo do ideal de séries — de propósito, teste de ≤60 s)",
+  "relogio_na_tela": "cenas 1 (23:57), 8 (23:58 · FALTAM 2 MIN), 11 (23:59:57), 13 (08:10 no dia seguinte), 16 (19:50 · FALTAM 4h10), 19 (22:40), 20 (23:59), 21 (00:00 · 1º DE JANEIRO); placar 4.999 → 5.000 nas cenas 1, 2, 10 e 20",
+  "cena_celular_papel": "cena 2 (placar), cena 12 (calendário 31 DEZ · DE NOVO), cena 14 (LIVRO DE MORADORES com a linha 5.000 · Tonho, padeiro · chegou há 3 anos em vermelho), cena 16 (placa ABRE 5h · FECHA 19h)",
+  "estilo_v1_v7": {
+    "V1": "ok: cada fato vira objeto/etiqueta (placar 4.999/5.000, 1.095 RÉVEILLONS COM 9 ANOS, SONECA DAS 14h ÀS 20h, 9 CAFÉS, 2.140 CASAS, SIRENE 120 dB, calendário 31 DEZ, livro de moradores, placa da padaria, TAMPÃO NO OUVIDO, 1.200 PÃES, 5.000/5.000, BOLO DE PÃO)",
+    "V2": "não se aplica",
+    "V3": "ok: 'O placar nem se mexeu. Nada.' / 'Três… dois… um…' / 'Trinta e um de dezembro. De novo.' / 'Cinco mil. Todo mundo acordado.'",
+    "V4": "ok: soneca do prefeito das 14h às 20h, nove cafés da Dona Cida, tampão no ouvido, bolo de 10 anos feito de pão",
+    "V5": "não se aplica",
+    "V6": "não se aplica",
+    "V7": "não se aplica"
+  },
+  "regras_virais": "1ª frase = regra do mundo com o placar na tela; 2ª–3ª = furo respondido (só mostra o número); 4ª = problema pessoal (faz 10 anos no dia 1º, tem 9 há 3 anos · 1.095 Réveillons); exemplos rápidos (prefeito, Dona Cida, casas) antes da tentativa; R1 banner em 0,0 s com a Bia em close; falas de 2–6 palavras nas cenas de tensão; câmera sempre em movimento (tremida nas cenas 1, 9, 11); humor leve. Momento 'isso é a cara de alguém' (recomendação do Fechamento): todo mundo conhece alguém que dorme antes da meia-noite no Réveillon — a última fala e a legenda usam isso.",
+  "cenarios": "praca (PRAÇA DA VIRADA, noite, com placar; fogos nas cenas 21, 23, 24), sala_estar (casa da Bia, quadro = calendário 31 DEZ; noite e depois dia), gabinete (PREFEITO, noite) e gabinete como CARTÓRIO (dia, bandeira azul), cozinha (Dona Cida, noite), casa (rua de casas, noite; alerta vermelho de sirene na cena 9), mercadinho como PADARIA DO TONHO (noite, letreiro laranja).",
+  "pedido_producao": "Cenários a caprichar sem mudar a história (como a relojoaria da Cidade do Relógio): (1) praca com um PLACAR DIGITAL grande na frente do coreto (números vermelhos 4.999 / 5.000 → verdes 5.000 / 5.000) e, com fogos=true, estouros coloridos no céu — se o cenarios.py não tiver esses parâmetros, criar (placar=texto, fogos=true) e conferir; (2) mercadinho como padaria: modo padaria=true com pães (formas douradas) nas prateleiras em vez de caixas coloridas; letreiro PADARIA DO TONHO com letreiro_y para não bater no selo do topo; (3) gabinete CARTÓRIO: plaquinha 'CARTÓRIO' na mesa, estante com livros grossos se der.",
+  "legenda": "Nessa cidade, o ano só vira se todo mundo estiver acordado à meia-noite. E faz 3 anos que falta um. 🎆⏰\nHistória curta com final feliz · Réveillon · ano novo · uma cidade com uma regra estranha.\n\nManda pra quem dorme antes da meia-noite no Réveillon 😴\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #anonovo",
+  "capa": {
+    "texto": "O Ano Que Não Virava",
+    "cena": "cena 1 (Bia em close na praça à noite com o banner FALTA 1 ACORDADO e o placar 4.999 / 5.000)"
+  },
+  "comentario_destaque": null,
+  "faixa_final": false,
+  "teste": null,
+  "placar": null,
+  "anteriormente": false,
+  "pre_roteiro": {
+    "historia_json": "historias/o-ano-que-nao-virava/historia.json (script completo, 24 cenas)",
+    "banner": {
+      "remetente": "PLACAR DA VIRADA · 23:57",
+      "titulo": "FALTA 1 ACORDADO",
+      "instrucao": "Sem todos, amanhã é 31 de novo.",
+      "cor": [
+        200,
+        20,
+        40
+      ]
+    },
+    "falas": [
+      "1. BIA: Nessa cidade, o ano só vira se *todo mundo estiver acordado* à meia-noite.",
+      "2. NARRAÇÃO (BIA): Todo ano, o placar trava aqui. *Falta um*.",
+      "3. NARRAÇÃO (BIA): Quem? *Ninguém sabe*. O placar só mostra o número.",
+      "4. NARRAÇÃO (BIA): E eu faço dez anos no dia primeiro. Tenho nove há *três anos*.",
+      "5. PREFEITO: Dormi a tarde toda. *Tô pronto*!",
+      "6. NARRAÇÃO (BIA): A Dona Cida? *Nove cafés*.",
+      "7. NARRAÇÃO (BIA): A gente já bateu em *todas as casas*. Todo mundo abre.",
+      "8. BIA: Esse ano, *ninguém dorme*.",
+      "9. NARRAÇÃO (BIA): Liguei a sirene dos bombeiros. *A cidade inteira pulou*.",
+      "10. NARRAÇÃO (BIA): O placar nem se mexeu. *Nada*.",
+      "11. NARRAÇÃO (BIA): Três… dois… um…",
+      "12. NARRAÇÃO (BIA): *Trinta e um de dezembro. De novo*.",
+      "13. NARRAÇÃO (BIA): No cartório tem *o livro dos moradores*.",
+      "14. LURDES: O último a chegar foi *o padeiro*.",
+      "15. NARRAÇÃO (BIA): Três anos. *O ano parou quando a padaria abriu*.",
+      "16. NARRAÇÃO (BIA): E ninguém bate *numa padaria fechada*.",
+      "17. TONHO: Padeiro dorme às oito. *Senão, não tem pão*.",
+      "18. BIA: Então hoje a cidade *faz o pão com você*.",
+      "19. NARRAÇÃO (BIA): Mil e duzentos pães. *Até o prefeito sovou*.",
+      "20. NARRAÇÃO (BIA): Cinco mil. *Todo mundo acordado*.",
+      "21. NARRAÇÃO (BIA): Meia-noite. Fogos. *Primeiro de janeiro*.",
+      "22. NARRAÇÃO (BIA): Meu bolo de dez anos? *O primeiro pão do ano*.",
+      "23. BIA: Nessa cidade, o ano só vira se todo mundo estiver acordado. *Até o padeiro*.",
+      "24. BIA: Manda pra quem *dorme antes da meia-noite* no Réveillon."
+    ],
+    "resumo": "Bia vive na cidade onde o ano só vira com todo mundo acordado à meia-noite; depois de a sirene falhar, descobre no livro do cartório que quem dorme é o padeiro que chegou há 3 anos, e a cidade inteira faz o pão com ele para ele ficar acordado.",
+    "final": "fechado e feliz: placar 5.000/5.000, fogos, 1º de janeiro, bolo de 10 anos de pão; última fala fecha a regra ('Até o padeiro') + 'Manda pra quem dorme antes da meia-noite no Réveillon.'",
+    "gatilho_compartilhar": "quem dorme antes da meia-noite no Réveillon (todo mundo tem um na família)"
+  },
+  "versoes": {
+    "unica": {
+      "roteiro": "historias/o-ano-que-nao-virava/historia.json",
+      "legenda": "Nessa cidade, o ano só vira se todo mundo estiver acordado à meia-noite. E faz 3 anos que falta um. 🎆⏰\nHistória curta com final feliz · Réveillon · ano novo · uma cidade com uma regra estranha.\n\nManda pra quem dorme antes da meia-noite no Réveillon 😴\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #anonovo",
+      "capa_texto": "O Ano Que Não Virava"
+    }
+  },
+  "problemas": []
+}

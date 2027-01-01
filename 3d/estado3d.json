@@ -113,6 +113,11 @@
    "titulo": "Nessa cidade, quem atravessa perde a voz",
    "premissa": "Nessa cidade, quem passa dos postes amarelos perde a voz.",
    "data": "2026-12-29"
+  },
+  {
+   "slug": "tou-no-bailao",
+   "titulo": "Vó, eu tô no bailão",
+   "data": "2026-12-31"
   }
  ],
  "episodios": [
@@ -1014,13 +1019,19 @@
    "media_id": "18587611132076373",
    "publicado_em": "2026-12-31T21:55-03:00",
    "tiktok": {
-    "id": null,
+    "id": "7725636863477681428",
     "via": "windsor",
     "status": "publicado",
     "postado_em": "2026-12-31T21:58-03:00",
     "video": "videos/teo3d/tou-no-bailao-tiktok.mp4",
-    "nota": "Windsor respondeu Posted sem post id"
-   }
+    "url": "https://www.tiktok.com/@mundo.em.historias1/video/7725636863477681428",
+    "privacidade": "publico"
+   },
+   "youtube": {
+    "status": "pendente",
+    "motivo": "cota diária de upload do Windsor esgotada (reseta 00:00 PT); próxima execução sobe"
+   },
+   "story_estreou": "18101843465149550"
   },
   {
    "historia": "esse-ano-durmo-cedo",

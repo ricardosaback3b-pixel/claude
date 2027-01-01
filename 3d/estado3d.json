@@ -1915,6 +1915,30 @@
     "refeito": false
    },
    "obs": "Pedido do dono em 30/12/2026: historinha que prende até o fim e termina no grito (mesmo áudio da referência dele). SEM DATA: só publicar quando o dono confirmar. Nenhuma tarefa deve postar sozinha."
+  },
+  {
+   "slug": "caixa-esquecida",
+   "tipo": "especial-virada",
+   "titulo": "A Caixa Esquecida no Espaço",
+   "data": "2026-12-31",
+   "hora": "21:58",
+   "status": "publicado",
+   "video": "videos/especiais/caixa-esquecida.mp4",
+   "capa": "videos/especiais/caixa-esquecida-capa.jpg",
+   "legenda": "Este vídeo some à meia-noite e só volta no fim de 2027 📮🚀\nDeixa sua carta antes de trancar: seu nome, um emoji ou um sonho. O que você quer ler daqui a um ano? 👇\n\n#anonovo #2027 #animacao3d #capsuladotempo",
+   "modelo": "2",
+   "codigo": "3d/src/eps/Capsula.tsx + 3d/ep_capsula/",
+   "obs": "Feito e publicado no chat a pedido do dono (31/12). Registrado pelo Fechamento da noite a partir do Windsor (não estava em estado3d.json). O vídeo diz que some à meia-noite: arquivar/ocultar é decisão do dono (nenhuma tarefa mexe no perfil).",
+   "media_id": "18033996296941155",
+   "publicado_em": "2026-12-31T21:58:30-03:00",
+   "permalink": "https://www.instagram.com/reel/DhokUwcB35L/",
+   "tiktok": {
+    "id": "7725638955739499796",
+    "status": "publicado",
+    "postado_em": "2026-12-31T22:04:49-03:00",
+    "video": "videos/especiais/caixa-esquecida-tiktok.mp4",
+    "obs": "id achado no Windsor pelo Fechamento"
+   }
   }
  ],
  "serie_especial": {

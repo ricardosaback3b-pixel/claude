@@ -4,7 +4,7 @@
  "tipo": "unica",
  "subtipo": "especial",
  "skill": "minecraft",
- "status": "planejada",
+ "status": "publicada",
  "estilo": "construção em blocos em código (skills/minecraft) com o Téo em blocos",
  "tema": "como se constrói o Burj Khalifa (828 m na areia): estacas, radier, núcleo em Y, concreto com gelo bombeado a 606 m, recuos que confundem o vento, agulha erguida com macacos hidráulicos",
  "personagens": {
@@ -16,7 +16,7 @@
  "partes": [
   {
    "n": 1,
-   "status": "planejada",
+   "status": "publicado",
    "ficha": "fabrica/2026-12-31/1752.json",
    "roteiro": "Esse é o Burj Khalifa, o prédio mais alto do mundo! Oitocentos e vinte e oito metros, no deserto. Só que o chão ali é areia. Como isso não afunda? Bora construir do zero! Passo um: o chão. Areia sozinha não aguenta esse peso. Então enfiaram estacas de concreto bem fundo, com um metro e meio de largura. Elas seguram pelo atrito com a terra, igual prego na madeira. Em cima, um bloco de concreto gigante junta todas: o radier. Passo dois: o miolo. Prédio fino e alto torce com o vento. Então a planta tem formato de Y: três asas presas num núcleo de seis lados. Uma asa escora a outra, igual um tripé. Passo três: o concreto. Lá faz mais de quarenta e cinco graus. Concreto quente seca rápido demais e racha. Por isso, misturavam gelo e só concretavam de noite. Uma bomba empurrava o concreto até seiscentos e seis metros. Recorde mundial! Passo quatro: o vento. Lá em cima, ele faz redemoinhos que balançam o prédio. A solução: recuos. O prédio vai afinando em degraus, girando em espiral. Cada degrau é diferente, e o redemoinho não se forma. É confundir o vento. Passo cinco: a ponta. Nenhum guindaste alcançava aquela altura. Então montaram a agulha de aço por dentro do prédio, pedaço por pedaço. E empurraram pra cima com macacos hidráulicos: mais de duzentos metros, quatro mil toneladas! Juntando tudo: estacas, radier, núcleo em Y, concreto gelado, recuos e a agulha. Na virada do ano, ele vira um show de luzes! Qual prédio eu construo agora?",
    "planos": [
@@ -135,7 +135,9 @@
      "fala": "Na virada do ano, ele vira um show de luzes! Qual prédio eu construo agora?",
      "imagem": "Noite: fachada com faixas de luz colorida subindo; fogos SÓ como pontinhos de luz ao longe no horizonte (nada perto de gente); Téo acena para a câmera no plano final."
     }
-   ]
+   ],
+   "media_id": "18177193843465335",
+   "publicado_em": "2026-12-31T17:55:00-03:00"
   }
  ]
 }

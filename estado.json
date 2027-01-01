@@ -392,6 +392,14 @@
       "media_id": "18425547757085822",
       "tipo": "e_se",
       "obs": "story 18008144927796205 (capa, cartaz.py falhou); comentário 18096959963226705"
+    },
+    {
+      "quando": "2026-12-31T17:55:00-03:00",
+      "slug": "o-segredo-do-burj-khalifa",
+      "parte": 1,
+      "media_id": "18177193843465335",
+      "tipo": "especial",
+      "obs": "minecraft com o Téo; story 17881199568588256 (capa pura, cartaz.py falhou); registrado pelo Fechamento"
     }
   ],
   "ultimo_estilo": "cartela",

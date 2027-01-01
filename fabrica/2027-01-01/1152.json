@@ -1,7 +1,7 @@
 {
   "data": "2027-01-01",
   "fuso": "America/Sao_Paulo",
-  "status": "produzido",
+  "status": "aprovado",
   "criado_em": "2027-01-01T00:58:25Z",
   "criado_por": "Fábrica 1 · Planejamento (31/12 21:47)",
   "horario": "11:52",
@@ -25,7 +25,7 @@
     "3_virada_explica_o_mundo": "Dona Lurdes, do cartório (quem sabe mais), mostra o livro de moradores: nº 5.000 = Tonho, padeiro, chegou há 3 anos → o ano parou quando a padaria abriu. Ele mora nos fundos da padaria (ninguém bate numa padaria fechada) e dorme às 20h com tampão no ouvido porque senão não tem pão às 5h.",
     "4_final_feliz": "A Bia chega às 19:50, antes de ele dormir: 'Então hoje a cidade faz o pão com você.' 1.200 pães, o prefeito sova; 23:59 placar 5.000 / 5.000; fogos; 1º de janeiro; o bolo de 10 anos da Bia é o primeiro pão do ano. Fechado, sem cliffhanger."
   },
-  "contexto_antes_do_pedido": "não se aplica (civilização, sem pedido; só 'Manda pra quem...' na última fala, ~59 s de ~61 s)",
+  "contexto_antes_do_pedido": "ok, não se aplica (civilização sem pedido); só \"Manda pra quem...\" na última fala, ~59 s de 63,6 s; rodízio ok (calendário 01/01 11:52 = esta civilização); nenhuma menção a \"amanhã\"/\"24h\"/próxima parte",
   "duracao_alvo": "alvo 60 s (58–64 s); 24 cenas curtas; 192 palavras (a BIA fala um pouco rápido, speed 1.05)",
   "elenco": {
     "BIA": "menina_vestido_rosa · kokoro:pf_dora 1.1/1.05 (narradora)",
@@ -45,7 +45,16 @@
     "V5": "não se aplica",
     "V6": "não se aplica",
     "V7": "não se aplica",
-    "producao": "aplicado como planejado (V1 etiquetas em todas as cenas-chave, V3 martelos, V4 detalhes); V2, V5–V7 não se aplicam"
+    "producao": "aplicado como planejado (V1 etiquetas em todas as cenas-chave, V3 martelos, V4 detalhes); V2, V5–V7 não se aplicam",
+    "qc": {
+      "V1": "ok (placar, 1.095 RÉVEILLONS, SONECA 14h–20h, 9 CAFÉS, 2.140 CASAS, SIRENE 120 dB, calendário 31 DEZ, LIVRO DE MORADORES, ABRE 5h·FECHA 19h, TAMPÃO, 1.200 PÃES, 5.000/5.000, BOLO DE PÃO; nunca 2 cenas seguidas só com personagem parado)",
+      "V2": "não se aplica (civilização)",
+      "V3": "ok",
+      "V4": "ok",
+      "V5": "não se aplica",
+      "V6": "não se aplica",
+      "V7": "não se aplica"
+    }
   },
   "regras_virais": "1ª frase = regra do mundo com o placar na tela; 2ª–3ª = furo respondido (só mostra o número); 4ª = problema pessoal (faz 10 anos no dia 1º, tem 9 há 3 anos · 1.095 Réveillons); exemplos rápidos (prefeito, Dona Cida, casas) antes da tentativa; R1 banner em 0,0 s com a Bia em close; falas de 2–6 palavras nas cenas de tensão; câmera sempre em movimento (tremida nas cenas 1, 9, 11); humor leve. Momento 'isso é a cara de alguém' (recomendação do Fechamento): todo mundo conhece alguém que dorme antes da meia-noite no Réveillon — a última fala e a legenda usam isso. | PRODUÇÃO: roteiro do Planejamento mantido (já cumpria 1–5, R1–R4); renderizado com tools/sobreposicoes.py (banner FALTA 1 ACORDADO em 0,0 s e etiquetas V1 por cima do quadro). Pausas entre cenas encurtadas (hold -0,22 s) para caber no teste do fechamento: 70,7 s → 63,7 s, sem cortar regra, sirene nem virada do livro.",
   "cenarios": "praca (PRAÇA DA VIRADA, noite, com placar; fogos nas cenas 21, 23, 24), sala_estar (casa da Bia, quadro = calendário 31 DEZ; noite e depois dia), gabinete (PREFEITO, noite) e gabinete como CARTÓRIO (dia, bandeira azul), cozinha (Dona Cida, noite), casa (rua de casas, noite; alerta vermelho de sirene na cena 9), mercadinho como PADARIA DO TONHO (noite, letreiro laranja).",
@@ -145,5 +154,59 @@
   ],
   "produzido_em": "2027-01-01T12:07:21Z",
   "produzido_por": "Fábrica 2 · Produção (01/01 08:52)",
-  "cenarios_producao": "cenarios.py ganhou (reutilizável): praca placar='4.999 / 5.000' (placar digital em cima do coreto, vermelho → verde 5.000/5.000 nas cenas 20–24) e fogos=true; mercadinho padaria=true (prateleiras de madeira com pães, luz quente; letreiro_y 560, e sem letreiro no close do Tonho para não bater no selo do topo); gabinete cartorio=true (estante de livros de registro). Props 'ACORDADOS 4.999 / 5.000' encurtados para '4.999 / 5.000' (cortavam na borda)."
+  "cenarios_producao": "cenarios.py ganhou (reutilizável): praca placar='4.999 / 5.000' (placar digital em cima do coreto, vermelho → verde 5.000/5.000 nas cenas 20–24) e fogos=true; mercadinho padaria=true (prateleiras de madeira com pães, luz quente; letreiro_y 560, e sem letreiro no close do Tonho para não bater no selo do topo); gabinete cartorio=true (estante de livros de registro). Props 'ACORDADOS 4.999 / 5.000' encurtados para '4.999 / 5.000' (cortavam na borda).",
+  "aprovado_em": "2027-01-01T13:40:00Z",
+  "aprovado_por": "Fábrica 3 · Controle de qualidade (01/01 10:22)",
+  "resultado_cedo_ok": "não se aplica (não é META)",
+  "anteriormente_ok": "não se aplica (civilização de uma parte só)",
+  "regras_virais_ok": {
+    "1": "ok (regra do mundo + banner FALTA 1 ACORDADO + placar 4.999/5.000 em 0,0 s; problema pessoal da Bia na cena 4, ~10 s)",
+    "2": "ok",
+    "3": "ok (fato novo a cada cena até 15 s; máx. 15 palavras)",
+    "4": "ok (23:57, 23:58 FALTAM 2 MIN, 23:59:57, 08:10, 19:50 FALTAM 4h10, 22:40, 23:59, 00:00)",
+    "5": "ok (livro de moradores, calendário, placa da padaria)",
+    "6": "ok (Dona Lurdes sabe mais: livro do cartório)",
+    "7": "não se aplica (civilização: fecha a regra + Manda pra quem...)",
+    "8": "ok",
+    "9": "ok (Bia em close + banner + fala em 0,0 s; sem faixas proibidas)"
+  },
+  "referencia_25_11_ok": {
+    "R1": "ok",
+    "R2": "ok",
+    "R3": "ok (tremida nas cenas 1, 9, 11)",
+    "R4": "ok (Bia/cidade; placar)",
+    "R5": "ok (prazo vira etiqueta com número)",
+    "R6": "não se aplica (civilização 60–90 s; teste 58–64 s: 63,6 s ok)",
+    "R7": "não se aplica",
+    "R8": "ok"
+  },
+  "travas_civilizacao_ok": {
+    "1_furo_obvio": "ok (~3–7 s: placar só mostra o número; 2.140 casas abriram)",
+    "2_saida_obvia_falha": "ok (sirene 120 dB, placar parado, 31 DEZ · DE NOVO)",
+    "3_virada": "ok (livro: nº 5.000 = Tonho, padeiro, chegou há 3 anos)",
+    "4_final_feliz": "ok (5.000/5.000, fogos, 1º de janeiro, bolo de pão)"
+  },
+  "nota_viral": {
+    "nota": 9,
+    "itens": {
+      "a": 2,
+      "b": 1,
+      "c": 2,
+      "d": 2,
+      "e": 2
+    },
+    "motivo": "a) banner FALTA 1 ACORDADO + fala em 0,0 s + Bia em close; b) regra com número concreto na tela e entende-se sozinha, mas o problema pessoal (10 anos / 1.095 Réveillons) só entra na 4ª frase (~10 s) → 1; c) V1 cumprido, cortes a cada ~2,6 s, câmera em movimento; d) \"quem está dormindo?\" só se responde no livro + placar e relógio na tela; e) virada de quem sabe mais + final feliz + \"Manda pra quem dorme antes da meia-noite\"."
+  },
+  "qc_checado": [
+    "ficha x vídeo x historia.json: mesma história, parte 1, personagens == personagens_travados, mesmas vozes (elenco.json)",
+    "capa: só o título, sem Parte N (200)",
+    "vídeo 1080x1920, 24 fps, 63,6 s, com áudio; silencedetect sem silêncio > 0,8 s",
+    "folha de quadros: 24 cenas, cenários praça/placar/fogos, sala, gabinete, cozinha, rua com alerta de sirene, cartório, padaria; bocas/olhos ok; legendas legíveis",
+    "preparar.py: Tudo certo; checar_catalogos: ok",
+    "links raw do vídeo e da capa: 200",
+    "4 travas de civilização ok; contexto/rodízio ok"
+  ],
+  "qc_observacoes": [
+    "Leves, sem re-render: nos closes da Bia a cabeça tapa o meio dos números do placar do coreto (a etiqueta 23:57 · ACORDADOS 4.999 / 5.000 logo abaixo deixa legível); marca @mundoemhistorias encosta em \"DE NOVO\" e na linha da Cida no livro; etiquetas 22:40 · 1.200 PÃES e 10 ANOS · BOLO DE PÃO ficam em cima do letreiro PADARIA DO TONHO. Cartão final automático \"FIM · SEGUE PRA NÃO PERDER\" (~4 s), igual às civilizações anteriores. Transcrição de áudio não rodada (faster-whisper ausente); legendas batem com o roteiro."
+  ]
 }

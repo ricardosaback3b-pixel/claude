@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T00:48:11Z",
+ "at": "2027-01-01T15:49:23Z",
  "triggers": [
   {
    "name": "Correções do Take One (28 itens)",
@@ -290,7 +290,7 @@
   },
   {
    "ts": "2026-12-13T16:59:16+00:00",
-   "views": 230,
+   "views": 235,
    "cap": "Bastidores: o prédio onde nascem as histórias do canal 🏢"
   },
   {
@@ -365,7 +365,7 @@
   },
   {
    "ts": "2026-12-21T20:54:02+00:00",
-   "views": 139,
+   "views": 140,
    "cap": "Tem uma explosão no seu volante… e ela salva você? 💥🚗"
   },
   {
@@ -375,7 +375,7 @@
   },
   {
    "ts": "2026-12-21T00:54:45+00:00",
-   "views": 1720,
+   "views": 1721,
    "cap": "Toque de Silêncio · Parte 1 🎧"
   },
   {
@@ -460,38 +460,48 @@
   },
   {
    "ts": "2026-12-29T00:55:25+00:00",
-   "views": 1381,
+   "views": 1389,
    "cap": "Nessa cidade, todo espirro te troca de lugar com a última pessoa em quem você encostou. 🤧"
   },
   {
    "ts": "2026-12-30T20:55:34+00:00",
-   "views": 1255,
+   "views": 1266,
    "cap": "Dá pra ficar na virada do ano pra sempre? O Téo tentou correr atrás da meia-noite. 🎉🌍"
   },
   {
    "ts": "2026-12-30T17:55:50+00:00",
-   "views": 198,
+   "views": 204,
    "cap": "História curta com final feliz: às 5h30, meu pai subiu na laje com 214 metros de pisca-pisca. ✨"
   },
   {
    "ts": "2026-12-30T14:00:01+00:00",
-   "views": 269,
+   "views": 422,
    "cap": "The End Of The World - From \"Avengers: Doomsday\""
   },
   {
    "ts": "2026-12-30T00:55:21+00:00",
-   "views": 1380,
+   "views": 1388,
    "cap": "Nessa cidade, quem passa dos postes amarelos perde a voz."
   },
   {
    "ts": "2026-12-31T20:56:22+00:00",
-   "views": 1146,
+   "views": 1200,
    "cap": "Como se constrói o prédio mais alto do mundo? 🏗️"
   },
   {
    "ts": "2026-12-31T00:54:24+00:00",
-   "views": 38423,
+   "views": 53544,
    "cap": "Ele só pediu pra eu falar \"A\"… 😱"
+  },
+  {
+   "ts": "2027-01-01T14:54:18+00:00",
+   "views": 57,
+   "cap": "Nessa cidade, o ano só vira se todo mundo estiver acordado à meia-noite. E faz 3 anos que falta um. 🎆⏰"
+  },
+  {
+   "ts": "2027-01-01T00:55:34+00:00",
+   "views": 1372,
+   "cap": "Minha vó ligou perguntando onde eu tava… 🦵"
   }
  ],
  "tt": [
@@ -499,13 +509,13 @@
    "ts": "2026-12-04T01:05:35Z",
    "views": 465,
    "dur": 126.72,
-   "avg": 21.7
+   "avg": 21.67
   },
   {
    "ts": "2026-12-07T00:59:17Z",
-   "views": 196,
+   "views": 197,
    "dur": 129.366,
-   "avg": 16.87
+   "avg": 16.74
   },
   {
    "ts": "2026-12-09T00:58:33Z",
@@ -545,9 +555,9 @@
   },
   {
    "ts": "2026-12-17T00:58:17Z",
-   "views": 604,
+   "views": 606,
    "dur": 65.707,
-   "avg": 12.74
+   "avg": 12.72
   },
   {
    "ts": "2026-12-18T21:03:03Z",
@@ -563,7 +573,7 @@
   },
   {
    "ts": "2026-12-21T20:58:29Z",
-   "views": 738,
+   "views": 739,
    "dur": 47.863,
    "avg": 8.15
   },
@@ -583,7 +593,7 @@
    "ts": "2026-12-23T00:58:17Z",
    "views": 154,
    "dur": 63.373,
-   "avg": 9.39
+   "avg": 7.38
   },
   {
    "ts": "2026-12-24T17:11:04Z",
@@ -619,13 +629,25 @@
    "ts": "2026-12-30T00:56:50Z",
    "views": 132,
    "dur": 69.731,
-   "avg": 17.55
+   "avg": 17.8
   },
   {
    "ts": "2026-12-31T00:56:14Z",
-   "views": 366,
+   "views": 378,
    "dur": 23.211,
-   "avg": 9.51
+   "avg": 9.38
+  },
+  {
+   "ts": "2027-01-01T01:04:49Z",
+   "views": 144,
+   "dur": 35.447,
+   "avg": 9.15
+  },
+  {
+   "ts": "2027-01-01T00:56:41Z",
+   "views": 87,
+   "dur": 30.294,
+   "avg": 6.2
   }
  ]
 }

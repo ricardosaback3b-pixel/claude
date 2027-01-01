@@ -400,6 +400,14 @@
    "media_id": "18177193843465335",
    "tipo": "especial",
    "obs": "minecraft com o Téo; story 17881199568588256 (capa pura, cartaz.py falhou); registrado pelo Fechamento"
+  },
+  {
+   "quando": "2027-01-01T11:55:00-03:00",
+   "slug": "o-ano-que-nao-virava",
+   "parte": 1,
+   "media_id": "18104151155443249",
+   "tipo": "civilizacao",
+   "obs": "story 17952141159380523 (ESTREOU); comentário 17906068002681466"
   }
  ],
  "ultimo_estilo": "cartela",
@@ -1031,7 +1039,9 @@
      "titulo": "O Ano Que Não Virava",
      "subtipo": "civilizacao",
      "ficha": "fabrica/2027-01-01/1152.json",
-     "obs": "civilização curta (teste ≤60 s do Fechamento; Réveillon)"
+     "obs": "civilização curta (teste ≤60 s do Fechamento; Réveillon)",
+     "publicado": true,
+     "media_id": "18104151155443249"
     },
     "21:52": {
      "historia": "teo-3d",

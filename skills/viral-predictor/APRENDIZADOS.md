@@ -32,6 +32,8 @@ Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por se
 
 - 28/12 (24h): Téo 3D Cidade Sem Cor nota 74 → 1.367 views, pulo 30,1%, 45% assistido: 9% abaixo da mediana do Téo (~1.510). Erro leve para cima; régua mantida (Téo 3D história completa de 55–70 s fica em 1.370–1.720; nota 70–75 é coerente).
 
+- 31/12 (~26h): Especial comédia curta Fala A nota 72 → 43.975 views, 2.950 envios, 109 salvos (o maior vídeo da conta, ~30x a mediana do Téo). A nota tirou ponto em novelty_score por ser "piada já feita por outros", mas o meme EM ALTA foi justamente o motor do envio. Régua: meme/áudio em alta reconhecível + Téo + situação de família com a piada até 7 s não perde ponto de novidade; nesse formato shareability pesa mais que completion_rate (a retenção foi comum, 43%).
+
 ## Registro
 - 15/12 · Téo 3D série especial · Cidade dividida P1/3 · 52 · timing_factor (parte de série) · abertura refeita: cidade de longe sem a linha → rolo pintando a linha amarela em close em 0,0 s · 45 → 52 · 24h: 1.538 views, pulo 17,2%, 76% assistido
 - 16/12 · conto 2D · O Piano das 22h07 · 64 · duração 110 s (retenção) · sem refação (gancho pessoal com prazo 'FALTAM 21h' e rosto em 0,0 s seguraram a nota) · 24h: 187 views (abaixo da mediana dos contos, 469), pulo 27,0%, 28,8 s de 110 s = 26%
@@ -43,5 +45,5 @@ Mantenha o arquivo curto: junte lições parecidas, no máximo ~40 linhas por se
 - 22/12 · Téo 3D série · Toque de Silêncio P2/3 · 68 · shareability (parte 2, depende do Anteriormente) · depois do render: 1º plano era chapa cinza da porta sem leitura → caminhão inteiro + antena + porta batendo (só quadros 0–20 re-renderizados) · ~62 → 68 · 24h: 762 (−56% da P1; abaixo da mediana do Téo 3D ~1.500, nota 68 sem erro feio pela régua)
 - 24/12 · Téo 3D série · Toque de Silêncio P3/3 (final) · 52 · first_3_seconds (tronco sem cabeça, sem texto no 1º quadro) · depois do render: dançarino inteiro + texto "MIL PESSOAS. ZERO SOM." em 0–1,3 s (só quadros 0–60 re-renderizados) · 52 → 60 · 48h: 647 views, pulo 35,6% (abaixo da mediana do Téo ~1.510; nota 60 sem erro feio pela régua)
 
-- 30/12 · Especial comédia curta · Ele só pediu pra falar "A" · 72 · novelty_score (piada em alta, já feita por outros) · sem refação (antes do render: boca, fumaça e carros corrigidos nos quadros parados) · 24h: a medir
+- 30/12 · Especial comédia curta · Ele só pediu pra falar "A" · 72 · novelty_score (piada em alta, já feita por outros) · sem refação (antes do render: boca, fumaça e carros corrigidos nos quadros parados) · ~26h: 43.975 views, 2.950 envios (viralizou; nota errou para baixo)
 - 30/12 · Especial história+meme · Minha vó me chama de Pneu · 80 · completion_rate (grito aos 40 s) · sem refação · 24h: a medir

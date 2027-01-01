@@ -1,7 +1,7 @@
 {
   "data": "2027-01-01",
   "fuso": "America/Sao_Paulo",
-  "status": "aprovado",
+  "status": "publicado",
   "criado_em": "2027-01-01T00:58:25Z",
   "criado_por": "Fábrica 1 · Planejamento (31/12 21:47)",
   "horario": "11:52",
@@ -208,5 +208,11 @@
   ],
   "qc_observacoes": [
     "Leves, sem re-render: nos closes da Bia a cabeça tapa o meio dos números do placar do coreto (a etiqueta 23:57 · ACORDADOS 4.999 / 5.000 logo abaixo deixa legível); marca @mundoemhistorias encosta em \"DE NOVO\" e na linha da Cida no livro; etiquetas 22:40 · 1.200 PÃES e 10 ANOS · BOLO DE PÃO ficam em cima do letreiro PADARIA DO TONHO. Cartão final automático \"FIM · SEGUE PRA NÃO PERDER\" (~4 s), igual às civilizações anteriores. Transcrição de áudio não rodada (faster-whisper ausente); legendas batem com o roteiro."
-  ]
+  ],
+  "versao_escolhida": "unica",
+  "media_id": "18104151155443249",
+  "story_media_id": "17952141159380523",
+  "comentario_id": "17906068002681466",
+  "publicado_em": "2027-01-01T14:55:00Z",
+  "publicado_por": "Fábrica 4 · Publicação (01/01 11:52)"
 }

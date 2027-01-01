@@ -104,8 +104,7 @@ O visual e a voz de cada personagem ficam travados até o fim da história.
 
 ## O Segredo da Pirâmide (`o-segredo-da-piramide`) — estilo `construção em blocos em código (skills/minecraft) com o Téo em blocos`, concluida
 
-## O Segredo do Burj Khalifa (`o-segredo-do-burj-khalifa`) — estilo `construção em blocos em código (skills/minecraft) com o Téo em blocos`, planejada
-- Téo em blocos (fabrica/kits/teo_blocos.js) · narrador em cena · voz do Téo: Piper faber --length-scale 0.88 (fixa, a mesma de todos os vídeos de blocos) · especial qui 31/12/2026 17:52
+## O Segredo do Burj Khalifa (`o-segredo-do-burj-khalifa`) — estilo `construção em blocos em código (skills/minecraft) com o Téo em blocos`, publicada
 
 ## O Sombra da Sala 12 (`o-sombra-da-sala-12`) — estilo `andar`, concluida
 - **Teo** (TEO): desenho `andar_menino`, voz `kokoro:pm_alex` pitch 1.12 speed 1.04

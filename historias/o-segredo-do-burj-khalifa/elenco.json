@@ -1,6 +1,8 @@
 {
- "TEO": {
-  "visual": "Téo em blocos (fabrica/kits/teo_blocos.js): moletom amarelo com o globo-livro, topete preto, relógio azul, calça azul, tênis preto",
-  "voz": "piper faber --length-scale 0.88"
- }
+ "slug": "o-segredo-do-burj-khalifa",
+ "titulo": "O Segredo do Burj Khalifa",
+ "estilo": "construção em blocos em código (skills/minecraft) com o Téo em blocos",
+ "narrador": "TÉO (em cena)",
+ "status": "publicada",
+ "personagens": {}
 }

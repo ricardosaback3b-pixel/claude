@@ -1,7 +1,7 @@
 {
   "data": "2027-01-01",
   "fuso": "America/Sao_Paulo",
-  "status": "planejado",
+  "status": "produzido",
   "criado_em": "2027-01-01T00:58:25Z",
   "criado_por": "Fábrica 1 · Planejamento (31/12 21:47)",
   "horario": "11:52",
@@ -44,9 +44,10 @@
     "V4": "ok: soneca do prefeito das 14h às 20h, nove cafés da Dona Cida, tampão no ouvido, bolo de 10 anos feito de pão",
     "V5": "não se aplica",
     "V6": "não se aplica",
-    "V7": "não se aplica"
+    "V7": "não se aplica",
+    "producao": "aplicado como planejado (V1 etiquetas em todas as cenas-chave, V3 martelos, V4 detalhes); V2, V5–V7 não se aplicam"
   },
-  "regras_virais": "1ª frase = regra do mundo com o placar na tela; 2ª–3ª = furo respondido (só mostra o número); 4ª = problema pessoal (faz 10 anos no dia 1º, tem 9 há 3 anos · 1.095 Réveillons); exemplos rápidos (prefeito, Dona Cida, casas) antes da tentativa; R1 banner em 0,0 s com a Bia em close; falas de 2–6 palavras nas cenas de tensão; câmera sempre em movimento (tremida nas cenas 1, 9, 11); humor leve. Momento 'isso é a cara de alguém' (recomendação do Fechamento): todo mundo conhece alguém que dorme antes da meia-noite no Réveillon — a última fala e a legenda usam isso.",
+  "regras_virais": "1ª frase = regra do mundo com o placar na tela; 2ª–3ª = furo respondido (só mostra o número); 4ª = problema pessoal (faz 10 anos no dia 1º, tem 9 há 3 anos · 1.095 Réveillons); exemplos rápidos (prefeito, Dona Cida, casas) antes da tentativa; R1 banner em 0,0 s com a Bia em close; falas de 2–6 palavras nas cenas de tensão; câmera sempre em movimento (tremida nas cenas 1, 9, 11); humor leve. Momento 'isso é a cara de alguém' (recomendação do Fechamento): todo mundo conhece alguém que dorme antes da meia-noite no Réveillon — a última fala e a legenda usam isso. | PRODUÇÃO: roteiro do Planejamento mantido (já cumpria 1–5, R1–R4); renderizado com tools/sobreposicoes.py (banner FALTA 1 ACORDADO em 0,0 s e etiquetas V1 por cima do quadro). Pausas entre cenas encurtadas (hold -0,22 s) para caber no teste do fechamento: 70,7 s → 63,7 s, sem cortar regra, sirene nem virada do livro.",
   "cenarios": "praca (PRAÇA DA VIRADA, noite, com placar; fogos nas cenas 21, 23, 24), sala_estar (casa da Bia, quadro = calendário 31 DEZ; noite e depois dia), gabinete (PREFEITO, noite) e gabinete como CARTÓRIO (dia, bandeira azul), cozinha (Dona Cida, noite), casa (rua de casas, noite; alerta vermelho de sirene na cena 9), mercadinho como PADARIA DO TONHO (noite, letreiro laranja).",
   "pedido_producao": "Cenários a caprichar sem mudar a história (como a relojoaria da Cidade do Relógio): (1) praca com um PLACAR DIGITAL grande na frente do coreto (números vermelhos 4.999 / 5.000 → verdes 5.000 / 5.000) e, com fogos=true, estouros coloridos no céu — se o cenarios.py não tiver esses parâmetros, criar (placar=texto, fogos=true) e conferir; (2) mercadinho como padaria: modo padaria=true com pães (formas douradas) nas prateleiras em vez de caixas coloridas; letreiro PADARIA DO TONHO com letreiro_y para não bater no selo do topo; (3) gabinete CARTÓRIO: plaquinha 'CARTÓRIO' na mesa, estante com livros grossos se der.",
   "legenda": "Nessa cidade, o ano só vira se todo mundo estiver acordado à meia-noite. E faz 3 anos que falta um. 🎆⏰\nHistória curta com final feliz · Réveillon · ano novo · uma cidade com uma regra estranha.\n\nManda pra quem dorme antes da meia-noite no Réveillon 😴\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #anonovo",
@@ -103,10 +104,46 @@
   },
   "versoes": {
     "unica": {
-      "roteiro": "historias/o-ano-que-nao-virava/historia.json",
+      "roteiro": [
+        "BIA: Nessa cidade, o ano só vira se todo mundo estiver acordado à meia-noite.",
+        "NARRAÇÃO (BIA): Todo ano, o placar trava aqui. Falta um.",
+        "NARRAÇÃO (BIA): Quem? Ninguém sabe. O placar só mostra o número.",
+        "NARRAÇÃO (BIA): E eu faço dez anos no dia primeiro. Tenho nove há três anos.",
+        "PREFEITO: Dormi a tarde toda. Tô pronto!",
+        "NARRAÇÃO (BIA): A Dona Cida? Nove cafés.",
+        "NARRAÇÃO (BIA): A gente já bateu em todas as casas. Todo mundo abre.",
+        "BIA: Esse ano, ninguém dorme.",
+        "NARRAÇÃO (BIA): Liguei a sirene dos bombeiros. A cidade inteira pulou.",
+        "NARRAÇÃO (BIA): O placar nem se mexeu. Nada.",
+        "NARRAÇÃO (BIA): Três… dois… um…",
+        "NARRAÇÃO (BIA): Trinta e um de dezembro. De novo.",
+        "NARRAÇÃO (BIA): No cartório tem o livro dos moradores.",
+        "LURDES: O último a chegar foi o padeiro.",
+        "NARRAÇÃO (BIA): Três anos. O ano parou quando a padaria abriu.",
+        "NARRAÇÃO (BIA): E ninguém bate numa padaria fechada.",
+        "TONHO: Padeiro dorme às oito. Senão, não tem pão.",
+        "BIA: Então hoje a cidade faz o pão com você.",
+        "NARRAÇÃO (BIA): Mil e duzentos pães. Até o prefeito sovou.",
+        "NARRAÇÃO (BIA): Cinco mil. Todo mundo acordado.",
+        "NARRAÇÃO (BIA): Meia-noite. Fogos. Primeiro de janeiro.",
+        "NARRAÇÃO (BIA): Meu bolo de dez anos? O primeiro pão do ano.",
+        "BIA: Nessa cidade, o ano só vira se todo mundo estiver acordado. Até o padeiro.",
+        "BIA: Manda pra quem dorme antes da meia-noite no Réveillon."
+      ],
       "legenda": "Nessa cidade, o ano só vira se todo mundo estiver acordado à meia-noite. E faz 3 anos que falta um. 🎆⏰\nHistória curta com final feliz · Réveillon · ano novo · uma cidade com uma regra estranha.\n\nManda pra quem dorme antes da meia-noite no Réveillon 😴\n\nSegue @mundoemhistorias pra mais histórias de mundos estranhos\n\n#historiacurta #nessemundo #anonovo",
-      "capa_texto": "O Ano Que Não Virava"
+      "capa_texto": "O Ano Que Não Virava",
+      "video": "videos/o-ano-que-nao-virava/parte1.mp4",
+      "capa": "videos/o-ano-que-nao-virava/capa1.jpg",
+      "video_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-ano-que-nao-virava/parte1.mp4",
+      "capa_url": "https://raw.githubusercontent.com/ricardosaback3b-pixel/claude/main/videos/o-ano-que-nao-virava/capa1.jpg",
+      "duracao": 63.7,
+      "cenas": 24
     }
   },
-  "problemas": []
+  "problemas": [
+    "Aviso leve (não é erro): o cartão final automático do motor mostra 'FIM. Mais histórias com final feliz no perfil · SEGUE PRA NÃO PERDER' (sem Parte N) — igual às civilizações anteriores."
+  ],
+  "produzido_em": "2027-01-01T12:07:21Z",
+  "produzido_por": "Fábrica 2 · Produção (01/01 08:52)",
+  "cenarios_producao": "cenarios.py ganhou (reutilizável): praca placar='4.999 / 5.000' (placar digital em cima do coreto, vermelho → verde 5.000/5.000 nas cenas 20–24) e fogos=true; mercadinho padaria=true (prateleiras de madeira com pães, luz quente; letreiro_y 560, e sem letreiro no close do Tonho para não bater no selo do topo); gabinete cartorio=true (estante de livros de registro). Props 'ACORDADOS 4.999 / 5.000' encurtados para '4.999 / 5.000' (cortavam na borda)."
 }

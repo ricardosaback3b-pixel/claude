@@ -367,6 +367,26 @@ def mercadinho(p):
         d.rectangle([0, 1380, E.BW, 1460], fill=(80, 50, 30))  # balcão
         E.glow(img, (E.BW // 2, 700), 450, (255, 220, 160), 70)
         return img
+    if p.get("padaria"):  # padaria = true: prateleiras de madeira com pães dourados, luz quente
+        topo = ly + 90 if ly > 0 else 0
+        d.rectangle([0, topo, E.BW, 1450], fill=(236, 214, 178))
+        for sx in (60, 640):
+            d.rectangle([sx, max(420, topo + 60), sx + 530, 1430], fill=(130, 84, 48))
+            for sy in range(max(470, topo + 110), 1400, 190):
+                d.rectangle([sx, sy + 150, sx + 530, sy + 168], fill=(92, 56, 30))
+                x = sx + 20
+                while x < sx + 490:
+                    w = rng.randint(70, 110)
+                    h = rng.randint(50, 80)
+                    c = rng.choice([(222, 160, 70), (200, 130, 50), (235, 185, 95), (180, 110, 45)])
+                    d.ellipse([x, sy + 150 - h, x + w, sy + 152], fill=c, outline=sh(c, 0.7), width=3)
+                    for k in range(1, 3):
+                        xx = x + w * k // 3
+                        d.line([xx - 8, sy + 150 - h + 12, xx + 8, sy + 150 - h // 2], fill=sh(c, 0.75), width=4)
+                    x += w + 10
+        d.rectangle([0, 1380, E.BW, 1460], fill=(110, 66, 36))  # balcão
+        E.glow(img, (E.BW // 2, 700), 480, (255, 200, 120), 80)
+        return img
     for sx in (60, 640):
         d.rectangle([sx, 420, sx + 530, 1430], fill=(160, 165, 170))
         for sy in range(470, 1400, 190):
@@ -477,9 +497,23 @@ def gabinete(p):
     cor = _p(p, "cor", (40, 120, 70))
     d.polygon([(176, 410), (480, 440), (470, 700), (176, 680)], fill=cor)
     d.ellipse([280, 500, 380, 600], fill=(240, 220, 80))
-    d.rectangle([520, 320, 720, 560], fill=(230, 220, 200), outline=(150, 120, 60), width=10)  # retrato
-    d.ellipse([580, 360, 660, 440], fill=(140, 120, 110))
-    d.rectangle([570, 450, 670, 540], fill=(60, 60, 80))
+    if p.get("cartorio"):  # cartorio = true: estante com livros grossos de registro no lugar do retrato
+        rng = random.Random(p.get("seed", 4))
+        d.rectangle([500, 280, 760, 1150], fill=(90, 56, 34), outline=(60, 36, 20), width=8)
+        for sy in range(300, 1130, 165):
+            d.rectangle([508, sy + 140, 752, sy + 155], fill=(60, 36, 20))
+            x = 515
+            while x < 735:
+                w = rng.randint(28, 46)
+                h = rng.randint(100, 135)
+                c = rng.choice([(120, 30, 30), (30, 60, 120), (40, 90, 50), (110, 80, 30), (70, 40, 80)])
+                d.rectangle([x, sy + 140 - h, x + w, sy + 140], fill=c, outline=sh(c, 0.6), width=2)
+                d.line([x + 4, sy + 140 - h + 18, x + w - 4, sy + 140 - h + 18], fill=(210, 180, 90), width=3)
+                x += w + 3
+    else:
+        d.rectangle([520, 320, 720, 560], fill=(230, 220, 200), outline=(150, 120, 60), width=10)  # retrato
+        d.ellipse([580, 360, 660, 440], fill=(140, 120, 110))
+        d.rectangle([570, 450, 670, 540], fill=(60, 60, 80))
     if p.get("cadeira"):  # cadeira vazia de encosto alto atrás da mesa
         cx = E.BW // 2
         d.rounded_rectangle([cx - 170, 620, cx + 170, 1160], 40, fill=(70, 20, 26), outline=(30, 10, 12), width=10)
@@ -734,7 +768,48 @@ def praca(p):
         ceu_espelho(img, p)
     if p.get("relogio"):
         torre_relogio(img, p)
+    if p.get("fogos"):  # fogos = true: estouros coloridos no céu
+        fogos_ceu(img, p)
+    if p.get("placar"):  # placar = "4.999 / 5.000": placar digital grande na frente do coreto
+        placar_digital(img, p["placar"], p.get("placar_cor"), p.get("placar_titulo", "ACORDADOS"))
     return img
+
+
+def fogos_ceu(img, p):
+    """Estouros de fogos coloridos no céu (terço de cima do cenário)."""
+    rng = random.Random(p.get("seed", 3) * 17 + 5)
+    cores = [(255, 80, 80), (255, 210, 60), (80, 200, 255), (120, 255, 140), (255, 120, 230), (255, 255, 255)]
+    for _ in range(6):
+        cx, cy = rng.randint(120, E.BW - 120), rng.randint(260, 760)
+        r = rng.randint(90, 170)
+        cor = rng.choice(cores)
+        E.glow(img, (cx, cy), int(r * 1.5), cor, 70)
+        d = ImageDraw.Draw(img)
+        n = rng.randint(14, 20)
+        for k in range(n):
+            a = 2 * math.pi * k / n + rng.random() * 0.2
+            x1, y1 = cx + math.cos(a) * r * 0.25, cy + math.sin(a) * r * 0.25
+            x2, y2 = cx + math.cos(a) * r, cy + math.sin(a) * r
+            d.line([x1, y1, x2, y2], fill=cor, width=6)
+            d.ellipse([x2 - 8, y2 - 8, x2 + 8, y2 + 8], fill=(255, 255, 255))
+        d.ellipse([cx - 12, cy - 12, cx + 12, cy + 12], fill=(255, 255, 240))
+
+
+def placar_digital(img, texto, cor=None, titulo="ACORDADOS"):
+    """Placar digital da praça em cima do coreto: números vermelhos (ou cor dada; verde quando completo)."""
+    d = ImageDraw.Draw(img)
+    if cor is None:
+        a = str(texto).replace(" ", "").split("/")
+        cor = (60, 240, 110) if len(a) == 2 and a[0] == a[1] else (255, 50, 50)
+    cor = tuple(cor)
+    cx, y0, y1 = E.BW // 2, 800, 1040
+    d.rectangle([cx - 30, y1, cx - 14, 1060], fill=(40, 40, 46))
+    d.rectangle([cx + 14, y1, cx + 30, 1060], fill=(40, 40, 46))
+    E.glow(img, (cx, (y0 + y1) // 2), 380, cor, 60)
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([cx - 340, y0, cx + 340, y1], 18, fill=(14, 14, 18), outline=(90, 90, 100), width=12)
+    txt(d, (cx, y0 + 50), titulo, 560, 46, (230, 230, 230))
+    txt(d, (cx, y0 + 150), str(texto), 620, 120, cor)
 
 
 def torre_relogio(img, p, cx=260, base=1460):
@@ -1569,12 +1644,12 @@ CENARIOS = {
     "delegacia": {"o_que": "delegacia com quadro de suspeitos ligados por fio vermelho e mesa", "extras": "texto = título do quadro"},
     "escritorio": {"o_que": "escritório com janelão para a cidade e computadores", "extras": "texto = nome da empresa"},
     "biblioteca": {"o_que": "biblioteca com estantes de livros coloridos", "extras": ""},
-    "mercadinho": {"o_que": "mercadinho com prateleiras e letreiro", "extras": "texto = letreiro (padrão MERCADINHO)"},
+    "mercadinho": {"o_que": "mercadinho com prateleiras e letreiro", "extras": "texto = letreiro (padrão MERCADINHO); letreiro_y; relojoaria = true; padaria = true (prateleiras de madeira com pães, luz quente)"},
     "lanchonete": {"o_que": "lanchonete anos 50 com letreiro neon, balcão e chão xadrez", "extras": "texto = neon (padrão LANCHES 24H); cor = cor do neon"},
     "laboratorio": {"o_que": "laboratório com telão, bancada e frascos brilhando", "extras": "texto = escrito no telão; cor = cor da tela"},
     "nave_espacial": {"o_que": "nave espacial com janela para o espaço, planeta e painel", "extras": "texto = aviso no painel; cor = cor do planeta"},
     "recepcao_hotel": {"o_que": "recepção de hotel antigo com quadro de chaves e balcão", "extras": "texto = placa (padrão RECEPÇÃO)"},
-    "gabinete": {"o_que": "gabinete (prefeito, diretor, chefe) com bandeira, retrato e mesa grande", "extras": "texto = plaquinha na mesa; cor = cor da bandeira"},
+    "gabinete": {"o_que": "gabinete (prefeito, diretor, chefe) com bandeira, retrato e mesa grande", "extras": "texto = plaquinha na mesa; cor = cor da bandeira; cadeira = true; cartorio = true (estante de livros de registro no lugar do retrato)"},
     "ginasio": {"o_que": "ginásio com arquibancada, placar e quadra", "extras": "texto = placar (padrão CASA 0 x 0 VISITA)"},
     "teatro": {"o_que": "palco de teatro com cortina e holofote", "extras": "texto = título no alto; cor = cor da cortina"},
     "estacao_metro": {"o_que": "plataforma de metrô com placa e trilhos", "extras": "texto = nome da estação; cor = faixa da parede"},
@@ -1582,7 +1657,7 @@ CENARIOS = {
     "ponte": {"o_que": "ponte suspensa de madeira entre penhascos, rio lá embaixo", "extras": "quebrada = true (ponte caída); texto = placa"},
     "rio": {"o_que": "margem de rio com árvores e pedras", "extras": "texto = placa"},
     "praia": {"o_que": "praia com mar, coqueiro e guarda-sol", "extras": "texto = escrito na areia; cor = guarda-sol"},
-    "praca": {"o_que": "praça com coreto, bancos, árvores e poste", "extras": "texto = placa (padrão PRAÇA); relogio = true (torre do relógio, relogio_hora \"17:58\" com ponteiro vermelho); ceu_espelho = true (a cidade de cabeça pra baixo no céu, com gente)"},
+    "praca": {"o_que": "praça com coreto, bancos, árvores e poste", "extras": "texto = placa (padrão PRAÇA); relogio = true (torre do relógio, relogio_hora \"17:58\" com ponteiro vermelho); ceu_espelho = true (a cidade de cabeça pra baixo no céu, com gente); fogos = true (estouros coloridos no céu); placar = \"4.999 / 5.000\" (placar digital em cima do coreto, vermelho; verde quando os dois números batem; placar_titulo, placar_cor)"},
     "parque_diversoes": {"o_que": "parque de diversões com roda-gigante e barraca listrada", "extras": "texto = nome na barraca; cor = listras"},
     "estrada": {"o_que": "estrada deserta até o horizonte com placa", "extras": "texto = placa (padrão KM 47)"},
     "posto_gasolina": {"o_que": "posto de gasolina com bombas e painel de preços", "extras": "texto = nome do posto; cor = cobertura"},
